@@ -16,3 +16,6 @@
 ## After S25 (coordinator): binds S27, S28
 - S25's cruces bind for Book II. All its markers CONFIRMED (*tepore*, *nolumus*, *evomere*: Cassian, Conl. IV 12, proves them). A long borrowed passage may stand elsewhere too: if the Latin suddenly changes its voice, search `sources/pl/tei/`.
 - 0636B *centum cubitorum*: crux only. No marker inside a heading.
+
+## After S26 (coordinator): binds S27
+- *germinare* "sprout", *dolor* "pain", *sollicitudo* "solicitude", "kingdom of heaven": YES. S26's markers CONFIRMED; 0653B gets its `[cj:]` (the harmoniser sets it).

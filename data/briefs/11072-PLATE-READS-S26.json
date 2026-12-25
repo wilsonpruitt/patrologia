@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S26, Victorine bundle B16 De arca Noe morali, chunks 0010-0015. b54 = the 1854 printing, which our file follows, read whole by eye against our Latin; u0176 = the 1879/80 reprint. Afterwards our Latin was compared by script with the OCR of all four copies, columns put in order: nothing new. A reader's pen strokes stand at 647, 649, 651, 653; none was taken for type.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b7/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b7/u0176",
+ "page_map": "translate/victorine-b7/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "647A",
+   "to": "648D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c647",
+   "source": "b54 c647.png by eye in six enlarged crops covering the whole width, word, letter and comma, corners 647/648; u0176 c647.png by eye beside it, except the first and last few lines of each column (OCR); g05, u176 by OCR",
+   "found": "charitatis quidem nascitur, semen jactam, dulcis sentit, insula rigat, eumdem animam, impatientibus plain in both. The colon after testatur has lost its lower dot (our file a dash: patch). Head savientiae on b54 only. simus agnoscimus sound; the reprint simul is a fault. The reprint drops quia timor Domini principium est sapientiae and dum. No foot note."
+  },
+  {
+   "from": "649A",
+   "to": "650D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c649",
+   "source": "b54 c649.png by eye in six enlarged crops covering the whole width, word, letter and comma, corners 649/650; u0176 c649.png by eye beside it, except the first and last few lines of each column (OCR); g05, u176 by OCR",
+   "found": "Pen strokes over the place of a comma after ignorant, and commas in pen after Deum, sequuntur, ambiunt, videantur. scit Deus; et est scientia in both. The reprint certa est praesentia (for et), abundantes saeculo. No foot note."
+  },
+  {
+   "from": "651A",
+   "to": "652D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c651",
+   "source": "b54 c651.png by eye in six enlarged crops covering the whole width, word, letter and comma, corners 651/652; u0176 c651.png by eye beside it, except the first and last few lines of each column (OCR); g05, u176 by OCR",
+   "found": "(Psal. XXXVII) for Isaiah; germinant (a reader has struck the n on b54) and integrum rumpit in both; possimus, with its comma in both. The reprint in Salomon. No foot note."
+  },
+  {
+   "from": "653A",
+   "to": "654D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c653",
+   "source": "b54 c653.png by eye in six enlarged crops covering the whole width, word, letter and comma, corners 653/654; u0176 c653.png by eye beside it, except the first and last few lines of each column (OCR); g05, u176 by OCR",
+   "found": "The list per timorem ... oritur lacks devotion in both; at tunc, demonstranda permittitur in both; quod, diligit in both. exire, a worn word on b54, clean in the reprint (our file extra: patch). No foot note."
+  },
+  {
+   "from": "655A",
+   "to": "656D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c655",
+   "source": "b54 c655.png by eye in six enlarged crops covering the whole width, word, letter and comma, corners 655/656; u0176 c655.png by eye beside it, except the first and last few lines of each column (OCR); g05, u176 by OCR",
+   "found": "comtemplativis on b54, contemplativis in the reprint. tumuissent (our file tomuissent: patch). qui negligit, non potest, delinquentem; quam despicit in both. The reprint drops servat 655C. No foot note."
+  },
+  {
+   "from": "657A",
+   "to": "658D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c657",
+   "source": "b54 c657.png by eye in six enlarged crops covering the whole width, word, letter and comma, corners 657/658; u0176 c657.png by eye beside it, except the first and last few lines of each column (OCR); g05, u176 by OCR",
+   "found": "ut dicat esse in both. On b54 Necessita, superponere with a tailless p (our file supernonere: patch), eum modum, an praemium; the reprint Necessitas, superponere, cum, ad. Invidia diaboli est in both (our file drops diaboli: patch). ut ubi, post modum in both. No foot note."
+  },
+  {
+   "from": "659A",
+   "to": "660D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c659",
+   "source": "b54 c659.png by eye in six enlarged crops covering the whole width, word, letter and comma, corners 659/660; u0176 c659.png by eye beside it, except the first and last few lines of each column (OCR); g05, u176 by OCR",
+   "found": "libenter, tolerant and prudentia quam in both; circum spectionem spaced on b54 only. indebito in one word, Imo ... imo, ad vilia in both. The reprint proprius for propius. No foot note."
+  },
+  {
+   "from": "661A",
+   "to": "661B",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c661",
+   "source": "b54 c661.png by eye in six enlarged crops covering the whole width, word, letter and comma, corners 661/662; u0176 c661.png by eye beside it, except the first and last few lines of each column (OCR); g05, u176 by OCR",
+   "found": "To the end of chapter X, the end of this stint: letter for letter. (II Reg. I) in both. The rest of the page is S27's. No foot note."
+  }
+ ]
+}
