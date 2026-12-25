@@ -1,0 +1,46 @@
+{
+  "_note": "Stint S1, Victorine tier B, B3 De amore sponsi ad sponsam. The three PL 176 copies are one stereotype (Garnier 1879/80): one witness. Our file follows another printing. No foot notes.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b1/pl176-u0176 (300 dpi)",
+  "page_map": "translate/victorine-b1/PAGE-MAP.tsv",
+  "second_witness": "pl176-u176, whole pages by eye; pl176-g05 at spots",
+  "reads": [
+    {
+      "from": "0987B",
+      "to": "0988D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c987",
+      "source": "u0176 and u176 c987.png, corners 987/988",
+      "found": "Work begins mid-page under its title. Reprint: quae castigatur. Foot: none."
+    },
+    {
+      "from": "0989A",
+      "to": "0990D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c989",
+      "source": "u0176 and u176 c989.png, corners 989/990 (left edge clipped on u176 and g05, whole on u0176)",
+      "found": "ad super fluitatem set as two words, comma after quantum. Foot: none."
+    },
+    {
+      "from": "0991A",
+      "to": "0992D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c991",
+      "source": "u0176 and u176 c991.png, corners 991 / 99 (clipped; 992 by the map)",
+      "found": "Reprint: appetitus (patch), si qui, supa, invios, molibus. legatur Seir, exactiori, imprudens as in our file. Foot: none."
+    },
+    {
+      "from": "0993A",
+      "to": "0994A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c993",
+      "source": "u0176 and u176 c993.png, corners 993/994",
+      "found": "Upper part only: B3 ends 994A above a double rule. Reprint: generat (patch). Foot belongs to B2."
+    }
+  ]
+}

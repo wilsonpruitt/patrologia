@@ -1,0 +1,46 @@
+{
+  "_note": "Stint S1, Victorine tier B, B4 De laude charitatis. The three PL 176 copies are one stereotype (Garnier 1879/80): one witness. Our file follows another printing. No foot notes.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b1/pl176-u0176 (300 dpi)",
+  "page_map": "translate/victorine-b1/PAGE-MAP.tsv",
+  "second_witness": "pl176-u176, whole pages by eye; pl176-g05 at spots",
+  "reads": [
+    {
+      "from": "0969D",
+      "to": "0970D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c969",
+      "source": "u0176 and u176 c969.png, corners 969/970 (u0176, u176)",
+      "found": "Title, PROLOGUS., greeting and first lines. No word differs. Foot: none."
+    },
+    {
+      "from": "0971A",
+      "to": "0972D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c971",
+      "source": "u0176 and u176 c971.png, corners 971/972",
+      "found": "Read whole on two copies. Reprint misprints: conanem, quas, Concurrerunt, augustias. Our file sound. multis/quos see cruces. Foot: none."
+    },
+    {
+      "from": "0973A",
+      "to": "0974D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c973",
+      "source": "u0176 and u176 c973.png, corners 973/974",
+      "found": "Reprint misprints: cucurisset, vicis. An ink stain at 0973D on u176; clean on u0176 (via justitiae non eligitur). Foot: none."
+    },
+    {
+      "from": "0975A",
+      "to": "0976D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c975",
+      "source": "u0176 and u176 c975.png, corners 975/976",
+      "found": "multis, enim in the reprint too. Reprint: est, et permanet (patch); venimus, jamdudum, digentur. Foot: none; short rule after Amen."
+    }
+  ]
+}
