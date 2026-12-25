@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S34, B18 Eruditio didascalica (Hugh), chunks 0000-0004. b54 = the 1854 printing, which our file follows; u0176, u176, g05 = the reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b9/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b9/u0176",
+ "page_map": "translate/victorine-b9/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0740D",
+   "to": "0740D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c739",
+   "source": "b54 c739.png read whole width by eye, corners 739/740; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Title, LIBER PRIMUS, list I-VIII. Upper part of the page is the preceding work. Plate has a comma after PRIMUS and after LEGENDI. mecanicae (VI) plain. No foot note."
+  },
+  {
+   "from": "0741A",
+   "to": "0742D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c741",
+   "source": "b54 c741.png read whole width by eye, corners 741/742; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter with our file. Deinde docet. (741C) with the stop; initia, consequuntur (742A); non intrinsecus (742C); Varro's quotation never closed. No foot note."
+  },
+  {
+   "from": "0743A",
+   "to": "0744D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c743",
+   "source": "b54 c743.png read whole width by eye, corners 743/744; u0176 c743.png read by eye beside it",
+   "found": "Letter for letter. amissam oblivionem (743D), nominum (744B, zoomed), mortalis (744C), sensnum (744D). propr e (744B) is a sort that did not print. A pen stroke after sortirentur (743A). No foot note."
+  },
+  {
+   "from": "0745A",
+   "to": "0746D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c745",
+   "source": "b54 c745.png read whole width by eye, corners 745/746; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. qua imitantur (745B). A slanted comma after appellabant (746D), taken for a reader's pen; reprint has none. Signature 24 at the foot. No foot note."
+  },
+  {
+   "from": "0747A",
+   "to": "0748D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c747",
+   "source": "b54 c747.png read whole width by eye, corners 747/748; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. claruissset (748B); ex quadam ut procedens (748D, 4x, foot line smeared). No foot note."
+  },
+  {
+   "from": "0749A",
+   "to": "0750D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c749",
+   "source": "b54 c749.png read whole width by eye, corners 749/750; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. operum impenderent, disputandi quidquid, disputatione ipsius, discretiva all plain; comma after dici potest (750A). No foot note."
+  },
+  {
+   "from": "0751A",
+   "to": "0752D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c751",
+   "source": "b54 c751.png read whole width by eye, corners 751/752; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. Turnover qua-[ternum (751A). praticae (list XX); Disciplina, quae dicitur plena (751C). No foot note."
+  },
+  {
+   "from": "0753A",
+   "to": "0754D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c753",
+   "source": "b54 c753.png read whole width by eye, corners 753/754; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. amittit struck to admittit and mathematici to matematici by a reader's pen; compositionis rationem amittit is Migne's type. tractu (753B). occurrit . idemque (754D). No foot note."
+  },
+  {
+   "from": "0755A",
+   "to": "0756A",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c755",
+   "source": "b54 c755.png read whole width by eye, corners 755/756; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "0755A-0755D and the first line of 756, letter for letter (rest of 756 is S35's). in haerentibus (755B); Magnitudinem (755C) struck out by a reader, multitud. in the margin; arithemeticam (755C); moy (755D). aperte? (755A). No foot note."
+  }
+ ]
+}

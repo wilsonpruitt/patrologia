@@ -10,3 +10,8 @@
 - The editor's sentence at the head of Book VII ("Hunc in Didascalico non comperi ...") is not Hugh's: keep it apart, translated, as the print sets it.
 - S39, S40 (Book VII): *potentia, sapientia, benignitas* power, wisdom, kindness; *immensitas, decor, utilitas* immensity, beauty (R1 *decor* comeliness: S39 rules), usefulness; *situs, motus, species, qualitas*; *simulacrum* image; the three days. S39 owns them.
 - ⚠ b54 is an 1854 printing with many small slips (CENSUS and FLAGS-S<N>): `[sic:]` for a non-word, one for each distinct slip is enough if it recurs in the same sentence.
+
+## After S34 (coordinator, 2026-12-25): binds S35-S40
+- S34's table and vocabulary at the head of `src/english/11087/cruces-S34.md` bind (title, every list entry and head, "study" for *studium* in this work, "force" for *vis*, "virtue" for *virtus*). All twelve `[cj:]` CONFIRMED: eleven rest on Boethius, Isidore, Cassiodorus or Hugh himself. Go on so: the source first, then the conjecture.
+- III.6 head without *suum*: as printed, crux, no marker in a heading.
+- A quoted verse or sentence whose source you cannot find in ten minutes: say "source not found" and go on.
