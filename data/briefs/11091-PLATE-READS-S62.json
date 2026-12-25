@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S62, C2 Summa sententiarum, chunks 0031-0036. b54 = the 1854 printing, which our file follows. 1879 compared through its OCR at the marker sites; u0176 and g05 c0109 (110B) by eye.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c2/b54",
+  "second_witness": "raw/scans/victorine-c2/u0176, g05 (OCR; one place by eye)",
+  "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0110A",
+      "to": "0110D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0109",
+      "source": "b54 c0109.png read whole width by eye in three enlarged strips, word by word against our file",
+      "found": "Corners 109/110; the left column and 110A to the head are S61's. 110B: our *iris* is a broken letter on b54, *ilis* in u0176 and g05 (by eye): patch pending. All else word for word. No foot note."
+    },
+    {
+      "from": "0111A",
+      "to": "0112D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0111",
+      "source": "b54 c0111.png read whole width by eye in three enlarged strips, word by word against our file",
+      "found": "Corners 111/112. *Quasi sub-tiliter* (111B), *isto-torum* over the line end (111D), *verum* (112C) plain. 112D: locator Amos III set as a note, inside the italics in our file: patch pending. Words agree. No foot note."
+    },
+    {
+      "from": "0113A",
+      "to": "0114D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0113",
+      "source": "b54 c0113.png read whole width by eye in three enlarged strips, word by word against our file",
+      "found": "Corners 113/114. *nec tamen actum* (113A), *excellenter amamus*, *attruibuit* (114A), *At quod* (114C) plain. Words agree. No foot note."
+    },
+    {
+      "from": "0115A",
+      "to": "0116D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0115",
+      "source": "b54 c0115.png read whole width by eye in three enlarged strips, word by word against our file",
+      "found": "Corners 115/116. *nullomodo* as one word. Words agree. No foot note; a printer's rule ends the tractate."
+    },
+    {
+      "from": "0117",
+      "to": "0118D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0117",
+      "source": "b54 c0117.png read whole width by eye in three enlarged strips, word by word against our file",
+      "found": "Corners 117/118. Title, list and heads agree. *consistat. quare*, *intervella* (118C) plain. Words agree. No foot note."
+    },
+    {
+      "from": "0119A",
+      "to": "0120D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0119",
+      "source": "b54 c0119.png read whole width by eye in three enlarged strips, word by word against our file",
+      "found": "Corners 119/120. *offerentur* (119A, enlarged), *justa est fieri* (119B), the two locators exchanged (119C) plain. Words agree. No foot note."
+    },
+    {
+      "from": "0121A",
+      "to": "0122D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0121",
+      "source": "b54 c0121.png read whole width by eye in three enlarged strips, word by word against our file",
+      "found": "Corners 121/122. *sed opus homi-nis*, *qua re* in two words (121B-C), *testimoninm* (122D) plain. The letter D is set twice by the head of ch. V. Words agree. No foot note."
+    },
+    {
+      "from": "0123A",
+      "to": "0124D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0123",
+      "source": "b54 c0123.png read whole width by eye in three enlarged strips, word by word against our file",
+      "found": "Corners 123/124. *a Spiritu sancto / est est* over the line end (123A-B), *aspicit. ut* (124A-B) plain. Words agree. No foot note."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.33 | S57 .37 S58 .38 S59 .45 S60 .37 S61 .39 | | | |
+| 0.33 | S57 .37 S58 .38 S59 .45 S60 .37 S61 .39 S62 .41 | | | |
 
 - **SETUP, first pass DONE** (Sonnet, 0.14M; `SETUP.md`): 56 chunks, ten stints S57-S66, 2 foot notes, 46 patches, 300 of 707 flags viewed, cols 41-80 line by line. RULINGs YES. The author: one encyclopaedia page only; more to be read before the About. **Second pass (Sonnet; cols 81-174A): RUNNING.**
 - Plan: S57 alone; then S58, S59, S60; then S61, S62, S63; then S64, S65, S66 (S66 is short: one agent may take S65 and S66).
@@ -16,4 +16,5 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 - **S59 DONE** (0.45M; 0011-0016; 2 `[sic:]`, 4 `[cj:]`, 2 `[var:]`; 3 pending patches). Coordinator read 0012 and 0015 against the Latin: right, *aliud / alius*, *aliquem hominem / hominem* and "as man" exact, no negative lost. Markers CONFIRMED (72B stays). *concedere* "grant" (harmoniser: S57's two "concede" in 0003), *defectus* defects, 76A, 80B crux only: YES. **Found: TEI 10943 (PL 171, *Tractatus theologicus*, printed under Hildebert) is the same text with variants: a second witness.**
 - **S61 DONE** (0.39M; 0025-0030; 2 `[sic:]`, 4 `[cj:]`, 4 `[var:]`; no patch; 10943 bears out all six). Coordinator read 0027 and 0029: right, *vitium / actus*, *actu / reatu* plain, no negative lost. Markers CONFIRMED. *vitium* "flaw" against act and of nature: YES (S60's 95B to follow, harmoniser). 101C, 97B, 104B crux only. *fortitudo* strength.
 - **S60 DONE** (0.37M; 0017-0024; 5 `[sic:]`, 4 `[cj:]`, 3 `[var:]`; 2 pending patches, YES: 82D *formati,* with the comma, 89C *partim*). Coordinator read 0019 (most) and 0024: right, no negative lost. Markers CONFIRMED (10943 bears out the `[cj:]`). *discernere* "set apart" of ranks, "manslayer", 93B, 88D as they are: YES. For the harmoniser: 0095B *vitium* flaw; 0096C "more difficultly".
-- **S62, S63, S64 RUNNING.**
+- **S62 DONE** (0.41M; 0031-0036; 7 `[sic:]`, 6 `[cj:]`, 2 `[var:]`). Coordinator read 0036 and most of 0031: right, no negative lost. Markers CONFIRMED (121B, 123A on the argument alone; 119B kept). **110B: the plate has *ilis* (broken l; seen by the coordinator): patch *iris* > *ilis*, and `[sic: *ilis*]` in the English at integration.** 112D note patch YES.
+- **S63, S64, S65+S66 (one agent) RUNNING:** all the work is in hand.
