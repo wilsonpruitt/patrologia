@@ -6,7 +6,7 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.33 | S57 .37 S58 .38 S59 .45 S60 .37 S61 .39 S62 .41 | | | |
+| 0.33 | S57 .37 S58 .38 S59 .45 S60 .37 S61 .39 S62 .41 S63 .36 S64 .39 S65+S66 .40 (3.52) | | | 3.85 |
 
 - **SETUP, first pass DONE** (Sonnet, 0.14M; `SETUP.md`): 56 chunks, ten stints S57-S66, 2 foot notes, 46 patches, 300 of 707 flags viewed, cols 41-80 line by line. RULINGs YES. The author: one encyclopaedia page only; more to be read before the About. **Second pass (Sonnet; cols 81-174A): RUNNING.**
 - Plan: S57 alone; then S58, S59, S60; then S61, S62, S63; then S64, S65, S66 (S66 is short: one agent may take S65 and S66).
@@ -17,4 +17,8 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 - **S61 DONE** (0.39M; 0025-0030; 2 `[sic:]`, 4 `[cj:]`, 4 `[var:]`; no patch; 10943 bears out all six). Coordinator read 0027 and 0029: right, *vitium / actus*, *actu / reatu* plain, no negative lost. Markers CONFIRMED. *vitium* "flaw" against act and of nature: YES (S60's 95B to follow, harmoniser). 101C, 97B, 104B crux only. *fortitudo* strength.
 - **S60 DONE** (0.37M; 0017-0024; 5 `[sic:]`, 4 `[cj:]`, 3 `[var:]`; 2 pending patches, YES: 82D *formati,* with the comma, 89C *partim*). Coordinator read 0019 (most) and 0024: right, no negative lost. Markers CONFIRMED (10943 bears out the `[cj:]`). *discernere* "set apart" of ranks, "manslayer", 93B, 88D as they are: YES. For the harmoniser: 0095B *vitium* flaw; 0096C "more difficultly".
 - **S62 DONE** (0.41M; 0031-0036; 7 `[sic:]`, 6 `[cj:]`, 2 `[var:]`). Coordinator read 0036 and most of 0031: right, no negative lost. Markers CONFIRMED (121B, 123A on the argument alone; 119B kept). **110B: the plate has *ilis* (broken l; seen by the coordinator): patch *iris* > *ilis*, and `[sic: *ilis*]` in the English at integration.** 112D note patch YES.
-- **S63, S64, S65+S66 (one agent) RUNNING:** all the work is in hand.
+- **S63 DONE** (0.36M; 0037-0041; 5 `[sic:]`, 6 `[cj:]`, 2 `[var:]`). Coordinator read 0037 (most) and 0039: right, no negative lost. Markers CONFIRMED (134C kept). *robur* strength, *honestus* honorable: YES.
+- **S64 DONE** (0.39M; 0042-0047; 4 `[sic:]`, 7 `[cj:]`, 3 `[var:]`). Coordinator read 0043 and 0045: right, "some" and the author's answer plain. Markers CONFIRMED. *hostia* victim, *condonare* pardon: YES. 142B crux only.
+- **S65+S66 DONE** (0.40M; 0048-0055; 12 `[sic:]`, 11 `[cj:]`, 1 `[var:]`). The agent had not reread 0053, 0055, the end of 0054, 0051 ch. X: the coordinator read all of these against the Latin: right, no permission or prohibition turned round, the degrees exact. Markers CONFIRMED. 156B left as our file has it. **Signs of another hand in Tract. VII: strong** (table in `reports/S65.md`).
+- **All 56 chunks translated; stints 3.52M; spent 3.85M.** Eight patches of the stints (68 rows in all); re-chunking gives the same text. 110B `[sic: *ilis*]` set.
+- **HARMONISE (Opus; `data/briefs/VICC2-HARMONISE-BRIEF.md`) RUNNING.**
