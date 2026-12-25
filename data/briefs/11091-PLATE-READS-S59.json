@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S59, C2 Summa sententiarum, chunks 0011-0016. b54 = the 1854 printing, which our file follows. The 1879 impression compared through its OCR at the marker sites and flagged variants; u0176 c0073 (73A-74B) by eye.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c2/b54",
+  "second_witness": "raw/scans/victorine-c2/u0176, u176, g05 (OCR; one page part by eye)",
+  "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0068A",
+      "to": "0068D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0067 (right column)",
+      "source": "b54 c0067.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 67, 68. *etiam ita videtur* (68D) plain. No foot note."
+    },
+    {
+      "from": "0069A",
+      "to": "0070D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0069",
+      "source": "b54 c0069.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 69, 70. *praemittendum* (69B, over a line end), *opponatur* (70A) plain. No foot note."
+    },
+    {
+      "from": "0071A",
+      "to": "0072D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0071",
+      "source": "b54 c0071.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 71, 72. *CAP, XVI.* with a comma, *differre non inve-|niuntur* (72B), *Joannem. ubi* (72C) plain. No foot note."
+    },
+    {
+      "from": "0073A",
+      "to": "0074D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0073",
+      "source": "b54 c0073.png read by eye in enlarged parts, word by word against our file",
+      "found": "Corners 73, 74. Words agree. Two points differ, patches pending: 74A no stop after *falsum erit*; 74C colon after *dicunt*. Foot note (1*), as in our Latin."
+    },
+    {
+      "from": "0075A",
+      "to": "0076D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0075",
+      "source": "b54 c0075.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 75, 76. *per passionem* (75C), *averet* (75D), *metropolitana* (76A) plain. No foot note."
+    },
+    {
+      "from": "0077A",
+      "to": "0078D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0077",
+      "source": "b54 c0077.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 77, 78. *dicuntur; de Deo*, *seqnitur* (77A), *partes integrales esset* (77D), *si vellet* (78C) plain. No foot note."
+    },
+    {
+      "from": "0079A",
+      "to": "0080D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0079",
+      "source": "b54 c0079.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 79, 80. *ergo nunc non* (79B), *quod nunc nec* (80A), *separationem* (80B) plain. End of Tract. I, title, list and ch. I of Tract. II. No foot note."
+    },
+    {
+      "from": "0081A",
+      "to": "0081D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0081 (left column, to the end of ch. I)",
+      "source": "b54 c0081.png read by eye in enlarged parts, word by word against our file",
+      "found": "Corner 81. Words agree. *ex dictis. Origenis* (81B), *quomedo* (81C) plain. One point differs, patch pending: 81C colon after *Lucifer*. The foot of the page belongs to S60."
+    }
+  ]
+}
