@@ -175,6 +175,36 @@
    "find": "Wulfade , et in",
    "replace": "Wulfade, et in",
    "why": "layout (S38)"
+  },
+  {
+   "col": "0993A",
+   "find": "s <hi>i</hi> militer et nos docuimus",
+   "replace": "similiter et nos docuimus",
+   "why": "one word on Lyon (S37)"
+  },
+  {
+   "col": "0994D",
+   "find": "aedificare voluit et acdificat:",
+   "replace": "aedificare voluit et aedificat:",
+   "why": "worn e (S37)"
+  },
+  {
+   "col": "0995C",
+   "find": "ἐνδελίχεεας",
+   "replace": "ἐνδελεχειας",
+   "why": "clear on archive and Michigan; worn type on Lyon (S37)"
+  },
+  {
+   "col": "1006D",
+   "find": "eorumque lapsu disputans - <hi>Natura,</hi>",
+   "replace": "eorumque lapsu disputans: <hi>Natura,</hi>",
+   "why": "colon clear on the archive copy (S37)"
+  },
+  {
+   "col": "1006D",
+   "find": "quod ideo miserest,\nquia",
+   "replace": "quod ideo misera est,\nquia",
+   "why": "broken over the line; so Augustine in Migne (21364) (S37)"
   }
  ]
 }

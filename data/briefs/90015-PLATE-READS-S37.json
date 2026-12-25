@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0041-0043 (stint S37). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S37.tsv (113 rows: 112 vl, 1 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 77)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ PA993, PA995, PA999, PA1001 at single places by eye, every page by OCR against our Latin. Word level only.",
+  "reads": [
+    {
+      "from": "0992C",
+      "to": "0992D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n534",
+      "source": "archive n534, corners 991 / 992; Google Lyon LN69JIR37F8C PA991",
+      "found": "Read from the head of section 38. VL 10-15 recovered (key 11 set twice); 1-9 are S36's. No word differs. NOTAE: checked zero."
+    },
+    {
+      "from": "0993A",
+      "to": "0994D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n535",
+      "source": "archive n535, corners cut / 994; Google Lyon LN69JIR37F8C PA993",
+      "found": "Left column clipped on the archive, read whole on Lyon. 0993A similiter one word (our file: s i militer): patch. 0994D ae-|dificat (our file: acdificat): patch. VL 1-17 with 12* recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0995A",
+      "to": "0996D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n536",
+      "source": "archive n536, corners 995 / 996; Google Lyon LN69JIR37F8C PA995",
+      "found": "0995C endelecheias (Greek) clear on archive and Michigan, worn on Lyon; our file follows the worn letters: patch. VL 1-9 with 6* recovered; 6* is Floss's conjecture (vl-prose). NOTAE: checked zero."
+    },
+    {
+      "from": "0997A",
+      "to": "0998D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n537",
+      "source": "archive n537, corners cut / 998; Google Lyon LN69JIR37F8C PA997",
+      "found": "Left column clipped on the archive, read whole on Lyon. No word differs. VL 1-15 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0999A",
+      "to": "1000D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n538",
+      "source": "archive n538, corners 999 / 1000; Google Lyon LN69JIR37F8C PA999",
+      "found": "1000D apparent: comma on Lyon and in our file, semicolon on archive and Michigan. No word differs. VL 1-12 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1001A",
+      "to": "1002D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n539",
+      "source": "archive n539, corners cut / 1002; Google Lyon LN69JIR37F8C PA1001",
+      "found": "Left column clipped on the archive, read whole on Lyon. No word differs. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1003A",
+      "to": "1004D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n540",
+      "source": "archive n540, corners 1003 / 1004; Google Lyon LN69JIR37F8C PA1003",
+      "found": "1003B comma after sit (pending patch confirmed). No word differs. VL 1-20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1005A",
+      "to": "1006D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n541",
+      "source": "archive n541, corners 1005 / 1006; Google Lyon LN69JIR37F8C PA1005",
+      "found": "1006D disputans: with a colon, and misera est in two words: patches. VL 1-10 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1007A",
+      "to": "1008A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n542",
+      "source": "archive n542, corners 1007 / 1008; Google Lyon LN69JIR37F8C PA1007",
+      "found": "Read to ut opinor (1008A). No word differs. VL 1-7 recovered; key 8 and NOTA a stand below, S38's."
+    }
+  ]
+}
