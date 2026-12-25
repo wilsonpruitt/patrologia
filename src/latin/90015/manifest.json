@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0859",
   "colLast": "1022D",
-  "sourceWords": 60278,
+  "sourceWords": 60273,
   "sourceNotes": 0,
   "sourcePbMarks": 647,
   "chunkCount": 49,
@@ -546,7 +546,7 @@
       "heads": [
         "29."
       ],
-      "words": 868,
+      "words": 867,
       "noteCount": 0,
       "incipit": "MAG. Diversas suppliciorum formas non localiter in quadam"
     },
@@ -632,7 +632,7 @@
       ],
       "words": 710,
       "noteCount": 0,
-      "incipit": "Hinc occurrit quantuplex rationalis creaturae theoria. Prima enim"
+      "incipit": "Hinc occurrit quintuplex rationalis creaturae theoria. Prima enim"
     },
     {
       "workIdno": 90015,
@@ -673,7 +673,7 @@
       "heads": [
         "35."
       ],
-      "words": 1264,
+      "words": 1263,
       "noteCount": 0,
       "incipit": "De eo autem, quod nos, qui in hac"
     },
@@ -820,7 +820,7 @@
       "heads": [
         "36. (cont.)"
       ],
-      "words": 930,
+      "words": 929,
       "noteCount": 0,
       "incipit": "DISC. Redeundum sane, ac tempus exigit prolixitasque disputationis."
     },
@@ -904,7 +904,7 @@
       "heads": [
         "38."
       ],
-      "words": 2169,
+      "words": 2167,
       "noteCount": 0,
       "incipit": "Si ergo transformata caro Christi est in Dei"
     },
@@ -988,7 +988,7 @@
       "heads": [
         "38. (cont.)"
       ],
-      "words": 1906,
+      "words": 1907,
       "noteCount": 0,
       "incipit": "MAG. Totius rationabilis creaturae, quae specialiter in homine"
     },
@@ -1051,9 +1051,24 @@
       "heads": [
         "40."
       ],
-      "words": 469,
+      "words": 468,
       "noteCount": 0,
       "incipit": "Haec est itaque hujus operis, quod quinque libris"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/90015.tsv",
+    "rows": 1341,
+    "injected": 1338,
+    "byLayer": {
+      "cn": 0,
+      "vl": 1320,
+      "fn": 4,
+      "vl-prose": 14
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 3,
+    "sequenceOk": true
+  }
 }
