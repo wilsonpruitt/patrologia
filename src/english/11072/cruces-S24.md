@@ -150,3 +150,17 @@ Gen 4:14 *Quisquis enim* (omnis igitur qui) · John 2:10 *vinum bonum* (bonum vi
 
 ## TERMS
 As the table for the later stints. ⚑ where it may clash: *solium* throne (R3 seat) · *status* state (R3 standing) · *volumen* volume (R3 scroll) · *gratis* freely (R5) · *passus* pace · *sententia* opinion (a party's, R2) · *compunctio tribulationum* 0619B "compunction", though a thorn is near · *erudire* instruct · *humor* humor of a body, moisture of earth · *supplicium* torment.
+
+## HARMONISE R8 (2026-12-25, Opus): 0000-0004. What stands here replaces the notes above
+- **0620A** *nequeat sciri, et non amari*: "cannot be known without being loved". "Cannot be known, and not be loved" could be heard as a denial that he can be known.
+- **0623C** *super illud (Isa. VI)], Duo*: a stop after the quotation, not a comma.
+- **0624A** *ut sit super omnia*: "in order to be above all things". **0624B** *pervenire*: "come to".
+- **0624B-C** *Utrumque duabus ...*: "With two each covers ... With two each flies": "each with two flies" misled.
+- **0624D-0625A** *in Isaia scriptum non est velabant*: a colon before the words not written. **0625B, C** "in heaven", as in the rest of the work.
+- **0626A** *sollicita*: "solicitous" (was "anxious"): one word through the work.
+- **0628B** *germina*: "sprouts" (was "buds"), the word of Book III. **0628B** *diversi generis*: "of diverse kinds".
+- **0628D** Migne's bracket *[duo]* is Englished, "[two]"; the figure it gives is still wrong (see the sums). **0629A** *quot a summa inde excreverit, tot quadratorum*: "as many as the sum that grows from this, of so many squares".
+- **0632A** *quia et per meritum ascendimus, sed*: "because we do indeed ascend ..., but"; "both ... but" did not hang together.
+- **0632C-D** *illicitus*: "unlawful" (was "illicit"), as in Books III and IV.
+- ***distinguere* of the ark: "mark off", everywhere** (0627D, 0629D, 0631C, and 0678D-0679D in Book IV); of books, works and arguments "distinguish". So the live 11073 has it of the same thing, the height of the ark (0692C).
+- **Five dwellings and three.** Book I argues for an ark of five dwellings (0627B-D, 0631C-0633C); but 0630B already speaks of "the three dwellings", 0629D paints three, and Books II-IV (0639D-0640B, 0642D-0643A, 0677C-0679C) have three only, as 11073. He says why at 0629D: the height of the walls could not be shown on the flat. **For the About.**

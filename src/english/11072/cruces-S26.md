@@ -116,3 +116,12 @@ Job 28:14 in the third person · Ecclus 38:25 *qui minoratur actu* (0647D), no l
 | *evellere* | uproot | also of memory 0654D |
 | *vilitas, vilis* | vileness, vile | |
 | *mites* | the gentle | S24 |
+
+## HARMONISE R8 (2026-12-25, Opus): 0010-0015. What stands here replaces the notes above
+- **0653B** `[cj:]` now set: *per fidem radicat*; read *per fidem radicat, per devotionem germinat*. Seen again on b54: the fifth step is not there. The grid of fifteen, 0655A, and *in sexto gradu* a few lines on require it.
+- **0649A** *gentes, quae ignorant*: "the gentiles, who do not know" (was "nations"), as 0672B; "nations" for peoples in general.
+- **0650C** *cogitationum suarum aestibus circumferuntur*: "carried about by certain surges" (was "burnings"): they are *fluctuantes* (0649D). Same exception as 0674A.
+- **0651D-0652A** *in eo tanquam in speculo quodam suo divina sapientia*: "in it, as in a certain mirror of its own, divine wisdom": the comma keeps "its own" from "divine wisdom".
+- **0652D** *Alophyli*: "the Philistines". It is no more than the Greek Bible's name for them; Gen 26:18 in the Vulgate has *Philisthiim*.
+- **0659C** *cum fructu eorum agnoscuntur appetenda*: "are recognized as things to be reached for together with their fruit". **0660B** *miserabiliorem video*: "I see that he who serves the belly is in all things more pitiable than".
+- *distractio, sollicitudo, illicitus*: these words of Book III now stand in the whole work.

@@ -105,3 +105,18 @@ Gal 5:17 *Haec autem* (haec enim) · Job 5:7 *Homo ad laborem nascitur* (order) 
 | *deitas · divinitas* | deity · divinity | |
 | *dolor* | **pain** | ⚑ S26 owns it. Kept to R5: 0633D *dolores necessarios*, 0646C *per dolorem moritur*, list III; Eccl 1:18 (0648D) is "pain" in the shared Scripture |
 | the fifteen steps, 0646C | is sown, is watered, dies, is rooted, buds, rises, grows, is invigorated, is green, puts forth leaves and spreads its branches, flowers, bears fruit, ripens, is plucked, feeds | ⚑ S26; nouns in the list as S24's table |
+
+## HARMONISE R8 (2026-12-25, Opus): 0005-0009. What stands here replaces the notes above
+- **0634C** Gal 5:16 worded as at 0673C: "walk in the spirit, and you shall not carry out".
+- **0635A, 0643D** *distinguere*: "distinguish" (was "mark off", which is kept for the ark).
+- **0635B** *in aquam missa natant, in igne posita ardent*: "float when cast into the water, burn when set in the fire".
+- **0637B** *internae quietis*: "inward rest", twice (was "inner"): *internus* inward, *intimus* inmost, *interior* inner or inward. **0639A** *inardescunt*: "burn", as 0669B, 0672C.
+- **0637D, 0645B** *opifex*: "maker" (was "craftsman"); *artifex* is "craftsman" (0663D-0665A), and he argues from it.
+- **0639D** *quod de aliis cogito, et quod in aliis cognosco*: both under "is indeed good".
+- **0641B** *regno coelorum*: "kingdom of heaven" (ruling).
+- **0642C** *Quod autem ... nihil interest*: "it makes no difference". **0642D** *ad ejus conformitatem*: "to conformity with him".
+- **0643C** *morituri*: "and are to die": the books, not the mortals.
+- **0644A** *finem et principium nescit, neque ... recipit*: "knows neither end nor beginning, and receives no mutability".
+- **0644C** *Et credo, propter decursus aquarum*: "And this, I believe, on account of": the clause leans on the sentence before. *quam sit nihil*: "how the lowest is nothing".
+- **0645C** *verbum quod factum est verbum quod fecit*: "speaks" is supplied in the first two pairs, from *Verbum igitur loquitur verbum*; without it no reader could tell subject from object.
+- **0646C and the list of Book III:** "sprouts", "sprouting" (S26).

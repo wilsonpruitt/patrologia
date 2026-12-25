@@ -119,3 +119,13 @@ Cant 5:1 *favum meum* (favum) · Ps 16:15 *gloria ejus* (tua) · Gen 2:2 *septim
 | *apotheca* | storehouse | |
 | *forma · figura · species · pulchritudo · machina* | form · figure · appearance · beauty · machine | |
 | *Providentia* | Providence where printed with a capital | |
+
+## HARMONISE R8 (2026-12-25, Opus): 0016-0023. What stands here replaces the notes above
+- **0662D** *Idem est enim quod dicis ... ac si diceret*: "For when he says ..., it is the same as if he said".
+- **0663A, 0664A** Matt 5:10 "on account of justice", as at 0655B and in live 11544.
+- **0668C** end of chapter III: no stop in the print; a stop given, as S25 did in the like case (0634A, 0642A). The heads stay as printed.
+- **0674D** *in qua nos salvari oportet*: "in which we must be saved" (was "ought to").
+- **0678D-0679D** *distinguere* of the height of the ark, and of the three orders that answer to its dwellings: "mark off" (was "distinguish"), five times. It is the act of 0631C, and 11073 has "mark off" in the passage that answers to this (0692C). 0672D, of the two works: "distinguish".
+- **0680C** *et ideo fortassis, dixit*: comma dropped.
+- **Exceptions that stand, each looked at:** *aestus* "surges" 0674A (and now 0650C); *statio* "anchorage" 0674A, beside *portus*; *mereri* "merit" 0668A-C, where he argues from *meritum*; *conditio* "creation" of the works of God, "condition" of a state.
+- **0677D-0678A, 0678B** etc.: three dwellings: see S24's section.

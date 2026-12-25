@@ -18,7 +18,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 |---|---|---|---|---|---|
 | B14 | 0.16 + 0.20 | 1.69 | 0.36 | 0.29 | **2.70** |
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
-| B16 | 0.16 | 2.13 | | | |
+| B16 | 0.16 | 2.13 | 0.35 | | |
 | B17 | 0.13 | | | | |
 | B18 | 0.28 | | | | |
 
@@ -57,3 +57,4 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B16 S27 (with S28) DONE** (0.56M; 0016-0023, to the end; 7 `[sic:]`, 5 `[cj:]`, 1 `[var:]`, 1 `[d:]`). **All 24 chunks translated; stints 2.13M.** Coordinator read the end of 0023: right, and beautiful. Markers CONFIRMED (*vilitas* 0669D probable). All stints' patches are in (14; two of points left out); 0646B `[sic: *dediceritis*]` set. Further rulings for the harmoniser: (a) three dwellings in Books II-IV against five in Book I: crux, for the About. (b) *distinguere*: one rule. (c) *aestus, statio, mereri*: S27's exceptions stand if the passages need them. (d) 11073's formulas alike. (e) coverage of 11072 may now be called full: the stints read every page.
 - **B16 harmonise (Opus): RUNNING.**
 - **B17 S30 DONE** (0.43M; 0006-0010; 1 `[sic:]`, 4 `[cj:]`, 1 `[var:]`; no patch). Coordinator read the first half of 0008 and the harsh places: right. *praeciditur*, *patres* CONFIRMED; 0614B-C and 0618A (words lost by an eye-skip) probable, kept. **S31 (end of Book I, opening of the dialogue) RUNNING.** Spent on the bundle: 9.7M.
+- **B16 HARMONISED** (`translate/victorine-b7/HARMONISE.md`, GLOSSARY § R8; 62 edits). All rulings followed. **INTEGRATED**; ⛔ do not re-chunk 11072. **Blind read (Opus): RUNNING.**

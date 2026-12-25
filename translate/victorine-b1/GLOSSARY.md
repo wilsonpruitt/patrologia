@@ -351,3 +351,54 @@ Shared Scripture: Ps 67:28 "Benjamin, a stripling, in excess of mind"; Wis 8:1 "
 | *Sabbatum · sabbatismus* | Sabbath · sabbath rest | |
 
 Shared matter: 35A, 37C-D, 40D are repeated in 11091 *Summa sententiarum*, to which this wording is offered; 68B, the four Sabbaths, stands also in 11089 and 11082. Names: the tables at the ends of `src/english/11054/cruces-S21.md`, `-S22.md`, `-S23.md`. An editor's bracket inside the text is Englished, unless it only gives another form of a name.
+
+## R8. Settled by harmonise of the bundle, 2026-12-25 (B16 = 11072 Hugh, *De arca Noe morali*). New or changed rows only; § R8 over § R7
+§ R3 holds for the ark in all its parts (checked by script against the Latin, chunk by chunk). The four arks: of Noah, of the Church, of wisdom, of mother grace.
+
+**The tree of wisdom: fifteen steps, one verb each, in list, head and text**
+
+| Latin | English (text · head) | through |
+|---|---|---|
+| *seminatur · seminatio* | is sown · sowing | *timor* fear |
+| *rigatur · rigatio* | is watered · watering | *gratia* grace |
+| *moritur · putrefactio* | dies · rotting | *dolor* pain |
+| *radicatur, radicat · radicatio* | is rooted, takes root · rooting | *fides* faith |
+| *germinat · germinatio; germen* | sprouts · sprouting; sprout | *devotio* devotion |
+| *oritur · ortus* | rises · rising | *compunctio* compunction |
+| *crescit · incrementum* | grows · increase | *desiderium* desire |
+| *roboratur · roboratio* | is invigorated · invigorating | *charitas* charity |
+| *viret · viror* | is green · greenness | *spes* hope |
+| *frondet, frondescit, expandit ramos* | puts forth leaves, spreads its branches | *circumspectio* circumspection |
+| *floret* | flowers | *disciplina* discipline |
+| *fructificat* | bears fruit | *virtus* virtue |
+| *maturescit* | ripens | *patientia, perseverantia* patience, perseverance |
+| *carpitur* | is plucked | *mors* death |
+| *cibat* | feeds | *contemplatio* contemplation |
+
+**Other rows**
+
+| Latin | English | limits |
+|---|---|---|
+| *distinguere, distinctio* | mark off, of the ark and its dwellings; else distinguish | R3, R7 |
+| *solium* | throne | R3 "seat" is only for 11073; *sedes* seat |
+| *inhabitare, inhabitator · habitare · habitaculum · incola, habitator* | inhabit, inhabitant · dwell · habitation · dweller | "a dwelling" is only *mansio* |
+| *supremus · summus · summum · cacumen · vertex* | topmost · highest · summit · peak · crown | |
+| *contrahi · colligi* | be drawn in · be gathered | the narrowing of the ark, the gathering of the mind |
+| *quantitas · status · volumen* | size · state · volume | R3 "standing", "scroll" |
+| *cathetus · hypotenusa · tetragonus, trigonus · passus* | perpendicular · hypotenuse · tetragon, trigon · pace | |
+| *artifex, artificium · opifex, factor* | craftsman, craftsmanship · maker | |
+| *creatio · conditio* | creating · creation; condition of a state | R4 |
+| *illicitus* | unlawful | not "illicit" |
+| *sollicitudo, sollicitus · anxietas* | solicitude, solicitous · anxiety | R2 "anxiety"; here the two stand in one definition |
+| *internus · intimus* | inward · inmost | *homo interior* the inner man |
+| *aestus* | burning; "surges" of the sea and of tossing thoughts | R3 |
+| *statio* | anchorage, beside *portus* | R3 "station" |
+| *mereri, meritum* | deserve; "merit" where he argues from *meritum* | |
+| *gentes* | gentiles, against the faithful; else nations | |
+| *satagere · impendia · adhaerere* | busy oneself · outlay · cleave | |
+| *exardescere · inardescere, ardere* | blaze up · burn | |
+| *innotescere · in abscondito · in abdito* | become known · in concealment · in hiding | |
+| *anagoge · apotheca · labyrinthus* | anagogy · storehouse · labyrinth | |
+| *mites · mansuetudo* | the gentle · meekness | |
+
+Shared Scripture: Matt 5:3-10 "Blessed are the poor in spirit, for theirs is the kingdom of heaven ... the gentle, for they shall possess the land ... they who mourn ... they who suffer persecution on account of justice"; Gal 5:16-17 "Walk in the spirit, and you shall not carry out the desires of the flesh. For the flesh covets against the spirit, and the spirit against the flesh"; Isa 6:1 "I saw the Lord sitting upon a throne high and lifted up"; Ps 72:28 "it is good to cleave to God, to put my hope in the Lord God"; Ps 75:3 "his place has been made in peace, and his habitation in Sion"; 1 Cor 7:31 "The figure of this world passes by"; Eph 4:13 "the measure of the age of the fullness of Christ".
