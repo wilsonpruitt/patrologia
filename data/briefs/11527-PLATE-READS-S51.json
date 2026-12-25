@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S51, C1 Benjamin major, chunks 0018-0024. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c1/u0196 (c0119 by eye, upper half; other sheets only through the OCR of u0196 and g104 at doubtful places)",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0110C",
+      "to": "0110D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0109",
+      "source": "s262 c0109.png read by eye against our Latin, word by word",
+      "found": "Right column from CAPUT II only; the rest is S50's. Letter for letter. A stop after spiritum et corpus. No foot note."
+    },
+    {
+      "from": "0111A",
+      "to": "0112D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0111",
+      "source": "s262 c0111.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. super fertur two words; cognitionis; ab eorum repellimur with no noun; gloriaris mundi, philosophe; quid vas; nihilominus one word. No foot note."
+    },
+    {
+      "from": "0113A",
+      "to": "0114D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0113",
+      "source": "s262 c0113.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. areae (enlarged, e); inopiniam (enlarged); angustet; Quoniam enim modo; quae non, licet. No foot note."
+    },
+    {
+      "from": "0115A",
+      "to": "0116D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0115",
+      "source": "s262 c0115.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. menti excedit; curam sui, curiosius agens; semicolon after teipsum. No foot note."
+    },
+    {
+      "from": "0117A",
+      "to": "0118D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0117",
+      "source": "s262 c0117.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. ubique renascens; hujuscemodi; omnino et corporea; caeterarum. No foot note."
+    },
+    {
+      "from": "0119A",
+      "to": "0120D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0119",
+      "source": "s262 c0119.png read by eye against our Latin, word by word; u0196 c0119.png upper half read beside it",
+      "found": "Letter for letter. videre solemus invisibiliter; circa velum (enlarged); aliis quomodo; videri solem; nobis ipsis without in. No foot note."
+    },
+    {
+      "from": "0121A",
+      "to": "0122D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0121",
+      "source": "s262 c0121.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. mens in the rubric of CAPUT XIII (enlarged): first letter battered, n plain. No foot note."
+    },
+    {
+      "from": "0123A",
+      "to": "0124D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0123",
+      "source": "s262 c0123.png read by eye against our Latin, word by word",
+      "found": "rarae (enlarged, r); contemplantis genus; experientia cubitum (enlarged); cras. A stop after non poteris 0124A which our file lacks: pending patch. No foot note."
+    },
+    {
+      "from": "0125A",
+      "to": "0125A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0125",
+      "source": "s262 c0125.png read by eye against our Latin, word by word",
+      "found": "Left column to the end of CAPUT XV only; the rest is S52's. Letter for letter. No foot note."
+    }
+  ]
+}

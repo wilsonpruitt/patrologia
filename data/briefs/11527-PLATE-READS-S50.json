@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S50, C1 Benjamin major, chunks 0012-0017. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint, opened only at the doubtful or faulty words, not read whole.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c1/u0196 (spots only)",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0094B",
+      "to": "0094D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0093",
+      "source": "s262 c0093.png read by eye in half-column crops at full size, word by word against our file",
+      "found": "Chapter XVI from its head to the foot of the column. multi-|titudo at the line end (0094D), so multititudo. Nothing else. The rest of the sheet is S49's. No foot note."
+    },
+    {
+      "from": "0095A",
+      "to": "0096D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0095",
+      "source": "s262 c0095.png read by eye in half-column crops at full size, word by word against our file, corners 95/96",
+      "found": "affligitur (0095A) plain, enlarged; the rubric of ch. XVII has Quod with a worn d; ei (0095D), investigandi (0096A), ipso (0096C) plain. A faint full stop after potuisset (0096C) that our file lacks: pending patch. No foot note."
+    },
+    {
+      "from": "0097A",
+      "to": "0098D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0097",
+      "source": "s262 c0097.png read by eye in half-column crops at full size, word by word against our file, corners 97/98",
+      "found": "illam (0097B), notitiam and delectari (0097C), attendemus and XLVIII (0098A) plain. Word for word with our file. No foot note."
+    },
+    {
+      "from": "0099A",
+      "to": "0100D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0099",
+      "source": "s262 c0099.png read by eye in half-column crops at full size, word by word against our file, corners 99/100",
+      "found": "expressae (0099B); per at the line end without a hyphen, effluamus, duximus (0100B); ad correctionem of the first corner (0100C). Word for word with our file. No foot note."
+    },
+    {
+      "from": "0101A",
+      "to": "0102D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0101",
+      "source": "s262 c0101.png read by eye in half-column crops at full size, word by word against our file, corners 101/102",
+      "found": "providentiae (0102D) plain; after facit (0102B) a comma with a speck above it. Word for word with our file. No foot note."
+    },
+    {
+      "from": "0103A",
+      "to": "0104D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0103",
+      "source": "s262 c0103.png read by eye in half-column crops at full size, word by word against our file, corners 103/104",
+      "found": "delectationem (0103D); habeat (0104D), enlarged, a small worn a; ignescere debuerunt. Illic as our file now has it. No foot note."
+    },
+    {
+      "from": "0105A",
+      "to": "0106D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0105",
+      "source": "s262 c0105.png read by eye in half-column crops at full size, word by word against our file, corners 105/106",
+      "found": "potuisse (0105A), pene (0105B), e sapientiae (0106D) plain. Word for word with our file. No foot note."
+    },
+    {
+      "from": "0107A",
+      "to": "0108D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0107",
+      "source": "s262 c0107.png read by eye in half-column crops at full size, word by word against our file, corners 107/108",
+      "found": "extranantur (0107A), vestibus (0107D), fortae (0108B), enlarged. Book head LIBER TERTIUS across the page. Word for word with our file. No foot note."
+    },
+    {
+      "from": "0109A",
+      "to": "0110C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0109",
+      "source": "s262 c0109.png read by eye in half-column crops at full size, word by word against our file, corners 109/110",
+      "found": "peritam (0109B), super mun-|danarum and rimarum (0109D), sipi (0110A), intelligentia (0110B), enlarged. Word for word with our file down to the head of ch. II. No foot note."
+    }
+  ]
+}

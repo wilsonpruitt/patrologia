@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S49, C1 Benjamin major, chunks 0006-0011. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint, compared by OCR and script only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c1/u0196 (OCR)",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0078A",
+      "to": "0078D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0077 (right column)",
+      "source": "s262 c0077.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "Head of ch. XII below the A. Our file agrees. Animadvertere, qua in oculto, cum utile plain. No foot note."
+    },
+    {
+      "from": "0079A",
+      "to": "0080D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0079",
+      "source": "s262 c0079.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "End of Book I in two lines above a rule, LIBER SECUNDUS full width. contemplatio / num genera (0080A): one word over a line end, the hyphen lost; ours two words. adducitur (0079C), CXVIII, putarent plain. No foot note."
+    },
+    {
+      "from": "0081A",
+      "to": "0082D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0081",
+      "source": "s262 c0081.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "Our file agrees. raris (0081B), praeceptione (0082D) plain; stoicorum followed by a worn comma like a stop; head of ch. IV Quoa, worn d. No foot note."
+    },
+    {
+      "from": "0083A",
+      "to": "0084D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0083",
+      "source": "s262 c0083.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "Our file agrees. No stop after CAPUT V. contemplatione copulantur (0083C) plain, enlarged. No foot note."
+    },
+    {
+      "from": "0085A",
+      "to": "0086D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0085",
+      "source": "s262 c0085.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "Our file agrees. No stop after the head of ch. VII. suspendimus (0085B), Psal. LV (0086A) plain. No foot note."
+    },
+    {
+      "from": "0087A",
+      "to": "0088D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0087",
+      "source": "s262 c0087.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "Our file agrees. ercam (0087D), quamvis (0088A), intrinsecam twice and deauratio-/tem (0088C) plain. No foot note. 1880: arcam, deaurationem."
+    },
+    {
+      "from": "0089A",
+      "to": "0090D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0089",
+      "source": "s262 c0089.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "Our file agrees. qui ut (0089D), visibilibus non non jam (0090C), deducetur (0090D) plain. No foot note."
+    },
+    {
+      "from": "0091A",
+      "to": "0092D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0091",
+      "source": "s262 c0091.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "contemplationum (0091B), tam humanum, quaeadm (0092D) plain. spe / culationis (0092A): one word over a line end, the hyphen lost; ours two words. No foot note. 1880: quaedam."
+    },
+    {
+      "from": "0093A",
+      "to": "0094B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0093",
+      "source": "s262 c0093.png read whole by eye, both columns, corners read, word by word against our file; then the OCR of s262 and of u0196 compared with our file by script",
+      "found": "Our file agrees. similtiudinum (0093A) plain. Read to the end of ch. XV; the rest of col. 94 is S50's. No foot note. 1880: similitudinum."
+    }
+  ]
+}
