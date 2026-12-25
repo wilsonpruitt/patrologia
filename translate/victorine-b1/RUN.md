@@ -56,3 +56,4 @@ The heaviest works on love go first, so that the glossary is made where the word
 ## Log
 - 2026-12-24: brief written; TEI for all nine checked on disk. Nothing started.
 - 2026-12-24: Wilson gave the go and ruled the love words. Setup opened.
+- 2026-12-24: `SETUP-BRIEF.md` written; setup agent (Sonnet) launched.
