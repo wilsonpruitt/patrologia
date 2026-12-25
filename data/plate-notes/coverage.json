@@ -2393,6 +2393,18 @@
    "notes_placed": 1,
    "columns": "0740D-0838D",
    "method": "EVERY page of the work (50 pages, 739-838) compared line by line with the 1854 Petit-Montrouge printing (bim1854v176, p=(col+1)/2) in half-page crops at 300 dpi at setup, 2026-12-25 (Sonnet setup, translate/victorine-b9/SETUP.md + PASS-LOG.md + FOOT-INVENTORY.tsv), corner numbers read first (739/740, 741/742, 789/790, 837/838); u0176, u176, g05 consulted on flagged spots. ONE foot note found: (7*) at 769/770, key printed at CAP. VIII, 770C (Mabillon, Veterum Analectorum, from a St Taurin ms), recovered to data/plate-notes/11087.tsv and injected (chunk 0009). No Forte conjectures, no other keys; al. variants and bracketed alternatives are inline in the TEI and listed in CENSUS.md (j)."
+  },
+  {
+   "idno": "11091",
+   "series": "pl",
+   "volume": 176,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 2,
+   "notes_placed": 2,
+   "columns": "0041B-0174A (sheets 41/42-173/174)",
+   "method": "2026-12-25 Victorine bundle C2 setup (translate/victorine-c2/SETUP.md, PASS-LOG.md, FOOT-INVENTORY.tsv). b54 (1854, p=(col+1)/2) is the control; corner numbers read first. FOOT-OF-PAGE LAYER read on EVERY sheet 41-173: sheets 41-80 whole page, line by line against the TEI; sheets 81-173 the lower 30% of each sheet (where Migne sets foot notes) plus every tractatus start and end whole. TWO foot notes found, both numbered-key, recovered to data/plate-notes/11091.tsv and injected: (1*) at 73/74 (key at 0073A, 'Hic loquitur secundum communem sui temporis opinionem...') and (2) at 141/142 (key in 0141, 'De consec. dist. 2, c. Non hoc corpus.'). Our TEI had neither key nor note. No Forte, no asterisk or letter keys beyond these, no al. variants as foot notes, no Greek/Hebrew, no tables of kindred or figures seen. The line-by-line text comparison of sheets 81-173 was NOT done in this pass (second agent). Reader's pencil/ink marks in this b54 copy (underlining, brackets, a manuscript attribution on 153/154) are not Migne's.",
+   "verified": "2026-12-25"
   }
  ],
  "fields": {

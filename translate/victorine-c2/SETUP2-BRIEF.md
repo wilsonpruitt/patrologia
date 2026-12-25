@@ -1,0 +1,4 @@
+# Second setup pass: C2 = 11091 (2026-12-25, Sonnet)
+**`translate/victorine-c1/SETUP2-BRIEF.md` binds,** with idno 11091, F = `translate/victorine-c2/`, control b54 (1854), images `raw/scans/victorine-c2/b54/`. Your columns: **81-174A, every line.** ⛔ Do not run the chunker; do not touch chunks 0000-0010 (a translator is at work there). Patches go through the patch builder in `F/tools/` AND by exact single replacement into the chunk.
+Also: the 407 flags not yet viewed, as you pass them; the 0147A locator; whether any foot note, asterisk or *al.* stands on these pages that the first pass (lower 30% only) missed: notes can sit mid-page at a division. The first pass patched *Aliae* to *filiae* and *angere* to *augere*: look at both again.
+`SETUP2.md`, `PASS-LOG.md`, coverage to "full" without caveat when it is true. Final message at most 25 lines.

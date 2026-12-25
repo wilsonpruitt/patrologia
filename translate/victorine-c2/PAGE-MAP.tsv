@@ -1,0 +1,6 @@
+copy	file	K (pdf page = (odd col + K)/2 ... see rule)	rule	status
+b54 (1854 original, CONTROL)	raw/scans/pl176-1854/bim1854v176.pdf	1	pdf page = (odd col + 1)/2	corners read every ten columns 41-175, all agree
+g05 (1879 reprint)	g05	11	pdf page = (odd col + 11)/2 (a repeated sheet at pdf 95)	contact sheets only; ten-column corner check on reprint images NOT run
+u176 (1879 reprint)	u176	17	pdf page = (odd col + 17)/2	as g05
+u0176 (1879 reprint)	u0176	13	pdf page = (odd col + 13)/2	as g05
+NOTE	u0176, u176, g05 are one impression: votes not independent			

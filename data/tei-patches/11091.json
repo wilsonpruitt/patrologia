@@ -1,0 +1,327 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11091 (Summa sententiarum, PL 176), applied by chunk-work.mjs BEFORE the transform. 2026-12-25 Victorine C2 setup (translate/victorine-c2/SETUP.md): title block, capitula lists, head/pb order and stray anchors from the plate (b54 = original 1854 printing). Plate faults are NOT patched: see translate/victorine-c2/FLAGS.tsv.",
+    "patches": [
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0041",
+            "find": "<div1>\n        <head>TRACT. I. <hi>De tribus virtutibus theologalibus: fide, spe et charitate. De sacratissima Trinitate, et de fide\nIncarnationis Verbi.</hi> --TRACT. II. <hi>De creatione et statu angelicae naturae.</hi> --TRACT. III. <hi>De creatione et\nstatu humanae naturae.</hi> --TRACT. IV. <hi>De sacramentis in generali et praeceptis divinis.</hi> --TRACT. V. <hi>De\nsacramento baptismi.</hi> --TRACT. VI. <hi>De sacramento confirmationis, eucharistiae, poenitentiae, et extremae\nunctionis</hi> --TRACT. VII. <hi>De sacramento conjugii.</hi> \n\n</head>\n        <head>PRAEFATIO.</head>",
+            "replace": "<div1>\n<pb n=\"0041B\"/>\n        <head>SUMMA SENTENTIARUM SEPTEM TRACTATIBUS DISTINCTA.</head>\n<p>TRACT. I. <hi>De tribus virtutibus theologalibus: fide, spe et charitate. De sacratissima Trinitate, et de fide\nIncarnationis Verbi.</hi> --TRACT. II. <hi>De creatione et statu angelicae naturae.</hi> --TRACT. III. <hi>De creatione et\nstatu humanae naturae.</hi> --TRACT. IV. <hi>De sacramentis in generali et praeceptis divinis.</hi> --TRACT. V. <hi>De\nsacramento baptismi.</hi> --TRACT. VI. <hi>De sacramento confirmationis, eucharistiae, poenitentiae, et extremae\nunctionis</hi> --TRACT. VII. <hi>De sacramento conjugii.</hi> \n\n</p>\n        <head>PRAEFATIO.</head>",
+            "why": "PLATE p41/42 (b54 foot of the sheet, full width, under the end of the previous work): the title SUMMA SENTENTIARUM / SEPTEM TRACTATIBUS DISTINCTA. stands above the italic list of the seven tracts, which is a block of text, not a head. The TEI lacks the title and makes the list a head. Main title = plain head (the page builder drops text before the first plain head). The sheet carries band letters A and B only (previous work); no C or D is printed below it, so the anchor 0041B is the last printed band, see SETUP.md RULING."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0043",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De fide.",
+            "replace": "<p>\n CAP. I. <hi>De fide.",
+            "why": "PLATE: under CAPITULA. the list runs on as one paragraph, its first entry CAP. I. ... set inline like the rest. The TEI made it a section head, giving the list a false head CAP. I. before the true CAP. I."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De creatione rerum et praecipue angeloru",
+            "replace": "<p>\n CAP. I. <hi>De creatione rerum et praecipue angeloru",
+            "why": "PLATE: under CAPITULA. the list runs on as one paragraph, its first entry CAP. I. ... set inline like the rest. The TEI made it a section head, giving the list a false head CAP. I. before the true CAP. I."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De operibus sex dierum.",
+            "replace": "<p>\n CAP. I. <hi>De operibus sex dierum.",
+            "why": "PLATE: under CAPITULA. the list runs on as one paragraph, its first entry CAP. I. ... set inline like the rest. The TEI made it a section head, giving the list a false head CAP. I. before the true CAP. I."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De sacramentis in generali.",
+            "replace": "<p>\n CAP. I. <hi>De sacramentis in generali.",
+            "why": "PLATE: under CAPITULA. the list runs on as one paragraph, its first entry CAP. I. ... set inline like the rest. The TEI made it a section head, giving the list a false head CAP. I. before the true CAP. I."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De baptismo.",
+            "replace": "<p>\n CAP. I. <hi>De baptismo.",
+            "why": "PLATE: under CAPITULA. the list runs on as one paragraph, its first entry CAP. I. ... set inline like the rest. The TEI made it a section head, giving the list a false head CAP. I. before the true CAP. I."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De sacramento confirmationis.",
+            "replace": "<p>\n CAP. I. <hi>De sacramento confirmationis.",
+            "why": "PLATE: under CAPITULA. the list runs on as one paragraph, its first entry CAP. I. ... set inline like the rest. The TEI made it a section head, giving the list a false head CAP. I. before the true CAP. I."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De exordio conjugii.",
+            "replace": "<p>\n CAP. I. <hi>De exordio conjugii.",
+            "why": "PLATE: under CAPITULA. the list runs on as one paragraph, its first entry CAP. I. ... set inline like the rest. The TEI made it a section head, giving the list a false head CAP. I. before the true CAP. I."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0043",
+            "find": "<head>CAP. I. <hi>De Fide.</hi> </head>\n\n<pb n=\"0043A\"/>",
+            "replace": "<pb n=\"0043A\"/>\n          <head>CAP. I. <hi>De Fide.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0068",
+            "find": "<head>CAP. XIV. <hi>De omnipotentia Dei.</hi> </head>\n\n<pb n=\"0068A\"/>",
+            "replace": "<pb n=\"0068A\"/>\n          <head>CAP. XIV. <hi>De omnipotentia Dei.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0089",
+            "find": "<head>CAP. I. <hi>De operibus itaque sex dierum.</hi> </head>\n\n<pb n=\"0089A\"/>",
+            "replace": "<pb n=\"0089A\"/>\n          <head>CAP. I. <hi>De operibus itaque sex dierum.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0117",
+            "find": "<head>CAP. I. <hi>De sacramentis in generali.</hi> </head>\n\n<pb n=\"0117A\"/>",
+            "replace": "<pb n=\"0117A\"/>\n          <head>CAP. I. <hi>De sacramentis in generali.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0122",
+            "find": "<head>CAP. IV. <hi>De quatuor primis praeceptis secundae tabulae.</hi> </head>\n\n<pb n=\"0122A\"/>",
+            "replace": "<pb n=\"0122A\"/>\n          <head>CAP. IV. <hi>De quatuor primis praeceptis secundae tabulae.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0125",
+            "find": "<head>CAP. VII. <hi>De dilectione proximi.</hi> </head>\n\n<pb n=\"0125A\"/>",
+            "replace": "<pb n=\"0125A\"/>\n          <head>CAP. VII. <hi>De dilectione proximi.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0127",
+            "find": "<head>CAP. I. <hi>De baptismo.</hi> </head>\n\n<pb n=\"0127A\"/>",
+            "replace": "<pb n=\"0127A\"/>\n          <head>CAP. I. <hi>De baptismo.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0152",
+            "find": "<head>CAP. XIV. <hi>De duabus clavibus.</hi> </head>\n\n<pb n=\"0152A\"/>",
+            "replace": "<pb n=\"0152A\"/>\n          <head>CAP. XIV. <hi>De duabus clavibus.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0156",
+            "find": "<head>CAP. III. <hi>Quod sine peccato fiat aliquando concubitus conjugalis.</hi> </head>\n\n<pb n=\"0156A\"/>",
+            "replace": "<pb n=\"0156A\"/>\n          <head>CAP. III. <hi>Quod sine peccato fiat aliquando concubitus conjugalis.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0160",
+            "find": "<head>CAP. VII. <hi>Quod juramentum de futuro non faciat in praesenti conjugium.</hi> </head>\n\n<pb n=\"0160A\"/>",
+            "replace": "<pb n=\"0160A\"/>\n          <head>CAP. VII. <hi>Quod juramentum de futuro non faciat in praesenti conjugium.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0165",
+            "find": "<head>CAP. XIII. <hi>Utrum sibi conjungi valeant qui se prius adulterio cognoverunt.</hi> </head>\n\n<pb n=\"0165A\"/>",
+            "replace": "<pb n=\"0165A\"/>\n          <head>CAP. XIII. <hi>Utrum sibi conjungi valeant qui se prius adulterio cognoverunt.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0168",
+            "find": "<head>CAP. XIX. <hi>De causis divortii conjugalis.</hi> </head>\n\n<pb n=\"0168A\"/>",
+            "replace": "<pb n=\"0168A\"/>\n          <head>CAP. XIX. <hi>De causis divortii conjugalis.</hi> </head>",
+            "why": "PLATE: band letter A is printed in the gutter on the same line as this chapter head (the head is the first line of the column block); the pb must precede the head, as the TEI places it after."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0089",
+            "find": "<head>TRACTATUS TERTIUS. DE CREATIONE ET STATU HUMANAE NATURAE</head>\n        <pb n=\"0089\"/>",
+            "replace": "<pb n=\"0089\"/>\n        <head>TRACTATUS TERTIUS. DE CREATIONE ET STATU HUMANAE NATURAE</head>",
+            "why": "PLATE: TRACTATUS TERTIUS begins at the TOP of the sheet (title, subtitle, CAPITULA, list, then CAP. I. with band A); the column mark 0089 belongs above the tract title, not after it."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0117",
+            "find": "<head>TRACTATUS QUARTUS. DE SACRAMENTIS IN GENERALI ET DE PRAECEPTIS DIVINIS.</head>\n        <pb n=\"0117\"/>",
+            "replace": "<pb n=\"0117\"/>\n        <head>TRACTATUS QUARTUS. DE SACRAMENTIS IN GENERALI ET DE PRAECEPTIS DIVINIS.</head>",
+            "why": "PLATE: TRACTATUS QUARTUS begins at the TOP of the sheet (title, subtitle, CAPITULA, list, then CAP. I. with band A); the column mark 0117 belongs above the tract title, not after it."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0127",
+            "find": "<head>TRACTATUS QUINTUS. DE SACRAMENTO BAPTISMI.</head>\n        <pb n=\"0127\"/>",
+            "replace": "<pb n=\"0127\"/>\n        <head>TRACTATUS QUINTUS. DE SACRAMENTO BAPTISMI.</head>",
+            "why": "PLATE: TRACTATUS QUINTUS begins at the TOP of the sheet (title, subtitle, CAPITULA, list, then CAP. I. with band A); the column mark 0127 belongs above the tract title, not after it."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0079",
+            "find": "\n        <pb n=\"0079\"/>",
+            "replace": "",
+            "why": "PLATE: this tract title stands in the middle of the sheet (lower half), after bands A,B of the previous tract and before C,D; the unlettered pb 0079 is a second, stray anchor for a column already marked with letters (0079A..D); removed so migne.app/pl/176/79 resolves to the sheet top."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0137",
+            "find": "\n        <pb n=\"0137\"/>",
+            "replace": "",
+            "why": "PLATE: this tract title stands in the middle of the sheet (lower half), after bands A,B of the previous tract and before C,D; the unlettered pb 0137 is a second, stray anchor for a column already marked with letters (0137A..D); removed so migne.app/pl/176/137 resolves to the sheet top."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0153",
+            "find": "<pb n=\"0153\"/>aliquando",
+            "replace": "aliquando",
+            "why": "PLATE: the capitula list of Tract. VII stands mid-sheet on 153/154 (band letters A,B,C already placed before it, D after); the unlettered pb 0153 inside the list is a stray anchor and is removed."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0125",
+            "find": "<pb n=\"0125\"/> <hi>Explicitus est tractatus quartus De sacramentis in generali et praecptis divinis.",
+            "replace": "<hi>Explicitus est tractatus quartus De sacramentis in generali et praeceptis divinis.",
+            "why": "PLATE p125/126 foot (b54): the closing line of Tract. IV, italic, under both columns after band D of 126 (as the 0126D text ends above): reads 'praeceptis' (TEI 'praecptis', a dropped letter). The unlettered pb 0125 after 0126D is a stray anchor and is removed; the line stays in 0126D, the last band printed."
+        },
+        {
+            "work": "11091",
+            "col": "list",
+            "find": "</p>\n        </div2>\n\n<div2>\n          <pb n=\"0043A\"/>\n          <head>CAP. I. <hi>De Fide.</hi> </head>",
+            "replace": "</p>\n          <pb n=\"0043A\"/>\n          <head>CAP. I. <hi>De Fide.</hi> </head>",
+            "why": "STRUCTURE (no plate change): the capitula list and chapter I of each tractatus become one division, so the chunker cannot close a chunk on the list alone (a list left at a chunk end would strand it from its tractatus). The list stays a paragraph, the CAP. I. head stays a head and stands once."
+        },
+        {
+            "work": "11091",
+            "col": "list",
+            "find": "</p>\n        </div2>\n\n<div2>\n          <pb n=\"0089A\"/>\n          <head>CAP. I. <hi>De operibus itaque sex dierum.</hi> </head>",
+            "replace": "</p>\n          <pb n=\"0089A\"/>\n          <head>CAP. I. <hi>De operibus itaque sex dierum.</hi> </head>",
+            "why": "STRUCTURE (no plate change): the capitula list and chapter I of each tractatus become one division, so the chunker cannot close a chunk on the list alone (a list left at a chunk end would strand it from its tractatus). The list stays a paragraph, the CAP. I. head stays a head and stands once."
+        },
+        {
+            "work": "11091",
+            "col": "list",
+            "find": "</p>\n        </div2>\n\n<div2>\n          <pb n=\"0117A\"/>\n          <head>CAP. I. <hi>De sacramentis in generali.</hi> </head>",
+            "replace": "</p>\n          <pb n=\"0117A\"/>\n          <head>CAP. I. <hi>De sacramentis in generali.</hi> </head>",
+            "why": "STRUCTURE (no plate change): the capitula list and chapter I of each tractatus become one division, so the chunker cannot close a chunk on the list alone (a list left at a chunk end would strand it from its tractatus). The list stays a paragraph, the CAP. I. head stays a head and stands once."
+        },
+        {
+            "work": "11091",
+            "col": "list",
+            "find": "</p>\n        </div2>\n\n<div2>\n          <pb n=\"0127A\"/>\n          <head>CAP. I. <hi>De baptismo.</hi> </head>",
+            "replace": "</p>\n          <pb n=\"0127A\"/>\n          <head>CAP. I. <hi>De baptismo.</hi> </head>",
+            "why": "STRUCTURE (no plate change): the capitula list and chapter I of each tractatus become one division, so the chunker cannot close a chunk on the list alone (a list left at a chunk end would strand it from its tractatus). The list stays a paragraph, the CAP. I. head stays a head and stands once."
+        },
+        {
+            "work": "11091",
+            "col": "list",
+            "find": "</p>\n        </div2>\n\n<div2>\n          <head>CAP. I. <hi>De sacramento confirmationis.</hi> </head>",
+            "replace": "</p>\n          <head>CAP. I. <hi>De sacramento confirmationis.</hi> </head>",
+            "why": "STRUCTURE (no plate change): the capitula list and chapter I of each tractatus become one division, so the chunker cannot close a chunk on the list alone (a list left at a chunk end would strand it from its tractatus). The list stays a paragraph, the CAP. I. head stays a head and stands once."
+        },
+        {
+            "work": "11091",
+            "col": "list",
+            "find": "</p>\n        </div2>\n\n<div2>\n          <head>CAP. I. <hi>De conjugii exordio.</hi> </head>",
+            "replace": "</p>\n          <head>CAP. I. <hi>De conjugii exordio.</hi> </head>",
+            "why": "STRUCTURE (no plate change): the capitula list and chapter I of each tractatus become one division, so the chunker cannot close a chunk on the list alone (a list left at a chunk end would strand it from its tractatus). The list stays a paragraph, the CAP. I. head stays a head and stands once."
+        },
+        {
+            "work": "11091",
+            "col": "tract",
+            "find": "<div1>\n        <head>TRACTATUS PRIMUS.</head>\n        <head>CAPITULA.</head>\n<div2>",
+            "replace": "<div1>\n<div2>        <head>TRACTATUS PRIMUS.</head>\n        <head>CAPITULA.</head>\n",
+            "why": "STRUCTURE (no plate change): the tractatus title and CAPITULA. head move inside the first division, so title, list and chapter I form one unit and the chunker cannot end a chunk on a bare tract title or on CAPITULA."
+        },
+        {
+            "work": "11091",
+            "col": "tract",
+            "find": "<div1>\n        <head>TRACTATUS SECUNDUS. DE CREATIONE ET STATU ANGELICAE NATURAE.</head>\n        <head>CAPITULA.</head>\n<div2>",
+            "replace": "<div1>\n<div2>        <head>TRACTATUS SECUNDUS. DE CREATIONE ET STATU ANGELICAE NATURAE.</head>\n        <head>CAPITULA.</head>\n",
+            "why": "STRUCTURE (no plate change): the tractatus title and CAPITULA. head move inside the first division, so title, list and chapter I form one unit and the chunker cannot end a chunk on a bare tract title or on CAPITULA."
+        },
+        {
+            "work": "11091",
+            "col": "tract",
+            "find": "<div1>\n        <pb n=\"0089\"/>\n        <head>TRACTATUS TERTIUS. DE CREATIONE ET STATU HUMANAE NATURAE</head>\n        <head>CAPITULA.</head>\n<div2>",
+            "replace": "<div1>\n<div2>        <pb n=\"0089\"/>\n        <head>TRACTATUS TERTIUS. DE CREATIONE ET STATU HUMANAE NATURAE</head>\n        <head>CAPITULA.</head>\n",
+            "why": "STRUCTURE (no plate change): the tractatus title and CAPITULA. head move inside the first division, so title, list and chapter I form one unit and the chunker cannot end a chunk on a bare tract title or on CAPITULA."
+        },
+        {
+            "work": "11091",
+            "col": "tract",
+            "find": "<div1>\n        <pb n=\"0117\"/>\n        <head>TRACTATUS QUARTUS. DE SACRAMENTIS IN GENERALI ET DE PRAECEPTIS DIVINIS.</head>\n        <head>CAPITULA.</head>\n<div2>",
+            "replace": "<div1>\n<div2>        <pb n=\"0117\"/>\n        <head>TRACTATUS QUARTUS. DE SACRAMENTIS IN GENERALI ET DE PRAECEPTIS DIVINIS.</head>\n        <head>CAPITULA.</head>\n",
+            "why": "STRUCTURE (no plate change): the tractatus title and CAPITULA. head move inside the first division, so title, list and chapter I form one unit and the chunker cannot end a chunk on a bare tract title or on CAPITULA."
+        },
+        {
+            "work": "11091",
+            "col": "tract",
+            "find": "<div1>\n        <pb n=\"0127\"/>\n        <head>TRACTATUS QUINTUS. DE SACRAMENTO BAPTISMI.</head>\n        <head>CAPITULA.</head>\n<div2>",
+            "replace": "<div1>\n<div2>        <pb n=\"0127\"/>\n        <head>TRACTATUS QUINTUS. DE SACRAMENTO BAPTISMI.</head>\n        <head>CAPITULA.</head>\n",
+            "why": "STRUCTURE (no plate change): the tractatus title and CAPITULA. head move inside the first division, so title, list and chapter I form one unit and the chunker cannot end a chunk on a bare tract title or on CAPITULA."
+        },
+        {
+            "work": "11091",
+            "col": "tract",
+            "find": "<div1>\n        <head>TRACTATUS SEXTUS. DE SACRAMENTIS CONFIRMATIONIS, EUCHARISTIAE ET EXTREMAE UNCTIONIS.</head>\n        <head>CAPITULA.</head>\n<div2>",
+            "replace": "<div1>\n<div2>        <head>TRACTATUS SEXTUS. DE SACRAMENTIS CONFIRMATIONIS, EUCHARISTIAE ET EXTREMAE UNCTIONIS.</head>\n        <head>CAPITULA.</head>\n",
+            "why": "STRUCTURE (no plate change): the tractatus title and CAPITULA. head move inside the first division, so title, list and chapter I form one unit and the chunker cannot end a chunk on a bare tract title or on CAPITULA."
+        },
+        {
+            "work": "11091",
+            "col": "tract",
+            "find": "<div1>\n        <head>TRACTATUS SEPTIMUS. DE SACRAMENTO CONJUGII.</head>\n        <head>CAPITULA.</head>\n<div2>",
+            "replace": "<div1>\n<div2>        <head>TRACTATUS SEPTIMUS. DE SACRAMENTO CONJUGII.</head>\n        <head>CAPITULA.</head>\n",
+            "why": "STRUCTURE (no plate change): the tractatus title and CAPITULA. head move inside the first division, so title, list and chapter I form one unit and the chunker cannot end a chunk on a bare tract title or on CAPITULA."
+        },
+        {
+            "work": "11091",
+            "col": "0043A",
+            "find": "super illis dixerant,",
+            "replace": "super illis dixerunt,",
+            "why": "PLATE p43 (b54): the line ends dixe-|runt, the second line enlarged 6x reads runt (n worn to u, no closed bowl of a); u0176, g05, u176 all read dixerunt. TEI dixerant is the digitization. See FLAGS F015."
+        },
+        {
+            "work": "11091",
+            "col": "0121C",
+            "find": "hcorporeus angelus",
+            "replace": "corporeus angelus",
+            "why": "PLATE p121 (b54, enlarged 5x): the line reads 'ceretur: corporeus angelus'; no h or mark precedes the word; all three reprints read corporeus. The leading h is a digitization artifact (stray letter). See FLAGS F401."
+        },
+        {
+            "work": "11091",
+            "col": "0133D",
+            "find": "per sacramenta salutemdare",
+            "replace": "per sacramenta salutem dare",
+            "why": "PLATE p133 (b54, enlarged 8x): the join between salutem and dare is covered by the reader's ink slash, but the gap under it is the width of a word space; u0176, g05, u176 all set two words. TEI fused them (+1 word). See FLAGS F472/F481."
+        },
+        {
+            "work": "11091",
+            "col": "0151B",
+            "find": "vere fotendum est",
+            "replace": "vere fatendum est",
+            "why": "PLATE p151 (b54): 'f tendum' with the second letter blotted; u0176, g05, u176 read fatendum, and the sense requires it. TEI fotendum is the digitization or a worn a read as o. See FLAGS F571."
+        },
+        {
+            "work": "11091",
+            "col": "0167B",
+            "find": "meritum angere desiderant",
+            "replace": "meritum augere desiderant",
+            "why": "PLATE p167 (b54, enlarged 6x): the second letter of the word is struck through by the reader's pencil slash; the glyphs either side are a- and -gere; u0176, g05, u176 read augere, and the sense (Gregory: aut meritum augere desiderant aut anteactae vitae culpas delere) requires it. See FLAGS F688."
+        },
+        {
+            "work": "11091",
+            "col": "0157D",
+            "find": "filii et Aliae Adam",
+            "replace": "filii et filiae Adam",
+            "why": "PLATE p157 (b54, enlarged 6x): the word after 'filii et' begins with a lower-case worn f, not a capital A; reprints read filiae (filie). TEI Aliae is the digitization. See FLAGS F626."
+        }
+    ]
+}
