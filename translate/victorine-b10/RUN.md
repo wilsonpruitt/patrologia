@@ -5,7 +5,7 @@ Method, briefs and rules as the bundle: `translate/victorine-bundle/RUN.md`, `da
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.345 | 2.96 | 0.47 | R | | | |
+| 0.345 | 2.96 | 0.47 | 0.50 | **4.27** | | |
 
 - **SETUP DONE** (Sonnet, 0.345M; `SETUP.md`): 37 chunks, no foot notes, 16 patches, 529 flags viewed, all columns line by line with s262. Seven stints S41-S47. Coordinator: RULINGs YES except CENSUS § 7: the passage shared with 11546 takes OUR live English. Terms fixed in `WORK-NOTES.md` before the first stint.
 - Plan: S41 alone (it settles the vocabulary); then S42, S43, S44 together; then S45, S46; then S47.
@@ -19,3 +19,5 @@ Method, briefs and rules as the bundle: `translate/victorine-bundle/RUN.md`, `da
 - **11546 (live, ours), found by S47:** 994C *non tam a sapientia quam potentia* contradicts the next sentence; our passage here has *vera tam ... quam*: a `[cj:]` is wanted there; sentence 31 leaves out *merito*. For the coordinator at the build; would ride the deploy.
 - **HARMONISE (Opus; `data/briefs/VICB10-HARMONISE-BRIEF.md`) RUNNING.**
 - **HARMONISED** (0.47M; `HARMONISE.md`, GLOSSARY § R11; 213 edits, all 37 chunks read whole). Coordinator: rulings YES; 0920D set as `[cj:]` (*communis*). **INTEGRATED.** ⛔ do not re-chunk 11530. Spent 3.77M. **Blind reads A (0000-0018) and B (0019-0036), Opus: RUNNING.**
+- **Both blind reads taken** (B: 15 findings; A: 19, *brutorum* 0940A a crux only). Two scope errors of OURS fixed (0919D, 0958A). The new markers' printed words were each found on the 1855 page. 49 `[cj:]`, 32 `[sic:]`, 2 `[var:]`.
+- **B19 BUILT LOCALLY 2026-12-25** `site/pl/196/de-trinitate/`: 4.27M against 5.0M; DRAFT About; preflight 13/13; verify and plate-gate OK. 11546 rebuilt with its `[cj:]` (0994C, plate read by the coordinator) and *merito*. WAITING on Wilson: About, deploy, push, "ours".

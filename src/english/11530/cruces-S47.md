@@ -174,3 +174,6 @@ As in the table. ⚑ *congruentia* · ⚑ *doctrina* · ⚑ *clarificare*. Also:
 - 0991A: same knowledge? What / same knowledge. What
 - 0992A: unless he / except one who
 - 0992A: be; by the / be; from the
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+Blind read B (`data/briefs/VICB10-BLIND-READ-B.md`, 0019-0036): 15 findings, all taken; no exclamation mark at 987B (none printed). Sense mended: 958A "from whom no other proceeded"; 962C "since he cannot"; 955A "can do all things"; 970A "to be well pleased"; 987A-C who speaks. New `[cj:]`: 945D *Et si*, 953B *ejusmodi*, 965B *debet*, 981B *consubstantialem*, 970C *qui*. Cruxes only: 991A *juxta*, 988B *advenire* (*invenire*?), 969D *invenimus* (*inveniemus*: so the English).

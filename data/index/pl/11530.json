@@ -1,0 +1,1132 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6482,
+  "textIdno": 11530,
+  "title": "De Trinitate",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "887c",
+  "colLast": "992b",
+  "counts": {
+    "scripture": 24,
+    "fontes": 1,
+    "heads": 158,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I; Habac. II",
+      "column": "887c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Hab.2",
+      "refDisplay": "Rom. I; Habac. II",
+      "column": "887c",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "888c",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.17",
+      "refDisplay": "Joan. XVII",
+      "column": "889a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "889b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Acts.1",
+      "refDisplay": "Act. I",
+      "column": "890a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Isa.57",
+      "refDisplay": "Isa. LVII",
+      "column": "890c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "891b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "895a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "895c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "952d",
+      "chunk": 22
+    },
+    {
+      "refKey": "Rom.1.20",
+      "refDisplay": "Rom. VIII",
+      "refKeyPrinted": "Rom.8",
+      "corrected": true,
+      "correctionNote": "Migne prints (Rom. VIII); the locus is Rom.1.20. Victorine B19, 2026-12-25.",
+      "column": "967d",
+      "chunk": 27
+    },
+    {
+      "refKey": "John.20",
+      "refDisplay": "Joan. XX.",
+      "column": "974a",
+      "chunk": 29
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "977a",
+      "chunk": 30
+    },
+    {
+      "refKey": "Ps.44",
+      "refDisplay": "Psal. XLIV",
+      "column": "977b",
+      "chunk": 30
+    },
+    {
+      "refKey": "John.17",
+      "refDisplay": "Joan. XVII",
+      "column": "977d",
+      "chunk": 31
+    },
+    {
+      "refKey": "Matt.16",
+      "refDisplay": "Matth. XVI",
+      "column": "977d",
+      "chunk": 31
+    },
+    {
+      "refKey": "Rom.5",
+      "refDisplay": "Rom. V",
+      "column": "978d",
+      "chunk": 31
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "979c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "981d",
+      "chunk": 32
+    },
+    {
+      "refKey": "Gen.5",
+      "refDisplay": "Gen. V",
+      "column": "984c",
+      "chunk": 33
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "Joan. IV",
+      "column": "986a",
+      "chunk": 34
+    },
+    {
+      "refKey": "Heb.1",
+      "refDisplay": "Hebr. I",
+      "column": "986d",
+      "chunk": 35
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "987c",
+      "chunk": 35
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "lib. VII De Trinitate, c. 4",
+      "column": "944c",
+      "chunk": 18
+    }
+  ],
+  "heads": [
+    {
+      "la": "DE TRINITATE LIBRI SEX.",
+      "column": "887c",
+      "chunk": 0,
+      "en": "ON THE TRINITY, SIX BOOKS."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "887c",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "891a",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quod rerum notitiam triplici apprehendimus modo, experiendo, ratiocinando, credendo.",
+      "column": "891a",
+      "chunk": 0,
+      "en": "CHAPTER ONE. That we apprehend the knowledge of things in a threefold manner, by experience, by reasoning, by believing."
+    },
+    {
+      "la": "CAPUT II. Quod nihil firmius tenetur quam quod constanti fide apprehenditur.",
+      "column": "891b",
+      "chunk": 1,
+      "en": "CHAPTER II. That nothing is held more firmly than that which is apprehended by constant faith."
+    },
+    {
+      "la": "CAPUT III. Quod de his agitur in hoc opere, quae jubemur de aeternis credere.",
+      "column": "892a",
+      "chunk": 1,
+      "en": "CHAPTER III. That in this work those things are treated which we are commanded to believe about eternal things."
+    },
+    {
+      "la": "CAPUT IV. Modus agendi in hoc opere, non tam auctoritates inducere, quam ratiocinationi insistere.",
+      "column": "892b",
+      "chunk": 1,
+      "en": "CHAPTER IV. The manner of treating in this work, not so much to bring in authorities, as to press on with reasoning."
+    },
+    {
+      "la": "CAPUT V. Breviter praelibatur de quibus in sequentibus agitur.",
+      "column": "893a",
+      "chunk": 1,
+      "en": "CHAPTER V. A brief foretaste is given of the things which are treated in what follows."
+    },
+    {
+      "la": "CAPUT VI. Quod universaliter omnis modus essendi potest sub triplici distributione comprehendi.",
+      "column": "893c",
+      "chunk": 1,
+      "en": "CHAPTER VI. That universally every manner of being can be comprehended under a threefold distribution."
+    },
+    {
+      "la": "CAPUT VII De illo essendi modo, qui non est ab aeterno, et eo ipso, nec a semetipso.",
+      "column": "894a",
+      "chunk": 1,
+      "en": "CHAPTER VII On that manner of being which is not from eternity, and by that very fact, not from itself either."
+    },
+    {
+      "la": "CAPUT VIII De illo essendi modo qui est a semetipso, et eo ipso ab aeterno.",
+      "column": "894c",
+      "chunk": 2,
+      "en": "CHAPTER VIII On that manner of being which is from itself, and by that very fact from eternity."
+    },
+    {
+      "la": "CAPUT IX. De illo essendi modo qui est ab aeterno, nec tamen a semetipso.",
+      "column": "895a",
+      "chunk": 2,
+      "en": "CHAPTER IX. On that manner of being which is from eternity, and yet not from itself."
+    },
+    {
+      "la": "CAPUT X. Quod circa duos tantum modos qui sunt ab aeterno, versatur tota hujus operis intentio.",
+      "column": "895b",
+      "chunk": 2,
+      "en": "CHAPTER X. That the whole intention of this work turns only about the two manners which are from eternity."
+    },
+    {
+      "la": "CAPUT XI. De substantia summa, quod sit a semetipsa, et eo ipso ab aeterno, et sine omni initio.",
+      "column": "895d",
+      "chunk": 2,
+      "en": "CHAPTER XI. On the highest substance, that it is from itself, and by that very fact from eternity, and without any beginning."
+    },
+    {
+      "la": "CAPUT XII. Item quod una sola substantia sit a semetipsa, a qua et caetera omnia, et quod non nisi a semetipsa habet totum quod habet.",
+      "column": "896b",
+      "chunk": 2,
+      "en": "CHAPTER XII. Likewise that one substance alone is from itself, from which are all other things also, and that it has only from itself all that it has."
+    },
+    {
+      "la": "CAPUT XIII. Quod summa substantia sit idem quod ipsa potentia, idem quod ipsa sapientia, unde et quaelibet est idem quod altera.",
+      "column": "897a",
+      "chunk": 2,
+      "en": "CHAPTER XIII. That the highest substance is the same thing as power itself, the same thing as wisdom itself, whence also either is the same thing as the other."
+    },
+    {
+      "la": "CAPUT XIV. Quod summa substantia non possit habere parem, sicut nec superiorem.",
+      "column": "897b",
+      "chunk": 3,
+      "en": "CHAPTER XIV. That the highest substance cannot have an equal, just as it cannot have a higher either."
+    },
+    {
+      "la": "CAPUT XV. Quod sit impossibile summam substantiam propriae naturae consortem habere.",
+      "column": "897d",
+      "chunk": 3,
+      "en": "CHAPTER XV. That it is impossible that the highest substance should have a sharer in its own nature."
+    },
+    {
+      "la": "CAPUT XVI. Quod summa substantia sit idem quod divinitas ipsa, et quod Deus non sit nisi substantialiter unus.",
+      "column": "898a",
+      "chunk": 3,
+      "en": "CHAPTER XVI. That the highest substance is the same thing as divinity itself, and that there is no God but one who is substantially one."
+    },
+    {
+      "la": "CAPUT XVII. Item, quod non sit Deus nisi unus; quod ab ipso est omne quod est; quod nonnisi a se habet totum quod habet; quod idem sit; quod ipsa potentia; quod et ipsa sapientia.",
+      "column": "898c",
+      "chunk": 3,
+      "en": "CHAPTER XVII. Likewise, that there is no God but one; that from him is everything which is; that he has only from himself all that he has; that he is the same thing which power itself is, which wisdom itself is also."
+    },
+    {
+      "la": "CAPUT XVIII. Quod omnino sit impossibile, vel ipsum Deum, quod Deo sit melius diffinire posse.",
+      "column": "899a",
+      "chunk": 3,
+      "en": "CHAPTER XVIII. That it is altogether impossible that even God himself should be able to define what is better than God."
+    },
+    {
+      "la": "CAPUT XIX. Si Deus ipse non potest per intellectum attingere aliquid melius Deo, multo minus humana cogitatio.",
+      "column": "899c",
+      "chunk": 3,
+      "en": "CHAPTER XIX. If God himself cannot reach through the intellect anything better than God, much less can human thought."
+    },
+    {
+      "la": "CAPUT XX. Investigantibus et disputantibus de Deo quid soleat esse quasi maxima propositio, et velut communis quaedam animi conceptio.",
+      "column": "899d",
+      "chunk": 3,
+      "en": "CHAPTER XX. To those who investigate and dispute about God, what is wont to be as it were a greatest proposition, and as it were a certain common conception of the mind."
+    },
+    {
+      "la": "CAPUT XXI. Quod Deus sic sit summe potens, ut etiam sit omnipotens.",
+      "column": "900b",
+      "chunk": 4,
+      "en": "CHAPTER XXI. That God is supremely powerful in such a way, that he is also omnipotent."
+    },
+    {
+      "la": "CAPUT XXII. Quod Dei sapientia sic sit summa, ut sit usquequaque perfecta.",
+      "column": "900d",
+      "chunk": 4,
+      "en": "CHAPTER XXII. That the wisdom of God is highest in such a way, that it is in every respect perfect."
+    },
+    {
+      "la": "CAPUT XXIII. Quod de Dei sapientia dicitur, alia adhuc ratione confirmatur.",
+      "column": "901a",
+      "chunk": 4,
+      "en": "CHAPTER XXIII. What is said about the wisdom of God, is confirmed by yet another reason."
+    },
+    {
+      "la": "CAPUT XXIV. Confirmatur eadem ratione quod superius dictum est de divinae potentiae plenitudine.",
+      "column": "901b",
+      "chunk": 4,
+      "en": "CHAPTER XXIV. By the same reason is confirmed what has been said above about the fullness of divine power."
+    },
+    {
+      "la": "CAPUT XXV. Quod non potest omnipotens esse nisi unus solus, et quod consequens est, nec Deus nisi unus.",
+      "column": "902a",
+      "chunk": 4,
+      "en": "CHAPTER XXV. That there can be no omnipotent but one alone, and, what follows from it, no God but one either."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "902b",
+      "chunk": 4,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quod in hoc libro agitur de divinis proprietatibus, et primo quod Deus sit increatus.",
+      "column": "902b",
+      "chunk": 4,
+      "en": "CHAPTER ONE. That in this book the divine properties are treated, and first that God is uncreated."
+    },
+    {
+      "la": "CAPUT II. Quod sempiternus sit Deus.",
+      "column": "902c",
+      "chunk": 4,
+      "en": "CHAPTER II. That God is everlasting."
+    },
+    {
+      "la": "CAPUT III. Quod sit incorruptibilis, et omnino incommutabilis.",
+      "column": "903a",
+      "chunk": 5,
+      "en": "CHAPTER III. That he is incorruptible, and altogether immutable."
+    },
+    {
+      "la": "CAPUT IV. Unde colligere possumus quod sit aeternus.",
+      "column": "903c",
+      "chunk": 5,
+      "en": "CHAPTER IV. Whence we can gather that he is eternal."
+    },
+    {
+      "la": "CAPUT V. Quod sit infinitus, et eo ipso immensus.",
+      "column": "903d",
+      "chunk": 5,
+      "en": "CHAPTER V. That he is infinite, and by that very fact immense."
+    },
+    {
+      "la": "CAPUT VI. Quod non sit, imo esse non possit immensus nisi unus solus.",
+      "column": "904b",
+      "chunk": 5,
+      "en": "CHAPTER VI. That there is not, or rather there cannot be, any immense but one alone."
+    },
+    {
+      "la": "CAPUT VII. Quomodo ex eo quod non sit nisi unus immensus, probatur quod non sit nisi unus aeternus.",
+      "column": "904d",
+      "chunk": 5,
+      "en": "CHAPTER VII. How from the fact that there is no immense but one, it is proved that there is no eternal but one."
+    },
+    {
+      "la": "CAPUT VIII. Quod solus Deus sit increatus, solus ab aeterno, caetera omnia creata ex nihilo.",
+      "column": "905b",
+      "chunk": 5,
+      "en": "CHAPTER VIII. That God alone is uncreated, he alone from eternity, all other things created from nothing."
+    },
+    {
+      "la": "CAPUT IX. Alius de Deo modus probandi, quod sit aeternus, et quod non sit aeternus nisi unus.",
+      "column": "905d",
+      "chunk": 6,
+      "en": "CHAPTER IX. Another manner of proving about God, that he is eternal, and that there is no eternal but one."
+    },
+    {
+      "la": "CAPUT X. Alius de Deo probandi modus, quod non sit immensus nisi unus.",
+      "column": "906c",
+      "chunk": 6,
+      "en": "CHAPTER X. Another manner of proving about God, that there is no immense but one."
+    },
+    {
+      "la": "CAPUT XI. Quod immensitas et aeternitas sint incommunicabiles, nec possint esse pluribus substantiis communes.",
+      "column": "907a",
+      "chunk": 6,
+      "en": "CHAPTER XI. That immensity and eternity are incommunicable, and cannot be common to several substances."
+    },
+    {
+      "la": "CAPUT XII. Quod divinitas superius incommunicabilis dicitur, hic enucleatius pleniusque exprimitur.",
+      "column": "907c",
+      "chunk": 6,
+      "en": "CHAPTER XII. That divinity is said above to be incommunicable, is here expressed more plainly and more fully."
+    },
+    {
+      "la": "CAPUT XIII. Quod secundum diversos modos dicendi possit sapientia seu potentia modo communicabilis, modo incommunicabilis dici.",
+      "column": "908c",
+      "chunk": 7,
+      "en": "CHAPTER XIII. That according to diverse manners of speaking wisdom or power can be called now communicable, now incommunicable."
+    },
+    {
+      "la": "CAPUT XIV Multiplex probandi modus quod non sit Deus nisi unus.",
+      "column": "909b",
+      "chunk": 7,
+      "en": "CHAPTER XIV A manifold manner of proving that there is no God but one."
+    },
+    {
+      "la": "CAPUT XV. Quod non potest esse nisi unus Dominus, sicut nec nisi unus Deus.",
+      "column": "909c",
+      "chunk": 7,
+      "en": "CHAPTER XV. That there can be no Lord but one, just as there is no God but one either."
+    },
+    {
+      "la": "CAPUT XVI. Quod Deus ipse sit summum bonum, et quod summum bonum sit universaliter perfectum.",
+      "column": "910a",
+      "chunk": 7,
+      "en": "CHAPTER XVI. That God himself is the highest good, and that the highest good is universally perfect."
+    },
+    {
+      "la": "CAPUT XVII. Quod in illo summo bono universaliterque perfecto sit vera unitas, et summa simplicitas.",
+      "column": "910c",
+      "chunk": 7,
+      "en": "CHAPTER XVII. That in that highest and universally perfect good there is true unity, and highest simplicity."
+    },
+    {
+      "la": "CAPUT XVIII. Quod de summi boni simplicitate vel unitate dictum est, quomodo alia ratione confirmari potest.",
+      "column": "911a",
+      "chunk": 7,
+      "en": "CHAPTER XVIII. What has been said about the simplicity or unity of the highest good, how it can be confirmed by another reason."
+    },
+    {
+      "la": "CAPUT XIX. Quod illud bonum universaliter perfectum, sit summe unum, et unice summum.",
+      "column": "911c",
+      "chunk": 8,
+      "en": "CHAPTER XIX. That that universally perfect good, is supremely one, and uniquely highest."
+    },
+    {
+      "la": "CAPUT XX. Quod sit incomprehensibilis simplicitas illa verae et summae unitatis.",
+      "column": "912a",
+      "chunk": 8,
+      "en": "CHAPTER XX. That that simplicity of the true and highest unity is incomprehensible."
+    },
+    {
+      "la": "CAPUT XXI. Quomodo quisque possit in sua scientia ex comparatione colligere quid debeat de illa super eminenti incomprehensibilitate sentire.",
+      "column": "912c",
+      "chunk": 8,
+      "en": "CHAPTER XXI. How each one can in his own knowledge gather by comparison what he ought to think about that supereminent incomprehensibility."
+    },
+    {
+      "la": "CAPUT XXII. De Dei substantia quid dicatur rectius, et quod ipse sit sine quantitate magnus, et sine qualitate bonus.",
+      "column": "913b",
+      "chunk": 8,
+      "en": "CHAPTER XXII. On the substance of God, what is more rightly said, and that he himself is great without quantity, and good without quality."
+    },
+    {
+      "la": "CAPUT XXIII. Quod sit in omni loco incomprehensibiliter, et in omni tempore invariabiliter, et quomodo uniformis, et quomodo multiformis.",
+      "column": "913d",
+      "chunk": 8,
+      "en": "CHAPTER XXIII. That he is in every place incomprehensibly, and in every time invariably, and how he is uniform, and how multiform."
+    },
+    {
+      "la": "CAPUT XXIV. Quod ejus facere sit a se fieri velle, et ejus pati non velle fieri, et quod aeque habet et quod actualiter est et quod actualiter non est.",
+      "column": "914c",
+      "chunk": 9,
+      "en": "CHAPTER XXIV. That his doing is to will that a thing be done by himself, and his suffering not to will that it be done, and that he equally has both what actually is and what actually is not."
+    },
+    {
+      "la": "CAPUT XXV. Quod quidquid dictum est de divinis proprietatibus usque modo videtur pertinere ad illud esse quod est ab aeterno et a semetipso.",
+      "column": "915a",
+      "chunk": 9,
+      "en": "CHAPTER XXV. That whatever has been said about the divine properties until now seems to belong to that being which is from eternity and from itself."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "916b",
+      "chunk": 9,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quod hucusque actum sit de divinae substantiae unitate, quodammodo quaerendum quid sentiendum sit de divinarum personarum pluralitate.",
+      "column": "916b",
+      "chunk": 9,
+      "en": "CHAPTER ONE. That thus far the unity of the divine substance has been treated, and that in a certain manner it is to be asked what should be thought about the plurality of the divine persons."
+    },
+    {
+      "la": "CAPUT II. Quomodo ex charitatis proprietate plenitudo bonitatis convincit quod in vera divinitate personarum pluralitas deesse non possit.",
+      "column": "916c",
+      "chunk": 9,
+      "en": "CHAPTER II. How from the property of charity the fullness of goodness proves conclusively that in true divinity a plurality of persons cannot be lacking."
+    },
+    {
+      "la": "CAPUT III. Quod idem quod de divinarum personarum pluralitate plenitudo bonitatis loquitur plenitudo divinae felicitatis attestatur.",
+      "column": "917b",
+      "chunk": 10,
+      "en": "CHAPTER III. That the same thing which the fullness of goodness says about the plurality of divine persons the fullness of divine happiness attests."
+    },
+    {
+      "la": "CAPUT IV. Quod de personarum pluralitate in dictis duobus testibus astruitur, ex considerata divinae gloriae plenitudine confirmatur.",
+      "column": "918a",
+      "chunk": 10,
+      "en": "CHAPTER IV. That what is built up about the plurality of persons on the two witnesses named, is confirmed from a consideration of the fullness of divine glory."
+    },
+    {
+      "la": "CAPUT V Quod jam dictae divinae pluralitatis assertio triplici confirmatur testimonio.",
+      "column": "918d",
+      "chunk": 10,
+      "en": "CHAPTER V That the assertion of the divine plurality already named is confirmed by a threefold testimony."
+    },
+    {
+      "la": "CAPUT VI. Quod personas divinas oporteat omnino esse coaeternas.",
+      "column": "919a",
+      "chunk": 10,
+      "en": "CHAPTER VI. That the divine persons must altogether be coeternal."
+    },
+    {
+      "la": "CAPUT VII. Quod in illa personarum pluralitate oportet tam summam aequalitatem, quam summam similitudinem esse.",
+      "column": "919c",
+      "chunk": 10,
+      "en": "CHAPTER VII. That in that plurality of persons there must be both the highest equality, and the highest likeness."
+    },
+    {
+      "la": "CAPUT VIII Quam miranda ratione sit substantialis unitas in illa pluralitate, et personalis pluralitas in vera unitate substantiae.",
+      "column": "920b",
+      "chunk": 11,
+      "en": "CHAPTER VIII By how wonderful a reason there is a substantial unity in that plurality, and a personal plurality in the true unity of substance."
+    },
+    {
+      "la": "CAPUT IX. Quod in divina natura pluralitas personarum sit in unitate substantiae, et in humana natura pluralitas substantiarum, in unitate personae.",
+      "column": "921a",
+      "chunk": 11,
+      "en": "CHAPTER IX. That in the divine nature there is a plurality of persons in unity of substance, and in human nature a plurality of substances, in unity of person."
+    },
+    {
+      "la": "CAPUT X. Quomodo ex pluralitate et unitate quam invenit in semetipso, docetur homo quid quasi ex opposito existimare debeat, de his quae sibi credenda proponuntur de Deo suo.",
+      "column": "921c",
+      "chunk": 11,
+      "en": "CHAPTER X. How from the plurality and unity which he finds in himself, man is taught what as if from the opposite he ought to judge, about those things which are set before him to be believed about his God."
+    },
+    {
+      "la": "CAPUT XI. Quomodo convincitur ex charitatis integritate, quo diversa Trinitas sit in vera unitate, et vera unitas in vera Trinitate.",
+      "column": "922b",
+      "chunk": 11,
+      "en": "CHAPTER XI. How it is proved conclusively from the wholeness of charity, in what way a diverse Trinity is [cj: quo diversa Trinitas sit; read quod vera Trinitas sit, \"that a true Trinity is\"] in true unity, and true unity in the true Trinity."
+    },
+    {
+      "la": "CAPUT XII. Quomodo summa bonitas et summa felicitas Trinitatis assertionem concorditer clamant, et mutua attestatione confirmant.",
+      "column": "923b",
+      "chunk": 12,
+      "en": "CHAPTER XII. How the highest goodness and the highest happiness cry out in concord the assertion of the Trinity, and confirm it by a mutual attestation."
+    },
+    {
+      "la": "CAPUT XIII. Quod plenitudo divinae gloriae in contestatione summae bonitatis et felicitatis videatur acclamare.",
+      "column": "923d",
+      "chunk": 12,
+      "en": "CHAPTER XIII. That the fullness of divine glory seems to cry out in support in the joint attestation of the highest goodness and happiness."
+    },
+    {
+      "la": "CAPUT XIV. Quod communicatio amoris non potest esse omnino minus quam in tribus personis.",
+      "column": "924b",
+      "chunk": 12,
+      "en": "CHAPTER XIV. That the sharing of love cannot be at all in fewer than three persons."
+    },
+    {
+      "la": "CAPUT XV. Quod oporteat geminam personam in divinitate pari voto, consimili ratione tertiam personam requirere.",
+      "column": "925a",
+      "chunk": 12,
+      "en": "CHAPTER XV. That the two persons in divinity must with an equal wish, and by a like reason, require a third person."
+    },
+    {
+      "la": "CAPUT XVI Quod plenitudo potentiae et sapientiae videatur posse consistere in singularitate personae.",
+      "column": "925c",
+      "chunk": 12,
+      "en": "CHAPTER XVI That the fullness of power and wisdom seems to be able to stand fast in a singularity of person."
+    },
+    {
+      "la": "CAPUT XVII. Quod completio felicitatis non videatur posse subsistere sine geminatione personae.",
+      "column": "926b",
+      "chunk": 12,
+      "en": "CHAPTER XVII. That the completion of happiness does not seem to be able to subsist without the doubling of the person."
+    },
+    {
+      "la": "CAPUT XVIII. Quod consummatio verae et summae bonitatis videtur non posse subsistere sine completione Trinitatis.",
+      "column": "926c",
+      "chunk": 13,
+      "en": "CHAPTER XVIII. That the consummation of true and highest goodness seems unable to subsist without the completion of the Trinity."
+    },
+    {
+      "la": "CAPUT XIX. Quomodo ex inspecta solum proprietate condilectionis, deprehendi possit vestigium Trinitatis.",
+      "column": "927a",
+      "chunk": 13,
+      "en": "CHAPTER XIX. How from looking only into the property of fellow-dilection, a trace of the Trinity can be found."
+    },
+    {
+      "la": "CAPUT XX. Quomodo ex tertiae personae consoliditate in illa Trinitate agitur, ut concordialis et consocialis amor ubique nusquam singularis inveniatur.",
+      "column": "927c",
+      "chunk": 13,
+      "en": "CHAPTER XX. How by the joint firmness of the third person in that Trinity it is brought about, that concordant and companionable love is found everywhere, nowhere singular."
+    },
+    {
+      "la": "CAPUT XXI. Quod summa aequalitas sit in illa Trinitate, ubi oportet omnes aeque perfectos esse.",
+      "column": "928a",
+      "chunk": 13,
+      "en": "CHAPTER XXI. That the highest equality is in that Trinity, where all must be equally perfect."
+    },
+    {
+      "la": "CAPUT XXII. Quod in singulis personis sit summa simplicitas, et in omnibus simul vera et summa unitas, et utrobique miranda identitas.",
+      "column": "928b",
+      "chunk": 13,
+      "en": "CHAPTER XXII. That in each person there is the highest simplicity, and in all together true and highest unity, and in both places a wonderful identity."
+    },
+    {
+      "la": "CAPUT XXIII. Quomodo in his personis sit intelligenda dicta aequalitas, ubi est tanta unitas, et talis identitas.",
+      "column": "929a",
+      "chunk": 13,
+      "en": "CHAPTER XXIII. How in these persons the equality named is to be understood, where there is so great a unity, and such an identity."
+    },
+    {
+      "la": "CAPUT XXIV. Quam incomprehensibilis sit illa omniformitas summae coaequalitatis.",
+      "column": "929c",
+      "chunk": 13,
+      "en": "CHAPTER XXIV. How incomprehensible is that omniformity of the highest coequality."
+    },
+    {
+      "la": "CAPUT XXV. Quod in illa Trinitate nusquam aliquis est dissimilis sibi, nec inaequalis in aliquo alicui alteri.",
+      "column": "930a",
+      "chunk": 14,
+      "en": "CHAPTER XXV. That in that Trinity nowhere is anyone unlike himself, nor unequal in anything to any other."
+    },
+    {
+      "la": "LIBER QUARTUS",
+      "column": "930d",
+      "chunk": 14,
+      "en": "BOOK FOUR"
+    },
+    {
+      "la": "CAPUT PRIMUM. Quod incomprehensibile videatur humanae intelligentiae, quod pluralitas personarum sit in unitate substantiae.",
+      "column": "930d",
+      "chunk": 14,
+      "en": "CHAPTER ONE. That it seems incomprehensible to human understanding, that there is a plurality of persons in unity of substance."
+    },
+    {
+      "la": "CAPUT II. Quod multa sunt quae humana intelligentia non comprehendit, quae tamen ipsa propria experientia latere non sinit.",
+      "column": "931b",
+      "chunk": 14,
+      "en": "CHAPTER II. That there are many things which human understanding does not comprehend, which yet its own very experience does not allow to lie hidden."
+    },
+    {
+      "la": "CAPUT III. Quod multa incomprehensibilia sunt ad quae experientia deficit, quae tamen ratio manifesta latere non sinit.",
+      "column": "931d",
+      "chunk": 14,
+      "en": "CHAPTER III. That there are many incomprehensible things for which experience fails, which yet manifest reason does not allow to lie hidden."
+    },
+    {
+      "la": "CAPUT IV. Quod ad doctrinae evidentiam oportet personae significationem determinare, et secundum determinationem Trinitatis unitatem assignare.",
+      "column": "932c",
+      "chunk": 14,
+      "en": "CHAPTER IV. That for the evidence of the teaching it is necessary to determine the signification of person, and according to the determination to assign the unity of the Trinity."
+    },
+    {
+      "la": "CAPUT V. Quod ante nos quaesitum est, qua necessitate, quod restat quaerendum, qua veritate tres illi in Trinitate dicti sunt personae.",
+      "column": "933b",
+      "chunk": 15,
+      "en": "CHAPTER V. That it has been asked before us by what necessity, and it remains to be asked in what truth, those three in the Trinity were called persons."
+    },
+    {
+      "la": "CAPUT VI. Quod multum differant inter se significatio substantiae, et significatio personae.",
+      "column": "933d",
+      "chunk": 15,
+      "en": "CHAPTER VI. That the signification of substance, and the signification of person, differ much between themselves."
+    },
+    {
+      "la": "CAPUT VII. Quod non tam aliquis quam aliquid significatur nomine substantiae, nec tam aliquid quam aliquis ex denominatione personae.",
+      "column": "934c",
+      "chunk": 15,
+      "en": "CHAPTER VII. That by the name of substance not so much someone as something is signified, nor by the naming of person so much something as someone."
+    },
+    {
+      "la": "CAPUT VIII. Quod non sit necesse ubicunque sunt plures personae, etiam plures substantias credere.",
+      "column": "935b",
+      "chunk": 15,
+      "en": "CHAPTER VIII. That it is not necessary, wherever there are several persons, to believe that there are also several substances."
+    },
+    {
+      "la": "CAPUT IX. Quod nihil definimus sibi contrarium, in eo quod dicimus Deum nostrum et substantialiter unum, et personaliter trinum.",
+      "column": "935d",
+      "chunk": 15,
+      "en": "CHAPTER IX. That we define nothing contrary to itself, in saying that our God is both substantially one, and personally three."
+    },
+    {
+      "la": "CAPUT X. Quod nec pluralitas substantiarum dissolvit unitatem personae in natura humana, nec pluralitas personarum dividit unitatem substantiae in natura divina.",
+      "column": "936b",
+      "chunk": 16,
+      "en": "CHAPTER X. That neither does the plurality of substances dissolve the unity of the person in human nature, nor does the plurality of persons divide the unity of the substance in the divine nature."
+    },
+    {
+      "la": "CAPUT XI Quod in discernendis personis opus est gemina consideratione, hoc est, ut sciamus quale quid sit, et unde habeat esse.",
+      "column": "936d",
+      "chunk": 16,
+      "en": "CHAPTER XI That in discerning persons there is need of a twofold consideration, that is, that we know what kind of thing it is, and from where it has being."
+    },
+    {
+      "la": "CAPUT XII. Quod sub nomine existentiae possumus utramque considerationem subintelligere, et illam quae ad rationem essentiae, vel quae pertinet ad rationem obtinentiae.",
+      "column": "937c",
+      "chunk": 16,
+      "en": "CHAPTER XII. That under the name of existence we can understand both considerations, both that which belongs to the account of essence, and that which belongs to the account of obtaining."
+    },
+    {
+      "la": "CAPUT XIII. Quod generalis existentiarum variatio triplici distinguitur modo.",
+      "column": "938a",
+      "chunk": 16,
+      "en": "CHAPTER XIII. That the general variation of existences is distinguished in a threefold manner."
+    },
+    {
+      "la": "CAPUT XIV. Juxta quid varietur personarum existentia in humana natura, et juxta quid varietur in natura angelica.",
+      "column": "938c",
+      "chunk": 16,
+      "en": "CHAPTER XIV. According to what the existence of persons is varied in human nature, and according to what it is varied in angelic nature."
+    },
+    {
+      "la": "CAPUT XV Quod divinarum existentiarum differentiam oportet quaerere circa originem solam.",
+      "column": "939b",
+      "chunk": 17,
+      "en": "CHAPTER XV That the difference of the divine existences must be sought about origin alone."
+    },
+    {
+      "la": "CAPUT XVI. Quod in natura divina sit existentia quae est pluribus communis, et est existentia quae est omnibus incommunicabilis.",
+      "column": "939d",
+      "chunk": 17,
+      "en": "CHAPTER XVI. That in the divine nature there is an existence which is common to several, and there is an existence which is incommunicable to all."
+    },
+    {
+      "la": "CAPUT XVII. Qua ratione in divinitate possunt esse incommunicabiles existentiae, et quod tot sunt quot personae.",
+      "column": "941a",
+      "chunk": 17,
+      "en": "CHAPTER XVII. By what reason there can be in the divinity incommunicable existences, and that they are as many as the persons."
+    },
+    {
+      "la": "CAPUT XVIII. Quod quantum ad divina nihil aliud est persona quam incommunicabilis existentia.",
+      "column": "941c",
+      "chunk": 17,
+      "en": "CHAPTER XVIII. That as regards divine things a person is nothing other than an incommunicable existence."
+    },
+    {
+      "la": "CAPUT XIX. Quod possunt plures existentiae esse, et quod consequens est plures personae, ubi non est nisi unitas substantiae.",
+      "column": "941d",
+      "chunk": 18,
+      "en": "CHAPTER XIX. That there can be several existences, and, what follows from it, several persons, where there is only unity of substance."
+    },
+    {
+      "la": "CAPUT XX. Quomodo intelligendum sit, vel quomodo convenire possit quod quidam dicunt tres substantias et unam essentiam, quidam tres subsistentias et unam substantiam, alii autem tres personas et substantiam vel essentiam unam.",
+      "column": "943b",
+      "chunk": 18,
+      "en": "CHAPTER XX. How it is to be understood, or how it can agree that some say three substances and one essence, some three subsistences and one substance, but others three persons and one substance or essence."
+    },
+    {
+      "la": "CAPUT XXI. Definitio personae, non cujuscunque, sed solius creatae.",
+      "column": "944c",
+      "chunk": 19,
+      "en": "CHAPTER XXI. Definition of person, not of any whatever, but of created person alone."
+    },
+    {
+      "la": "CAPUT XXII. Descriptio personae, non cujuscunque, sed solius increatae.",
+      "column": "945b",
+      "chunk": 19,
+      "en": "CHAPTER XXII. Description of person, not of any whatever, but of uncreated person alone."
+    },
+    {
+      "la": "CAPUT XXIII. Descriptio personae quae videtur soli, et omni posse convenire.",
+      "column": "945d",
+      "chunk": 19,
+      "en": "CHAPTER XXIII. Description of person which seems able to fit person alone, and every person."
+    },
+    {
+      "la": "CAPUT XXIV. Item descriptio personae quae videtur soli et omni posse convenire.",
+      "column": "946c",
+      "chunk": 19,
+      "en": "CHAPTER XXIV. Likewise a description of person which seems able to fit person alone and every person."
+    },
+    {
+      "la": "CAPUT XXV. Quod proprium sit divinae naturae personarum pluralitatem habere in unitate substantiae, et eo ipso habet ab aliis differre.",
+      "column": "947a",
+      "chunk": 20,
+      "en": "CHAPTER XXV. That it is proper to the divine nature to have plurality of persons in unity of substance, and by that very fact it has its difference from the others."
+    },
+    {
+      "la": "LIBER QUINTUS.",
+      "column": "948d",
+      "chunk": 20,
+      "en": "BOOK FIVE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quoniam jam constat de divinae substantiae unitate, et personarum pluralitate, constat et de concordi unitatis et pluralitatis adinvicem habitudine, superest de personarum proprietatibus quaerere.",
+      "column": "948d",
+      "chunk": 20,
+      "en": "CHAPTER ONE. Since it is now established about the unity of the divine substance, and the plurality of the persons, and established also about the concordant relation of unity and plurality to each other, it remains to ask about the properties of the persons."
+    },
+    {
+      "la": "CAPUT II. Quod jucundissima personarum germanitas non possit deesse in summa felicitate, nec ordinatissima proprietatum habitudo in summa plenitudine.",
+      "column": "949c",
+      "chunk": 20,
+      "en": "CHAPTER II. That the most delightful kinship of persons cannot be lacking in the highest happiness, nor the most ordered relation of properties in the highest fullness."
+    },
+    {
+      "la": "CAPUT III. Quod exigit rerum natura ut sit aliqua persona quae sit a semetipsa et non ab alia aliqua.",
+      "column": "950b",
+      "chunk": 21,
+      "en": "CHAPTER III. That the nature of things demands that there be some person who is from himself and not from any other."
+    },
+    {
+      "la": "CAPUT IV. Quod non possit esse nisi sola una persona, quae sit a semetipsa.",
+      "column": "951a",
+      "chunk": 21,
+      "en": "CHAPTER IV. That there can be only one person alone, who is from himself."
+    },
+    {
+      "la": "CAPUT V. Quod duae in divinitate personae habeant aliunde quam a semetipsis esse juxta alium existendi modum qui est ab aeterno, nec tamen a semetipso.",
+      "column": "952a",
+      "chunk": 21,
+      "en": "CHAPTER V. That two persons in the divinity have being from elsewhere than from themselves according to another manner of existing which is from eternity, and yet not from itself."
+    },
+    {
+      "la": "CAPUT VI. Quod processio personae de persona alia sit tantum immediata, alia mediata, alia mediata simul et immediata.",
+      "column": "952d",
+      "chunk": 22,
+      "en": "CHAPTER VI. That one procession of a person from a person is only immediate, another mediate, another mediate and immediate at once."
+    },
+    {
+      "la": "CAPUT VII. De processione tantum immediata, et quod oporteat in divinitate esse personam, quae sit ab una sola.",
+      "column": "953c",
+      "chunk": 22,
+      "en": "CHAPTER VII. On the procession that is only immediate, and that there must be in the divinity a person, who is from one alone."
+    },
+    {
+      "la": "CAPUT VIII. De processione quae immediata simul est et mediata, et quod oporteat esse in divinitate personam, quae sit a gemina.",
+      "column": "954c",
+      "chunk": 22,
+      "en": "CHAPTER VIII. On the procession which is immediate and mediate at once, and that there must be in the divinity a person, who is from two."
+    },
+    {
+      "la": "CAPUT IX. Quod processio quae fit ad aliquam personam, tantummodo mediata, non possit esse in divina natura.",
+      "column": "955d",
+      "chunk": 23,
+      "en": "CHAPTER IX. That the procession which is made to some person, only mediate, cannot be in the divine nature."
+    },
+    {
+      "la": "CAPUT X. Quod in divinitate non possit esse plus quam una quae sit ab una tantummodo persona, nec nisi una sola quae esse non habeat nisi ex gemina.",
+      "column": "956d",
+      "chunk": 23,
+      "en": "CHAPTER X. That in the divinity there cannot be more than one who is from one person only, nor any but one alone who has being only from two."
+    },
+    {
+      "la": "CAPUT XI. Quod oportet ut in divinitate sit persona a qua non sit alia aliqua, cum tamen eadem non sit a semetipsa.",
+      "column": "957d",
+      "chunk": 23,
+      "en": "CHAPTER XI. That there must be in the divinity a person from whom there is not any other, while yet the same is not from himself."
+    },
+    {
+      "la": "CAPUT XII Quod non possit esse nisi una sola in divinitate persona a qua non sit aliqua alia.",
+      "column": "958c",
+      "chunk": 24,
+      "en": "CHAPTER XII That there can be only one person alone in the divinity from whom there is not any other."
+    },
+    {
+      "la": "CAPUT XIII. Quod oportet ut in divinitate talis persona existat, quae ab alia procedat, et de se procedentem habeat.",
+      "column": "959a",
+      "chunk": 24,
+      "en": "CHAPTER XIII. That there must exist in the divinity such a person, as proceeds from another, and has one proceeding from himself."
+    },
+    {
+      "la": "CAPUT XIV. Quod in divina natura non possit esse nisi una sola persona, quae et ab alia procedat, et de se procedentem habeat.",
+      "column": "959c",
+      "chunk": 24,
+      "en": "CHAPTER XIV. That in the divine nature there can be only one person alone, who both proceeds from another, and has one proceeding from himself."
+    },
+    {
+      "la": "CAPUT XV. Quod in divina natura non possit esse quarta persona.",
+      "column": "960d",
+      "chunk": 24,
+      "en": "CHAPTER XV. That in the divine nature there cannot be a fourth person."
+    },
+    {
+      "la": "CAPUT XVI. De veri amoris plenitudine, et quae circa illum consideratur proprietatum distinctione.",
+      "column": "961b",
+      "chunk": 25,
+      "en": "CHAPTER XVI. On the fullness of true love, and on the distinction of properties which is considered about it."
+    },
+    {
+      "la": "CAPUT XVII. Cui conveniat in Trinitate personae solius gratuiti amoris plenitudinem possidere.",
+      "column": "961d",
+      "chunk": 25,
+      "en": "CHAPTER XVII. To which person in the Trinity it belongs to possess the fullness of gratuitous love alone."
+    },
+    {
+      "la": "CAPUT XVIII. Cui conveniat in Trinitate debiti amoris plenitudinem habere.",
+      "column": "962b",
+      "chunk": 25,
+      "en": "CHAPTER XVIII. To whom in the Trinity it belongs to have the fullness of owed love."
+    },
+    {
+      "la": "CAPUT XIX. Cui proprie proprium sit in Trinitate personae tam gratuiti quam debiti amoris plenitudinem obtinere.",
+      "column": "962d",
+      "chunk": 25,
+      "en": "CHAPTER XIX. To which person in the Trinity it is properly proper to obtain the fullness of gratuitous as well as of owed love."
+    },
+    {
+      "la": "CAPUT XX. Unde ratio manifeste convincit quod quarta in Divinitate persona locum habere non possit.",
+      "column": "963b",
+      "chunk": 25,
+      "en": "CHAPTER XX. Whence reason manifestly proves conclusively that a fourth person cannot have a place in the Divinity."
+    },
+    {
+      "la": "CAPUT XXI. Ex novissime posita speculatione quam multa possimus colligere.",
+      "column": "964b",
+      "chunk": 26,
+      "en": "CHAPTER XXI. How many things we can gather from the speculation set down last."
+    },
+    {
+      "la": "CAPUT XXII. Quod dicitur plenitudo amoris gratuiti esse in solo dando, plenitudo debiti in solo accipiendo, non sic oportet intelligere quasi sit opus gratiae et non potius operatio naturae.",
+      "column": "964d",
+      "chunk": 26,
+      "en": "CHAPTER XXII. That the saying that the fullness of gratuitous love is in giving alone, the fullness of owed love in receiving alone, must not be so understood as if it were a work of grace and not rather a working of nature."
+    },
+    {
+      "la": "CAPUT XXIII. Quod quantum ad substantiam dilectionis in omnibus est amor summus et unus, quamvis sit in singulis proprietatum discretione distinctus.",
+      "column": "965b",
+      "chunk": 26,
+      "en": "CHAPTER XXIII. That as regards the substance of dilection there is in all one love and that the highest, although in each it is distinct by the setting apart of the properties."
+    },
+    {
+      "la": "CAPUT XXIV. Quod quantum ad integritatem perfectionis nulla sit in Trinitate differentia amoris vel dignitatis.",
+      "column": "966a",
+      "chunk": 26,
+      "en": "CHAPTER XXIV. That as regards the wholeness of perfection there is in the Trinity no difference of love or of dignity."
+    },
+    {
+      "la": "CAPUT XXV. Quae quibus sint personis communia, vel quae sint singularum propria, et quae sint, quae restant adhuc, in istis quaerenda.",
+      "column": "967a",
+      "chunk": 27,
+      "en": "CHAPTER XXV. What things are common to which persons, or what are proper to each, and what things there are which still remain to be asked about in these."
+    },
+    {
+      "la": "LIBER SEXTUS.",
+      "column": "968b",
+      "chunk": 27,
+      "en": "BOOK SIX."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quod in vera divinitate nihil sit juxta donum largientis gratiae, sed totum juxta dotem proprietatemque naturae.",
+      "column": "968b",
+      "chunk": 27,
+      "en": "CHAPTER ONE. That in true divinity nothing is according to the gift of grace that lavishes, but the whole according to the dowry and property of nature."
+    },
+    {
+      "la": "CAPUT II. Quod germanitas, quae est inter parentem et prolem, videtur esse omnino inter innascibilem et personam de ipso principaliter procedentem.",
+      "column": "968d",
+      "chunk": 27,
+      "en": "CHAPTER II. That the kinship, which is between parent and offspring, seems to be altogether between the unbegettable and the person principally proceeding from him."
+    },
+    {
+      "la": "CAPUT III. Quod in producenda prole diversus modus sit pro diversitate naturae.",
+      "column": "969d",
+      "chunk": 27,
+      "en": "CHAPTER III. That in producing offspring the manner is diverse according to the diversity of nature."
+    },
+    {
+      "la": "CAPUT IV. Quod convenienter obtinuit usus, ut in illa Trinitate unus ex duobus diceretur Pater et alius Filius.",
+      "column": "970a",
+      "chunk": 28,
+      "en": "CHAPTER IV. That usage has fittingly prevailed, that in that Trinity one of the two should be called Father and the other Son."
+    },
+    {
+      "la": "CAPUT V. Quomodo certa et manifesta ratione tenemus cur unum Patrem, alterum ipsius Filium dicamus.",
+      "column": "970d",
+      "chunk": 28,
+      "en": "CHAPTER V. How by a certain and manifest reason we hold why we call the one Father, the other his Son."
+    },
+    {
+      "la": "CAPUT VI. Cum sit caeteris duobus commune de Patre procedere, quid sit inter processionem unius et processionem alterius.",
+      "column": "971b",
+      "chunk": 28,
+      "en": "CHAPTER VI. Since it is common to the other two to proceed from the Father, what there is between the procession of the one and the procession of the other."
+    },
+    {
+      "la": "CAPUT VII. Quod alia sit germanitas quam habet ad unum, et alia quam habet innascibilis ad alium.",
+      "column": "972a",
+      "chunk": 28,
+      "en": "CHAPTER VII. That the kinship is one which the unbegettable has to the one, and another which he has to the other."
+    },
+    {
+      "la": "CAPUT VIII. Quod ille qui a Patre Filioque procedit eorum filius recte dici non possit.",
+      "column": "972d",
+      "chunk": 29,
+      "en": "CHAPTER VIII. That he who proceeds from the Father and the Son cannot rightly be called their son."
+    },
+    {
+      "la": "CAPUT IX. Qua ratione Dei Spiritus dictus sit qui a Patre Filioque procedit.",
+      "column": "973c",
+      "chunk": 29,
+      "en": "CHAPTER IX. For what reason he who proceeds from the Father and the Son is called the Spirit of God."
+    },
+    {
+      "la": "CAPUT X. Qua ratione procedens a duobus dictus est Spiritus sanctus.",
+      "column": "974b",
+      "chunk": 29,
+      "en": "CHAPTER X. For what reason the one proceeding from the two is called the Holy Spirit."
+    },
+    {
+      "la": "CAPUT XI. Qua ratione solus Dei Filius imago Patris sit dictus.",
+      "column": "975a",
+      "chunk": 30,
+      "en": "CHAPTER XI. For what reason the Son of God alone is called the image of the Father."
+    },
+    {
+      "la": "CAPUT XII. Qua ratione solus Dei Filius Verbum sit dictus.",
+      "column": "976b",
+      "chunk": 30,
+      "en": "CHAPTER XII. For what reason the Son of God alone is called the Word."
+    },
+    {
+      "la": "CAPUT XIII. Secundum clarificandi modum non solus Filius clarificat Patrem suum, unde et non immerito ejus dicitur Verbum.",
+      "column": "977c",
+      "chunk": 31,
+      "en": "CHAPTER XIII. According to the manner of glorifying, not the Son alone [cj: non solus Filius; read solus Filius, \"the Son alone\"] glorifies his Father, whence also he is not undeservedly called his Word."
+    },
+    {
+      "la": "CAPUT XIV. Cur Spiritus sanctus dicatur donum Dei, et unde, vel quomodo habeat mitti, vel dari.",
+      "column": "978b",
+      "chunk": 31,
+      "en": "CHAPTER XIV. Why the Holy Spirit is called the gift of God, and from where, or in what manner, he has it to be sent, or to be given."
+    },
+    {
+      "la": "CAPUT XV. Quare speciali quodam dicendi modo potentia attribuitur ingenito, sapientia genito, bonitas Spiritui sancto.",
+      "column": "979b",
+      "chunk": 31,
+      "en": "CHAPTER XV. Why by a certain special manner of speaking power is attributed to the unbegotten, wisdom to the begotten, goodness to the Holy Spirit."
+    },
+    {
+      "la": "CAPUT XVI. Quare Pater dicatur ingenitus, Filius genitus, Spiritus sanctus nec ingenitus, nec genitus.",
+      "column": "980b",
+      "chunk": 32,
+      "en": "CHAPTER XVI. Why the Father is called unbegotten, the Son begotten, the Holy Spirit neither unbegotten, nor begotten."
+    },
+    {
+      "la": "CAPUT XVII. Quid sit Patrem gignere, quid sit Filium nasci de Patre, quid procedere ex generatione, quid procedere sine generatione.",
+      "column": "981b",
+      "chunk": 32,
+      "en": "CHAPTER XVII. What it is for the Father to beget, what it is for the Son to be born of the Father, what it is to proceed by generation, what it is to proceed without generation."
+    },
+    {
+      "la": "CAPUT XVIII. Item docetur alia ratione, quid sit Patri Filium generare.",
+      "column": "982c",
+      "chunk": 33,
+      "en": "CHAPTER XVIII. Likewise it is taught by another reason, what it is for the Father to generate the Son."
+    },
+    {
+      "la": "CAPUT XIX. Quod Spiritus sanctus non sit imago unigeniti, sed nec debeat ejus Filius dici.",
+      "column": "983c",
+      "chunk": 33,
+      "en": "CHAPTER XIX. That the Holy Spirit is not the image of the only-begotten, and ought not to be called his Son either."
+    },
+    {
+      "la": "CAPUT XX. Quod ibi sit quaerenda imago paterna ubi est mutua congruentia non sine aliqua differentia, nec differentia sine mutua congruentia.",
+      "column": "984c",
+      "chunk": 34,
+      "en": "CHAPTER XX. That the paternal image is to be sought there where there is mutual congruence not without some difference, nor difference without mutual congruence."
+    },
+    {
+      "la": "CAPUT XXI. Qua ratione Dei Unigenitus dicitur figura substantiae ipsius.",
+      "column": "985d",
+      "chunk": 34,
+      "en": "CHAPTER XXI. For what reason the Only-begotten of God is called the figure of his substance."
+    },
+    {
+      "la": "CAPUT XXII. Quod ea quae de ingenita et genita substantia, secundum catholicam fidem a sanctis Patribus accepimus, credere debeamus, quamvis quam vera sint interim per intelligentiam capere nequeamus.",
+      "column": "986c",
+      "chunk": 35,
+      "en": "CHAPTER XXII. That we ought to believe those things which we have received from the holy Fathers, according to the catholic faith, about unbegotten and begotten substance, although meanwhile we are not able to grasp by understanding how true they are."
+    },
+    {
+      "la": "CAPUT XXIII. Qua ratione convinci possit, quod de ingenita substantia, et genita catholica fides tradit.",
+      "column": "988a",
+      "chunk": 35,
+      "en": "CHAPTER XXIII. By what reason that which the catholic faith hands down about unbegotten, and begotten substance, can be proved conclusively."
+    },
+    {
+      "la": "CAPUT XXIV. Ex qua consideratione possumus colligere, quod geminatio personae possit esse sine geminatione substantiae.",
+      "column": "989b",
+      "chunk": 36,
+      "en": "CHAPTER XXIV. From which consideration we can gather, that there can be a doubling of the person without a doubling of the substance."
+    },
+    {
+      "la": "CAPUT XXV. Ex qua consideratione et quasi per exemplum confirmatur, quod de Trinitate et unitate a catholicis creditur.",
+      "column": "990a",
+      "chunk": 36,
+      "en": "CHAPTER XXV. By which consideration and as it were by an example is confirmed, what is believed by catholics about the Trinity and the unity."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

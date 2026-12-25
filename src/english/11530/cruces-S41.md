@@ -206,3 +206,6 @@ As in the tables above. ⚑ *animus* spirit / mind · ⚑ *documentum* proof / t
 - 0902C: wisdom, which God is, / wisdom which God is
 - 0903A: then, from / then, that which was always true, and which indeed will always be true, had its true being from
 - 0903A: that had true being which was always true; which indeed will always be true, surely / surely the
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+Blind read A (`data/briefs/VICB10-BLIND-READ-A.md`, 0000-0018): 19 findings, all taken but *brutorum* for *mistorum* (0940A), a guess: crux only. Sense mended: 919D "not yet to be there"; 911C the three adverbs with "one"; 898A *altera* ablative; 915A "was there life"; 916D, 932A who answers; 937A *commune*. New `[cj:]`: 893B, 907B *si*, 908D *univocam*, 909A *univoca*, *cum*, 911B *unde*, 911C, 926B *divinitate*, 931B the stop, 940A *creatione*, 943A *existentia*. Silent misprints: section B of the report.
