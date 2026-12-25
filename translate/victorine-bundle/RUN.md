@@ -19,7 +19,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 | B14 | 0.16 + 0.20 | 1.69 | 0.36 | 0.29 | **2.70** |
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
 | B16 | 0.16 | 2.13 | 0.36 | 0.29 | **2.94** |
-| B17 | 0.13 | | | | |
+| B17 | 0.13 | 2.31 | | | |
 | B18 | 0.28 | | | | |
 
 - **B15 SETUP DONE** (Sonnet; `translate/victorine-b6/SETUP.md`): 23 chunks, no notes, 10 patches, whole text compared line by line with s262, 259 flags all viewed. Coordinator: title is one head (*De praeparatione animi ad contemplationem, liber dictus Benjamin minor*), the heading of the volume part left out; other RULINGs YES. Stints S16-S19; notes `WORK-NOTES.md`.
@@ -67,3 +67,5 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B18 S36 DONE** (0.48M; 0010-0014; 6 `[sic:]`, 15 `[cj:]`, 1 `[var:]`; 6 patches in). Coordinator read III.14 (humility) and III.20 (exile): right, and as good as anything in the bundle. All `[cj:]` CONFIRMED (12 rest on a source). *saeculum*, *impudica*, "interpreters": YES. 783C Obadiah for Ezra: crux.
 - ⚠ **Live work changed locally: 11061, 16D** "the work of Philo the Jew" (was "Certain Jews affirm this to be Philo's"). REBUILD 11061 at the end; it rides the bundle's deploy; tell Wilson.
 - **B18 S37, S39 and B17 S33 RUNNING.** Spent: about 12.7M.
+- **B17 S33 DONE** (0.48M; 0023-0027, to the end; 2 `[sic:]`, 1 `[cj:]`; 1 patch in, one of a point left out). **All 28 chunks translated; stints 2.31M.** Coordinator read the first half of 0024: right, and the tone changes as it should. Markers CONFIRMED (*fatigatione* 0656D; 0660B *habere* probable). Rulings for the harmoniser: (a) *potuit / posuit* 0640A, *perfecit / profecit* 0650D: `[cj:]`. (b) *proficere*: one rule ("advance"; "make progress" where a course is run). (c) *terra*: "earth" and "land" as S33 has them, the Latin shown at the turns. (d) *cultus* worship. (e) 0656A *Vis ergo scire ... attende*: "If thou wishest" or a question, not a statement. (f) WHO IS SPEAKING: in every quotation of Andrew or the Jews a reader must be able to tell; list the places where only the crux tells him. (g) one list of the harshest places, whole work, with columns, for the About.
+- **B17 harmonise (Opus): RUNNING.**

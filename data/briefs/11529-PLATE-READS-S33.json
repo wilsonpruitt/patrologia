@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S33, Victorine bundle B17, De Emmanuele, chunks 0023-0027. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b8/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b8/u0196",
+  "page_map": "translate/victorine-b8/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0652C",
+      "to": "0652D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0651",
+      "source": "s262 c0651.png read by eye in single-column crops at native size, corners checked",
+      "found": "Lower part of col. 652 only, from CAPUT XVIII. s262 only by eye; u0196 not looked at for this part. Words and points as our file. No foot note."
+    },
+    {
+      "from": "0653A",
+      "to": "0654D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0653",
+      "source": "s262 c0653.png read by eye in single-column crops at native size, corners checked; u0196 c0653.png read by eye beside it",
+      "found": "Words and points as our file. 653C no stop after sufficere; proficit/profecit; 654A qualecunque; 654D blot after interrogare. 1880: tentationem; both stops present. No foot note."
+    },
+    {
+      "from": "0655A",
+      "to": "0656D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0655",
+      "source": "s262 c0655.png read by eye in single-column crops at native size, corners checked; u0196 c0655.png read by eye beside it",
+      "found": "Head of ch. XXII abundarit (our file abundavit): patch 1. 656C ver, 656D fagitatione on both. 1880: agnoces, abundavit. No foot note."
+    },
+    {
+      "from": "0657A",
+      "to": "0658D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0657",
+      "source": "s262 c0657.png read by eye in single-column crops at native size, corners checked; u0196 c0657.png read by eye beside it",
+      "found": "Words and points as our file. 657A Spititus (worn letter); 657C perigrinatione; 658D cum suavitatis. 1880: peregrinatione, et cibatus, Quid ab ista, ista autem, pertubatio, Quod ergo. No foot note."
+    },
+    {
+      "from": "0659A",
+      "to": "0660D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0659",
+      "source": "s262 c0659.png read by eye in single-column crops at native size, corners checked; u0196 c0659.png read by eye beside it",
+      "found": "Words and points as our file. Foot note (3*) Hic deest aliquid, key at 660B. 1880: sic ex, partem ipsius, generare non posse, terrendo, quolibet."
+    },
+    {
+      "from": "0661A",
+      "to": "0662D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0661",
+      "source": "s262 c0661.png read by eye in single-column crops at native size, corners checked; u0196 c0661.png read by eye beside it",
+      "found": "Words and points as our file. Locator Matth. VII. 1880: detorsit. No foot note."
+    },
+    {
+      "from": "0663A",
+      "to": "0664D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0663",
+      "source": "s262 c0663.png read by eye in single-column crops at native size, corners checked; u0196 c0663.png read by eye beside it",
+      "found": "664C semicolon after inhabitet (our file colon): patch 2. 1880: auferentur, de coelo, reliqua, excussit, Dominum tuum, pertinent culpam. No foot note."
+    },
+    {
+      "from": "0665A",
+      "to": "0666A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0665",
+      "source": "s262 c0665.png read by eye in single-column crops at native size, corners checked",
+      "found": "Six lines, end of the work. Words and points as our file. u0196 not looked at here. No foot note."
+    }
+  ]
+}

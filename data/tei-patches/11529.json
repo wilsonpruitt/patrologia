@@ -1141,6 +1141,20 @@
             "find": "vel verbosum fuisse.\nHUGO.",
             "replace": "vel verbosum fuisse.</p>\n<p>HUGO.",
             "why": "PLATE s262 (0664D): turn 173 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529",
+            "col": "0640D",
+            "find": "si cum haec",
+            "replace": "si eum haec",
+            "why": "PLATE s262 (1855) and u0196 (stint S32; all four copies)"
+        },
+        {
+            "work": "11529",
+            "col": "0655D",
+            "find": "<head>CAPUT XXII. <hi>Quomodo in butyro summa et intima suavitas intelligi possit, vel unde hic cibus Emmanueli nostro abundavit.",
+            "replace": "<head>CAPUT XXII. <hi>Quomodo in butyro summa et intima suavitas intelligi possit, vel unde hic cibus Emmanueli nostro abundarit.",
+            "why": "PLATE s262 (1855) and u0196 (S33): head"
         }
     ]
 }
