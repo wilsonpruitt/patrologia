@@ -1,0 +1,287 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6033,
+  "textIdno": 11073,
+  "title": "De arca Noe mystica",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "681a",
+  "colLast": "704a",
+  "counts": {
+    "scripture": 24,
+    "fontes": 0,
+    "heads": 17,
+    "headnotes": 1,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Song.8",
+      "refDisplay": "Cant. VIII.",
+      "column": "684d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Matt.18",
+      "refDisplay": "Matth. XVIII",
+      "column": "684d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Eph.2",
+      "refDisplay": "Ephes. II",
+      "column": "689a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Rom.2",
+      "refDisplay": "Rom. II",
+      "column": "689b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Rom.5",
+      "refDisplay": "Rom. V",
+      "column": "689c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Lam.4",
+      "refDisplay": "Thren. IV",
+      "column": "691a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Song.3",
+      "refDisplay": "Cant. III",
+      "column": "692d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Song.6",
+      "refDisplay": "Cant. VI",
+      "column": "692d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Isa.66",
+      "refDisplay": "Isa. LXVI",
+      "column": "693a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Rev.20",
+      "refDisplay": "Apoc. XX",
+      "column": "693c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "693d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Jer.1",
+      "refDisplay": "Jerem. I",
+      "column": "693d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "694a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ezra.4",
+      "refDisplay": "I Esdr. IV",
+      "column": "694a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Sir.34",
+      "refDisplay": "Eccli. XXXIV",
+      "column": "694b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Matt.18",
+      "refDisplay": "Matth. XVIII",
+      "column": "694b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Col.3",
+      "refDisplay": "Coloss. III",
+      "column": "694b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Dan.4",
+      "refDisplay": "Dan. IV",
+      "column": "694c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ps.50",
+      "refDisplay": "Psal. L",
+      "column": "694c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "696b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "697a",
+      "chunk": 6
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "697d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "702a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. XXV",
+      "antecedentColumn": "702a",
+      "ibidResolved": true,
+      "column": "702b",
+      "chunk": 9
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "DE ARCA NOE MYSTICA.",
+      "column": "681a",
+      "chunk": 0,
+      "en": "ON THE MYSTICAL ARK OF NOAH."
+    },
+    {
+      "la": "CAPITULA.",
+      "column": "681a",
+      "chunk": 0,
+      "en": "CHAPTERS."
+    },
+    {
+      "la": "CAP. I. De arcae igitur descriptione ut supra.",
+      "column": "681a",
+      "chunk": 0,
+      "en": "CHAP. I. On the drawing of the ark, then, as above."
+    },
+    {
+      "la": "CAP. II. De columnae in arcae medio erectae significatione mystica, de tignorum super eam erectione, de mansionibus inter quadraturas tignis infixas designatis, de columnae supradictae positione, et de omnium horum mysterio.",
+      "column": "684a",
+      "chunk": 1,
+      "en": "CHAP. II. On the mystical signification of the pillar set up in the middle of the ark, on the setting up of the rafters over it, on the dwellings designated between the quadrangles fastened to the rafters, on the position of the aforesaid pillar, and on the mystery of all these things."
+    },
+    {
+      "la": "CAP. III. De zona quae per medium fundum secundum longitudinem a fine usque ad finem arcae porrigitur, quomodo Ecclesiam figuret.",
+      "column": "685a",
+      "chunk": 1,
+      "en": "CHAP. III. On the band which is stretched through the middle of the floor lengthwise from end to end of the ark, how it figures the Church."
+    },
+    {
+      "la": "CAP. IV. De quadratura in fronte arcae designante quatuor mundi partes per litteras nominis Adam scriptionem nominum suorum inchoantes, et de patriarcharum stemmatibus per nominum ipsorum descriptionem ab Adam usque ad Christum; et deinde de Novi Testamenti principibus, et subsecutis sanctis secundum dispositionem et divisionem arcae, et secundum mundi aetates.",
+      "column": "685d",
+      "chunk": 2,
+      "en": "CHAP. IV. On the quadrangle in the front of the ark designating the four parts of the world, which through the letters of the name Adam begin the writing of their names, and on the lineages of the patriarchs through the drawing out of their names from Adam to Christ; and then on the princes of the New Testament, and the saints who followed after, according to the arrangement and the division of the ark, and according to the ages of the world."
+    },
+    {
+      "la": "CAP. V. Iterum de trina arcae divisione secundum longitudinem, qua significantur homines legis naturalis, scriptae et gratiae.",
+      "column": "688a",
+      "chunk": 3,
+      "en": "CHAP. V. Again on the threefold division of the ark lengthwise, by which are signified the men of the natural law, of the written law and of grace."
+    },
+    {
+      "la": "CAP. VI. De trina arcae secundum latitudinem divisione, qua supradicti homines significantur, et de trabibus ibidem positis.",
+      "column": "691b",
+      "chunk": 4,
+      "en": "CHAP. VI. On the threefold division of the ark breadthwise, by which the aforesaid men are signified, and on the beams placed there."
+    },
+    {
+      "la": "CAP. VII. De inscriptionibus trium mansionum arcae, et de distinctione ejusdem, quae secundum altitudinem est, et de duodecim scalis, quibus ad easdem ascenditur.",
+      "column": "692b",
+      "chunk": 5,
+      "en": "CHAP. VII. On the inscriptions of the three dwellings of the ark, and on the distinction of the same, which is according to height, and on the twelve ladders, by which one ascends to them."
+    },
+    {
+      "la": "CAP. VIII. De supradictis scalis moralis repetitio.",
+      "column": "695b",
+      "chunk": 6,
+      "en": "CHAP. VIII. On the aforesaid ladders, a moral repetition."
+    },
+    {
+      "la": "CAP. IX. Ascensiones ad virtutes a frigore orientis.",
+      "column": "696c",
+      "chunk": 6,
+      "en": "CHAP. IX. Ascents to the virtues from the cold of the east."
+    },
+    {
+      "la": "CAP. X. Ascensiones a calore et frigore orientis.",
+      "column": "697b",
+      "chunk": 6,
+      "en": "CHAP. X. Ascents from the heat and the cold of the east."
+    },
+    {
+      "la": "CAP. XI. De ostio arcae.",
+      "column": "697d",
+      "chunk": 7,
+      "en": "CHAP. XI. On the door of the ark."
+    },
+    {
+      "la": "CAP. XII. Exeundi per cogitationem modi quatuor.",
+      "column": "698c",
+      "chunk": 7,
+      "en": "CHAP. XII. Four manners of going out by thought."
+    },
+    {
+      "la": "CAP. XIII. De sex mansiunculis arcae ad litteram.",
+      "column": "698d",
+      "chunk": 7,
+      "en": "CHAP. XIII. On the six little dwellings of the ark according to the letter."
+    },
+    {
+      "la": "CAP. XIV. De mansionibus quadraginta duobus.",
+      "column": "699d",
+      "chunk": 8,
+      "en": "CHAP. XIV. On the forty-two dwellings."
+    },
+    {
+      "la": "CAP. XV. De proprietate quatuor temporum anni, et conclusione operis.",
+      "column": "701a",
+      "chunk": 9,
+      "en": "CHAP. XV. On the property of the four seasons of the year, and the conclusion of the work."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…iae, quamvis non sint numero plures, tamen sunt statu excellentiores, quia veritas a paucis quidem tenetur, sed ab omnibus fere cognoscitur, et communi omnium judicio antefertur. Et jam palam est quod",
+      "en": "…more in number, yet are more excellent in standing, because the truth is held indeed by few, but is known by almost all, and by the common judgment of all is preferred. And now it is openly known that",
+      "column": "690c",
+      "chunk": 3
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

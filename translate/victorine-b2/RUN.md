@@ -27,3 +27,9 @@ Stints: S7 = B10 · S8 = B11 first half · S9 = B11 second half (cut where setup
 - **HARMONISED** (0.31M; `HARMONISE.md`, GLOSSARY § R3 with the ark table for 11072; 158 changes, all seen by the coordinator). Decided: *superstitio* "fussiness, fussy" YES · *peregrinus* 0697B "pilgrim" YES · the five or six words of rebuke in the four live works stay as they are.
 - **INTEGRATED (coordinator):** 12 patches in, re-chunked, stamped, aligned; verify and plate-gate OK. ⛔ The Latin is stamped: do not re-chunk 11073, 11076. **Blind reads A (11073), B (11076) (Opus): RUNNING.** Spent before them: 0.19 setup + 0.16 check of the live works + 1.16 stints + 0.31 = 1.82M.
 - **Blind read B (11076) DONE** (0.16M): 8 findings, 6 taken, *percontumacia* and *vere discretionis* crux only; no negation lost, added or reversed; all lists complete.
+- **Blind read A (11073) DONE** (0.16M): the drawing built from the English alone agrees with the Latin throughout. 9 points; 3 slips of ours mended; three new `[cj:]` (0691C, 0691D, 0701C); the rest in the cruces.
+
+## BUILT LOCALLY 2026-12-24: `site/pl/176/de-arca-noe-mystica/`, `de-institutione-novitiorum/`; preflight 13/13; DRAFT Abouts in `data/work-about.json`; twelve locator corrections live in the index. Coordinator viewed both.
+**MEASURED COST: 2.15M** (setup 0.19 · check of four live works 0.16 · stints 1.16 · harmonise 0.31 · blind reads 0.33) against 1.9M quoted. Without the live check 99K per 1,000 words.
+- ⬜ Wilson: two DRAFT Abouts → strip → ours ×2 → rebuild → ONE deploy (carries 11090 0969B *Ex quo* and the 1854 notes of 11090, 11077, 11071) → push.
+- NEXT: B12 *De vanitate mundi* (11084, 14,925 words, PL 176.703-740): ≈1.5M, own go.

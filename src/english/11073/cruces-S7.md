@@ -98,6 +98,15 @@ Cant 8:5 same · Matt 18:20 *Ubi enim sunt* · Eph 2:3 *eramus* for *sumus* · R
 - With 11072, which follows this wording: 0684A "the tree of life, which was planted in the midst of paradise, that is"; 0695C "the cold of the west, the blindness of ignorance. In the heat of the east the first man was created"; 0698C the four manners ("when we consider of every creature what it is of itself"; "when we consider how God uses the ministry of creatures to fulfill his judgments").
 - With 11082 (*De sacramentis* I, 0312D): men of the natural law, of the written law, of grace; openly evil, feignedly good, truly good.
 
+## After the blind read (2026-12-24)
+The reader built the drawing from the English alone and compared it with the Latin: measures, numbers, sides, colors, letters and order agree.
+- `[cj:]` fired where the print sends the pen to the wrong place: **0701C** *supponuntur* / *superponuntur* (0701D: *in supremo signa, sub signis menses*) · **0691C** *ibidem* / *inferius* (0692A: *inferius autem et ductus unus*) · **0691D** *superiori* / *dextro* (pair to *in sinistro*; *Dextrae namque trabes*).
+- **0691D** *duarum trabium, quae in longitudinem vadunt*: the pairs of two run across the breadth, the lengthwise beams are three (0692A); *latitudinem* may be meant. No marker.
+- **0685C** *quo sibi … successerunt*: "one another", one chain. *apostolorum*: what is written there is Peter and the popes; perhaps *apostolicorum*. No marker.
+- **0682A** *eumdem significat populum, quem columna*: the next sentences speak of Christ (*in cruce est immolatus*); perhaps *populum* has intruded. No marker.
+- **0696B** *aperte*: perhaps *aperto*, "with an open scroll". **0696C** *transmigratio Babylonis*: the carrying away to Babylon, as the picture shows. **Capitula I** *facientibus* goes with *coloribus*.
+- **0701A** the seasons agree with 0686A for right and left (the right of a figure facing us); only the top differs, south for east.
+
 ## TERMS (binds 11072)
 | Latin | English | note |
 |---|---|---|

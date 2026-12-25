@@ -1,0 +1,766 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6036,
+  "textIdno": 11076,
+  "title": "De institutione novitiorum",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "925a",
+  "colLast": "952b",
+  "counts": {
+    "scripture": 77,
+    "fontes": 2,
+    "heads": 24,
+    "headnotes": 8,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "925b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "925b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "925c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. CXVIII",
+      "antecedentColumn": "925c",
+      "ibidResolved": true,
+      "column": "926a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Matt.19",
+      "refDisplay": "Matth. XIX",
+      "column": "926b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Deut.6",
+      "refDisplay": "Deut. VI",
+      "column": "931b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I",
+      "column": "931b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Prov.10",
+      "refDisplay": "Prov. X",
+      "column": "931c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Jas.3",
+      "refDisplay": "Jac. III",
+      "column": "931d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Jas.3",
+      "refDisplay": "ibid.",
+      "antecedent": "Jac. III",
+      "antecedentColumn": "931d",
+      "ibidResolved": true,
+      "column": "932a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Jas.3",
+      "refDisplay": "ibid.",
+      "antecedent": "Jac. III",
+      "antecedentColumn": "931d",
+      "ibidResolved": true,
+      "column": "932b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Prov.6",
+      "refDisplay": "Prov. VI",
+      "column": "935c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "Psal. I",
+      "column": "936c",
+      "chunk": 5
+    },
+    {
+      "refKey": "1Tim.2",
+      "refDisplay": "I Tim. II",
+      "column": "937a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Luke.16",
+      "refDisplay": "Luc. XVI",
+      "column": "937a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Hos.4",
+      "refDisplay": "Ose. IV",
+      "column": "937c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Hos.5",
+      "refDisplay": "Ose. V",
+      "column": "937c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Isa.28",
+      "refDisplay": "Isa. XXVIII",
+      "column": "937c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isa. XL",
+      "column": "937c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Sir.10.9",
+      "refDisplay": "Eccl. X",
+      "refKeyPrinted": "Eccl.10",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccl. X) in both printings; the locus is Sir 10:9 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "937c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Jas.4",
+      "refDisplay": "Jacob. IV",
+      "column": "937c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Sir.10.13",
+      "refDisplay": "Eccl. X",
+      "refKeyPrinted": "Eccl.10",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccl. X) in both printings; the locus is Sir 10:13 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "937d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Prov.6",
+      "refDisplay": "Prov. VI",
+      "column": "938b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.47",
+      "refDisplay": "Isa. XLVII",
+      "column": "938d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.47",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. XLVII",
+      "antecedentColumn": "938d",
+      "ibidResolved": true,
+      "column": "938d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Luke.14",
+      "refDisplay": "Luc. XIV",
+      "column": "939a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.47",
+      "refDisplay": "Isa. XLVII",
+      "column": "939a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.47",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. XLVII",
+      "antecedentColumn": "939a",
+      "ibidResolved": true,
+      "column": "939b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.3",
+      "refDisplay": "Isa. III",
+      "column": "939b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.3",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. III",
+      "antecedentColumn": "939b",
+      "ibidResolved": true,
+      "column": "939c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.24",
+      "refDisplay": "Prov. XXIV",
+      "column": "939d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.6",
+      "refDisplay": "Prov. VI.",
+      "column": "939d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.24",
+      "refDisplay": "Prov. XXIV",
+      "column": "939d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.6",
+      "refDisplay": "Prov. VI",
+      "column": "940a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.10",
+      "refDisplay": "Prov. X",
+      "column": "940a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.12",
+      "refDisplay": "Prov. XII",
+      "column": "940a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.13",
+      "refDisplay": "Prov. XIII",
+      "column": "940a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.18",
+      "refDisplay": "Prov. XVIII",
+      "column": "940a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.26.15",
+      "refDisplay": "Prov. XIX",
+      "refKeyPrinted": "Prov.19",
+      "corrected": true,
+      "correctionNote": "Migne prints (Prov. XIX) in both printings; the locus is Prov 26:15 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "940a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.21",
+      "refDisplay": "Prov. XXI",
+      "column": "940a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.22",
+      "refDisplay": "Prov. XXII",
+      "column": "940b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.26",
+      "refDisplay": "Prov. XXVI",
+      "column": "940b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Sir.22",
+      "refDisplay": "Eccli. XXII",
+      "column": "940b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.6",
+      "refDisplay": "Prov. VI",
+      "column": "940c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Prov.7",
+      "refDisplay": "Prov. VII",
+      "column": "941a",
+      "chunk": 7
+    },
+    {
+      "refKey": "Prov.7",
+      "refDisplay": "ibid.",
+      "antecedent": "Prov. VII",
+      "antecedentColumn": "941a",
+      "ibidResolved": true,
+      "column": "941a",
+      "chunk": 7
+    },
+    {
+      "refKey": "Prov.6",
+      "refDisplay": "Prov. VI",
+      "column": "942c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Prov.6",
+      "refDisplay": "ibid.",
+      "antecedent": "Prov. VI",
+      "antecedentColumn": "942c",
+      "ibidResolved": true,
+      "column": "942d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Sir.19.26-Sir.19.27",
+      "refDisplay": "Eccl. XIX",
+      "refKeyPrinted": "Eccl.19",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccl. XIX) in both printings; the locus is Sir 19:26-Sir:19:27 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "942d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Sir.22.8",
+      "refDisplay": "Eccl. XXII",
+      "refKeyPrinted": "Eccl.22",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccl. XXII) in both printings; the locus is Sir 22:8 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "944c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Sir.22.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Eccl. XXII",
+      "antecedentColumn": "944c",
+      "ibidResolved": true,
+      "column": "944c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Prov.9",
+      "refDisplay": "Prov. IX",
+      "column": "944d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Sir.37.12-Sir.37.14",
+      "refDisplay": "Eccl. XXXVII",
+      "refKeyPrinted": "Eccl.37",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccl. XXXVII) in both printings; the locus is Sir 37:12-Sir:37:14 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "944d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Prov.25",
+      "refDisplay": "Prov. XXV",
+      "column": "946c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Eccl.3.7",
+      "refDisplay": "Eccli. III",
+      "refKeyPrinted": "Sir.3",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccli. III) in both printings; the locus is Eccl 3:7 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "946d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Job.29",
+      "refDisplay": "Job XXIX",
+      "column": "947b",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "947b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.10",
+      "refDisplay": "Prov. X",
+      "column": "947c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Prov. X",
+      "antecedentColumn": "947c",
+      "ibidResolved": true,
+      "column": "947c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.18",
+      "refDisplay": "Prov. XVIII",
+      "column": "947c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Sir.5",
+      "refDisplay": "Eccli. V",
+      "column": "947c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Sir.11.7-Sir.11.8",
+      "refDisplay": "Eccle. XI",
+      "refKeyPrinted": "Eccl.11",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccle. XI) in both printings; the locus is Sir 11:7-Sir:11:8 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "947d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.23",
+      "refDisplay": "Prov. XXIII",
+      "column": "947d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.24",
+      "refDisplay": "Prov. XXIV",
+      "column": "947d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.29",
+      "refDisplay": "Prov. XXIX",
+      "column": "947d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.17.7",
+      "refDisplay": "Prov. XVI",
+      "refKeyPrinted": "Prov.16",
+      "corrected": true,
+      "correctionNote": "Migne prints (Prov. XVI) in both printings; the locus is Prov 17:7 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "948c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.17",
+      "refDisplay": "Prov. XVII",
+      "column": "948c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.16.22",
+      "refDisplay": "Prov. XXVI",
+      "refKeyPrinted": "Prov.26",
+      "corrected": true,
+      "correctionNote": "Migne prints (Prov. XXVI) in both printings; the locus is Prov 16:22 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "948c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.12",
+      "refDisplay": "Prov. XII",
+      "column": "948c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.26",
+      "refDisplay": "Prov. XXVI",
+      "column": "948d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.24",
+      "refDisplay": "Prov. XXIV",
+      "column": "948d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.18",
+      "refDisplay": "Prov. XVIII",
+      "column": "948d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Isa.42",
+      "refDisplay": "Isa. XLII",
+      "column": "948d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.18",
+      "refDisplay": "Prov. XVIII",
+      "column": "949a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Prov.19",
+      "refDisplay": "Prov. XIX",
+      "column": "949a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Sir.6.5",
+      "refDisplay": "Eccl. VI",
+      "refKeyPrinted": "Eccl.6",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccl. VI) in both printings; the locus is Sir 6:5 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "949a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Luke.16.24",
+      "refDisplay": "Luc. XXVI",
+      "refKeyPrinted": "Luke.26",
+      "corrected": true,
+      "correctionNote": "Migne prints (Luc. XXVI) in both printings; the locus is Luke 16:24 (Vulgate). Victorine B11, 2026-12-24.",
+      "column": "949b",
+      "chunk": 10
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "HORAT. in Arte poet. v. 1-5",
+      "column": "942b",
+      "chunk": 7
+    },
+    {
+      "raw": "Ibid. v. 7-10",
+      "antecedent": "HORAT. in Arte poet. v. 1-5",
+      "antecedentColumn": "942b",
+      "ibidResolved": true,
+      "column": "942b",
+      "chunk": 7
+    }
+  ],
+  "heads": [
+    {
+      "la": "DE INSTITUTIONE NOVITIORUM LIBER",
+      "column": "925a",
+      "chunk": 0,
+      "en": "A BOOK ON THE INSTRUCTION OF NOVICES"
+    },
+    {
+      "la": "CUJUS HAEC SUNT CAPITULA:",
+      "column": "925a",
+      "chunk": 0,
+      "en": "OF WHICH THESE ARE THE CHAPTERS:"
+    },
+    {
+      "la": "PROLOGUS. De tribus ad beatitudinem perducentibus, quae sunt scientia, disciplina, bonitas.",
+      "column": "925a",
+      "chunk": 0,
+      "en": "PROLOGUE. On the three things that lead to beatitude, which are knowledge, discipline, goodness."
+    },
+    {
+      "la": "CAP. I. Quibus modis inveniatur recte vivendi scientia.",
+      "column": "926c",
+      "chunk": 0,
+      "en": "CHAP. I. In what ways the knowledge of living rightly is found."
+    },
+    {
+      "la": "CAP. II. Quid in omni actu agendum.",
+      "column": "927a",
+      "chunk": 0,
+      "en": "CHAP. II. What is to be done in every act."
+    },
+    {
+      "la": "CAP. III. Quid in singulis locis agendum.",
+      "column": "927c",
+      "chunk": 0,
+      "en": "CHAP. III. What is to be done in each place."
+    },
+    {
+      "la": "CAP. IV. Quid singulis temporibus agendum.",
+      "column": "927d",
+      "chunk": 1,
+      "en": "CHAP. IV. What is to be done at each time."
+    },
+    {
+      "la": "CAP. V. Quid erga singulas personas agendum.",
+      "column": "928d",
+      "chunk": 2,
+      "en": "CHAP. V. What is to be done toward each person."
+    },
+    {
+      "la": "CAP. VI. Quales se debeant exhibere qui per doctrinam proficere volunt.",
+      "column": "931b",
+      "chunk": 3,
+      "en": "CHAP. VI. What sort of men they ought to show themselves who wish to progress through teaching."
+    },
+    {
+      "la": "CAP. VII. De exemplis sanctorum imitandis.",
+      "column": "932d",
+      "chunk": 3,
+      "en": "CHAP. VII. On imitating the examples of the saints."
+    },
+    {
+      "la": "CAP. VIII. De iis quae in sacris Scripturis sunt attendenda.",
+      "column": "933d",
+      "chunk": 3,
+      "en": "CHAP. VIII. On the things that are to be attended to in the sacred Scriptures."
+    },
+    {
+      "la": "CAP. IX. Quomodo in omnibus operibus suis debeat homo esse circumspectus.",
+      "column": "934a",
+      "chunk": 4,
+      "en": "CHAP. IX. How a man ought to be circumspect in all his works."
+    },
+    {
+      "la": "CAP. X. Quid sit disciplina, et quantum valeat.",
+      "column": "935a",
+      "chunk": 4,
+      "en": "CHAP. X. What discipline is, and how much it avails."
+    },
+    {
+      "la": "CAP. XI. De disciplina servanda in habitu.",
+      "column": "935d",
+      "chunk": 5,
+      "en": "CHAP. XI. On the discipline to be kept in dress."
+    },
+    {
+      "la": "CAP. XII. De disciplina servanda in gestu.",
+      "column": "938a",
+      "chunk": 6,
+      "en": "CHAP. XII. On the discipline to be kept in gesture."
+    },
+    {
+      "la": "CAP. XIII. De disciplina in locutione servanda; et primo quid loquendum.",
+      "column": "943d",
+      "chunk": 8,
+      "en": "CHAP. XIII. On the discipline to be kept in speech; and first what is to be spoken."
+    },
+    {
+      "la": "CAP. XIV. Cui loquendum.",
+      "column": "944c",
+      "chunk": 8,
+      "en": "CHAP. XIV. To whom one is to speak."
+    },
+    {
+      "la": "CAP. XV. Ubi loquendum.",
+      "column": "945d",
+      "chunk": 8,
+      "en": "CHAP. XV. Where one is to speak."
+    },
+    {
+      "la": "CAP. XVI. Quando tacendum et quando loquendum.",
+      "column": "946b",
+      "chunk": 9,
+      "en": "CHAP. XVI. When one is to be silent and when one is to speak."
+    },
+    {
+      "la": "CAP. XVII. Quomodo loquendum sit.",
+      "column": "948a",
+      "chunk": 9,
+      "en": "CHAP. XVII. How one is to speak."
+    },
+    {
+      "la": "CAP. XVIII. De disciplina in mensa servanda, et primo in habitu et gesta.",
+      "column": "949a",
+      "chunk": 10,
+      "en": "CHAP. XVIII. On the discipline to be kept at table, and first in bearing and gesture."
+    },
+    {
+      "la": "CAP. XIX. De triplici observatione disciplinae in cibo, et primo quid comedendum.",
+      "column": "949d",
+      "chunk": 10,
+      "en": "CHAP. XIX. On the threefold observance of discipline in food, and first what is to be eaten."
+    },
+    {
+      "la": "CAP. XX. Secundo, quantum comedendum.",
+      "column": "950d",
+      "chunk": 10,
+      "en": "CHAP. XX. Secondly, how much is to be eaten."
+    },
+    {
+      "la": "CAP. XXI. Tertio, quomodo comedendum.",
+      "column": "951a",
+      "chunk": 10,
+      "en": "CHAP. XXI. Thirdly, how it is to be eaten."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "… perfectio, praemium virtutis aeterna beatitudo. Haec est, fratres, via, et ista est patria, per quam currimus et ad quam pervenire desideramus. Hanc viam et hanc patriam Psalmista viderat cum dicebat",
+      "en": "…rd of virtue. This, brothers, is the way, and that is the homeland, the way by which we run and the homeland at which we desire to arrive. This way and this homeland the Psalmist had seen when he said",
+      "column": "925b",
+      "chunk": 0
+    },
+    {
+      "la": "*Hanc viam et hanc patriam viderat cum dicebat",
+      "en": "*This way and this homeland he had seen when he said",
+      "column": "925b",
+      "chunk": 0
+    },
+    {
+      "la": "*Disciplina namque Dei in finem corrigit, quia plene et perfecte hominem reformans, per virtutem ad beatitudinem perducit. Hanc viam et hanc patriam tunc etiam viderat cum dicebat",
+      "en": "*For the discipline of God corrects to the end, because, reforming a man fully and perfectly, it leads him through virtue to beatitude. This way and this homeland he had seen then too, when he said",
+      "column": "925c",
+      "chunk": 0
+    },
+    {
+      "la": "…r ad beatitudinem, atque ideo bonitatem doceri se petit, quia per hanc ad illam pertingere concupivit. Sed quia rursum vidit quod ad bonitatem obtinendam disciplina necessaria esset; adjunxit et dixit",
+      "en": "…eatitude, and therefore he asks to be taught goodness, because through this he coveted to attain to that. But because he saw in turn that to obtain goodness discipline was necessary; he added and said",
+      "column": "925c",
+      "chunk": 0
+    },
+    {
+      "la": "…mo quia vidit neminem servare posse disciplinam boni operis, qui non habeat scientiam vere discretionis, hanc quoque sibi dari quasi quoddam fundamentum et principium sanctae conversationis postulavit",
+      "en": "…an keep the discipline of good work who does not have what is truly the knowledge of discretion, he requested that this too be given him, as a kind of foundation and beginning of a holy manner of life",
+      "column": "926a",
+      "chunk": 0
+    },
+    {
+      "la": "Et ut se idoneum ad haec discenda ostenderet, novissime secutus adjunxit",
+      "en": "And that he might show himself fit to learn these things, he went on last of all to add",
+      "column": "926a",
+      "chunk": 0
+    },
+    {
+      "la": "…eptis tuis jam per contumaciam non resisto; credo bonum esse quod praecipis, credo verum esse quod promittis; acquievi jam propter te mea relinquere, et idcirco quaeso per te merear tua bona obtinere,",
+      "en": "…est is good, I believe that what thou promisest is true; I have consented now to leave what is mine on account of thee, and for that reason I beseech that through thee I may merit to obtain thy goods,",
+      "column": "926a",
+      "chunk": 0
+    },
+    {
+      "la": "Sic et vos fratres gratia Dei jam credidistis mandatis ejus, reliquistis vestra propter ipsum, quaerite nunc sua ab ipso ut mereamini per sua venire ad ipsum. Credidistis mandatis ejus dicentis",
+      "en": "…is commandments, you have left what is yours on account of him; seek now what is his from him, that through what is his you may merit to come to him. You have believed the commandments of him who says",
+      "column": "926b",
+      "chunk": 0
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

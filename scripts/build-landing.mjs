@@ -18,6 +18,9 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-24 session: Victorine tier B, second run: Hugh's Ark and his book for novices (PL 176)
+  'pl/176/de-arca-noe-mystica',
+  'pl/176/de-institutione-novitiorum',
   // — 2026-12-24 session: Victorine tier B, first run: nine short works of Hugh (PL 175, 176) and Richard (PL 196)
   'pl/176/soliloquium-de-arrha-animae',
   'pl/196/de-quatuor-gradibus-violentae-charitatis',
