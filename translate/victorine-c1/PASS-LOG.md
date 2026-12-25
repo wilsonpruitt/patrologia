@@ -69,3 +69,5 @@
 187 done line by line (187-188, all bands): no difference.
 189 done line by line (189-190, all bands): no difference (190B 'saep' already a setup-flagged plate crux).
 197 done line by line (197-198, all bands): no difference; 197A 'sapentiam' plate's own, flagged. Heading NONNULLAE ALLEGORIAE ... in ours sits at end of 0198D: checked against sheet 199 next.
+199 done line by line (199-200, all bands): no difference. (The NONNULLAE head with '(cont.)' is a chunk-heading label, not in the text of 199/200.)
+201 done line by line (201-202, all bands to end of Benjamin major at 202B): one patch 202A intellectum -> intellectuum. Foot of 201/202 carries the next work's head (TRACTATUS DE MEDITANDIS PLAGIS), not ours.

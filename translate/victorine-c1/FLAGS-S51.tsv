@@ -3,3 +3,5 @@ chunk	col	kind	status	text
 0023	0120B	locator?	open	note (Cant. V) : NO-MATCH in Ct 5; best elsewhere Ct 1 run12 (words before: anima mea ubi pascas ubi cubes in meridie). Locator or Migne's reference may be off; CENSUS-NOTES.tsv.
 0023	0122B	patched	open	Patched meus -> mens in the CAPUT XIII rubric (italic n/u is the weak point; see data/tei-patches/11527.json).
 0024	0123A	locator?	open	note (Psal. LXXVIII.) : NO-MATCH in Ps 78; best elsewhere Ps 72 run11 (words before: celo et a te quid uolui super terram). Locator or Migne's reference may be off; CENSUS-NOTES.tsv.
+0019	0113A	crux	open	Plate s262 (enlarged) prints "per areae propitiatorium" (e, not c); sense arcae. Ours = plate, not patched.
+0022	0118C	crux	open	Plate s262 (enlarged 3x) prints "subtilia, et omnino et corporea, et ab ejus crassitudine"; sense omnino incorporea. Ours = plate, not patched.

@@ -63,6 +63,83 @@
    "find": "Intus autem, et nihilo minus\nluceat",
    "replace": "Intus autem, et nihilominus\nluceat",
    "why": "PLATE s262 112D (enlarged): \"et nihilomi-|nus\" is one word broken at the line end (u0196, g104, cur read nihilominus); the TEI splits it into two words nihilo minus. Words 2 -> 1."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0104D",
+   "find": "ignoscere debuerunt. Hic",
+   "replace": "ignescere debuerunt. Illic",
+   "why": "PLATE s262 (enlarged, 300 dpi): col 104D, last line: the plate prints 'unde in ejus amore acrius ignescere debuerunt. Illic' (end of column; 105A then begins 'econtra in bonis'). TEI has ignoscere (e read as o) and Hic for Illic."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0114C",
+   "find": "sensus sui\nexiguitas augustet. Quoniam",
+   "replace": "sensus sui\nexiguitas angustet. Quoniam",
+   "why": "PLATE s262 (enlarged, 300 dpi): 114C, 2nd line from top of the column's lower third (enlarged 3x): 'sensus sui exiguitas angustet. Quoniam enim modo'. The TEI has augustet (n read as u)."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0124D",
+   "find": "bibamus,\neras enim moriemur?",
+   "replace": "bibamus,\ncras enim moriemur?",
+   "why": "PLATE s262 (enlarged, 300 dpi): 124D, last line of the column (enlarged 3x): '*Comedamus et bibamus, cras enim moriemur?* (I Cor. xv.)'. The TEI has eras (c read as e); Vulgate cras."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0129C",
+   "find": "omnibus magnalis suis",
+   "replace": "omnibus magnaliis suis",
+   "why": "PLATE s262 (enlarged, 300 dpi): 129C (enlarged 3x): the plate prints 'in omnibus magnaliis suis' (double i; Migne's own misprint for magnalibus). The TEI has magnalis. Our file follows the plate."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0143D",
+   "find": "temperatur cuigue amor",
+   "replace": "temperatur cuique amor",
+   "why": "PLATE s262 (enlarged 2.5x): 143D rubric of CAPUT IX reads 'temperatur cuique amor, et approbatio sui'. The TEI has the non-word cuigue (q read as g). Chunk 0031: the head occurs twice (front-matter heads line and the ## line), both changed."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0144B",
+   "find": "Propitiatorii nostri claritatis\ndignitatem quidem",
+   "replace": "Propitiatorii nostri claritas\ndignitatem quidem",
+   "why": "PLATE s262 (enlarged, 300 dpi): 144B (enlarged 2.5x): 'Propitiatorii nostri clari-|tas dignitatem quidem designat spiritalis naturae' (claritas, nominative, subject of designat). The TEI has claritatis."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0145A",
+   "find": "<div2>\n          <head>CAPUT X. <hi>Cum quanta animi aviditate debeant, vel soleant spirituales viri his novissimis contemplationum generibus inhiare.</hi> </head>\n\n<pb n=\"0145A\"/>\n<p>",
+   "replace": "<div2>\n<pb n=\"0145A\"/>\n          <head>CAPUT X. <hi>Cum quanta animi aviditate debeant, vel soleant spirituales viri his novissimis contemplationum generibus inhiare.</hi> </head>\n<p>",
+   "why": "PLATE s262 (viewed, sheet 143): CAPUT X is the first thing printed in column 145, directly under the running head, at the top of the A band; the TEI had the head at the end of 144D, before the anchor. Anchor moved above the head (class as 0077A, 0078A, 0086A, 0093A); no word touched. Brief item: the head at 0145A, checked."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0153A",
+   "find": "liceat\nvinhaerere",
+   "replace": "liceat\ninhaerere",
+   "why": "PLATE s262 (enlarged, 300 dpi): PLATE s262 153A: 'tanto jucundius liceat inhaerere' (line end 'iuhaerere' cut: 'in-|haerere' at line start). The TEI has the non-word vinhaerere (stray v)."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0172C",
+   "find": "millite, et considerate",
+   "replace": "mittite, et considerate",
+   "why": "PLATE s262 (enlarged, 300 dpi): PLATE s262 172C: '*In Cedar,* inquit, *mittite, et considerate vehementer*' (Jer. II; 172B just above has mittite). The TEI has the non-word millite (tt read as ll)."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0186C",
+   "find": "Ut quid superbie\nterra",
+   "replace": "Ut quid superbis\nterra",
+   "why": "PLATE s262 (enlarged, 300 dpi): PLATE s262 186C (italic, 2nd line of the quotation): *Ut quid superbis terra, et cinis?* (Eccli. X). The TEI has superbie (final e for s)."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0202A",
+   "find": "mysticorum\nintellectum sententiis",
+   "replace": "mysticorum\nintellectuum sententiis",
+   "why": "PLATE s262 (enlarged, 300 dpi): PLATE s262 202A line 12-13: 'et mysti- | corum intellectuum sententiis deaurari' (genitive plural intellectuum); TEI intellectum."
   }
  ]
 }

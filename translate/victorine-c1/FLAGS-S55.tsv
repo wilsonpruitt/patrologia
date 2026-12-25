@@ -3,3 +3,5 @@ chunk	col	kind	status	text
 0048	0183D	locator?	open	note (Psal. XLVI) : NO-MATCH in Ps 46; best elsewhere Ps 56 run6 (words before: misit de celo et liberauit me). Locator or Migne's reference may be off; CENSUS-NOTES.tsv.
 0048	0183D	locator?	open	note (ibid.) : NO-MATCH in Ps 46; best elsewhere Ps 56 run5 (words before: suam et ueritatem suam et eripuit animam meam). Locator or Migne's reference may be off; CENSUS-NOTES.tsv.
 0048	0184D	crux	open	Migne's own: Cant. 8:5 quoted "de desetor" (s262 enlarged: de deset-or, transposition for deserto); the same quotation at the next line end prints "de deser-". Reprints read deserto. TEI desetor = s262.
+0045	0176A	crux (ours = plate; not patched)	open	"divino igne succensus, it saepe in seipso": s262 prints "it saepe" (sense fit saepe or ita saepe)
+0048	0184D	crux (ours ~ plate; not patched)	open	"quae ascendit de desetor": line-end word printed on s262 as desetor/deselor (4x), sense deserto; 185A resumes "deliciis affluens"

@@ -1,2 +1,6 @@
 chunk	col	kind	status	text
 0038	0158C	locator?	open	note (Jac. V) : NO-MATCH in Jac 5; best elsewhere Jac 1 run8 (words before: apud quem non est transmutatio nec uicissitudinis obumbratio). Locator or Migne's reference may be off; CENSUS-NOTES.tsv.
+0039	0160D	crux (ours = plate; not patched)	open	"alius est qui ad utroque procedit": s262 prints ad utroque (sense ab utroque)
+0039	0162D	misprint (ours = plate; not patched)	open	"solus Flius (Patris videlicet sapientia)": s262 prints Flius for Filius
+0041	0165A	misprint (ours differs; plate wins by rule only if sense; NOT patched)	open	"montem nubes tunc tegit": s262 (enlarged 4x) prints "tunc legit" (l for t, no crossbar); ours tegit is the sense. Left as ours; s262 itself prints the fault
+0042	0169A	crux (ours = plate; not patched)	open	"ejusmodi domum Dei quidem cooperatione": s262 prints domum (sense donum); also "meipsum" 169B (sense te ipsum? plate prints meipsum)
