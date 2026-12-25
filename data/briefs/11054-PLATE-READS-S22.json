@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S22, Victorine bundle B14, 11054, chunks 0010-0013. All copies on disk are the 1879 reprint; our file follows another printing. The second and third copies (g37, u175) were opened by eye as line crops at the marker sites and at most places where our word and the reprint differ; not read whole.",
+  "series": "pl",
+  "volume": 175,
+  "scan": "raw/scans/victorine-b5/g135 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b5/g37, u175 (line crops at the named sites; OCR for the rest)",
+  "page_map": "translate/victorine-b5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0058B",
+      "to": "0058D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c57",
+      "source": "g135 c57.png read whole width by eye in six crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "58B from Gen. XLIV to the foot of the column (the rest is S21's). No Joseph after tulisset eos (58D), in all four copies. Supervenientes (58C) plain, g37 and u175 too. poena (?) printed so."
+    },
+    {
+      "from": "0059A",
+      "to": "0060D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c59",
+      "source": "g135 c59.png read whole width by eye in six crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "vivificatus (59A); Saul et Samuele (59B); vitam (59B); poten-tium (59C); no regionum (59D); judicabat (59D); Asper (60A). Seen in g37 and u175 too, except potentium and judicabat (g37 for the first; OCR for the rest)."
+    },
+    {
+      "from": "0061A",
+      "to": "0062D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c61",
+      "source": "g135 c61.png read whole width by eye in six crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "vastor in the lemma, pastor in the next line (61B); Delboren (61B); both in g37 and u175. Two forms miscenoth alike (61C). in Aegypto closed with a full stop (62A)."
+    },
+    {
+      "from": "0063A",
+      "to": "0064D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c63",
+      "source": "g135 c63.png read whole width by eye in six crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "in Aegypto (63C); vel eum tali (64D, OCR of the others; g37 shows tali); Per duo, scribendum est (64B) plain. Column 64 begins with (EXOD. X.)."
+    },
+    {
+      "from": "0065A",
+      "to": "0066D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c65",
+      "source": "g135 c65.png read whole width by eye in six crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "posset referri (65A), sicut et tibi (65D), Psalm. LXVIII (65B), et ipse quoque canerent (66A, g37 and u175 too), quia gentilis erat with a full stop (66C)."
+    },
+    {
+      "from": "0067A",
+      "to": "0068D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c67",
+      "source": "g135 c67.png read whole width by eye in six crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "ecce buccinam (67A); ad immunditiis (67B, g37 and u175 too); constat hoc ecce dictum (68A, g37 and u175 too); ad tertium (67D); privata ad Moysen (67D); hominis. Non concupisces (68C)."
+    },
+    {
+      "from": "0069A",
+      "to": "0070D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c69",
+      "source": "g135 c69.png read whole width by eye in six crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "questiones (69D); ut fit aurificium [auriphrigium] (70C); operatur una frons (70C) and avutam (70D) plain, g37 and u175 too; in pedibus arcae (70B) plain."
+    },
+    {
+      "from": "0071A",
+      "to": "0072B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c71",
+      "source": "g135 c71.png read whole width by eye in six crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "To the end of Exod. XXVIII (the rest is S23's). arca superiori and comburentis (71C) plain, g37 and u175 too; nuchhar, nuchhar, nucchhar (71A); urim and tumim in Hebrew type (72A); anoth adonay (72B); interpretabatur, celatoris (72B). The foot note (48*) is keyed at 72D, not in this range."
+    }
+  ]
+}

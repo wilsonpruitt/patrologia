@@ -18,3 +18,7 @@
 ## After S21 (coordinator): binds S22, S23
 - S21's names and terms (`cruces-S21.md`, end) bind. Its four markers CONFIRMED. The starred notes (38*, 48*) stand now as `[fn: * | ...]` and take an `[nt:]` like the rest.
 - 53D, 55B, 50C, 55D: cruxes only, as S21 has them.
+
+## After S22 (coordinator): binds S23
+- S22's terms (`cruces-S22.md`) bind: sacrifice, oblation, burnt offering, immolate, gridiron, net, hearth, fine flour, firstfruits. The other words of offering (*hostia, victima, libamen, libatio*) are yours to settle, one English each.
+- 59C *potantium* is ours and right (setup's patch withdrawn). Look at every letter patch of setup in YOUR range with the same suspicion: ours may be the better reading.

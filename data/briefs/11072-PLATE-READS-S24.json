@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S24, Victorine bundle B16 De arca Noe morali, chunks 0000-0004. b54 = the 1854 printing, which our file follows, read whole width by eye against our Latin word by word; u0176 = the 1879/80 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b7/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b7/u0176",
+  "page_map": "translate/victorine-b7/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "617",
+      "to": "617",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c617",
+      "source": "b54 c617.png whole width by eye, corners not in the picture strip read; page confirmed by its text and by PAGE-MAP; u0176 by OCR only",
+      "found": "Work begins in the lower band. Title, LIBRI IV., Prologue to saepe: letter for letter with our file. No foot note."
+    },
+    {
+      "from": "619",
+      "to": "620B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c619",
+      "source": "b54 c619.png whole width by eye, corners 619/620; u0176 c619.png read by eye beside it",
+      "found": "Letter for letter. quod ea sunt quae (pen-corrected in the scan to quot), difluere, stabilitet, revelari plain. No comma between concupiscentiam and profugus. No foot note."
+    },
+    {
+      "from": "621A",
+      "to": "622D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c621",
+      "source": "b54 c621.png whole width by eye, corners 621/622; u0176 c621.png read by eye beside it",
+      "found": "Letter for letter. novit cum diligit, utrum libet, nunc si secretum plain under the reader's pen marks; the reprint prints all three clean. Semicolon after vocavit nos in domo ejus as in our file. No foot note."
+    },
+    {
+      "from": "623A",
+      "to": "624D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c623",
+      "source": "b54 c623.png whole width by eye, corners 623/624; u0176 c623.png read by eye beside it",
+      "found": "Letter for letter. sun. Testamenta; cum plenitudo augeri possit; angelorum chorus; fine obnoxii; attinguntur. No foot note."
+    },
+    {
+      "from": "625A",
+      "to": "626D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c625",
+      "source": "b54 c625.png whole width by eye, corners 625/626; u0176 c625.png read by eye beside it",
+      "found": "Letter for letter. in te (0626C); hanc, arcam (0626B). No foot note."
+    },
+    {
+      "from": "627A",
+      "to": "628D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c627",
+      "source": "b54 c627.png whole width by eye, corners 627/628 (worn); u0176 c627.png read by eye beside it",
+      "found": "Letter for letter. in augustum (a pen stroke through the u; plain in the reprint), animilia, re divina, haec ratione, tria [duo] millia, tringinta. Question mark after portaret, semicolon after descenderet. No foot note."
+    },
+    {
+      "from": "629A",
+      "to": "630D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c629",
+      "source": "b54 c629.png whole width by eye, corners 629/630; u0176 c629.png read by eye beside it",
+      "found": "Words as our file. id est arca, id est majus, prodiagonio, ratetum, Ratenus, quatuor et semis unum, duo semis, Scripturarum, Quid dicis? A., Qui est hoc? NO stop after et quod ab initio at the foot of 630 (our file has one: patch). No foot note."
+    },
+    {
+      "from": "631A",
+      "to": "632D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c631",
+      "source": "b54 c631.png whole width by eye, corners 631/632; u0176 c631.png read by eye beside it",
+      "found": "a avertice, Trininatis, Quod res inferiores, volatilli plain. contiguus (our file contignus: patch). a spiritualibus spirituali: spiritualibus ONCE (our file twice: patch). No foot note."
+    },
+    {
+      "from": "633A",
+      "to": "633A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c633",
+      "source": "b54 c633.png whole width by eye, corners 633/634; u0176 by OCR only",
+      "found": "Read to Jesum Christum, the end of this stint: letter for letter. The rest of the page is S25's. No foot note."
+    }
+  ]
+}

@@ -59,13 +59,6 @@
         },
         {
             "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
-            "col": "59C",
-            "find": "potantium",
-            "replace": "potentium",
-            "why": "PLATE (four 1879 reprints agree on potentium; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
-        },
-        {
-            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
             "col": "62A",
             "find": "abundatiam",
             "replace": "abundantiam",
