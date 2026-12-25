@@ -117,3 +117,7 @@ Where this section and the lines above differ, this section holds.
 - 760B *haec tuta, haec honesta ... vita*: one noun for the four: "this life becomes safe, this honorable ...".
 - 762B *habent* "include". 764A-B "is that which teaches". 765C *physicam ... reperit ..., describit*: the two verbs set apart, "found out among the Greeks, and Pliny describes among the Latins".
 **Points:** 760A *dicitur;* the semicolon dropped. 764D-765A *univocari. In inferioribus*: semicolon, as the infinitive hangs on *dicamus*. 765B-C "21; if thou wilt reckon".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0758D** *nihil vere simplex est*: "nothing in it" is ours. **0761B** *in formam redigit*: "brings into form".
+- **0768C** *disserendi*: `[cj: discendi]` set. **0769C** the heading lacks *suum* (the list has it). No marker in a heading.

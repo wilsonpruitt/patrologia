@@ -125,3 +125,7 @@ Where this section and the lines above differ, this section holds.
 - 773B "answered" stood twice; once now, inside the marks as printed.
 **Points:** 773D "it is enough for you: you have drunk". 774A two questions given their mark (*non verecundaris;* *in imo;*). 775C "that men mock thee?" 777D-778A "But what will the scholars ... they are?" 776A *amentiae; Oedippi*: comma (this file kept the semicolon, which cut the subject from its verb). 786A *sanxerunt; post*: comma.
 **Not changed:** *investigare* "investigate" is this stint's word and now the whole work's. *interpretes* interpreters (live 11061 translators).
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0772C** *ea*: the consolation. **0776A-B** Jerome's text: *Isocrates, Cleanthem, propter nimiam, dulcior melle*: `[cj:]` set; *revocare* has no verb: `[sic:]`. *Tersilochum* (Stesichorus): crux.
+- **0781D** *vivendi regulamque*: `[cj: et credendi regulam]` set (Isidore). **0783C** *multum discordet*: the version of the Seventy, not Daniel.

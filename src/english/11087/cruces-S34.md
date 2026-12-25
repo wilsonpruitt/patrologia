@@ -273,3 +273,8 @@ Where this section and the lines above differ, this section holds.
 - 753B *non uniformiter* "not uniformly". 753D-754D *fiunt*: "that makes 3".
 - 755B the relative *quae* is the form, not the spirit: "a visible form ..., which is impressed on the spirit and consists in the imagination"; *cujus* is quantity.
 **Points:** 754C two colons inside the clause (*profusa:*, *dispensanda:*) are commas.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0744B** *aut sic*: for *si* (Boethius); `[sic:]`. **0745B** *qua imitantur*: *quam*. Not marked. **0747B** *instrumentum*: perhaps *nutrimentum*. Not marked.
+- **0749B** *per imperitiam* lost before *disputandi*, **0749D** *discutiens* for *dissentiens* (Boethius): `[cj:]` set. **0751A** *illi* for *ipse*: `[cj:]` set. **0751C** *quod quia*: perhaps *quodque*. Not marked.
+- **0753A** *ut est, par, impar*: examples of abstract quantity, not of the accidents. **0753B** *ut magis ipsa*: Boethius *non magis*: `[cj:]` set, the reader is to know that the source says the reverse; *tractu*: `[cj: tactu]` set.

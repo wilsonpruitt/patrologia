@@ -98,3 +98,6 @@ Where this section and the lines above differ, this section holds.
 
 ## BLIND READ, 2026-12-25 (over the lines above where they differ)
 - **800A** *dispositiones ad invicem controversiis*: `[cj: dispositis]` set. **800B** *ullum*: `[sic:]`, for *illum*.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0791B** *de uno ad unum*: `[cj: de uno aut ad unum]`; **0792C** *tendit*: `[cj: redit]` set (Isidore). **0791C** *uno ac simplice*: Isidore *vero*. Not marked; it may be Hugh.

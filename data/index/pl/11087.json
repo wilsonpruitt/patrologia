@@ -1,0 +1,1727 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6047,
+  "textIdno": 11087,
+  "title": "Eruditio didascalica",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "740d",
+  "colLast": "838d",
+  "counts": {
+    "scripture": 89,
+    "fontes": 2,
+    "heads": 146,
+    "headnotes": 41,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "747c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. I",
+      "antecedentColumn": "747c",
+      "ibidResolved": true,
+      "column": "747d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III",
+      "column": "747d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.103",
+      "refDisplay": "Psal. CIII",
+      "column": "748a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.89",
+      "refDisplay": "Psal. LXXXIX",
+      "column": "754d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.35",
+      "refDisplay": "Psal. XXXV",
+      "column": "770d",
+      "chunk": 9
+    },
+    {
+      "refKey": "1Kgs.1",
+      "refDisplay": "III Reg. I",
+      "column": "775d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Job.3",
+      "refDisplay": "Job III",
+      "column": "782c",
+      "chunk": 13
+    },
+    {
+      "refKey": "Job.42",
+      "refDisplay": "Job XLII",
+      "column": "782c",
+      "chunk": 13,
+      "inline": true
+    },
+    {
+      "refKey": "Prov.31",
+      "refDisplay": "Prov. XXXI",
+      "column": "783b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Rev.1",
+      "refDisplay": "Apoc. I",
+      "column": "786c",
+      "chunk": 14
+    },
+    {
+      "refKey": "1Pet.5",
+      "refDisplay": "I Pet. V",
+      "column": "791a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.61",
+      "refDisplay": "Isai. LXI",
+      "column": "791b",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.44",
+      "refDisplay": "Isa. XLIV",
+      "column": "791c",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.13",
+      "refDisplay": "Isa. XIII",
+      "column": "792a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.14",
+      "refDisplay": "Isa. XIV",
+      "column": "792a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.13",
+      "refDisplay": "Isa. XIII",
+      "column": "792a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.19",
+      "refDisplay": "Isa. XIX",
+      "column": "792a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Ps.21",
+      "refDisplay": "Psal. XXI",
+      "column": "792c",
+      "chunk": 16
+    },
+    {
+      "refKey": "Gen.10",
+      "refDisplay": "Gen. X",
+      "column": "792d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Gen.11",
+      "refDisplay": "Gen. XI",
+      "column": "792d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "793a",
+      "chunk": 16
+    },
+    {
+      "refKey": "John.6",
+      "refDisplay": "Joan. VI",
+      "column": "793a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.14",
+      "refDisplay": "Isa. XIV.",
+      "column": "793b",
+      "chunk": 16
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "Matth. VI",
+      "column": "794d",
+      "chunk": 17
+    },
+    {
+      "refKey": "Matt.11",
+      "refDisplay": "Matth. XI",
+      "column": "795c",
+      "chunk": 17
+    },
+    {
+      "refKey": "Ps.70",
+      "refDisplay": "Psal. LXX.",
+      "column": "795d",
+      "chunk": 17
+    },
+    {
+      "refKey": "Ps.75",
+      "refDisplay": "Psal. LXXV",
+      "column": "796a",
+      "chunk": 17
+    },
+    {
+      "refKey": "Eccl.12",
+      "refDisplay": "Eccle. XII",
+      "column": "796b",
+      "chunk": 17
+    },
+    {
+      "refKey": "Eccl.12",
+      "refDisplay": "ibid.",
+      "antecedent": "Eccle. XII",
+      "antecedentColumn": "796b",
+      "ibidResolved": true,
+      "column": "796b",
+      "chunk": 17
+    },
+    {
+      "refKey": "Ps.18",
+      "refDisplay": "Psal. XVIII",
+      "column": "797a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Ps.33",
+      "refDisplay": "Psal. XXXIII",
+      "column": "797c",
+      "chunk": 18
+    },
+    {
+      "refKey": "1Pet.3",
+      "refDisplay": "I Petr. III",
+      "column": "798c",
+      "chunk": 18
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "801d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II",
+      "column": "801d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "802a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Ps.7",
+      "refDisplay": "Psal. VII",
+      "column": "802b",
+      "chunk": 20
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "804a",
+      "chunk": 20
+    },
+    {
+      "refKey": "Ezek.1",
+      "refDisplay": "Ezech. I",
+      "column": "804c",
+      "chunk": 20
+    },
+    {
+      "refKey": "Ezek.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Ezech. I",
+      "antecedentColumn": "804c",
+      "ibidResolved": true,
+      "column": "804c",
+      "chunk": 20
+    },
+    {
+      "refKey": "2Cor.3",
+      "refDisplay": "II Cor. III",
+      "column": "804c",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "804d",
+      "chunk": 20
+    },
+    {
+      "refKey": "Rev.5",
+      "refDisplay": "Apoc. V",
+      "column": "805d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "805d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Mic.5",
+      "refDisplay": "Mich. V",
+      "column": "805d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.86",
+      "refDisplay": "Psal. LXXXVI",
+      "column": "805d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "Psal. LXVII",
+      "column": "806a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.109",
+      "refDisplay": "Psal. CIX",
+      "column": "806a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.109",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. CIX",
+      "antecedentColumn": "806a",
+      "ibidResolved": true,
+      "column": "806a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Dan.7",
+      "refDisplay": "Dan. VII",
+      "column": "806a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "806b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Luc. I",
+      "antecedentColumn": "806b",
+      "ibidResolved": true,
+      "column": "806b",
+      "chunk": 21
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "806b",
+      "chunk": 21
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "806c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Sir.1",
+      "refDisplay": "Eccli. I",
+      "column": "807a",
+      "chunk": 21
+    },
+    {
+      "refKey": "2John.1.1",
+      "refDisplay": "II Joan. II",
+      "refKeyPrinted": "2John.2",
+      "corrected": true,
+      "correctionNote": "Migne prints (II Joan. II); the locus is 2John.1.1 (Vulgate numbering). Victorine B18, 2026-12-25.",
+      "column": "807a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Rom.16",
+      "refDisplay": "Rom. XVI",
+      "column": "807b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.10",
+      "refDisplay": "Psal. X",
+      "column": "807b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.56",
+      "refDisplay": "Psal. LVI",
+      "column": "807b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.102",
+      "refDisplay": "Psal. CII",
+      "column": "807b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.78",
+      "refDisplay": "Psal. LXXVIII",
+      "column": "807c",
+      "chunk": 22
+    },
+    {
+      "refKey": "Job.9",
+      "refDisplay": "Job IX",
+      "column": "807c",
+      "chunk": 22
+    },
+    {
+      "refKey": "Job.7",
+      "refDisplay": "Job VII",
+      "column": "807c",
+      "chunk": 22
+    },
+    {
+      "refKey": "Isa.4",
+      "refDisplay": "Isa. IV",
+      "column": "807d",
+      "chunk": 22
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "811c",
+      "chunk": 23
+    },
+    {
+      "refKey": "Ps.103",
+      "refDisplay": "Psal. CIII",
+      "column": "814a",
+      "chunk": 24
+    },
+    {
+      "refKey": "Ps.91",
+      "refDisplay": "Psal. XCI",
+      "column": "814b",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "814b",
+      "chunk": 24
+    },
+    {
+      "refKey": "Ps.142",
+      "refDisplay": "Psal. CXLII",
+      "column": "814d",
+      "chunk": 24
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isa. XL",
+      "column": "814d",
+      "chunk": 24
+    },
+    {
+      "refKey": "Ps.95",
+      "refDisplay": "Psal. XCV",
+      "column": "814d",
+      "chunk": 24
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "823b",
+      "chunk": 27
+    },
+    {
+      "refKey": "Matt.3",
+      "refDisplay": "Matth. III",
+      "column": "832c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Matt.3",
+      "refDisplay": "Matth. III",
+      "column": "833d",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ps.18",
+      "refDisplay": "Psal. XVIII",
+      "column": "836b",
+      "chunk": 33
+    },
+    {
+      "refKey": "1Cor.13",
+      "refDisplay": "I Cor. XIII",
+      "column": "836c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ps.102",
+      "refDisplay": "Psal. CII",
+      "column": "836c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ps.114",
+      "refDisplay": "Psal. CXIV",
+      "column": "836c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "836c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Jer.17",
+      "refDisplay": "Jer. XVII",
+      "column": "836c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Job.42",
+      "refDisplay": "Job XLII",
+      "column": "836c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Job.3",
+      "refDisplay": "Job III",
+      "column": "836d",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ps.95.2",
+      "refDisplay": "Psal. XC",
+      "refKeyPrinted": "Ps.90",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XC); the locus is Ps.95.2 (Vulgate numbering). Victorine B18, 2026-12-25.",
+      "column": "836d",
+      "chunk": 33
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "837a",
+      "chunk": 33
+    },
+    {
+      "refKey": "1Cor.1.24",
+      "refDisplay": "I Cor. II",
+      "refKeyPrinted": "1Cor.2",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Cor. II); the locus is 1Cor.1.24 (Vulgate numbering). Victorine B18, 2026-12-25.",
+      "column": "837a",
+      "chunk": 33
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "837a",
+      "chunk": 33
+    },
+    {
+      "refKey": "John.16.12-John.16.13",
+      "refDisplay": "Joan. XIV",
+      "refKeyPrinted": "John.14",
+      "corrected": true,
+      "correctionNote": "Migne prints (Joan. XIV); the locus is John.16.12-John.16.13 (Vulgate numbering). Victorine B18, 2026-12-25.",
+      "column": "837d",
+      "chunk": 34
+    },
+    {
+      "refKey": "Ps.95",
+      "refDisplay": "Psal. XCV",
+      "column": "838a",
+      "chunk": 34
+    },
+    {
+      "refKey": "Hos.6",
+      "refDisplay": "Osee. VI",
+      "column": "838a",
+      "chunk": 34
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "PERS. Sat. III, v. 83.",
+      "column": "746c",
+      "chunk": 1
+    },
+    {
+      "raw": "VIRG. in Bucol.",
+      "column": "769a",
+      "chunk": 9
+    }
+  ],
+  "heads": [
+    {
+      "la": "ERUDITIONIS DIDASCALICAE LIBRI SEPTEM",
+      "column": "740d",
+      "chunk": 0,
+      "en": "SEVEN BOOKS OF DIDASCALIC INSTRUCTION"
+    },
+    {
+      "la": "LIBER PRIMUS - DE STUDIO LEGENDI",
+      "column": "740d",
+      "chunk": 0,
+      "en": "BOOK ONE - ON THE STUDY OF READING"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "740d",
+      "chunk": 0,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "CAP. I. Duo esse praecipua, quibus ad scientiam quisque instruitur; et quae sit operis hujus materia.",
+      "column": "741",
+      "chunk": 0,
+      "en": "CHAP. I. That there are two chief things by which each man is instructed to knowledge; and what the matter of this work is."
+    },
+    {
+      "la": "CAP. II. De origine artium, et animae perfectione.",
+      "column": "741c",
+      "chunk": 0,
+      "en": "CHAP. II. On the origin of the arts, and the perfection of the soul."
+    },
+    {
+      "la": "CAP. III. Quod studium sapientiae philosophia sit.",
+      "column": "742d",
+      "chunk": 0,
+      "en": "CHAP. III. That philosophy is the study of wisdom."
+    },
+    {
+      "la": "CAP. IV. Triplicem esse vim animae, et solum hominem ratione praeditum.",
+      "column": "743b",
+      "chunk": 1,
+      "en": "CHAP. IV. That the force of the soul is threefold, and that man alone is endowed with reason."
+    },
+    {
+      "la": "CAP. V. Quae res ad philosophiam pertineant.",
+      "column": "744c",
+      "chunk": 1,
+      "en": "CHAP. V. What things pertain to philosophy."
+    },
+    {
+      "la": "CAP. VI. De ortu theoricae, practicae, mechanicae.",
+      "column": "745b",
+      "chunk": 1,
+      "en": "CHAP. VI. On the rise of the theoretical, the practical, the mechanical."
+    },
+    {
+      "la": "CAP. VII. De tribus rerum differentiis.",
+      "column": "745d",
+      "chunk": 1,
+      "en": "CHAP. VII. On the three differences of things."
+    },
+    {
+      "la": "CAP. VIII. De mundo superlunari et sublunari.",
+      "column": "746c",
+      "chunk": 2,
+      "en": "CHAP. VIII. On the superlunary and the sublunary world."
+    },
+    {
+      "la": "CAP. IX. In quo homo similis sit Deo.",
+      "column": "747a",
+      "chunk": 2,
+      "en": "CHAP. IX. In what man is like God."
+    },
+    {
+      "la": "CAP. X. De triplicibus operibus.",
+      "column": "747c",
+      "chunk": 2,
+      "en": "CHAP. X. On the threefold works."
+    },
+    {
+      "la": "CAP. XI. Quid sit natura.",
+      "column": "748c",
+      "chunk": 2,
+      "en": "CHAP. XI. What nature is."
+    },
+    {
+      "la": "CAP. XII. De ortu logicae",
+      "column": "749a",
+      "chunk": 3,
+      "en": "CHAP. XII. On the rise of logic"
+    },
+    {
+      "la": "CAP. XIII. Epilogus supradictorum.",
+      "column": "750d",
+      "chunk": 3,
+      "en": "CHAP. XIII. Epilogue of the things said above."
+    },
+    {
+      "la": "LIBER SECUNDUS",
+      "column": "752a",
+      "chunk": 3,
+      "en": "BOOK TWO"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "752a",
+      "chunk": 3,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "CAP. I. De discretione artium.",
+      "column": "752a",
+      "chunk": 3,
+      "en": "CHAP. I. On the distinction of the arts."
+    },
+    {
+      "la": "CAP. II. In quas partes dividatur philosophia.",
+      "column": "752b",
+      "chunk": 3,
+      "en": "CHAP. II. Into what parts philosophy is divided."
+    },
+    {
+      "la": "CAP. III. De theologia.",
+      "column": "752c",
+      "chunk": 4,
+      "en": "CHAP. III. On theology."
+    },
+    {
+      "la": "CAP. IV. De mathematica.",
+      "column": "753a",
+      "chunk": 4,
+      "en": "CHAP. IV. On mathematics."
+    },
+    {
+      "la": "CAP. V. De quaternario animae.",
+      "column": "753d",
+      "chunk": 4,
+      "en": "CHAP. V. On the quaternary of the soul."
+    },
+    {
+      "la": "CAP. VI. De quaternario corporis.",
+      "column": "754d",
+      "chunk": 4,
+      "en": "CHAP. VI. On the quaternary of the body."
+    },
+    {
+      "la": "CAP. VII. De quadrivio.",
+      "column": "755b",
+      "chunk": 4,
+      "en": "CHAP. VII. On the quadrivium."
+    },
+    {
+      "la": "CAP. VIII. De arithmetica.",
+      "column": "755c",
+      "chunk": 4,
+      "en": "CHAP. VIII. On arithmetic."
+    },
+    {
+      "la": "CAP. IX. De musica.",
+      "column": "755d",
+      "chunk": 4,
+      "en": "CHAP. IX. On music."
+    },
+    {
+      "la": "CAP. X. De Geometria.",
+      "column": "755d",
+      "chunk": 4,
+      "en": "CHAP. X. On Geometry."
+    },
+    {
+      "la": "CAP. XI. De astronomia.",
+      "column": "756a",
+      "chunk": 5,
+      "en": "CHAP. XI. On astronomy."
+    },
+    {
+      "la": "CAP. XII. De arithmetica.",
+      "column": "756b",
+      "chunk": 5,
+      "en": "CHAP. XII. On arithmetic."
+    },
+    {
+      "la": "CAP. XIII. De musica triplici.",
+      "column": "756b",
+      "chunk": 5,
+      "en": "CHAP. XIII. On threefold music."
+    },
+    {
+      "la": "CAP. XIV. De geometria.",
+      "column": "757a",
+      "chunk": 5,
+      "en": "CHAP. XIV. On geometry."
+    },
+    {
+      "la": "CAP. XV. De astronomia.",
+      "column": "757b",
+      "chunk": 5,
+      "en": "CHAP. XV. On astronomy."
+    },
+    {
+      "la": "CAP. XVI. Diffinitio quadrivii.",
+      "column": "757c",
+      "chunk": 5,
+      "en": "CHAP. XVI. Definition of the quadrivium."
+    },
+    {
+      "la": "CAP. XVII. De physica.",
+      "column": "757d",
+      "chunk": 5,
+      "en": "CHAP. XVII. On physics."
+    },
+    {
+      "la": "CAP. XVIII. Quid sit proprium uniuscujusque artis.",
+      "column": "758a",
+      "chunk": 5,
+      "en": "CHAP. XVIII. What is proper to each art."
+    },
+    {
+      "la": "CAP. XIX. Collatio supradictorum, et divisio theoricae.",
+      "column": "759a",
+      "chunk": 6,
+      "en": "CHAP. XIX. Comparison of the things said above, and division of the theoretical."
+    },
+    {
+      "la": "CAP. XX. Divisio practicae.",
+      "column": "759c",
+      "chunk": 6,
+      "en": "CHAP. XX. Division of the practical."
+    },
+    {
+      "la": "CAP. XXI. Divisio mechanicae in septem scientias.",
+      "column": "760a",
+      "chunk": 6,
+      "en": "CHAP. XXI. Division of the mechanical into seven sciences."
+    },
+    {
+      "la": "CAP. XXII. De lanificio.",
+      "column": "760c",
+      "chunk": 6,
+      "en": "CHAP. XXII. On wool-working."
+    },
+    {
+      "la": "CAP. XXIII. De armatura et fabrili.",
+      "column": "760d",
+      "chunk": 6,
+      "en": "CHAP. XXIII. On armature and the smith's craft."
+    },
+    {
+      "la": "CAP. XXIV. De navigatione.",
+      "column": "761b",
+      "chunk": 6,
+      "en": "CHAP. XXIV. On navigation."
+    },
+    {
+      "la": "CAP. XXV. De agricultura.",
+      "column": "761c",
+      "chunk": 6,
+      "en": "CHAP. XXV. On farming."
+    },
+    {
+      "la": "CAP. XXVI. De venatione.",
+      "column": "761d",
+      "chunk": 6,
+      "en": "CHAP. XXVI. On hunting."
+    },
+    {
+      "la": "CAP. XXVII. De medicina.",
+      "column": "762b",
+      "chunk": 7,
+      "en": "CHAP. XXVII. On medicine."
+    },
+    {
+      "la": "CAP. XXVIII. De theatrica scientia.",
+      "column": "762d",
+      "chunk": 7,
+      "en": "CHAP. XXVIII. On the science of theatrics."
+    },
+    {
+      "la": "CAP. XXIX. De logica quae est quarta pars philosophiae; et de grammatica.",
+      "column": "763b",
+      "chunk": 7,
+      "en": "CHAP. XXIX. On logic, which is the fourth part of philosophy; and on grammar."
+    },
+    {
+      "la": "CAP. XXX. De grammaticae divisione.",
+      "column": "763c",
+      "chunk": 7,
+      "en": "CHAP. XXX. On the division of grammar."
+    },
+    {
+      "la": "CAP. XXXI, De ratione disserendi.",
+      "column": "764a",
+      "chunk": 7,
+      "en": "CHAP. XXXI, On the method of discourse."
+    },
+    {
+      "la": "LIBER TERTIUS",
+      "column": "766a",
+      "chunk": 7,
+      "en": "BOOK THREE"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "766a",
+      "chunk": 7,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "CAP. I. De disciplina et ejus divisione.",
+      "column": "766a",
+      "chunk": 7,
+      "en": "CHAP. I. On discipline and its division."
+    },
+    {
+      "la": "CAP. II. De auctoribus artium.",
+      "column": "765c",
+      "chunk": 8,
+      "en": "CHAP. II. On the authors of the arts."
+    },
+    {
+      "la": "CAP. III. Quae artes praecipue legendae sint.",
+      "column": "768a",
+      "chunk": 8,
+      "en": "CHAP. III. What arts are chiefly to be read."
+    },
+    {
+      "la": "CAP. IV. De duobus generibus scripturarum.",
+      "column": "768c",
+      "chunk": 9,
+      "en": "CHAP. IV. On the two kinds of writings."
+    },
+    {
+      "la": "CAP. V. De artium cohaerentia.",
+      "column": "769c",
+      "chunk": 9,
+      "en": "CHAP. V. On the coherence of the arts."
+    },
+    {
+      "la": "CAP. VI. Unicuique arti quod est tribuendum esse.",
+      "column": "769c",
+      "chunk": 9,
+      "en": "CHAP. VI. That to each art is to be bestowed what is."
+    },
+    {
+      "la": "CAP. VII. Quid sit necessarium studentibus.",
+      "column": "770b",
+      "chunk": 9,
+      "en": "CHAP. VII. What is necessary to students."
+    },
+    {
+      "la": "CAP. VIII. De ingenio et memoria, quae duo pertinent ad naturam.",
+      "column": "770c",
+      "chunk": 9,
+      "en": "CHAP. VIII. On talent and memory, which two pertain to nature."
+    },
+    {
+      "la": "CAP. IX. De ordine legendi.",
+      "column": "771c",
+      "chunk": 9,
+      "en": "CHAP. IX. On the order of reading."
+    },
+    {
+      "la": "CAP. X. De modo legendi.",
+      "column": "772a",
+      "chunk": 10,
+      "en": "CHAP. X. On the manner of reading."
+    },
+    {
+      "la": "CAP. XI. De meditatione.",
+      "column": "772b",
+      "chunk": 10,
+      "en": "CHAP. XI. On meditation."
+    },
+    {
+      "la": "CAP. XII. De memoria.",
+      "column": "772d",
+      "chunk": 10,
+      "en": "CHAP. XII. On memory."
+    },
+    {
+      "la": "CAP. XIII. De disciplina.",
+      "column": "773b",
+      "chunk": 10,
+      "en": "CHAP. XIII. On discipline."
+    },
+    {
+      "la": "CAP. XIV. De humilitate.",
+      "column": "773c",
+      "chunk": 10,
+      "en": "CHAP. XIV. On humility."
+    },
+    {
+      "la": "CAP. XV. De studio quaerendi.",
+      "column": "775a",
+      "chunk": 11,
+      "en": "CHAP. XV. On the study of inquiry."
+    },
+    {
+      "la": "CAP. XVI. De quatuor reliquis praeceptis.",
+      "column": "776c",
+      "chunk": 11,
+      "en": "CHAP. XVI. On the four remaining precepts."
+    },
+    {
+      "la": "CAP. XVII. De quiete.",
+      "column": "776c",
+      "chunk": 11,
+      "en": "CHAP. XVII. On quiet."
+    },
+    {
+      "la": "CAP. XVIII. De scrutinio.",
+      "column": "776c",
+      "chunk": 11,
+      "en": "CHAP. XVIII. On scrutiny."
+    },
+    {
+      "la": "CAP. XIX. De parcitate.",
+      "column": "777a",
+      "chunk": 11,
+      "en": "CHAP. XIX. On frugality."
+    },
+    {
+      "la": "CAP. XX. De exsilio.",
+      "column": "778a",
+      "chunk": 11,
+      "en": "CHAP. XX. On exile."
+    },
+    {
+      "la": "LIBER QUARTUS",
+      "column": "778b",
+      "chunk": 11,
+      "en": "BOOK FOUR"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "778b",
+      "chunk": 11,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "CAP. I. De studio divinarum Scripturarum.",
+      "column": "778b",
+      "chunk": 11,
+      "en": "CHAP. I. On the study of the divine Scriptures."
+    },
+    {
+      "la": "CAP. II. De ordine et numero librorum.",
+      "column": "778c",
+      "chunk": 12,
+      "en": "CHAP. II. On the order and number of the books."
+    },
+    {
+      "la": "CAP. III. De auctoribus divinorum librorum.",
+      "column": "779d",
+      "chunk": 12,
+      "en": "CHAP. III. On the authors of the divine books."
+    },
+    {
+      "la": "CAP. IV. De bibliotheca.",
+      "column": "780b",
+      "chunk": 12,
+      "en": "CHAP. IV. On the library."
+    },
+    {
+      "la": "CAP. V. De Interpretibus.",
+      "column": "780d",
+      "chunk": 12,
+      "en": "CHAP. V. On the Interpreters."
+    },
+    {
+      "la": "CAP. VI. De auctoribus Novi Testamenti.",
+      "column": "781b",
+      "chunk": 12,
+      "en": "CHAP. VI. On the authors of the New Testament."
+    },
+    {
+      "la": "CAP. VII. Caetera esse apocrypha et quid sit apocryphum.",
+      "column": "781c",
+      "chunk": 12,
+      "en": "CHAP. VII. That the rest are apocryphal and what the apocryphal is."
+    },
+    {
+      "la": "CAP. VIII. Ratio divinorum librorum.",
+      "column": "782a",
+      "chunk": 13,
+      "en": "CHAP. VIII. The reason of the divine books."
+    },
+    {
+      "la": "CAP. IX. De Novo Testamento.",
+      "column": "784b",
+      "chunk": 13,
+      "en": "CHAP. IX. On the New Testament."
+    },
+    {
+      "la": "CAP. X. De canonibus Evangeliorum.",
+      "column": "784c",
+      "chunk": 14,
+      "en": "CHAP. X. On the canons of the Gospels."
+    },
+    {
+      "la": "CAP. XI. De canonibus conciliorum.",
+      "column": "785b",
+      "chunk": 14,
+      "en": "CHAP. XI. On the canons of the councils."
+    },
+    {
+      "la": "CAP. XII. Quatuor esse principales synodos.",
+      "column": "785c",
+      "chunk": 14,
+      "en": "CHAP. XII. That there are four principal synods."
+    },
+    {
+      "la": "CAP. XIII. Qui bibliothecas fecerunt.",
+      "column": "786c",
+      "chunk": 14,
+      "en": "CHAP. XIII. Who made libraries."
+    },
+    {
+      "la": "CAP. XIV. Quae scripturae sunt authenticae.",
+      "column": "786c",
+      "chunk": 14,
+      "en": "CHAP. XIV. What writings are authentic."
+    },
+    {
+      "la": "CAP. XV. Quae sint apocryphae scripturae.",
+      "column": "787b",
+      "chunk": 15,
+      "en": "CHAP. XV. What are the apocryphal writings."
+    },
+    {
+      "la": "CAP. XVI. Quaedam etymologiae dictionum ad lectionem pertinentium.",
+      "column": "788b",
+      "chunk": 15,
+      "en": "CHAP. XVI. Certain etymologies of terms pertaining to reading."
+    },
+    {
+      "la": "LIBER QUINTUS",
+      "column": "790a",
+      "chunk": 15,
+      "en": "BOOK FIVE"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "790a",
+      "chunk": 15,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "CAP. I. De quibusdam sacrae Scripturae proprietatibus praemonitio.",
+      "column": "790a",
+      "chunk": 15,
+      "en": "CHAP. I. A forewarning on certain properties of Holy Scripture."
+    },
+    {
+      "la": "CAP. II. De triplici intelligentia.",
+      "column": "789b",
+      "chunk": 15,
+      "en": "CHAP. II. On the threefold understanding."
+    },
+    {
+      "la": "CAP. III. Quod res etiam significent in divina Scriptura.",
+      "column": "790b",
+      "chunk": 16,
+      "en": "CHAP. III. That things also signify in divine Scripture."
+    },
+    {
+      "la": "CAP. IV. De septem regulis.",
+      "column": "791a",
+      "chunk": 16,
+      "en": "CHAP. IV. On the seven rules."
+    },
+    {
+      "la": "CAP. V. Quid studium impediat.",
+      "column": "793b",
+      "chunk": 17,
+      "en": "CHAP. V. What hinders study."
+    },
+    {
+      "la": "CAP. VI. Qui sit fructus divinae lectionis.",
+      "column": "794b",
+      "chunk": 17,
+      "en": "CHAP. VI. What the fruit of divine reading is."
+    },
+    {
+      "la": "CAP. VII. Quomodo legenda sit Scriptura divina ad correctionem morum.",
+      "column": "794c",
+      "chunk": 17,
+      "en": "CHAP. VII. How divine Scripture is to be read for the correction of conduct."
+    },
+    {
+      "la": "CAP. VIII. Lectionem esse incipientium, opus perfectorum, et quid monacho competat",
+      "column": "796b",
+      "chunk": 18,
+      "en": "CHAP. VIII. That reading is for beginners, work for the perfect, and what befits the monk"
+    },
+    {
+      "la": "CAP. IX. De quinque gradibus, quibus exercetur vita justorum.",
+      "column": "797a",
+      "chunk": 18,
+      "en": "CHAP. IX. On the five degrees, by which the life of the just is exercised."
+    },
+    {
+      "la": "CAP. X. De tribus generibus legentium seu lectorum.",
+      "column": "798a",
+      "chunk": 18,
+      "en": "CHAP. X. On the three kinds of those who read or readers."
+    },
+    {
+      "la": "LIBER SEXTUS",
+      "column": "798d",
+      "chunk": 18,
+      "en": "BOOK SIX"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "798d",
+      "chunk": 18,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "CAP. I. Quomodo legenda sit sacra Scriptura a quaerentibus scientiam in ea.",
+      "column": "799a",
+      "chunk": 18,
+      "en": "CHAP. I. How Holy Scripture is to be read by those who seek knowledge in it."
+    },
+    {
+      "la": "CAP. II. De ordine qui est in disciplinis.",
+      "column": "799a",
+      "chunk": 18,
+      "en": "CHAP. II. On the order which is in the disciplines."
+    },
+    {
+      "la": "CAP. III. De historia, et libris in ea legendis.",
+      "column": "799b",
+      "chunk": 19,
+      "en": "CHAP. III. On history, and the books to be read in it."
+    },
+    {
+      "la": "CAP. IV. De allegoria.",
+      "column": "802a",
+      "chunk": 20,
+      "en": "CHAP. IV. On allegory."
+    },
+    {
+      "la": "CAP. V. De tropologia et moralitate.",
+      "column": "805b",
+      "chunk": 21,
+      "en": "CHAP. V. On tropology and morality."
+    },
+    {
+      "la": "CAP. VI. De ordine librorum.",
+      "column": "805c",
+      "chunk": 21,
+      "en": "CHAP. VI. On the order of the books."
+    },
+    {
+      "la": "CAP. VII. De ordine narrationis.",
+      "column": "806c",
+      "chunk": 21,
+      "en": "CHAP. VII. On the order of narration."
+    },
+    {
+      "la": "CAP. VIII. De ordine expositionis.",
+      "column": "806d",
+      "chunk": 21,
+      "en": "CHAP. VIII. On the order of exposition."
+    },
+    {
+      "la": "CAP. IX. De littera.",
+      "column": "807a",
+      "chunk": 21,
+      "en": "CHAP. IX. On the letter."
+    },
+    {
+      "la": "CAP. X. De sensu.",
+      "column": "807c",
+      "chunk": 22,
+      "en": "CHAP. X. On the sense."
+    },
+    {
+      "la": "CAP. XI. De sententia.",
+      "column": "808c",
+      "chunk": 22,
+      "en": "CHAP. XI. On the meaning."
+    },
+    {
+      "la": "CAP. XII. De modo legendi.",
+      "column": "809a",
+      "chunk": 22,
+      "en": "CHAP. XII. On the manner of reading."
+    },
+    {
+      "la": "CAP. XIII. De meditatione cur nunc sit praetermittendum.",
+      "column": "809a",
+      "chunk": 22,
+      "en": "CHAP. XIII. On meditation, why it is now to be passed over."
+    },
+    {
+      "la": "CAP. XIV. Diffinitio trium remediorum philosophiam concernentium contra totidem mala, et de philosophiae altera divisione.",
+      "column": "809b",
+      "chunk": 22,
+      "en": "CHAP. XIV. Definition of the three remedies concerning philosophy against as many evils, and on another division of philosophy."
+    },
+    {
+      "la": "CAP. XV. De magica et partibus ejus.",
+      "column": "810b",
+      "chunk": 23,
+      "en": "CHAP. XV. On magic and its parts."
+    },
+    {
+      "la": "LIBER SEPTIMUS",
+      "column": "812b",
+      "chunk": 23,
+      "en": "BOOK SEVEN"
+    },
+    {
+      "la": "CAP. I. De tribus invisibilibus Dei, a quibus emanant omnia, quae sunt potentia, sapientia, benignitas.",
+      "column": "812b",
+      "chunk": 23,
+      "en": "CHAP. I. On the three invisible things of God, from which all things emanate, which are power, wisdom, kindness."
+    },
+    {
+      "la": "CAP. II. De immensitate divinae potentiae quam perspicimus ex creaturarum multitudine.",
+      "column": "813a",
+      "chunk": 23,
+      "en": "CHAP. II. On the immensity of the divine power which we perceive from the multitude of creatures."
+    },
+    {
+      "la": "CAP. III. De creaturarum magnitudine.",
+      "column": "813d",
+      "chunk": 24,
+      "en": "CHAP. III. On the magnitude of creatures."
+    },
+    {
+      "la": "CAP. IV. De earumdem pulchritudine in quatuor.",
+      "column": "813d",
+      "chunk": 24,
+      "en": "CHAP. IV. On the beauty of the same in four things."
+    },
+    {
+      "la": "CAP. V. De situ et dispositione rerum in loco.",
+      "column": "816b",
+      "chunk": 24,
+      "en": "CHAP. V. On the position and arrangement of things in place."
+    },
+    {
+      "la": "CAP. VI. De dispositione temporum.",
+      "column": "816d",
+      "chunk": 25,
+      "en": "CHAP. VI. On the arrangement of times."
+    },
+    {
+      "la": "CAP. VII. De ordine qui in unaquaque re consideratur ex dispositione partium.",
+      "column": "817b",
+      "chunk": 25,
+      "en": "CHAP. VII. On the order which is considered in each thing from the arrangement of its parts."
+    },
+    {
+      "la": "CAP. VIII. De omnifario rerum motu.",
+      "column": "818c",
+      "chunk": 25,
+      "en": "CHAP. VIII. On the manifold motion of things."
+    },
+    {
+      "la": "CAP. IX. De specie figurisque rerum.",
+      "column": "819a",
+      "chunk": 25,
+      "en": "CHAP. IX. On the appearance and the figures of things."
+    },
+    {
+      "la": "CAP. X. De iis quae, quia rara sunt, miranda sunt.",
+      "column": "819c",
+      "chunk": 25,
+      "en": "CHAP. X. On those things which, because they are rare, are to be wondered at."
+    },
+    {
+      "la": "CAP. XI. De iis quae, quia pulchra sunt, mirabilia.",
+      "column": "820a",
+      "chunk": 26,
+      "en": "CHAP. XI. On those things which, because they are beautiful, are wonderful."
+    },
+    {
+      "la": "CAP. XII. De rerum variis coloribus.",
+      "column": "820d",
+      "chunk": 26,
+      "en": "CHAP. XII. On the various colors of things."
+    },
+    {
+      "la": "CAP. XIII. De sensibilibus rerum qualitatibus.",
+      "column": "821b",
+      "chunk": 26,
+      "en": "CHAP. XIII. On the sensible qualities of things."
+    },
+    {
+      "la": "CAP. XIV. De utilitate rerum quadruplici.",
+      "column": "821d",
+      "chunk": 26,
+      "en": "CHAP. XIV. On the fourfold usefulness of things."
+    },
+    {
+      "la": "CAP. XV. De tribus similibus et quanta sit divini opificii supra humanum excellentia.",
+      "column": "822d",
+      "chunk": 27,
+      "en": "CHAP. XV. On the three like things and how great is the excellence of the divine workmanship above the human."
+    },
+    {
+      "la": "CAP. XVI. Quod inter tria invisibilia Dei, sapientia sit prima investiganda.",
+      "column": "823c",
+      "chunk": 27,
+      "en": "CHAP. XVI. That among the three invisible things of God, wisdom is the first to be investigated."
+    },
+    {
+      "la": "CAP. XVII. Quomodo per rationalem creaturam ostenditur rerum Creator esse aeternus.",
+      "column": "824d",
+      "chunk": 28,
+      "en": "CHAP. XVII. How through the rational creature it is shown that the Creator of things is eternal."
+    },
+    {
+      "la": "CAP. XVIII. Ex motu rerum quadruplici Creatoris quoque aeternitatem comprobari.",
+      "column": "826a",
+      "chunk": 28,
+      "en": "CHAP. XVIII. That from the fourfold motion of things the eternity of the Creator too is proved."
+    },
+    {
+      "la": "CAP. XIX. Quod rerum Creator unus est et immutabilis.",
+      "column": "826d",
+      "chunk": 29,
+      "en": "CHAP. XIX. That the Creator of things is one and immutable."
+    },
+    {
+      "la": "CAP. XX. Mutationem secundum quantitatem aut qualitatem Deo competere non posse.",
+      "column": "829a",
+      "chunk": 30,
+      "en": "CHAP. XX. That change according to quantity or quality cannot belong to God."
+    },
+    {
+      "la": "CAP. XXI. Ex anima rationali divinam ostendi posse Trinitatem.",
+      "column": "831a",
+      "chunk": 31,
+      "en": "CHAP. XXI. That from the rational soul the divine Trinity can be shown."
+    },
+    {
+      "la": "CAP. XXII. Quod in divinis Pater suam sapientiam propter eam ipsam diligit.",
+      "column": "832b",
+      "chunk": 31,
+      "en": "CHAP. XXII. That in things divine the Father cherishes his wisdom for its very self."
+    },
+    {
+      "la": "CAP. XXIII. In summa Trinitate mutuam esse dilectionem.",
+      "column": "833a",
+      "chunk": 31,
+      "en": "CHAP. XXIII. That in the highest Trinity the dilection is mutual."
+    },
+    {
+      "la": "CAP. XXIV. Summi Patris ad homines ut Filium suum audiant exhortatio, et per eam antedictorum probatio.",
+      "column": "833d",
+      "chunk": 32,
+      "en": "CHAP. XXIV. An exhortation of the highest Father to men that they hear his Son, and through it a proof of the things said before."
+    },
+    {
+      "la": "CAP. XXV. Quod ordo conditionis et cognitionis rerum e diverso se habeant.",
+      "column": "835a",
+      "chunk": 32,
+      "en": "CHAP. XXV. That the order of the creation and that of the cognition of things stand contrary to each other."
+    },
+    {
+      "la": "CAP. XXVI. De tribus diebus invisibilis lucis.",
+      "column": "835d",
+      "chunk": 33,
+      "en": "CHAP. XXVI. On the three days of invisible light."
+    },
+    {
+      "la": "CAP. XXVII. Quod dicti dies mystici prius in genere humano completi sint, et in nobis compleri debeant, et quomodo.",
+      "column": "837c",
+      "chunk": 34,
+      "en": "CHAP. XXVII. That the said mystical days were first completed in the human race, and ought to be completed in us, and how."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…illustratus respicit principium suum, et quam sit indecorum, agnoscit, ut extra se quidquam quaerat: cui quod ipse est, satis esse poterat. Scriptum legitur in tripode Apollinis: Γνῶθι σεαυτόν, id est",
+      "en": "… recognizes how uncomely it is that it should seek anything outside itself: whereas what it is itself was able to be enough for it. It is read, written on the tripod of Apollo: Γνῶθι σεαυτόν, that is,",
+      "column": "741d",
+      "chunk": 0
+    },
+    {
+      "la": "quia nimirum homo si non originis suae immemor esset, omne quod mutabilitati obnoxium est, quam sit nihil, agnosceret. Probata apud philosophos sententia",
+      "en": "because truly man, if he were not unmindful of his origin, would recognize how much of a nothing is all that is beholden to mutability. An opinion approved among the philosophers",
+      "column": "741d",
+      "chunk": 0
+    },
+    {
+      "la": "Et Timaeus Platonicus",
+      "en": "And the Timaeus of Plato",
+      "column": "741d",
+      "chunk": 0
+    },
+    {
+      "la": "…militudines trahens regyrat: et hoc est, quod eadem mens, quae universorum capax est, ex omni substantia atque natura, quo similitudinis repraesentet figuram coaptatur. Pythagoricum namque dogma erat,",
+      "en": "…the same mind, which is capable of all things together, is fitted together out of every substance and nature, that by this it may represent the figure of likeness. For it was a Pythagorean dogma, that",
+      "column": "742a",
+      "chunk": 0
+    },
+    {
+      "la": "… rerum omnium similitudo aliunde aut extrinsecus animae advenire credenda est, sed ipsa potius eam in se, et ex se nativa quadam potentia et propria virtute capit. Nam sicut Varro in Periphysion dicit",
+      "en": "…be believed to come to the soul from elsewhere or from outside, but rather it takes it in itself and out of itself by a certain native power and by its own virtue. For as Varro says in the Periphysion",
+      "column": "742b",
+      "chunk": 0
+    },
+    {
+      "la": "Primus omnium Pythagoras",
+      "en": "First of all men Pythagoras",
+      "column": "742d",
+      "chunk": 0
+    },
+    {
+      "la": "…inquisitionem surgat, difficile tamen ipsam, ut est, veritatem comprehendere queat. Philosophiam autem earum rerum, quae vere essent, suique immutabilem substantiam sortirentur, disciplinam constituit",
+      "en": "…t can with difficulty comprehend the truth itself, as it is. And he established philosophy as the discipline of those things which truly are, and have an immutable substance of their own for their lot",
+      "column": "743a",
+      "chunk": 0
+    },
+    {
+      "la": "autem",
+      "en": "moreover",
+      "column": "743a",
+      "chunk": 0
+    },
+    {
+      "la": "…ra vel disciplina agitur morum, verum etiam omnium humanorum actuum seu studiorum rationes non incongrue ad philosophiam pertinere dicemus. Secundum quam acceptionem sic philosophiam definire possumus",
+      "en": "… things or the discipline of conduct is treated, but also the reasons of all human acts or studies, not incongruously pertain to philosophy. According to this acceptation we can define philosophy thus",
+      "column": "745a",
+      "chunk": 1
+    },
+    {
+      "la": "… per se ad esse non veniunt, sed sunt opera naturae quae oriuntur super terram, sub lunari globo, movente igne artifice, qui vi quadam descendit in res sensibiles procreandas. De illis ergo dictum est",
+      "en": "…f nature, which arise upon the earth, beneath the lunar globe, moved by the artificer fire, which descends with a certain force for the procreating of sensible things. Of those, then, it has been said",
+      "column": "746a",
+      "chunk": 1
+    },
+    {
+      "la": "…em separantur; vel quae separata erant, conjungantur; vel quae hic erant, illuc transeant; vel quae nunc erant tunc subsistant, in quibus omnibus esse rerum nihil detrimenti patitur. De iis dictum est",
+      "en": "…were separated are joined together; or things which were here cross over to there; or things which were now, then subsist, in all which the being of things suffers no damage. Of these it has been said",
+      "column": "746b",
+      "chunk": 1
+    },
+    {
+      "la": "Quia vero jam toties naturam nominavimus: licet, ut ait Tullius,",
+      "en": "But because we have now so many times named nature: although, as Tullius says,",
+      "column": "748c",
+      "chunk": 2
+    },
+    {
+      "la": "…ujus ratione omnia formata sunt: et dicebant naturam esse unius cujusque rei primordialem causam suam: a qua non solum esse, sed etiam tale esse habeat. Huic significationi talis diffinitio assignatur",
+      "en": "…hings were formed: and they said that nature is the primordial cause of each thing: from which it has not only that it is, but also that it is such. To this signification such a definition is assigned",
+      "column": "748d",
+      "chunk": 2
+    },
+    {
+      "la": "Secundo modo naturam esse dicebant, proprium esse uniuscujusque rei cui significationi diffinitio assignatur",
+      "en": "In the second manner they said that nature is the proper being of each thing, to which signification the definition is assigned",
+      "column": "748d",
+      "chunk": 2
+    },
+    {
+      "la": "Secundum quam significationem dicere solemus: Natura est omnia ponderosa ad terram vergere, levia alta petere, ignem urere, aquam humectare. Tertia diffinitio talis est",
+      "en": "…cording to which signification we are wont to say: It is nature that all heavy things incline to the earth, light things reach for the heights, fire burns, water moistens. The third definition is such",
+      "column": "748d",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "751b",
+      "chunk": 3
+    },
+    {
+      "la": "Haec definitio magis ad etymologiam nominis spectat. φίλος enim Graece, *amor* dicitur Latine, σοφία, sapientia; et inde philosophia dicta est, id est, amor sapientiae. Quod autem additur,",
+      "en": "This definition looks more to the etymology of the name. For φίλος in Greek is called *love* in Latin, σοφία, wisdom; and hence philosophy was named, that is, the love of wisdom. But by what is added,",
+      "column": "751b",
+      "chunk": 3
+    },
+    {
+      "la": "…natura: cui quanto magis conformamur, tanto magis sapimus. Tunc enim in nobis incipit relucere, quod in ejus ratione semper fuit: quod quia in nobis transit, apud illum incommutabile consistit. Aliter",
+      "en": "… we are conformed to it, the more we are wise. For then there begins to shine again in us what in his reason always was: which, because in us it passes by, with him stands fast unchangeable. Otherwise",
+      "column": "751c",
+      "chunk": 3
+    },
+    {
+      "la": "…s dici potest, quae fit in subjecta materia et explicatur per operationem, ut architectura. Disciplina vero, quae in speculatione consistit et per solam explicatur ratiocinationem, ut logica. Aliter -",
+      "en": "…h is made in matter that lies under it and is unfolded through working, as architecture. But discipline, that which consists in speculation and is unfolded through reasoning alone, as logic. Otherwise",
+      "column": "752b",
+      "chunk": 3
+    },
+    {
+      "la": "quod magis convenit Christianis, qui saeculi ambitione calcata, conversatione disciplinali, similitudine futurae patriae vivunt. Aliter",
+      "en": "which rather befits Christians, who, having trodden under foot the ambition of the age, live in a disciplined manner of life, in the likeness of the country to come. Otherwise",
+      "column": "752b",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "752c",
+      "chunk": 4
+    },
+    {
+      "la": "Quae res ad speculationem Dei atque ad animi incorporalitatem considerationemque verae philosophiae indagatione componitur, quam, inquit, Graeci theologiam nominant. Dicta autem",
+      "en": "…ich matter is directed, by the searching of true philosophy, to the speculation of God, and to the incorporeality of the spirit and the consideration of it, and this, he says, the Greeks name theology",
+      "column": "752d",
+      "chunk": 4
+    },
+    {
+      "la": "…m, qui fata hominum in constellationibus ponunt: unde et hujusmodi mathematici appellati sunt. Quando autem *t* habet aspiratum, doctrinam sonat. Haec autem est, quae abstractam considerat quantitatem",
+      "en": "…the fates of men in the constellations: whence men of this sort too were called mathematicians. But when it has the *t* aspirated, it means teaching. Now this is that which considers abstract quantity",
+      "column": "753a",
+      "chunk": 4
+    },
+    {
+      "la": "enim",
+      "en": "moreover",
+      "column": "753a",
+      "chunk": 4
+    },
+    {
+      "la": "Cum igitur, ut supradictum est, ad mathematicam proprie pertineat abstractam attendere quantitatem: in partibus quantitatis species ejus quaerere oportet",
+      "en": "Since, then, as has been said above, it properly pertains to mathematics to attend to abstract quantity: it is in the parts of quantity that we ought to seek its species",
+      "column": "755b",
+      "chunk": 4
+    },
+    {
+      "la": "… utrumque enim ad grammaticam pertinet. Quidam dicunt grammaticam non esse partem philosophiae, sed quasi quoddam appendicium et instrumentum ad philosophiam. De ratione autem disserendi Boetius dicit",
+      "en": "…iting, for both pertain to grammar. Some say that grammar is not a part of philosophy, but as it were a certain appendage and an instrument for philosophy. But of the method of discourse Boethius says",
+      "column": "763c",
+      "chunk": 7
+    },
+    {
+      "la": "…vis quaedam naturaliter animo insita per se valens. Ingenium a natura proficiscitur, usu juvatur, immoderato labore retunditur, et temperato acuitur exercitio. Unde satis eleganter a quodam dictum est",
+      "en": "…aving its strength by itself. Talent sets out from nature, is helped by use, is blunted by unmeasured labor, and is sharpened by tempered exercise. Whence it was elegantly enough said by a certain man",
+      "column": "771c",
+      "chunk": 9
+    },
+    {
+      "la": "Sapiens, quidam cum de modo et forma discendi interrogaretur",
+      "en": "A certain wise man, when he was asked about the manner and form of learning",
+      "column": "773b",
+      "chunk": 10
+    },
+    {
+      "la": "Audierat puto quod dictum est",
+      "en": "He had heard, I think, what has been said",
+      "column": "773b",
+      "chunk": 10
+    },
+    {
+      "la": "…it vobis ipsum, philosophiae fontem potastis, sed utinam adhuc sitiretis! Rex post aurea pocula, de vase bibit testeo. Quid erubescitis? Platonem audistis, audietis et Chrysippum. In proverbio dicitur",
+      "en": "…ilosophy, but would that you still thirsted! The king, after golden cups, drinks from an earthen vessel. Why do you blush? You have heard Plato, you will hear Chrysippus too. In the proverb it is said",
+      "column": "774a",
+      "chunk": 10
+    },
+    {
+      "la": "…nia legit, non scripturam, non personam, non doctrinam spernit. Indifferenter ab omnibus quod sibi deesse videt, quaerit; nec quantum sciat, sed quantum ignoret considerat. Hinc illud Platonicum aiunt",
+      "en": "…no teaching. Without difference he seeks from all what he sees to be wanting to himself; and he considers not how much he knows, but how much he does not know. Hence that saying of Plato, as they tell",
+      "column": "774a",
+      "chunk": 10
+    },
+    {
+      "la": "…, ideo quantum mente et intelligentia a caeteris differrent, ipsa locorum distantia demonstrabant, ne una teneret habitatio, quos non eadem sociabat intentio. Quidam philosopho cuidam referebat dicens",
+      "en": "…ch they differed from the rest in mind and understanding, lest one habitation should hold those whom the same intention did not make companions. A certain man reported to a certain philosopher, saying",
+      "column": "775c",
+      "chunk": 11
+    },
+    {
+      "la": "Et ille",
+      "en": "And he",
+      "column": "775c",
+      "chunk": 11
+    },
+    {
+      "la": "inquit,",
+      "en": "he said,",
+      "column": "775c",
+      "chunk": 11
+    },
+    {
+      "la": "… tritior, processu temporis sapientior, et veterum studiorum dulcissimos fructus metit. Unde et sapiens ille vir Graeciae Themistocles cum repletis centum septem annis se mori cerneret, dixisse fertur",
+      "en": "…and reaps the sweetest fruits of its old studies. Whence that wise man of Greece too, Themistocles, when, after a full hundred and seven years, he perceived that he was dying, is reported to have said",
+      "column": "776a",
+      "chunk": 11
+    },
+    {
+      "la": "… apparent, et intus dulcedine plena sunt; unde constat quod merito tale vocabulum sortita sunt, quae sola sic a falsitatis contagione aliena inveniunt, ut nihil veritati contrarium continere probentur",
+      "en": "… which alone find things so alien [cj: *aliena inveniunt*; read *aliena inveniuntur*, \"are found so alien\"] from the contagion of falsity, that they are proved to contain nothing contrary to the truth",
+      "column": "778c",
+      "chunk": 11
+    },
+    {
+      "la": "…tum sanctum loquentes ad eruditionem nostri praecepta vivendi regulamque conscripserunt. Praeter haec alia volumina apocrypha nuncupantur. Apocrypha autem dicta, id est secreta, quia in dubium veniunt",
+      "en": "… *regulamque*; read *et credendi regulam*, \"and the rule of believing\"]. Besides these, other volumes are named apocryphal. And they are called apocrypha, that is, secret, because they come into doubt",
+      "column": "781d",
+      "chunk": 12
+    },
+    {
+      "la": "…em, sed excellentior valde est rerum significatio, quam vocum; quia hanc usus instituit, illam natura dictavit. Haec hominum vox est, illa vox Dei ad homines. Haec prolata perit, illa creata subsistit",
+      "en": "…e usage instituted the latter, nature dictated the former. The latter is the voice of men, the former is the voice of God to men. The latter, once uttered, perishes, the former, once created, subsists",
+      "column": "790c",
+      "chunk": 16
+    },
+    {
+      "la": "…ficit. Sed sciendum est quod in quolibet negotio duo sunt necessaria: opus videlicet, et ratio operis, quae ita sibi connexa sunt, ut alterum sine altero, aut inutile sit aut minus efficax. Verumtamen",
+      "en": "…ir whatever two things are necessary: work, namely, and the method of the work, which are so connected with each other, that the one without the other is either useless or less effectual. Nevertheless",
+      "column": "793c",
+      "chunk": 17
+    },
+    {
+      "la": "…Hi undecim magis ad historiam pertinere mihi videntur, exceptis his quos historiographos proprie appellamus. Si tamen hujus vocabuli significatione largius utimur, nullum est inconveniens, ut scilicet",
+      "en": "…seem to me rather to pertain to history, those excepted whom we properly call historiographers. Yet if we use the signification of this word more broadly, there is nothing unfitting in our saying that",
+      "column": "801a",
+      "chunk": 19
+    },
+    {
+      "la": "esse dicamus,",
+      "en": "is",
+      "column": "801a",
+      "chunk": 19
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}
