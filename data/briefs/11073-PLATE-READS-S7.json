@@ -1,0 +1,118 @@
+{
+  "_note": "Stint S7, Victorine tier B second run, B10 De arca Noe mystica. b54 = the 1854 printing, which our file follows, read first and whole; u0176 = the 1879/80 reprint, read whole beside it.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b2/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b2/u0176",
+  "page_map": "translate/victorine-b2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0681A",
+      "to": "0682D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c681",
+      "source": "b54 and u0176 c681.png, corners 681/682",
+      "found": "Superduco (our file superdueo). Foot note (7) Ductoris error., keyed after nomine Christi. No other note."
+    },
+    {
+      "from": "0683A",
+      "to": "0684D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c683",
+      "source": "b54 and u0176 c683.png, corners 683/684",
+      "found": "In cujus summitate (our file in). intersecante. Foot: none."
+    },
+    {
+      "from": "0685A",
+      "to": "0686D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c685",
+      "source": "b54 and u0176 c685.png, corners 685/686",
+      "found": "incipit a, d; Greek as our file, misplaced breathing in the plural icons. Foot: none."
+    },
+    {
+      "from": "0687A",
+      "to": "0688D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c687",
+      "source": "b54 and u0176 c687.png, corners 687/688; b54 at 600 dpi, u0176 and g05 for the years",
+      "found": "Bonus, Alexandrinus; ad incarnatione; lost clause at 0688D; years 1656, 292, 942, 473, 585. Foot: none."
+    },
+    {
+      "from": "0689A",
+      "to": "0690D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c689",
+      "source": "b54 and u0176 c689.png, corners 689/690",
+      "found": "nasci-mur over the line. Foot: none."
+    },
+    {
+      "from": "0691A",
+      "to": "0692D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c691",
+      "source": "b54 and u0176 c691.png, corners 691/692",
+      "found": "intrinsecus, vitutem, rigore, colore, angelos; prius present. Foot: none."
+    },
+    {
+      "from": "0693A",
+      "to": "0694D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c693",
+      "source": "b54 and u0176 c693.png, corners 693/694",
+      "found": "No fault. Foot: none."
+    },
+    {
+      "from": "0695A",
+      "to": "0696D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c695",
+      "source": "b54 and u0176 c695.png, corners 695/696",
+      "found": "aute, timor superbiae, eruditio Judae, ascen-ionum. Foot: none."
+    },
+    {
+      "from": "0697A",
+      "to": "0698D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c697",
+      "source": "b54 and u0176 c697.png, corners 697/698",
+      "found": "Propte. Foot: none."
+    },
+    {
+      "from": "0699A",
+      "to": "0700D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c699",
+      "source": "b54 and u0176 c699.png, corners 699/700",
+      "found": "et utroque latere aperitur, concupiescentiam, principe. Foot: none."
+    },
+    {
+      "from": "0701A",
+      "to": "0702D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c701",
+      "source": "b54 and u0176 c701.png, corners 701/702",
+      "found": "supponuntur, cordibus, thronum, ad Adam, diademate. Foot: none."
+    },
+    {
+      "from": "0703A",
+      "to": "0704A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c703",
+      "source": "b54 and u0176 c703.png, corners 703/704",
+      "found": "cuilibeat = cui libeat run together; decoram. Work ends at the head of the page; next is De vanitate mundi. Foot: none."
+    }
+  ]
+}
