@@ -1,0 +1,131 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11072 (Hugh, De arca Noe morali, PL 176), applied by chunk-work.mjs BEFORE the transform. 2026-12-25 Victorine bundle B16 setup (translate/victorine-b7/SETUP.md): title block and capitula heads from the plate; letter fixes where the 1854 original (b54, the control; the TEI follows it) differs from our file; the three LACUNA gaps of the TEI filled from the plate and the 1879 reprints. Faults that b54 itself prints are NOT patched (SETUP.md section 3); neither are reprint-only variants.",
+    "patches": [
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0617",
+            "find": "<div1>\n        <head>PROLOGUS.</head>\n<p>\n          <pb n=\"0617\"/>Cum sederem",
+            "replace": "<div1>\n<head>DE ARCA NOE MORALI. LIBRI IV.</head>\n<p><pb n=\"0617\"/></p>\n</div1>\n\n<div1>\n        <head>PROLOGUS.</head>\n<p>\nCum sederem",
+            "why": "PLATE b54 (1854 original, PDF p.309, = col 617/618): below the end of the preceding work and a heavy rule, the full-width title DE ARCA NOE MORALI. with LIBRI IV. in smaller type, then a short rule and PROLOGUS.; the TEI has none. Title = plain head of a section of its own (the page builder drops text before the first ## head; model 11544, 11073), LIBRI IV. type=book-title, the 0617 anchor kept in front of the title where the work begins on the page. One head with the printed lines joined (coordinator, as 11084)."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0619",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>Quae sit differentia",
+            "replace": "<p>\n CAP. I. <hi>Quae sit differentia",
+            "why": "PLATE b54: the capitula list of the book is ONE paragraph that begins \"CAP. I. ...\" (not a chapter I); the TEI made \"CAP. I.\" a head and put its title in the paragraph, so the page showed a second CAP. I. before CAP. PRIMUM. The list is kept as one paragraph under \"Cujus haec sunt capitula\" (model: 11073 patch 2)."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0635",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De arca sapientiae.</hi> --CAP. II.",
+            "replace": "<p>\n CAP. I. <hi>De arca sapientiae.</hi> --CAP. II.",
+            "why": "PLATE b54: the capitula list of the book is ONE paragraph that begins \"CAP. I. ...\" (not a chapter I); the TEI made \"CAP. I.\" a head and put its title in the paragraph, so the page showed a second CAP. I. before CAP. PRIMUM. The list is kept as one paragraph under \"Cujus haec sunt capitula\" (model: 11073 patch 2)."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0663",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>Ubi et ex quo aedificata sit arca",
+            "replace": "<p>\n CAP. I. <hi>Ubi et ex quo aedificata sit arca",
+            "why": "PLATE b54: the capitula list of the book is ONE paragraph that begins \"CAP. I. ...\" (not a chapter I); the TEI made \"CAP. I.\" a head and put its title in the paragraph, so the page showed a second CAP. I. before CAP. PRIMUM. The list is kept as one paragraph under \"Cujus haec sunt capitula\" (model: 11073 patch 2)."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0622C",
+            "find": "Isaias so\nvidisse",
+            "replace": "Isaias se\nvidisse",
+            "why": "PLATE b54 621/622 right column, \"Isaias se vidisse\" (second letter e; the last letter sits against the black edge of the scan); u0176 and u176 enlarged: se. so is no word and construes with nothing."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0633C",
+            "find": "libeurit",
+            "replace": "libuerit",
+            "why": "PLATE b54 633/634 left column: libuerit (crop read); reprints the same."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0635C",
+            "find": "cabitos",
+            "replace": "cubitos",
+            "why": "PLATE b54 635 col C: \"cubitos praesens saeculum designare\" (crop read)."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0640D",
+            "find": "ascendut.",
+            "replace": "ascendunt.",
+            "why": "PLATE b54 640 col D end: \"ascendunt.\" (crop read)."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0641B",
+            "find": "invisibli",
+            "replace": "invisibili",
+            "why": "PLATE b54 641 col B: \"cibo invisibili pascit\" (crop read)."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0643C",
+            "find": "morituti",
+            "replace": "morituri",
+            "why": "PLATE b54 643 col C: \"morituri fiunt\" (the printed r is thin and touches the i; enlarged, u0176 and u176 clearly morituri). morituti is no word."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0648D",
+            "find": "Quincunque",
+            "replace": "Quicunque",
+            "why": "PLATE b54 647/648 right column: \"Quicunque enim spiritualium bonorum\" (crop read); three reprints Quicunque."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0660C",
+            "find": "spiritulia",
+            "replace": "spiritualia",
+            "why": "PLATE b54 659/660: \"sunt spiritualia, mala desideria carnalia\" (crop read)."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0673D",
+            "find": "naufragium, quod<LACUNA>\ntus est.",
+            "replace": "naufragium, quod\nintus est.",
+            "why": "PLATE b54 673/674 left column: the line after \"quod\" begins with two blotted letters then \"tus est.\" (enlarged: n/i smudged); u0176, u176, g05 all print \"quod intus est.\" The TEI marked a LACUNA here and lost the word."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0674A",
+            "find": "absorbetur.\n</LACUNA>",
+            "replace": "absorbetur.",
+            "why": "closes the LACUNA tag opened (and now removed) at 0673D; text unchanged."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0676D",
+            "find": "dum frequente<LACUNA>\nde eo",
+            "replace": "dum frequenter\nde eo",
+            "why": "PLATE b54 675/676 right column: line ends \"frequente\" followed by a speck where the r should stand (enlarged); u0176, u176, g05 all read \"frequenter de eo cogitamus\". TEI marked a LACUNA. The plate print is damaged here; flagged for the stint."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0677B",
+            "find": "quasi in arcam ingredimur.\n</LACUNA>",
+            "replace": "quasi in arcam ingredimur.",
+            "why": "closes the LACUNA tag opened at 0676D; text unchanged."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0680C",
+            "find": "ibi est, praesen<LACUNA>\nest,",
+            "replace": "ibi est, praesens\nest,",
+            "why": "PLATE b54 679/680 right column: line ends \"praesen\" with the last letter lost against the edge (enlarged); u0176, u176, g05 read \"praesens\". TEI marked a LACUNA."
+        },
+        {
+            "work": "11072 Hugh, De arca Noe morali (PL 176)",
+            "col": "0680D",
+            "find": "Quam, etc.\n\n</LACUNA>",
+            "replace": "Quam, etc.\n",
+            "why": "closes the LACUNA tag opened at 0680C; text unchanged."
+        }
+    ]
+}

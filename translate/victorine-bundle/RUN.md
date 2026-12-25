@@ -16,6 +16,11 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 ## Log and spending
 | work | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|---|
+| B14 | 0.16 + | | | | |
 | B15 | 0.23 | | | | |
+| B16 | 0.16 | | | | |
 
 - **B15 SETUP DONE** (Sonnet; `translate/victorine-b6/SETUP.md`): 23 chunks, no notes, 10 patches, whole text compared line by line with s262, 259 flags all viewed. Coordinator: title is one head (*De praeparatione animi ad contemplationem, liber dictus Benjamin minor*), the heading of the volume part left out; other RULINGs YES. Stints S16-S19; notes `WORK-NOTES.md`.
+- **B14 SETUP, first pass** (Sonnet, 0.16M): not enough: pages seen in strips only, 301 flags not enlarged, Hebrew left out. **Second pass (Sonnet, `translate/victorine-b5/SETUP2-BRIEF.md`): RUNNING.** 32 foot notes recovered. Ruling: Hebrew restored from the plate. Stints will be S20-S23.
+- **B16 SETUP DONE** (Sonnet): 24 chunks, 18 patches, three lacunae of our file filled from the plate, 347 flags viewed; no figure of the ark printed. ⚠ Only 617-626 compared line by line: the stints do the rest (`translate/victorine-b7/WORK-NOTES.md`). Stints renumbered S24-S28. RULINGs YES; title one head; chunker `--target 1300 --max 1600`.
+- **B17 setup (Sonnet): RUNNING** (stints from S29).
