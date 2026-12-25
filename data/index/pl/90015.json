@@ -1,0 +1,295 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 90015,
+  "textIdno": 90015,
+  "title": "De divisione naturae, liber V",
+  "authors": [
+    "Joannes Scotus Erigena"
+  ],
+  "authorsDisplay": [
+    "John Scottus Eriugena"
+  ],
+  "series": "pl",
+  "volume": 122,
+  "colFirst": "859",
+  "colLast": "1022d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 41,
+    "headnotes": 3,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "INCIPIT LIBER QUINTUS.",
+      "column": "859",
+      "chunk": 0,
+      "en": "HERE BEGINS THE FIFTH BOOK ."
+    },
+    {
+      "la": "1.",
+      "column": "859",
+      "chunk": 0,
+      "en": "1."
+    },
+    {
+      "la": "2.",
+      "column": "862b",
+      "chunk": 1,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "865c",
+      "chunk": 2,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "868c",
+      "chunk": 3,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "870c",
+      "chunk": 3,
+      "en": "5."
+    },
+    {
+      "la": "6.",
+      "column": "871b",
+      "chunk": 4,
+      "en": "6."
+    },
+    {
+      "la": "7.",
+      "column": "874b",
+      "chunk": 5,
+      "en": "7."
+    },
+    {
+      "la": "8.",
+      "column": "876a",
+      "chunk": 6,
+      "en": "8."
+    },
+    {
+      "la": "9.",
+      "column": "881a",
+      "chunk": 7,
+      "en": "9."
+    },
+    {
+      "la": "10.",
+      "column": "881b",
+      "chunk": 7,
+      "en": "10."
+    },
+    {
+      "la": "11.",
+      "column": "882b",
+      "chunk": 7,
+      "en": "11."
+    },
+    {
+      "la": "12.",
+      "column": "883a",
+      "chunk": 8,
+      "en": "12."
+    },
+    {
+      "la": "13.",
+      "column": "883c",
+      "chunk": 8,
+      "en": "13."
+    },
+    {
+      "la": "14.",
+      "column": "885d",
+      "chunk": 9,
+      "en": "14."
+    },
+    {
+      "la": "15.",
+      "column": "887a",
+      "chunk": 9,
+      "en": "15."
+    },
+    {
+      "la": "16.",
+      "column": "887b",
+      "chunk": 9,
+      "en": "16."
+    },
+    {
+      "la": "17.",
+      "column": "888a",
+      "chunk": 10,
+      "en": "17."
+    },
+    {
+      "la": "18.",
+      "column": "889b",
+      "chunk": 10,
+      "en": "18."
+    },
+    {
+      "la": "19.",
+      "column": "890c",
+      "chunk": 11,
+      "en": "19."
+    },
+    {
+      "la": "20.",
+      "column": "892c",
+      "chunk": 12,
+      "en": "20."
+    },
+    {
+      "la": "21.",
+      "column": "897b",
+      "chunk": 13,
+      "en": "21."
+    },
+    {
+      "la": "22.",
+      "column": "898c",
+      "chunk": 13,
+      "en": "22."
+    },
+    {
+      "la": "23.",
+      "column": "899a",
+      "chunk": 14,
+      "en": "23."
+    },
+    {
+      "la": "24.",
+      "column": "907b",
+      "chunk": 16,
+      "en": "24."
+    },
+    {
+      "la": "25.",
+      "column": "910b",
+      "chunk": 17,
+      "en": "25."
+    },
+    {
+      "la": "26.",
+      "column": "916d",
+      "chunk": 19,
+      "en": "26."
+    },
+    {
+      "la": "27.",
+      "column": "921b",
+      "chunk": 20,
+      "en": "27."
+    },
+    {
+      "la": "28.",
+      "column": "931b",
+      "chunk": 23,
+      "en": "28."
+    },
+    {
+      "la": "29.",
+      "column": "935d",
+      "chunk": 24,
+      "en": "29."
+    },
+    {
+      "la": "30.",
+      "column": "938b",
+      "chunk": 25,
+      "en": "30."
+    },
+    {
+      "la": "31.",
+      "column": "941a",
+      "chunk": 26,
+      "en": "31."
+    },
+    {
+      "la": "32.",
+      "column": "949a",
+      "chunk": 28,
+      "en": "32."
+    },
+    {
+      "la": "33.",
+      "column": "950d",
+      "chunk": 29,
+      "en": "33."
+    },
+    {
+      "la": "34.",
+      "column": "952b",
+      "chunk": 29,
+      "en": "34."
+    },
+    {
+      "la": "35.",
+      "column": "953a",
+      "chunk": 30,
+      "en": "35."
+    },
+    {
+      "la": "36.",
+      "column": "960a",
+      "chunk": 32,
+      "en": "36."
+    },
+    {
+      "la": "37.",
+      "column": "984b",
+      "chunk": 39,
+      "en": "37."
+    },
+    {
+      "la": "38.",
+      "column": "992c",
+      "chunk": 41,
+      "en": "38."
+    },
+    {
+      "la": "39.",
+      "column": "1019a",
+      "chunk": 47,
+      "en": "39."
+    },
+    {
+      "la": "40.",
+      "column": "1021b",
+      "chunk": 48,
+      "en": "40."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…lo sermo esset: Hoc est initium figmenti Domini quod fecit, ut illudatur ab angelis ejus. Cui sententiae congruit, quod in Psalmo scriptum est: Draco hic, quem finxisti ad illudendum ei, nisi quod hic",
+      "en": "…ch he made, that it may be mocked by his angels. With which judgement that agrees which was written in the Psalm: This dragon, whom thou hast fashioned for the mocking of him, except that here he said",
+      "column": "927d",
+      "chunk": 22
+    },
+    {
+      "la": "dixit, non autem sicut ibi,",
+      "en": ", but not as there,",
+      "column": "927d",
+      "chunk": 22
+    },
+    {
+      "la": "…ibilia Dei per ea, quae facta sunt, intellecta conspiciuntur, sempiterna quoque ejus virtus et aeternitas;* seu, ut beatus Maximus dicit, exponens Gregorium Theologum in sermone de Nativitate dicentem",
+      "en": "…:20 *sempiterna quoque ejus virtus, et divinitas*, \"his everlasting power also, and divinity\"] or, as blessed Maximus says, expounding Gregory the Theologian, who says in the Discourse on the Nativity",
+      "column": "1005b",
+      "chunk": 43
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}
