@@ -1,0 +1,91 @@
+{
+ "_note": "Stint-scoped plate reads for 11541, stint S3 (Victorine tier B). Merge into data/plate-reads.json works.11541.reads[].",
+ "series": "pl",
+ "volume": 196,
+ "scan": "raw/scans/victorine-b1/pl196-s262/",
+ "page_map": "PDF page = (odd column + 127) / 2 (s262, 1855)",
+ "second_witness": "raw/scans/victorine-b1/pl196-u0196/ (1880), PDF page = (odd column + 45) / 2",
+ "reads": [
+  {
+   "from": "1207C",
+   "to": "1208D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p667 | u0196 p626",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1207 / 1208 read on both copies. No foot notes. B6 ends above the title (1207A-1208B), not ours. 1208CD 'Hi sunt gradus quibus interim toti intendere ad illam' CONFIRMED on both. 1880 'mundum' for modum."
+  },
+  {
+   "from": "1209A",
+   "to": "1210D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p668 | u0196 p627",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1209 / 1210 read on both copies. No foot notes. 1209C 'caedit' CONFIRMED on both. No letter difference from our file."
+  },
+  {
+   "from": "1211A",
+   "to": "1212D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p669 | u0196 p628",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1211 / 1212 read on both copies. No foot notes. 1212D s262 'miseran a' with the d fallen out, CONFIRMED; 1880 'miseranda'. 1211A 'unum sitit' stands in s262, absent in 1880. 1212A 'exercendo', 1211B 'exercitum' CONFIRMED."
+  },
+  {
+   "from": "1213A",
+   "to": "1214D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p670 | u0196 p629",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1213 / 1214 read on both copies. No foot notes. No difference from our file; 1880 'spiritualibus' at 1214A. All negatives of the page read."
+  },
+  {
+   "from": "1215A",
+   "to": "1216D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p671 | u0196 p630",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1215 / 1216 read on both copies. No foot notes. 1216B s262 'con tantiam' with the s fallen out, CONFIRMED; 1880 'constantiam'. Scripture lemmata at 1215A, 1215D, 1216D CONFIRMED word by word. 1215A 'eo quo' CONFIRMED."
+  },
+  {
+   "from": "1217A",
+   "to": "1218D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p672 | u0196 p631",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1217 / 1218 read on both copies. No foot notes. 1217B 'Legem in decore suo', 'quae dicitur', 'fontem vivum', 1217A 'Veni ad Libanum ... veni a Libano', 1217C Joan. V CONFIRMED on both. 1218B plate 'pereantque' on both, our file 'pareantque': PATCH. 1880: 'sit' for scit, omits 'ad' before animam."
+  },
+  {
+   "from": "1219A",
+   "to": "1220D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p673 | u0196 p632",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1219 / 1220 read on both copies. No foot notes. 1219B plate 'iterumque' in one word: PATCH. 1219B s262 'oculos' CONFIRMED (1880 'oculus'). 1219A 'temetipsum', 1219C 'volabunt et non deficient', Gen. XXXII 'Vidi Dominum' CONFIRMED. 1220D 'exteriori omnium' CONFIRMED on both. 1880: 'prophetas', 'si', 'reliquae', 'regnum', 'sit', omits est."
+  },
+  {
+   "from": "1221A",
+   "to": "1222D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p674 | u0196 p633",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1221 / 1222 read on both copies. No foot notes. 1221C 'lectionis', 1221D 'intelligi', 1222C 'voluntati' CONFIRMED on both. 1880 omits 'ad' at 1222B."
+  },
+  {
+   "from": "1223A",
+   "to": "1224D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p675 | u0196 p634",
+   "source": "raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2) and raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2), 300 dpi, viewed whole width at half size, both copies every page; native-resolution crops of s262 (and u0196 where it decides) at the sites named",
+   "found": "Corners 1223 / 1224 read on both copies. No foot notes. 1224C s262 'praeumptionem' CONFIRMED; 1880 'praesumptionem'. 1224B 'timentes ac morientes' CONFIRMED. Running head of s262 reads PARS III. EPIST. ET MISCELL., an 1855 slip. Work ends 1224D on a rule."
+  }
+ ]
+}

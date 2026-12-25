@@ -1,0 +1,152 @@
+{
+ "_note": "Stint-scoped plate reads for 11090 (stint S2, victorine-b1). MERGE INTO data/plate-reads.json under works.11090. All three copies are the Garnier 1879/80 reprint (one setting); our TEI follows another printing not on disk.",
+ "11090": {
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b1/pl176-u0176/c<odd>.png (300 dpi), whole width, four column-bounded crops a page",
+  "page_map": "PDF page = (odd col + 13)/2 (u0176), + 23 (g05), + 17 (u176); corners read first on every page of u0176 and u176, all as mapped",
+  "second_witness": "pl176-u176: corners of every page; pl176-u176 and pl176-g05: foot of every page, and a line crop of every marker site and real difference",
+  "reads": [
+   {
+    "page": "u0176 p482",
+    "cols": [
+     "951",
+     "952"
+    ],
+    "from": "951C",
+    "to": "952D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "951 (0951C) and 952: lower half only, B9 begins under its title. nisi, ad fluendum, Hameris levæ as our file. No foot notes."
+   },
+   {
+    "page": "u0176 p483",
+    "cols": [
+     "953",
+     "954"
+    ],
+    "from": "953A",
+    "to": "954D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "953-954. 0954A plate Hic, our file Ille. neque alienæ as our file. Reprint misprints: faciis, delectionis, faciam, infinam, solitariam. No foot notes."
+   },
+   {
+    "page": "u0176 p484",
+    "cols": [
+     "955",
+     "956"
+    ],
+    "from": "955A",
+    "to": "956D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "955-956. In si-|gnis et (our file est); debeat as our file; partibus (our file partubus). Reprint misprints: dice, diligat, absii, repue, illnm, eostergat, amore. No foot notes."
+   },
+   {
+    "page": "u0176 p485",
+    "cols": [
+     "957",
+     "958"
+    ],
+    "from": "957A",
+    "to": "958D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "957-958. addi-|tionem as our file; concedit, sponse, bono, ab obsequium, tibi vindicent; aut absent. No foot notes."
+   },
+   {
+    "page": "u0176 p486",
+    "cols": [
+     "959",
+     "960"
+    ],
+    "from": "959A",
+    "to": "960D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "959-960. quidam as our file; communiter (our file cummuniter); quod tibi, est, potest, tantum. No foot notes."
+   },
+   {
+    "page": "u0176 p487",
+    "cols": [
+     "961",
+     "962"
+    ],
+    "from": "961A",
+    "to": "962D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "961-962. immunito as our file; præconia (our file praecoma); Pulchra (our file Pulcrha). No foot notes."
+   },
+   {
+    "page": "u0176 p488",
+    "cols": [
+     "963",
+     "964"
+    ],
+    "from": "963A",
+    "to": "964D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "963-964. non ad alia, suppletu, myrtino, eligant as our file; sanctio, sortire, ubique. No foot notes."
+   },
+   {
+    "page": "u0176 p489",
+    "cols": [
+     "965",
+     "966"
+    ],
+    "from": "965A",
+    "to": "966D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "965-966. ediscere, ab mensam as our file; perfusa (our file perlusa); charitate across the break. No foot notes."
+   },
+   {
+    "page": "u0176 p490",
+    "cols": [
+     "967",
+     "968"
+    ],
+    "from": "967A",
+    "to": "968D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "967-968. quid non as our file; virtutum (our file vitutum); 0968A Et sæpe cum mihi (our file adds fecisti promo omnia). No foot notes."
+   },
+   {
+    "page": "u0176 p491",
+    "cols": [
+     "969",
+     "970"
+    ],
+    "from": "969A",
+    "to": "970D",
+    "depth": "full",
+    "date": "2026-12-24",
+    "corners_checked": true,
+    "source": "u0176 full; u176 and g05 at the sites",
+    "found": "969-970, B9 only (B4 title and prologue at the foot are S1's). nunc diligere, utquam as our file; Ex quo, minaris. No foot notes."
+   }
+  ]
+ }
+}
