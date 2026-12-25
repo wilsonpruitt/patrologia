@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S14, Victorine tier B fourth run, B13 De statu interioris hominis, chunks 0005-0009. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b4/u0196",
+  "page_map": "translate/victorine-b4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "1131D",
+      "to": "1132D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1131",
+      "source": "s262 c1131.png read whole width by eye, corners 1131/1132; u0196 c1131.png read by eye beside it",
+      "found": "1131D-1132D letter for letter with our file. modom (1132C) plain. Dominum with a capital. No question mark after privari potest (1132D). The upper part of 1131 is S13's. No foot note. 1880 (u0196): habuit for habebit, ut uno, donare, vel parte (ex out); modum."
+    },
+    {
+      "from": "1133A",
+      "to": "1134D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1133",
+      "source": "s262 c1133.png read whole width by eye, corners 1133/1134; u0196 c1133.png read by eye beside it",
+      "found": "Letter for letter with our file. acumen habet (1133D) plain; recte discretionis (1134C) plain; a semicolon after cum dicitur (1134B). No foot note. 1880 (u0196): opponit scientiam, De gemina errore; habet and recte as 1855."
+    },
+    {
+      "from": "1135A",
+      "to": "1136D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1135",
+      "source": "s262 c1135.png read whole width by eye, corners 1135/1136; u0196 c1135.png read by eye beside it",
+      "found": "Letter for letter with our file. Commas dare, judicium (1135A) and quartum, est, (1135A) as in our file. No foot note. 1880 (u0196): digno examinatione, qualitatatem, cumulos."
+    },
+    {
+      "from": "1137A",
+      "to": "1138D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1137",
+      "source": "s262 c1137.png read whole width by eye, corners 1137/1138; u0196 c1137.png read by eye beside it",
+      "found": "Letter for letter with our file. nosce, quod minus (1137C), diliculo, Psalm. XI (1138D) plain. No foot note. 1880 (u0196): Quem multa, Quid enim neget; nosce, quod, diliculo as 1855."
+    },
+    {
+      "from": "1139A",
+      "to": "1140D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1139",
+      "source": "s262 c1139.png read whole width by eye, corners 1139/1140; u0196 c1139.png read by eye beside it",
+      "found": "Letter for letter with our file. collocabantur (1139A), cui ... dictus est, ambigui caliginem (1139C) plain; full stop after deberet (1140A). No foot note. 1880 (u0196): ut vespere for fit, nihil quare, ab bonum; cui, ambigui, collocabantur as 1855."
+    },
+    {
+      "from": "1141A",
+      "to": "1142D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1141",
+      "source": "s262 c1141.png read whole width by eye, corners 1141/1142; u0196 c1141.png read by eye beside it",
+      "found": "Letter for letter with our file. a capite usque ad verticem (1141A), Visus (1141C) plain. Commas after tribuitur, facit (1142C), vitiorum (1142D). No foot note. 1880 (u0196): no real difference; Visus, a capite as 1855."
+    },
+    {
+      "from": "1143A",
+      "to": "1144C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1143",
+      "source": "s262 c1143.png read whole width by eye, corners 1143/1144; u0196 c1143.png read by eye beside it",
+      "found": "To the end of ch. XXXVI (1144C) letter for letter with our file. Aestuationem, cupidatis (1143A), novam, donatur (1143B) plain; et nisi voluntate (1144A-B) present. No foot note. 1880 (u0196): et out before nisi voluntate; cupidatis, novam, donatur, Aestuationem as 1855."
+    }
+  ]
+}

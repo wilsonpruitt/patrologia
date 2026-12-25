@@ -24,13 +24,6 @@
         },
         {
             "work": "11544",
-            "col": "1155C",
-            "find": "surget corpus\nspiritate",
-            "replace": "surget corpus\nspiritale",
-            "why": "PLATE s262 zoomed: spiritale (I Cor. xv); reprints spiritale; TEI spiritate."
-        },
-        {
-            "work": "11544",
             "col": "1157C",
             "find": "id quod\neum <note>(I Cor. XV)",
             "replace": "id quod\nsum <note>(I Cor. XV)",
@@ -63,6 +56,20 @@
             "find": "momentaneis alter nationibus",
             "replace": "momentaneis alternationibus",
             "why": "A gap inside one word on the plate (alter nationi-bus); there is no such pair of words. Letters unchanged. Coordinator's ruling 2026-12-25."
+        },
+        {
+            "work": "11544",
+            "col": "1154A",
+            "find": "dessiccando efficacissimus",
+            "replace": "dessiccandos efficacissimus",
+            "why": "PLATE s262 and u0196: humores dessiccandos efficacissimus (stint S15)."
+        },
+        {
+            "work": "11544",
+            "col": "1158A",
+            "find": "est cum veraciter accepisse",
+            "replace": "est eum veraciter accepisse",
+            "why": "PLATE s262 and all three reprints: eum, subject of accepisse (stint S15)."
         }
     ]
 }

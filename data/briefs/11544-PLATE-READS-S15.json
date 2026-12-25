@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S15, Victorine tier B fourth run, B13 De statu interioris hominis, chunks 0010-0015. s262 = the 1855 printing, which our file follows, read first and whole; u0196 = the 1880 reprint, read whole beside it. OCR of all four copies compared by script.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b4/u0196",
+  "page_map": "translate/victorine-b4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "1144C",
+      "to": "1144D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1143",
+      "source": "s262 and u0196 c1143.png, corners 1143/1144 (corners read on s262)",
+      "found": "Lower right column only (ch. XXXVII); the rest of the page is S14. operariis mercedis, gratia; plenae affectioni. Foot: none."
+    },
+    {
+      "from": "1145A",
+      "to": "1146D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1145",
+      "source": "s262 and u0196 c1145.png, corners 1145/1146",
+      "found": "Tract. II opens; retinens; vel incuriae; ad omnia, et sola vitia tria ista. 1880: redarguationis. Foot: none."
+    },
+    {
+      "from": "1147A",
+      "to": "1148D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1147",
+      "source": "s262 and u0196 c1147.png, corners 1147/1148",
+      "found": "As our file. 1880: hoc for hunc 1148C. Foot: none."
+    },
+    {
+      "from": "1149A",
+      "to": "1150D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1149",
+      "source": "s262 and u0196 c1149.png, corners 1149/1150",
+      "found": "confusione (1880 confessione) 1149B; deserimus per livorem, peccatum 1150D. Foot: none."
+    },
+    {
+      "from": "1151A",
+      "to": "1152D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1151",
+      "source": "s262 and u0196 c1151.png, corners 1151/1152",
+      "found": "cum vulnere invidiae, cum livore iracundiae; Tract. III opens. 1880: imprudentiam 1151B. Foot: none."
+    },
+    {
+      "from": "1153A",
+      "to": "1154D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1153",
+      "source": "s262 and u0196 c1153.png, corners 1153/1154",
+      "found": "dessiccandos 1154A (our file dessiccando: patch); efficassime 1154B; quo paulo superius; voluerint. Foot: none."
+    },
+    {
+      "from": "1155A",
+      "to": "1156D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1155",
+      "source": "s262 and u0196 c1155.png, corners 1155/1156",
+      "found": "ei si 1155A; spiritate 1155C (setup patched it to spiritale); sine ejus ducatu; nominis, spem, gratiae 1156B; in poenitenti 1156D (1880 praesenti). Foot: none."
+    },
+    {
+      "from": "1157A",
+      "to": "1158D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1157",
+      "source": "s262 and u0196 c1157.png, corners 1157/1158",
+      "found": "laborovi 1157C; delibatus 1157D; eum veraciter 1158A (our file cum: patch). 1880 turns gloriae / gratiae round at 1158A. Foot: none."
+    },
+    {
+      "from": "1159A",
+      "to": "1160B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c1159",
+      "source": "s262 and u0196 c1159.png, corners 1159/1160",
+      "found": "utilitatisque, eleo 1160B; the work ends above the double rule and the title of 11540. Foot: none."
+    }
+  ]
+}
