@@ -70,6 +70,20 @@
             "find": "quoties meditatie in",
             "replace": "quoties meditatio in",
             "why": "PLATE u0196, g104, cur: meditatio; s262 has a worn sort reading meditatic; TEI meditatie is a digitisation fault. Patched to meditatio (reprints, with s262's worn final sort)."
+        },
+        {
+            "work": "11528",
+            "col": "0042D",
+            "find": "indignatio corum",
+            "replace": "indignatio eorum",
+            "why": "PLATE s262, enlarged, and 1880: eorum (stint S18)."
+        },
+        {
+            "work": "11528",
+            "col": "0055D",
+            "find": "cognoscitur, in ipso vox",
+            "replace": "cognoscitur; in ipso vox",
+            "why": "PLATE s262, enlarged: a semicolon (stint S19)."
         }
     ]
 }

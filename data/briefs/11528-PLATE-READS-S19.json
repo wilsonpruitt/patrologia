@@ -1,0 +1,100 @@
+{
+  "_note": "Stint S19, Victorine bundle B15 Benjamin minor, chunks 0016-0022. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b6/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b6/u0196",
+  "page_map": "translate/victorine-b6/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0046B",
+      "to": "0046D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0045",
+      "source": "s262 c0045.png read by eye, each column in two crops at full scale, corners 45/46, against our Latin word by word with its points; u0196 c0045.png read whole beside it, in crops across both columns",
+      "found": "No difference. Col 46 above CAPUT LXV is S18's. 1880: a line dropped in 0046C (Sine bona voluntate omnino perire non potes). No foot note."
+    },
+    {
+      "from": "0047A",
+      "to": "0048D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0047",
+      "source": "s262 c0047.png read by eye, each column in two crops at full scale, corners 47/48, against our Latin word by word with its points; u0196 c0047.png read whole beside it, in crops across both columns",
+      "found": "No difference in the text as patched. Prius nos oportet; aquic-/rere, enlarged (0048A-B); ad hoc, et ad illa (0047A). 1880 aquic-/rere too. No foot note."
+    },
+    {
+      "from": "0049A",
+      "to": "0050D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0049",
+      "source": "s262 c0049.png read by eye, each column in two crops at full scale, corners 49/50, against our Latin word by word with its points; u0196 c0049.png read whole beside it, in crops across both columns",
+      "found": "No difference. sommiator (0049A); qui oderant, ordine confundere (0050A). 1880 the same. No foot note."
+    },
+    {
+      "from": "0051A",
+      "to": "0052D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0051",
+      "source": "s262 c0051.png read by eye, each column in two crops at full scale, corners 51/52, against our Latin word by word with its points; u0196 c0051.png read whole beside it, in crops across both columns",
+      "found": "No difference. investigare without a point (0051B, 1880 has one); sustollitur? (0051C); conspicit (0052A); amare est (0052B). 1880 the same. No foot note."
+    },
+    {
+      "from": "0053A",
+      "to": "0054D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0053",
+      "source": "s262 c0053.png read by eye, each column in two crops at full scale, corners 53/54, against our Latin word by word with its points; u0196 c0053.png read whole beside it, in crops across both columns",
+      "found": "No difference. se non quidem, isse; tertium quod (0053A); exigitur (0053B); illa quae; Prima est infra rationem, tertia (0053C); morae (0053D); acumini (0054B). 1880 the same. No foot note."
+    },
+    {
+      "from": "0055A",
+      "to": "0056D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0055",
+      "source": "s262 c0055.png read by eye, each column in two crops at full scale, corners 55/56, against our Latin word by word with its points; u0196 c0055.png read whole beside it, in crops across both columns",
+      "found": "ONE difference, of a point: cognoscitur; on s262 (0055D, enlarged), cognoscitur, in our file and in 1880: pending patch. habitavit (0055A); didicimus? (0055C); Greek gnoti seauton without theta, suis ipsius (0056A); duceri, edocere (0056B). 1880 the same words. No foot note."
+    },
+    {
+      "from": "0057A",
+      "to": "0058D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0057",
+      "source": "s262 c0057.png read by eye, each column in two crops at full scale, corners 57/58, against our Latin word by word with its points; u0196 c0057.png read whole beside it, in crops across both columns",
+      "found": "No difference. in monte tantum, (0057A); figurative (0057D); doemonio (0058A); comprehensibile, (Matth. xi) (0058C). 1880 the same; drops a line in 0058D. No foot note."
+    },
+    {
+      "from": "0059A",
+      "to": "0060D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0059",
+      "source": "s262 c0059.png read by eye, each column in two crops at full scale, corners 59/60, against our Latin word by word with its points; u0196 c0059.png read whole beside it, in crops across both columns",
+      "found": "No difference but the head Quoa (ours Quod, 0059C). ministerii (0059A); cognitionum (0060A). 1880 ministerii. No foot note."
+    },
+    {
+      "from": "0061A",
+      "to": "0062D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0061",
+      "source": "s262 c0061.png read by eye, each column in two crops at full scale, corners 61/62, against our Latin word by word with its points; u0196 c0061.png read whole beside it, in crops across both columns",
+      "found": "No difference in the text as patched. Dixi ... vocavi (0061A); conturbernium (0061B); supra, praeter rationem word by word (0061D); meditatio with a worn o (0062D). 1880 the same. No foot note."
+    },
+    {
+      "from": "0063A",
+      "to": "0064A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0063",
+      "source": "s262 c0063.png read by eye, each column in two crops at full scale, corners 63/64, against our Latin word by word with its points; u0196 c0063.png read whole beside it, in crops across both columns",
+      "found": "No difference. divinae revelatione (0064A). The work ends above the double rule; Benjamin major below is not ours. 1880 the same. No foot note."
+    }
+  ]
+}
