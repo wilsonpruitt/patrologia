@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S37, B18 Eruditio didascalica (Hugh), chunks 0015-0019. b54 = the 1854 printing, which our file follows; u0176, u176, g05 = the reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b9/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b9/u0176",
+ "page_map": "translate/victorine-b9/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0787B",
+   "to": "0788D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c787",
+   "source": "b54 c787.png read by eye in crops covering both text columns, corner numbers read; compared with our Latin; then fresh OCR of the page (b54 and u0176) set against our Latin by script; u0176 by eye only at the marked words",
+   "found": "Letter for letter. From CAP. XV down (the head of 787 is S36's). Names of the decree as in our file: Titius, Diogiae, Lusan, Chion, Fabatius, Nibianus, Julianus et Laciensis. a codicibus. No foot note."
+  },
+  {
+   "from": "0789A",
+   "to": "0790D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c789",
+   "source": "b54 c789.png read by eye in crops covering both text columns, corner numbers read; compared with our Latin; then fresh OCR of the page (b54 and u0176) set against our Latin by script; u0176 by eye only at the marked words",
+   "found": "Letter for letter. requaeritur (790A); 789D foot, solidita- under an ink blot, -tatem plain; apostolorum (790D). LIBER QUINTUS with a comma. No foot note."
+  },
+  {
+   "from": "0791A",
+   "to": "0792D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c791",
+   "source": "b54 c791.png read by eye in crops covering both text columns, corner numbers read; compared with our Latin; then fresh OCR of the page (b54 and u0176) set against our Latin by script; u0176 by eye only at the marked words",
+   "found": "Letter for letter. lapidem serpentem without a comma; admoventur; omnem, terram; intentionem; damnati; tendit; requiritur: all as ours. No foot note."
+  },
+  {
+   "from": "0793A",
+   "to": "0794D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c793",
+   "source": "b54 c793.png read by eye in crops covering both text columns, corner numbers read; compared with our Latin; then fresh OCR of the page (b54 and u0176) set against our Latin by script; u0176 by eye only at the marked words",
+   "found": "Letter for letter. labor- | inutilis at a line end (794A); juvari; doctrina exemplo, quando. No foot note."
+  },
+  {
+   "from": "0795A",
+   "to": "0796D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c795",
+   "source": "b54 c795.png read by eye in crops covering both text columns, corner numbers read; compared with our Latin; then fresh OCR of the page (b54 and u0176) set against our Latin by script; u0176 by eye only at the marked words",
+   "found": "Letter for letter. delectione, with a reader's mark (795D); Deus time (796B, 3x), u0176 Deum; Utilitas (796D). No foot note."
+  },
+  {
+   "from": "0797A",
+   "to": "0798D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c797",
+   "source": "b54 c797.png read by eye in crops covering both text columns, corner numbers read; compared with our Latin; then fresh OCR of the page (b54 and u0176) set against our Latin by script; u0176 by eye only at the marked words",
+   "found": "As our file except: perfectorum. with a full stop, ours a semicolon (patch); supradictum eum. No foot note."
+  },
+  {
+   "from": "0799A",
+   "to": "0800D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c799",
+   "source": "b54 c799.png read by eye in crops covering both text columns, corner numbers read; compared with our Latin; then fresh OCR of the page (b54 and u0176) set against our Latin by script; u0176 by eye only at the marked words",
+   "found": "Letter for letter. et ubi gestum sit; Magadan, quidam, ullum. LIBER SEXTUS with a comma. No foot note."
+  },
+  {
+   "from": "0801A",
+   "to": "0802A",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c801",
+   "source": "b54 c801.png read by eye in crops covering both text columns, corner numbers read; compared with our Latin; then fresh OCR of the page (b54 and u0176) set against our Latin by script; u0176 by eye only at the marked words",
+   "found": "Letter for letter. To the end of CAP. III (the rest is S38's). mortalitatis, t struck by a reader's pen, plain on u0176. No foot note."
+  }
+ ]
+}

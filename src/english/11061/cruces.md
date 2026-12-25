@@ -359,3 +359,4 @@ Within the same sentence the Jews are the besieged subject people, not an empire
 
 
 - **16D, 2026-12-25** *Hunc quidam Judaei Philonis esse affirmant*: "Some affirm this to be the work of Philo the Jew", not "Certain Jews affirm". Jerome's sentence, which Hugh repeats in the *Didascalicon* (PL 176.784A), has *Judaei Philonis* as one name (found by stint S36 of 11087).
+- **20D, 2026-12-25** *hanc usus instituit, illam natura dictavit*: *hanc* is the signification of words, just named, *illam* that of things: "the latter ... the former", not "the one ... the other", which pointed the wrong way.
