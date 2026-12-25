@@ -213,380 +213,380 @@ F211	0079A	insert	discedente	p	3	discedente (=)	NO	OPEN-NOT-VIEWED: b54 machine 
 F212	0080B	insert	SECUNDUS.	'U	2	SECUNDUS. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
 F213	0079	insert	principio	n	2	principio (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
 F214	0080C	insert	sit	j	2	sit (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F215	0081A	letters	Cui	Qui	2	Cui (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F216	0081C	letters	quomedo,	quomodo,	3	quomedo, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F215	0081A	letters	Cui	Qui	2	Cui (=)	yes	PASS2 plate view: plate Cui = TEI (0081A)
+F216	0081C	letters	quomedo,	quomodo,	3	quomedo, (=)	yes	PASS2 plate view: plate quomedo = TEI (0081C) printed
 F217	0081D	letters	II.--	IL	2	Il.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F218	0081D	letters	quoque	quo	3	quoque (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F219	0081A	insert	(Eccli.	1)	3	(Eccli. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F220	0081A	insert	(Gen.	1)	3	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F221	0083A	letters	dici	diei	2	dici (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F222	0083C	letters	dici	diei	2	dici (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F223	0083D	letters	Genesimi	Genesim	3	Genesimi (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F218	0081D	letters	quoque	quo	3	quoque (=)	yes	PASS2 plate view: plate quoque = TEI (0081D)
+F219	0081A	insert	(Eccli.	1)	3	(Eccli. (=)	yes	PASS2 plate view: plate (Eccli. I) = TEI
+F220	0081A	insert	(Gen.	1)	3	(Gen. (=)	yes	PASS2 plate view: plate (Gen. I) = TEI
+F221	0083A	letters	dici	diei	2	dici (=)	yes	PASS2 plate view: plate dici = TEI (0083A)
+F222	0083C	letters	dici	diei	2	dici (=)	yes	PASS2 plate view: plate dici = TEI (0083C)
+F223	0083D	letters	Genesimi	Genesim	3	Genesimi (=)	yes	PASS2 plate view: plate Genesimi = TEI (0083D), printed fault, no patch
 F224	0083D	letters	frustra	frusta	3	frustra (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
 F225	0083D	letters	CAP.	Car.	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F226	0083D	letters	eum	cum	3	eum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
 F227	0084A	letters	XXVIII)	xxvii).	2	xxvin).	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F228	0085A	letters	suo	SUMMA	3	suo (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F228	0085A	letters	suo	SUMMA	3	suo (=)	yes	PASS2 plate view: plate suo = TEI (0085A)
 F229	0086D	letters	excellentiae	excellenti:	2	excellenti:	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F230	0085B	insert	ut	p	2	ut (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F231	0087A	letters	cunctis	HUGONIS	3	cunctis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F230	0085B	insert	ut	p	2	ut (=)	yes	PASS2 plate view: plate ut = TEI (0085B)
+F231	0087A	letters	cunctis	HUGONIS	3	cunctis (=)	yes	PASS2 plate view: plate cunctis = TEI (0087A)
 F232	0087C	del	VII)		2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F233	0088B	letters	Tobiae,	Tobis,	2	Tobiz,	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F234	0088D	letters	etsi	si	2	etsi (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F235	0087A	insert	omnes	vir-	2	omnes (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F236	0087B	insert	(Ephes.	1)	3	(Ephes. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F237	0087D	insert	(Hebr.	1).	2	(Hebr. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F238	0088D	insert	quod,	et	2	quod, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F239	0088D	insert	(Coloss.	11)	3	(Coloss. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F240	0088D	insert	(Hebr.	1).	2	(Hebr. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F234	0088D	letters	etsi	si	2	etsi (=)	yes	PASS2 plate view: plate etsi = TEI (0088D)
+F235	0087A	insert	omnes	vir-	2	omnes (=)	yes	PASS2 plate view: plate omnes = TEI (0087A)
+F236	0087B	insert	(Ephes.	1)	3	(Ephes. (=)	yes	PASS2 plate view: plate (Ephes. I) = TEI
+F237	0087D	insert	(Hebr.	1).	2	(Hebr. (=)	yes	PASS2 plate view: plate (Hebr. I) = TEI
+F238	0088D	insert	quod,	et	2	quod, (=)	yes	PASS2 plate view: plate quod, = TEI (0088D)
+F239	0088D	insert	(Coloss.	11)	3	(Coloss. (=)	yes	PASS2 plate view: plate (Coloss. II) = TEI
+F240	0088D	insert	(Hebr.	1).	2	(Hebr. (=)	yes	PASS2 plate view: plate (Hebr. I) = TEI
 F241	0089	letters	--CAP.	CA».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F242	0089	letters	hominis.	hom	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F243	0089	letters	peccatum.	tum.—	3	peccatum. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F244	0089	letters	quae	qua	3	quae (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F243	0089	letters	peccatum.	tum.—	3	peccatum. (=)	yes	PASS2 plate view: plate peccatum. = TEI (0089 capitula)
+F244	0089	letters	quae	qua	3	quae (=)	yes	PASS2 plate view: plate quae = TEI
 F245	0089A	letters	quae	qu:	2	qui	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F246	0089B	letters	aquae	aqua	2	qua	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F247	0089C	letters	parlim	partim	2	parlim (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F248	0090A	letters	materia	materie	2	materia (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F249	0090C	letters	sexta.	secta.	2	sexta. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F250	0090C	letters	illos	illo	3	illos (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F251	0089A	insert	(Gen.	1),	3	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F252	0089B	insert	(cap.	1)	3	(cap, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F253	0090B	insert	etiam	Q	2	etiam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F254	0091B	letters	Sic	Sicut	2	Sic (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F255	0091B	letters	Signatum	natum	3	Signatum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F256	0091C	letters	Patri,	Patris,	3	Patri, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F247	0089C	letters	parlim	partim	2	parlim (=)	yes	PASS2 plate view: plate prints 'parlim' (worn italic t, reads as l) in the Ambrose hymn quotation; reprints partim; TEI = plate; FLAG crux (0089C), not patched (ruling 6)
+F248	0090A	letters	materia	materie	2	materia (=)	yes	PASS2 plate view: plate materia = TEI
+F249	0090C	letters	sexta.	secta.	2	sexta. (=)	yes	PASS2 plate view: plate sexta. = TEI
+F250	0090C	letters	illos	illo	3	illos (=)	yes	PASS2 plate view: plate illos = TEI
+F251	0089A	insert	(Gen.	1),	3	(Gen. (=)	yes	PASS2 plate view: plate (Gen. I) = TEI
+F252	0089B	insert	(cap.	1)	3	(cap, (=)	yes	PASS2 plate view: plate (cap. I) = TEI
+F253	0090B	insert	etiam	Q	2	etiam (=)	yes	PASS2 plate view: plate etiam = TEI
+F254	0091B	letters	Sic	Sicut	2	Sic (=)	yes	PASS2 plate view: plate Sic ut = TEI (0091B)
+F255	0091B	letters	Signatum	natum	3	Signatum (=)	yes	PASS2 plate view: plate Signatum = TEI
+F256	0091C	letters	Patri,	Patris,	3	Patri, (=)	yes	PASS2 plate view: plate Patri, = TEI (0091C)
 F257	0091C	letters	Patri.	Patris.	3	Pa	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F258	0091D	letters	quae	qui	3	quz	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F259	0091D	letters	sicut	sic	3	sic-	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F260	0092B	letters	aetate	state	3	:etate (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F261	0092B	letters	aetate	state	3	:etate (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F260	0092B	letters	aetate	state	3	:etate (=)	yes	PASS2 plate view: plate aetate = TEI
+F261	0092B	letters	aetate	state	3	:etate (=)	yes	PASS2 plate view: plate aetate = TEI
 F262	0092B	letters	CAP.	Car».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F263	0092D	letters	Deus	Deux	3	Deus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F264	0091B	insert	Dei	p	2	Dei (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F265	0091B	insert	imaginem	nem	3	imaginem (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F263	0092D	letters	Deus	Deux	3	Deus (=)	yes	PASS2 plate view: plate Deus = TEI
+F264	0091B	insert	Dei	p	2	Dei (=)	yes	PASS2 plate view: plate Dei = TEI
+F265	0091B	insert	imaginem	nem	3	imaginem (=)	yes	PASS2 plate view: plate imaginem = TEI
 F266	0091D	insert	sicut	ut	3	sic-	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F267	0092C	insert	(Gen.	11).	2	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F267	0092C	insert	(Gen.	11).	2	(Gen. (=)	yes	PASS2 plate view: plate (Gen. II). = TEI
 F268	0093A	letters	quae	qua	2	quis	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F269	0093C	letters	XVII)	xvi);	3	xvii); (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F269	0093C	letters	XVII)	xvi);	3	xvii); (=)	yes	PASS2 plate view: plate (Num. XVII) = TEI
 F270	0094A	neg1	non	nou	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F271	0094D	nonword	sensificantem	sensifioantem / sensiflcantem / sensifieantem	0	sensificantem (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F272	0093A	insert	esset	À	3	esset (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F272	0093A	insert	esset	À	3	esset (=)	yes	PASS2 plate view: plate esset = TEI
 F273	0094A	insert	Hieronymus	hoe	2	Hieronymy$	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F274	0094B	insert	(Gen.	11).	2	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F275	0095A	letters	esset	esse$	2	esset (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F274	0094B	insert	(Gen.	11).	2	(Gen. (=)	yes	PASS2 plate view: plate (Gen. II). = TEI
+F275	0095A	letters	esset	esse$	2	esset (=)	yes	PASS2 plate view: plate = TEI (p95/96)
 F276	0095A	neg1	non	nou	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F277	0095B	letters	nunquam	quam	2	nunquam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F277	0095B	letters	nunquam	quam	2	nunquam (=)	yes	PASS2 plate view: plate = TEI (p95/96)
 F278	0095D	letters	suae	sus	2	su:	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F279	0096A	neg1	ne	no	1	ne (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F280	0096B	letters	tentanti	tentati	3	tentanti (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F280	0096B	letters	tentanti	tentati	3	tentanti (=)	yes	PASS2 plate view: plate = TEI (p95/96)
 F281	0096D	letters	etsi	et	2	elsi	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F282	0096D	letters	Si	Sic	3	Si (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F283	0095B	insert	peccarent	nun-	2	peccarent (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F284	0096A	insert	serpentem.	p	2	serpentem. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F282	0096D	letters	Si	Sic	3	Si (=)	yes	PASS2 plate view: plate = TEI (p95/96)
+F283	0095B	insert	peccarent	nun-	2	peccarent (=)	yes	PASS2 plate view: plate = TEI (p95/96)
+F284	0096A	insert	serpentem.	p	2	serpentem. (=)	yes	PASS2 plate view: plate = TEI (p95/96)
 F285	0097B	letters	remuneraretur	remuneratur	3	remunerajui	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F286	0098B	neg1	non	on	2	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F287	0098B	letters	absolute	solute	3	absolute (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F287	0098B	letters	absolute	solute	3	absolute (=)	yes	PASS2 plate view: plate = TEI (p97/98)
 F288	0098C	letters	quaeri:	quiri:	2	quari	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F289	0097D	insert	Tim.	1).	3	Tim. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F290	0097D	insert	(cap.	ur.	2	(cap. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F291	0098B	insert	dicemus	ab(	2	dicemus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F292	0098C	insert	odio,	pres	3	odio, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F293	0098C	insert	hominem	nem	2	hominem (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F294	0099A	letters	sed	ed	3	sed (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F295	0099A	letters	habuisset,	habuisse,	3	habuisset, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F289	0097D	insert	Tim.	1).	3	Tim. (=)	yes	PASS2 plate view: plate = TEI (p97/98)
+F290	0097D	insert	(cap.	ur.	2	(cap. (=)	yes	PASS2 plate view: plate = TEI (p97/98)
+F291	0098B	insert	dicemus	ab(	2	dicemus (=)	yes	PASS2 plate view: plate = TEI (p97/98)
+F292	0098C	insert	odio,	pres	3	odio, (=)	yes	PASS2 plate view: plate = TEI (p97/98)
+F293	0098C	insert	hominem	nem	2	hominem (=)	yes	PASS2 plate view: plate = TEI (p97/98)
+F294	0099A	letters	sed	ed	3	sed (=)	yes	PASS2 plate view: plate = TEI (p99/100)
+F295	0099A	letters	habuisset,	habuisse,	3	habuisset, (=)	yes	PASS2 plate view: plate = TEI (p99/100)
 F296	0099B	nonword	tentanti		0	ientanti	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F297	0099B	letters	gratiae	grati,	2	gratie (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F297	0099B	letters	gratiae	grati,	2	gratie (=)	yes	PASS2 plate view: plate = TEI (p99/100)
 F298	0099B	neg1	non	nou	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F299	0099C	letters	gratiae,	grati$,	2	gratiz,	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F300	0100B	neg1	non	nou	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F301	0100D	letters	moreretur;	more-	3	moreretur; (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F302	0099C	insert	in	hoe	2	in (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F303	0100A	insert	velle	hoe	2	velle (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F304	0101A	letters	ei	et	3	ei (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F305	0101A	letters	vitae,	vit»,	2	vite, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F306	0101B	letters	CAP.	Car.	2	Cap. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F307	0102B	letters	quae	qua	2	qu:e (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F301	0100D	letters	moreretur;	more-	3	moreretur; (=)	yes	PASS2 plate view: plate = TEI (p99/100)
+F302	0099C	insert	in	hoe	2	in (=)	yes	PASS2 plate view: plate = TEI (p99/100)
+F303	0100A	insert	velle	hoe	2	velle (=)	yes	PASS2 plate view: plate = TEI (p99/100)
+F304	0101A	letters	ei	et	3	ei (=)	yes	PASS2 plate view: plate = TEI (p101/102)
+F305	0101A	letters	vitae,	vit»,	2	vite, (=)	yes	PASS2 plate view: plate = TEI (p101/102)
+F306	0101B	letters	CAP.	Car.	2	Cap. (=)	yes	PASS2 plate view: plate = TEI (p101/102)
+F307	0102B	letters	quae	qua	2	qu:e (=)	yes	PASS2 plate view: plate = TEI (p101/102)
 F308	0102C	del	A		3	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F309	0102D	letters	in	En-	2	in (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F309	0102D	letters	in	En-	2	in (=)	yes	PASS2 plate view: plate = TEI (p101/102)
 F310	0103B	letters	VII)	vir.	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F311	0103D	letters	amare,	mare,	3	amare, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F311	0103D	letters	amare,	mare,	3	amare, (=)	yes	PASS2 plate view: plate = TEI (p103/104)
 F312	0104A	letters	Potentiae	Potenti:	2	Potenti;	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F313	0104A	letters	Caeteris	teris	3	teris	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F314	0104B	letters	Sicuti	Sicut	3	Sicuti (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F315	0104C	letters	per	perse	2	per (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F316	0104C	letters	resurgere	surgere	3	resurgere (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F317	0104A	insert	utitur.	Ca	2	utitur. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F314	0104B	letters	Sicuti	Sicut	3	Sicuti (=)	yes	PASS2 plate view: plate = TEI (p103/104)
+F315	0104C	letters	per	perse	2	per (=)	yes	PASS2 plate view: plate = TEI (p103/104)
+F316	0104C	letters	resurgere	surgere	3	resurgere (=)	yes	PASS2 plate view: plate = TEI (p103/104)
+F317	0104A	insert	utitur.	Ca	2	utitur. (=)	yes	PASS2 plate view: plate = TEI (p103/104)
 F318	0105D	neg1	neque	meque	1	meque.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F319	0105D	letters	Marc.	Mare	2	Marc. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F320	0105D	letters	etsi	si	3	etsi (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F321	0106B	letters	quia	qui	3	quia (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F322	0106B	letters	CAP.	Ca».	2	Cap. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F323	0105D	insert	peccati	et	3	peccati (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F324	0107B	letters	sit	sitin	2	sit. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F325	0107C	letters	quaecunque	quicunque	2	quecunque (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F319	0105D	letters	Marc.	Mare	2	Marc. (=)	yes	PASS2 plate view: plate = TEI (p105/106)
+F320	0105D	letters	etsi	si	3	etsi (=)	yes	PASS2 plate view: plate = TEI (p105/106)
+F321	0106B	letters	quia	qui	3	quia (=)	yes	PASS2 plate view: plate = TEI (p105/106)
+F322	0106B	letters	CAP.	Ca».	2	Cap. (=)	yes	PASS2 plate view: plate = TEI (p105/106)
+F323	0105D	insert	peccati	et	3	peccati (=)	yes	PASS2 plate view: plate = TEI (p105/106)
+F324	0107B	letters	sit	sitin	2	sit. (=)	yes	PASS2 plate view: plate = TEI (p107/108)
+F325	0107C	letters	quaecunque	quicunque	2	quecunque (=)	yes	PASS2 plate view: plate = TEI (p107/108)
 F326	0107C	letters	auetoritatibus	auctoritatibus	3	auctoritatibus.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F327	0107D	letters	CAP.	Car.	3	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F328	0108B	neg1	non	noh	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F329	0108D	letters	novitate	novi-	3	novitate (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F330	0107D	insert	(Psal.	1).	3	(Psal. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F329	0108D	letters	novitate	novi-	3	novitate (=)	yes	PASS2 plate view: plate = TEI (p107/108)
+F330	0107D	insert	(Psal.	1).	3	(Psal. (=)	yes	PASS2 plate view: plate = TEI (p107/108)
 F331	0108B	insert	sancti.	c	3	sancii.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F332	0108C	insert	sed	p	3	sed (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F333	0109A	letters	cum	sum	2	cum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F332	0108C	insert	sed	p	3	sed (=)	yes	PASS2 plate view: plate = TEI (p107/108)
+F333	0109A	letters	cum	sum	2	cum (=)	yes	PASS2 plate view: plate = TEI (p109/110)
 F334	0110A	letters	CAP.	Car.	3	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F335	0110A	letters	Non	No»	2	Non (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F336	0110A	letters	XVIII)	xvii).	2	xviii). (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F337	0110C	letters	filii	fili	2	filii (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F335	0110A	letters	Non	No»	2	Non (=)	yes	PASS2 plate view: plate = TEI (p109/110)
+F336	0110A	letters	XVIII)	xvii).	2	xviii). (=)	yes	PASS2 plate view: plate = TEI (p109/110)
+F337	0110C	letters	filii	fili	2	filii (=)	yes	PASS2 plate view: plate = TEI (p109/110)
 F338	0110D	nonword	actualia		0	tualia	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F339	0111B	letters	videndum	vivendum	3	videndum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F340	0111C	letters	videndum	vivendum	3	videndum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F341	0111C	letters	affectionum	affectionem	3	affectionum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F339	0111B	letters	videndum	vivendum	3	videndum (=)	yes	PASS2 plate view: plate = TEI (p111/112)
+F340	0111C	letters	videndum	vivendum	3	videndum (=)	yes	PASS2 plate view: plate = TEI (p111/112)
+F341	0111C	letters	affectionum	affectionem	3	affectionum (=)	yes	PASS2 plate view: plate = TEI (p111/112)
 F342	0111D	letters	istotorum	istorum	3	isto1órua	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F343	0112C	letters	quaelibet	qualibet	2	qualdbet	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F344	0112D	letters	Non	No»	2	Von	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F345	0112C	insert	peccatum.	p	3	peccatum. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F346	0112D	insert	(Amos,	111).	2	(Amos, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F347	0113D	letters	appellatur,	appellantur,	3	appellatur, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F348	0113D	letters	omnes	om-	3	omnes (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F345	0112C	insert	peccatum.	p	3	peccatum. (=)	yes	PASS2 plate view: plate = TEI (p111/112)
+F346	0112D	insert	(Amos,	111).	2	(Amos, (=)	yes	PASS2 plate view: plate = TEI (p111/112)
+F347	0113D	letters	appellatur,	appellantur,	3	appellatur, (=)	yes	PASS2 plate view: plate = TEI (p113/114)
+F348	0113D	letters	omnes	om-	3	omnes (=)	yes	PASS2 plate view: plate = TEI (p113/114)
 F349	0113D	nonword	emanant.	emanant.Nec	0	emanant. (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F350	0114A	letters	propriae	propria	3	proprize	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F351	0114A	letters	attruibuit;	attribuit;	3	attruibuit; (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F352	0114C	letters	radix	radio	2	radix (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F351	0114A	letters	attruibuit;	attribuit;	3	attruibuit; (=)	yes	PASS2 plate view: plate = TEI (p113/114)
+F352	0114C	letters	radix	radio	2	radix (=)	yes	PASS2 plate view: plate = TEI (p113/114)
 F353	0114C	del	VI)		2	vij;	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F354	0114C	letters	At	Ad	3	At (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F354	0114C	letters	At	Ad	3	At (=)	yes	PASS2 plate view: plate = TEI (p113/114)
 F355	0114C	letters	excellentiae.	excellenti.	2	excellentia».	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F356	0114C	letters	CAP.	CA».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F357	0114C	letters	Quae	Qua	2	Que. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F358	0114C	letters	quae	qua	3	que (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F359	0114D	insert	(Apoc.	1).	2	(Apoc. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F360	0115B	letters	animae	anima	2	anime (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F361	0115C	letters	cessare	cesare	3	cessare (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F357	0114C	letters	Quae	Qua	2	Que. (=)	yes	PASS2 plate view: plate = TEI (p113/114)
+F358	0114C	letters	quae	qua	3	que (=)	yes	PASS2 plate view: plate = TEI (p113/114)
+F359	0114D	insert	(Apoc.	1).	2	(Apoc. (=)	yes	PASS2 plate view: plate = TEI (p113/114)
+F360	0115B	letters	animae	anima	2	anime (=)	yes	PASS2 plate view: plate = TEI (p115/116)
+F361	0115C	letters	cessare	cesare	3	cessare (=)	yes	PASS2 plate view: plate = TEI (p115/116)
 F362	0115C	neg1	non	nou	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F363	0116D	letters	positus	positas	3	posituis	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F364	0115A	insert	sapientiae;	tie;	2	sapienti;	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F365	0117	letters	tabulae.	tabulam.	2	tabule. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F366	0117	letters	--CAP.	Car.	2	Cap. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F367	0117A	letters	sacramentorum	sacramento.	3	sacramentorum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F368	0117A	letters	sacramento	mento	3	sacramento (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F369	0117A	letters	sacramentis,	mentis,	2	sacramentis, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F365	0117	letters	tabulae.	tabulam.	2	tabule. (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F366	0117	letters	--CAP.	Car.	2	Cap. (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F367	0117A	letters	sacramentorum	sacramento.	3	sacramentorum (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F368	0117A	letters	sacramento	mento	3	sacramento (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F369	0117A	letters	sacramentis,	mentis,	2	sacramentis, (=)	yes	PASS2 plate view: plate = TEI (p117/118)
 F370	0117B	letters	confert	confer,	3	fert	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F371	0117C	letters	mens	meus	3	mens (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F372	0118C	letters	dici	diei	2	dici (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F371	0117C	letters	mens	meus	3	mens (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F372	0118C	letters	dici	diei	2	dici (=)	yes	PASS2 plate view: plate = TEI (p117/118)
 F373	0118C	letters	gratiae	grati»	2	gratize	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F374	0117	insert	--CAP.	M.	2	Cap. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F375	0117	insert	De	sac	2	De (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F376	0117A	insert	sacramentorum	rum	3	sacramentorum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F377	0117A	insert	in	saera.	2	in (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F378	0118A	insert	desideraret,	co.	3	desideraret, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F374	0117	insert	--CAP.	M.	2	Cap. (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F375	0117	insert	De	sac	2	De (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F376	0117A	insert	sacramentorum	rum	3	sacramentorum (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F377	0117A	insert	in	saera.	2	in (=)	yes	PASS2 plate view: plate = TEI (p117/118)
+F378	0118A	insert	desideraret,	co.	3	desideraret, (=)	yes	PASS2 plate view: plate = TEI (p117/118)
 F379	0118B	insert	multum	in	3	multam	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F380	0119A	letters	legis	HUGONIS	3	legis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F380	0119A	letters	legis	HUGONIS	3	legis (=)	yes	PASS2 plate view: plate = TEI (p119/120)
 F381	0119A	letters	et	DE	3	el	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F382	0119A	letters	tempore	VICTORE	2	tempore (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F383	0119A	del	hoc		2	hoc (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F384	0119C	letters	est	et	3	est (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F385	0119D	del	dicens:		3	dicens (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F382	0119A	letters	tempore	VICTORE	2	tempore (=)	yes	PASS2 plate view: plate = TEI (p119/120)
+F383	0119A	del	hoc		2	hoc (=)	yes	PASS2 plate view: plate = TEI (p119/120)
+F384	0119C	letters	est	et	3	est (=)	yes	PASS2 plate view: plate = TEI (p119/120)
+F385	0119D	del	dicens:		3	dicens (=)	yes	PASS2 plate view: plate = TEI (p119/120)
 F386	0119D	letters	gratiae	gratis	2	gratize	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F387	0120A	letters	CAP.	Car.	2	Ca».	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F388	0120B	nonword	paedagogum,	peedagogum, / pzedagogum, / piedagogum,	0	p:edagogum, (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F389	0120B	letters	provisa	visa	3	provisa (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F389	0120B	letters	provisa	visa	3	provisa (=)	yes	PASS2 plate view: plate = TEI (p119/120)
 F390	0120C	letters	aeterna.	terna.	3	z:erna..	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F391	0120C	neg1	non	mon	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F392	0120D	letters	CAP.	Car.	2	Ca».	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F393	0120D	letters	tabulae.	tabula.	3	tabule. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F393	0120D	letters	tabulae.	tabula.	3	tabule. (=)	yes	PASS2 plate view: plate = TEI (p119/120)
 F394	0120D	nonword	praesignandam		0	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F395	0119C	insert	(Joan.	1);	3	(Joan. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F396	0119D	insert	(Joan.	11),	2	(Joan. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F397	0120C	insert	ut	p	3	ut. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F395	0119C	insert	(Joan.	1);	3	(Joan. (=)	yes	PASS2 plate view: plate = TEI (p119/120)
+F396	0119D	insert	(Joan.	11),	2	(Joan. (=)	yes	PASS2 plate view: plate = TEI (p119/120)
+F397	0120C	insert	ut	p	3	ut. (=)	yes	PASS2 plate view: plate = TEI (p119/120)
 F398	0121B	del	VIII)		2	vii).	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F399	0121B	letters	Ideo	Deo	3	Ideo (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F400	0121C	letters	qua	quare	3	qua (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F399	0121B	letters	Ideo	Deo	3	Ideo (=)	yes	PASS2 plate view: plate = TEI (p121/122)
+F400	0121C	letters	qua	quare	3	qua (=)	yes	PASS2 plate view: plate = TEI (p121/122)
 F401	0121C	letters	hcorporeus	corporeus	2	corporeus	yes	PATCHED -> corporeus (tei-patches/11091.json)
-F402	0121C	letters	ipsi	ipse	3	ipsi (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F402	0121C	letters	ipsi	ipse	3	ipsi (=)	yes	PASS2 plate view: plate = TEI (p121/122)
 F403	0121D	letters	XCVIII)	xcvi).	2	xcvin).	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F404	0121D	letters	(Exod.	(Eod.	2	(Exod. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F405	0121D	letters	est	idest	3	est (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F404	0121D	letters	(Exod.	(Eod.	2	(Exod. (=)	yes	PASS2 plate view: plate = TEI (p121/122)
+F405	0121D	letters	est	idest	3	est (=)	yes	PASS2 plate view: plate = TEI (p121/122)
 F406	0121D	letters	CAP.	Car.	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F407	0122B	letters	est	et	3	est (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F408	0122B	letters	sacrum	saerum	2	sacrum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F407	0122B	letters	est	et	3	est (=)	yes	PASS2 plate view: plate = TEI (p121/122)
+F408	0122B	letters	sacrum	saerum	2	sacrum (=)	yes	PASS2 plate view: plate = TEI (p121/122)
 F409	0122C	letters	tabulae.	tabula.	2	tabula.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F410	0122D	neg1	Non	No»	1	Non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F411	0122D	nonword	testimoninm	testimoniwm / testimonium / falsumtestimoniwm	0	testimoninm (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F412	0122D	letters	XXVII)	xxvi),	2	xxvii), (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F412	0122D	letters	XXVII)	xxvi),	2	xxvii), (=)	yes	PASS2 plate view: plate = TEI (p121/122)
 F413	0122D	nonword	augurari		0	augurari (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F414	0122D	nonword	scypho,		0	scypho, (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F415	0121D	insert	condidit,	dit,	2	con/lilit	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F416	0121D	insert	non	creatorem sed	2	non (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F417	0122A	insert	manu,	p	2	manu, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F418	0122D	insert	Esau.	Au.	2	Esau. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F419	0123B	del	hoc		3	hoc (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F416	0121D	insert	non	creatorem sed	2	non (=)	yes	PASS2 plate view: plate = TEI (p121/122)
+F417	0122A	insert	manu,	p	2	manu, (=)	yes	PASS2 plate view: plate = TEI (p121/122)
+F418	0122D	insert	Esau.	Au.	2	Esau. (=)	yes	PASS2 plate view: plate = TEI (p121/122)
+F419	0123B	del	hoc		3	hoc (=)	yes	PASS2 plate view: plate = TEI (p123/124)
 F420	0123B	letters	putat	putas	3	pulat	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F421	0123B	letters	sic	sit	3	sic (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F422	0123C	letters	se	si	3	se (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F423	0123D	del	dicit		3	dicit (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F421	0123B	letters	sic	sit	3	sic (=)	yes	PASS2 plate view: plate = TEI (p123/124)
+F422	0123C	letters	se	si	3	se (=)	yes	PASS2 plate view: plate = TEI (p123/124)
+F423	0123D	del	dicit		3	dicit (=)	yes	PASS2 plate view: plate = TEI (p123/124)
 F424	0123D	nonword	remuneratae,	renumerata, / suntrenumeratz, / suntrenumerata,	0	remunerate (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F425	0124B	neg1	Non	Nom	1	Non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F426	0124C	letters	mulierem	mulierum	2	mulierem (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F427	0124C	letters	Veteris	feris	2	Veteris (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F428	0124D	del	et		3	et (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F429	0124D	letters	Vetus	 Tes*«	2	Vetus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F430	0125A	letters	aeternis.	ternis.	2	:eternis. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F426	0124C	letters	mulierem	mulierum	2	mulierem (=)	yes	PASS2 plate view: plate = TEI (p123/124)
+F427	0124C	letters	Veteris	feris	2	Veteris (=)	yes	PASS2 plate view: plate = TEI (p123/124)
+F428	0124D	del	et		3	et (=)	yes	PASS2 plate view: plate = TEI (p123/124)
+F429	0124D	letters	Vetus	 Tes*«	2	Vetus (=)	yes	PASS2 plate view: plate = TEI (p123/124)
+F430	0125A	letters	aeternis.	ternis.	2	:eternis. (=)	yes	PASS2 plate view: plate = TEI (p125/126)
 F431	0125B	letters	aeque	:que	2	seque	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F432	0125B	neg1	non	nom	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F433	0126A	letters	prae	pr&	2	pr.e (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F433	0126A	letters	prae	pr&	2	pr.e (=)	yes	PASS2 plate view: plate = TEI (p125/126)
 F434	0126A	letters	XXII)	xxu);	2	xxn);	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F435	0126A	letters	CAP.	Car.	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F436	0125	nonword	Explicitus		0	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F437	0126B	insert	(Malach.	1).	3	(Malach. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F437	0126B	insert	(Malach.	1).	3	(Malach. (=)	yes	PASS2 plate view: plate = TEI (p125/126)
 F438	0127	letters	CAPITULA.	CAP	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F439	0127	letters	--CAP.	Car.	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F440	0127	letters	Quae	Qua	2	Quee.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F441	0127	letters	--CAP.	c	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F442	0127	nonword	adultorum		0	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F443	0127	letters	Qui	Qué	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F444	0128B	letters	sacramenta	sacrata	3	sacramenta (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F445	0128C	letters	nuntiata	nuntia	2	nuntiata (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F446	0129A	letters	stastum	statum	3	stastum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F447	0129A	letters	in	i»	2	in. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F444	0128B	letters	sacramenta	sacrata	3	sacramenta (=)	yes	PASS2 plate view: plate = TEI (p127/128)
+F445	0128C	letters	nuntiata	nuntia	2	nuntiata (=)	yes	PASS2 plate view: plate = TEI (p127/128)
+F446	0129A	letters	stastum	statum	3	stastum (=)	yes	PASS2 plate view: plate = TEI (p129/130)
+F447	0129A	letters	in	i»	2	in. (=)	yes	PASS2 plate view: plate = TEI (p129/130)
 F448	0129C	letters	aquae	aqua:	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F449	0129C	letters	animae	anima	3	eianima	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F450	0130A	letters	accepistis	cepistis	3	accepistis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F450	0130A	letters	accepistis	cepistis	3	accepistis (=)	yes	PASS2 plate view: plate = TEI (p129/130)
 F451	0130B	letters	CAP.	CA».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F452	0130C	letters	proptia	propria	3	prop:iía	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F453	0130C	letters	immanes	immunes	3	immimes	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F454	0130C	letters	unusquisque	quisque	3	munsqui»que	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F455	0130D	letters	etiamsi	etiam	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F456	0129C	insert	nobis	de	3	nobis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F457	0129D	insert	ut	in-	2	ut. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F458	0130C	insert	Ab	hae	2	Ab (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F456	0129C	insert	nobis	de	3	nobis (=)	yes	PASS2 plate view: plate DIFFERS: word 'de' missing in TEI (patched 0129C)
+F457	0129D	insert	ut	in-	2	ut. (=)	yes	PASS2 plate view: plate = TEI (p129/130)
+F458	0130C	insert	Ab	hae	2	Ab (=)	yes	PASS2 plate view: plate = TEI (p129/130)
 F459	0130C	insert	baptizetur	unus	3	baptiselur	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F460	0130D	insert	etiamsi	si.	3	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F461	0131A	letters	et	DE	3	et (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F461	0131A	letters	et	DE	3	et (=)	yes	PASS2 plate view: plate = TEI (p131/132)
 F462	0131C	neg1	non	mon	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F463	0132B	neg1	non	no	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F464	0132D	nonword	occiderentur?		0	occiderentur (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F465	0131A	insert	Sed	hoe	2	Sed (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F466	0131B	insert	(Joan.	11.)	2	(Joan. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F467	0131C	insert	(Joan.	1).	2	(Joan. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F468	0131C	insert	(Joan.	11)	2	(Joan. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F469	0133A	letters	sint?	sunt?	3	sint? (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F470	0133B	del	Videtur		3	Videtur (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F471	0133C	letters	medicamentum.	medicamen.	3	medicamentum. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F465	0131A	insert	Sed	hoe	2	Sed (=)	yes	PASS2 plate view: plate = TEI (p131/132)
+F466	0131B	insert	(Joan.	11.)	2	(Joan. (=)	yes	PASS2 plate view: plate = TEI (p131/132)
+F467	0131C	insert	(Joan.	1).	2	(Joan. (=)	yes	PASS2 plate view: plate = TEI (p131/132)
+F468	0131C	insert	(Joan.	11)	2	(Joan. (=)	yes	PASS2 plate view: plate = TEI (p131/132)
+F469	0133A	letters	sint?	sunt?	3	sint? (=)	yes	PASS2 plate view: plate = TEI (p133/134)
+F470	0133B	del	Videtur		3	Videtur (=)	yes	PASS2 plate view: plate = TEI (p133/134)
+F471	0133C	letters	medicamentum.	medicamen.	3	medicamentum. (=)	yes	PASS2 plate view: plate = TEI (p133/134)
 F472	0133D	letters	salutemdare	salutem	3	soluteuflare	yes	PATCHED -> salutem dare (tei-patches/11091.json)
 F473	0133D	letters	CAP.	Ca».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F474	0134A	letters	auctoritatate	auctoritate	3	auctoritatate (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F474	0134A	letters	auctoritatate	auctoritate	3	auctoritatate (=)	yes	PASS2 plate view: plate = TEI (p133/134)
 F475	0134B	neg1	non	mon	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F476	0134C	letters	nibil	nihil	3	nibil (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F477	0133A	insert	illis	credituri ab illis	2	illis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F478	0133A	insert	(Rom.	1).	3	(Rom. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F479	0133B	insert	(Sap.	1).	3	(Sap. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F480	0133C	insert	medicamentum.	tum.	2	medicamentum. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F476	0134C	letters	nibil	nihil	3	nibil (=)	yes	PASS2 plate view: plate = TEI (p133/134)
+F477	0133A	insert	illis	credituri ab illis	2	illis (=)	yes	PASS2 plate view: plate = TEI (p133/134)
+F478	0133A	insert	(Rom.	1).	3	(Rom. (=)	yes	PASS2 plate view: plate = TEI (p133/134)
+F479	0133B	insert	(Sap.	1).	3	(Sap. (=)	yes	PASS2 plate view: plate = TEI (p133/134)
+F480	0133C	insert	medicamentum.	tum.	2	medicamentum. (=)	yes	PASS2 plate view: plate = TEI (p133/134)
 F481	0133D	insert	salutemdare	dare	3	soluteuflare	yes	PATCHED -> salutem dare (tei-patches/11091.json)
-F482	0134C	insert	est,	p	3	est, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F483	0134D	insert	(Joan.	1).	3	(Joan. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F484	0134D	insert	per	quem	2	per (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F482	0134C	insert	est,	p	3	est, (=)	yes	PASS2 plate view: plate = TEI (p133/134)
+F483	0134D	insert	(Joan.	1).	3	(Joan. (=)	yes	PASS2 plate view: plate = TEI (p133/134)
+F484	0134D	insert	per	quem	2	per (=)	yes	PASS2 plate view: plate = TEI (p133/134)
 F485	0135A	neg1	non	nou	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F486	0135A	letters	Opportet	Oportet	3	Opportet. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F486	0135A	letters	Opportet	Oportet	3	Opportet. (=)	yes	PASS2 plate view: plate = TEI (p135/136)
 F487	0135A	letters	baptismo	baptisma	3	haptismo	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F488	0135A	letters	suo	sua	3	$uo	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F489	0135B	letters	Quaecunque	Quicunque	2	Quxcunque	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F490	0135B	del	(Num.		2	(Num. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F490	0135B	del	(Num.		2	(Num. (=)	yes	PASS2 plate view: plate = TEI (p135/136)
 F491	0135B	letters	datam	datum	3	cat.m.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F492	0135C	letters	considera	consideratum	3	considera (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F493	0136B	letters	marre	matre	3	marre (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F494	0136B	letters	negant:	gant:	2	negant (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F492	0135C	letters	considera	consideratum	3	considera (=)	yes	PASS2 plate view: plate = TEI (p135/136)
+F493	0136B	letters	marre	matre	3	marre (=)	yes	PASS2 plate view: plate DIFFERS: matre (patched 0136B)
+F494	0136B	letters	negant:	gant:	2	negant (=)	yes	PASS2 plate view: plate = TEI (p135/136)
 F495	0136B	nonword	patrinorum.	patrinorwum. / patrinorun / patrinorwmn.	0	patrinorum, (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F496	0136C	letters	in	i»	2	in (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F496	0136C	letters	in	i»	2	in (=)	yes	PASS2 plate view: plate = TEI (p135/136)
 F497	0136C	neg1	non	no:	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F498	0136C	letters	etsi	si	3	etsi. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F498	0136C	letters	etsi	si	3	etsi. (=)	yes	PASS2 plate view: plate = TEI (p135/136)
 F499	0136D	neg1	non	n	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F500	0136D	letters	CAP.	Car.	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F501	0136D	letters	possit.	posset.	3	poss.t.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F502	0136A	insert	Augustinus	nus	2	Augustinus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F503	0136B	insert	uxor	c	2	uxor (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F502	0136A	insert	Augustinus	nus	2	Augustinus (=)	yes	PASS2 plate view: plate = TEI (p135/136)
+F503	0136B	insert	uxor	c	2	uxor (=)	yes	PASS2 plate view: plate = TEI (p135/136)
 F504	0136C	insert	Itaque	due	2	laque.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F505	0136C	insert	parvulum,	et	3	parvulum, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F506	0137B	letters	potentiae,	potentis,	2	potentie, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F507	0138A	letters	tantae	tanto	2	tante (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F505	0136C	insert	parvulum,	et	3	parvulum, (=)	yes	PASS2 plate view: plate = TEI (p135/136)
+F506	0137B	letters	potentiae,	potentis,	2	potentie, (=)	yes	PASS2 plate view: plate = TEI (p137/138)
+F507	0138A	letters	tantae	tanto	2	tante (=)	yes	PASS2 plate view: plate = TEI (p137/138)
 F508	0138A	letters	cognitae.	cognita.	2	cognita.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F509	0138B	del	TRACTATUS		3	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F510	0137	letters	quorumdam	quo-	3	quorumdam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F510	0137	letters	quorumdam	quo-	3	quorumdam (=)	yes	PASS2 plate view: plate = TEI (p137/138)
 F511	0137	letters	--CAP.	Car.	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F512	0137C	nonword	impositionis		0	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F513	0138C	letters	summo	summe	3	summa	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F514	0137A	insert	(Luc.	1).	2	(Luc. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F515	0137B	insert	(Jer.	1).	2	(Jer. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F516	0137B	insert	(Joan.	ni),	2	(Joan. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F517	0139A	letters	dicit	VICTORE	2	dicit (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F514	0137A	insert	(Luc.	1).	2	(Luc. (=)	yes	PASS2 plate view: plate = TEI (p137/138)
+F515	0137B	insert	(Jer.	1).	2	(Jer. (=)	yes	PASS2 plate view: plate = TEI (p137/138)
+F516	0137B	insert	(Joan.	ni),	2	(Joan. (=)	yes	PASS2 plate view: plate = TEI (p137/138)
+F517	0139A	letters	dicit	VICTORE	2	dicit (=)	yes	PASS2 plate view: plate = TEI (p139/140)
 F518	0139A	nonword	Melciades		0	Melciades (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F519	0139A	letters	CAP.	Ca».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F520	0139C	letters	XXII)	xxi),	2	xxu),	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F521	0140D	letters	eucharistiae.	eucharistia.	2	eucharistie. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F521	0140D	letters	eucharistiae.	eucharistia.	2	eucharistie. (=)	yes	PASS2 plate view: plate = TEI (p139/140)
 F522	0140C	insert	et	mem	3	el	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F523	0140D	insert	panem	p	3	panem (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F523	0140D	insert	panem	p	3	panem (=)	yes	PASS2 plate view: plate = TEI (p139/140)
 F524	0141B	letters	potentiae	potentis	2	potentiz	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F525	0141C	letters	insint	sint	3	insint (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F525	0141C	letters	insint	sint	3	insint (=)	yes	PASS2 plate view: plate = TEI (p141/142)
 F526	0141D	letters	Eucharistiae.	Eucharistia.	2	ucharistio.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F527	0142B	letters	esset	est	3	esset (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F527	0142B	letters	esset	est	3	esset (=)	yes	PASS2 plate view: plate = TEI (p141/142)
 F528	0142C	letters	CAP.	Ca».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F529	0141D	insert	corpus	(2)	3	corpus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F530	0142A	insert	Christus	(1.	3	Christus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F531	0143A	letters	ad	DE	3	ad (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F532	0143A	letters	tuitionem)	VICTORE	2	tuitionem) (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F533	0143A	letters	pro	O	2	pro (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F534	0144A	letters	in.se	se	3	in.se (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F535	0144D	letters	magorum	magnorum	3	magorum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F536	0144A	insert	veritatem	in	3	veritatem (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F537	0145A	letters	illarum	rum	3	illarum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F529	0141D	insert	corpus	(2)	3	corpus (=)	yes	PASS2 plate view: plate = TEI (p141/142)
+F530	0142A	insert	Christus	(1.	3	Christus (=)	yes	PASS2 plate view: plate = TEI (p141/142)
+F531	0143A	letters	ad	DE	3	ad (=)	yes	PASS2 plate view: plate = TEI (p143/144)
+F532	0143A	letters	tuitionem)	VICTORE	2	tuitionem) (=)	yes	PASS2 plate view: plate = TEI (p143/144)
+F533	0143A	letters	pro	O	2	pro (=)	yes	PASS2 plate view: plate = TEI (p143/144)
+F534	0144A	letters	in.se	se	3	in.se (=)	yes	PASS2 plate view: plate = TEI (p143/144)
+F535	0144D	letters	magorum	magnorum	3	magorum (=)	yes	PASS2 plate view: plate = TEI (p143/144)
+F536	0144A	insert	veritatem	in	3	veritatem (=)	yes	PASS2 plate view: plate = TEI (p143/144)
+F537	0145A	letters	illarum	rum	3	illarum (=)	yes	PASS2 plate view: plate = TEI (p145/146)
 F538	0145B	nonword	comesta		0	comesta (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F539	0145C	letters	apponeretur	opponeretur	3	apponeretur (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F539	0145C	letters	apponeretur	opponeretur	3	apponeretur (=)	yes	PASS2 plate view: plate = TEI (p145/146)
 F540	0145C	letters	Judae	Jud:	2	Ju€m	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F541	0146B	letters	dum	dom	3	dum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F542	0146C	letters	nunquam	numquam	3	nunquam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F543	0146C	letters	CAP.	Car.	2	Cap. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F544	0146C	insert	possint	c;	2	possint (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F541	0146B	letters	dum	dom	3	dum (=)	yes	PASS2 plate view: plate = TEI (p145/146)
+F542	0146C	letters	nunquam	numquam	3	nunquam (=)	yes	PASS2 plate view: plate = TEI (p145/146)
+F543	0146C	letters	CAP.	Car.	2	Cap. (=)	yes	PASS2 plate view: plate = TEI (p145/146)
+F544	0146C	insert	possint	c;	2	possint (=)	yes	PASS2 plate view: plate = TEI (p145/146)
 F545	0146C	insert	(Matth.	11).	2	(Matt,	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F546	0147A	nonword	Scindite		0	Scindite (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F547	0147A	letters	corda	VICTORE	2	corda (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F548	0147A	letters	unum	num	3	unum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F549	0147A	letters	invenio	inveni	2	invenio (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F550	0147B	del	homo		3	homo (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F551	0147B	letters	me	mei	3	me (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F547	0147A	letters	corda	VICTORE	2	corda (=)	yes	PASS2 plate view: plate = TEI (p147/148)
+F548	0147A	letters	unum	num	3	unum (=)	yes	PASS2 plate view: plate = TEI (p147/148)
+F549	0147A	letters	invenio	inveni	2	invenio (=)	yes	PASS2 plate view: plate = TEI (p147/148)
+F550	0147B	del	homo		3	homo (=)	yes	PASS2 plate view: plate = TEI (p147/148)
+F551	0147B	letters	me	mei	3	me (=)	yes	PASS2 plate view: plate = TEI (p147/148)
 F552	0147B	letters	XVIII)	xvii).	2	xvui).	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F553	0148A	letters	semetipsum	ipsum	3	ipsum	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F554	0148B	del	a		3	a (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F555	0148D	letters	eum	eam	3	eum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F554	0148B	del	a		3	a (=)	yes	PASS2 plate view: plate = TEI (p147/148)
+F555	0148D	letters	eum	eam	3	eum (=)	yes	PASS2 plate view: plate = TEI (p147/148)
 F556	0147A	insert	sufficit	u-	3	sullicit	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F557	0148A	insert	per	semet	2	per (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F558	0149A	letters	solutum	SUMMA	3	solutum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F559	0149B	letters	diximus,	mus,	3	diximus, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F557	0148A	insert	per	semet	2	per (=)	yes	PASS2 plate view: plate = TEI (p147/148)
+F558	0149A	letters	solutum	SUMMA	3	solutum (=)	yes	PASS2 plate view: plate = TEI (p149/150)
+F559	0149B	letters	diximus,	mus,	3	diximus, (=)	yes	PASS2 plate view: plate = TEI (p149/150)
 F560	0149B	letters	CAP.	Car.	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F561	0149B	letters	adhuc	huc	2	hue	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F562	0149C	nonword	anhelet?	anhe-	0	ankelet	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F563	0149D	letters	non	^on	2	non (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F564	0149D	letters	ulla	nulla	3	ulla (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F565	0150A	letters	sequeretur:	queretur	3	sequeretur (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F566	0150A	letters	concedimus,	concedemus,	3	concedimus, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F567	0149B	insert	ut	p	2	ut (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F568	0149C	insert	est	est	2	est (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F569	0149D	insert	coinquinat.	Am-	2	coinquinat. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F570	0151A	letters	inconvenienti,	venienti,	3	inconvenienti, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F563	0149D	letters	non	^on	2	non (=)	yes	PASS2 plate view: plate = TEI (p149/150)
+F564	0149D	letters	ulla	nulla	3	ulla (=)	yes	PASS2 plate view: plate = TEI (p149/150)
+F565	0150A	letters	sequeretur:	queretur	3	sequeretur (=)	yes	PASS2 plate view: plate = TEI (p149/150)
+F566	0150A	letters	concedimus,	concedemus,	3	concedimus, (=)	yes	PASS2 plate view: plate = TEI (p149/150)
+F567	0149B	insert	ut	p	2	ut (=)	yes	PASS2 plate view: plate = TEI (p149/150)
+F568	0149C	insert	est	est	2	est (=)	yes	PASS2 plate view: plate = TEI (p149/150)
+F569	0149D	insert	coinquinat.	Am-	2	coinquinat. (=)	yes	PASS2 plate view: plate = TEI (p149/150)
+F570	0151A	letters	inconvenienti,	venienti,	3	inconvenienti, (=)	yes	PASS2 plate view: plate = TEI (p151/152)
 F571	0151B	letters	fotendum	fatendum	3	tendum	yes	PATCHED -> fatendum (tei-patches/11091.json)
-F572	0151B	letters	donec	nec	2	donec (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F573	0151D	letters	criminibus	crimini-	2	criminibus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F572	0151B	letters	donec	nec	2	donec (=)	yes	PASS2 plate view: plate = TEI (p151/152)
+F573	0151D	letters	criminibus	crimini-	2	criminibus (=)	yes	PASS2 plate view: plate = TEI (p151/152)
 F574	0151D	letters	CAP.	Car».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F575	0152A	letters	sint	sunt	3	sint (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F576	0152A	del	quidam		3	quidam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F575	0152A	letters	sint	sunt	3	sint (=)	yes	PASS2 plate view: plate = TEI (p151/152)
+F576	0152A	del	quidam		3	quidam (=)	yes	PASS2 plate view: plate = TEI (p151/152)
 F577	0152D	nonword	ligetur		0	ligetur (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F578	0151B	insert	judicat	cat	3	judicat (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F579	0151B	insert	inde	o-	2	inde (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F580	0151C	insert	vultis	mi-	3	vultis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F581	0151D	insert	criminibus	p bus	2	criminibus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F582	0152A	insert	In	hoe	2	In (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F583	0152C	insert	est:	Quod	2	est (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F584	0153A	letters	iis	lis	2	iis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F585	0153B	letters	quae	qua	2	que (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F578	0151B	insert	judicat	cat	3	judicat (=)	yes	PASS2 plate view: plate = TEI (p151/152)
+F579	0151B	insert	inde	o-	2	inde (=)	yes	PASS2 plate view: plate = TEI (p151/152)
+F580	0151C	insert	vultis	mi-	3	vultis (=)	yes	PASS2 plate view: plate = TEI (p151/152)
+F581	0151D	insert	criminibus	p bus	2	criminibus (=)	yes	PASS2 plate view: plate = TEI (p151/152)
+F582	0152A	insert	In	hoe	2	In (=)	yes	PASS2 plate view: plate = TEI (p151/152)
+F583	0152C	insert	est:	Quod	2	est (=)	yes	PASS2 plate view: plate = TEI (p151/152)
+F584	0153A	letters	iis	lis	2	iis (=)	yes	PASS2 plate view: plate = TEI (p153/154)
+F585	0153B	letters	quae	qua	2	que (=)	yes	PASS2 plate view: plate = TEI (p153/154)
 F586	0153B	neg1	non	on	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F587	0153B	letters	extremae	extrema	2	exireme	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F588	0153B	letters	Si	S£	2	Si (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F588	0153B	letters	Si	S£	2	Si (=)	yes	PASS2 plate view: plate = TEI (p153/154)
 F589	0153C	letters	si	I.	2	Etsi	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F590	0154A	nonword	praetermittitur	titur / pretermitTRACTATUS / pretermit———	0	pr:ztermiititur	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F591	0154B	letters	aquae	aqua	2	aqux	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
@@ -595,117 +595,117 @@ F593	0154B	nonword	iteratur		0	iteratur (=)	yes	plate = TEI (reprint/OCR variant
 F594	0154B	letters	haec	ha;c	2	hzc	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F595	0154C	del	TRACTATUS		3	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F596	0153	letters	Quae	Qua	2	u	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F597	0153	letters	Quod	Quid	3	Quod (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F597	0153	letters	Quod	Quid	3	Quod (=)	yes	PASS2 plate view: plate = TEI (p153/154)
 F598	0153	nonword	contrahendum		0	contrahendum (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F599	0153	letters	devotae	devota	3	devote (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F599	0153	letters	devotae	devota	3	devote (=)	yes	PASS2 plate view: plate = TEI (p153/154)
 F600	0153D	nonword	peccassent		0	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F601	0153D	nonword	extasim		0	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F602	0153D	letters	(per	ter	2	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F603	0153D	nonword	pronuntiasse.		0	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F604	0154D	letters	retinguet	relinquet	3	reinquet.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F605	0154D	del	Crescite		2	Crescite (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F606	0153A	insert	in	pro- p	3	in (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F605	0154D	del	Crescite		2	Crescite (=)	yes	PASS2 plate view: plate = TEI (p153/154)
+F606	0153A	insert	in	pro- p	3	in (=)	yes	PASS2 plate view: plate = TEI (p153/154)
 F607	0153	insert	fidelibus	eon.—	3	(absent)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F608	0153	insert	septimum	co-	2	septimum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F609	0155C	letters	vino	vinum	3	vino (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F610	0155C	letters	aquam	aqua	3	aquam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F611	0155C	letters	mutato	mutata	3	mutato (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F612	0156A	letters	vir	viret	3	vir (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F613	0156B	letters	notris	nostris	2	notris (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F608	0153	insert	septimum	co-	2	septimum (=)	yes	PASS2 plate view: plate = TEI (p153/154)
+F609	0155C	letters	vino	vinum	3	vino (=)	yes	PASS2 plate view: plate = TEI (p155/156)
+F610	0155C	letters	aquam	aqua	3	aquam (=)	yes	PASS2 plate view: plate = TEI (p155/156)
+F611	0155C	letters	mutato	mutata	3	mutato (=)	yes	PASS2 plate view: plate = TEI (p155/156)
+F612	0156A	letters	vir	viret	3	vir (=)	yes	PASS2 plate view: plate = TEI (p155/156)
+F613	0156B	letters	notris	nostris	2	notris (=)	yes	PASS2 plate view: plate = TEI (p155/156)
 F614	0156B	nonword	generandae	generandie / generandz / generandze	0	generande (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F615	0156B	nonword	educandae	educaadse / educandse / educanda	0	educandz	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F616	0156B	letters	VIII)	vir).	2	viui).	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F617	0156C	del	Si		2	Si (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F617	0156C	del	Si		2	Si (=)	yes	PASS2 plate view: plate = TEI (p155/156)
 F618	0156D	nonword	admistio		0	admistio (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F619	0155A	insert	fornicationem	(1	2	fornicationem (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F620	0155A	insert	pacis	re	3	pacis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F621	0155C	insert	(Gen.	1);	3	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F622	0156C	insert	culpam.	$1	2	culpam. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F619	0155A	insert	fornicationem	(1	2	fornicationem (=)	yes	PASS2 plate view: plate = TEI (p155/156)
+F620	0155A	insert	pacis	re	3	pacis (=)	yes	PASS2 plate view: plate = TEI (p155/156)
+F621	0155C	insert	(Gen.	1);	3	(Gen. (=)	yes	PASS2 plate view: plate = TEI (p155/156)
+F622	0156C	insert	culpam.	$1	2	culpam. (=)	yes	PASS2 plate view: plate = TEI (p155/156)
 F623	0157A	neg1	non	nou	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F624	0157B	letters	tripertitum	tripartitum	3	tripertitum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F624	0157B	letters	tripertitum	tripartitum	3	tripertitum (=)	yes	PASS2 plate view: plate = TEI (p157/158)
 F625	0157C	letters	CAP.	Ca».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F626	0157D	letters	Aliae	filie	3	ulis	yes	PATCHED -> filiae (tei-patches/11091.json)
-F627	0158A	letters	filiis	filis	2	filiis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F628	0158B	letters	gratiae,	gratis,	2	grati:e, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F629	0158B	letters	quis	quos	3	quis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F627	0158A	letters	filiis	filis	2	filiis (=)	yes	PASS2 plate view: plate = TEI (p157/158)
+F628	0158B	letters	gratiae,	gratis,	2	grati:e, (=)	yes	PASS2 plate view: plate = TEI (p157/158)
+F629	0158B	letters	quis	quos	3	quis (=)	yes	PASS2 plate view: plate = TEI (p157/158)
 F630	0158C	letters	CAP.	Ca».	2	Car.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F631	0158C	letters	Quod	Quid	3	Quod (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F632	0158D	letters	VII)	vir).	2	vii). (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F631	0158C	letters	Quod	Quid	3	Quod (=)	yes	PASS2 plate view: plate = TEI (p157/158)
+F632	0158D	letters	VII)	vir).	2	vii). (=)	yes	PASS2 plate view: plate = TEI (p157/158)
 F633	0158D	nonword	idonearum		0	idonearum (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F634	0158D	nonword	maneries		0	maneries (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F635	0158D	nonword	disseremus.		0	disseremus. (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F636	0157C	insert	(Gen.	11).	3	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F636	0157C	insert	(Gen.	11).	3	(Gen. (=)	yes	PASS2 plate view: plate = TEI (p157/158)
 F637	0158C	insert	Sufficiat	seD	2	Sufliciat	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F638	0159A	letters	Coactus	Coaetus	2	Coactus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F639	0159C	letters	appellati	appellari	3	appellati (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F640	0159C	letters	sacerdote	sacer.	2	sacerdote (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F638	0159A	letters	Coactus	Coaetus	2	Coactus (=)	yes	PASS2 plate view: plate = TEI (p159/160)
+F639	0159C	letters	appellati	appellari	3	appellati (=)	yes	PASS2 plate view: plate = TEI (p159/160)
+F640	0159C	letters	sacerdote	sacer.	2	sacerdote (=)	yes	PASS2 plate view: plate = TEI (p159/160)
 F641	0159D	neg1	non	no	1	non. (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F642	0159D	neg1	non	on	1	non. (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F643	0160A	letters	aetate	state	2	ziate	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F644	0160C	neg1	ne	me	1	ne (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F645	0160D	letters	contra	con-	3	contra (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F645	0160D	letters	contra	con-	3	contra (=)	yes	PASS2 plate view: plate = TEI (p159/160)
 F646	0159B	insert	Ex	hae	2	Ez	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F647	0159C	insert	sacerdote	dote	2	sacerdote (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F648	0160B	insert	futuro	c;	2	futuro (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F649	0161B	letters	dici	diei	2	dici (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F650	0161C	letters	suarum	rum	2	suarum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F651	0161D	letters	virorum	vivorum	3	virorum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F652	0161D	letters	dici	diei	2	dici (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F647	0159C	insert	sacerdote	dote	2	sacerdote (=)	yes	PASS2 plate view: plate = TEI (p159/160)
+F648	0160B	insert	futuro	c;	2	futuro (=)	yes	PASS2 plate view: plate = TEI (p159/160)
+F649	0161B	letters	dici	diei	2	dici (=)	yes	PASS2 plate view: plate = TEI (p161/162)
+F650	0161C	letters	suarum	rum	2	suarum (=)	yes	PASS2 plate view: plate = TEI (p161/162)
+F651	0161D	letters	virorum	vivorum	3	virorum (=)	yes	PASS2 plate view: plate = TEI (p161/162)
+F652	0161D	letters	dici	diei	2	dici (=)	yes	PASS2 plate view: plate = TEI (p161/162)
 F653	0162A	letters	quae	qua	2	quz	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F654	0162A	letters	Quae	Qua	3	Que (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F655	0162A	letters	personae	persona	2	persone (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F654	0162A	letters	Quae	Qua	3	Que (=)	yes	PASS2 plate view: plate = TEI (p161/162)
+F655	0162A	letters	personae	persona	2	persone (=)	yes	PASS2 plate view: plate = TEI (p161/162)
 F656	0162A	letters	quae	qua	2	quz	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F657	0162B	nonword	tradendae.	tradendz. / tradenda. / tradendze.	0	tradenf:e.	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F658	0162C	letters	transmigravit?	migravit?	2	transmigravit (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F658	0162C	letters	transmigravit?	migravit?	2	transmigravit (=)	yes	PASS2 plate view: plate = TEI (p161/162)
 F659	0162D	letters	earam	earum	2	earum	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F660	0162D	letters	quae	qua	2	quz?	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F661	0161A	insert	remanere	(7	2	remanere (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F662	0161C	insert	dilectione	sua-	2	dilectione (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F661	0161A	insert	remanere	(7	2	remanere (=)	yes	PASS2 plate view: plate = TEI (p161/162)
+F662	0161C	insert	dilectione	sua-	2	dilectione (=)	yes	PASS2 plate view: plate = TEI (p161/162)
 F663	0163A	letters	initio	inito	3	inufo	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F664	0163B	neg1	non	nou	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F665	0163B	letters	quaecunque	quicunque	2	quacunque	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F666	0163B	letters	ad	ab	3	ad (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F667	0163C	del	agere		3	agere (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F666	0163B	letters	ad	ab	3	ad (=)	yes	PASS2 plate view: plate = TEI (p163/164)
+F667	0163C	del	agere		3	agere (=)	yes	PASS2 plate view: plate = TEI (p163/164)
 F668	0163C	neg1	non	on	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F669	0163C	letters	consilio	concilio	3	consilio (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F670	0164A	letters	angelos	anglos	3	angelos (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F669	0163C	letters	consilio	concilio	3	consilio (=)	yes	PASS2 plate view: plate = TEI (p163/164)
+F670	0164A	letters	angelos	anglos	3	angelos (=)	yes	PASS2 plate view: plate = TEI (p163/164)
 F671	0164A	neg1	non	mon	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F672	0164D	letters	Romanae	Roman:	2	Romans	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F673	0165B	del	verum		3	verum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F674	0165C	letters	servo	serva	3	servo (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F675	0166A	letters	salvantur.	solvantur.	3	salvantur. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F676	0166A	letters	qua	quare	3	qua (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F673	0165B	del	verum		3	verum (=)	yes	PASS2 plate view: plate = TEI (p165/166)
+F674	0165C	letters	servo	serva	3	servo (=)	yes	PASS2 plate view: plate = TEI (p165/166)
+F675	0166A	letters	salvantur.	solvantur.	3	salvantur. (=)	yes	PASS2 plate view: plate = TEI (p165/166)
+F676	0166A	letters	qua	quare	3	qua (=)	yes	PASS2 plate view: plate = TEI (p165/166)
 F677	0166B	letters	copulari?	populari	3	copilari	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F678	0166C	letters	ex	eo	2	ex (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F678	0166C	letters	ex	eo	2	ex (=)	yes	PASS2 plate view: plate = TEI (p165/166)
 F679	0166D	neg1	non	on	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F680	0166D	letters	frigidae	frigidi»	2	frigidze	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F681	0166D	letters	liceret	licet	2	liceret. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F682	0166A	insert	personas	sal.	3	personas (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F683	0167A	letters	sic	S.	3	sic (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F684	0167A	letters	uxorem	VICTORE	3	uxorem (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F685	0167A	letters	nex	nec	2	nex (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F681	0166D	letters	liceret	licet	2	liceret. (=)	yes	PASS2 plate view: plate = TEI (p165/166)
+F682	0166A	insert	personas	sal.	3	personas (=)	yes	PASS2 plate view: plate = TEI (p165/166)
+F683	0167A	letters	sic	S.	3	sic (=)	yes	PASS2 plate view: plate = TEI (p167/168; F685 plate prints 'nex')
+F684	0167A	letters	uxorem	VICTORE	3	uxorem (=)	yes	PASS2 plate view: plate = TEI (p167/168; F685 plate prints 'nex')
+F685	0167A	letters	nex	nec	2	nex (=)	yes	PASS2 plate view: plate = TEI (p167/168; F685 plate prints 'nex')
 F686	0167A	letters	VII.)	vit.)	2	vit.)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F687	0167B	nonword	Theotistae	Theotistm / Theotisto / Theotistee	0	Theotistm	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F688	0167B	letters	angere	augere	3	aggere	yes	PATCHED -> augere (tei-patches/11091.json)
-F689	0168B	del	vult		3	vult (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F689	0168B	del	vult		3	vult (=)	yes	PASS2 plate view: plate = TEI (p167/168; F685 plate prints 'nex')
 F690	0168C	letters	XVIII)	xvi).	2	xvii).	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
 F691	0168D	neg1	Non	Nou	1	Non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F692	0168D	letters	dixi	dixit	2	dixi (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F693	0168A	insert	spiritualis.	p	2	spiritualis. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F692	0168D	letters	dixi	dixit	2	dixi (=)	yes	PASS2 plate view: plate = TEI (p167/168; F685 plate prints 'nex')
+F693	0168A	insert	spiritualis.	p	2	spiritualis. (=)	yes	PASS2 plate view: plate = TEI (p167/168; F685 plate prints 'nex')
 F694	0169C	neg1	non	nom	1	non (=)	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F695	0169C	letters	haec	hac	3	haec (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F696	0169D	letters	sea	sed	3	sea. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F697	0169D	letters	Dominus,	Domi-	3	Dominus, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F698	0170C	letters	quorumdam	quorundam	3	quorumdam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F695	0169C	letters	haec	hac	3	haec (=)	yes	PASS2 plate view: plate = TEI (p169/170; F696 plate prints 'sea')
+F696	0169D	letters	sea	sed	3	sea. (=)	yes	PASS2 plate view: plate = TEI (p169/170; F696 plate prints 'sea')
+F697	0169D	letters	Dominus,	Domi-	3	Dominus, (=)	yes	PASS2 plate view: plate = TEI (p169/170; F696 plate prints 'sea')
+F698	0170C	letters	quorumdam	quorundam	3	quorumdam (=)	yes	PASS2 plate view: plate = TEI (p169/170; F696 plate prints 'sea')
 F699	0170C	letters	amittendae	amittenda	2	amittendze	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F700	0170D	letters	discedere,	disce	3	discedere, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F701	0170D	letters	causatur	causa-	2	causatur (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F700	0170D	letters	discedere,	disce	3	discedere, (=)	yes	PASS2 plate view: plate = TEI (p169/170; F696 plate prints 'sea')
+F701	0170D	letters	causatur	causa-	2	causatur (=)	yes	PASS2 plate view: plate = TEI (p169/170; F696 plate prints 'sea')
 F702	0171A	letters	suae	su:	2	suz	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F703	0171B	letters	nisi	misi	2	nisi (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F703	0171B	letters	nisi	misi	2	nisi (=)	yes	PASS2 plate view: plate = TEI (p171/172)
 F704	0172C	del	VII)		2	vi).	yes	plate = TEI (reprint/OCR variant or OCR noise); no action
-F705	0171D	insert	cum	pro-	2	cum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F706	0172C	insert	Cor.	vu).	2	Cor. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F707	0173A	letters	solet)	tolleret	2	solet) (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F705	0171D	insert	cum	pro-	2	cum (=)	yes	PASS2 plate view: plate = TEI (p171/172)
+F706	0172C	insert	Cor.	vu).	2	Cor. (=)	yes	PASS2 plate view: plate = TEI (p171/172)
+F707	0173A	letters	solet)	tolleret	2	solet) (=)	yes	PASS2 plate view: plate = TEI (p173/174)
 CRUX-1	0043A	printed	dixe-|runt	-	-	-	yes	patched: see F015
 CRUX-2	0054C	printed	Matth. V)	-	-	-	yes	PLATE prints no opening parenthesis (blotted M, no '(') ; TEI = b54, not patched
 CRUX-3	0061C	printed	scientia, providentia, scientia, praedestinatio	-	-	-	yes	PLATE prints scientia twice; TEI = b54, crux, not patched
@@ -719,3 +719,36 @@ CRUX-10	0077A	printed	seqnitur	-	-	-	yes	PLATE prints seqnitur; TEI = b54; crux
 CRUX-11	0122D	printed	testimoninm	-	-	-	yes	PLATE (italic) prints testimoninm for testimonium; TEI = b54; crux (F411)
 CRUX-12	0152D	printed	ligetur	-	-	-	yes	PLATE prints ligetur (quantum ligetur); TEI = b54 (F577); crux
 CRUX-13	0125	printed	praeceptis (Explicitus line)	-	-	-	yes	patched praecptis -> praeceptis (the TEI dropped a letter); see tei-patches
+F708	0081C	case	TEI: angelis, illam scilicet		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints capital Illam after comma (printer's); TEI lowercased; no sense effect; not patched
+F709	0083B	printed	per id quos eis collatum		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'quos' (quod?) crux; TEI = b54; not patched (sense: per id quod eis collatum erat)
+F710	0084A	printed	(Isa XIV)		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints no stop after Isa; TEI = plate
+F711	0089C	worn	parlim (italic, hymn)		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate italic t worn to read l; reprints partim; = F247; TEI = plate; not patched
+F712	0093B	printed	Inservit namque Deus		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate (a reader's pencil stroke crosses it) reads Inser?it; b54 OCR and all three reprints Inservit; later 'Deus inseruit rebus'; kept, printed; sense hesitates (inseruit/inserit?)
+F713	0103B	printed	non habet tamen concederemus		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints no stop after 'habet' (sense: 'habet; tamen concederemus'); TEI = plate; not patched
+F714	0110B	nonword	iris qui oderunt me (italic)		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): TEI 'iris'; plate b54 prints a damaged 'i:is'; all three 1879 reprints print 'ilis'; the Vulgate/the earlier quotation on the same page read 'iis'. Not patched (no witness prints iris or iis); crux: read iis
+F715	0112D	markup	*Non est malum in civitate quod Dominus non faciat (Amos, III)*		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): locator '(Amos, III)' is inline text in the TEI (not a note, so no [n:]) and sits inside the italic span; plate sets the locator roman. Words equal; markup only
+F716	0114A	printed	sibi attruibuit		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints attruibuit (for attribuit); TEI = plate (F351); not patched
+F717	0118C	printed	consistat. quare		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate b54 prints a full stop (bold dot) where the sense and all three 1879 reprints have a comma ('Cum ... consistat, quare ...'); TEI = b54; not patched
+F718	0118C	printed	per intervella temporum		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate and reprints print intervella (for intervalla); TEI = plate; not patched
+F719	0119C	printed	Petra autem erat Christus (Joan. I); qui scilicet tollit peccata mundi (I Cor. X)		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): the plate sets the two locators as the TEI has them, i.e. exchanged (Petra = I Cor. X, 4; tollit peccata mundi = Joan. I, 29); printed; TEI = plate; do not move
+F720	0122D	printed	testimoninm		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'testimoninm' (n for u, inverted), also all reprints OCR; TEI = plate; read testimonium; not patched
+F721	0123A/B	printed	a Spiritu sancto est est mendacium		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'est est' (doubled, across the column break 0123A/B); TEI = plate; not patched
+F722	0128C	printed	institututum		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'institututum' (for institutum); TEI = plate; not patched
+F723	0127	printed	CAP. V. De susceptione baptismi --CAP VI Utrum		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): capitula list: no stop after 'baptismi' and after 'CAP VI' (no point), as printed; TEI = plate
+F724	0129A	printed	stastum		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'sta-|stum' (statum doubled sta) at the line break; TEI = plate; F446; not patched
+F725	0131A	printed	(Marc. II).) Id quoque		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints a stray closing parenthesis after '(Marc. ii).' ; TEI omits it; harmless, not patched
+F726	0134A	printed	auctoritatate		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'pro ista auctoritatate' (F474); TEI = plate; read auctoritate; not patched
+F727	0134C	printed	nibil		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'nibil generat' (F476); TEI = plate; read nihil; not patched
+F728	0134B	printed	in Ecclesia, catholica,		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints a comma between Ecclesia and catholica; TEI = plate; not patched
+F729	0135C	printed	considera ti rebaptizare		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'considera ti' with a gap and no 'um' (b54 and TEI agree; the 1879 reprints give 'consideratum'); plate-printed fault, not patched; read consideratum
+F730	0139C	printed	(Psal. XXII), Hujus		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints comma then capital 'Hujus' after the locator (as in TEI); not patched
+F731	0144A	printed	in.se continet		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'in.se' (a stop for a space, or in se); TEI = plate (F534); read 'in se'
+F732	0144B	printed	Augnsti-nus		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'Augnstinus' (u inverted) at the line break 'Augnsti-|nus'; TEI normalised to Augustinus; harmless, not patched
+F733	0146B	printed	exeommunicati		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'exeommunicati' in 'nec exeommunicati nec manifesti haeretici' (the earlier 'excommunicati' two lines up prints correctly); TEI = plate; read excommunicati; not patched
+F734	0147A	printed	(Jacob. VIII)		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): 0147A locator: plate prints '(Jacob. viii)' after 'Confitemini alterutrum peccata vestra' (Jac. V, 16 in the Vulgate); TEI = plate; printed locator fault, not patched (the one the brief asked to locate)
+F735	0155A	printed	Unusquisque habeat propriam propter fornicationem		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'habeat propriam propter fornicationem' (no 'uxorem'; Vulgate 'suam uxorem'); TEI = plate; printed omission, not patched
+F736	0156B	printed	Crescite et mutiplicamini		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'mutiplicamini' (l dropped) in (Gen. viii); TEI has the normalised 'multiplicamini'; harmless, not patched
+F737	0166C	printed	inire nequeunt Quod si		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints no stop after nequeunt; TEI = plate
+F738	0166D	printed	non potest contrahi conjugium deinceps de stabilitate conjugii est tractandum Dominus insinuans		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints no stop after conjugium or tractandum; TEI = plate (run-on printed)
+F739	0167A	printed	nex alter alteri poscenti		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints nex (for nec), TEI = plate; flag only
+F740	0169D	printed	Praecipio non ego sea Dominus		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints sea (for sed) in italics, TEI = plate; flag only (F696)

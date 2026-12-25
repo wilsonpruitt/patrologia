@@ -25,5 +25,104 @@
   "chunk": 34,
   "cfind": "Propter humiliationem quia cum rationalis creatura",
   "creplace": "Propter humiliationem: quia cum rationalis creatura"
+ },
+ {
+  "col": "0127C",
+  "find": "Joanne baptizante venit ad cum",
+  "replace": "Joanne baptizante venit ad eum",
+  "why": "PLATE b54 p127/128 (zoomed 4x): the word is 'eum'; its first glyph is the same sort as the e of 'ab eo' one line below (both look c-like in this scan). TEI and all three reprint OCRs read 'cum' (reprints are one impression, not independent). 'ad cum Christus' does not construe; eum required by sense.",
+  "chunk": 37,
+  "cfind": "Joanne baptizante venit ad cum",
+  "creplace": "Joanne baptizante venit ad eum"
+ },
+ {
+  "col": "0129C",
+  "find": "Quod nobis\nauctoritate non est certum",
+  "replace": "Quod nobis\nde auctoritate non est certum",
+  "why": "PLATE b54 p129/130: line reads 'Quod nobis / de auctoritate non est certum' (de at the start of the line, underlined by the reader); all four OCRs and reprints have 'de'. TEI had lost the word 'de' (word missing).",
+  "chunk": 38,
+  "cfind": "Quod nobis auctoritate non est certum",
+  "creplace": "Quod nobis de auctoritate non est certum"
+ },
+ {
+  "col": "0130C",
+  "find": "In istis proptia fides",
+  "replace": "In istis propria fides",
+  "why": "PLATE b54 p129/130 (zoomed 4x): 'prop:ia', damaged r, no t; reprints propria; sense. TEI 'proptia' is a non-word.",
+  "chunk": 39,
+  "cfind": "In istis proptia fides",
+  "creplace": "In istis propria fides"
+ },
+ {
+  "col": "0130C",
+  "find": "soli immanes sunt",
+  "replace": "soli immunes sunt",
+  "why": "PLATE b54 p129/130 (zoomed 4x): 'imm:nes', the vowel worn (not a legible a); three reprints 'immunes'; sense (parvuli are exempt from penitence). TEI 'immanes' does not construe.",
+  "chunk": 39,
+  "cfind": "parvuli soli immanes sunt",
+  "creplace": "parvuli soli immunes sunt"
+ },
+ {
+  "col": "0135B",
+  "find": "datam Christi baptismum",
+  "replace": "datum Christi baptismum",
+  "why": "PLATE b54 p135/136: 'dat.m', the vowel worn away (no legible a); three reprints 'datum'; sense: baptismum is neuter. TEI 'datam' does not agree.",
+  "chunk": 40,
+  "cfind": "datam Christi baptismum",
+  "creplace": "datum Christi baptismum"
+ },
+ {
+  "col": "0136B",
+  "find": "marre causa necessitatis",
+  "replace": "matre causa necessitatis",
+  "why": "PLATE b54 p135/136: 'matre' (t worn to look like r in the b54 copy); three reprints 'matre'; sense (a matre ... a viro). TEI 'marre' is a non-word.",
+  "chunk": 41,
+  "cfind": "marre causa necessitatis",
+  "creplace": "matre causa necessitatis"
+ },
+ {
+  "col": "0139B",
+  "find": "per excellentiam dicitur`\neucharistia",
+  "replace": "per excellentiam dicitur\neucharistia",
+  "why": "PLATE b54 p139/140: 'dicitur eucharistia' with no mark between; TEI carries a stray backtick after 'dicitur' (the only backtick in the file). Stray character removed, no word touched.",
+  "chunk": 42,
+  "cfind": "per excellentiam dicitur` eucharistia",
+  "creplace": "per excellentiam dicitur eucharistia"
+ },
+ {
+  "col": "0149D",
+  "find": "id est\nde dolere et non tunc",
+  "replace": "id est\nde praeteritis dolere et non tunc",
+  "why": "PLATE b54 p149/150: line reads 'id est de praeteritis dolere et non tunc ut iterum peccet' ('prae-|teritis' hyphenated over two lines, left column, band D); reprints g05 'prae teritis', u176 'prae-teritis'. TEI had lost the word 'praeteritis' at the line break (word missing).",
+  "chunk": 46,
+  "cfind": "id est de dolere et non tunc",
+  "creplace": "id est de praeteritis dolere et non tunc"
+ },
+ {
+  "col": "0154D",
+  "find": "hanc retinguet homo",
+  "replace": "hanc relinquet homo",
+  "why": "PLATE b54 p153/154 (zoomed 4x): 're.inquet', the l worn away, 'i' and 'nquet' legible, no t and no g; reprints g05, u176, u0176 all 'relinquet'. TEI 'retinguet' is a non-word.",
+  "chunk": 48,
+  "cfind": "hanc retinguet homo",
+  "creplace": "hanc relinquet homo"
+ },
+ {
+  "col": "0162D",
+  "find": "et earam corruptores",
+  "replace": "et earum corruptores",
+  "why": "PLATE b54 p161/162: 'et earum corruptores' (u, not a); reprints g05, u176, u0176 all earum; twin 'earum corruptores' two lines above. TEI 'earam' is a non-word.",
+  "chunk": 51,
+  "cfind": "et earam corruptores",
+  "creplace": "et earum corruptores"
+ },
+ {
+  "col": "0162D",
+  "find": "sunt rectae tamen",
+  "replace": "sunt tectae tamen",
+  "why": "PLATE b54 p161/162: 'sunt tectae tamen' (t with crossbar, 'sacro velamine sunt tectae'); reprints b54/u176/u0176 'tect-'; sense (covered by the veil). TEI 'rectae' is a misreading.",
+  "chunk": 51,
+  "cfind": "sunt rectae tamen",
+  "creplace": "sunt tectae tamen"
  }
 ]

@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S58, C2 Summa sententiarum, chunks 0006-0010. b54 = the 1854 printing, which our file follows. The 1879 impression (u0176) opened by eye only in strips, at the marker sites and some variants.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c2/b54",
+  "second_witness": "raw/scans/victorine-c2/u0176 (strips at the marker sites)",
+  "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0055B",
+      "to": "0056D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0055",
+      "source": "b54 c0055.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 55, 56. *habet et exterius*, *rationalis substantiae individua natura* (56A), *ergo nulli praejudico* (56C) plain. The two commas after *determinationes* and *determinatione* (56D) are a reader's ink, not type. No foot note."
+    },
+    {
+      "from": "0057A",
+      "to": "0058D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0057",
+      "source": "b54 c0057.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 57, 58. *nomina substantia* (58A), *in alias multis* (58D) plain. 58C *ei acciderit*: the *i* is inked over by a reader so that it looks like *eo*; the 1879 page prints *ei*, as our file. No foot note."
+    },
+    {
+      "from": "0059A",
+      "to": "0060D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0059",
+      "source": "b54 c0059.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 59, 60. *ea quae ipsa est sapientia* (60C) plain. No foot note."
+    },
+    {
+      "from": "0061A",
+      "to": "0062D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0061",
+      "source": "b54 c0061.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 61, 62. *affectus* over a line end (*af-|fectus*), *scientia, providentia, scientia* (61C), *pullicum* (62A), *nullus damnari* (62D) plain. No foot note."
+    },
+    {
+      "from": "0063A",
+      "to": "0064D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0063",
+      "source": "b54 c0063.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 63, 64. *futuros tales non esse* (63C), *damnandis nullorum loco* (64A) plain. *cantabo* (64D): the b is worn. Head of ch. XIII has no stop. No foot note."
+    },
+    {
+      "from": "0065A",
+      "to": "0066D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0065",
+      "source": "b54 c0065.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 65, 66. *Sicut enim ea vellet*, *esse male* (66A), *ut de nobis aut a nobis*, *voluntatem quae factum est* (66D) plain. No foot note."
+    },
+    {
+      "from": "0067A",
+      "to": "0067D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0067 (left column, to the end of ch. XIII)",
+      "source": "b54 c0067.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corner 67. *et quod etiam contra* (67A), *praecipitur, ei non tamen* (67D) plain. No foot note in the left column; the right column is S59's."
+    }
+  ]
+}

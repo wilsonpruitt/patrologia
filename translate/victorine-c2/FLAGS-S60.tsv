@@ -1,42 +1,46 @@
 id	col	type	tei	reprints_alt	n_reprints_against	b54_ocr	viewed	status
-F221	0083A	letters	dici	diei	2	dici (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F222	0083C	letters	dici	diei	2	dici (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F223	0083D	letters	Genesimi	Genesim	3	Genesimi (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F221	0083A	letters	dici	diei	2	dici (=)	yes	PASS2 plate view: plate dici = TEI (0083A)
+F222	0083C	letters	dici	diei	2	dici (=)	yes	PASS2 plate view: plate dici = TEI (0083C)
+F223	0083D	letters	Genesimi	Genesim	3	Genesimi (=)	yes	PASS2 plate view: plate Genesimi = TEI (0083D), printed fault, no patch
 F224	0083D	letters	frustra	frusta	3	frustra (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
 F226	0083D	letters	eum	cum	3	eum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F228	0085A	letters	suo	SUMMA	3	suo (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F230	0085B	insert	ut	p	2	ut (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F231	0087A	letters	cunctis	HUGONIS	3	cunctis (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F234	0088D	letters	etsi	si	2	etsi (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F235	0087A	insert	omnes	vir-	2	omnes (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F236	0087B	insert	(Ephes.	1)	3	(Ephes. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F237	0087D	insert	(Hebr.	1).	2	(Hebr. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F238	0088D	insert	quod,	et	2	quod, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F239	0088D	insert	(Coloss.	11)	3	(Coloss. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F240	0088D	insert	(Hebr.	1).	2	(Hebr. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F243	0089	letters	peccatum.	tum.—	3	peccatum. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F244	0089	letters	quae	qua	3	quae (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F247	0089C	letters	parlim	partim	2	parlim (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F248	0090A	letters	materia	materie	2	materia (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F249	0090C	letters	sexta.	secta.	2	sexta. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F250	0090C	letters	illos	illo	3	illos (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F251	0089A	insert	(Gen.	1),	3	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F252	0089B	insert	(cap.	1)	3	(cap, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F253	0090B	insert	etiam	Q	2	etiam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F254	0091B	letters	Sic	Sicut	2	Sic (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F255	0091B	letters	Signatum	natum	3	Signatum (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F256	0091C	letters	Patri,	Patris,	3	Patri, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F260	0092B	letters	aetate	state	3	:etate (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F261	0092B	letters	aetate	state	3	:etate (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F263	0092D	letters	Deus	Deux	3	Deus (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F264	0091B	insert	Dei	p	2	Dei (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F265	0091B	insert	imaginem	nem	3	imaginem (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F267	0092C	insert	(Gen.	11).	2	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F269	0093C	letters	XVII)	xvi);	3	xvii); (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F272	0093A	insert	esset	À	3	esset (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F274	0094B	insert	(Gen.	11).	2	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F275	0095A	letters	esset	esse$	2	esset (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F277	0095B	letters	nunquam	quam	2	nunquam (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F280	0096B	letters	tentanti	tentati	3	tentanti (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F283	0095B	insert	peccarent	nun-	2	peccarent (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F284	0096A	insert	serpentem.	p	2	serpentem. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F228	0085A	letters	suo	SUMMA	3	suo (=)	yes	PASS2 plate view: plate suo = TEI (0085A)
+F230	0085B	insert	ut	p	2	ut (=)	yes	PASS2 plate view: plate ut = TEI (0085B)
+F231	0087A	letters	cunctis	HUGONIS	3	cunctis (=)	yes	PASS2 plate view: plate cunctis = TEI (0087A)
+F234	0088D	letters	etsi	si	2	etsi (=)	yes	PASS2 plate view: plate etsi = TEI (0088D)
+F235	0087A	insert	omnes	vir-	2	omnes (=)	yes	PASS2 plate view: plate omnes = TEI (0087A)
+F236	0087B	insert	(Ephes.	1)	3	(Ephes. (=)	yes	PASS2 plate view: plate (Ephes. I) = TEI
+F237	0087D	insert	(Hebr.	1).	2	(Hebr. (=)	yes	PASS2 plate view: plate (Hebr. I) = TEI
+F238	0088D	insert	quod,	et	2	quod, (=)	yes	PASS2 plate view: plate quod, = TEI (0088D)
+F239	0088D	insert	(Coloss.	11)	3	(Coloss. (=)	yes	PASS2 plate view: plate (Coloss. II) = TEI
+F240	0088D	insert	(Hebr.	1).	2	(Hebr. (=)	yes	PASS2 plate view: plate (Hebr. I) = TEI
+F243	0089	letters	peccatum.	tum.—	3	peccatum. (=)	yes	PASS2 plate view: plate peccatum. = TEI (0089 capitula)
+F244	0089	letters	quae	qua	3	quae (=)	yes	PASS2 plate view: plate quae = TEI
+F247	0089C	letters	parlim	partim	2	parlim (=)	yes	PASS2 plate view: plate prints 'parlim' (worn italic t, reads as l) in the Ambrose hymn quotation; reprints partim; TEI = plate; FLAG crux (0089C), not patched (ruling 6)
+F248	0090A	letters	materia	materie	2	materia (=)	yes	PASS2 plate view: plate materia = TEI
+F249	0090C	letters	sexta.	secta.	2	sexta. (=)	yes	PASS2 plate view: plate sexta. = TEI
+F250	0090C	letters	illos	illo	3	illos (=)	yes	PASS2 plate view: plate illos = TEI
+F251	0089A	insert	(Gen.	1),	3	(Gen. (=)	yes	PASS2 plate view: plate (Gen. I) = TEI
+F252	0089B	insert	(cap.	1)	3	(cap, (=)	yes	PASS2 plate view: plate (cap. I) = TEI
+F253	0090B	insert	etiam	Q	2	etiam (=)	yes	PASS2 plate view: plate etiam = TEI
+F254	0091B	letters	Sic	Sicut	2	Sic (=)	yes	PASS2 plate view: plate Sic ut = TEI (0091B)
+F255	0091B	letters	Signatum	natum	3	Signatum (=)	yes	PASS2 plate view: plate Signatum = TEI
+F256	0091C	letters	Patri,	Patris,	3	Patri, (=)	yes	PASS2 plate view: plate Patri, = TEI (0091C)
+F260	0092B	letters	aetate	state	3	:etate (=)	yes	PASS2 plate view: plate aetate = TEI
+F261	0092B	letters	aetate	state	3	:etate (=)	yes	PASS2 plate view: plate aetate = TEI
+F263	0092D	letters	Deus	Deux	3	Deus (=)	yes	PASS2 plate view: plate Deus = TEI
+F264	0091B	insert	Dei	p	2	Dei (=)	yes	PASS2 plate view: plate Dei = TEI
+F265	0091B	insert	imaginem	nem	3	imaginem (=)	yes	PASS2 plate view: plate imaginem = TEI
+F267	0092C	insert	(Gen.	11).	2	(Gen. (=)	yes	PASS2 plate view: plate (Gen. II). = TEI
+F269	0093C	letters	XVII)	xvi);	3	xvii); (=)	yes	PASS2 plate view: plate (Num. XVII) = TEI
+F272	0093A	insert	esset	À	3	esset (=)	yes	PASS2 plate view: plate esset = TEI
+F274	0094B	insert	(Gen.	11).	2	(Gen. (=)	yes	PASS2 plate view: plate (Gen. II). = TEI
+F275	0095A	letters	esset	esse$	2	esset (=)	yes	PASS2 plate view: plate = TEI (p95/96)
+F277	0095B	letters	nunquam	quam	2	nunquam (=)	yes	PASS2 plate view: plate = TEI (p95/96)
+F280	0096B	letters	tentanti	tentati	3	tentanti (=)	yes	PASS2 plate view: plate = TEI (p95/96)
+F283	0095B	insert	peccarent	nun-	2	peccarent (=)	yes	PASS2 plate view: plate = TEI (p95/96)
+F284	0096A	insert	serpentem.	p	2	serpentem. (=)	yes	PASS2 plate view: plate = TEI (p95/96)
+F709	0083B	printed	per id quos eis collatum		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints 'quos' (quod?) crux; TEI = b54; not patched (sense: per id quod eis collatum erat)
+F710	0084A	printed	(Isa XIV)		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints no stop after Isa; TEI = plate
+F711	0089C	worn	parlim (italic, hymn)		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate italic t worn to read l; reprints partim; = F247; TEI = plate; not patched
+F712	0093B	printed	Inservit namque Deus		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate (a reader's pencil stroke crosses it) reads Inser?it; b54 OCR and all three reprints Inservit; later 'Deus inseruit rebus'; kept, printed; sense hesitates (inseruit/inserit?)

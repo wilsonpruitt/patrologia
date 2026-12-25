@@ -6,8 +6,11 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.14 + | S57 .37 | | | |
+| 0.33 | S57 .37 S58 .38 | | | |
 
 - **SETUP, first pass DONE** (Sonnet, 0.14M; `SETUP.md`): 56 chunks, ten stints S57-S66, 2 foot notes, 46 patches, 300 of 707 flags viewed, cols 41-80 line by line. RULINGs YES. The author: one encyclopaedia page only; more to be read before the About. **Second pass (Sonnet; cols 81-174A): RUNNING.**
 - Plan: S57 alone; then S58, S59, S60; then S61, S62, S63; then S64, S65, S66 (S66 is short: one agent may take S65 and S66).
 - **S57 DONE** (0.37M; 0000-0005; 2 `[sic:]`, 6 `[cj:]`, 4 `[var:]`; no patch). Coordinator read 0000, 0002, 0005 against the Latin: right, the speakers plain, no negative lost. All markers CONFIRMED (45D *illi* stays). Terms YES. **S58, S59 RUNNING.** S60 when the second setup pass is done.
+- **SETUP, second pass DONE** (Sonnet, 0.19M; `SETUP2.md`): cols 81-174A line by line; 14 patches, 33 new flags. Coordinator saw 0149D *de praeteritis dolere*, 0135B *datum*, 0162D *earum* on the plate: right.
+- **S58 DONE** (0.38M; 0006-0010; 4 `[sic:]`, 6 `[cj:]`). Coordinator read 0010 whole and half of 0008: right, "wills" and "wills to be" apart throughout, no negative lost. Markers CONFIRMED. *universitas* "universe" (*universitas creaturae* "the whole of creation"), *approbare* "approve" of the will, "prove" of an argument: YES. **For the harmoniser: 0067A set `[cj:]` *et quod etiam contra ejus voluntatem fit* / *quod etiam* (the intruded *et* leaves *non fiat* without its subject and loses the paradox).**
+- **S59, S60, S61 RUNNING.**

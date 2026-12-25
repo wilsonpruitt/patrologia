@@ -343,6 +343,83 @@
             "find": "humiliationem quia cum rationalis creatura",
             "replace": "humiliationem: quia cum rationalis creatura",
             "why": "PASS2 PLATE b54 p117/118 (zoomed 3x): a raised stop stands after 'Propter humiliationem' (parallel to 'Propter eruditionem;' two lines above); u0176, u176 and g05 all print 'humiliationem: quia'. The TEI had no stop. Stop supplied, no word touched."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0127C",
+            "find": "Joanne baptizante venit ad cum",
+            "replace": "Joanne baptizante venit ad eum",
+            "why": "PASS2 PLATE b54 p127/128 (zoomed 4x): the word is 'eum'; its first glyph is the same sort as the e of 'ab eo' one line below (both look c-like in this scan). TEI and all three reprint OCRs read 'cum' (reprints are one impression, not independent). 'ad cum Christus' does not construe; eum required by sense."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0129C",
+            "find": "Quod nobis\nauctoritate non est certum",
+            "replace": "Quod nobis\nde auctoritate non est certum",
+            "why": "PASS2 PLATE b54 p129/130: line reads 'Quod nobis / de auctoritate non est certum' (de at the start of the line, underlined by the reader); all four OCRs and reprints have 'de'. TEI had lost the word 'de' (word missing)."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0130C",
+            "find": "In istis proptia fides",
+            "replace": "In istis propria fides",
+            "why": "PASS2 PLATE b54 p129/130 (zoomed 4x): 'prop:ia', damaged r, no t; reprints propria; sense. TEI 'proptia' is a non-word."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0130C",
+            "find": "soli immanes sunt",
+            "replace": "soli immunes sunt",
+            "why": "PASS2 PLATE b54 p129/130 (zoomed 4x): 'imm:nes', the vowel worn (not a legible a); three reprints 'immunes'; sense (parvuli are exempt from penitence). TEI 'immanes' does not construe."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0135B",
+            "find": "datam Christi baptismum",
+            "replace": "datum Christi baptismum",
+            "why": "PASS2 PLATE b54 p135/136: 'dat.m', the vowel worn away (no legible a); three reprints 'datum'; sense: baptismum is neuter. TEI 'datam' does not agree."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0136B",
+            "find": "marre causa necessitatis",
+            "replace": "matre causa necessitatis",
+            "why": "PASS2 PLATE b54 p135/136: 'matre' (t worn to look like r in the b54 copy); three reprints 'matre'; sense (a matre ... a viro). TEI 'marre' is a non-word."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0139B",
+            "find": "per excellentiam dicitur`\neucharistia",
+            "replace": "per excellentiam dicitur\neucharistia",
+            "why": "PASS2 PLATE b54 p139/140: 'dicitur eucharistia' with no mark between; TEI carries a stray backtick after 'dicitur' (the only backtick in the file). Stray character removed, no word touched."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0149D",
+            "find": "id est\nde dolere et non tunc",
+            "replace": "id est\nde praeteritis dolere et non tunc",
+            "why": "PASS2 PLATE b54 p149/150: line reads 'id est de praeteritis dolere et non tunc ut iterum peccet' ('prae-|teritis' hyphenated over two lines, left column, band D); reprints g05 'prae teritis', u176 'prae-teritis'. TEI had lost the word 'praeteritis' at the line break (word missing)."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0154D",
+            "find": "hanc retinguet homo",
+            "replace": "hanc relinquet homo",
+            "why": "PASS2 PLATE b54 p153/154 (zoomed 4x): 're.inquet', the l worn away, 'i' and 'nquet' legible, no t and no g; reprints g05, u176, u0176 all 'relinquet'. TEI 'retinguet' is a non-word."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0162D",
+            "find": "et earam corruptores",
+            "replace": "et earum corruptores",
+            "why": "PASS2 PLATE b54 p161/162: 'et earum corruptores' (u, not a); reprints g05, u176, u0176 all earum; twin 'earum corruptores' two lines above. TEI 'earam' is a non-word."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0162D",
+            "find": "sunt rectae tamen",
+            "replace": "sunt tectae tamen",
+            "why": "PASS2 PLATE b54 p161/162: 'sunt tectae tamen' (t with crossbar, 'sacro velamine sunt tectae'); reprints b54/u176/u0176 'tect-'; sense (covered by the veil). TEI 'rectae' is a misreading."
         }
     ]
 }

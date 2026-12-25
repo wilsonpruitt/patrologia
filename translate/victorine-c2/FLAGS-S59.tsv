@@ -39,11 +39,12 @@ F211	0079A	insert	discedente	p	3	discedente (=)	NO	OPEN-NOT-VIEWED: b54 machine 
 F212	0080B	insert	SECUNDUS.	'U	2	SECUNDUS. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
 F213	0079	insert	principio	n	2	principio (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
 F214	0080C	insert	sit	j	2	sit (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F215	0081A	letters	Cui	Qui	2	Cui (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F216	0081C	letters	quomedo,	quomodo,	3	quomedo, (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F218	0081D	letters	quoque	quo	3	quoque (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F219	0081A	insert	(Eccli.	1)	3	(Eccli. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
-F220	0081A	insert	(Gen.	1)	3	(Gen. (=)	NO	OPEN-NOT-VIEWED: b54 machine OCR = TEI, reprints (one impression) differ; TEI stands pending view
+F215	0081A	letters	Cui	Qui	2	Cui (=)	yes	PASS2 plate view: plate Cui = TEI (0081A)
+F216	0081C	letters	quomedo,	quomodo,	3	quomedo, (=)	yes	PASS2 plate view: plate quomedo = TEI (0081C) printed
+F218	0081D	letters	quoque	quo	3	quoque (=)	yes	PASS2 plate view: plate quoque = TEI (0081D)
+F219	0081A	insert	(Eccli.	1)	3	(Eccli. (=)	yes	PASS2 plate view: plate (Eccli. I) = TEI
+F220	0081A	insert	(Gen.	1)	3	(Gen. (=)	yes	PASS2 plate view: plate (Gen. I) = TEI
 CRUX-7	0072B	printed	CAP, XVI.	-	-	-	yes	PLATE prints a comma after CAP; TEI = b54, not patched
 CRUX-9	0075D	printed	cum averet Paulus	-	-	-	yes	PLATE prints averet (for haberet / cuperet); TEI = b54; crux
 CRUX-10	0077A	printed	seqnitur	-	-	-	yes	PLATE prints seqnitur; TEI = b54; crux
+F708	0081C	case	TEI: angelis, illam scilicet		0	(plate read)	yes	PASS2 NEW FLAG (flag only, no patch): plate prints capital Illam after comma (printer's); TEI lowercased; no sense effect; not patched

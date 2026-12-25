@@ -16,7 +16,7 @@ Chunks: 56 (src/latin/11091/0000-0055), 56,237 words conserved after 46 TEI patc
 12. Last stint is short; a 9-stint plan would need 6,500+ stints.
 
 ## Not done
-- Lines of cols 81-173 NOT compared line by line against b54 (second agent); only tract starts/ends and lower 30% foot strip read there.
+- (Done in the second pass, see SETUP2.md: cols 81-174A compared line by line, 14 patches.) Original note: lines of cols 81-173 were not compared line by line in the first pass.
 - Flags: 707 total, 300 viewed at the plate (216 b54-differs, 40 negatives, 27 nonword, 18 other; overlaps removed), 407 NOT viewed (b54 OCR = TEI, reprint-only variants), in FLAGS.tsv and FLAGS-S57..S66.tsv.
 - Reprint corner check at 300 dpi not run (contact sheets only).
 - The 101 Scripture collation mismatches are not adjudicated beyond two (CENSUS.md).

@@ -46,8 +46,8 @@ The love words: § A. *animus* spirit, *anima* soul, *mens* mind (R1). A row may
 - Shared passages with live works (11054 at 0092D, 11081 at 0096B, 11540 at 0152C, others in CENSUS-SHARED "live"): use the live English where the Latin is the same.
 - An English translation of Tract. I, ch. 15-19 exists in copyright: never consult, recall or quote it, nor English translations of Lombard.
 
-## Who owns what
-S57 the dialectic, titles of the Fathers' books, faith, Trinity · S58 foreknowledge, will, power, Incarnation · S59 Christ, angels · S60 creation, man, free choice, sin · S61 original sin, gifts, sacraments in general, precepts · S62 baptism · S63 Eucharist · S64 penitence, keys · S65, S66 marriage.
+## Who owns what (corrected by STINTS.tsv)
+S57 dialectic, books, faith, Trinity · S58 God's names, foreknowledge, will · S59 omnipotence, Incarnation, the opening of the angels · S60 angels, the six days, man before the sin · S61 the fall, grace, free choice, original sin · S62 actual sin, gifts, sacraments in general, precepts · S63 love of neighbor and God, baptism, confirmation · S64 Eucharist, penitence, keys, unction · S65, S66 marriage.
 
 ## After S57 (coordinator, 2026-12-25): binds S58-S66
 - **The tables at the head of `src/english/11091/cruces-S57.md` bind** (heads, question and answer, a Father's words and the author's return, titles of books). I read 0000, 0002, 0005 against the Latin: right.
@@ -55,3 +55,4 @@ S57 the dialectic, titles of the Fathers' books, faith, Trinity · S58 foreknowl
 - Expect about one place in every 1,000 words where ONE small word in the print spoils a definition, a quotation or a contrast (43D, 45D, 47B, 47D, 49D). Test each definition against the place where he repeats it, and each quotation against what it is quoted to prove.
 - WHO SPEAKS: keep the list in your cruces as S57 did.
 - The last stints have shown that 0.35-0.40M is enough for a stint of this size.
+- **After S58:** tables at the head of `cruces-S58.md` bind (God's will: *velle* will, *velle esse* will to be, *nolle* will not, *non velle* not will; *disponere* arrange; *sinere* allow; *permissio* permission; *universitas* universe; *propter aliud / ad aliud* for something else). `SETUP2.md` is in: its patches are in the chunks, its new flags in your FLAGS file.
