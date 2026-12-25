@@ -58,3 +58,4 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B16 harmonise (Opus): RUNNING.**
 - **B17 S30 DONE** (0.43M; 0006-0010; 1 `[sic:]`, 4 `[cj:]`, 1 `[var:]`; no patch). Coordinator read the first half of 0008 and the harsh places: right. *praeciditur*, *patres* CONFIRMED; 0614B-C and 0618A (words lost by an eye-skip) probable, kept. **S31 (end of Book I, opening of the dialogue) RUNNING.** Spent on the bundle: 9.7M.
 - **B16 HARMONISED** (`translate/victorine-b7/HARMONISE.md`, GLOSSARY § R8; 62 edits). All rulings followed. **INTEGRATED**; ⛔ do not re-chunk 11072. **Blind read (Opus): RUNNING.**
+- **B18 S35 DONE** (0.45M; 0005-0009; 12 `[sic:]`, 12 `[cj:]`). Coordinator read 0006: right, crafts and tools concrete. The foot note re-keyed `*`. **S36 (Book III end, Book IV) RUNNING.** Spent: 10.5M.

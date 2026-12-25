@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S35, B18 Eruditio didascalica (Hugh), chunks 0005-0009. b54 = the 1854 printing, which our file follows; u0176, u176, g05 = the reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b9/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b9/u0176",
+ "page_map": "translate/victorine-b9/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0756A",
+   "to": "0756D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c755",
+   "source": "b54 c755.png read whole width by eye, corners 755/756; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Column 756 from CAP. XI down (755 is S34's). numurus, oncupiscentia plain. Plate has a stop after in situ (756C), our file a comma: patch filed. debet. sicut (756D) as ours. Pen marks before primus et compositus. No foot note."
+  },
+  {
+   "from": "0757A",
+   "to": "0758D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c757",
+   "source": "b54 c757.png read whole width by eye, corners 757/758; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. ut foveatur, corpus, (757A); fons sensuum (757D); differens (758A); per mistos (758C), joined by a reader's pen. No foot note."
+  },
+  {
+   "from": "0759A",
+   "to": "0760D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c759",
+   "source": "b54 c759.png read whole width by eye, corners 759/760; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. philologiam, philologia (759A-B); saginarum, matularum (760D) plain. No foot note."
+  },
+  {
+   "from": "0761A",
+   "to": "0762D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c761",
+   "source": "b54 c761.png read whole width by eye, corners 761/762; u0176 c761.png upper half read by eye, rest by OCR; u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. satis dationi (761C), rubigus (762A), afrotum, mortisia, galantiae, babdutam (762B, enlarged), Qnae (762C). u0176: upper half read by eye: alii sicci omitted, simillia."
+  },
+  {
+   "from": "0763A",
+   "to": "0764D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c763",
+   "source": "b54 c763.png read whole width by eye, corners 763/764; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. dissertivae (764D): the point is damaged, stop or comma; ours a comma. No foot note."
+  },
+  {
+   "from": "0765A",
+   "to": "0766D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c765",
+   "source": "b54 c765.png read whole width by eye, corners 765/766; u0176 c765.png lower half read by eye, rest by OCR; u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. prohabilem (765B, enlarged 3x); XXI si without a point; Machematetrados (enlarged); V. (765D); Chal (766B) with daei in ink. After LIBER TERTIUS the plate has a comma. No foot note."
+  },
+  {
+   "from": "0767A",
+   "to": "0768D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c767",
+   "source": "b54 c767.png read whole width by eye, corners 767/768; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. Pelagi (767A); Alcinon [al. Alcman]. (767C); Graciam (767C, enlarged); disciplinis. Athenas (767D). No foot note."
+  },
+  {
+   "from": "0769A",
+   "to": "0770D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c769",
+   "source": "b54 c769.png read whole width by eye, corners 769/770; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "Letter for letter. partes sine (769B); quidem, quae (769C); agere grammatice (770A). Foot note (7*) at the foot of both columns, as our Latin has it."
+  },
+  {
+   "from": "0771A",
+   "to": "0772A",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c771",
+   "source": "b54 c771.png read whole width by eye, corners 771/772; u0176, u176, g05 by OCR only, every word and point run against our Latin",
+   "found": "771 and 772 to the end of CAP. IX, letter for letter. dispositione (771D); ordine qua (771D). No foot note."
+  }
+ ]
+}

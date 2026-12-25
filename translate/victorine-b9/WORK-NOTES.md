@@ -15,3 +15,7 @@
 - S34's table and vocabulary at the head of `src/english/11087/cruces-S34.md` bind (title, every list entry and head, "study" for *studium* in this work, "force" for *vis*, "virtue" for *virtus*). All twelve `[cj:]` CONFIRMED: eleven rest on Boethius, Isidore, Cassiodorus or Hugh himself. Go on so: the source first, then the conjecture.
 - III.6 head without *suum*: as printed, crux, no marker in a heading.
 - A quoted verse or sentence whose source you cannot find in ten minutes: say "source not found" and go on.
+
+## After S35 (coordinator): binds S36-S40
+- S35's table and terms bind; all twelve `[cj:]` CONFIRMED (21 parts and 28 steps reckoned; *sagmatum*, *mattularum*, *sationi* from the matter). *doctrina* "learning" where the learner is meant, "teaching" where the teacher is. The starred note is keyed `*` now.
+- 11101 (*Excerptiones*, PL 177.197-204) repeats much of Books I-III and VI.14-15 from another print: the best control. S38 above all.

@@ -858,6 +858,12 @@
     "source": "data/plate-notes/11087.tsv",
     "rows": 1,
     "injected": 1,
+    "byLayer": {
+      "cn": 0,
+      "vl": 0,
+      "fn": 1,
+      "vl-prose": 0
+    },
     "trimmedAnchor": 0,
     "headAnchored": 1,
     "skipped": 0,
