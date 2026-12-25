@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S31, Victorine bundle B17, De Emmanuele, chunks 0011-0016. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b8/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b8/u0196",
+  "page_map": "translate/victorine-b8/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0626B",
+      "to": "0626D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0625",
+      "source": "s262 c0625.png read by eye in single-column crops at native size, corners checked; u0196 c0625.png read by eye beside it",
+      "found": "Lower part of col. 626 only, from CAPUT XVI. Words and points as our file. 1880: praecipit, fallacitor. No foot note."
+    },
+    {
+      "from": "0627A",
+      "to": "0628D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0627",
+      "source": "s262 c0627.png read by eye in single-column crops at native size, corners checked; u0196 c0627.png read by eye beside it",
+      "found": "Words and points as our file. 627C sine alio quolibet; 628C profunditate, sic dicitur frivolum, tamen; 628D dictus et princeps. 1880: ad Hierosolymis, illis scientiae, et non accepit, hujusmodi. No foot note."
+    },
+    {
+      "from": "0629A",
+      "to": "0630D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0629",
+      "source": "s262 c0629.png read by eye in single-column crops at native size, corners checked; u0196 c0629.png read by eye beside it",
+      "found": "Words and points as our file. 629C regnum malorum; 629D Quid in signum; 630C assensionem, terra?; 630D rex Achab. 1880: ascensionem, Achab, Sen, ad lost at 629B, eitam. No foot note."
+    },
+    {
+      "from": "0631A",
+      "to": "0632D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0631",
+      "source": "s262 c0631.png read by eye in single-column crops at native size, corners checked; u0196 c0631.png read by eye beside it",
+      "found": "Words and points as our file. 631C qua homo; 632C de Adam primo; 632D exprobantis, glorificato. 1880: pietatem lost, prios, de lost, glorificatio; corner numbers exchanged. No foot note."
+    },
+    {
+      "from": "0633A",
+      "to": "0634D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0633",
+      "source": "s262 c0633.png read by eye in single-column crops at native size, corners checked; u0196 c0633.png read by eye beside it",
+      "found": "Words and points as our file; full-width rule and head LIBER SECUNDUS in mid page. 633A configuratus; 634C insolubililiter. 1880: configuratis, insolubililiter. No foot note."
+    },
+    {
+      "from": "0635A",
+      "to": "0636D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0635",
+      "source": "s262 c0635.png read by eye in single-column crops at native size, corners checked; u0196 c0635.png read by eye beside it",
+      "found": "Words and points as our file; every speech label seen. 636B Utque. 1880: Utque, tollenti. No foot note."
+    },
+    {
+      "from": "0637A",
+      "to": "0638D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0637",
+      "source": "s262 c0637.png read by eye in single-column crops at native size, corners checked; u0196 c0637.png read by eye beside it",
+      "found": "Words and points as our file; every speech label seen. 637A qua; 637C ille, quam si; 638D sibi ipsi! 1880: the same, and niso, potest, uno modo, neccessarium. No foot note."
+    },
+    {
+      "from": "0639A",
+      "to": "0640A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0639",
+      "source": "s262 c0639.png read by eye in single-column crops at native size, corners checked; u0196 c0639.png read by eye beside it",
+      "found": "To ostendere, end of CAPUT V; the rest of col. 640 is S32's. Words and points as our file; every speech label seen. 640A Judeorum, potuit. 1880: the same, and sum lost, melis, sibi ipsa. No foot note."
+    }
+  ]
+}
