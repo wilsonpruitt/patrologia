@@ -1,0 +1,141 @@
+page	col	kind	tei	plate	action
+29	0029A	punct	causae, Cap. I, quod adnotat. in Pentateuchon	causæ. Cap. I, quod adnotat, in Pentateuchon	patch (capitula list)
+29	0029A	case	In prologum divi Hieronymi (CAP. I head)	In Prologum divi Hieronymi	patch
+29	0030B	punct	exprimantur Quia	exprimantur. Quia	patch
+29	0029A	greek	τεῦχος,	τευΧος, (capital chi, no accent)	patch Greek as printed
+29	0029A	greek	πέντε	πέντε (same)	none
+29	0029A	punct	Cap. III et totius XI.	Cap. III. et totius XI.	patch (capitula list)
+31	0031B	greek	ἐν τῷ περὶ τοῦ ἀγγαθοῦ καὶ νοῦ	ἐν τῷ περὶ τοῦ ἀγαθοῦ καὶ νοῦ (single gamma; accents as ours)	patch
+31	0031A	orth	eorundem	eorumdem (plate; ours a legitimate spelling)	keep, list
+31	0031C	punct	vatem, et interpretem; quod si	vatem et interpretem : quod si	patch
+31	0031D	punct	interpretes vates dicimus	interpretes,vates dicimus (comma)	patch
+33	0033B	misprint	figurativam	figuravitam (g135 and u175 zoom; Migne misprint)	keep ours, list
+33	0033D	variant	quia ad comparationem	qui ad comparationem (both copies zoomed)	keep ours (construes), list
+33	0033D	orth	oportuit	opportuit (zoomed)	keep, list
+34	0034B	variant	eamdem capacitatem	eadem capacitatem (does not construe; 4 copies)	keep ours, list
+34	0034C	variant	quae fuit ab aeterno	qui fuit ab aeterno (plate voluntate, qui)	keep ours, list
+34	0034A	orth	existimaverunt	estimaverunt (4 copies)	keep, list
+34	0034C	punct	Creavit Deus coelum, et terram	Creavit Deus coelum et terram.	patch
+35	0035A	variant	igneae naturae	igne naturae sit (zoomed g135+u175; construes both ways)	keep ours, list (the open row)
+35	0035C	case	[[partim remittis gurgiti, Partim levas	Partim remittis gurgiti, Partim levas	patch
+35	0035D	punct	coelum, et terram. Tria (CAP. VII lemma)	coelum et terram. Tria	patch
+35	0035D	punct	concavitatem: vacua, quia	concavitatem ; vacua, quia	patch
+36	0036A	punct	nebulam, abyssum, et tenebras	nebulam, abyssum et tenebras	patch
+36	0036A	punct	praecerat, / aquas vocat nebulam illam propter mobilitatem	praeerat; aquas vocat nebulam illam, propter mobilitatem	patch (with the praeerat patch)
+36	0036C	punct	Et sint in signa, et tempora,	Et sint in signa et tempora,	patch
+36	0036C	variant	Tria enim mirae virtutis	Tria autem mirae virtutis (plate)	keep ours, list
+36	0036D	misprint	tristitiam	tristiam (zoomed, g135+u175; Migne misprint)	keep ours, list
+37	0036D/0037A	colmark	pb 0037A after "...et istam sollicitudinem" (line end)	plate col 37 begins "perent homines: et istam sollicitudinem intimarent." (col 36 ends "ut facilius deci-")	list in CENSUS (pb 3.5 words late; not moved: mid-word)
+37	0037B	omission	vel animi bestiali stultitia	vel animi bestiali et stultitia	list (ours construes); omission of "et"
+37	0037A	orth	istam (flag F042 'sua')	istam (plate; OCR noise)	none
+38	0038A	punct	coeli, et terrae.	cœli et terræ.	list
+38	0038A	locator	{(Gen. II.)} italic hi	"(Gen. II.)" : Gen. italic, numeral small-cap roman, parens roman; lemma italic after	note for RULING 4
+39	0039B	punct-sense	vitam. si comederetur	vitam, si comederetur (period is TEI's; sentence continues)	patch
+39	0039B	punct	mortalis, et immortalis	mortalis et immortalis	list
+40	0040A	addition	et unum solum prohibuit	et unum prohibuit (zoomed g135+u175; plate has no solum)	keep ours, list
+40	0040B	letters	hnmanae	humanae (plate)	patch (existing)
+42	0042C	doubled-dot	maledictus es..</hi>	maledictus es. (single period, no key)	patch
+41	0041B	doubled-dot	etc.. (GEN. III. lemma)	etc. (28). (key sits between the two dots; injection handles)	none (see CENSUS)
+43	0043A	nonword	victus oris a muliere	victus eris a muliere (g135 native, clear; g37 also eris)	patch (NEW)
+43	0043C	punct	ibi, Emisit eum	ibi. Emisit eum	list
+45	0045C	punct	Maledicta terra in opere tuo. Noe cum esset	opere tuo Noe cum esset (no period on plate)	list
+46	0046C	orth	fuerit; etsi enim per se sciat	fuerit ; et / si enim (two words on plate)	list
+48	0048C	variant	in substantiam bestiae	in substantia bestiae (zoomed g135+u175; plate lacks final m, wide space after "in")	keep ours (construes), list
+49	0049C	nonword	cupidate regnandi	cupiditate regnandi (plate 49C, clear)	patch (NEW)
+49	0049B	letters	Herber	Heber (plate, clear at native)	patch (existing) CONFIRMED
+50	0050A	letters	Chanaam (x1 in 50A: "terrae Chanaam")	Chanaan (plate; the lemma "Chanaan" also)	patch (existing) CONFIRMED
+50	foot(37)	note	lib. v, II part.	plate lib. v, / part. (II absent, native zoom)	transcribe as printed
+50	foot(38)	note	super Gen. XXII	plate "super Ge[gap]XXII" (n. not printed, blank gap, numeral small caps)	transcribe as printed
+38	0038A	case	perdidit dominium (first line of col 38)	perdidit Dominium (capital D on g135, g37 and u175)	keep ours, list
+51	0051A	variant	ut praeberent ei scilicet conductum	ut praeberent et scilicet conductum (g135, g37 zoomed)	keep ours, list
+51	0051C	spacing	A filo subtegminis	A filo sub tegminis (two words)	keep ours (Vulgate), list
+54	0054D	misprint	terra non sit pinguis	errat non sit pinguis ("erratnon", all four copies; zoomed g135)	keep ours, list
+53	0053C	orth	nunquam pro tam parvo pretio	numquam (4 copies)	keep, list
+56	0056A	letters	Seyr (patch Seyr>Seir)	Seir at 56A lemma and text (g135 native), Seir 56C; plate Seir throughout	patch confirmed
+57	0057D	greek	a stolon Graeco	a στολον Græco: small upright Greek, omicron-sigma-tau-omicron-lambda-omicron-nu, NO accents or breathings (g135, g37 zoomed x3)	patch: stolon>στολον
+58	0058B	punct	cujus principes mane comedunt!	plate "principes mane comedunt" and paragraph ends, no mark (g135)	list (keep ours)
+58	0058B	letters	Interrogovit (patch >Interrogavit)	Interrogavit in lemma 58B and "Interrogavit" in 58C (g135)	patch confirmed
+59	0059A	letters	vilificatus (patch >vivificatus)	vivificatus (g135 native, also OCR of 3 copies)	patch confirmed
+59	0059B	variant	ubi Saul a Samuele inunctus	"ubi Saul et Samuele inunctus" (g135 native)	keep ours (a construes), list
+59	0059C	letters	potantium (patch >potentium)	"oculis poten-/tium" (g135 native)	patch confirmed
+59	0059D	OMISSION IN PLATE	in terminis diversarum regionum, et futurum	"in terminis diversarum / et futurum": no "regionum" in g135, u175, g37, uv175 (zoomed all four)	keep ours (supplies the sense), LIST prominently: the word is not on the 1879-reprint plate
+60	0060D	punct	reputati inter fratres [[Benjamin	"inter fratres. Benjamin lupus rapax" (period)	patch (sentence break)
+61	0061A	junk	meritum suum - benedictionem	"meritum suum benedictionem" (no hyphen) (g135)	patch: delete " -"
+61	0061B	misprint	Inde pastor egressus est lapis Israel (lemma)	"Inde vastor egressus est lapis Israel" (italic lemma; vastor on g135, u175, g37, uv175, zoomed x3); the roman repetition on the next line reads "Inde pastor lapis Israel"	keep ours (Vulgate pastor), list as plate misprint
+62	0062A	punct	opprimerentur ab Aegyptiis	"ab Ægyptiis." final period	patch: add period
+62	0062D	punct	igitur.--In qua	"perge igitur. — In qua" (em dash with spaces, italic)	list (typographic)
+62	0062A	letters	abundatiam (patch >abundantiam)	abundantiam (g135)	patch confirmed
+62	0062D	letters	intrumentum (patch >instrumentum)	instrumentum (g135)	patch confirmed
+64	0064D	misprint	vel cum tali determinatione	"vel eum tali determinatione" (four copies, zoomed x3)	keep ours (cum), list as plate misprint
+64	0064C	punct	per recapitulationem hic dicitur.\nquod ibi notatur	"hic dicitur quod ibi notatur" (no period)	patch (false sentence break)
+64	0064C	punct	Hinc apparet quod in nocte	"Hinc, apparet" (comma)	list
+64	0063D/0064A	colmark	pb 0064A after "(EXOD. X.) Non videbo ultra faciem tuam. Subaudi,"	plate col 64 begins with "(EXOD. X.) Non videbo": TEI pb is 2 lines late	list in CENSUS; not moved
+65	0065A	punct	in una: ita quod nihil	"in una ; ita quod nihil"	list
+65	0065A	variant	Illud ejus potest referri	"Illud ejus posset referri" (four copies)	keep ours, list
+65	0065B	abbrev	(Psal. LXVIII)	"(Psalm. LXVIII)" (italic Psalm., small-cap roman numeral)	list (abbreviation only)
+65	0065D	misprint	sicut et ibi. Formatis	"sicut et tibi. Formatis" (four copies)	keep ours (ibi), list as plate misprint
+66	0066B	punct	dicunt, quod sapiebat	"dicunt. quod sapiebat"	list
+66	0066A	locator	(EXOD. XVI.)	"(EXOD XVI.)" (no stop after EXOD); 65D "(EXOD. XV)." stop outside paren	list (typography only)
+67	0067A	misprint	humanam esse buccinam	"humanam ecce buccinam" (four copies; e-c-c-e)	keep ours (esse), list as plate misprint
+67	0067A	punct	Quod autem sequitur, Tunc ascendant	"sequitur." period	list
+69	0069D	orth	Si quid natum fuerit quaestiones	"questiones" ("questio-/nes")	list
+70	0070A	punct	Qui offert ultroneus..]]	"ultroneus." single period (g135 and 3 copies)	patch: delete doubled period
+70	0070C	variant	ut fiat aurificium	"ut fit aurificium" (four copies)	keep ours (fiat), list
+70	0070C	orth	[auriphrygium]	"[auriphrigium]" (i, not y; four copies zoomed x3)	keep ours, list (Migne's own bracket gloss)
+70	0070D	punct	et ejus pelves, et ejus uncinos	"pelves. et ejus uncinos"	list
+71	0071A	orth	non videtur nuchhar craticulam	"non vi-/detur nucchhar craticulam" (cch; the two earlier occurrences are nuchhar) (g135 native, uv175 OCR)	patch: nuchhar>nucchhar at that one place
+72	0072A	HEBREW	urim [gap] tumim [gap]	urim ורים (vav, resh, yod, final mem; NO aleph, no points) ; tumim תמים. (tav, mem, yod, final mem; no points; full stop follows) (g135, g37 zoomed x6; u175 agrees)	patch Hebrew in as printed
+72	0072B	variant	quod interpretatur iste principium	"quod interpretabatur" (four copies OCR agree)	keep ours, list
+72	0072C	case	Et erit Sanctum sanctorum	"Et erit sanctum sanctorum" (lowercase s; italic)	list
+72	0072D	letters	ex nomine Bescleel (lemma)	"ex nomine Beseleel" (and "Beseleel igitur" in the text) all four copies	patch: Bescleel>Beseleel
+72	0072D	variant	Beseleel igitur modo non habeat nisi duos	"non habebat nisi duos" (four copies)	keep ours (habeat), list
+73	0073C	misprint	extra castra fige	"extra casa fige" (four copies)	keep ours (castra), list as plate misprint
+73	0073D	misprint	specialem proprietatem significare habet	"specialem proprietam significare" (zoom not needed, 4 copies OCR/crop agree)	keep ours, list
+73	0073D	case	Ita hic de Deo, et Moyse	"Ita hic De Deo, et Moyse" (capital D)	list
+73	0073C	punct	Ornatum suum in monte Oreb.]] Prope	plate "monte Oreb Prope" (no period)	list
+74	0074A	variant	quo visio Dei erit vita aeterna	"quo visio Deo erit" (four copies)	keep ours, list
+74	0074A	misprint	SEQUUNTUR ADNOTATIUNCULAE EJUSDEM IN LEVITICUM	"SEQUUNTUR ABNOTATIUNCULE EJUSDEM" (B for D, E without ae; three copies zoomed)	keep ours, list
+74	0074C	misprint	quae proprie oblatio vocabatur	"quae propriae oblatio vocabatur"	keep ours, list
+74	0074D	OMISSION IN PLATE	pars reservabatur. Eorum item quorum, pars comburebatur, et pars reservabatur: alia pro peccato	"pars reservabatur: alia pro peccato" (the clause "Eorum item quorum, pars comburebatur, et pars reservabatur:" is not on the plate, four copies; an eyeskip reservabatur/reservabatur)	keep ours (sense needs it), LIST prominently
+74	0074B	punct	CAP. I et IX.-- (and II et X.--)	"CAP. I et IX. —" em dash with spaces	list
+75	0075A	letters	reliquum totum secerdotum fuit	"sacerdotum" (TEI typo)	patch: secerdotum>sacerdotum
+75	0075B	variant	Porro pacifica dicta sunt sive propterea	"Porro pacifica sive sunt sive propterea" (g135, u175 zoomed x3; four copies OCR)	keep ours (dicta), list as plate misprint
+75	0075C	variant	de panibus coctis in clibano	"in libano" (four copies)	keep ours (clibano), list
+75	0075C	misprint	quando primitiae horum	"quando promitiæ horum" (g135, u175 zoomed x3)	keep ours, list
+76	0076B	letters	in holocautum duo vituli	"holocaustum" (four copies)	patch: holocautum>holocaustum
+76	0076D	letters	diem rimi mensis	"primi mensis" (post quin-/tum decimum diem primi)	patch: rimi>primi
+76	0076A	orth	quicunque sacrificium offerret	"quicumque"	list
+78	0078B	HEBREW	marhesit,  [gap] , quod est proprie sartago	marhesit, מרחשת, (mem resh het shin tav; unpointed) (g135, g37, u175 zoomed x7)	patch Hebrew in
+78	0078B	HEBREW	mahhebat,  [gap] . Potest	mahhebat, מחבת. (mem het bet tav; unpointed; full stop) (three copies x7)	patch Hebrew in
+78	0078B	HEBREW (LOW CONFIDENCE)	michar,  [gap] , id est cribrum	michar, מיכר, : four letters, plate (g135, g37, u175, x10-14) shows mem, yod, [kaf or similar rounded letter, not securely distinguishable from mem/vav at this scan], resh; unpointed; transcribed as מיכר (the word the Latin names); second letter from the left of the glyph run uncertain	patch as מיכר and FLAG in report
+78	0078C	variant	Nam in sequentibus dicet	"Non in sequentibus dicet" (g135, u175 zoomed)	keep ours (Nam), list
+78	0078D	misprint	Quod si hostia pacificorum	"Quod se hostia pacificorum" (three copies)	keep ours, list
+78	0078B	punct	liquida. Marhesit	"liquida, Marhesit"	list
+80	0080D	HEBREW	Verbum enim hatrat,  [gap]  pro expiatione	hatrat, חצאת (het, tsade, aleph, tav; tsade where Hebrew would have tet; unpointed; no stop) pro expiatione (g135, u175, g37 zoomed x8)	patch Hebrew in as printed
+79	0079C	misprint	ut mandatum large pro praecepto et prohibitione positum intelligamus	"intelltigamus" (three copies zoomed)	keep ours, list
+80	0080D	punct	pro peccato, in Hebraeo est	"pro peccato. in Hebraeo"	list
+81	0081B	letters	Remissionem faciet super cum sacerdos	"super eum sacerdos" (g135)	patch: super cum>super eum
+81	0081D	misprint	qui pollutam non comedet illam carnem	"iliam carnem"	keep ours, list
+81	0081A	punct	suam, offeret (italic lemma)	"suam offeret" no comma	list
+82	0082A	letters	{(LEVIT. VIII.)} A dipem vero, et caudam	"Adipem vero" (one word, italic lemma; TEI has a space)	patch: A dipem>Adipem
+82	0082A	spacing	Anima quae tetigerit immunditiam	"Animaquae tetigerit" (no space, italic)	list
+82	0082A	orth	animam pollutam, et postea	"animam polutam"	list
+82	0082C/D	DITTOGRAPHY IN TEI	Sed quod post hircum subjunxit / junxit vitulum	plate "subjunxit vitulum" once; ours has "subjunxit" at end of 82C and "junxit" again at start of 82D	patch: delete the repeated "junxit"
+82	0082D	letters	Omnis aquarum congregotio munda erit	"congregatio"	patch: congregotio>congregatio
+82	0082D	misprint	ut apte ministrare posset	"mtnistrare"	keep ours, list
+84	0084A	punct	ut impetraret veniam Qua finita	"veniam. Qua finita" (period)	patch (sense)
+83	0083C	misprint	quo morabantur in deserto	"quo moralantur"	keep ours, list
+83	0083D	misprint	non plus quam pauper	"non plus quan pauper"	keep ours, list
+83	0083B	punct	(LEVIT. XVII.)	"(LEVIT. XVII)" no stop	list
+86	0086A	letters	In Hebraeo autem prototo, quod dictum est si fueris	"In Hebræo autem pro toto, quod dictum es si fueris" (two words; "es" misprint)	patch: prototo>pro toto; keep ours est, list
+86	0086A	NO HEBREW	In Hebraeo autem prototo	no Hebrew letters anywhere on col 86; the brief's "86A gap" was the fused word prototo, not a Hebrew gap	note
+86	0086A	letters	CAP. XV. Adnotatiunculae in Deuteronomion itidems mancae	"itidem mancæ" ("iti-/dem")	patch: itidems>itidem (open row settled)
+86	0086A	case	Et haec in Numeros.	"Et hæc in numeros."	list
+86	0086B	misprint	Praeter vitem, quia si hoc feceris	"Præter bitem"	keep ours, list
+86	0086B	misprint	Funiculos in fimbriis facies per quatuor	"facies par quatuor"	keep ours, list
+86	0086B	misprint	Quadrangulis palliis	"Quadranguliis pallis"	keep ours, list
+86	0086B	punct	(DEUT. XXII.)	"DEUT. XXII.)" opening paren missing; 86C "(DEUT. XXIX." closing paren missing	list
+85	0085D	variant	deperiit ab Hesebon usque Dibon	"deperiit ad Hesebon usque Dibon"	keep ours (ab, Vulgate), list
+85	0085B	punct	tenebantur termini Amonitarum	"tenebantur.termini" (stray period)	list
+85	0085A	orth	exsultans in spe	"exultans"	list
+86	0086D	abbrev	(Psal. CXLVII)	"(Psalm. CXLVII)"	list

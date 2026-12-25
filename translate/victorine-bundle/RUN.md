@@ -16,7 +16,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 ## Log and spending
 | work | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|---|
-| B14 | 0.16 + | | | | |
+| B14 | 0.16 + 0.20 | | | | |
 | B15 | 0.23 | | | | |
 | B16 | 0.16 | | | | |
 
@@ -27,3 +27,4 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B15 S16 DONE** (0.46M; 0000-0004; 1 `[sic:]`, 3 `[cj:]`, all confirmed). Coordinator read 0001 and most of 0004: right, no negative lost, lively. *mentis excessus* "excess of mind" adopted. **S17 RUNNING.**
 - **B15 S17 DONE** (0.51M; 0005-0010; 7 `[cj:]`, 2 `[var:]`; no patch; plate compared word by word). Coordinator read 0006 and 0010: right, no negative lost. All seven `[cj:]` CONFIRMED (*non* lost 0019C; *timorem / tumorem* exchanged 0021C). *merces* wage, *terra* land, *zelator* zealous man, tenderness 0030C and 0031A: YES. For the harmoniser: 0020B "he who has resolved ..., what difficulty" hangs: mend; 0030B Elijah and 150 prophets (3 Kings 18:22 has 450): crux if not there. **S18 RUNNING.**
 - **B15 S18 DONE** (0.54M; 0011-0015; 8 `[cj:]`, 1 `[sic:]`; 1 patch 0042D *eorum*, accepted, goes in at integration). Coordinator read 0012 and 0014: right, no negative lost. All markers CONFIRMED (*odium* lost 0033C; *nimis* for *minus* 0044B). Setup was wrong on *Erratuum* (sound). For the harmoniser: 0040C *notitia* "acquaintance"; 0038C *suis favoribus non favere*. **S19 RUNNING.**
+- **B14 SETUP, second pass DONE** (0.20M): all 29 pages at native size, line by line; 32 more patches; Hebrew and Greek restored; 32 foot notes re-read; coverage full. No 1854 copy to be had by script: Google Books id 1KasbjUZEiAC looks like it (captcha; Wilson could save it by hand into `raw/scans/pl175-1854/`). Coordinator withdrew two patches: 0059A *vivificatus* (ours, *vilificatus*, is right) and 0029A the Greek of *teuchos*. **S20 (0000-0005) RUNNING.** Notes `translate/victorine-b5/WORK-NOTES.md`.

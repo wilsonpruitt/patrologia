@@ -1,0 +1,684 @@
+n	col	book	locator_in_force	class	words	score	best_verse	chapter_matches	text
+1	0035D	Gn		para-initial	7	1.0	Gn 1:1	None	In principio creavit Deus coelum, et terram.
+2	0035D	Gn		after-stop	6	1.0	Gn 1:2	None	Terra autem erat inanis et vacua.
+3	0035D	Gn		after-stop	6	1.0	Gn 1:2	None	Tenebrae autem erant super faciem abyssi.
+4	0036A	Gn		after-stop	6	1.0	Gn 1:2	None	Et spiritus Dei ferebatur super aquas.
+5	0036B	Gn		after-stop	5	1.0	Gn 1:14	None	Fiant luminaria in firmamento caeli.
+6	0036C	Gn		after-stop	6	1.0	Gn 1:14	None	Et sint in signa, et tempora,
+7	0037A	Gn		after-stop	4	1.0	Gn 1:21	None	Animam viventem atque motabilem,
+8	0037A	Gn		after-stop	1	1.0	Gn 1:22	None	Crescite,
+9	0037A	Gn		after-stop	5	1.0	Gn 1:24	None	Jumenta, et reptilia, et bestias
+10	0037B	Gn		after-stop	7	1.0	Gn 1:26	None	Faciamus hominem ad imaginem, et similitudinem nostram.
+11	0037B	Gn		after-stop	7	1.0	Gn 1:1	None	In principio creavit Deus coelum et terram.
+12	0037B	Gn		after-stop	2	1.0	Gn 1:3	None	Fiat lux,
+13	0037B	Gn		after-stop	2	1.0	Gn 1:26	None	Faciamus hominem,
+14	0037D	Gn		after-stop	3	1.0	Gn 1:26	None	Praesit piscibus maris,
+15	0038A	Gn		after-stop	5	1.0	Gn 1:27	None	Ad imaginem Dei creavit illum:
+16	0038A	Gn		after-stop	4	1.0	Gn 1:31	None	Et erant valde bona.
+17	0038A	Gn		para-initial	6	1.0	Gn 2:4	None	Istae sunt generationes coeli, et terrae.
+18	0038B	Gn		after-stop	2	0.5	Gn 2:5	None	Antequam oriretur,
+19	0038B	Gn		para-initial	3	0.67	Gn 19:4	None	Prius quam germinaret;
+20	0038C	Gn		after-stop	3	1.0	Gn 2:5	None	Non enim pluerat,
+21	0038C	Gn		after-stop	3	0.67	Gn 29:7	None	Nec adhuc homo,
+22	0038C	Gn		mid-sentence	4	0.75	Gn 2:5	None	erat, qui terram coleret.
+23	0038C	Gn		mid-sentence	2	1.0	Gn 2:6	None	fons ascendebat,
+24	0038C	Gn		after-stop	4	0.5	Gn 2:6	None	Ascendit universam superficiem rigans:
+25	0038D	Gn		after-stop	5	1.0	Gn 2:7	None	Formavit igitur Dominus Deus hominem,
+26	0039A	Gn		after-stop	2	1.0	Gn 2:7	None	Et inspiravit,
+27	0039A	Gn		mid-sentence	1	1.0	Gn 1:21	None	animam,
+28	0039A	Gn		after-stop	8	1.0	Gn 2:8	None	Plantaverat autem Dominus Deus paradisum voluptatis a principio.
+29	0039A	Gn		after-stop	4	1.0	Gn 2:8	None	In quem posuit hominem.
+30	0039A	Gn		after-stop	2	1.0	Gn 2:9	None	Lignum vitae:
+31	0039B	Gn		after-stop	7	0.57	Gn 2:7	None	Factus est enim homo mortalis, et immortalis.
+32	0039C	Gn		after-stop	3	1.0	Gn 2:10	None	Et fluvius egrediebatur.
+33	0039D	Gn		mid-sentence	4	0.75	Gn 2:10	None	de loco quodam voluptatis,
+34	0040A	Gn		after-stop	7	0.86	Gn 3:1	None	Praecepit ei Deus de omni ligno paradisi,
+35	0040A	Gn		after-stop	5	1.0	Gn 2:16	None	ex omni ligno paradisi comede,
+36	0040B	Gn		after-stop	5	1.0	Gn 2:18	None	Faciamus ei adjutorium simile sibi.
+37	0040B	Gn		after-stop	4	1.0	Gn 2:19	None	Adduxit ea ad Adam,
+38	0040B	Gn		after-stop	5	1.0	Gn 2:21	None	Immisit ergo soporem in Adam:
+39	0040D	Gn		after-stop	5	1.0	Gn 2:21	None	Et replevit carnem pro ea.
+40	0041A	Gn		after-stop	3	0.67	Gn 2:24	None	Quamobrem relinquet homo,
+41	0041A	Gn		mid-sentence	1	1.0	Gn 2:24	None	relinquet?
+42	0041B	Gn		after-stop	6	1.0	Gn 2:24	None	Et erunt duo in carne una,
+43	0041B	Gn		para-initial	3	1.0	Gn 3:1	None	Sed et serpens,
+44	0041C	Gn		after-stop	4	1.0	Gn 3:1	None	Cur praecepit vobis Deus?
+45	0041C	Gn		after-stop	3	1.0	Gn 3:3	None	Ne forte moriamur.
+46	0041C	Gn		after-stop	2	1.0	Gn 3:4	None	Morte moriemini.
+47	0041C	Gn		after-stop	3	1.0	Gn 3:3	None	Ne forte moriamur.
+48	0041C	Gn		after-stop	5	0.6	Gn 3:5	None	Nequaquam moriemini. Aperientur oculi vestri.
+49	0041C	Gn		after-stop	8	1.0	Gn 3:5	None	Et eritis sicut dii, scientes bonum et malum.
+50	0041D	Gn		after-stop	4	1.0	Gn 3:7	None	Aperti sunt oculi amborum,
+51	0041D	Gn		after-stop	5	1.0	Gn 3:7	None	Cumque cognovissent se esse nudos,
+52	0041D	Gn		after-stop	2	1.0	Gn 3:7	None	Folia ficus.
+53	0042B	Gn		after-stop	10	0.9	Jo 1:48	None	Priusquam te Philippus vocaret, cum esses sub ficu, vidi te
+54	0042B	Gn		after-stop	3	1.0	Gn 3:8	None	Vocem Domini deambulantis.
+55	0042B	Gn		after-stop	3	1.0	Gn 3:9	None	Adam ubi es?
+56	0042B	Gn		after-stop	4	1.0	Gn 3:10	None	Eo quod nudus essem.
+57	0042B	Gn		after-stop	3	1.0	Gn 3:11	None	Quis enim indicavit?
+58	0042C	Gn		after-stop	4	1.0	Gn 3:12	None	Mulier quam dedisti mihi,
+59	0042C	Gn		after-stop	5	1.0	Gn 3:14	None	Quia hoc fecisti, maledictus es..
+60	0042D	Gn		after-stop	4	1.0	Gn 3:15	None	Inimicitias ponam inter te,
+61	0043A	Gn		after-stop	2	1.0	Gn 3:15	None	Semen tuum,
+62	0043A	Gn		mid-sentence	1	0		None	l.
+63	0043A	Gn		after-stop	5	1.0	Gn 3:15	None	Et tu insidiaberis calcaneo ejus,
+64	0043A	Gn		after-stop	3	1.0	Gn 3:16	None	Multiplicabo aerumnas tuas,
+65	0043A	Gn		after-stop	3	1.0	Gn 3:16	None	Et conceptus tuos.
+66	0043B	Gn		after-stop	3	1.0	Gn 3:16	None	In dolore paries,
+67	0043B	Gn		after-stop	5	1.0	Gn 3:16	None	Et sub viri potestate eris.
+68	0043B	Gn		after-stop	3	0.67	Gn 3:17	None	Maledicta erit terra,
+69	0043B	Gn		after-stop	3	0.67	Gn 3:14	None	Comedes herbas terrae.
+70	0043B	Gn		after-stop	12	0.67	Gn 1:29	None	Ecce dedi vobis omnem herbam virentem et omne lignum pomiferum in escam.
+71	0043B	Gn		after-stop	2	1.0	Gn 3:20	None	Mater esset,
+72	0043B	Gn		mid-sentence	6	0.5	Gn 3:21	None	cunctorum viventium. Fecit eis tunicas pelliceas
+73	0043C	Gn		after-stop	8	1.0	Gn 3:22	None	Ecce Adam factus est quasi unus ex nobis.
+74	0043C	Gn		after-stop	7	1.0	Gn 3:5	None	Eritis sicut dii scientes bonum et malum;
+75	0043C	Gn		after-stop	6	1.0	Gn 3:22	None	Nunc ergo ne forte mittat manum,
+76	0043C	Gn		mid-sentence	2	1.0	Gn 3:23	None	Emisit eum,
+77	0044A	Gn		para-initial	3	1.0	Gn 4:2	None	Fuit Abel pastor,
+78	0044A	Gn		after-stop	4	1.0	Gn 4:3	None	Cain de fructibus terrae.
+79	0044A	Gn		after-stop	4	1.0	Gn 4:4	None	Respexit Dominus ad Abel,
+80	0044B	Gn		after-stop	4	1.0	Gn 4:7	None	Peccatum in foribus aderit.
+81	0044B	Gn		after-stop	5	1.0	Gn 4:7	None	Sub te erit appetitus ejus.
+82	0044B	Gn		after-stop	5	1.0	Gn 4:9	None	Ubi est Abel frater tuus?
+83	0044B	Gn		after-stop	2	1.0	Gn 4:10	None	Vox sanguinis,
+84	0044B	Gn		after-stop	1	1.0	Gn 4:12	None	Vagus,
+85	0044B	Gn		after-stop	1	1.0	Gn 4:12	None	profugus,
+86	0044B	Gn		after-stop	3	1.0	Gn 4:13	None	Major est iniquitas.
+87	0044B	Gn		after-stop	7	1.0	Gn 4:14	None	A facie terrae et a facie tua.
+88	0044B	Gn		after-stop	3	0.67	Gn 4:9	None	Qui interfecerit Cain.
+89	0044B	Gn		after-stop	3	0.67	Gn 4:8	None	In Cain signum,
+90	0044B	Gn		mid-sentence	2	0.5	Gn 2:6	None	i. e.
+91	0044B	Gn		after-stop	8	1.0	Gn 4:1	None	Cognovit Cain uxorem suam, quae concepit et peperit.
+92	0044B	Gn		after-stop	5	1.0	Gn 4:23	None	Occidi virum in vulnus meum.
+93	0045A	Gn		after-stop	2	1.0	Gn 4:23	None	Occidi virum,
+94	0045A	Gn		after-stop	2	1.0	Gn 4:24	None	Septuplum ultio,
+95	0045B	Gn		after-stop	3	1.0	Gn 4:23	None	Audite, uxores Lamech,
+96	0045B	Gn		after-stop	2	1.0	Gn 4:23	None	Occidi virum;
+97	0045B	Gn		after-stop	6	0.67	Gn 4:24	None	Certe septuplum ultio sumetur de Cain,
+98	0045B	Gn		para-initial	4	1.0	Gn 5:1	None	Hic est liber generationis,
+99	0045B	Gn		after-stop	5	1.0	Gn 5:2	None	Et vocavit nomen eorum Adam.
+100	0045B	Gn		after-stop	3	1.0	Gn 5:3	None	Genuit ad imaginem,
+101	0045B	Gn		after-stop	8	1.0	Gn 5:29	None	Iste consolabitur nos operibus et laboribus manuum nostrarum,
+102	0045B	Gn		after-stop	5	1.0	Gn 5:29	None	In terra cui maledixit Dominus,
+103	0045B	Gn		after-stop	11	0.55	Gn 3:17	None	Maledicta terra in opere tuo. Noe cum esset quingentorum annorum, genuit,
+104	0045D	Gn		after-stop	3	1.0	Gn 6:2	None	Videntes filii Dei,
+105	0045D	Gn		after-stop	4	1.0	Gn 6:3	None	Non permanebit spiritus meus,
+106	0045D	Gn		after-stop	3	1.0	Gn 6:3	None	Quia caro est:
+107	0045D	Gn		after-stop	3	1.0	Gn 6:3	None	Centum viginti annorum,
+108	0046A	Gn		after-stop	6	1.0	Gn 6:3	None	Non permanebit spiritus meus in homine,
+109	0046A	Gn		after-stop	4	1.0	Gn 6:4	None	Gigantes erant super terram,
+110	0046A	Gn		after-stop	3	1.0	Gn 6:4	None	Potentes a saeculo,
+111	0046A	Gn		after-stop	7	1.0	Gn 6:5	None	Videns autem Deus quod multa esset malitia,
+112	0046B	Gn		after-stop	5	0.8	Gn 6:6	None	Poenituit eum quod hominem fecisset.
+113	0046B	Gn		after-stop	6	1.0	Gn 1:22	None	Crescite et multiplicamini, et replete terram.
+114	0046B	Gn		after-stop	3	1.0	Gn 6:6	None	Tactus dolore cordis.
+115	0046C	Gn		after-stop	5	1.0	Gn 6:7	None	Ab homine usque ad animantia.
+116	0046C	Gn		after-stop	4	1.0	Gn 6:9	None	Hae sunt generationes Noe,
+117	0046C	Gn		after-stop	5	0.8	Gn 6:11	None	Corrupta est terra coram Domino,
+118	0046C	Gn		mid-sentence	2	1.0	Gn 6:8	None	coram Domino,
+119	0046C	Gn		mid-sentence	2	1.0	Gn 6:8	None	coram Domino,
+120	0046D	Gn		after-stop	3	1.0	Gn 6:13	None	Finis universae carnis,
+121	0046D	Gn		after-stop	2	1.0	Gn 6:15	None	Trecentorum cubitorum.
+122	0047A	Gn		after-stop	1	1.0	Gn 6:16	None	Coenacula
+123	0047A	Gn		after-stop	1	1.0	Gn 6:16	None	Tristega,
+124	0047A	Gn		after-stop	4	1.0	Gn 6:19	None	Bina induces in arcam.
+125	0047A	Gn		para-initial	2	0.5	Gn 6:21	None	Tolles septena
+126	0047A	Gn		after-stop	5	0.6	Gn 7:2	None	Similiter duo, de singulis immundis,
+127	0047A	Gn		after-stop	6	1.0	Gn 7:11	None	Rupti sunt omnes fontes abyssi magnae,
+128	0047B	Gn		after-stop	4	1.0	Gn 7:11	None	Cataractae coeli apertae sunt.
+129	0047B	Gn		para-initial	5	0.8	Gn 8:1	None	Recordatus est autem Deus Noe
+130	0047B	Gn		after-stop	4	1.0	Gn 8:3	None	Post centum quinquaginta dies.
+131	0047C	Gn		after-stop	7	0.86	Gn 8:4	None	Requievit arca mense septimo, vigesimo septimo die.
+132	0047C	Gn		after-stop	3	1.0	Gn 8:5	None	Decimo enim mense,
+133	0047C	Gn		mid-sentence	3	1.0	Gn 8:13	None	prima die mensis,
+134	0047C	Gn		mid-sentence	7	0.57	Gn 8:6	None	apparuerunt cacumina montium. Cumque transissent quadraginta dies,
+135	0047C	Gn		after-stop	2	0.5	Gn 3:23	None	Emisit corvum,
+136	0047C	Gn		after-stop	3	1.0	Gn 8:8	None	Emisit quoque columbam,
+137	0047C	Gn		mid-sentence	4	0.75	Gn 8:10	None	exspectatis aliis septem diebus,
+138	0047C	Gn		after-stop	7	1.0	Gn 8:11	None	At illa venit ad eum ad vesperam,
+139	0048A	Gn		para-initial	7	0.86	Gn 9:2	None	Terror vester ac tremor super cuncta animantia
+140	0048A	Gn		after-stop	4	1.0	Gn 9:3	None	Erit vobis in cibum.
+141	0048A	Gn		after-stop	5	1.0	Gn 9:4	None	Carnem cum sanguine non comedetis.
+142	0048A	Gn		after-stop	4	1.0	Gn 9:5	None	Sanguinem enim animarum vestrarum,
+143	0048C	Gn		after-stop	4	1.0	Gn 9:5	None	Requiram de manu bestiarum,
+144	0048C	Gn		after-stop	4	1.0	Gn 9:5	None	Et de manu hominis,
+145	0048C	Gn		after-stop	3	1.0	Gn 9:15	None	Recordabor foederis mei,
+146	0048C	Gn		after-stop	6	1.0	Gn 9:18	None	Porro Cham ipse est pater Chanaan.
+147	0048C	Gn		after-stop	3	1.0	Gn 9:22	None	Verenda patris nudata.
+148	0048C	Gn		after-stop	3	1.0	Gn 9:22	None	Nuntiavit duobus fratribus.
+149	0048D	Gn		after-stop	2	1.0	Gn 9:25	None	Maledictus Chanaan.
+150	0048D	Gn		after-stop	5	0.8	Gn 9:26	None	Et benedictus Dominus Deus Sem.
+151	0048D	Gn		para-initial	4	1.0	Gn 6:9	None	Hae sunt generationes Noe.
+152	0049A	Gn		after-stop	5	1.0	Gn 10:5	None	Ab his divisae sunt insulae.
+153	0049A	Gn		after-stop	6	1.0	Gn 10:8	None	Ipse coepit esse potens in terra.
+154	0049D	Gn	Gn 11	after-stop	6	1.0	Gn 10:11	False	De terra illa egressus est Assur,
+155	0049D	Gn	Gn 11	after-stop	1	1.0	Gn 3:22	False	Quasi:
+156	0050A	Gn	Gn 11	after-stop	4	1.0	Gn 10:12	False	Haec est civitas magna.
+157	0050A	Gn	Gn 11	after-stop	7	0.71	Gn 10:14	False	De quibus egressi sunt Philistiim, et Capturim.
+158	0050A	Gn	Gn 11	after-stop	4	1.0	Gn 10:19	False	Factique sunt termini Chanaan,
+159	0050A	Gn	Gn 11	after-stop	5	0.8	Gn 10:24	False	At vero Arphaxat genuit Sale.
+160	0050B	Gn	Gn 11	after-stop	3	1.0	Gn 10:32	False	Hae familiae Noe.
+161	0050B	Gn	Gn 11	para-initial	5	0.6	Gn 11:28	True	Mortuus est Aram ante Thare
+162	0050B	Gn	Gn 11	para-initial	8	1.0	Gn 12:13	False	Dic ergo, obsecro te, quod soror mea sis.
+163	0050C	Gn	Gn 11	mid-sentence	4	1.0	Lc 24:28	None	finxit se longius ire ;
+164	0050D	Gn	Gn 11	after-stop	3	1.0	Gn 12:17	False	Flagellavit Dominus Pharaonem,
+165	0051A	Gn	Gn 11	after-stop	5	0.6	Gn 12:20	False	Praecepit Pharao super Abraham viris,
+166	0051A	Gn	Gn 11	para-initial	5	1.0	Gn 13:4	False	Et invocavit ibi nomen Domini.
+167	0051A	Gn	Gn 11	after-stop	4	1.0	Gn 13:9	False	Si ad sinistram ieris.
+168	0051A	Gn	Gn 11	after-stop	4	1.0	Gn 13:15	False	Tibi dabo, et semini,
+169	0051A	Gn	Gn 11	after-stop	3	1.0	Gn 13:15	False	Usque in sempiternum:
+170	0051B	Gn	Gn 11	para-initial	1	0.0	Gn 11:1	True	Chodorlaomor
+171	0051B	Gn	Gn 11	after-stop	2	1.0	Gn 14:1	False	Rex gentium.
+172	0051B	Gn	Gn 11	after-stop	3	1.0	Gn 14:2	False	Contraque regem Bale.
+173	0051B	Gn	Gn 11	after-stop	7	1.0	Gn 14:18	False	At vero Melchisedech proferens panem et vinum.
+174	0051B	Gn	Gn 11	after-stop	3	0.67	Dt 33:1	None	haec proferens, benedixit,
+175	0051B	Gn	Gn 11	after-stop	5	1.0	Gn 14:18	False	Erat enim sacerdos Dei altissimi,
+176	0051C	Gn	Gn 11	after-stop	3	1.0	Gn 14:18	False	Erat enim sacerdos,
+177	0051C	Gn	Gn 11	after-stop	3	1.0	Gn 14:22	False	Ad Dominum Deum;
+178	0051C	Gn	Gn 11	after-stop	3	1.0	Gn 14:23	False	A filo subtegminis.
+179	0051C	Gn	Gn 11	after-stop	4	0.5	Gn 6:7	False	Usque ad corrigiam calceamenti.
+180	0051C	Gn	Gn 11	para-initial	5	1.0	Gn 15:2	False	Domine Deus, quid dabis mihi?
+181	0051C	Gn	Gn 11	after-stop	2	1.0	Gn 4:26	False	Et filius,
+182	0051C	Gn	Gn 11	mid-sentence	3	1.0	Gn 15:2	False	procuratoris. Iste Damascus,
+183	0051C	Gn	Gn 11	para-initial	5	1.0	Gn 17:14	False	Delebitur anima illa de populo
+184	0051D	Gn	Gn 11	after-stop	4	0.75	Job 2:12	None	Cumque levasset oculos suos
+185	0051D	Gn	Gn 11	after-stop	2	1.0	Gn 18:10	False	Vita comite.
+186	0051D	Gn	Gn 11	after-stop	4	0.75	Gn 12:18	False	Quare risit uxor tua?
+187	0051D	Gn	Gn 11	after-stop	1	1.0	Gn 18:21	False	Descendam.
+188	0051D	Gn	Gn 11	after-stop	5	0.8	Gn 18:23	False	Nunquid perdes justum cum impio?
+189	0052A	Gn	Gn 11	after-stop	1	1.0	Gn 19:2	False	Minime.
+190	0052A	Gn	Gn 11	after-stop	4	1.0	Gn 19:22	False	Non potero facere quidquam.
+191	0052A	Gn	Gn 11	after-stop	4	1.0	Gn 19:24	False	Pluit Dominus. A Domino.
+192	0052A	Gn	Gn 11	after-stop	8	0.5	Gn 19:27	False	Dominus judicans, a Domino imperante. Abraham consurgens mane.
+193	0052A	Gn	Gn 11	after-stop	3	0.67	Gn 19:29	False	Recordatus est Abrahae.
+194	0052A	Gn	Gn 11	after-stop	7	0.86	Gn 19:33	False	At ille non sensit neque quando accubuit,
+195	0052B	Gn	Gn 11	after-stop	1	1.0	Gn 19:37	False	Moab,
+196	0052B	Gn	Gn 11	mid-sentence	2	1.0	Gn 19:32	False	ex patre,
+197	0052B	Gn	Gn 11	after-stop	5	0.6	Gn 47:29	False	Altera vocavit filium suum Amon:
+198	0052B	Gn	Gn 11	mid-sentence	3	1.0	Gn 19:38	False	filius populi mei:
+199	0052B	Gn	Gn 11	para-initial	6	1.0	Gn 20:1	False	Profectus inde Abraham in terram australem,
+200	0052C	Gn	Gn 11	after-stop	7	0.86	Gn 20:3	False	Venit autem Deus ad Abimelech per somnum.
+201	0052C	Gn	Gn 11	after-stop	3	1.0	Gn 20:12	False	Filia patris mei,
+202	0052D	Gn	Gn 11	after-stop	6	1.0	Gn 20:16	False	Hoc erit tibi in velamen oculorum,
+203	0052D	Gn	Gn 11	after-stop	4	0.5	Gn 20:16	False	Memento esse te deprehensam.
+204	0052D	Gn	Gn 11	after-stop	8	1.0	Gn 20:17	False	Orante autem Abraham sanavit Deus Abimelech, et uxorem,
+205	0053A	Gn	Gn 11	para-initial	7	0.86	Gn 21:19	False	Aperuit oculos ejus Deus, quae videns puteum.
+206	0053A	Gn	Gn 11	para-initial	6	1.0	Gn 22:2	False	Tolle filium tuum unigenitum, quem diligis,
+207	0053B	Gn	Gn 11	after-stop	5	1.0	Gn 22:4	False	Die autem tertio elevatis oculis.
+208	0053B	Gn	Gn 11	after-stop	3	1.0	Gn 22:12	False	Filio tuo unigenito,
+209	0053B	Gn	Gn 11	after-stop	6	1.0	Gn 22:17	False	Possidebit semen tuum portas inimicorum suorum,
+210	0053B	Gn	Gn 11	para-initial	4	1.0	Gn 23:15	False	Sed quantum est hoc?
+211	0053C	Gn	Gn 11	after-stop	3	1.0	Gn 23:15	False	quantum est hoc?
+212	0053C	Gn	Gn 11	after-stop	2	1.0	Gn 23:17	False	Spelunca duplex.
+213	0053C	Gn	Gn 11	para-initial	4	1.0	Gn 24:12	False	Domine Deus Domini mei
+214	0053D	Gn	Gn 11	after-stop	4	1.0	Gn 24:14	False	Igitur puella cui dixero,
+215	0053D	Gn	Gn 11	after-stop	4	1.0	Gn 24:18	False	Deposuit hydriam super ulnam,
+216	0053D	Gn	Gn 11	after-stop	4	0.75	Gn 24:32	False	Ad lavandos pedes camelorum,
+217	0053D	Gn	Gn 11	after-stop	4	1.0	Gn 24:33	False	In conspectu ejus panis.
+218	0053D	Gn	Gn 11	after-stop	3	0.67	Gn 14:22	False	Respondit ei, Bathuel
+219	0053D	Gn	Gn 11	after-stop	5	1.0	Gn 24:35	False	Et Dominus benedixit Domino meo.
+220	0053D	Gn	Gn 11	after-stop	4	1.0	Gn 24:41	False	Et non dederint tibi.
+221	0053D	Gn	Gn 11	after-stop	5	1.0	Gn 24:49	False	Si facitis veritatem et misericordiam.
+222	0053D	Gn	Gn 11	after-stop	4	1.0	Gn 24:50	False	A domino est sermo.
+223	0054B	Gn	Gn 11	after-stop	3	0.67	Gn 24:53	False	Rebeccae pro munere:
+224	0054B	Gn	Gn 11	after-stop	3	1.0	Gn 24:57	False	Quaeramus ipsius voluntatem.
+225	0054B	Gn	Gn 11	after-stop	6	0.83	Gn 24:67	False	In tantum dilexit ut dolorem temperet,
+226	0054B	Gn	Gn 11	para-initial	3	0.67	Gn 1:31	False	Cuncta quae possederant.
+227	0054B	Gn	Gn 11	after-stop	3	1.0	Gn 25:31	False	Vende mihi primogenita:
+228	0054B	Gn	Gn 11	after-stop	14	0.64	Gn 27:36	False	En altera vice me supplantavit, primogenita mea antetulit: modo item benedictionem subripuit. En morior,
+229	0054C	Gn	Gn 11	after-stop	3	1.0	Gn 21:23	False	Jura ergo mihi.
+230	0054C	Gn	Gn 11	mid-sentence	6	0.67	Gn 25:34	False	quod pactum teneat. Et lentis edulio.
+231	0054C	Gn	Gn 11	para-initial	5	0.6	Gn 26:17	False	Ad torrentem Gerarae fodit puteos
+232	0054C	Gn	Gn 11	after-stop	4	0.75	Gn 26:22	False	Nunc dilatavit me dominus.
+233	0054C	Gn	Gn 11	para-initial	6	0.67	1Rg 26:15	None	Benedicens ergo ait illi: Tu es,
+234	0054C	Gn	Gn 11	after-stop	5	1.0	Gn 27:24	False	Tu es filius meus Esau?
+235	0054D	Gn	Gn 11	after-stop	4	1.0	Gn 27:27	False	Sicut odor agri pleni,
+236	0054D	Gn	Gn 11	after-stop	3	1.0	Gn 27:27	False	Cui benedixit Dominus.
+237	0054D	Gn	Gn 11	after-stop	10	1.0	Gn 27:28	False	Det tibi Deus de rore coeli, et de pinguedine terrae.
+238	0054D	Gn	Gn 11	mid-sentence	5	1.0	Gn 27:28	False	rore coeli, et pinguedine terrae.
+239	0055B	Gn	Gn 11	after-stop	4	1.0	Gn 27:37	False	Dominum tuum illum constitui.
+240	0055B	Gn	Gn 11	after-stop	9	0.67	Gn 27:39	False	In pinguedine terrae, et rore coeli erit benedictio tua.
+241	0055B	Gn	Gn 11	after-stop	4	1.0	Gn 27:46	False	Si acceperit Jacob uxorem,
+242	0055B	Gn	Gn 11	para-initial	5	1.0	Gn 28:11	False	Tulit de lapidibus, qui jacebant,
+243	0055B	Gn	Gn 11	after-stop	5	1.0	Gn 28:17	False	Quam terribilis est locus iste.
+244	0055B	Gn	Gn 11	after-stop	3	1.0	Gn 28:18	False	Erexit in titulum.
+245	0055B	Gn	Gn 11	after-stop	5	1.0	Gn 28:22	False	Et lapis iste quem erexi,
+246	0055B	Gn	Gn 11	para-initial	5	1.0	Gn 29:10	False	Amovit lapidem, quo puteus claudebatur.
+247	0055B	Gn	Gn 11	after-stop	3	1.0	Gn 29:11	False	Elevata voce flevit.
+248	0055B	Gn	Gn 11	after-stop	3	1.0	Gn 29:13	False	Auditis causis itineris.
+249	0055B	Gn	Gn 11	after-stop	5	1.0	Gn 29:14	False	Os meum, et caro mea.
+250	0055B	Gn	Gn 11	after-stop	2	1.0	Gn 29:25	False	Facere voluisti.
+251	0055D	Gn	Gn 11	para-initial	5	1.0	Gn 30:2	False	Num pro Deo ego sum
+252	0055D	Gn	Gn 11	after-stop	6	0.67	Gn 19:35	False	Dormivit cum illa, et exaudivit Deus.
+253	0055D	Gn	Gn 11	after-stop	2	1.0	Gn 30:31	False	Nihil volo.
+254	0055D	Gn	Gn 11	after-stop	6	1.0	Gn 30:33	False	Et omnia quae non fuerint maculosa,
+255	0055D	Gn	Gn 11	after-stop	3	0.67	Gn 30:40	False	Divisit gregem Jacob.
+256	0056A	Gn	Gn 11	para-initial	7	1.0	Gn 31:12	False	Vidi enim omnia, quae fecit tibi Laban.
+257	0056A	Gn	Gn 11	para-initial	4	1.0	Gn 33:10	False	Quasi viderim vultum Dei.
+258	0056A	Gn	Gn 11	after-stop	11	0.91	Gn 33:16	False	Reversus est itaque die illo Esau itinere, quo venerat in Seyr.
+259	0056B	Gn	Gn 11	after-stop	5	1.0	Gn 34:25	False	Quando gravissimus vulnerum dolor est.
+260	0056B	Gn	Gn 11	para-initial	3	1.0	Gn 35:2	False	Abjicite Deos alienos,
+261	0056B	Gn	Gn 11	after-stop	3	1.0	Gn 35:14	False	Et effundens oleum.
+262	0056B	Gn	Gn 11	para-initial	6	1.0	Gn 36:6	False	Tulit autem uxores suas, et filios.
+263	0056C	Gn	Gn 11	mid-sentence	6	0.67	Gn 36:8	False	Esau jam in monte Seir habitabat:
+264	0056C	Gn	Gn 11	after-stop	7	1.0	Gn 36:31	False	Reges autem qui regnaverunt in terra Edom.
+265	0056D	Gn	Gn 11	after-stop	5	1.0	Gn 37:2	False	Et hae sunt generationes ejus.
+266	0056D	Gn	Gn 11	para-initial	8	0.25	Gn 37:3	False	Tunicam polymitam multicolorem variis filis et liciis contextam
+267	0056D	Gn	Gn 11	after-stop	13	0.69	Gn 4:7	False	Si male egeris statim peccatum in foribus aderit. Vidi quasi solem et lunam.
+268	0056D	Gn	Gn 11	after-stop	5	1.0	Gn 37:10	False	Num ego et mater tua?
+269	0056D	Gn	Gn 11	after-stop	4	1.0	Gn 37:25	False	Et sedentes ut comederent.
+270	0056D	Gn	Gn 11	after-stop	11	0.45	Gn 37:22	False	Ipse autem cogitabat abstrahere eum a cisterna latenter et reddere patri.
+271	0056D	Gn	Gn 11	after-stop	3	0.67	Gn 37:25	False	Resinam et stactem.
+272	0056D	Gn	Gn 11	after-stop	3	0.67	Nm 25:17	None	Madianitae et Ismaelitae:
+273	0057B	Gn	Gn 11	para-initial	4	1.0	Gn 38:1	False	Eodem tempore descendens Judas
+274	0057B	Gn	Gn 11	after-stop	2	0.5	Gn 4:23	False	Virum adolamitem.
+275	0057B	Gn	Gn 11	after-stop	5	1.0	Gn 38:8	False	Ingredere ad uxorem fratris tui.
+276	0057B	Gn	Gn 11	after-stop	1	1.0	Gn 38:14	False	Theristrum
+277	0057B	Gn	Gn 11	after-stop	5	0.8	Gn 38:18	False	Ad unum concubitum mulier concepit.
+278	0057C	Gn	Gn 11	para-initial	8	1.0	Gn 39:6	False	Nec quidquam aliud noverat, nisi panem quo vescebatur:
+279	0057C	Gn	Gn 11	after-stop	5	0.4	Gn 8:19	False	Sed omnia tradiderat Joseph, ignorans,
+280	0057C	Gn	Gn 11	para-initial	4	0.75	Gn 40:2	False	Nam aliter pincernis praeerat,
+281	0057D	Gn	Gn 11	para-initial	6	1.0	Gn 41:44	False	Non movebit quisquam manum aut pedem,
+282	0057D	Gn	Gn 11	after-stop	3	1.0	Gn 41:44	False	Ego sum Pharao:
+283	0057D	Gn	Gn 11	after-stop	4	0.75	Gn 41:42	False	Vestivit eum stola byssina.
+284	0057D	Gn	Gn 11	mid-sentence	1	1.0	2Par 3:4	None	longum:
+285	0058A	Gn	Gn 11	para-initial	2	1.0	Gn 42:9	False	Exploratores estis,
+286	0058A	Gn	Gn 11	after-stop	5	1.0	Gn 42:27	False	Apertoque unus sacco ut daret,
+287	0058B	Gn	Gn 11	para-initial	7	0.86	Gn 43:7	False	Interrogovit nos homo per ordinem nostram progeniem.
+288	0058B	Gn	Gn 11	after-stop	4	1.0	Gn 43:25	False	Donec ingrederetur Joseph meridie,
+289	0058B	Gn	Gn 11	after-stop	11	0.91	Ecl 10:16	None	Vae terrae, cujus rex puer est, et cujus principes mane comedunt!
+290	0058B	Gn	Gn 11	para-initial	5	1.0	Gn 44:5	False	Et in quo augurari solet.
+291	0058B	Gn	Gn 11	after-stop	4	1.0	Gn 44:10	False	Fiat juxta sententiam vestram.
+292	0058C	Gn	Gn 11	after-stop	10	1.0	Gn 44:15	False	An ignoratis quod non sit similis mei in augurandi scientia:
+293	0058C	Gn	Gn 11	after-stop	4	1.0	Gn 44:19	False	Interrogasti prius servos tuos,
+294	0058C	Gn	Gn 11	after-stop	7	0.86	Gn 43:7	False	Interrogavit nos homo per ordinem generationem nostram;
+295	0058C	Gn	Gn 11	para-initial	2	1.0	Gn 45:13	False	Gloriam meam.
+296	0058C	Gn	Gn 11	after-stop	3	1.0	Gn 45:27	False	Revixit spiritus ejus.
+297	0058C	Gn	Gn 11	after-stop	2	1.0	Gn 45:28	False	Sufficit mihi.
+298	0058C	Gn	Gn 11	para-initial	5	1.0	Gn 46:34	False	Detestantur Aegyptii omnes pastores ovium.
+299	0058C	Gn	Gn 11	para-initial	6	1.0	Gn 48:3	False	Deus omnipotens apparuit mihi in Luza.
+300	0058C	Gn	Gn 11	after-stop	3	1.0	Gn 35:19	False	Mortua est Rachel.
+301	0058C	Gn	Gn 11	after-stop	6	1.0	Gn 48:12	False	Cumque tulisset eos Joseph de gremio,
+302	0058C	Gn	Gn 11	mid-sentence	2	1.0	Gn 33:3	False	pronus adoravit,
+303	0059A	Gn	Gn 11	after-stop	2	1.0	Gn 48:13	False	Posuit Ephraim,
+304	0059A	Gn	Gn 11	after-stop	2	1.0	Gn 39:5	False	Benedixitque Joseph,
+305	0059A	Gn	Gn 11	para-initial	3	1.0	Gn 49:3	False	Tu fortitudo mea.
+306	0059A	Gn	Gn 11	mid-sentence	4	1.0	Gn 49:4	False	effusus es sicut aqua,
+307	0059A	Gn	Gn 11	after-stop	2	1.0	Gn 49:4	False	Non crescas,
+308	0059A	Gn	Gn 11	after-stop	2	1.0	Gn 49:5	False	Vasa iniquitatis
+309	0059A	Gn	Gn 11	after-stop	7	1.0	Gn 49:9	False	Requiescens accubuisti ut leo et quasi leaena.
+310	0059B	Gn	Gn 11	after-stop	3	1.0	Gn 49:10	False	Non auferetur sceptrum,
+311	0059B	Gn	Gn 11	mid-sentence	5	1.0	Gn 49:10	False	Donec veniat qui mittendus est.
+312	0059B	Gn	Gn 11	after-stop	5	0.8	Gn 49:10	False	Et ipse erit exspectatio gentium,
+313	0059B	Gn	Gn 11	after-stop	6	0.5	Gn 45:5	False	Judas ascendet pro vobis in praelium.
+314	0059B	Gn	Gn 11	after-stop	5	1.0	Gn 49:11	False	Ligans ad vineam pullum suum.
+315	0059C	Gn	Gn 11	after-stop	3	1.0	Gn 49:11	False	Et ad vitem,
+316	0059C	Gn	Gn 11	mid-sentence	6	1.0	Gn 49:11	False	o fili mi. Lavabit in vino,
+317	0059C	Gn	Gn 11	after-stop	4	1.0	Gn 49:11	False	Et in sanguine uvae;
+318	0059C	Gn	Gn 11	after-stop	5	1.0	Gn 49:12	False	Pulchriores sunt oculi ejus vino.
+319	0059C	Gn	Gn 11	after-stop	4	1.0	Gn 49:12	False	Dentes ejus lacte candidiores.
+320	0059C	Gn	Gn 11	after-stop	4	0.75	Gn 22:17	False	Zabulum in littore maris,
+321	0059C	Gn	Gn 11	after-stop	3	1.0	Gn 49:14	False	Issachar asinus fortis.
+322	0059D	Gn	Gn 11	after-stop	4	1.0	Gn 49:15	False	Factusque est tributis serviens:
+323	0059D	Gn	Gn 11	after-stop	2	1.0	Gn 49:15	False	Vidit requiem.
+324	0059D	Gn	Gn 11	after-stop	7	0.71	Gn 49:15	False	Et terram quod esset optima. Dan judicabat,
+325	0059D	Gn	Gn 11	after-stop	3	1.0	Gn 49:17	False	Mordens ungulas equi,
+326	0059D	Gn	Gn 11	after-stop	4	0.75	Gn 49:18	False	Salutare tuum exspectabo, Domine.
+327	0060A	Gn	Gn 11	after-stop	2	1.0	Gn 49:19	False	Gad accinctus,
+328	0060A	Gn	Gn 11	after-stop	4	0.5	Gn 49:19	False	Accingetur retrorsum. Asper pinguis,
+329	0060A	Gn	Gn 11	after-stop	3	0.67	Gn 49:21	False	Nephtalim cervus emissus.
+330	0060B	Gn	Gn 11	after-stop	3	1.0	Gn 49:22	False	Joseph filius accrescens.
+331	0060B	Gn	Gn 11	after-stop	2	1.0	Gn 39:6	False	Decorus aspectu.
+332	0060B	Gn	Gn 11	after-stop	4	1.0	Gn 49:22	False	Filiae discurrerunt super murum:
+333	0060B	Gn	Gn 11	after-stop	3	1.0	Gn 49:23	False	Sed exasperaverunt eum,
+334	0060C	Gn	Gn 11	after-stop	3	1.0	Gn 49:24	False	Dissoluta sunt inde,
+335	0060C	Gn	Gn 11	after-stop	4	0.5	Gn 2:11	False	Est ipse effectus pastor,
+336	0060C	Gn	Gn 11	after-stop	4	1.0	Gn 49:25	False	Benedictionibus coeli et abyssi.
+337	0060C	Gn	Gn 11	after-stop	3	1.0	Gn 49:25	False	Uberum et vulvae:
+338	0060C	Gn	Gn 11	after-stop	2	1.0	Gn 49:26	False	Confortatae benedictiones:
+339	0060C	Gn	Gn 11	after-stop	5	1.0	Gn 49:26	False	Donec veniret desiderium collium aeternorum,
+340	0060C	Gn	Gn 11	after-stop	3	1.0	Gn 49:26	False	In vertice Nazaraei,
+341	0060C	Gn	Gn 11	mid-sentence	3	1.0	Gn 49:27	False	Benjamin lupus rapax,
+342	0060C	Gn	Gn 11	after-stop	2	1.0	Gn 49:28	False	Benedictionibus propriis
+343	0060C	Gn	Gn 11	para-initial	5	1.0	Gn 50:22	False	Nati sunt in genibus Joseph,
+344	0060C	Gn	Gn 11	after-stop	8	0.38	Gn 14:13	False	Repetitio quorumdam locorum qui aliter habentur in Hebraeo.
+345	0060C	Gn	Gn 11	para-initial	5	1.0	Gn 49:32	False	Collegit pedes suos super lectulum.
+346	0060C	Gn	Gn 11	after-stop	4	1.0	Gn 49:12	False	Pulchriores oculi ejus vino,
+347	0060C	Gn	Gn 11	after-stop	5	1.0	Gn 49:12	False	Et dentes ejus lacte candidiores,
+348	0060C	Gn	Gn 11	after-stop	4	1.0	Gn 49:16	False	Dan judicabit populum suum,
+349	0061B	Gn	Gn 11	after-stop	3	0.67	Gn 49:21	False	Nepthalim cervus emissus.
+350	0061B	Gn	Gn 11	after-stop	4	1.0	Gn 49:21	False	Et dans eloquia pulchritudinis:
+351	0061B	Gn	Gn 11	after-stop	6	1.0	Gn 49:24	False	Inde pastor egressus est lapis Israel.
+352	0061B	Gn	Gn 11	after-stop	5	1.0	Gn 49:26	False	Donec veniret desiderium collium aeternorum.
+353	0061C	Ex	Gn 11	para-initial	7	0.57	Ex 1:11	False	Aedificaverunt urbes tabernaculorum Pharaoni Phiton, et Ramasses.
+354	0061D	Ex	Gn 11	mid-sentence	1	1.0	Ex 1:15	False	obstetricibus
+355	0061D	Ex	Gn 11	after-stop	3	0.67	Ex 1:21	False	Aedificavit illis domos:
+356	0062A	Ex	Gn 11	after-stop	2	1.0	Mc 12:1	None	Aedificavit illis,
+357	0062A	Ex	Gn 11	mid-sentence	1	1.0	Ex 1:21	False	aedificavit
+358	0062A	Ex	Gn 11	mid-sentence	1	1.0	Ex 1:21	False	domos;
+359	0062A	Ex	Gn 11	para-initial	1	1.0	Ex 2:5	False	Crepidinem
+360	0062A	Ex	Gn 11	after-stop	5	0.8	Ex 2:17	False	Surrexit Moyses, et defensis puellis.
+361	0062A	Ex	Gn 11	after-stop	1	1.0	Ex 2:21	False	Juravit:
+362	0062A	Ex	Gn 11	para-initial	7	1.0	Ex 3:5	False	Locus in quo stas, terra sancta est.
+363	0062A	Ex	Gn 11	after-stop	4	1.0	Ex 3:12	False	Habebis signum cum eduxeris.
+364	0062B	Ex	Gn 11	mid-sentence	2	1.0	Ex 3:12	False	habebis signum,
+365	0062B	Ex	Gn 11	mid-sentence	2	1.0	Ex 3:12	False	quod miserim,
+366	0062B	Ex	Gn 11	after-stop	4	1.0	Ex 3:14	False	Ego sum, qui sum.
+367	0062B	Ex	Gn 11	mid-sentence	5	0.8	Ex 3:14	False	ego sum, qui tecum sum,
+368	0062B	Ex	Gn 11	after-stop	2	1.0	Ex 3:6	False	Ego sum,
+369	0062B	Ex	Gn 11	after-stop	3	1.0	Ex 3:22	False	Postulabit vasa argentea.
+370	0062C	Ex	Gn 11	para-initial	7	1.0	Ex 4:10	False	Non sum eloquens ab heri, et nudiustertius.
+371	0062C	Ex	Gn 11	after-stop	7	1.0	Ex 4:10	False	ab heri, et nudiustertius non sum eloquens,
+372	0062C	Ex	Gn 11	after-stop	4	1.0	Ex 4:11	False	Quis fecit os hominis?
+373	0062C	Ex	Gn 11	after-stop	9	1.0	Ex 4:11	False	Quis fabricatus est mutum, et surdum, videntem, et caecum?
+374	0062C	Ex	Gn 11	after-stop	7	0.57	Ex 4:17	False	perge igitur.--In qua facturus est signa:
+375	0062C	Ex	Gn 11	after-stop	4	1.0	Ex 4:19	False	Qui quaerebant animam tuam.
+376	0062C	Ex	Gn 11	after-stop	9	0.67	Ex 4:22	False	Dicesque ad eum: Haec dicit Dominus Deus: Dixi tibi,
+377	0062C	Ex	Gn 11	after-stop	4	1.0	Ex 4:23	False	dixi tibi, et noluisti.
+378	0063A	Ex	Gn 11	after-stop	4	1.0	Ex 4:25	False	Circumcidit praeputium filii sui.
+379	0063A	Ex	Gn 11	para-initial	4	1.0	Ex 5:14	False	Flagellatique sunt qui praeerant.
+380	0063A	Ex	Gn 11	para-initial	7	1.0	Ex 6:3	False	Et nomen meum Adonai non indicavi eis.
+381	0063B	Ex	Gn 11	after-stop	5	1.0	Ex 6:8	False	Super quam levavi manum meam.
+382	0063B	Ex	Gn 11	after-stop	6	1.0	Ex 6:14	False	Isti sunt principes domorum per familias.
+383	0063C	Ex	Gn 11	after-stop	8	0.75	Ex 16:32	False	Iste est Moyses, et Aaron in die quo,
+384	0063C	Ex	Gn 11	para-initial	5	1.0	Ex 7:11	False	Vocavit Pharao sapientes et maleficos:
+385	0063D	Ex	Gn 11	after-stop	7	0.86	Ex 7:12	False	Projecerunt singuli virgas suas, quae versae sunt,
+386	0063D	Ex	Gn 11	after-stop	3	1.0	Ex 7:15	False	Egredietur ad aquas:
+387	0063D	Ex	Gn 11	mid-sentence	3	1.0	Ex 7:15	False	Super ripam fluminis,
+388	0063D	Ex	Gn 11	after-stop	2	1.0	Ex 7:22	False	Feceruntque similiter.
+389	0063D	Ex	Gn 11	para-initial	4	1.0	Ex 8:19	False	Digitus Dei est hic.
+390	0063D	Ex	Gn 11	after-stop	5	1.0	Ex 8:22	False	Ut non sint ibi muscae.
+391	0063D	Ex	Gn 11	para-initial	5	1.0	Ex 10:29	False	Non videbo ultra faciem tuam.
+392	0064A	Ex	Gn 11	para-initial	4	1.0	Ex 11:2	True	Dices ergo omni plebi.
+393	0064A	Ex	Gn 11	after-stop	4	1.0	Ex 11:3	True	Dabit autem Dominus gratiam.
+394	0064A	Ex	Gn 11	para-initial	5	1.0	Ex 12:2	False	Mensis iste vobis principium mensium,
+395	0064B	Ex	Gn 11	after-stop	2	1.0	Ex 12:5	False	Masculus anniculus:
+396	0064B	Ex	Gn 11	after-stop	3	1.0	Ex 12:5	False	Tolletis, et haedum:
+397	0064B	Ex	Gn 11	after-stop	4	1.0	Ex 12:6	False	Immolabitque eum universa multitudo:
+398	0064B	Ex	Gn 11	after-stop	3	1.0	Ex 12:11	False	Est enim phase,
+399	0064C	Ex	Gn 11	after-stop	2	1.0	Ex 12:12	False	Et transibo.
+400	0064C	Ex	Gn 11	after-stop	2	1.0	Ex 10:13	False	Nocte illa,
+401	0064C	Ex	Gn 11	after-stop	6	0.83	Ex 12:14	False	Habebitis autem hunc diem in monumentum.
+402	0064C	Ex	Gn 11	after-stop	6	1.0	Ex 12:17	False	In eadem enim die educam exercitum,
+403	0064C	Ex	Gn 11	after-stop	3	0.67	Ex 12:22	False	Nullus vestrum egredietur,
+404	0064C	Ex	Gn 11	after-stop	3	1.0	Ex 12:27	False	Incurvatusque, populus adoravit,
+405	0064D	Ex	Gn 11	mid-sentence	3	1.0	Ex 12:29	False	in noctis medio,
+406	0064D	Ex	Gn 11	after-stop	9	1.0	Ex 12:30	False	Neque enim erat domus in qua non jaceret mortuus.
+407	0064D	Ex	Gn 11	after-stop	5	1.0	Ex 12:34	False	Tulit igitur populus conspersam farinam:
+408	0065A	Ex	Gn 11	after-stop	3	1.0	Ex 12:46	False	In una domo,
+409	0065A	Ex	Gn 11	para-initial	4	1.0	Ex 13:2	False	Sanctifica mihi omne primogenitum.
+410	0065A	Ex	Gn 11	after-stop	5	1.0	Ex 13:21	False	In columna nubis, et ignis.
+411	0065A	Ex	Gn 11	para-initial	5	1.0	Ex 14:2	False	Contra Beelsephon, in conspectu ejus.
+412	0065A	Ex	Gn 11	mid-sentence	1	1.0	Ex 11:5	True	ejus
+413	0065B	Ex	Gn 11	after-stop	5	1.0	Ps 86:1	None	Fundamenta ejus in montibus sanctis
+414	0065B	Ex	Gn 11	after-stop	4	0.75	Ex 14:19	False	Tollensque se angelus Domini.
+415	0065B	Ex	Gn 11	after-stop	3	1.0	Ex 14:19	False	Abiit post eos,
+416	0065B	Ex	Gn 11	after-stop	5	0.8	Ex 14:23	False	Aegypti ingressi sunt post eos.
+417	0065C	Ex	Gn 11	after-stop	7	0.86	Ex 14:24	False	Et ecce respiciens supra castra per columnam.
+418	0065C	Ex	Gn 11	after-stop	2	1.0	Ex 14:24	False	Interfecit exercitum,
+419	0065C	Ex	Gn 11	after-stop	2	0.5	Ex 1:13	False	Dixeruntque Aegyptii,
+420	0065C	Ex	Gn 11	after-stop	2	1.0	Ex 14:27	False	Fugientibusque Aegyptiis,
+421	0065C	Ex	Gn 11	para-initial	3	1.0	Ex 15:5	False	Abyssi operuerunt eos.
+422	0065C	Ex	Gn 11	after-stop	3	0.67	Ex 15:8	False	Congregati sunt abyssi,
+423	0065D	Ex	Gn 11	after-stop	6	1.0	Ex 15:10	False	Flavit spiritus tuus, et operuit eos:
+424	0065D	Ex	Gn 11	after-stop	3	1.0	Ex 15:12	False	Devoravit eos terra.
+425	0065D	Ex	Gn 11	after-stop	6	0.83	Gn 2:19	None	Formatis igitur cunctis animalibus de humo,
+426	0065D	Ex	Gn 11	after-stop	7	1.0	Gn 1:1	None	In principio creavit Deus coelum et terram,
+427	0065D	Ex	Gn 11	after-stop	5	1.0	Ex 15:14	False	Ascenderunt populi, et irati sunt,
+428	0065D	Ex	Gn 11	after-stop	4	1.0	Ex 15:18	False	In aeternum et ultra,
+429	0066A	Ex	Gn 11	after-stop	3	1.0	Ex 15:20	False	Sumpsit ergo Maria,
+430	0066A	Ex	Gn 11	para-initial	8	1.0	Ex 16:12	False	Vespere comedetis carnes, et mane saturabimini panibus. Vespere,
+431	0066A	Ex	Gn 11	after-stop	1	1.0	Ex 7:15	False	Mane,
+432	0066A	Ex	Gn 11	after-stop	3	1.0	Ex 16:14	False	Quasi tusum pilo,
+433	0066A	Ex	Gn 11	after-stop	7	0.86	Ex 16:20	False	Sed dimiserunt, quaedam ex eis usque mane.
+434	0066A	Ex	Gn 11	after-stop	7	0.86	Ex 16:22	False	In die vero sexta collegerunt cibos duplices.
+435	0066B	Ex	Gn 11	after-stop	5	1.0	Ex 16:16	False	Hic est sermo quem praecepit,
+436	0066B	Ex	Gn 11	after-stop	9	0.89	Ex 16:23	False	Cras quidquid est operandum, facite hodie; et quae coquenda,
+437	0066B	Ex	Gn 11	after-stop	9	0.89	Ex 16:28	False	Usquequo non vultis credere mandata mea, et legem meam?
+438	0066B	Ex	Gn 11	after-stop	4	1.0	Ex 16:31	False	Quasi similae cum melle,
+439	0066B	Ex	Gn 11	after-stop	6	1.0	Ex 16:32	False	Imple gomor ex eo, et custodiatur.
+440	0066B	Ex	Gn 11	para-initial	3	1.0	Ex 17:2	False	Cur tentatis Dominum?
+441	0066C	Ex	Gn 11	after-stop	4	1.0	Ex 17:12	False	Manus Moysi erant graves,
+442	0066C	Ex	Gn 11	after-stop	3	1.0	Ex 17:13	False	In ore gladii.
+443	0066C	Ex	Gn 11	after-stop	5	0.8	Ex 17:14	False	Scribe hoc monumentum in libro,
+444	0066C	Ex	Gn 11	para-initial	3	1.0	Ex 18:7	False	Cumque intrasset tabernaculum.
+445	0066D	Ex	Gn 11	mid-sentence	3	1.0	Ex 9:18	False	In die hac,
+446	0066D	Ex	Gn 11	after-stop	5	1.0	Ex 19:9	False	Jam nunc veniam ad te,
+447	0066D	Ex	Gn 11	after-stop	7	1.0	Ex 19:9	False	Nuntiavit ergo Moyses verba populi ad Dominum.
+448	0066D	Ex	Gn 11	after-stop	3	1.0	Ex 19:8	False	Cumque retulisset Moyses,
+449	0066D	Ex	Gn 11	after-stop	2	1.0	2Mcc 3:7	None	Cum retulisset,
+450	0066D	Ex	Gn 11	after-stop	2	1.0	Ex 9:19	False	Jam nunc,
+451	0066D	Ex	Gn 11	after-stop	2	1.0	Ex 19:13	False	Confodietur jaculis.
+452	0067A	Ex	Gn 11	after-stop	4	1.0	Ex 19:12	False	Ne ascendatis in montem:
+453	0067A	Ex	Gn 11	mid-sentence	3	1.0	Ex 19:13	False	Tunc ascendant montem:
+454	0067B	Ex	Gn 11	after-stop	3	1.0	Ex 19:14	False	Cumque lavissent vestimenta.
+455	0067B	Ex	Gn 11	after-stop	6	0.83	Ex 19:19	False	Moyses loquebatur, et Dominus respondebat ei.
+456	0067B	Ex	Gn 11	after-stop	8	0.88	Ex 19:20	False	Descendit Dominus, et vocavit Moysen in cacumen montis.
+457	0067B	Ex	Gn 11	after-stop	4	1.0	Ex 19:23	False	Non poterit vulgus ascendere,
+458	0067B	Ex	Gn 11	after-stop	4	0.5	Ex 2:14	False	Quis te igitur audiet?
+459	0067B	Ex	Gn 11	after-stop	11	0.73	Ex 19:24	False	Vade, et descende; et item ascendes ad me, tu et Aaron.
+460	0067B	Ex	Gn 11	para-initial	3	1.0	Ex 6:7	False	Ego sum Dominus.
+461	0067B	Ex	Gn 11	after-stop	7	1.0	Ex 20:7	False	Non assumes nomen Dei tui in vanum;
+462	0067B	Ex	Gn 11	after-stop	3	1.0	Ex 20:8	False	Memento diem Sabbati,
+463	0067B	Ex	Gn 11	after-stop	10	1.0	Ex 20:5	False	Visitans iniquitatem patrum in filios in tertiam et quartam generationem.
+464	0068A	Ex	Gn 11	mid-sentence	5	1.0	Ex 20:5	False	in tertiam, et quartam generationem,
+465	0068A	Ex	Gn 11	after-stop	3	1.0	Ex 20:8	False	Diem Sabbati sanctifices.
+466	0068C	Ex	Gn 11	mid-sentence	3	1.0	Ex 20:17	False	Non concupisces domum,
+467	0068C	Ex	Gn 11	after-stop	7	1.0	Ex 20:22	False	Dixit praeterea Dominus ad Moysen: Haec dices,
+468	0068C	Ex	Gn 11	after-stop	5	1.0	Ex 20:24	False	Altare de terra facietis mihi.
+469	0068D	Ex	Gn 11	after-stop	4	1.0	Ex 21:22	False	Et percusserit quis mulierem,
+470	0068D	Ex	Gn 11	after-stop	4	1.0	Ex 21:31	False	Filium quoque et filiam,
+471	0068D	Ex	Gn 11	para-initial	8	1.0	Ex 22:15	False	Maxime si conductum venerat pro mercede operis sui:
+472	0068D	Ex	Gn 11	mid-sentence	2	1.0	Ex 22:15	False	quod venerat,
+473	0068D	Ex	Gn 11	mid-sentence	1	1.0	Ex 1:9	False	suum
+474	0068D	Ex	Gn 11	after-stop	6	0.83	Ex 22:27	False	Ipsum est enim solum quo operietur.
+475	0069A	Ex	Gn 11	para-initial	4	1.0	Ex 23:1	False	Nec junges manum tuam.
+476	0069A	Ex	Gn 11	after-stop	5	1.0	Ex 23:6	False	Non declinabis in judicium pauperis.
+477	0069A	Ex	Gn 11	after-stop	3	1.0	Ex 23:9	False	Scitis animas advenarum,
+478	0069A	Ex	Gn 11	para-initial	9	1.0	Ex 24:1	False	Moysi quoque dixit: Ascende ad Dominum tu, et Aaron,
+479	0069B	Ex	Gn 11	after-stop	6	1.0	Ex 24:3	False	Venit ergo Moyses, et narravit plebi,
+480	0069B	Ex	Gn 11	mid-sentence	4	1.0	Ex 24:9	False	Ascenderuntque Moyses et Aaron,
+481	0069B	Ex	Gn 11	mid-sentence	3	1.0	Ex 24:3	False	Venit ergo Moyses,
+482	0069B	Ex	Gn 11	after-stop	4	1.0	Ex 24:9	False	Ascenderuntque Moyses, et Aaron,
+483	0069C	Ex	Gn 11	after-stop	9	1.0	Ex 24:12	False	Dixit Dominus ad Moysen: Ascende ad me in montem,
+484	0069D	Ex	Gn 11	after-stop	3	0.67	Ex 16:5	False	Septima autem die,
+485	0069D	Ex	Gn 11	after-stop	2	0.5	Ex 2:6	False	Exspectate hic.
+486	0069D	Ex	Gn 11	after-stop	5	0.8	Ex 24:14	False	Si quid natum fuerit quaestiones,
+487	0069D	Ex	Gn 11	after-stop	3	1.0	Ex 24:15	False	Cumque ascendisset Moyses:
+488	0069D	Ex	Gn 11	para-initial	4	1.0	Ex 25:2	False	Ut tollant mihi primitias.
+489	0070A	Ex	Gn 11	after-stop	3	0.67	Ex 25:2	False	Qui offert ultroneus..
+490	0070A	Ex	Gn 11	after-stop	6	1.0	Ex 25:11	False	Faciesque supra coronam auream per circuitum.
+491	0070A	Ex	Gn 11	after-stop	4	1.0	Ex 25:24	False	Faciesque illi labium aureum.
+492	0070A	Ex	Gn 11	after-stop	2	1.0	Ex 25:25	False	Coronam interrasilem.
+493	0070A	Ex	Gn 11	mid-sentence	1	1.0	Ex 25:25	False	interrasilem,
+494	0070B	Ex	Gn 11	after-stop	6	1.0	Ex 25:25	False	Et super illam alteram coronam aureolam:
+495	0070B	Ex	Gn 11	after-stop	6	0.83	Ex 25:25	False	Item coronam interrasilem altam quatuor digitis,
+496	0070B	Ex	Gn 11	after-stop	6	1.0	Ex 25:25	False	Et super illam alteram coronam aureolam,
+497	0070B	Ex	Gn 11	after-stop	5	0.8	Ex 25:27	False	Subter coronam auream erunt circuli
+498	0070B	Ex	Gn 11	para-initial	2	1.0	Ex 26:1	False	Opere plumario.
+499	0070C	Ex	Gn 11	mid-sentence	5	1.0	Ex 26:12	False	Quod autem superfuerit in sagis,
+500	0070C	Ex	Gn 11	after-stop	5	1.0	Ex 26:24	False	Et una omnes compago retinebit,
+501	0070C	Ex	Gn 11	after-stop	7	0.86	Ex 26:26	False	Facies et vectes de lignis Sethim quinque.
+502	0070D	Ex	Gn 11	after-stop	5	1.0	Ex 26:28	False	A summo usque ad summum,
+503	0070D	Ex	Gn 11	para-initial	4	1.0	Ex 27:19	False	Facies in usus ejus,
+504	0070D	Ex	Gn 11	after-stop	1	1.0	Ex 27:4	False	Craticulamque.
+505	0070D	Ex	Gn 11	after-stop	23	0.52	Ex 27:4	False	in modum retis aeneam, per cujus quatuor angulos erunt quatuor annuli aenei, quos pones subter avutam altaris: eritque craticula usque ad altaris medium.
+506	0071C	Ex	Gn 11	after-stop	12	0.58	Ex 20:24	False	Altare de terra facietis mihi, et in ejus arca superiori ignem construi,
+507	0071D	Ex	Gn 11	para-initial	7	1.0	Ex 28:22	False	Facies in rationali catenas sibi invicem cohaerentes.
+508	0071D	Ex	Gn 11	after-stop	5	0.4	Ex 5:11	False	plexas opere plexo et spisso.
+509	0072A	Ex	Gn 11	after-stop	8	1.0	Ex 28:30	False	Pones autem in rationali judicii doctrinam et veritatem.
+510	0072A	Ex	Gn 11	mid-sentence	1	1.0	Ex 35:31	False	doctrina
+511	0072A	Ex	Gn 11	mid-sentence	1	1.0	Ex 23:6	False	judicium
+512	0072A	Ex	Gn 11	mid-sentence	1	1.0	Ex 18:21	False	veritas.
+513	0072A	Ex	Gn 11	after-stop	7	1.0	Ex 28:30	False	Pones in rationali judicii doctrinam et veritatem,
+514	0072A	Ex	Gn 11	after-stop	4	1.0	Ex 28:30	False	In conspectu Domini semper.
+515	0072A	Ex	Gn 11	after-stop	13	1.0	Ex 28:36	False	Facies et laminam de auro purissimo, in qua sculpes opere coelatoris, Sanctum Domino,
+516	0072A	Ex	Gn 11	mid-sentence	2	1.0	Ex 28:36	False	Sanctum Domino,
+517	0072A	Ex	Gn 11	mid-sentence	4	0.5	Ex 12:2	False	iste principium passionis vitae
+518	0072A	Ex	Gn 11	after-stop	3	1.0	Ex 28:38	False	Semper in fronte:
+519	0072A	Ex	Gn 11	mid-sentence	5	0.4	Ex 26:1	False	Tunicam de bysso factam stringes,
+520	0072A	Ex	Gn 11	after-stop	5	0.8	Ex 28:42	False	A renibus usque ad femina,
+521	0072A	Ex	Gn 11	para-initial	6	1.0	Ex 29:27	False	Sanctificabisque et pectusculum consecratum et armum.
+522	0072C	Ex	Gn 11	after-stop	1	1.0	Ex 29:24	False	Sanctificabis,
+523	0072C	Ex	Gn 11	after-stop	4	1.0	Ex 29:37	False	Et erit Sanctum sanctorum,
+524	0072C	Ex	Gn 11	para-initial	2	1.0	Ex 30:9	False	Compositionis alterius,
+525	0072D	Ex	Gn 11	after-stop	5	1.0	Ex 30:12	False	Quando tuleris summam, filiorum Israel,
+526	0072D	Ex	Gn 11	after-stop	7	0.43	Ex 30:23	False	Et mensuram ponit casiae myrrhae. Calami olei,
+527	0072D	Ex	Gn 11	after-stop	3	0.67	Ex 20:4	False	Non facies aliud,
+528	0072D	Ex	Gn 11	para-initial	5	0.8	Ex 31:2	False	Ecce vocavi ex nomine Bescleel,
+529	0072D	Ex	Gn 11	para-initial	5	1.0	Ex 32:17	False	Audiens autem Josue tumultum populi,
+530	0073A	Ex	Gn 11	after-stop	2	1.0	Ex 32:19	False	Confregit eas,
+531	0073A	Ex	Gn 11	after-stop	8	1.0	Ex 32:22	False	Tu nosti populum quod pronus sit ad malum.
+532	0073A	Ex	Gn 11	after-stop	4	0.75	Ex 32:24	False	Egressus est hic vitulus;
+533	0073A	Ex	Gn 11	after-stop	10	0.5	Ex 32:25	False	Et inter hostes nudum, et spoliatum a pecunia supradictorum ornamentorum;
+534	0073A	Ex	Gn 11	after-stop	6	1.0	Ex 32:26	False	Si quis est Domini, jungatur mihi,
+535	0073B	Ex	Gn 11	after-stop	5	1.0	Ex 32:32	False	Dele me de libro tuo.
+536	0073B	Ex	Gn 11	after-stop	4	1.0	Ex 32:35	False	Percussit ergo Dominus populum,
+537	0073C	Ex	Gn 11	para-initial	3	1.0	Ex 33:3	False	Ne disperdam te.
+538	0073C	Ex	Gn 11	after-stop	8	1.0	Ex 33:5	False	Semel ascendam in medio tui, et delebo te.
+539	0073C	Ex	Gn 11	mid-sentence	1	1.0	Ex 32:30	False	ascendam.
+540	0073C	Ex	Gn 11	after-stop	3	1.0	Ex 33:5	False	Depone ornatum tuum,
+541	0073C	Ex	Gn 11	mid-sentence	1	1.0	Ex 33:5	False	depone,
+542	0073C	Ex	Gn 11	mid-sentence	4	1.0	Ex 33:5	False	Ut sciam quid faciam,
+543	0073C	Ex	Gn 11	after-stop	5	0.6	Ex 33:6	False	Ornatum suum in monte Oreb.
+544	0073D	Ex	Gn 11	after-stop	2	1.0	Ex 17:7	False	Vocavit nomen.
+545	0073D	Ex	Gn 11	after-stop	4	1.0	Ex 33:12	False	Novi te ex nomine.
+546	0073D	Ex	Gn 11	after-stop	4	1.0	Ex 33:13	False	Ostende mihi faciem tuam,
+547	0073D	Ex	Gn 11	after-stop	3	1.0	Ex 33:14	False	Requiem tibi dabo,
+548	0073D	Ex	Gn 11	after-stop	4	1.0	Ex 33:19	False	Ostendam tibi omne bonum:
+549	0073D	Ex	Gn 11	after-stop	4	0.75	Ex 33:19	False	Vocabor in nomine Domini,
+550	0073D	Ex	Gn 11	mid-sentence	3	1.0	Ex 33:19	False	Miserebor cui voluero,
+551	0073D	Ex	Gn 11	after-stop	15	0.33	Ex 3:20	False	Et haec in Exodum: in reliqua enim capita nihil scriptum ab Hugone nostro hactenus comperi.
+552	0073D	Lv	Gn 11	after-stop	25	0.36	Lv 14:21	False	De nomine Levitici et quinque in eo distincte tractatis: quae sunt sacrificia, personae, tempora, loca, et causae. Cap. I, quod in Pentateuchon est cap. IX.
+553	0073D	Lv	Gn 11	after-stop	9	0.44	Lv 10:12	False	De sacrificiis, oblatione et libatione. Cap. II et X.
+554	0073D	Lv	Gn 11	after-stop	10	0.3	Lv 7:34	False	De personis a quibus fiunt praedicta. Cap. III et XI.
+555	0073D	Lv	Gn 11	after-stop	7	0.29	Lv 11:13	True	De temporibus offerendi. Cap. IV et XII.
+556	0073D	Lv	Gn 11	after-stop	10	0.3	Lv 11:13	True	De locis, causis et expositione litterali. Cap. V et XIII.
+557	0073D	Lv	Gn 11	mid-sentence	1	0.0	Lv 11:1	True	Vagethra,
+558	0073D	Lv	Gn 11	mid-sentence	1	1.0	Lv 1:1	False	vocavit.
+559	0077C	Lv	Lv 1	after-stop	4	1.0	Lv 1:3	True	Ad ostium tabernaculi testimonii.
+560	0077D	Lv	Lv 1	after-stop	7	1.0	Lv 1:8	True	Caput videlicet, et cuncta, quae adhaerent jecori.
+561	0077D	Lv	Lv 1	para-initial	9	1.0	Lv 2:2	False	Tollet pugillum plenum similae, et olei, ac totum thus.
+562	0078B	Lv	Lv 1	after-stop	10	1.0	Lv 2:7	False	Sin autem de craticula fuerit sacrificium, aeque simila oleo conspergetur.
+563	0078B	Lv	Lv 1	mid-sentence	1	0.0	Lv 1:1	True	consiliatrix
+564	0078B	Lv	Lv 1	after-stop	15	0.6	Lv 2:11	False	Nec quidquam fermenti ac mellis adolebitur in sacrificio Domini. Primitias tantum eorum offeretis ac munera.
+565	0078C	Lv	Lv 1	after-stop	8	0.75	Lv 2:14	False	Sin autem obtuleris munus primitiarum frugum tuarum Domino.
+566	0078C	Lv	Lv 1	after-stop	11	0.45	Lv 2:1	False	Offeres primitias tuas Domino, fundens super eas oleum, et thus imponens.
+567	0078C	Lv	Lv 1	after-stop	12	0.92	Lv 2:16	False	De qua adolebat sacerdos in memoriam muneris, partem farris fracti, et olei
+568	0078C	Lv	Lv 1	mid-sentence	4	0.5	Lv 2:2	False	thus vero totum adolebis,
+569	0078D	Lv	Lv 1	para-initial	7	1.0	Lv 3:1	False	Quod si hostia pacificorum fuerit ejus oblatio,
+570	0079B	Lv	Lv 1	para-initial	17	0.88	Lv 4:2	False	Anima si peccaverit per ignorantiam, et de universis mandatis Domini, quae praecepit ut non fierent, quidpiam fecerit;
+571	0079B	Lv	Lv 1	after-stop	12	0.67	Lv 4:3	False	Si quidem ille, qui hoc fecit, est sacerdos, qui unctus est, offeret,
+572	0079B	Lv	Lv 1	after-stop	5	0.8	Lv 4:13	False	Si autem omnis turba Israel,
+573	0079B	Lv	Lv 1	after-stop	4	0.75	Lv 4:22	False	Si autem peccaverit princeps,
+574	0079B	Lv	Lv 1	after-stop	3	1.0	Lv 4:27	False	Anima si peccaverit.
+575	0079B	Lv	Lv 1	after-stop	12	0.83	Lv 4:2	False	Si fecerit quidpiam de universis mandatis Domini, quae praecepit ut non fierent;
+576	0079B	Lv	Lv 1	after-stop	19	0.58	Lv 4:3	False	Si quidem ille, qui hoc fecit sacerdos est, qui unctus est: peccans in hoc, et delinquere faciens populum offeret,
+577	0079B	Lv	Lv 1	mid-sentence	4	1.0	Lv 4:3	False	peccaverit delinquere faciens populum,
+578	0079D	Lv	Lv 1	after-stop	4	0.75	Lv 4:26	False	Rogabit pro eo sacerdos;
+579	0080A	Lv	Lv 1	after-stop	21	1.0	Lv 5:1	False	Si peccaverit anima, et audierit vocem jurantis, testisque fuerit, quod aut ipse vidit aut conscius est, nisi indicaverit, portabit iniquitatem suam.
+580	0080B	Lv	Lv 1	after-stop	5	0.8	Lv 5:2	False	Anima quae tetigerit aliquod immundum,
+581	0080C	Lv	Lv 1	after-stop	7	1.0	Lv 5:4	False	Anima quae juraverit, et protulerit labiis suis,
+582	0080C	Lv	Lv 1	after-stop	7	1.0	Lv 5:4	False	et idipsum juramento, et sermone firmaverit, oblitaque,
+583	0080C	Lv	Lv 1	mid-sentence	8	0.75	Lv 5:4	False	et negligens verbum suum, postea intellexerit delictum suum,
+584	0080C	Lv	Lv 1	after-stop	4	1.0	Lv 5:5	False	agat poenitentiam pro peccato.
+585	0080C	Lv	Lv 1	after-stop	6	0.83	Lv 5:6	False	Offerat de gregibus agnum, sive capram,
+586	0080D	Lv	Lv 1	after-stop	5	1.0	Lv 5:8	False	Qui primum offerens pro peccato.
+587	0080D	Lv	Lv 1	mid-sentence	2	1.0	Nm 5:8	None	pro expiatione
+588	0080D	Lv	Lv 1	after-stop	18	0.94	Lv 5:15	False	Anima si praevaricans caeremonias per errorem, in iis, quae Domino sunt sanctificata, peccaverit; offeret pro delicto suo arietem
+589	0080D	Lv	Lv 1	after-stop	29	0.66	Lv 5:17	False	Anima quae peccaverit per ignorantiam: feceritque unum ex iis quae Domini lege prohibentur, et peccati rea intellexerit iniquitatem suam, offeret arietem immaculatum de gregibus sacerdoti, juxta mensuram aestimationemque peccati.
+590	0081B	Lv	Lv 1	after-stop	1	1.0	Lv 1:2	True	Qui,
+591	0081B	Lv	Lv 1	mid-sentence	15	0.67	Lv 5:18	False	orabit pro eo, quia nesciens fecerit: et dimittetur ei, quia per errorem deliquit in Domino.
+592	0081C	Lv	Lv 1	after-stop	10	1.0	Lv 6:2	False	Anima, quae peccaverit, et, contempto Domino, negaverit proximo suo depositum,
+593	0081C	Lv	Lv 1	after-stop	7	1.0	Lv 6:9	False	Cremabitur in altari tota nocte usque mane.
+594	0081C	Lv	Lv 1	para-initial	12	1.0	Lv 7:9	False	Quidquid in craticula, vel in sartagine praeparatur, erit sacerdotis a quo offertur.
+595	0081C	Lv	Lv 1	mid-sentence	14	0.86	Lv 7:10	False	sive oleo conspersa, sive arida fuerit, cuncta filiis Aaron aequa mensura dividetur per singulos.
+596	0081C	Lv	Lv 1	after-stop	7	0.86	Lv 7:14	False	Ex quibus unus pro primitiis offertur Domino.
+597	0081C	Lv	Lv 1	after-stop	16	0.94	Lv 7:19	False	Caro quae tetigerit aliquid immundum, non comedetur, sed comburetur igni. Qui fuerit immundus, vescetur ex ea.
+598	0081C	Lv	Lv 1	after-stop	8	1.0	Lv 7:20	False	Anima polluta, quae ederit de carnibus hostiae pacificorum,
+599	0081C	Lv	Lv 1	after-stop	5	0.8	Lv 7:21	False	Anima quae tetigerit immunditiam hominis:
+600	0081C	Lv	Lv 1	after-stop	4	1.0	Lv 7:35	False	Haec est unctio Aaron.
+601	0081C	Lv	Lv 1	para-initial	5	0.6	Lv 8:25	False	A dipem vero, et caudam
+602	0082B	Lv	Lv 1	after-stop	5	1.0	Lv 8:31	False	Coquite carnes ante fores tabernaculi.
+603	0082B	Lv	Lv 1	after-stop	5	0.6	Lv 8:34	False	Sicut factum est in praesentiarum.
+604	0082C	Lv	Lv 1	after-stop	9	0.67	Lv 9:2	False	Dixitque ad Aaron, tolle de armento vitulum pro peccato.
+605	0082D	Lv	Lv 1	after-stop	4	0.75	Lv 9:17	False	Absque caeromeniis holocausti matutini,
+606	0082D	Lv	Lv 1	after-stop	9	1.0	Lv 9:22	False	Sicque completis hostiis pro peccato, et holocaustis pacificis descendit.
+607	0082D	Lv	Lv 1	para-initial	11	1.0	Lv 11:21	False	Quidquid ambulat quidem super quatuor pedes, sed habet longiora retro crura.
+608	0083A	Lv	Lv 1	after-stop	9	0.89	Lv 14:4	False	Duos passeres vivos pro se: quos vesci licitum est.
+609	0083A	Lv	Lv 1	after-stop	3	0.67	Lv 14:8	False	Purificatus ingredietur castra,
+610	0083A	Lv	Lv 1	para-initial	6	1.0	Lv 15:11	False	Omnis quem tetigerit, qui talis est,
+611	0083A	Lv	Lv 1	mid-sentence	4	1.0	Lv 15:11	False	non lotis ante manibus,
+612	0083B	Lv	Lv 1	mid-sentence	6	0.67	Lv 6:28	False	si quidem vas illud fictile fuerit,
+613	0083B	Lv	Lv 1	after-stop	3	1.0	Lv 11:25	False	Lavabit vestimenta sua;
+614	0083B	Lv	Lv 1	after-stop	2	1.0	Lv 6:28	False	vas fictile,
+615	0083B	Lv	Lv 1	para-initial	7	0.86	Lv 16:4	False	Accingetur zona linea: cydarim lineam imponet capiti,
+616	0083B	Lv	Lv 1	after-stop	5	1.0	Lv 16:16	False	Juxta hunc ritum faciet tabernaculo;
+617	0083B	Lv	Lv 1	para-initial	28	0.61	Lv 17:3	False	Homo quilibet de domo Israel, si occiderit bovem, aut ovem, aut capram, in castris vel extra castra; et non obtulerit ad ostium tabernaculi oblationem Domino, sanguinis reus erit.
+618	0083C	Lv	Lv 1	para-initial	6	1.0	Lv 18:9	False	Quae domi, vel foris genita est,
+619	0083C	Lv	Lv 1	para-initial	6	1.0	Lv 19:23	False	Poma, quae germinant, immunda erunt vobis:
+620	0083C	Lv	Lv 1	after-stop	3	1.0	Lv 19:24	False	Quarto anno sanctificabitur,
+621	0083C	Lv	Lv 1	para-initial	3	1.0	Lv 18:21	False	De semine tuo,
+622	0083C	Lv	Lv 1	mid-sentence	2	1.0	Lv 18:21	False	non dabis,
+623	0083C	Lv	Lv 1	mid-sentence	2	1.0	Lv 18:21	False	idolo Moloch,
+624	0083D	Lv	Lv 1	after-stop	3	1.0	Lv 22:4	False	Immundum super mortuo,
+625	0083D	Lv	Lv 1	para-initial	6	1.0	Lv 23:11	False	Altero die Sabbati, et sanctificabit illum;
+626	0084A	Lv	Lv 1	after-stop	5	1.0	Lv 23:24	False	Mense septimo, prima die mensis.
+627	0084B	Lv	Lv 1	after-stop	1	1.0	Lv 26:26	False	Baculum,
+628	0084B	Lv	Lv 1	para-initial	7	1.0	Lv 27:11	False	Animal immundum, quod immolari Domino non potest,
+629	0084B	Lv	Lv 1	after-stop	4	1.0	Lv 27:13	False	Quod si dare voluerit,
+630	0084B	Lv	Lv 1	after-stop	8	1.0	Lv 27:28	False	Omne quod Domino consecratur, sive homo, sive animal.
+631	0084C	Nm	Lv 1	para-initial	7	1.0	Nm 14:25	False	Quoniam Amalecites et Chananaeus habitant in vallibus,
+632	0084D	Nm	Lv 1	mid-sentence	5	1.0	Nm 14:25	False	cras movete castra, et revertimini.
+633	0084D	Nm	Lv 1	para-initial	2	0.5	Nm 1:5	True	De sceptro,
+634	0084D	Nm	Lv 1	mid-sentence	3	0.67	Nm 6:7	False	fratris [patris] tui,
+635	0084D	Nm	Lv 1	after-stop	7	0.43	Nm 18:2	False	Sume sceptrum fratris tui, qui levita est,
+636	0084D	Nm	Lv 1	para-initial	6	1.0	Nm 21:14	False	Unde dicitur in libro bellorum Domini:
+637	0085A	Nm	Lv 1	after-stop	16	0.62	Nm 21:14	False	Sicut fecit nobis, Dominus in mari Rubro submergens Egyptios: sic faciet in torrentibus Arnon prosternens Amorrhaeos
+638	0085A	Nm	Lv 1	mid-sentence	4	1.0	Nm 21:15	False	scopuli torrentium inclinati sunt;
+639	0085A	Nm	Lv 1	mid-sentence	2	1.0	Nm 21:15	False	ut requiescerent,
+640	0085A	Nm	Lv 1	after-stop	4	1.0	Nm 21:15	False	Scopuli torrentium inclinati sunt,
+641	0085A	Nm	Lv 1	mid-sentence	4	1.0	Nm 21:15	False	scopuli torrentium inclinati sunt,
+642	0085A	Nm	Lv 1	after-stop	3	1.0	Nm 21:16	False	Ex eo loco
+643	0085A	Nm	Lv 1	mid-sentence	2	1.0	Nm 21:16	False	apparuit puteus
+644	0085A	Nm	Lv 1	mid-sentence	2	1.0	Nm 21:16	False	super quo
+645	0085A	Nm	Lv 1	mid-sentence	12	0.92	Nm 21:16	False	locutus est Dominus ad Moysen: Congrega populum, et dabo ei aquam. Tunc,
+646	0085A	Nm	Lv 1	mid-sentence	6	1.0	Nm 21:17	False	cecinit Israel carmen istud. Ascendat puteus
+647	0085A	Nm	Lv 1	mid-sentence	1	1.0	Nm 21:17	False	concinebant,
+648	0085A	Nm	Lv 1	after-stop	8	1.0	Nm 21:18	False	Puteus quem foderunt principes, et paraverunt duces multitudinis.
+649	0085A	Nm	Lv 1	after-stop	7	1.0	Nm 21:18	False	In datore legis, et in baculis suis.
+650	0085A	Nm	Lv 1	after-stop	21	0.76	Nm 21:20	False	De Matthana in Nahaliel; de Nahaliel in Bamoth; de Bamoth, in vallem, quae vallis est in regione Moab in vertice Phasga;
+651	0085A	Nm	Lv 1	mid-sentence	4	0.75	Nm 8:2	False	et respicit contra desertum.
+652	0085A	Nm	Lv 1	mid-sentence	6	0.67	Nm 20:14	False	misit Israel nuntios ad Seon usque
+653	0085C	Nm	Lv 1	after-stop	8	0.88	Nm 21:26	False	Urbs Hesebon fuit regis Seon Amorrhaei, qui pugnavit,
+654	0085C	Nm	Lv 1	after-stop	7	1.0	Nm 21:27	False	Venite in Hesebon, et aedificetur, et construatur,
+655	0085C	Nm	Lv 1	mid-sentence	10	0.7	Nm 21:28	False	Ignis egressus est, et flamma similiter egressa est de ipsa,
+656	0085C	Nm	Lv 1	after-stop	5	0.8	Nm 21:28	False	et devoravit ipsa flamma, Arnon;
+657	0085C	Nm	Lv 1	mid-sentence	4	1.0	Nm 21:28	False	et habitatores excelsorum Arnon;
+658	0085C	Nm	Lv 1	after-stop	3	1.0	Nm 21:29	False	Vae tibi Moab!
+659	0085C	Nm	Lv 1	mid-sentence	4	0.75	Nm 21:29	False	peristi, o popule Chamos,
+660	0085C	Nm	Lv 1	after-stop	1	1.0	Nm 3:51	False	Dedit
+661	0085D	Nm	Lv 1	mid-sentence	1	1.0	Nm 2:33	False	filios
+662	0085D	Nm	Lv 1	mid-sentence	10	0.8	Nm 21:29	False	in fugam, et filias in captivitatem regi Amorrhaeorum Seon. Jugum,
+663	0085D	Nm	Lv 1	mid-sentence	1	1.0	Nm 21:30	False	ipsorum.
+664	0085D	Nm	Lv 1	mid-sentence	5	0.6	Nm 21:30	False	deperiit ab Hesebon usque Dibon;
+665	0085D	Nm	Lv 1	mid-sentence	10	0.7	Nm 21:30	False	lassi [lapsi] pervenerunt in Jophe [Nophe] et usque Madaba [Medaba
+666	0085D	Nm	Lv 1	para-initial	3	1.0	Nm 24:19	False	Perdat reliquias civitatis,
+667	0085D	Nm	Lv 1	after-stop	29	0.69	Nm 24:21	False	Vidit quoque Cineum, et assumpta parabola ait: Robustum quidem est habitaculum tuum, sed si in petra posueris nidum tuum, et fueris electus de stirpe Caeni [Cin], quandiu poteris permanere?
+668	0085D	Nm	Lv 1	mid-sentence	2	0.5	Nm 8:2	False	c, ae
+669	0085D	Nm	Lv 1	mid-sentence	1	0.0	Nm 1:1	True	i.
+670	0086A	Nm	Lv 1	after-stop	9	0.78	Nm 24:21	False	Sed si in petra posueris nidum tuum, Cineus destruetur,
+671	0086A	Nm	Lv 1	after-stop	4	1.0	Nm 24:22	False	Assur enim capiet te.
+672	0086A	Nm	Lv 1	after-stop	7	0.43	Nm 3:4	False	Et haec in Numeros. Reliqua enim desideramus.
+673	0086A	Dt	Lv 1	para-initial	4	1.0	Dt 3:15	False	Machir quoque dedi Galaad.
+674	0086A	Dt	Lv 1	after-stop	13	1.0	Dt 3:16	False	Et tribubus Ruben, et Gad dedi de terra Galaad usque ad torrentem Arnon.
+675	0086A	Dt	Lv 1	para-initial	6	1.0	Dt 22:9	False	Non seres vineam tuam altero semine.
+676	0086A	Dt	Lv 1	after-stop	9	1.0	Dt 22:12	False	Funiculos in fimbriis facies per quatuor angulos pallii tui.
+677	0086A	Dt	Lv 1	para-initial	16	0.62	Dt 27:3	False	Eriges ingentes lapides: et calce laevigabis eos, ut possis in eis scribere omnia verba legis hujus.
+678	0086C	Dt	Lv 1	para-initial	19	0.84	Dt 29:19	False	Benedicat sibi in corde suo, dicens: Pax erit mihi, et ambulatio in gravitate cordis mei; et assumat ebria sitientem,
+679	0086C	Dt	Lv 1	after-stop	5	1.0	Dt 29:20	False	Et Dominus non ignoscat ei,
+680	0086C	Dt	Lv 1	after-stop	8	0.88	Dt 29:18	False	Cavendum ne sit inter vos radix germinans fel;
+681	0086D	Dt	Lv 1	after-stop	20	0.95	Dt 29:29	False	Abscondita a Domino Deo nostro: quae manifesta sunt nobis, et filiis nostris usque in sempiternum, ut faciamus universa legis hujus.
+682	0086D	Dt	Lv 1	after-stop	25	0.36	Dt 29:25	False	Quia dereliquerunt pactum Domini, quod pepigerat cum patribus eorum, ut servarent praecepta ejus, et secreta, quae revelaverat eis, quae abscondita erant a Domino Deo nostro.
+683	0086D	Dt	Lv 1	mid-sentence	11	1.0	Ps 147:9	None	non fecit taliter omni nationi, et judicia sua non manifestavit eis

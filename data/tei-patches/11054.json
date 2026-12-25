@@ -1,0 +1,306 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11054, applied by chunk-work.mjs before the transform. 2026-12-25 setup B14 (translate/victorine-b5/SETUP.md). Only readings where all four available copies (1879 reprints; no 1854 control on disk) agree against ours and ours is not a word. SECOND PASS 2026-12-25 (SETUP2-BRIEF): every page read at native size; patches added for non-words, non-construing slips, false sentence breaks, doubled stops, Greek and Hebrew as printed. Real-word plate variants are NOT patched; they are listed in PASS2.tsv.",
+    "patches": [
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "0029A",
+            "find": "<head>QUORUM HAEC SUNT CAPITA:</head>",
+            "replace": "<head>ADNOTATIONES ELUCIDATORIAE IN PENTATEUCHON.</head>\n<head type=\"book-title\">QUORUM HAEC SUNT CAPITA:</head>",
+            "why": "PLATE p29 (g135, g37, u175, uv175): title block ADNOTATIONES ELUCIDATORIAE / IN PENTATEUCHON, / QUORUM HAEC SUNT CAPITA: ; the TEI keeps only the last line (RULING 4 of victorine-a)."
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "33B",
+            "find": "philosphi",
+            "replace": "philosophi",
+            "why": "PLATE (four 1879 reprints agree on philosophi; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "36A",
+            "find": "praecerat",
+            "replace": "praeerat",
+            "why": "PLATE (four 1879 reprints agree on praeerat; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "37D",
+            "find": "Retenuit",
+            "replace": "Retinuit",
+            "why": "PLATE (four 1879 reprints agree on Retinuit; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "40B",
+            "find": "hnmanae",
+            "replace": "humanae",
+            "why": "PLATE (four 1879 reprints agree on humanae; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "49B",
+            "find": "Herber",
+            "replace": "Heber",
+            "why": "PLATE (four 1879 reprints agree on Heber; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "50A",
+            "find": "Chanaam",
+            "replace": "Chanaan",
+            "why": "PLATE (four 1879 reprints agree on Chanaan; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "58B",
+            "find": "Interrogovit",
+            "replace": "Interrogavit",
+            "why": "PLATE (four 1879 reprints agree on Interrogavit; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "59C",
+            "find": "potantium",
+            "replace": "potentium",
+            "why": "PLATE (four 1879 reprints agree on potentium; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "62A",
+            "find": "abundatiam",
+            "replace": "abundantiam",
+            "why": "PLATE (four 1879 reprints agree on abundantiam; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "62D",
+            "find": "intrumentum",
+            "replace": "instrumentum",
+            "why": "PLATE (four 1879 reprints agree on instrumentum; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "56A",
+            "find": "Seyr",
+            "replace": "Seir",
+            "why": "PLATE (four 1879 reprints agree on Seir; ours is a non-word or a plain slip); letters read at 300 dpi strips, not enlarged beyond that; see SETUP.md"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "29A",
+            "find": "In prologum divi Hieronymi",
+            "replace": "In Prologum divi Hieronymi",
+            "why": "plate 29A head CAP. I: capital P (Prologum)"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "30B",
+            "find": "exprimantur Quia",
+            "replace": "exprimantur. Quia",
+            "why": "plate: full stop before Quia (sentence break)"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "31B",
+            "find": "ἀγγαθοῦ",
+            "replace": "ἀγαθοῦ",
+            "why": "plate 31B: single gamma"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "35C",
+            "find": "<hi>partim remittis",
+            "replace": "<hi>Partim remittis",
+            "why": "plate 35C: capital P (verse quoted at line start)"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "39B",
+            "find": "vitam. si comederetur",
+            "replace": "vitam, si comederetur",
+            "why": "plate 39B: comma; the period is a false sentence break"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "42C",
+            "find": "maledictus es..</hi>",
+            "replace": "maledictus es.</hi>",
+            "why": "plate 42C: one period (TEI doubled)"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "43A",
+            "find": "victus\noris a muliere",
+            "replace": "victus\neris a muliere",
+            "why": "plate 43A (g135, g37): eris; oris does not construe"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "49C",
+            "find": "cupidate regnandi",
+            "replace": "cupiditate regnandi",
+            "why": "plate 49C: cupiditate; cupidate is a non-word"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "57D",
+            "find": "a stolon\nGraeco",
+            "replace": "a στολον\nGraeco",
+            "why": "plate 57D: small upright Greek, no accents or breathings, as printed"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "60D",
+            "find": "inter fratres <hi>Benjamin",
+            "replace": "inter fratres. <hi>Benjamin",
+            "why": "plate 60D: full stop before the Benjamin lemma"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "61A",
+            "find": "meritum suum - benedictionem",
+            "replace": "meritum suum benedictionem",
+            "why": "plate 61A: no hyphen"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "62A",
+            "find": "opprimerentur ab Aegyptiis</p>",
+            "replace": "opprimerentur ab Aegyptiis.</p>",
+            "why": "plate 62A: closing full stop"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "64C",
+            "find": "hic dicitur.\nquod ibi notatur",
+            "replace": "hic dicitur\nquod ibi notatur",
+            "why": "plate 64C: no stop; TEI false sentence break"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "70A",
+            "find": "ultroneus..</hi>",
+            "replace": "ultroneus.</hi>",
+            "why": "plate 70A: one period"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "71A",
+            "find": "nuchhar craticulam",
+            "replace": "nucchhar craticulam",
+            "why": "plate 71A (this one place only): nucchhar; the two earlier occurrences are nuchhar"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "72A",
+            "find": "habetur urim   tumim  .",
+            "replace": "habetur urim ורים tumim תמים.",
+            "why": "plate 72A Hebrew restored as printed, unpointed (urim: vav resh yod final-mem, no aleph; tumim: tav mem yod final-mem); read at x6 on g135 and g37, u175 consistent. RULING 4"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "72D",
+            "find": "Bescleel",
+            "replace": "Beseleel",
+            "why": "plate 72D: Beseleel in lemma and text"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "75A",
+            "find": "secerdotum",
+            "replace": "sacerdotum",
+            "why": "plate 75A: sacerdotum"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "76B",
+            "find": "in holocautum",
+            "replace": "in holocaustum",
+            "why": "plate 76B: holocaustum"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "76D",
+            "find": "diem rimi mensis",
+            "replace": "diem primi mensis",
+            "why": "plate 76D: primi mensis"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "78B",
+            "find": "marhesit,  , quod",
+            "replace": "marhesit, מרחשת, quod",
+            "why": "plate 78B Hebrew as printed, unpointed (mem resh het shin tav); x7 on three copies. RULING 4"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "78B",
+            "find": "mahhebat,  . Potest",
+            "replace": "mahhebat, מחבת. Potest",
+            "why": "plate 78B Hebrew as printed, unpointed (mem het bet tav), full stop follows; x7 on three copies"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "78B",
+            "find": "michar,  , id est",
+            "replace": "michar, מיכר, id est",
+            "why": "plate 78B Hebrew, LOW CONFIDENCE on the third letter (rounded glyph, kaf or similar, not securely distinguished from mem/vav at this scan); mem yod [?] resh as best read; reported in SETUP.md SECOND PASS"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "80D",
+            "find": "hatrat, \n <hi>pro expiatione",
+            "replace": "hatrat, חצאת\n <hi>pro expiatione",
+            "why": "plate 80D Hebrew as printed: het tsade aleph tav (tsade, not tet), unpointed; g135, u175, g37 at x8"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "81B",
+            "find": "super cum sacerdos",
+            "replace": "super eum sacerdos",
+            "why": "plate 81B: eum"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "82A",
+            "find": "A dipem vero",
+            "replace": "Adipem vero",
+            "why": "plate 82A: Adipem one word"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "82C",
+            "find": "subjunxit\n<pb n=\"0082D\"/>\njunxit vitulum",
+            "replace": "subjunxit\n<pb n=\"0082D\"/>\nvitulum",
+            "why": "plate 82C/D: subjunxit vitulum once; TEI repeats junxit across the column break (dittography)"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "82D",
+            "find": "congregotio",
+            "replace": "congregatio",
+            "why": "plate 82D: congregatio"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "84A",
+            "find": "veniam Qua finita",
+            "replace": "veniam. Qua finita",
+            "why": "plate 84A: full stop before Qua (sentence break)"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "86A",
+            "find": "autem prototo,",
+            "replace": "autem pro toto,",
+            "why": "plate 86A: two words, pro toto"
+        },
+        {
+            "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
+            "col": "86A",
+            "find": "itidems mancae",
+            "replace": "itidem mancae",
+            "why": "plate 86A head CAP. XV: itidem (iti-/dem); the s is a TEI slip"
+        }
+    ]
+}

@@ -2311,6 +2311,39 @@
    "notes_placed": 0,
    "columns": "1115C-1160B",
    "method": "EVERY page of the work (23 pages, 1115-1159) viewed whole-width at the plate at setup, 2026-12-25 (Sonnet setup, translate/victorine-b4/SETUP.md + FOOT-INVENTORY.tsv): Google s262 (Petit-Montrouge 1855, PDF p=(odd col+127)/2) in three whole-width strips per page at 300 dpi, corner numbers read first (1115/1116, 1137/1138, 1159/1160 on s262, u0196, g104, cur); the 1880 reprints seen on flagged spots and on the title and the TRACTATUS blocks. No automated small-type detector was run. No foot-of-page notes, keys, asterisks, Forte conjectures or marginal variants on any page; running text carries only the inline parenthetical citations already in the TEI. Printer's signature PATROL. CXCVI. with sheet nos. 36 (foot of 1121/1122) and 37 (foot of 1153/1154), not notes."
+  },
+  {
+   "idno": "11528",
+   "series": "pl",
+   "volume": 196,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "0001A-0064A",
+   "method": "EVERY page of the work (32 pages, cols 1-64) viewed whole-width at the plate at setup, 2026-12-25 (Sonnet setup, translate/victorine-b6/SETUP.md + FOOT-INVENTORY.tsv): Google s262 (Petit-Montrouge 1855, PDF p=(odd col+43)/2, calibrated freshly at the start of the volume against corners 1/2, 33/34, 63/64) in three whole-width strips per page at 300 dpi, corner numbers read first (also on u0196, g104, cur); the 1880 reprints seen on all 259 flagged spots. No automated small-type detector was run. No foot-of-page notes, keys, asterisks, Forte conjectures, Hebrew, tables or figures on any page; running text carries only the inline parenthetical citations already in the TEI and one inline Greek phrase (0056A). The foot of col 64 carries the start of Benjamin major, which is not ours."
+  },
+  {
+   "idno": "11054",
+   "series": "pl",
+   "volume": 175,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 32,
+   "notes_placed": 32,
+   "columns": "0029A-0086D, all 29 plate pages read whole at native size (g135, second pass 2026-12-25)",
+   "method": "2026-12-25 second pass (translate/victorine-b5/SETUP2-BRIEF.md, PASS-LOG.md SECOND PASS): every page, both columns, read at 300 dpi in quarter-column crops beside the TEI, all four 1879 reprints compared at each variant; the 32 numbered foot notes (20)-(49) incl. (38*) and (48*) re-read whole and anchors checked; sequence 20-49 continuous, no gap. Keys are ABSENT from the TEI and are re-inserted by anchor. No 1854 control obtained."
+  },
+  {
+   "idno": "11072",
+   "series": "pl",
+   "volume": 176,
+   "tier": 2,
+   "coverage": "spot",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "0617-0680D",
+   "method": "Plate spot check at setup, 2026-12-25 (Sonnet setup B16, translate/victorine-b7/SETUP.md + FOOT-INVENTORY.tsv): original 1854 printing (bim1854v176, p=(col+1)/2) rendered at 300 dpi for ALL 32 pages (617-680); every page seen at overview scale on four contact sheets (8 pages each) and pages 617-626 (5 pages) in three whole-width strips each; corner numbers machine-read on 7 of 32 pages and read by eye on 617 and 679 on b54 and on 617, 649, 679 of the three reprints (the other b54 pages identified by the map and by text agreement); automated small-type detector (small.py) run over all 32 pages (flags only on ordinary inline citations and body lines, none on foot text); reprints u0176, u176, g05 seen at corner checks (617, 649, 679) and on zooms of the lacuna sites. Result: no foot-of-page conjecture notes, no asterisks, no Forte/al. variants on any page seen; only inline Scripture locators (129, kept as [n:] by the chunker). Pages 627-679 were not seen whole-width at reading scale, so the zero is a checked zero by overview and detector, not a full reading. No figure of the ark is printed (see FOOT-INVENTORY.tsv)."
   }
  ],
  "fields": {
