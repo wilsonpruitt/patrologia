@@ -1,0 +1,19 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11073 (Hugh, De arca Noe mystica, PL 176), applied by chunk-work.mjs BEFORE the transform. 2026-12-24 Victorine tier B second-run setup (translate/victorine-b2/SETUP.md): title block from the plate. The TEI follows the 1854 Petit-Montrouge printing; reprint-only variants (lignorum, ad Adam, fidem, hic inde ...) are NOT patched: see translate/victorine-b2/FLAGS.tsv.",
+    "patches": [
+        {
+            "work": "11073 Hugh, De arca Noe mystica (PL 176)",
+            "col": "0681",
+            "find": "<head>CAPITULA.</head>",
+            "replace": "<head>DE ARCA NOE MYSTICA.</head>\n        <head>CAPITULA.</head>",
+            "why": "PLATE p681 (u0176, g05, u176, 1854): the full-width title DE ARCA NOE MYSTICA. stands above CAPITULA.; the TEI has only the second. The main title is the section head: without a plain head before the first ## the page builder drops the text above it."
+        },
+        {
+            "work": "11073",
+            "col": "0681",
+            "find": "<head>CAP. I. </head>\n          <p>\n <hi>De arcae descriptione",
+            "replace": "<p>\n CAP. I. <hi>De arcae descriptione",
+            "why": "PLATE p681 (all four copies): under CAPITULA. the list runs on as one paragraph, the first entry CAP. I. De arcae descriptione ... set inline like the others (CAP. II. etc.). The TEI made the first entry a section head, which would give the list a false heading CAP. I. before the real CAP. I. De arcae igitur descriptione ut supra. that opens the text. Only the head tag is changed; every word kept."
+        }
+    ]
+}

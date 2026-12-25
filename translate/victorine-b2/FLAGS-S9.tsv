@@ -1,0 +1,15 @@
+id	work	col	type	our_file	u0176	g05	u176	1854	class	note
+F204	11076	0938D	letters	Isaim	Isaiam	perlsaiam	Isaiam	Isaim (=)	V	ours Isaiam = reprint; 1854 prints Isaim
+F205	11076	0938D	letters	tenera.	terrena.	terrena.	terrena.	tenera. (=)	V	tenera (TEI/1854) vs terrena (reprint)
+F206	11076	0938D	letters	mole	molte	molle	molle	mole (=)	V	mole farinam (TEI/1854) vs molle (reprint); Vulgate Is 47:2 molle
+F212	11076	0939C	letters	vittas,	vitas,	vitas,	vitas,	vittas, (=)	V	vittas (TEI/1854) vs vitas (reprint)
+F213	11076	0939D	letters	dormis,	dormies,	dormies,	dorimies,	dormis, (=)	V	dormis (TEI/1854) vs dormies (reprint)
+F217	11076	0940A	letters	occidunt	accidunt	accidunt	aceidunt	occidunt. (=)	V	occidunt (TEI/1854) vs accidunt (reprint)
+F221	11076	0940C	letters	extemplo	exemplo	exemplo	exemplo	extemplo (=)	V	extemplo (TEI/1854) vs exemplo (reprint)
+F222	11076	0940C	letters	quo	qua	qua	qua	quo (=)	V	Et quo praecipitandus (TEI/1854) vs qua (reprint)
+F233	11076	0942B	letters	vanae	vene	vene	vena	vana	V	vanae (TEI/1854) vs venae (reprint)
+F242	11076	0943B	letters	intentatione	intentione	intentione	intentione	intentatione (=)	V	intentatione (TEI/1854) vs intentione (reprint)
+F246	11076	0944C	letters	qua	quo	quo	quo	qua (=)	V	de qua loquatur (TEI/1854) vs quo (reprint)
+F250	11076	0946B	letters	manifesto	festo	festo	festo	manifesto (=)	V	in manifesto propalare (TEI/1854); the three reprint copies read festo at that line (mani not seen next to the gutter letter C); both left as is
+F259	11076	0948A	letters	ergo	ego	ego	ego	ergo. (=)	V	Recte ergo (TEI/1854) vs ego (reprint, plainly a slip)
+F271	11076	0949C	letters	augustia,	angustia,	angustia,	angustia,	augustia, (=)	P	PATCHED augustia -> angustia (non-word in ours; reprint angustia; 1854 prints augustia)

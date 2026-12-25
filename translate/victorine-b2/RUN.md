@@ -12,3 +12,7 @@ Stints: S7 = B10 · S8 = B11 first half · S9 = B11 second half (cut where setup
 
 ## Log
 - 2026-12-24: opened; setup (Sonnet) launched.
+- 2026-12-24: **SETUP DONE** (Sonnet, 0.19M; `SETUP.md`). No figure of the Ark in Migne. 21 chunks, 20,176 words. 276 flags, all viewed. One foot note (681B). **The original printing of PL 176 (1854) found on archive.org** (`bim_early-english-books-1641-1700_1854_176`; `raw/scans/pl176-1854/`, PDF page = (odd col + 1)/2); our file follows it.
+  Coordinator on the RULINGS: 1 YES. 2 YES. 3 YES. 4: *acte* > *actu* stays (1854 illegible there); *augustia*, *gesta* WITHDRAWN (1854 prints them: seen). 5 YES.
+- **The first run tested on the 1854 printing by the coordinator:** 11090 0968A *Et saepe cum* (our patch right, the extra words in no printing), 0951 *Hameris levae*, *nisi*, 0954A *Ille*, *si desint*: all as we have them. Crux at 0968A corrected (rides the next deploy). A Sonnet agent checks the other markers and patches of 11090, 11077, 11071, 11074.
+- **S7, S8, S9 (Opus): RUNNING.**

@@ -1,0 +1,4 @@
+stint	round	works	chunks	latin_words	columns	pages_to_open_at_plate	notes_expected
+S7	1	B10 De arca Noe mystica	10	9215	B10 0681A-0704A	all 12 pages (681-703), whole width	one: (7) Ductoris error. at 681 (already injected as [cn: 7 | ...] in chunk 0000); none other
+S8	1	B11 De institutione novitiorum, first half (chunks 0000-0005, Prologus and Cap. I-XI)	6	5307	B11 0925A-0938A	all 7 pages (925-937), whole width	none found
+S9	1	B11 De institutione novitiorum, second half (chunks 0006-0010, Cap. XII-XXI)	5	5654	B11 0938B-0952B	all 8 pages (937-951), whole width; p937 is shared with S8 (Cap. XI ends 0938A, Cap. XII opens 0938B)	none found
