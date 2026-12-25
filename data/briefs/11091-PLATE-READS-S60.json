@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S60, C2 Summa sententiarum, chunks 0017-0024. b54 = the 1854 printing, which our file follows. The 1879 impression (g05) opened by eye only in strips, at the marker and patch sites.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-c2/b54",
+ "second_witness": "raw/scans/victorine-c2/g05 (strips at the marker and patch sites)",
+ "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0082A",
+   "to": "0082D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c0081",
+   "source": "b54 c0081.png read by eye in four enlarged parts, word by word against our file",
+   "found": "Corners 81, 82. The foot of col. 81 (ch. II opens) read too. *vel injustos vel beatos* plain. DIFFERS: last word of col. 82 is *formati* with a smeared comma, not *formatis* (pending patch). No stop after *Dei* (82C) nor after the head of ch. III. No foot note."
+  },
+  {
+   "from": "0083A",
+   "to": "0084D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c0083",
+   "source": "b54 c0083.png read by eye in four enlarged parts, word by word against our file",
+   "found": "Our file agrees. Corners 83, 84. *acceperat*, *quos*, *Genesimi* (83B, 83D) plain. *(Isa XIV)* without a stop (84B); no stop after *flecti* (84D). No foot note."
+  },
+  {
+   "from": "0085A",
+   "to": "0086D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c0085",
+   "source": "b54 c0085.png read by eye in four enlarged parts, word by word against our file",
+   "found": "Our file agrees. Corners 85, 86. *quidam vera*, *quae ipsius auctoris sunt* (85B) plain. 86B *nominatur*: the comma worn to a point. No foot note."
+  },
+  {
+   "from": "0087A",
+   "to": "0088D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c0087",
+   "source": "b54 c0087.png read by eye in four enlarged parts, word by word against our file",
+   "found": "Our file agrees. Corners 87, 88. The brackets opened at 87B and 88D are not closed. No stop after *tentandum* (88B). 88D *voluntati*: the stop looks like a worn semicolon. No foot note."
+  },
+  {
+   "from": "0089",
+   "to": "0090D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c0089",
+   "source": "b54 c0089.png read by eye in four enlarged parts, word by word against our file",
+   "found": "Corners 89, 90. Title, list and head of ch. I (*itaque*) as our file. DIFFERS: 89C *partim*, its italic t worn like every t of the line, not *parlim* (pending patch). No foot note."
+  },
+  {
+   "from": "0091A",
+   "to": "0092D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c0091",
+   "source": "b54 c0091.png read by eye in four enlarged parts, word by word against our file",
+   "found": "Our file agrees. Corners 91, 92. *Sic ut* (91B) set as two words. *Sicut imago Dei dicitur* (91D) plain. No foot note."
+  },
+  {
+   "from": "0093A",
+   "to": "0094D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c0093",
+   "source": "b54 c0093.png read by eye in four enlarged parts, word by word against our file",
+   "found": "Our file agrees. Corners 93, 94. *Inservit* (93B) under a reader's ink stroke, the v still seen. 94D the semicolon after *experientiam* worn to its upper point. No foot note."
+  },
+  {
+   "from": "0095A",
+   "to": "0096C",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c0095",
+   "source": "b54 c0095.png read by eye in four enlarged parts, word by word against our file",
+   "found": "Our file agrees. Corners 95, 96. *tentari fuit permissus* (96A) plain. Ch. VI, which begins on this page, is S61's. No foot note."
+  }
+ ]
+}
