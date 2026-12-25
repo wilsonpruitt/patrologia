@@ -1,0 +1,8 @@
+id	col	chunk	type	ours(TEI)	alt	u0176	g05	u176	b54	verdict	viewed_on_image
+F253	0784A	0013	letters	simitudinem	similitudinem	similitudinem	similitudinem	similitudinem	simitudinem (=)	CRUX: plate prints it (b54 viewed)	yes (b54 strip)
+# eye-pass cruxes (b54 prints the fault; not patched) in this stint:
+#X7	0784A	crux	simitudinem	plate "ut simi-|tudinem Salomonis": simitudinem across a line break (Jerome has similitudinem); Migne's own, not patched	crux for the stint
+#X30	0779A	crux	octo libros babet	octor libros babet	plate prints "octo libros babet" (b54 zoomed 7x; u0176 and g05 OCR agree); nine books follow and the total is "viginti duo": needs nine; Migne/Hugh own; the OCR sweep could not find it (TEI = plate); not patched
+#X31	0784D	crux	Quintus ... Marcus, Lucas	Quintus Marcus Lucas	plate prints "Quintus, in quibus duo: Marcus, Lucas" (zoomed) and Octavus "Lucas, Marcus": the same pair twice; Isidore Etym. VI has V = Matthaeus, Lucas; reprints agree with the plate; Migne own; not patched
+#X27	0772C	crux	Qnam	Qnam	plate prints Qnam; Migne own
+#X29	0774C	crux	scructator	scructator	plate prints it

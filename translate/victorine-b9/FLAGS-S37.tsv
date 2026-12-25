@@ -1,0 +1,7 @@
+id	col	chunk	type	ours(TEI)	alt	u0176	g05	u176	b54	verdict	viewed_on_image
+F281	0790A	0015	nonword	requaeritur,		(absent)	(absent)	(absent)	requaritur,	CRUX: plate prints it (b54 viewed)	yes (b54 strip)
+F307	0794A	0017	letters	laborinutilis.	inutilis.	inutilis.	inutilis.	inutilis.	laborinutilis. (=)	CRUX: plate prints it (b54 viewed)	yes (b54 strip)
+# eye-pass cruxes (b54 prints the fault; not patched) in this stint:
+#X8	0794A	crux	laborinutilis	plate "labor-|inutilis" (line-end hyphen, so b54 sets it as one word); u0176 prints "labor inutilis". Ours fused word does not construe; Migne's own setting of a line-end, so NOT patched; to the stint as a crux (read: labor inutilis)	crux
+#X9	0801C	sense-note	per mortalitatis gratiam	plate letters "mor?alitatis" with a reader's pen stroke across the fourth letter (zoomed 4x); u0176 and g05 OCR read mortalitatis; sense calls for moralitatis (cf. "in moralitate", 801C-D). Ours construes as a word, so stays	not patched; a sense note for the stint
+#X28	0790A	crux	requaeritur	requaeritur	plate prints it

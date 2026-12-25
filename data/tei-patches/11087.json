@@ -1,0 +1,299 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11087 (Hugh of St Victor, Eruditionis didascalicae, PL 176), applied by chunk-work.mjs BEFORE the transform. 2026-12-25 Victorine bundle setup (translate/victorine-b9/SETUP.md): (1) the work title block from the plate (b54), (2) ~32 Hebrew words/letters the TEI dropped, restored as printed, (3) nine letter-level digitization slips, (4) Book VII head, (5) six column-start heads moved after their anchor. Where b54 itself prints a fault (Qnam 0772C, sensnum, claruissset, oncupiscentia, numurus, arithemeticam, Qnae, simitudinem, laborinutilis, moralitatis pen stroke, divinum lectorum, requaeritur, scructator, honoruscopa, tra-cones, Scripturarum 0822D, the doubled sentence 0823D, Pater quod 0826C, oportet confiteamur, veli retribui, voleat) the Migne reading stays; see translate/victorine-b9/ISSUES.tsv and SETUP.md. Reprint-only variants are not patched.",
+    "patches": [
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0740D",
+            "find": "<div1>\n        <head>LIBER PRIMUS - DE STUDIO LEGENDI</head>",
+            "replace": "<div1>\n        <head>ERUDITIONIS DIDASCALICAE LIBRI SEPTEM</head>\n</div1>\n<div1>\n<pb n=\"0740D\"/>\n        <head>LIBER PRIMUS - DE STUDIO LEGENDI</head>",
+            "why": "PLATE p739/740 (b54, bottom of col 740, below the double rule that ends 11084): the work title ERUDITIONIS DIDASCALICAE / LIBRI SEPTEM, a short rule, then LIBER PRIMUS, - DE STUDIO LEGENDI, and \"Cujus haec sunt capitula:\" with the capitula run in. The TEI starts at LIBER PRIMUS and has no title. Title is a section head of its own (one plain head: the plate sets it on two lines, ERUDITIONIS DIDASCALICAE / LIBRI SEPTEM, joined as 11084 joins its title). The anchor 0740D is the band the block stands in at the foot of col 740."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0778D",
+            "find": "Hebraei  , <hi>thorath</hi>",
+            "replace": "Hebraei <foreign xml:lang=\"hebrew\">תורה</foreign>, <hi>thorath</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0778D",
+            "find": "est  , bresith, qui",
+            "replace": "est <foreign xml:lang=\"hebrew\">בראשית</foreign>, bresith, qui",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779A",
+            "find": "<pb n=\"0779A\"/>,\n <hi>Hellesmoth,</hi>",
+            "replace": "<pb n=\"0779A\"/><foreign xml:lang=\"hebrew\">ואלה שמות</foreign>, <hi>Hellesmoth,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779A",
+            "find": "tertius \n vajetra, qui",
+            "replace": "tertius <foreign xml:lang=\"hebrew\">ויקרא</foreign> vajetra, qui",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779A",
+            "find": "quartus   <hi>Vajedaber,</hi>",
+            "replace": "quartus <foreign xml:lang=\"hebrew\">וידבר</foreign> <hi>Vajedaber,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779A",
+            "find": "quintus   <hi>Adabarim,</hi>",
+            "replace": "quintus <foreign xml:lang=\"hebrew\">אלה הדברים</foreign> <hi>Adabarim,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779A",
+            "find": "Primum   <hi>Josue bennun,</hi>",
+            "replace": "Primum <foreign xml:lang=\"hebrew\">יהושע בן נון</foreign> <hi>Josue bennun,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779A",
+            "find": "secundum   <hi>Sophtim,</hi>",
+            "replace": "secundum <foreign xml:lang=\"hebrew\">שפטים</foreign>, <hi>Sophtim,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779A",
+            "find": "octavum   <hi>Thareasra,</hi>",
+            "replace": "octavum <foreign xml:lang=\"hebrew\">תרי עשר</foreign> <hi>Thareasra,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779A",
+            "find": "tertius   <hi>Masloth,</hi>",
+            "replace": "tertius <foreign xml:lang=\"hebrew\">משלי</foreign> <hi>Masloth,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779B",
+            "find": "quartus   <hi>Coelech,</hi>",
+            "replace": "quartus <foreign xml:lang=\"hebrew\">קהלת</foreign> <hi>Coelech,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779B",
+            "find": "quintus,  , <hi>Sira Sirim,</hi>",
+            "replace": "quintus, <foreign xml:lang=\"hebrew\">שיר השירים</foreign>, <hi>Sira Sirim,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0779B",
+            "find": "septimus ,\n <hi>dabra iamin,</hi>",
+            "replace": "septimus <foreign xml:lang=\"hebrew\">דברי הימים</foreign>, <hi>dabra iamin,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0780C",
+            "find": "sunt,   <hi>caph,   mem,   nun, \n phe,   sade.</hi>",
+            "replace": "sunt, <foreign xml:lang=\"hebrew\">כ</foreign> <hi>caph,</hi> <foreign xml:lang=\"hebrew\">ם</foreign> <hi>mem,</hi> <foreign xml:lang=\"hebrew\">נ</foreign> <hi>nun,</hi> <foreign xml:lang=\"hebrew\">פ</foreign> <hi>phe,</hi> <foreign xml:lang=\"hebrew\">צ</foreign> <hi>sade.</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0780D",
+            "find": "Samuel, \n <hi>Malachim,   dabre iamin,</hi>",
+            "replace": "Samuel, <foreign xml:lang=\"hebrew\">מלכים</foreign> <hi>Malachim,</hi> <foreign xml:lang=\"hebrew\">דברי הימים</foreign>, <hi>dabre iamin,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0780D",
+            "find": "cum   <hi>cynoth,</hi> id est",
+            "replace": "cum <foreign xml:lang=\"hebrew\">קינות</foreign> <hi>cynoth,</hi> id est",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0782A",
+            "find": "Hebraei  <hi>Josue, \n   bennum,</hi> dicunt",
+            "replace": "Hebraei <foreign xml:lang=\"hebrew\">יהושע</foreign> <hi>Josue,</hi> <foreign xml:lang=\"hebrew\">בן נון</foreign> <hi>bennum,</hi> dicunt",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0782B",
+            "find": "utrumque.   <hi>malach</hi> Hebraice",
+            "replace": "utrumque. <foreign xml:lang=\"hebrew\">מלך</foreign> <hi>malach</hi> Hebraice",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0782B",
+            "find": "dictus est   <hi>malachim,</hi> pro",
+            "replace": "dictus est <foreign xml:lang=\"hebrew\">מלכים</foreign> <hi>malachim,</hi> pro",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0782D",
+            "find": "Hebraice  , <hi>nabla,</hi>",
+            "replace": "Hebraice <foreign xml:lang=\"hebrew\">נבלא</foreign>, <hi>nabla,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0783A",
+            "find": "docet:  , <hi>Idida,</hi>",
+            "replace": "docet: <foreign xml:lang=\"hebrew\">ידידה</foreign>, <hi>Idida,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0783A",
+            "find": "Dominus;  , <hi>Coeleth,</hi>",
+            "replace": "Dominus; <foreign xml:lang=\"hebrew\">קהלת</foreign>, <hi>Coeleth,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0783A",
+            "find": "quod Hebraice  , <hi>Massoth,</hi>",
+            "replace": "quod Hebraice <foreign xml:lang=\"hebrew\">משל</foreign>, <hi>Massoth,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0783B",
+            "find": "Secundum quod Hebraice  , <hi>Coeleth,</hi>",
+            "replace": "Secundum quod Hebraice <foreign xml:lang=\"hebrew\">קהלת</foreign>, <hi>Coeleth,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0783B",
+            "find": "Tertium ,\n <hi>Sira Sirim,</hi>",
+            "replace": "Tertium <foreign xml:lang=\"hebrew\">שיר השירים</foreign>, <hi>Sira Sirim,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0783D",
+            "find": "dicitur  , <hi>Dabreiamin,</hi>",
+            "replace": "dicitur <foreign xml:lang=\"hebrew\">דברי הימים</foreign>, <hi>Dabreiamin,</hi>",
+            "why": "PLATE (b54, read at 4x): the plate sets the Hebrew word before its transliteration, unpointed, as printed; the TEI dropped every Hebrew word and left a gap (\"  ,\" or three spaces). Restored as printed; a worn or doubtful glyph is flagged in FLAGS.tsv and SETUP.md."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0761B",
+            "find": "materia, luto, latore, lapide",
+            "replace": "materia, luto, latere, lapide",
+            "why": "PLATE (b54 p381, zoomed): \"luto, latere, lapide, ligno\" (building materials: mud, brick, stone); the TEI has latore, a non-word here, a digitization slip."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0762B",
+            "find": "bu <hi>t</hi> yrum",
+            "replace": "butyrum",
+            "why": "PLATE (b54): the word is printed butyrum; the TEI split it into bu / italic t / yrum (a font change on one letter in the digitization)."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0793D",
+            "find": "saltus oberans",
+            "replace": "saltus oberrans",
+            "why": "PLATE (b54, zoomed): \"ober-|rans\" across the line break (oberrans, as u0176 also reads); the TEI lost one r."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0795D",
+            "find": "ad affiictionem",
+            "replace": "ad afflictionem",
+            "why": "PLATE (b54): afflictionem; the TEI has a doubled i (ffi to ffii), a digitization slip."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0796B",
+            "find": "Lectionem esse incipientum, opus",
+            "replace": "Lectionem esse incipientium, opus",
+            "why": "PLATE (b54, zoomed): CAP. VIII head prints incipientium (as the capitula list does)."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0808C",
+            "find": "sed cum sensu, ut dictum est,",
+            "replace": "sed cum in sensu, ut dictum est,",
+            "why": "PLATE (b54): \"sed cum in sensu, ut dictum est, multa inveniantur contraria\"; the TEI omits \"in\" (u0176 and g05 read it too)."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0810C",
+            "find": "creditur Zoroastros",
+            "replace": "creditur Zoroastres",
+            "why": "PLATE (b54, zoomed): the final syllable is a worn e (like the e of \"rex\" below); u0176 and g05 read Zoroastres."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0818D",
+            "find": "soli Deo posibilia",
+            "replace": "soli Deo possibilia",
+            "why": "PLATE (b54): \"pos-|sibilia\" across the line; the TEI dropped one s."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0811",
+            "find": "<head>LIBER SEPTIMUS</head>\n\n<div2>\n          <head>[CAPITULA]</head>\n<pb n=\"0811\"/>\n<p>Hunc in Didascalico",
+            "replace": "<head>LIBER SEPTIMUS</head>\n\n<div2>\n<p>Hunc in Didascalico",
+            "why": "PLATE p811/812 (b54): below a rule across both columns the plate heads this book only \"LIBER SEPTIMUS.\" (no \"De tribus diebus\" title), then in roman type the editor's sentence \"Hunc in Didascalico non comperi ... Haec sunt capitula :\" and the capitula I-XXVII run in. The TEI has an invented head [CAPITULA] (not on the plate) and a stray bare <pb n=\"0811\"/> inside the block (the anchors 0811C and 0811D that follow are right). Both dropped; words untouched."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0768A",
+            "find": "<head>CAP. III. <hi>Quae artes praecipue legendae sint.</hi> </head>\n\n<pb n=\"0768A\"/>",
+            "replace": "<pb n=\"0768A\"/>\n<head>CAP. III. <hi>Quae artes praecipue legendae sint.</hi> </head>",
+            "why": "PLATE (b54): this chapter head is the first line of column 0768 (band A); the TEI sets the column anchor after the head, so the head would fall in the previous column. Anchor moved before the head; no words touched."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0782A",
+            "find": "<head>CAP. VIII. <hi>Ratio divinorum librorum.</hi> </head>\n\n<pb n=\"0782A\"/>",
+            "replace": "<pb n=\"0782A\"/>\n<head>CAP. VIII. <hi>Ratio divinorum librorum.</hi> </head>",
+            "why": "PLATE (b54): this chapter head is the first line of column 0782 (band A); the TEI sets the column anchor after the head, so the head would fall in the previous column. Anchor moved before the head; no words touched."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0797A",
+            "find": "<head>CAP. IX. <hi>De quinque gradibus, quibus exercetur vita justorum.</hi> </head>\n\n<pb n=\"0797A\"/>",
+            "replace": "<pb n=\"0797A\"/>\n<head>CAP. IX. <hi>De quinque gradibus, quibus exercetur vita justorum.</hi> </head>",
+            "why": "PLATE (b54): this chapter head is the first line of column 0797 (band A); the TEI sets the column anchor after the head, so the head would fall in the previous column. Anchor moved before the head; no words touched."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0799A",
+            "find": "<head>CAP. I. <hi>Quomodo legenda sit sacra Scriptura a quaerentibus scientiam in ea.</hi> </head>\n\n<pb n=\"0799A\"/>",
+            "replace": "<pb n=\"0799A\"/>\n<head>CAP. I. <hi>Quomodo legenda sit sacra Scriptura a quaerentibus scientiam in ea.</hi> </head>",
+            "why": "PLATE (b54): this chapter head is the first line of column 0799 (band A); the TEI sets the column anchor after the head, so the head would fall in the previous column. Anchor moved before the head; no words touched."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0833A",
+            "find": "<head>CAP. XXIII. <hi>In summa Trinitate mutuam esse dilectionem.</hi> </head>\n\n<pb n=\"0833A\"/>",
+            "replace": "<pb n=\"0833A\"/>\n<head>CAP. XXIII. <hi>In summa Trinitate mutuam esse dilectionem.</hi> </head>",
+            "why": "PLATE (b54): this chapter head is the first line of column 0833 (band A); the TEI sets the column anchor after the head, so the head would fall in the previous column. Anchor moved before the head; no words touched."
+        },
+        {
+            "work": "11087 Hugh of St Victor, Eruditionis didascalicae libri septem (PL 176)",
+            "col": "0835A",
+            "find": "<head>CAP. XXV. <hi>Quod ordo conditionis et cognitionis rerum e diverso se habeant.</hi> </head>\n\n<pb n=\"0835A\"/>",
+            "replace": "<pb n=\"0835A\"/>\n<head>CAP. XXV. <hi>Quod ordo conditionis et cognitionis rerum e diverso se habeant.</hi> </head>",
+            "why": "PLATE (b54): this chapter head is the first line of column 0835 (band A); the TEI sets the column anchor after the head, so the head would fall in the previous column. Anchor moved before the head; no words touched."
+        }
+    ]
+}

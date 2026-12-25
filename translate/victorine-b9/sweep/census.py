@@ -4,14 +4,15 @@
 import re,json,glob,collections,unicodedata,html,os,sys
 R='/Users/wilsonpruitt/patrologia/'
 OUT=R+'translate/victorine-b9/'
-W=[('B10','11073'),('B11','11076')]
+W=[('B18','11087')]
 def fold(s):
     s=unicodedata.normalize('NFD',s.lower()); s=''.join(c for c in s if not unicodedata.combining(c))
     return s.replace('ae','e').replace('oe','e').replace('j','i').replace('v','u')
 def chunks(i):
     out=[]
     for f in sorted(glob.glob(R+f'src/latin/{i}/0*.md')):
-        t=open(f,encoding='utf-8').read().split('---',2)[2]; out.append((os.path.basename(f)[:4],t))
+        raw=open(f,encoding='utf-8').read(); fm=raw.split('---',2)[1]; cc=re.search(r'colContext: "(\w+)"',fm)
+        t=(('['+cc.group(1)+'] ') if cc else '')+raw.split('---',2)[2]; out.append((os.path.basename(f)[:4],t))
     return out
 def plain_tokens(text,keepcol=True):
     """list of (token, col) with [n:], [cn:], [nt:], other [x: ] markers removed"""
@@ -26,10 +27,21 @@ NEG=re.compile(r'^(non|nec|neque|nisi|nihil|nunquam|numquam|haud|ne|nullus|nulla
 AM=re.compile(r'^(amor|amoris|amori|amorem|amore|amores|amorum|amoribus|amo|amas|amat|amamus|amatis|amant|amare|amari|amarem|amaret|amaretur|amarent|amavi|amavit|amavimus|amaverunt|amaverit|amaveris|amabam|amabat|amabit|amabo|amabimus|amabunt|amem|ames|amet|amemus|ament|amatur|amantur|amatus|amata|amatum|amati|amatae|amatos|amatas|amato|amatam|amatorum|amans|amantem|amantes|amantis|amanti|amantium|amantibus|amantissime|amantissimi|amandus|amanda|amandum|amandi|amando|amator|amatorem|amatores|amatori|amatoris)$')
 DI=re.compile(r'^(dilectio|dilectionis|dilectioni|dilectionem|dilectione|dilectiones|dilectionum|dilectionibus|diligo|diligis|diligit|diligimus|diligitis|diligunt|diligere|diligebat|diligebant|diligam|diliges|diliget|diligemus|diligetis|diligent|diligas|diligat|diligamus|diligatis|diligant|diligeret|diligerem|diligeretis|diligerent|diligitur|diliguntur|diligi|diligens|diligentem|diligentes|diligentis|diligenti|diligentium|diligentibus|dilexi|dilexit|dilexisti|diliximus|dilexerunt|dilexerit|dilexeris|diligendus|diligenda|diligendum|diligendi|diligendo|dilectus|dilecta|dilectum|dilecti|dilectae|dilectos|dilectas|dilecto|dilectam|dilectorum|dilectissime|dilectissimi|dilectissimus|dilectissima|dilecte|dilectis)$')
 CH=re.compile(r'^(charitas|charitatis|charitati|charitatem|charitate|charitates|charitatum|caritas|caritatis|caritati|caritatem|caritate)$')
+def _others():
+    w=json.load(open(R+'data/works.json'))['works']; out=[]
+    for x in w:
+        a=x['author']
+        if re.search(r'Victor|Boetius|Severinus|Isidorus Hispalensis|Cassiodorus|Erigena|Scotus Erigena',a) and not re.search(r'Adamus|Marianus|Sedulius',a):
+            for t in x['texts']:
+                i=str(t['idno'])
+                if i!='11087' and os.path.exists(R+f'sources/pl/tei/{i}.xml'): out.append((i,a))
+    return out
+OTH=_others(); OTHERS=[i for i,_ in OTH]; OTHAUTH=dict(OTH)
+def live(i): return os.path.isdir(R+f'src/english/{i}')
 def main():
     L=[]
     P=L.append
-    P('# CENSUS: Victorine tier B second run (B10 De arca Noe mystica, B11 De institutione novitiorum), setup 2026-12-24\n')
+    P('# CENSUS: Victorine bundle B18, Hugh of St Victor, Eruditionis didascalicae libri septem (Didascalicon), 11087, setup 2026-12-25\n')
     P("**MECHANICAL CENSUS.** Regex counts over `src/latin/<idno>/*.md` (the chunks as built, with the setup patches), case-folded, no lemmatiser; `[n:]`, `[cn:]` and the other markers stripped. A form hit is an occurrence, not proof of a sense. Script: `translate/victorine-b9/sweep/census.py` (re-runnable). `charissime/carissimus` (address) is NOT counted as *charitas*; `amicus`, `amarus`, `amen` are not *amor*; see the form lists in the script.\n")
     words={}
     for w,i in W:
@@ -54,7 +66,7 @@ def main():
                     n[k]+=1
             T=sum(n.values()); tot.update(n)
             P(f'| {i}/{c} | {w} | {len(tk)} | '+' | '.join(str(n[k]) for k in ['non','nec','neque','nisi','nihil','nunquam','haud','ne','nullus'])+f' | {T} |')
-    P(f'\nBoth works: '+', '.join(f'{k} {v}' for k,v in tot.most_common())+f' (total {sum(tot.values())}).\n')
+    P(f'\nThe work: '+', '.join(f'{k} {v}' for k,v in tot.most_common())+f' (total {sum(tot.values())}).\n')
     # (b)
     P('## (b) Love words by column (amor/amare; dilectio/diligere and *dilectus*; charitas)\n')
     P('Rendering decided by the coordinator: *amor, amare* = love, *dilectio* = dilection, *charitas* = charity, *diligere* = cherish. Each row gives the column band as the chunk prints it and the counts A (amor/amare family) / D (dilectio, diligere, dilectus family) / C (charitas). Columns with no love word are omitted. *dilectissime/dilecte* as plain address are in D and flagged in the totals note, because the stint must not render them with the doctrinal word.\n')
@@ -145,10 +157,16 @@ def main():
                 cnt[flag.split()[0]]+=1
                 P(f'| {w} {i} | {cl} | {shown} | {" ".join(win)} | {b} {best[0]}:{best[1]} | {sc:.2f} | {flag} |'); rows.append((w,i,cl,shown,flag))
     P('\nTotals: '+', '.join(f'{k} {v}' for k,v in cnt.items())+f' (of {sum(cnt.values())} notes).\n')
+    P("**Printed locators that are wrong (the 93 notes: rows scored ok, 0.7 and over, are taken as right on the score; every weak, low and chapter? row and the unparsed one was read against the Vulgate by hand; those not listed here are right, or are loose citations of a verse in the right chapter).** Migne's locator is kept as printed in the text; these are for the reading stint's crux notes and for the index (`index-work.mjs` takes the verbatim locator and OSIS key).\n")
+    P('| col | printed | the words are | printed on the s262 plate as |'); P('|---|---|---|---|')
+    for r in [('1117B','(Isa. V)','Is 1:5-6 (Omne caput languidum ... neque fota oleo); the first quotation of the verse, in the first chapter','Isa. v.'),('1138D','(Psalm. XI)','Ps 12:4 (Illumina oculos meos)','Psalm. xi'),('1153B','(Matth. X)','Mt 19:12 (Qui potest capere capiat)','Matth. x'),('1153D','(Hebr. XI)','Heb 12:6 (Quem enim diligit Dominus castigat)','Hebr. xi'),('1155D','(Psal. XLVI)','Ps 44:8 (oleo laetitiae); Migne cites the Psalm correctly at 1157D (Psal. XLIV; Hebr. I)','Psal. xlvi'),('1156C','(Matth. VIII)','Mt 7:8 (Omnis enim qui petit accipit)','Matth. viii'),('1157A','(Coloss. I)','Col 3:4 (Cum Christus apparuerit)','Coloss. i'),('1157C','(I Cor. VI)','2 Cor 6:1 (ne in vacuum gratiam Dei recipiatis)','I Cor. vi')]:
+        P('| '+' | '.join(r)+' |')
+    P('')
+    P("Doubtful, not counted as wrong: **1140C (Matth. VII.)** after *quanto magis Pater vester coelestis dabit spiritum bonum petentibus se* (Mt 7:11 has *dabit bona*; the wording is Lc 11:13, which Migne cites rightly at 1156C); **1155D (Joan. VIII)** after *putrescit jugum a facie olei ... servitusque peccati* (the verse for servitus peccati is Jo 8:34; *putrescit jugum a facie olei* is Is 10:27); **1158A (Hebr. I)** after *gloria et honore coronatus, accepit nomen quod est super omne nomen* (Hebr. 2:7, Phil 2:9, 2:10); **1153D (Math. XXV)** is Mt 25:41, right, spelt *Math.* so the script did not parse it. Migne's *Eccle.* is Ecclesiastes, *Ose.* Hosea, *Sap.* Wisdom.\n")
     # (d)
-    P('## (d) Passages shared between the two works and the other Hugh/Richard (and Victorine-attributed) TEI on disk\n')
-    P("Method: shared runs of 8 or more consecutive words (folded ae/e, j/i, u/v; punctuation and `<note>` text ignored) between each of the two TEI and (1) each other (B10/B11), including *De arca Noe morali* 11072 and the nine first-run works 11533 11074 11071 11077 11060 11538 11540 11541 11090, (2) every other TEI on disk whose author is a Victorine, 11072 and the nine first-run works among them (Hugh, Richard, Achard, Adam, Gilduin, Walter, Odo, Gausselmus, Ervisius, Guarinus, plus the *auctor incertus (Hugo de S. Victore?)* items): 78 files. Overlapping 8-grams are merged into one run. The full run list with columns on both sides is in `CENSUS-SHARED.tsv`; here the totals and the longest runs per pair. A shared run can be (i) a Scripture or Fathers quotation both authors use (very common: look at the words), (ii) one work borrowing from or being excerpted in another (the *Miscellanea*, the *Sententiae*, *Allegoriae*), (iii) a real parallel passage that bears on attribution.\n")
-    sel=json.load(open('/Users/wilsonpruitt/patrologia/raw/scans/victorine-b9/sweep-data/victor_tei.json'))
+    P('## (d) Passages shared with other Victorine TEI on disk\n')
+    P("Method: shared runs of 8 or more consecutive words (folded ae/e, j/i, u/v; punctuation and `<note>` text ignored) between the TEI of 11087 (as downloaded; the 42 setup patches are letter changes, Hebrew restorations and head moves and do not touch a run of this kind) and the TEI of every Victorine text on disk (Hugh 11052-11093, Richard 11526-11556, and the doubtful ones filed under Hugh or Richard) and every Boethius, Isidore (Hispalensis), Cassiodorus (Vivariensis) and Eriugena text in `sources/pl/tei`. Overlapping 8-grams are merged into one run. The full run list with columns on both sides, the other work's author and whether the other work is live in `src/english` is in `CENSUS-SHARED.tsv`. A shared run can be (i) a Scripture or Fathers quotation both authors use, (ii) one work borrowing from or excerpting another, (iii) a real parallel passage that bears on attribution.\n")
+    sel=[(x,) for x in OTHERS]
     nine=set(i for _,i in W)
     def tei_words(i):
         t=open(R+f'sources/pl/tei/{i}.xml',encoding='utf-8').read(); t=t[t.index('<body'):]
@@ -187,8 +205,8 @@ def main():
                 rows.append((w,i,tw[p][2],j,texts[j][q][2],RL,' '.join(x[1] for x in tw[p:p+min(RL,16)])))
     rows.sort(key=lambda r:(r[0],r[3],-r[5]))
     with open(OUT+'CENSUS-SHARED.tsv','w',encoding='utf-8') as f:
-        f.write('work\tidno\tcol_here\tother_idno\tcol_there\trun_words\tfirst_words\n')
-        for r in rows: f.write('\t'.join(map(str,r))+'\n')
+        f.write('work\tidno\tcol_here\tother_idno\tother_author\tcol_there\trun_words\tother_live_in_english\tfirst_words\n')
+        for r in rows: f.write('\t'.join(map(str,[r[0],r[1],r[2],r[3],OTHAUTH.get(r[3],''),r[4],r[5],'yes' if live(r[3]) else 'no',r[6]]))+'\n')
     pair=collections.defaultdict(list)
     for r in rows: pair[(r[1],r[3])].append(r)
     wn={i:w for w,i in W}
@@ -205,64 +223,19 @@ def main():
         P(f'| {wn[i]} {i} | {j} | {len(rr)} | {sum(r[5] for r in rr)} | {lg[5]} | {lg[2]} / {lg[4]} | {lg[6][:80]} |')
     P('\n(Pairs whose longest run is under 8 words are not listed.)\n')
 
-    # 11072 focus
-    P('\n### Runs with 11072 (De arca Noe morali) and with the nine first-run works, longest first\n')
-    first=['11072','11533','11074','11071','11077','11060','11538','11540','11541','11090']
-    P('| this | other | col here | col there | run words | opening |'); P('|---|---|---|---|---|---|')
-    for r in sorted([r for r in rows if r[3] in first],key=lambda r:(r[3]!='11072',-r[5])):
-        P(f'| {wn[r[1]]} {r[1]} | {r[3]} | {r[2]} | {r[4]} | {r[5]} | {r[6][:90]} |')
+
+    # (f) terms by column
+    P('## (f) Argument-carrying terms by column\n')
+    P('Mechanical stem counts over the chunks (head lines included), case-folded with ae/oe spelled out as the chunks have them; `col:n` where *col* is the column band in effect; a bare number is the total. The stems are broader than the lemma in places (the `ars` row counts only the whole forms; `lectio` also counts *legendi, lector, legere, legit*; `anima` counts only whole forms) and the stint reads each in context.\n')
+    def nz(s): return s.lower().replace('œ','oe').replace('æ','ae')
+    toks=[(nz(a),cl) for a,cl in words['11087']]
+    T=[('ars','^ar(s|tis|ti|tem|te|es|tium|tibus)$'),('disciplina','^disciplin'),('doctrina','^doctrin'),('scientia','^scienti'),('sapientia','^sapienti'),('philosophia','^philosoph'),('theorica','^theoric'),('practica','^practic'),('mechanica','^mechanic'),('logica','^logic'),('lectio','^lecti[o]|^legend|^lector|^legere$|^legit$|^legitur$'),('meditatio','^meditat|^medit(ari|or|atur)$'),('historia','^histori'),('allegoria','^allegori'),('tropologia','^tropolog'),('littera','^litter(a|ae|am|as|is|arum)$|^literal'),('sensus','^sens(us|um|u|ui|ibus|uum)$|^sensu(s)?$'),('sententia','^sententi'),('natura','^natur(a|ae|am|as|arum|is)$'),('elementum','^element'),('anima','^anim(a|ae|am|as|arum|abus|is)$'),('intellectibile','^intellectibil'),('intelligibile','^intelligibil')]
+    P('| term (stem) | total | by column |'); P('|---|---|---|')
+    for name,pat in T:
+        by=collections.OrderedDict(); n=0
+        for a,cl in toks:
+            if re.match(pat,a): by[cl]=by.get(cl,0)+1; n+=1
+        P(f'| {name} (`{pat}`) | {n} | '+('  '.join(f'{c}:{v}' for c,v in by.items()) or '-')+' |')
     P('')
-    # (e) B10 drawing vocabulary
-    def ctx(i,pat,width=5):
-        out=[]; 
-        for c,tx in chunks(i):
-            tx2=re.sub(r'\[(?:n|cn|nt|fn|d|sic|var|b|fig)\s*:[^\]]*\]','',tx)
-            col=None; toks=[]
-            for m in re.finditer(r'\[(\d{4}[A-D]?)\]|([A-Za-zÀ-ÿœæ]+)',tx2):
-                if m.group(1): col=m.group(1)
-                else: toks.append((m.group(2),col))
-            for k,(a,cl) in enumerate(toks):
-                if re.match(pat,fold(a)): out.append((a,cl or '-',' '.join(x for x,_ in toks[max(0,k-width):k+width+1])))
-        return out
-    P('## (e) B10: the drawing\'s colours, measures, numbers and names, with columns\n')
-    P('Mechanical lists over 11073. Stem match on folded forms (ae/e, j/i, u/v), so some hits are not the drawing (aurem, albo as a name, etc.); the stint reads each in context. Counts then the columns (as chunks print them).\n')
-    def tally(i,pat,label,exclude=None):
-        h=ctx(i,pat); cnt=collections.OrderedDict()
-        for a,cl,_ in h:
-            if exclude and re.match(exclude,fold(a)): continue
-            cnt.setdefault(fold(a),[]).append(cl)
-        P(f'**{label}** ({sum(len(v) for v in cnt.values())} hits)\n')
-        for k,v in sorted(cnt.items(),key=lambda kv:-len(kv[1])):
-            cols=sorted(set(v)); P(f'- {k}: {len(v)}; '+', '.join(cols[:14])+(' ...' if len(cols)>14 else ''))
-        P('')
-    tally('11073',r'^(uirid|uiride|uiridi|rube|rubr|rubic|ruf|auri|aure|aurum|aurea|auro|aurei|croce|crocu|purpur|alb[aeiou]|albus|nigr|nigra|niger|glauc|cyan|ceruleo|cerule|flau|lute|ferrug|hiacinth|iacinth|coccin|uermicul|fulu|sanguine|rosace|color|candid|pallid|fusc|ciner|gris|ostr|uiolac|argent|cerule|ceruleus|aquae?col)',' Colour words')
-    tally('11073',r'^(cubit|palm[aeiou]|digit|ped[eis]|pedum|ulna|passu|orgy|schoen|stadi|mensur|spatiu|latitud|longitud|altitud|profund|quadrat|diametr|angul|medi)',' Measure and dimension words (cubitus, palmus, digitus, pes, spatium, latitudo, longitudo, altitudo, quadratura ...)')
-    tally('11073',r'^(unus|una|unum|uni|duo|duae|duos|duabus|duobus|tres|tria|tribus|quatuor|quinque|sex|septem|octo|nouem|decem|undecim|duodecim|tredecim|quindecim|uiginti|triginta|quadraginta|quinquaginta|sexaginta|septuaginta|octoginta|nonaginta|centum|ducent|trecent|quadringent|mille|prim[aeiou]|secund|terti|quart|quint|sext|septim|octau|non[ao]|decim|centes|bin[aeiu]|tern|quatern|centen)',' Number words (cardinal, ordinal)')
-    rom=ctx('11073',r'^(i|ii|iii|iv|v|vi|vii|viii|ix|x|xi|xii|xiii|xiv|xv|xvi|xvii|xviii|xix|xx|xxx|xl|l|lx|c|cc|ccc|cl|cxl|m)$',3)
-    rom=[r for r in rom if r[0].isupper() and len(r[0])>1 or r[0] in('XII','XL','XLII','CXL')]
-    P('**Roman numerals in the text** ('+str(len(rom))+' hits, two letters or more)\n')
-    for a,cl,cx in rom[:40]: P(f'- {cl} {a}: {cx}')
-    P('')
-    # names: capitalised tokens not at sentence start
-    names=collections.OrderedDict()
-    for c,tx in chunks('11073'):
-        tx2=re.sub(r'\[(?:n|cn|nt|fn|d|sic|var|b|fig)\s*:[^\]]*\]','',tx); tx2=re.sub(r'^#+ .*$','',tx2,flags=re.M)
-        col=None
-        for m in re.finditer(r'\[(\d{4}[A-D]?)\]|(?<![.:?!]\s)(?<!\n)\b([A-ZÀ-Þ][a-zà-ÿœæ]+)\b',tx2):
-            if m.group(1): col=m.group(1)
-            elif m.group(2) and not re.match(r'^(Cap|Quomodo|Quid|Et|Sed|Item|Nam|Ibi|Haec|Hic|Hoc|Ubi|Dum|Cum|Non|Ergo|Igitur|Itaque|Enim|Unde|Ita|In|Ex|De|Ad|Per|Ab|Sic|Si|Ut|Ne)$',m.group(2)):
-                names.setdefault(m.group(2),[]).append(col or '-')
-    P('**Capitalised words not at the start of a sentence (names of persons, peoples, places, letters and titles)**\n')
-    for k,v in sorted(names.items(),key=lambda kv:-len(kv[1])):
-        cols=sorted(set(v)); P(f'- {k}: {len(v)}; '+', '.join(cols[:12])+(' ...' if len(cols)>12 else ''))
-    P('')
-    # (f) B11 technical words
-    P('## (f) B11: technical words by column\n')
-    for lab,pat in (('disciplina (all forms: disciplina, disciplinae, disciplinam, disciplinatus ...)',r'^discipl'),('habitus (habitus, habitu, habitum; and habitudo, habito)',r'^(habitu|habitum|habitud)'),('gestus (gestus, gestu, gestum, gestio, gesticul ...)',r'^(gestu|gestum|gesti|gesta)'),('motus (motus, motu, motum, motio; moveo forms excluded)',r'^(motu|motum|motio|moti[bo])'),('mensa (mensa, mensae, mensam, mensarum ...)',r'^mensa')):
-        h=ctx('11076',pat,0); cnt=collections.OrderedDict()
-        for a,cl,_ in h: cnt.setdefault(cl,collections.Counter())[fold(a)]+=1
-        P(f'**{lab}**: {len(h)} hits\n')
-        P('`'+'  '.join(f"{c}:{sum(v.values())}" for c,v in cnt.items())+'`\n')
-        forms=collections.Counter(fold(a) for a,_,_ in h); P('forms: '+', '.join(f'{k} {v}' for k,v in forms.most_common())+'\n')
     open(OUT+'CENSUS.md','w',encoding='utf-8').write('\n'.join(L)+'\n')
 main()

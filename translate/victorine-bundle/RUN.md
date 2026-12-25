@@ -20,6 +20,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
 | B16 | 0.16 | | | | |
 | B17 | 0.13 | | | | |
+| B18 | 0.28 | | | | |
 
 - **B15 SETUP DONE** (Sonnet; `translate/victorine-b6/SETUP.md`): 23 chunks, no notes, 10 patches, whole text compared line by line with s262, 259 flags all viewed. Coordinator: title is one head (*De praeparatione animi ad contemplationem, liber dictus Benjamin minor*), the heading of the volume part left out; other RULINGs YES. Stints S16-S19; notes `WORK-NOTES.md`.
 - **B14 SETUP, first pass** (Sonnet, 0.16M): not enough: pages seen in strips only, 301 flags not enlarged, Hebrew left out. **Second pass (Sonnet, `translate/victorine-b5/SETUP2-BRIEF.md`): RUNNING.** 32 foot notes recovered. Ruling: Hebrew restored from the plate. Stints will be S20-S23.
@@ -45,3 +46,5 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B14 harmonise (Opus): RUNNING.**
 - **B16 S25 DONE** (0.44M; 0005-0009; 1 `[sic:]`, 8 `[cj:]`, 1 `[var:]`; 6 patches, accepted, at integration; 0646B needs `[sic: *dediceritis*]` then). Coordinator read the first half of 0005 and part of 0008: right. 0633C-0634C is Cassian, *Conl.* IV 12, nearly word for word: for the About. **S26 (tree of wisdom) RUNNING.**
 - **B14 HARMONISED** (0.36M; `translate/victorine-b5/HARMONISE.md`, GLOSSARY § R7; 134 edits). New `[cj:]` 77D *tabernaculi* CONFIRMED; question marks on plain statements dropped: YES (as B13); the edition's brackets Englished: YES. Table of the Jewish matter there, § 5. **INTEGRATED**: 154 paragraphs, 1,491 sentences; verify and plate-gate OK. ⛔ do not re-chunk 11054. **Blind read (Opus): RUNNING.**
+- **B18 SETUP DONE** (Sonnet, 0.28M): 35 chunks, all 50 pages line by line, 42 patches (32 Hebrew strings restored), 576 flags all viewed, one foot note, no figure. Chunker `--target 1290`. RULINGs YES. Seven stints S34-S40; `translate/victorine-b9/WORK-NOTES.md`. Book VII: Migne's editor says it is not in the Didascalicon but a kind of appendix (for the About).
+- **B17 S29 RUNNING.** All five setups are done: 1.29M in all.

@@ -1,0 +1,10 @@
+id	col	chunk	type	ours(TEI)	alt	u0176	g05	u176	b54	verdict	viewed_on_image
+F095	0756B	0005	letters	numurus,	numerus,	numerus,	numerus,	numerus,	numurus, (=)	CRUX: plate prints it (b54 viewed)	yes (b54 strip)
+F097	0756D	0005	letters	oncupiscentia.	concupiscentia.	concupiscentia.	concupiscentia.	concupiscentia.	oncupiscentia. (=)	CRUX: plate prints it (b54 viewed)	yes (b54 strip)
+F138	0762C	0007	nonword	Qnae		(absent)	(absent)	(absent)	Qnae (=)	CRUX: plate prints it (b54 viewed)	yes (b54 strip)
+F164	0766B	0008	letters	Chal	CAP.	CAP.	Cap.	Cap.	Chile	CRUX: plate prints it (b54 viewed)	yes (b54 strip)
+# eye-pass cruxes (b54 prints the fault; not patched) in this stint:
+#X3	0756D	migne-sort	oncupiscentia	oncupiscentia	zoom 3x; c missing, a space before; Migne's own; crux
+#X4	0756B	migne-sort	numurus	numurus	Par numurus; Migne's own; crux
+#X6	0762C	migne-sort	Qnae	Qnae	zoom 3x; Migne's own; crux
+#X26	0766B	crux	Chal	Chal	plate prints "Chal" (reader ink adds daei in the margin); TEI wraps 766B-C in a LACUNA tag, text matches the plate

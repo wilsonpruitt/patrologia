@@ -1,7 +1,7 @@
 import re,json,glob,html,unicodedata,os
 ROOT='/Users/wilsonpruitt/patrologia/'
 S='/Users/wilsonpruitt/patrologia/raw/scans/victorine-b9/sweep-data/'
-WORKS={'11084':176}
+WORKS={'11087':176}
 COPIES={176:['pl176-u0176','pl176-g05','pl176-u176']}
 def fold(s):
     s=unicodedata.normalize('NFD',s.lower())
