@@ -126,3 +126,6 @@ No foot notes on 1207-1224. On page 1207/1208 the end of B6 (1207A-1208B) stands
 | *alienus* | foreign | *ex alieno arbitrio* "another's" |
 | *arcanum* | mystery (noun), secret (adj.) | |
 | *virtus* | virtue, power; "strength" in *ex tota virtute* | |
+
+## Harmonise R2 (2026-12-24)
+- 1209B *arctius astringeret* "tie" ("bind" is *ligare*) · 1218B *moerorem* "sorrow", *mores perversi* "perverse conduct": one word each through the nine works.

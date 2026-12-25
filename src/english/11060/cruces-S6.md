@@ -18,7 +18,7 @@ The sixth gift is *intellectus* in chapters I and V, *intelligentia* in chapter 
 
 ## CRUCES
 - **0405B** *abyssi tenebrosae* (*Hi sunt fontes et abyssi tenebrosae*): "the springs and the dark abysses". 11063 has *fontes abyssi tenebrosae*, "the springs of the dark abyss". Both printings of ours have *et*; it construes.
-- **0406B** *septimum, eductum servituti subjicit*: both printings. The chain is *exspoliatum, flagellatum, ejectum, seductum*, he has *luxuria seductum* four lines on (0406C) and *seductum* again at 0407C, and 11063 has *seductum*. A real word that breaks his chain: `[cj:]`.
+- **0406B** *septimum, eductum servituti subjicit*: both printings. The chain is *exspoliatum, flagellatum, ejectum, seductum*, he has *luxuria seductum* four lines on (0406C) and *seductum* again at 0407C, and 11063 has *seductum*. A real word that breaks his chain: `[cj:]`, CONFIRMED.
 - **0406C** *cur, nisi ut et ille ... amittat.* A full stop where the two questions before it have "?". Both printings: kept.
 - **0406C-D** *partem boni ... perverso sibi vindicat*: both printings; taken with *sibi*, "for his perverse self". *Perverse* ("perversely") may be meant. Not in 11063.
 - **0406D** *id quod habet: utiliter habere possit*: a colon inside the clause, both printings. English cannot carry it there; it stands after "has".
@@ -28,8 +28,8 @@ The sixth gift is *intellectus* in chapters I and V, *intelligentia* in chapter 
 - **0407C** *saevissime dominationi*: taken as *saevissimae* (e for ae), as 11063 prints it: "a most savage domination". The reprint has *saevissime dominatio*, which does not construe.
 - **0407C** *captivae servienti*: feminine, the mind: "the captive in her service". 11063 has *captivo*.
 - **0408A** *evelli nequaquam potest, nisi ... postulet?* The mark stands on a statement; both printings. Kept.
-- **0408A** `(Psal. VI)` is Ps 68:3, `(Psal. XXXXI)` is Ps 39:2-3. Both printings; the same two verses are cited rightly in 11063 (LXVIII, XXXIX). For `citation-corrections.json`, not for the text.
-- **0408B** *quod angelus superbus per electionem perdidit*: both printings. "Choice" explains nothing here; pride in this work is *elatio* throughout (0406D, 0407A, 0407B, 0411B) and 11063 has *per elationem* in this very sentence: `[cj:]`.
+- **0408A** `(Psal. VI)` is Ps 68:3, `(Psal. XXXXI)` is Ps 39:2-3. Both printings; the same two verses are cited rightly in 11063 (LXVIII, XXXIX). For `citation-corrections.json`, not for the text: RULED (t).
+- **0408B** *quod angelus superbus per electionem perdidit*: both printings. "Choice" explains nothing here; pride in this work is *elatio* throughout (0406D, 0407A, 0407B, 0411B) and 11063 has *per elationem* in this very sentence: `[cj:]`, CONFIRMED.
 - **0408C** *per speciem*: "through sight" (2 Cor 5:7, *fides* against *species*), not "appearance" (R1).
 - **0408D** *stultum ira interfecit*: Job 5:2, *Vere stultum interficit iracundia*. The perfect kept.
 - **0409B** *a defectu sui taedii*: *defectus* of a state: "failing" (R1).
@@ -44,11 +44,11 @@ The sixth gift is *intellectus* in chapters I and V, *intelligentia* in chapter 
 - **0411A** *audit ... exaudit*: "hears ... hearkens". *Non potest non* is "cannot but", twice.
 - **0411B** *corruptionem elationem ... sanitatem humilitatem*: appositions, both printings.
 - **0411C** *Omnia haec tibi fit*: the subject is the spirit.
-- **0411D-0414A** *poena*. ⚑ In the figure of the sore eye and of the medicine it is what the sick man feels: "pain" (0411D-0412A, seven times, *sine poena* to *poena nulla*). From 0412B, where it is set against *culpa*, it is "punishment", as in B1 and B7. One English would not do: the eye does not see the light "without punishment", nor is *culpa* answered by "pain". The hinge is *poena illa medicinalis* (0412C): the punishment is the pain of the medicine.
-- **0412A** *salus*: "salvation", as at 0408B-C; *sanitas* is "health". *Solus, sola*: "by itself", since *Quando autem simul sunt* follows.
+- **0411D-0414A** *poena*. RULED (q); **it is one Latin word throughout.** In the figure of the sore eye and of the medicine it is what the sick man feels: "pain" (0411D-0412A, seven times, *sine poena* to *poena nulla*). From 0412B, where it is set against *culpa*, it is "punishment", as in B1 and B7. One English would not do: the eye does not see the light "without punishment", nor is *culpa* answered by "pain". The hinge is *poena illa medicinalis* (0412C): the punishment is the pain of the medicine.
+- **0412A** *salus* (three times): "wholeness", a word for the body and the soul (ruling (r)). It is the same word as "salvation" at 0408B-C and 0409C, and he means both: the medicine is the spirit. *Sanitas* is "health". *Solus, sola*: "by itself", since *Quando autem simul sunt* follows.
 - **0412C** *sensificatus, sensificatur*: "given feeling".
 - **0413A** *quae videntur per lumen, quia videri non potest sine terrore. Quod sentiri non potest sine dolore*: a stop parts *Quod* from its antecedent, both printings. Without it: "because what cannot be felt without grief cannot be seen without terror". As printed.
-- **0413A** *qui poenam habet*: 1 John 4:18, *timor poenam habet*.
+- **0413A** *qui poenam habet*: 1 John 4:18, *timor poenam habet*. *Qui* is the fear, not the danger; "the fear" is repeated so that the relative lands on it.
 - **0413A** *in hoc malum, quod cruciat; non in hoc malum, quod liberat*: the reprint sets *non in hoc malum, quod cruciat;* once more in between, a doubled line that denies the clause before it. Our file is sound.
 - **0414A** *malum est ... mala est*: noun and adjective: "is an evil ... is evil".
 
@@ -56,7 +56,7 @@ The sixth gift is *intellectus* in chapters I and V, *intelligentia* in chapter 
 - **0405B** the one foot note, printed key "(50*)": read on both copies, our `[cn: * | ...]` is exact. Translated `[nt:]` at the same point. "Above, col. 400" is 11063.
 
 ## SHARED WITH 11063 (live; not changed)
-The census gives one run of 100 words (0407D, *Sed nos antequam ... per luxuriam*); in fact chapters I-IV are the same text, reworked, from 0405B to 0409D. Compared sentence by sentence. The five sevens agree but for one term, and most of the wording agrees. I differ:
+The census gives one run of 100 words (0407D, *Sed nos antequam ... per luxuriam*); in fact chapters I-IV are the same text, reworked, from 0405B to 0409D. Compared sentence by sentence. RULED (s): 11063 stays as it is live; the kinship goes in the About. The five sevens agree but for one term, and most of the wording agrees. I differ:
 | Latin | 11063 | here | why |
 |---|---|---|---|
 | *diligere* | love | cherish | GLOSSARY § A |
@@ -105,4 +105,9 @@ Four non-words of our file are patched: `data/briefs/11060-PENDING-TEI-PATCHES-S
 - 0411D Gen 31:53 *Juravit ergo Jacob per timorem*: without *ergo*, with *Laban* ("to Laban").
 
 ## TERMS (beyond the table)
-*postulare* request, make request · *petere* ask · *orare* pray · *deprecari* entreat · *exaudire* hearken · *convenientia* agreement · *spoliare, exspoliare* strip · *flagellare* scourge · *ejicere* cast out · *seducere* seduce · *livor* spite · *elatio* elation · *torquere, cruciare* torment · *felicitas* happiness · *beatitudo* beatitude · *moeror* sorrow ⚑ (*dolor* grief, by the table) · *languor* languor · *morbus* disease · *aegrotus* the sick man · *sanitas* health · *salus* salvation ⚑ · *culpa* fault · *poena* pain / punishment ⚑ (crux) · *illecebra, illicere* allurement, allure · *libido* craving ⚑ · *refectio* refreshment · *sapor, sapere* savor · *gustus* taste · *appetitus* appetite · *fortitudo* fortitude as the gift ⚑ (strength elsewhere, R1) · *roborare* invigorate · *impendere* spend · *inhaerere* inhere · *illuminare* illumine · *aspirare, aspiratio* breathe, breathing · *praesentire* forefeel · *sensificare* give feeling
+*postulare* request, make request · *petere* ask · *orare* pray · *deprecari* entreat · *exaudire* hearken · *convenientia* agreement · *spoliare, exspoliare* strip · *flagellare* scourge · *ejicere* cast out · *seducere* seduce · *livor* spite · *elatio* elation · *torquere* torture, *cruciare* torment (R2) · *felicitas* happiness · *beatitudo* beatitude · *moeror* sorrow (all nine, R2; *dolor* grief, by the table) · *languor* languor · *morbus* disease · *aegrotus* the sick man · *sanitas* health · *salus* salvation, wholeness (0412A) · *culpa* fault · *poena* pain / punishment (crux) · *illecebra, illicere* allurement, allure · *libido* craving (only here, beside *luxuria*; "lust" in 11538, 11540, 11090) · *refectio* refreshment · *sapor, sapere* savor · *gustus* taste · *appetitus* appetite · *fortitudo* fortitude as the gift ⚑ (strength elsewhere, R1) · *roborare* invigorate · *impendere* spend · *inhaerere* inhere · *illuminare* illumine · *aspirare, aspiratio* breathe, breathing · *praesentire* forefeel · *sensificare* give feeling
+
+## Harmonise R2 (2026-12-24)
+- **0408D** *compungat*: "move it to compunction"; he goes on at once to *per compunctionem cordis*, the third virtue, and "prick" hid it.
+- **0410C** *filiis vestris*: "your sons", not "children": he argues *Ergo spiritum dabit Pater coelestis filiis ... Qui enim filii sunt*.
+- **0407B** *conscientia ... quae ... noluit*: "it ... that which", one subject.

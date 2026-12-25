@@ -77,3 +77,6 @@ The table for both works stands in `src/english/11077/cruces-S1.md`. Only here:
 | *malevolentia · malitia · perfidia* | ill will · malice · unbelief | |
 | *appropriare* | appropriate | Trinitarian term |
 | *exponere, expositio · interpretari* | exposition · is interpreted | |
+
+## Harmonise R2 (2026-12-24)
+- 0989A-B, on sin, fault and remission, now in the words of 11533 and 11540: *poenitere* "be penitent" (was "repent"), *indulgentia* "pardon" (was "indulgence"), *mulctare* "penalize" (was "mulct"). *venia* two lines on is also "pardon".

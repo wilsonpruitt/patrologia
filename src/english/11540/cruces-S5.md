@@ -17,11 +17,11 @@ Range 0000-0006, the whole work. Every page opened whole width at two copies: **
 - **1159C** *eadem sit quae alibi omnibus apostolis ... in commune concedit*: no subject; "he" is the Lord. *conceditur* would answer *datur*.
 - **1161A** *Est siquidem ... Spiritus vadens*: "he is", the sinner.
 - **1162A** *saepe expiationis debito tenetur*: "often", since the baptized are loosed from damnation without expiation (1163B). Sound.
-- **1163C** *nec homo ab alio quam ab homine placari valeat*: rendered "not even a man can be appeased by any other than a man". The words *ab alio quam ab homine* have no evident force; *ab alio quolibet homine* may be meant. The full stop after a question (*Quem enim ... non doceat*) is the print's, in both copies.
+- **1163C** (RULED (v): crux only) *nec homo ab alio quam ab homine placari valeat*: rendered "not even a man can be appeased by any other than a man". The words *ab alio quam ab homine* have no evident force; *ab alio quolibet homine* may be meant. The full stop after a question (*Quem enim ... non doceat*) is the print's, in both copies.
 - **1163D** *nullum peccatum impunitum*: *est* understood.
 - **1167A** *Potestas ... videntur esse claves*: verb drawn to the plural; no English exponent.
 - **1169C** *Nonne leprosum, sed mundatum sacerdos ligat et solvit?*: "the leper, but cleansed".
-- **1171C** *Nemo eum qui charitatis capax est, sine charitate salvare potest*: construes. *Nemo enim ... salvari potest*, "for no one who is capable of charity can be saved without charity", is likelier in the objector's mouth. The proof is the same.
+- **1171C** (RULED (v): crux only) *Nemo eum qui charitatis capax est, sine charitate salvare potest*: construes. *Nemo enim ... salvari potest*, "for no one who is capable of charity can be saved without charity", is likelier in the objector's mouth. The proof is the same.
 - **1172C** *aedificio connectatur, et ... coaptatur*: subjunctive among indicatives; "is to be joined". *connectitur* likely.
 - **1172D** *concorporatione* is always "incorporation"; *conformitatis praeparatione* "preparation of conformity".
 - **1175D** *qui in aeternum vivit, et omnipotens sit*: mood changes; "and is almighty".
@@ -39,7 +39,7 @@ Range 0000-0006, the whole work. Every page opened whole width at two copies: **
 - ***dimittere* / *remittere*, chapter XXIV:** forgive = pardon wholly; remit = temper the punishment and for the greater part release it. The English keeps the two apart everywhere, so 1173D *dimittitur ei* (Levit. V) is "forgiven", and so are the *peccata multa* at 1178B.
 - **1178B** *dimittuntur eis peccata multa quoniam diligunt multum*: Lc. 7:47 has *remittuntur*. Unmarked allusion, so no marker; but his word is the one for whole pardon, and it fits men who need no satisfaction.
 - ***solvere* with a debt or a satisfaction as object:** "loose" where the debt is taken off a man (1165C); "pay" where the man discharges it (1165C *solvendae satisfactionis*, 1169C *debitum solvendum*); *exsolvere* "pay". House of the body: "loosed" (1166D, 1167A), *dissolvatur* "be dissolved".
-- **1163A, 1175A-D** *injuria Creatoris, suam injuriam, injuria propria*: the injury DONE TO God. "special injury of the Creator" at 1163A as printed; from 1174D made plain ("injury to God", "injury done to himself").
+- **1163A, 1175A-D** *injuria Creatoris, suam injuriam, injuria propria*: the injury DONE TO God. "done to" is said each time, at 1163A-B too (harmonise R2): "the injury of the Creator" sounds in English like an injury that he does.
 - **1168A-B** the opponents' two theses (priests only SHOW; priests are like the priests of the law) stand under *Putant, Dicunt*; his answers under *Sed nunquid, Ecce concedimus*. **1168C** *Sed dicunt ad ista ... ostenderet* is theirs, from *Sed absque dubio* his. **1168C** *non accipiunt potestatem aliam, ergo nec aliquam*: his reduction to the absurd.
 - **1169B** *inquis* is the reader; **1171C-1172A** *quidam opponunt ... inquiunt* the objectors; **1174B-C** *Dicis, et non audes, et non attendis* his charge against the reader.
 - **1169D** *duo tantum praecipiuntur*: two THINGS are commanded (to go, to show), not two lepers.
@@ -81,20 +81,20 @@ No foot notes on 1159-1178. On 1159/1160 the end of another tract stands above t
 | *absolvere, absolutio* | absolve, absolution | |
 | *remittere, remissio* | remit, remission; of persons "send back" | |
 | *dimittere, dimissio* | forgive, forgiveness | |
-| *indulgere, indulgentia* | pardon | ⚑ live works mostly "indulge(nce)"; 1169C *indulta licentia* "granted" |
-| *relaxare, relaxatio* | release | ⚑ |
+| *indulgere, indulgentia* | pardon | RULED (u); 1169C *indulta licentia* "granted" |
+| *relaxare, relaxatio* | release | RULED (u) |
 | *liberare, liberatio* | free, freeing | |
 | *obligare, obligatio* | obligate, obligation | ⚑ B1; kept apart from *ligare* |
 | *vinctus · vinculum · astringere · constringere · nexus* | chained · bond · tie · constrain · knot | *nodus* also "knot" |
 | *rumpere · disrumpere · dirumpere* | break · burst · break asunder | |
-| *culpa · reatus · poena* | fault · guilt · punishment | ⚑ B1 |
+| *culpa · reatus · poena* | fault · guilt · punishment | all nine (R2); "pain" only 11060 0411D-0412A, 11538 1202D |
 | *punire · multare · supplicium · animadversio* | punish · penalize · torment · chastisement | |
 | *debitum, debitus, debere* | debt, due, owe / ought | |
 | *satisfactio, satisfacere* | satisfaction, make satisfaction | |
 | *conditio, conditionaliter* | condition, conditionally | |
 | *integre, integraliter, integer* | entirely, entire | *integritas* entirety |
 | *ex toto · ex parte · ad plenum* | wholly · in part · to the full | |
-| *poenitentia, poenitens, poenitere* | penitence, penitent, be penitent | ⚑ live Victorines are split (penance 43, penitence 19, repentance 17) |
+| *poenitentia, poenitens, poenitere* | penitence, penitent, be penitent | RULED (u): in all nine; the verb too (R2) |
 | *votum* | wish | GLOSSARY R1. *propositum* purpose, *voluntas* will, *studium* endeavor |
 | *continere · cavere, cautela* | refrain · be on guard, caution | |
 | *criminosus, criminaliter, crimen* | criminal, criminally, crime | ⚑ B1 |
@@ -111,3 +111,14 @@ No foot notes on 1159-1178. On 1159/1160 the end of another tract stands above t
 | *articulus necessitatis · facultas* | strait of necessity · means | |
 | *divinitus* | by God, from God | |
 | *compungere, compunctio* | move by compunction, compunction | |
+| *sententia* | sentence (a judge's); saying (a prophet's, 1162D, 1178A); opinion (1168A); *in eamdem sententiam* "to the same meaning" | R2 |
+| *omnipotens* | omnipotent | R2, all nine |
+| *voluntarie, voluntarius* | voluntarily, voluntary | R2, as 11074 0996C; "willingly" is *libenter* |
+| *munus* | present (the leper's offering); *ex munere divino* "by the divine gift" | R1, R2 |
+| *flagitium · luxuria · libido* | outrage · lust · lust | R2 |
+
+## Harmonise R2 (2026-12-24)
+- The four `[cj:]` are CONFIRMED by the coordinator (1171B *solvitur*, 1161A *attenditur*, 1173B *criminosus*, 1178B *transit*, a conjecture).
+- **1160C** *Alia est ejus illa obligatio*: *ejus* is the man's: "that obligation of his".
+- **1162B** *operatur eam*: *eam* follows *obligationem* in grammar, but it is the loosing that God works: "he works this loosing".
+- **1167A** *quomodo, vel quorum valeant ... remittere, vel retinere peccata*: "in what way, and of whom, they are able ... the sins".

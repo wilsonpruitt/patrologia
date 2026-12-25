@@ -36,13 +36,13 @@ No foot notes. On 1191/1192 the end of the tract before (above the rule) is not 
 | *reatus* | guilt | "a guilt to which damnation is due": the one use here |
 | *culpa* | does not occur | so B1 has two of the three words only |
 | *peccatum veniale · mortale · criminalia* | venial · mortal · criminal | |
-| *venia* | pardon | ⚑ S5: keep "pardon" for *venia*, "remit / forgive" for *remittere / dimittere* |
+| *venia* | pardon | R2: also *indulgere, indulgentia* in 11540 and 11071; "remit" is *remittere*, "forgive" *dimittere* |
 | *aeternum supplicium · aeterna damnatio · aeterna mors* | eternal torment · damnation · death | |
 | *mereri · deberi* | merit · be due | |
-| *poenitere, poenitentes · poenitentiae remedium* | repent · the remedy of repentance | ⚑ S5: if *poenitentia* is "penance" there, 1193C may need it |
-| *flagitium* | outrage | |
+| *poenitere, poenitentes · poenitentiae remedium* | be penitent, the penitent · the remedy of penitence | RULED (u), (z); one root in all nine (R2) |
+| *flagitium* | outrage | also 11540 1178A (R2) |
 | *grandis · gravis · magnus* (1193D) | heavy · grave · great | three words for three grounds |
-| *sententia* | saying | the masters' and Scripture's alike; ⚑ "sentence" would mislead beside *poena* |
+| *sententia* | saying | the masters' and Scripture's alike; "sentence" is a judge's (R2, all nine) |
 | *restituere · impendere* | repay · spend upon | |
 | *eleemosyna(e)* | alms | |
 | *purgare · mundare* | purge · cleanse | |

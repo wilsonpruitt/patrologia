@@ -84,4 +84,55 @@ Where one sentence turns on two of the three words, one crux line gives the Lati
 | *mentis excessus · totus transire in Deum · in hoc esse* | excess of mind · pass over whole into God · in this state of being | |
 
 Shared Scripture, worded once: Rom 8:35, 38-39 as in B4; Cant 8:6 "strong as death … jealousy … hell"; Cant 8:7 "could not quench charity"; Cant 5:8, 2:5 "I languish with love"; Ps 115:3 as above; Ps 76:3-4, Luke 24:32, Cant 5:6 as in B8.
-Open for R2: *culpa, reatus, poena, ligare, solvere, absolvere, remittere* and the five sevens (§ C stands).
+(What R1 left open, the words of sin and absolution and the five sevens, is settled in § R2.)
+
+## R2. Settled by harmonise R2, 2026-12-24 (B1, B2, B5, B6, B7, then all nine). New or changed rows only; with § R1 the list for the later Victorines, § R2 over § R1
+**The words of sin and absolution (one set for B1, B3, B5, B6, B7)**
+
+| Latin | English | limits |
+|---|---|---|
+| *culpa · reatus · poena* | fault · guilt · punishment | *poena* "pain" only where it is felt in the body or by a lover: B5 0411D-0412A (the sore eye, crux), B6 1202D |
+| *peccatum · crimen, criminosus, criminalis · flagitium · vitium · delictum* | sin · crime, a criminal, criminal · outrage · vice · offense | *criminosus*: a man in grave sin |
+| *veniale · mortale* | venial · mortal | *veniale* is from *venia*, "pardon": say so in the About |
+| *ligare · obligare · vincire (vinctus) · astringere · constringere* | bind · obligate · chain · tie · constrain | "bound" is never *obligatus* or *vinctus*; *vinculum* bond, *nexus, nodus* knot |
+| *solvere · resolvere · dissolvere · exsolvere* | loose · unloose (B7), dissolve (of a soul, a heart, metals) · dissolve · pay | *solvere* "pay" where a man discharges a debt, a tribute, a satisfaction |
+| *absolvere · remittere · dimittere · relaxare · liberare* | absolve · remit · forgive · release · free | B7 ch. XXIV argues from *remittere* against *dimittere*. *remittere* of a person "send back" (B7); *dimittere* "let go" (Ex 32:10), "leave undone" (B2) |
+| *venia · indulgere, indulgentia · ignoscere* | pardon | three Latin words, one English; never "indulgence". *indulta licentia, indulgetur* of a favor: "granted" |
+| *poenitentia, poenitens, poenitere* | penitence, penitent, be penitent | the verb too; not "repent", "penance" |
+| *debitum, debere, debitus* | debt, owe, due | |
+| *satisfactio, satisfacere* | satisfaction, make satisfaction | "satisfy" of a desire or a question |
+| *punire · mulctare · supplicium · tormentum · animadversio* | punish · penalize · torment · torment · chastisement | |
+| *cruciare · torquere* | torment · torture | |
+| *expiare · purgare · mundare* | expiate · purge · cleanse | *purgatorius* "purgatorial"; never "Purgatory" |
+| *iniquitas · impietas · injuria* | iniquity · impiety · injury | *injuria Creatoris, Dei*: "injury done to" him |
+| *compungere, compunctio* | move by (to) compunction, compunction | "prick" where an arrow or a word does it (B4 0975A, B6 1206D) |
+
+**The five sevens:** the table in `src/english/11060/cruces-S6.md`, as it stands (it agrees with the live 11063). *fortitudo* "fortitude" only as the gift, else "strength"; *sadness* is *tristitia*.
+
+**Other rows**
+
+| Latin | English | limits |
+|---|---|---|
+| *tristitia, tristis · moeror · moestitia · dolor* | sadness, sad · sorrow · mournfulness · pain; grief (for sin, with *compunctio*, *dolere* grieve) | |
+| *luxuria · libido* | lust · lust | *libido* "craving" only beside *luxuria* (B5 0407C) |
+| *omnipotens, omnipotentia* | omnipotent, omnipotence | not "almighty" |
+| *mores* | conduct | "ways" is *viae* |
+| *sententia* | saying; sentence (a judge's); opinion (a party's) | |
+| *voluntarie, voluntarius · libenter · sponte* | voluntarily, voluntary · willingly · of one's own accord | |
+| *votum* | wish | "vow" beside *praeceptum* (B2) |
+| *munus* | present, the leper's offering too | *divino munere, ejus munere* "by the gift of" |
+| *salus · sanitas* | salvation · health | *salus* "wholeness" where a body and a soul are meant together (B5 0412A, crux) |
+| *salubris, salubriter* | wholesome, wholesomely | "to his salvation" B7 1162D, beside *salvari* |
+| *turpis* | ugly (R1) | *mors turpissima* (Wis 2:20) "most shameful" |
+| *alienus · extraneus · peregrinus* | another's; a stranger; foreign (of things) · alien · strange | |
+| *affectare* | aspire | B8 1216A "have an affection for", where he argues from *affectio* |
+| *arcana · mysterium* | secrets · mystery | *divini arcani secretarium, secretum* "the divine mystery" (B8) |
+| *sollicitudo* | anxiety | "solicitude" in a good sense (B7 1177B) |
+| *solatium · consolatio* | solace · consolation | B9 0957A *solatia* "comforts" |
+| *modus · ratio · causa · dispositio* | manner · reason · cause · arrangement | B2's terms; *moderatio* tempering |
+| *exaudire · audire* | hearken · hear | |
+| *Conditor · Creator* | Maker · Creator | |
+| *non potest non* | cannot but | |
+| *virtus* | R1; "virtue" all through B6 1195C-1204B, where he plays on it | |
+
+Shared Scripture, added to R1: Ps 31:1-2 "Blessed are they whose iniquities have been remitted ... Blessed is the man to whom the Lord has not imputed sin"; Luke 7:47 "many sins are forgiven her, because she cherished much"; Matt 6:12 "Forgive us our debts, as we also forgive our debtors"; 1 Pet 4:8 "Charity covers a multitude of sins"; Eccl 4:12 "a threefold cord is broken with difficulty"; 1 John 4:10 "because he first cherished us"; Rom 8:37 "we overcome because of him who cherished us"; Matt 3:9 "to raise up sons to Abraham". *ad inferna, inferi, infernus* "hell".

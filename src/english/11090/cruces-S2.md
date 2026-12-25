@@ -107,3 +107,6 @@ No foot-of-page note, key or editorial note on any of the 10 pages (three copies
 | *vicissitudinem dilectionis rependere* | repay the return of dilection | |
 | *sponsus · sponsa · nuptiae* | bridegroom · bride · wedding | § B; R1 |
 | title, labels | SOLILOQUY ON THE EARNEST OF THE SOUL · MAN. / SOUL. | |
+
+## Harmonise R2 (2026-12-24)
+- 0961A *obligata* "obligated" ("bound" is *ligatus*) · 0962C *ejus munere* "by his gift" (the ablative of the source, as 11538 1206B, 11540 1176B; the thing given is a "present") · 0964B *mores* "conduct" · 0970A *dolorum* "pains".
