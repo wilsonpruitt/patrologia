@@ -6,5 +6,8 @@ Sister work: *Benjamin minor* 11528 (live, ours), GLOSSARY § R6: its words for 
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
+| 0.295 + | | | | |
 
-- **SETUP (Sonnet; `SETUP-BRIEF.md`): RUNNING.**
+- **SETUP, first pass DONE** (Sonnet, 0.295M; `SETUP.md`): 55 chunks, nine stints S48-S56, no foot notes or figures, 9 patches, 253 of 617 flags viewed; only 44 of 140 columns line by line. RULINGs YES. **Second pass (Sonnet, `SETUP2-BRIEF.md`; the other 96 columns): RUNNING.** Terms fixed in `WORK-NOTES.md`.
+- Plan: S48 alone (it settles the vocabulary); then S49, S50, S51; then S52, S53, S54; then S55, S56.
+- **S48 RUNNING.**

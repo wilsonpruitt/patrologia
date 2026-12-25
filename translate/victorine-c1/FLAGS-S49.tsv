@@ -1,0 +1,11 @@
+chunk	col	kind	status	text
+0006	0079D	locator?	open	note (Psal. CXVIII) : NO-MATCH in Ps 118; best elsewhere Ps 112 run9 (words before: solis ortu usque ad occasum laudabile nomen domini). Locator or Migne's reference may be off; CENSUS-NOTES.tsv.
+0009	0087D	crux	open	Migne's own: "ercam nostram" for arcam (s262 prints it).
+0009	0088C	crux	open	Migne's own: "deauratio-|tem" is printed deauratiotem (s262; viewed); the TEI has deauratiotem.
+0009	0088D	crux	open	Isa 7:9 is quoted in the Old Latin form "Si non credideritis non intelligetis" (s262 prints it); not Vulgate (Vulgate Is 7:9 "si non credideritis non permanebitis"); locator is the (Isa. VII).
+0010	0089D	crux	open	Migne's own: "qui ut ad invisibilia" (s262 prints it).
+0010	0090C	crux	open	Migne's own: "non non jam" (s262 prints the doubled non).
+0010	0090D	crux	open	Migne's own: "deducetur homo esse animalis" (s262 prints it).
+0011	0092D	crux	open	Migne's own: s262 prints "quaeadm" (enlarged: q-u-ae-a-d-m, transposition for quaedam); reprints correct it (quidam/quedam). Our TEI quaeadm = s262; not patched.
+0011	0093A	crux	open	Migne's own: "similtiudinum" (s262 prints it); also 94D multititudo.
+0007	0082B	open-worn	open	Worn rubric: s262 prints "Quoa" for "Quod" in the CAPUT IV rubric (82B, "Quoa primus gradus ..."); worn type, not patched, read Quod.

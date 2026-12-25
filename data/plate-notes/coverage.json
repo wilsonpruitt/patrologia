@@ -41,7 +41,17 @@
    "method": "2026-12-25 Victorine bundle run 19 setup (translate/victorine-b10/SETUP.md, PASS-LOG.md, FOOT-INVENTORY.tsv): every sheet, both columns, read at 300 dpi against the TEI (control s262, 1855; u0196, g104, cur vote), corner numbers read first. No numbered notes, no asterisk or letter keys, no Forte, no al. variants, no Greek or Hebrew, no tables or figures on any of the 53 sheets; marginalia are band letters, sheet signatures (29 at 897, 30 at 929, 31 at 961) and the six book heads. A checked zero on the whole work, not a sample.",
    "verified": "2026-12-25"
   },
-
+  {
+   "idno": "11527",
+   "series": "pl",
+   "volume": 196,
+   "tier": 3,
+   "coverage": "spot",
+   "notes_recovered": 0,
+   "columns": "0063B-0202B (70 plate sheets, PDF pages by PAGE-MAP.tsv of s262): 22 sheets read whole (63-99 odd, 191, 193, 195); the foot strip (bottom 28%) of the other 48 sheets viewed at 300 dpi, 2026-12-25",
+   "method": "2026-12-25 Victorine bundle C1 setup (translate/victorine-c1/SETUP.md, PASS-LOG.md, FOOT-INVENTORY.tsv): corner numbers read first on every group; s262 (1855) control, u0196/g104/cur as votes. No numbered notes, no asterisk or letter keys, no Forte, no al. variants, no tables or figures on any sheet seen; marginalia are band letters and sheet signatures (PATROL. CXCVI. at 65, 97, 129, 161, 193). All 213 TEI <note> tags are inline Scripture locators that the plate prints in the running text. A checked zero on every foot strip, but the upper 72% of sheets 101-189 and 197-201 was read by OCR sweep only: a spot, not full.",
+   "verified": "2026-12-25"
+  },
   {
    "idno": "90001",
    "series": "pl",

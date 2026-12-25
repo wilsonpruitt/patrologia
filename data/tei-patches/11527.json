@@ -1,0 +1,68 @@
+{
+ "note": "Setup patches for 11527 Benjamin major (PL 196). Control s262 (1855). Sequential, each find matches once. No [sic:]/[var:] written. Anchors moved/removed as described.",
+ "patches": [
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0063B",
+   "find": "<div1>\n        <head>LIBER PRIMUS.</head>\n\n<div2>\n          <head>CAPUT PRIMUM. <hi>De contemplatione ejusque commendatione.</hi> </head>\n\n<pb n=\"0063B\"/>\n<p>",
+   "replace": "<div1>\n        <head type=\"book-title\">DE GRATIA CONTEMPLATIONIS</head>\n        <head type=\"book-title\">LIBRI QUINQUE</head>\n        <head type=\"book-title\">OCCASIONE ACCEPTA AB ARCA MOYSIS ET OB EAM REM HACTENUS DICTUM</head>\n        <head>BENJAMIN MAJOR.</head>\n<p><pb n=\"0063B\"/></p>\n</div1>\n\n<div1>\n        <head>LIBER PRIMUS.</head>\n\n<div2>\n          <head>CAPUT PRIMUM. <hi>De contemplatione ejusque commendatione.</hi> </head>\n<p>",
+   "why": "PLATE s262 p63 (u0196, g104, cur agree): below the end of the preceding work and a rule, the full-width title block DE GRATIA CONTEMPLATIONIS / LIBRI QUINQUE / OCCASIONE ACCEPTA AB ARCA MOYSIS ET OB EAM REM HACTENUS DICTUM / BENJAMIN MAJOR., a short rule, LIBER PRIMUS., CAPUT PRIMUM. The TEI had only the book head. Title section of its own: the chunker prints book-title lines ABOVE the plain head, so to keep the plate order the first three lines (DE GRATIA CONTEMPLATIONIS / LIBRI QUINQUE / OCCASIONE...) are type=book-title and the plain head is the last line, BENJAMIN MAJOR., the name the work goes by (model 10826); the running head RICHARDI S. VICTORIS OPP. PARS I. - EXEGETICA is Migne running matter, left out. Anchor 0063B moves up into the title section; the first text word is still in 0063B."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0077A",
+   "find": "<div2>\n          <head>CAPUT XI. <hi>Quomodo prima quatuor contemplationum genera mystice describantur.</hi> </head>\n\n<pb n=\"0077A\"/>\n<p>",
+   "replace": "<div2>\n<pb n=\"0077A\"/>\n          <head>CAPUT XI. <hi>Quomodo prima quatuor contemplationum genera mystice describantur.</hi> </head>\n<p>",
+   "why": "PLATE s262 (viewed): CAPUT XI is printed at the top of column 0077A, below the band mark; the TEI had the head at the end of the previous column, before the anchor. Anchor moved above the head; no word touched."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0078A",
+   "find": "<div2>\n          <head>CAPUT XII. <hi>Quomodo novissima duo contemplationum genera mystice designentur.</hi> </head>\n\n<pb n=\"0078A\"/>\n<p>",
+   "replace": "<div2>\n<pb n=\"0078A\"/>\n          <head>CAPUT XII. <hi>Quomodo novissima duo contemplationum genera mystice designentur.</hi> </head>\n<p>",
+   "why": "PLATE s262 (viewed): CAPUT XII is printed at the top of column 0078A, below the band mark; the TEI had the head at the end of the previous column, before the anchor. Anchor moved above the head; no word touched."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0086A",
+   "find": "<div2>\n          <head>CAPUT VIII. <hi>Quam sit copiosa hujus contemplationis materia.</hi> </head>\n\n<pb n=\"0086A\"/>\n<p>",
+   "replace": "<div2>\n<pb n=\"0086A\"/>\n          <head>CAPUT VIII. <hi>Quam sit copiosa hujus contemplationis materia.</hi> </head>\n<p>",
+   "why": "PLATE s262 (viewed): CAPUT VIII is printed at the top of column 0086A, below the band mark; the TEI had the head at the end of the previous column, before the anchor. Anchor moved above the head; no word touched."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0093A",
+   "find": "<div2>\n          <head>CAPUT XV. <hi>Quod hoc contemplationis genus recte in quinque gradus dividitur.</hi> </head>\n\n<pb n=\"0093A\"/>\n<p>",
+   "replace": "<div2>\n<pb n=\"0093A\"/>\n          <head>CAPUT XV. <hi>Quod hoc contemplationis genus recte in quinque gradus dividitur.</hi> </head>\n<p>",
+   "why": "PLATE s262 (viewed): CAPUT XV is printed at the top of column 0093A, below the band mark; the TEI had the head at the end of the previous column, before the anchor. Anchor moved above the head; no word touched."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0191",
+   "find": "<pb n=\"0191\"/>\n",
+   "replace": "",
+   "why": "Stray bare anchor <pb n=\"0191\"/> (no band letter) directly before 0191C at the start of the Nonnullae allegoriae: no such column mark on the plate, and 0191C follows it at once. Removed; no word touched."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0074D",
+   "find": "facile convineatur. Sed quod",
+   "replace": "facile convincatur. Sed quod",
+   "why": "PLATE s262 74D (enlarged at 300 dpi; u0196, g104, cur all read convincatur): \"rationi consentaneum facile convincatur. Sed quod\". The TEI has the non-word convineatur (c read as e)."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0122B",
+   "find": "gradu meus exercere se debeat",
+   "replace": "gradu mens exercere se debeat",
+   "why": "PLATE s262 p122 rubric of CAPUT XIII (italic, worn at the m; enlarged: the arch of n shows after e; u0196, g104, cur all read mens; sense: mens exercere se debeat, the head of a chapter about the mind exercising itself). The TEI has meus (n read as u). RULING: patched on the plate shape + 3 reprints + sense; the italic n/u is the one weak point."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0112D",
+   "find": "Intus autem, et nihilo minus\nluceat",
+   "replace": "Intus autem, et nihilominus\nluceat",
+   "why": "PLATE s262 112D (enlarged): \"et nihilomi-|nus\" is one word broken at the line end (u0196, g104, cur read nihilominus); the TEI splits it into two words nihilo minus. Words 2 -> 1."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+# C1 = 11527, Richard, *Benjamin major*: notes that bind S48-S56 (coordinator, 2026-12-25)
+**What makes this work hard:** six kinds of contemplation, defined by small prepositions (*in, secundum, supra, praeter*), carried through five books and laid over the ark of Exodus 25. If one formula varies, or "above" and "beside" are exchanged, the scheme is lost. And he is a preacher: long climbing sentences, question on question. Clear scheme, living voice.
+Sister work *Benjamin minor* (11528, live): GLOSSARY § R6 and `src/english/11528/` (0016-0022 for contemplation). Its wording binds unless this table says otherwise.
+
+## The six kinds: one wording, everywhere
+| Latin | English |
+|---|---|
+| *in imaginatione et secundum (solam) imaginationem* | in imagination and according to imagination (alone) |
+| *in imaginatione secundum rationem* | in imagination, according to reason |
+| *in ratione secundum imaginationem* | in reason, according to imagination |
+| *in ratione et secundum rationem* | in reason and according to reason |
+| *supra, sed non praeter rationem* | above, but not beside, reason |
+| *supra rationem, et videtur esse praeter rationem* | above reason, and seems to be beside reason |
+*contra rationem* against reason: never merged with *praeter*. Formula 6 at 70B and 72A may lack a word on the plate (FLAGS-S48): look, then mark.
+
+## Terms
+| Latin | English | limits |
+|---|---|---|
+| *genus · gradus · modus · species* | kind · degree · manner · species | "step" for *gradus* only on a stair; the three *modi* of Book V "manners" |
+| *cogitatio · meditatio · contemplatio* | thought · meditation · contemplation | I.III-IV define them; every word of the definitions repeated the same |
+| *speculatio · consideratio · theoria · theoricus* | speculation · consideration · beholding · contemplative (S48 to confirm) | R6 |
+| *specula · speculum* | watchtower · mirror | he plays on *speculatio, specula, speculum*: crux where he does |
+| *spectaculum* | spectacle | |
+| *admiratio, admirari, mirari* | wonder, wonder at | *stupor, obstupescere* amazement, be amazed |
+| *imaginatio · ratio · intelligentia · intellectus · sensus* | imagination · reason · understanding · intellect · sense | *ratiocinatio* reasoning; *rationem quaerere* seek the reason |
+| *sensibilia · intelligibilia · intellectibilia* | sensible · intelligible · intellectible things | R10 |
+| *dilatatio · sublevatio · alienatio mentis* | enlargement · lifting up · alienation of mind | the three manners of Book V |
+| *mentis excessus, (mente) excedere · extasis* | excess of mind, go out of (one's) mind only if it cannot mislead: else "pass out in excess of mind" · ecstasy | S48/S54 settle the verb; "exceed" where a measure is passed |
+| *devotio · exsultatio · jucunditas · gaudium · laetitia* | devotion · exultation · joyousness · joy · gladness | R1 |
+| *volatus, volare, circumvolare · penna · ala · pennatus* | flight, fly, fly round · feather ("pinion" if it must differ in one sentence) · wing · feathered | |
+| *industria · gratia* | effort · grace | "industry" where human making is set beside nature (II.V) |
+| *inspiratio · revelatio · irradiatio · illuminatio* | inspiration · revelation · irradiation · illumination | |
+| *animus · anima · mens · spiritus* | spirit · soul · mind · spirit | R1, R6; crux where *animus* and *spiritus* meet |
+| *corporalis · corporeus · spiritualis* | bodily · bodily · spiritual | |
+| *arca · tabernaculum foederis · propitiatorium* | ark · tabernacle of the covenant · propitiatory | *arca foederis* ark of the covenant; *arca sanctificationis* ark of sanctification |
+| *deaurare, deauratio · corona · annuli · vectes · cherubim* | gild, gilding · crown · rings · poles · cherubim | *aurum purum, mundum, mundissimum* pure, clean, cleanest gold: he argues from them |
+| *ligna setim · cubitus, semis · longitudo, latitudo, altitudo* | setim wood · cubit, half · length, breadth, height | Exodus 25: one wording at all six places (CENSUS); S48 sets it |
+| *excellentia, supereminentia · eminere, supereminere* | excellence, supereminence · stand out, stand out above | S51 may better the verb |
+The love words: § A. A row may be changed only for a reason from the text, in the report; until I answer it stands. Words another stint is likelier to own: flag, do not settle.
+
+## Rules
+- **Title** in the order of the chunk: "ON THE GRACE OF CONTEMPLATION / FIVE BOOKS / OCCASIONED BY THE ARK OF MOSES, AND FOR THAT REASON CALLED UNTIL NOW" and the head "BENJAMIN MAJOR." Heads "BOOK ONE.", "CHAPTER ONE. *...*" for *PRIMUM*, "CHAPTER II. *...*". The head's words are the words of the chapter's conclusion.
+- Each stint compares every page of its range with s262 (1855) word by word, enlarging where a letter is doubtful, and logs depth "full". A second setup pass over cols 101-190 and 197-202 runs beside S48; its findings reach the later stints as `SETUP2.md`. **Setup's patches 0074D, 0112D, 0122B: the stint that has the column looks again.**
+- Wrong printed Scripture locators (about 14; CENSUS) stay as printed; crux. `[var:]` by the usual rule.
+- Hidden Scripture is everywhere (Jacob and Rachel, Elijah, Abraham at the tent door, the Queen of Sheba, the Song): recognize it, word it as the live Victorines do, list it.
+- Negatives and the two *supra / praeter* words: read each against the Latin alone at the end of each chunk.
+- Long periods: divide where the sense lets you, never lose the climb. He repeats a word on purpose (*attendentes obstupescimus, obstupescentes attendimus*): so does the English.
+- Modern English translations of this work, and a modern critical text, exist in copyright: never consult, recall or quote any.
+
+## Who owns what
+S48 definitions, six kinds, title, Exodus 25 · S49, S50 the creatures, works of nature and art, the divine wisdom (*scientia, praescientia, dispositio, praedestinatio* knowledge, foreknowledge, arrangement, predestination) · S51, S52 the soul, its senses, consent, grace · S53, S54 the cherubim, the desire, the Trinity, Abraham and Elijah · S54, S55 the three manners, excess of mind · S56 the ending and the *Nonnullae allegoriae*, which sums up the whole: it takes the words of the books.
