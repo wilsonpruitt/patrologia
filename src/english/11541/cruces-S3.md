@@ -40,7 +40,7 @@ The print carries no polarity defect that I could find: every negative construes
 
 ## Meaning calls
 
-- *aemulatio* (RULED (f)): "zeal" for Richard's own *perfecta aemulatio* (1208C, twice), *supereminentia aemulationis* (1214A, twice) and *in sua aemulatione* (1224A); "jealousy" where Cant. 8:6 is quoted (1215A). **It is one Latin word:** the zeal that is the mark of the fourth degree at 1214A is the "jealousy" of the verse that proves the fourth degree at 1215A.
+- *aemulatio* (RULED (f), amended by the coordinator after R1): "zeal" for his own *perfecta aemulatio* (1208C, twice) and *in sua aemulatione* (1224A); "jealousy" for *supereminentia aemulationis* (1214A, twice), because Cant. 8:6 (1215A) is quoted to prove that fourth degree, and in the verse itself. **It is one Latin word throughout.**
 - **1211A** *Unum amat, unum diligit ...*: no subject is expressed; "he", the lover, as in *corpore deficit* below (R1).
 - **1217C** *de propria voluntate ... nec in spiritualibus quidem ... aliquid de suo arbitrio relinquit*: "leaves nothing ... to its own choice" (R1; cf. 1222A *nihil omnino suo arbitrio relinquunt*).
 - **1219D** *In hoc gradu contemplationis suae alis animae sustolluntur*: *contemplationis suae* goes with *alis*: "on the wings of their contemplation" (R1).
@@ -91,7 +91,7 @@ No foot notes on 1207-1224. On page 1207/1208 the end of B6 (1207A-1208B) stands
 | *violentus, violentia, violenter* | violent, violence, violently | the title word; 21 times, no exception |
 | *vehementia, vehementer* | vehemence, vehemently | must differ from *violentia*: he gives one to the 2nd and one to the 3rd degree |
 | *excellentia · supereminentia* | excellence · supereminence | 1st and 4th degree |
-| *aemulatio* | zeal; "jealousy" in Ct. 8:6 | RULED (f), see Meaning calls |
+| *aemulatio* | zeal (1208C, 1224A); "jealousy" in Ct. 8:6 and at 1214A, which it proves | RULED (f), see Meaning calls |
 | *vulnerans, vulnerare, vulnus* | that wounds, wound | "charity that wounds", not "wounding charity": he says *gradus qui vulnerat* too, and one English serves both |
 | *ligans, ligare · obligare · implicare · involvere* | that binds, bind · bind fast · entangle · wrap up, enwrap | |
 | *languens, languidus, languor, languescere* | that languishes, languid, languor, languish | |
