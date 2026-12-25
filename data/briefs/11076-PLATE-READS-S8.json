@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S8, Victorine tier B second run, B11 De institutione novitiorum, first half. Our file follows the 1854 printing (b54). No foot notes.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b2/b54 (300 dpi)",
+  "page_map": "translate/victorine-b2/PAGE-MAP.tsv",
+  "second_witness": "pl176-u0176, whole pages by eye; pl176-g05 by OCR",
+  "reads": [
+    {
+      "from": "0925A",
+      "to": "0926C",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c925",
+      "source": "b54 and u0176 c925.png, corners 925/926",
+      "found": "Title, capitula, prologue. diceret: Deo. Ideo; vere discretionis in both. Reprint servando, ad illum, dicentes. Foot: none."
+    },
+    {
+      "from": "0927A",
+      "to": "0928D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c927",
+      "source": "b54 and u0176 c927.png, corners 927/928",
+      "found": "Caps I-V begin. discas and percontumacia in both. actu: b54 broken after ac. Reprint modos, tactu, eligere, Discretis. Foot: none."
+    },
+    {
+      "from": "0929A",
+      "to": "0930D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c929",
+      "source": "b54 and u0176 c929.png, corners 929/930",
+      "found": "b54 amore sive reverentia, reprint amore sine. Reprint praesuminus, quarum. Foot: none."
+    },
+    {
+      "from": "0931A",
+      "to": "0932D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c931",
+      "source": "b54 and u0176 c931.png, corners 931/932",
+      "found": "b54 praediximus. multarum (stop); judicans sine simulatione in both. Reprint intelligentis, legere, modestiarum, est lost. Foot: none."
+    },
+    {
+      "from": "0933A",
+      "to": "0934D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c933",
+      "source": "b54 and u0176 c933.png, corners 933/934",
+      "found": "molliatur (ours moliatur: patch); parva desideria in both. Reprint ab omnem. Foot: none."
+    },
+    {
+      "from": "0935A",
+      "to": "0936D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c935",
+      "source": "b54 and u0176 c935.png, corners 935/936",
+      "found": "supra quam proposito in both; despiciunt, with comma (patch). Reprint conanime. Foot: none."
+    },
+    {
+      "from": "0937A",
+      "to": "0938A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c937",
+      "source": "b54 and u0176 c937.png, corners 937/938",
+      "found": "b54 in proposito religionis, et quid (ours propositio, et. quid: patches). Reprint propositio, Quantumque, terrenea. Cap. XII begins 0938A-B (S9). Foot: none."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S9, Victorine tier B second run, B11 De institutione novitiorum, chunks 0006-0010. b54 = 1854 printing, which our file follows; u0176 = 1879-80 reprint. No foot notes.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b2/b54",
+  "page_map": "translate/victorine-b2/PAGE-MAP.tsv",
+  "second_witness": "raw/scans/victorine-b2/u0176, whole pages by eye",
+  "reads": [
+    {
+      "from": "0938B",
+      "to": "0938D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c937",
+      "source": "b54 and u0176 c937.png, corners 937/938",
+      "found": "Shared with S8 (ch. XI ends 0938A). Isaim, tenera, mole on b54; reprint Isaiam, terrena, molle. Foot: none."
+    },
+    {
+      "from": "0939A",
+      "to": "0940D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c939",
+      "source": "b54 and u0176 c939.png, corners 939/940",
+      "found": "verticem 0939C on both, lacking in our file. vittas, dormis, occidunt, extemplo, quo, ac sic on b54; ostiam on both. Foot: none."
+    },
+    {
+      "from": "0941A",
+      "to": "0942D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c941",
+      "source": "b54 and u0176 c941.png, corners 941/942",
+      "found": "inordinatas (crushed on b54); no comma after victimam; relinquere and annuit oculus on both; vanae b54, venae reprint. Foot: none."
+    },
+    {
+      "from": "0943A",
+      "to": "0944D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c943",
+      "source": "b54 and u0176 c943.png, corners 943/944",
+      "found": "officia, utrumquodque on both; dentium. and intentatione b54; de qua b54, de quo reprint. Foot: none."
+    },
+    {
+      "from": "0945A",
+      "to": "0946D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c945",
+      "source": "b54 and u0176 c945.png, corners 945/946",
+      "found": "in manifesto on both; reprint drops est (0946C). Foot: none."
+    },
+    {
+      "from": "0947A",
+      "to": "0948D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c947",
+      "source": "b54 and u0176 c947.png, corners 947/948",
+      "found": "ventiles (nicked l on b54); Item. b54; ergo b54, ego reprint; vanu reprint. Foot: none."
+    },
+    {
+      "from": "0949A",
+      "to": "0950D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c949",
+      "source": "b54 and u0176 c949.png, corners 949/950",
+      "found": "gesta (head) and augustia b54, gestu and angustia reprint; reprint skips a line at 0950C, quid mendacia, strepidu. Foot: none."
+    },
+    {
+      "from": "0951A",
+      "to": "0952B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "pages": "c951",
+      "source": "b54 and u0176 c951.png, corners 951/952",
+      "found": "vero (worn v on b54). Work ends mid-page; De arrha animae follows, not of this stint. Foot: none."
+    }
+  ]
+}
