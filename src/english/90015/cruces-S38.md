@@ -67,6 +67,13 @@ The text ends *convertit in lucem. Explicit liber* περι φυσεων μερ�
 - Patches: 1010A *crebrissimasque*, 1012D *Dominationes; et*, 1017D *clamaverint*, 1022A a space before a comma. The English follows them already.
 - VL as printed, defective: n546 key 11 *nullo vero* names no codex.
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **1009B** *petit a Patre*: "beg of the Father" (§ R5). **1010C** "other than the ascent". **1011B** *universo generi humano*: "the whole human race". **1011C** *consortium*: "partnership" (1006B).
+- **1011D–1015D** (eight places) *participatio* with a genitive: "participation of", as Books I–III. **1012A** *reipsa*: "in very fact". **1012C** "so far as"; "or in the future".
+- **1013C, 1015D, 1020B** *conditio*: "founding". **1014C, 1021B** *quinarius, ternarius numerus*: "the number five, the number three" (§ R5). **1014C** *inflammationes*: "kindlings" (1003A).
+- **1015C** *Theosis* in italics, with the capital of the print. The print has the word in roman here, as at 0449B, 0482D, 0760D and 0972D, where our English has italics.
+- **1015A, 1016B, 1018A** *vel certe*: "or certainly". **1017C** *possent praebere*: "could afford"; *in suo adventu*: "at his coming". **1018D** "nothing other than that". **1020A** *theoriae* (0888D).
+
 ## TERMS
 ⚑ = may clash.
 

@@ -81,6 +81,9 @@ Plates: archive n511–n518; Google Lyon `LN69JIR37F8C` PA949–PA963, text and 
 - **0952A** *in omnibus omnia* "all things in all" (§ R6). **0954B** *male meriti* "deserved ill". **0957C, 0962A** *negarit* "would deny". **0957D** "how much less". **0963D** *in omnibus* "in all", as 0970A.
 - *collatio* "collation" stands at 0953C–D only, beside *comparatio*; elsewhere "comparison". "iniquitous" stands: he argues from *iniquitas*.
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0957B** *omne, quod corrumpi non potest, puniri non posse*: "nothing which cannot be corrupted can be punished", as the Master puts it at 0959C. **0960A** a comma before reported speech taken out. **0960C** "Isaias", "Ezechiel".
+
 ## TERMS
 ⚑ = may clash.
 

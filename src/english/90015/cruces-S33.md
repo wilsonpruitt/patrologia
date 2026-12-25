@@ -82,6 +82,10 @@ Plates: archive n504–n511; Google Lyon `LN69JIR37F8C` PA935–PA949, text and 
 - **0947A** *semper* with *custodit*: "always keeps".
 - **0948C** (round 13) *ne ei perpetuo noceant*: "harm", as Book III (0684B); was "hurt".
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0936B** *quid aliud relinquitur, nisi*: "what other thing is left than". **0936D, 0937A, 0940A** "Isaias", as Books II and IV and 1002C.
+- **0940A** (twice), **0941A, 0944C** *conditio*: "founding", as Book IV has *prima conditio* throughout. **0944B, 0946B** *participatione*: "by participation of" (Books I–III).
+
 ## TERMS
 ⚑ = may clash.
 

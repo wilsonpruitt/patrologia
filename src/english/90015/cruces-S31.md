@@ -74,6 +74,9 @@ Plates: archive n488–n497; Google Lyon `LN69JIR37F8C` PA903–PA921, text and 
 - **0905A** Rom 8:29 "predestined" (Books II–IV; 0939A). **0920D** Matt 11:27 "but", as 0742C.
 - **0903A** *largitur* "lavishes" kept: "bestow" (Books I–III) is here the word of the gift, *donare*, and this is said of the thing given.
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0908B** *omne, quod in ipso est, perire non potest*: "nothing which is in it can perish" (§ R13: never "everything … cannot"). **0918A** *transeuntes malitiae terminum*: "passing over the bound of malice".
+
 ## TERMS
 ⚑ = may clash.
 

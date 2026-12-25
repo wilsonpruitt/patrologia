@@ -73,6 +73,9 @@ Plates: archive n527–n534; Google Lyon `LN69JIR37F8C` PA977–PA991, text and 
 - ⚑ **0989B** *in novitatem quandam certa perhibetur restauratio*: "a restoration of them into a certain newness is held as certain" (*certus* is never bare "a certain", § R7). **0989C** *conditionis* "founding" ("foundation" is not in the list). **0992A** "of the great and most skilful inquirer …, and most copious expositor": "a man" and "at once" are not in the Latin.
 - Kept: *extremus* "outermost" of the porches, "extreme" elsewhere; *simul* "together" of persons, "at once" of time.
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0979A, 0979B, 0980C, 0990A** *conditio* (*prima, pristina*): "founding", as Book IV. **0986C** *insultant his*: "they exult over those", as 1007C.
+
 ## TERMS
 ⚑ = may clash.
 

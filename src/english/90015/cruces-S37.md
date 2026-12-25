@@ -79,6 +79,13 @@ At **1002C** he names Isaias (9:1–2) but the words are Matthew's.
 - VL as printed, defective: n535 key 14 *Pro solvuntur A quando solvuntur* (the text has *solvantur*; so on both copies) · n540 key 18 *A promittuntur* (the word of the text itself) · n541 key 6 without a siglum.
 - **0998B** VL 11: codex A leaves out the whole quotation of Augustine on Ps 50. A plain omission: `vl`.
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0998A** Luke 12:49 as at 0865C: "I came to send upon the earth; and what do I will, except that". **0999A** "the Christ" (0897C). **0999B** "except he who descended" (0911C).
+- **1001A** *simul erunt, simul auferentur*: "together" (the same thought at 0481C, 0516D); "at once" would read as "immediately". The end of the paragraph re-ordered: "since it has been spoken, although briefly, of the intelligible clouds".
+- **1001B, 1006C** *principium conditionis*: "beginning of their founding" (0780A, 0974A).
+- **1002B** *profuit … et proficiet*: "profited … will profit them", against "harmed … will harm": he plays on the pair. This replaces what is said above.
+- **1004D** *dissipans*: "dissipating", as S38 has the same verb of the same son. **1005B** *vel certe*: "or certainly". **1006D** *optimam se institutam*: "established as the best". **1007C** *Principi insultare*: "exult over the Prince".
+
 ## TERMS
 ⚑ = may clash.
 

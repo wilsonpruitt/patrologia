@@ -78,6 +78,9 @@ Plates: archive n497–n504; Google Lyon `LN69JIR37F8C` PA921–PA935, text and 
 - **0930C** *jam diversitas non erit*: "there will no longer be diversity". **0929C** *ita demum … si*: "only then, if". **0922A** *rationi reluctantia*: "such as struggle against true reason". **0925A** *titubare*: "waver".
 - Commas of the print before a defining relative taken out: 0929A, 0929D, 0933B, 0933D, 0934A (2), 0934C, 0934D, 0935C (2), 0935D.
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0930B** 1 Cor 2:9 *diligunt*: "cherish", as 0972D. **0925A, 0931A** "the divine Names", as Books I–III.
+
 ## TERMS
 ⚑ = may clash.
 

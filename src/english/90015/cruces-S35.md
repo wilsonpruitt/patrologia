@@ -78,6 +78,9 @@ Plates: archive n518, n519, n520, n523–n527 (the leaf numbers jump after n520,
 - *dixerit, dubitarit* of what might be said: "would say" (0966D, 0974C, 0974D), "will doubt" (0969B), as Books I–III. **0967C** *quietus* "at repose". **0969A** "so is it of no baseness".
 - Kept: *titubare* "falter" at 0974C only, beside *vacillare* "waver" (Book III has "falter", 0677D); *ingenium* "wit" (0627A, 0717A); *securus* "free of care".
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0966D** *necessario omne, quod … evenit, malum … dici non potest*: "necessarily nothing which comes about from that freedom can rightly be called evil or malice". **0966C, 0976A** "the divine Names".
+
 ## TERMS
 ⚑ = may clash.
 

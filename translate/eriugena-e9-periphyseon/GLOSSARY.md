@@ -702,3 +702,33 @@ New or changed rows only. §§ R2–R12 stand otherwise. These override the TERM
 | *in nullo … nihil … omne non potest* | "in no one / none of them", "nothing … can": never "everything … cannot" |
 | 1 Cor 2:9 (0972D) | neither eye has seen, nor ear heard, nor has it ascended into the heart of man |
 | 1 Cor 15:51 · 15:43–44 | We shall all indeed rise again, but we shall not all be changed · It is sown in contumely, it shall rise in glory … An animal body is sown, a spiritual body shall rise |
+
+## R14. BOOK V, LAST PART, AND THE WHOLE BOOK (round-14 harmoniser, 2026-12-24; checked over all 49 chunks). The list is closed
+New or changed rows only. §§ R2–R13 stand otherwise. These override the TERMS tables in `cruces-S37.md` and `-S38.md`. Reasons: `HARMONISE-R14.md`.
+
+### The parables
+| Latin | English |
+|---|---|
+| *consortium* · *societas* | partnership · fellowship, society |
+| *dissipare* (the son; the image) · *vitulus saginatus* · *haedus* | dissipate · fatted calf · kid |
+| *adolescentior, junior · senior, major filius* | younger · elder son |
+| *fatuus* (the virgins), *stultus* · *fatuitas* · *stultitia* · *insipiens* | foolish (one English for two, logged) · fatuity · folly · unwise |
+| *dormire, dormitus · dormitatio, dormitare · dormitio* | sleep, sleeping · slumber · falling asleep |
+| *quinarius, ternarius, octonarius numerus* · *quinaria, ternaria, octonaria* (with *ascensio, adunatio*) | the number five, three, eight · fivefold, threefold, eightfold |
+| *transitus, transire* (of parables, readers, God) · *praetermittere* · *praeterire* | passing over, pass over · **leave out**; "pass by" · pass away (1 Cor 7:31), pass by |
+| *symbolizare* · *conformare* (of a parable) · *contextus* | symbolize · represent ("shape" 1008C) · weaving together |
+
+### Single words
+| Latin | English |
+|---|---|
+| *theosis* | ***theosis***, always italic, with the capital where the print has one (1015C *Theosis*) |
+| ***conditio*** (*prima, primordialis, pristina; principium, status conditionis*) | **founding** (Book IV); "condition" only of a state (0916A, 0969C) |
+| ***participatio*** with a genitive | **participation of** (Books I–III), never "in" |
+| ***vel certe*** · *reipsa* · *in quantum* | **or certainly** · in very fact (or "in the thing itself") · so far as |
+| *simul esse, simul auferri* (of two things inseparable) | be together, be taken away together (0481C, 0516D) |
+| *insultare* with a dative | exult over |
+| *prodesse · proficere*, set against *nocere* (1002B) | profit |
+| *aetas* where he argues from ἡλικία (0994B–0995D) | age ("stage of life" elsewhere) |
+| *theoria*, plural | *theoriae* |
+| *Isaias, Ezechiel* · *de divinis Nominibus* · *de caelesti Ierarchia* | Isaias, Ezechiel · on the divine Names · on the heavenly Hierarchy |
+| Luke 12:49 · John 3:13 | I came to send upon the earth; and what do I will, except that … · except he who descended from heaven |

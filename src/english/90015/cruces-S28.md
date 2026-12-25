@@ -73,6 +73,9 @@ The wording follows Book IV where the Latin is the same. The Latin differs: a fi
 - **0873C** *caelum et terra transibunt*: "pass over", as in all of Book V: see S30, 0890D.
 - **0871A** Rom 11:36 *ad ipsum*: "toward him", as Book III (0679A) and 0893B. **0873A** *effigiem*: "effigy" (0762B). **0874B** *unitus*: "united" ("made one" is *adunatus*). **0861B** *ruerit*: "fallen down" (0810B). **0861C** *temporaliter* had been left out: "live on temporally".
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0869D** *praetermiseris, praetermissas*: "left out": in Book V "pass over" is only *transire*. **0863C** "the heavenly Hierarchy", as everywhere.
+
 ## TERMS
 ⚑ = may clash.
 

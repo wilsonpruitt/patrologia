@@ -69,6 +69,9 @@ In Eriugena's own Latin; no page of the Greek here; none was opened. Two glosses
 - **0895D** *sermo Scripturae*: "the speech of Scripture". **0891A** *astrigerum*: "star-bearing" (0866A). **0901A** *cumulo et partium exaggeratione*: "heap and heaping up" (0881D).
 - **0899A** *fere paucos*: "on the whole, but few" ("as it were" is not in *fere*).
 
+## Changed in round 14 (GLOSSARY § R14 stands over TERMS below)
+- **0899A** *intactam praetermisisse*: "left out this great question, untouched" (see 0869D, 1015C).
+
 ## TERMS
 ⚑ = may clash.
 
