@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S42, B19 De Trinitate, chunks 0005-0009. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b10/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b10/u0196",
+  "page_map": "translate/victorine-b10/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0903B",
+      "to": "0904D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0903",
+      "source": "s262 c0903.png read whole by eye, corners checked; u0196 c0903.png read by eye beside it",
+      "found": "altercatione (903C) plain. enlm (903B): l or an i with a filled dot, not decided. No stop after comprehenditur (904B). 1880: enim, et aeternitas, Manifestate, incomprehensurabilis; altercatione the same. No foot note."
+    },
+    {
+      "from": "0905A",
+      "to": "0906D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0905",
+      "source": "s262 c0905.png read whole by eye, corners checked; u0196 c0905.png read by eye beside it",
+      "found": "nec esse non poterunt (905A), nitio (906B), magnitudinem ad mensuram without verb (906D) plain. 1880: beatitudine, solo, initio, aeternam esse, hoc et; the first and third cruxes the same. No foot note."
+    },
+    {
+      "from": "0907A",
+      "to": "0908D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0907",
+      "source": "s262 c0907.png read whole by eye, corners checked; u0196 c0907.png read by eye beside it",
+      "found": "quod potentia sit communicabilis (907B) plain, whole word inside the line. 1880 the same; modum, incommutabilis (908B). No foot note."
+    },
+    {
+      "from": "0909A",
+      "to": "0910D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0909",
+      "source": "s262 c0909.png read whole by eye, corners checked; u0196 c0909.png read by eye beside it",
+      "found": "deseruit (909D), Quod enim (910A) plain; gap without stop after unitatis (909C). 1880 the same but a stop after unitatis, deesse. No foot note."
+    },
+    {
+      "from": "0911A",
+      "to": "0912D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0911",
+      "source": "s262 c0911.png read whole by eye, corners checked; u0196 c0911.png read by eye beside it",
+      "found": "sicut omnino sunt (911D), diversi formium, multarum proprietate (912B), super eminenti in the head (912D) plain. 1880 the same. No foot note."
+    },
+    {
+      "from": "0913A",
+      "to": "0914D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0913",
+      "source": "s262 c0913.png read whole by eye, corners checked; u0196 c0913.png read by eye beside it",
+      "found": "convencitur (913C, over a line end), incommu-|talibilis (914A), non tamem (914B), exibet plain. 1880: convincitur, terra in, studii, tamen, exhibet, incommutalibilis; ch. XXIV headed XXIII. No foot note."
+    },
+    {
+      "from": "0915A",
+      "to": "0916D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0915",
+      "source": "s262 c0915.png read whole by eye, corners checked; u0196 c0915.png read by eye beside it",
+      "found": "quanto anterior (916A), quodammodo in the head (915C) plain; no stop after actualiter non est (915A). 1880: quanto and quodammodo the same, stop present, possibile (916D). No foot note."
+    },
+    {
+      "from": "0917A",
+      "to": "0917B",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0917",
+      "source": "s262 c0917.png read whole by eye, corners checked; u0196 c0917.png read by eye beside it",
+      "found": "No difference from our file seen, to the end of ch. II. No foot note."
+    }
+  ]
+}

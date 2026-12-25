@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S41, B19 De Trinitate, chunks 0000-0004. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b10/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b10/u0196",
+  "page_map": "translate/victorine-b10/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0887C",
+      "to": "0888D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0887",
+      "source": "s262 c0887.png read whole by eye, corners checked; u0196 c0887.png read by eye beside it",
+      "found": "spe et (888C) with a gap inside the word, seen enlarged; 1880 speret, de quod, podest. No foot note."
+    },
+    {
+      "from": "0889A",
+      "to": "0890D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0889",
+      "source": "s262 c0889.png read whole by eye, corners checked; u0196 c0889.png read by eye beside it",
+      "found": "plenisque, quas (890C) plain; stop after spiritualia (890A). 1880: secuti, accipimus, possumus; plenisque and quas the same. No foot note."
+    },
+    {
+      "from": "0891A",
+      "to": "0892D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0891",
+      "source": "s262 c0891.png read whole by eye, corners checked; u0196 c0891.png read by eye beside it",
+      "found": "No difference from our file seen. 1880: possent, Haec ... haec, possibibile, no comma after intelligetis. No foot note."
+    },
+    {
+      "from": "0893A",
+      "to": "0894D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0893",
+      "source": "s262 c0893.png read whole by eye, corners checked; u0196 c0893.png read by eye beside it",
+      "found": "quandoque (893A), quae sit ibi (893B), a semetipsa (894A), existentiam context plain. Stop lost after esse (894A). 1880: nec a semetipso for et a semetipso (893D); stop after esse; the rest the same. No foot note."
+    },
+    {
+      "from": "0895A",
+      "to": "0896D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0895",
+      "source": "s262 c0895.png read whole by eye, corners checked; u0196 c0895.png read by eye beside it",
+      "found": "existentiam producit (895B), et semetipsa esse (896A) plain. 1880: possibilatem, omnino est without non, oportet ub; both cruxes the same. No foot note."
+    },
+    {
+      "from": "0897A",
+      "to": "0898D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0897",
+      "source": "s262 c0897.png read whole by eye, corners checked; u0196 c0897.png read by eye beside it",
+      "found": "de ipsa sapientia twice (897B), quod consequens non est (898D) plain, seen enlarged; no stop after esset (898B); quoa in the head of XVII, worn d. 1880: stop after esset, quod; both cruxes the same. No foot note."
+    },
+    {
+      "from": "0899A",
+      "to": "0900D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0899",
+      "source": "s262 c0899.png read whole by eye, corners checked; u0196 c0899.png read by eye beside it",
+      "found": "angustius (900B) with n, seen enlarged; neutrum nihil (900C) plain. 1880: augustius. No foot note."
+    },
+    {
+      "from": "0901A",
+      "to": "0902D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0901",
+      "source": "s262 c0901.png read whole by eye, corners checked; u0196 c0901.png read by eye beside it",
+      "found": "consideraratione, considetione (901A), catholicae tradita fide ipsa (901C), possibile (902A), non patitur (902B), ab aeterno. Verum (902D): seen enlarged. 1880: consideratione twice, comma after verum fuit (902D); the others the same. No foot note."
+    },
+    {
+      "from": "0903A",
+      "to": "0903A",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0903",
+      "source": "s262 c0903.png read whole by eye, corners checked",
+      "found": "To the end of ch. II only; the rest is S42's. No difference from our file seen. 1880 not opened for this page. No foot note."
+    }
+  ]
+}

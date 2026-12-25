@@ -52,13 +52,6 @@
   },
   {
    "work": "11530 Richard, De Trinitate (PL 196)",
-   "col": "0914B",
-   "find": "non tamem secundum",
-   "replace": "non tamen secundum",
-   "why": "PLATE s262 914B prints \"tamen\" (flag F130, viewed); TEI \"tamem\" is a misread."
-  },
-  {
-   "work": "11530 Richard, De Trinitate (PL 196)",
    "col": "0923C",
    "find": "alterum nolte, quemcunque",
    "replace": "alterum nolle, quemcunque",

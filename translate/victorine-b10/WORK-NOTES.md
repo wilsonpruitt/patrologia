@@ -44,3 +44,8 @@ S41 may propose a change to a row only for a reason from the text, in its report
 - The heads and capitula: anchors that step back at the book heads (0902B/0901C, 0968B/0967C) and repeat (0916B, 0929D/0930D, 0947D/0948D) are right: copy them.
 - There are two modern English translations in copyright, one complete and one in a series volume, and an older one of Book III, and a modern critical text: never consult, recall or quote any of them.
 - Style: short plain sentences where he is brisk, his cadence where he exults (end of Book III, V 23-24). *ut sic dicam*, *quaeso*, *ecce* have their English.
+
+## After S41 (coordinator, 2026-12-25): binds S42-S47
+- The tables at the head of `src/english/11530/cruces-S41.md` bind, with the RULED section at its end: *animus* "mind" throughout; *documentum* "teaching" of the faith, "proof" elsewhere; *jucunditas* delight, *delectatio* enjoyment; *posse* "power". Rows marked "offered" may be bettered by the stint that meets them.
+- S41 found seven places in Book I where BOTH printings lose or gain a word (*non*, *im-*, *a*) and the proof fails as printed. Expect the same rate. The test: write the proof out in three lines; if the printed step contradicts the conclusion, look at the plate, then `[cj:]`.
+- S42, S43 and S44 run at the same time. S43 owns the love words and Book III; S44 owns person / existence / substance and the definitions; S42 owns the attributes (eternity, immensity, simplicity, incommunicable). A new word that another stint is likelier to own: list it with a flag, do not settle it.

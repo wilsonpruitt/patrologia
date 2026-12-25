@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S44, B19 De Trinitate, chunks 0015-0020. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b10/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b10/u0196",
+  "page_map": "translate/victorine-b10/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0933B",
+      "to": "0934D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0933",
+      "source": "s262 c0933.png read whole by eye, corners checked; u0196 c0933.png: OCR compared",
+      "found": "No difference from our file. 934B-C no verb after Ad nomen autem personae. No foot note."
+    },
+    {
+      "from": "0935A",
+      "to": "0936D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0935",
+      "source": "s262 c0935.png read whole by eye, corners checked; u0196 c0935.png: OCR compared",
+      "found": "No difference from our file. sapienti (936A), vel omnino (935D) plain. No foot note."
+    },
+    {
+      "from": "0937A",
+      "to": "0938D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0937",
+      "source": "s262 c0937.png read whole by eye, corners checked; u0196 c0937.png: lower half read by eye, the rest OCR compared",
+      "found": "antequam (937C), praecipuum (938D) plain, seen enlarged; comma before tam secundum (938C). 1880 the same. No foot note."
+    },
+    {
+      "from": "0939A",
+      "to": "0940D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0939",
+      "source": "s262 c0939.png read whole by eye, corners checked; u0196 c0939.png: seen enlarged at the doubtful places, the rest OCR compared",
+      "found": "quidam (939B), etsi (939D), mistorum, procreatione, procreatur (940A) plain, seen enlarged; quaerere with a further letter fused to it (939D). 1880 the same, but quaerere. No foot note."
+    },
+    {
+      "from": "0941A",
+      "to": "0942D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0941",
+      "source": "s262 c0941.png read whole by eye, corners checked; u0196 c0941.png: OCR compared",
+      "found": "No difference from our file. Et idem eadem (941C). No foot note."
+    },
+    {
+      "from": "0943A",
+      "to": "0944D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0943",
+      "source": "s262 c0943.png read whole by eye, corners checked; u0196 c0943.png: read whole by eye",
+      "found": "existenti (943A), vel substantiae (943C), Idcirco aut (943D) plain, seen enlarged; 944A dicat and idcirco both with a clogged c (our file idcireo). 1880: tres substantias for subsistentias (943B), idcirco, posuit, dotandum. Locator (lib. vii De Trinitate, c. 4) in the text. No foot note."
+    },
+    {
+      "from": "0945A",
+      "to": "0946D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0945",
+      "source": "s262 c0945.png read whole by eye, corners checked; u0196 c0945.png: lower half read by eye, the rest OCR compared",
+      "found": "Etsi (945D), in ipso (946B), intelligere significatur (945C) plain. 1880 the same, but drops pluribus naturis alius est communis (946D). No foot note."
+    },
+    {
+      "from": "0947A",
+      "to": "0948D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0947",
+      "source": "s262 c0947.png read whole by eye, corners checked; u0196 c0947.png: seen enlarged at 947B, the rest OCR compared",
+      "found": "alteri se-|cus at a line end (947B), seen enlarged; 1880 alteri secus inside a line. Question mark after appropinquare (947D). Head of Book V cuts the page. No foot note."
+    },
+    {
+      "from": "0949A",
+      "to": "0950B",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0949",
+      "source": "s262 c0949.png read whole by eye, corners checked; u0196 c0949.png: OCR compared",
+      "found": "profecto (949D) plain; no stop after investigetur (950B). To the end of ch. II as far as chunk 0020 goes. No foot note."
+    }
+  ]
+}
