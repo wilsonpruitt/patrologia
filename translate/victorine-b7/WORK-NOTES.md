@@ -8,3 +8,7 @@
 - *opera conditionis, opera restaurationis* works of creation, works of restoration (R4).
 - It breaks off at 680D *Quam, etc.*: Migne's print; keep, crux.
 - *depinximus* 0629D, 0642D: he says he has drawn the ark; no figure is printed. Crux, for the About.
+
+## After S24 (coordinator, 2026-12-25): binds S25-S28
+- S24's table FOR THE LATER STINTS (`src/english/11072/cruces-S24.md`) binds: titles, heads, lists, the words of the ark. *solium* "throne" in this work: YES. All its markers CONFIRMED (*nec* lost 0624A; *angustum* 0627A; *tres* 0631D; 150½ at 0629B).
+- S26 may still change the fifteen verbs of Book III; S27 follows S26's cruces if they are there.
