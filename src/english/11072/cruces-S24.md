@@ -164,3 +164,10 @@ As the table for the later stints. ⚑ where it may clash: *solium* throne (R3 s
 - **0632C-D** *illicitus*: "unlawful" (was "illicit"), as in Books III and IV.
 - ***distinguere* of the ark: "mark off", everywhere** (0627D, 0629D, 0631C, and 0678D-0679D in Book IV); of books, works and arguments "distinguish". So the live 11073 has it of the same thing, the height of the ark (0692C).
 - **Five dwellings and three.** Book I argues for an ark of five dwellings (0627B-D, 0631C-0633C); but 0630B already speaks of "the three dwellings", 0629D paints three, and Books II-IV (0639D-0640B, 0642D-0643A, 0677C-0679C) have three only, as 11073. He says why at 0629D: the height of the walls could not be shown on the flat. **For the About.**
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0622A** *psalma*: `[cj: psaltes]` set; the other four who act are persons.
+- **0624A** *perficere*: perhaps *proficere*, "advance". Not marked.
+- **0624D** *extensae usque ad caput, et pedes attinguntur*: `[cj: attingunt]` set.
+- **0628D** *[duo]*: the page's own bracket; 43,200 is the right sum. **0629A** *arca* stands for *area* three times; marked once. **0629B** 28½: the height of 14 would give it; not marked.
+- **0630D** *A.*: a scrap of print, now `[sic:]`.

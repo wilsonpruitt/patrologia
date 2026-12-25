@@ -125,3 +125,8 @@ Job 28:14 in the third person · Ecclus 38:25 *qui minoratur actu* (0647D), no l
 - **0652D** *Alophyli*: "the Philistines". It is no more than the Greek Bible's name for them; Gen 26:18 in the Vulgate has *Philisthiim*.
 - **0659C** *cum fructu eorum agnoscuntur appetenda*: "are recognized as things to be reached for together with their fruit". **0660B** *miserabiliorem video*: "I see that he who serves the belly is in all things more pitiable than".
 - *distractio, sollicitudo, illicitus*: these words of Book III now stand in the whole work.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0653C** *permittitur*: `[cj: promittitur]` set. **0653D** *mundum istum*: "this world".
+- **0659C** *cum fructu eorum*: of the servants of God. **0659D** *alioquin*: perhaps *aliquando*. Not marked.
+- **0660A** *Imo ... imo*: `[cj: Ideo]` set, answering *quia ... quia*.

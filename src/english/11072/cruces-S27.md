@@ -129,3 +129,9 @@ Cant 5:1 *favum meum* (favum) · Ps 16:15 *gloria ejus* (tua) · Gen 2:2 *septim
 - **0680C** *et ideo fortassis, dixit*: comma dropped.
 - **Exceptions that stand, each looked at:** *aestus* "surges" 0674A (and now 0650C); *statio* "anchorage" 0674A, beside *portus*; *mereri* "merit" 0668A-C, where he argues from *meritum*; *conditio* "creation" of the works of God, "condition" of a state.
 - **0677D-0678A, 0678B** etc.: three dwellings: see S24's section.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0664A** *scribenda ... scribemus*: `[cj: scribendo ... scribimus]` set: he excuses a digression.
+- **0666D** *Abducam*: `[cj: Adducam]` set (Isa. 43:5). **0667A** *sui unum*: `[cj: sui in unum]` set; *quod sic videri potest* takes up the whole inquiry.
+- **0676C** *ipsis ad utendum idonei*: the foods, not the sick.
+- **0679B** *unguntur*: `[cj: tinguntur]` set; it is baptism.

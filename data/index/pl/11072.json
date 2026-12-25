@@ -1,0 +1,1263 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6032,
+  "textIdno": 11072,
+  "title": "De arca Noe morali",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "617",
+  "colLast": "680d",
+  "counts": {
+    "scripture": 130,
+    "fontes": 2,
+    "heads": 57,
+    "headnotes": 3,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Gen.4",
+      "refDisplay": "Gen. IV",
+      "column": "619",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "Joan. II",
+      "column": "619a",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. II",
+      "antecedentColumn": "619a",
+      "ibidResolved": true,
+      "column": "620a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Isai. VI",
+      "column": "622d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "ibid.",
+      "antecedent": "Isai. VI",
+      "antecedentColumn": "622d",
+      "ibidResolved": true,
+      "column": "622d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Isa.66",
+      "refDisplay": "Isa. LXVI",
+      "column": "623a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Isa. VI",
+      "column": "623a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Isa.57",
+      "refDisplay": "Isa. LVII",
+      "column": "623b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Isa. VI",
+      "column": "623c",
+      "chunk": 1
+    },
+    {
+      "refKey": "2Pet.1",
+      "refDisplay": "II Petr. I",
+      "column": "623d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Isa. VI",
+      "column": "624b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Ibid.",
+      "antecedent": "Isa. VI",
+      "antecedentColumn": "624b",
+      "ibidResolved": true,
+      "column": "624b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Ibid.",
+      "antecedent": "Isa. VI",
+      "antecedentColumn": "624b",
+      "ibidResolved": true,
+      "column": "625a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Exod.33",
+      "refDisplay": "Exod. XXXIII",
+      "column": "625a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.18",
+      "refDisplay": "Matth. XVIII",
+      "column": "625a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Isa. VI",
+      "column": "625b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. VI",
+      "antecedentColumn": "625b",
+      "ibidResolved": true,
+      "column": "625c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.6",
+      "refDisplay": "Gen. VI",
+      "column": "627b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.8",
+      "refDisplay": "Gen. VIII",
+      "column": "627b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.6",
+      "refDisplay": "Gen. VI",
+      "column": "628a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Eph.5",
+      "refDisplay": "Ephes. V",
+      "column": "630a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II",
+      "column": "630c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Rev.13",
+      "refDisplay": "Apoc. XIII",
+      "column": "630d",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Cor.3",
+      "refDisplay": "I Cor. III",
+      "column": "631d",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "631d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "632a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Rom.6",
+      "refDisplay": "Rom. VI",
+      "column": "632d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.145",
+      "refDisplay": "Psal. CXLV",
+      "column": "632d",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "632d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gal.5",
+      "refDisplay": "Gal. V",
+      "column": "634c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Job.5",
+      "refDisplay": "Job V",
+      "column": "636c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.28",
+      "refDisplay": "Prov. XXVIII",
+      "column": "638c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III",
+      "column": "638d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Gen.34",
+      "refDisplay": "Gen. XXXIV",
+      "column": "639c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Sir.20",
+      "refDisplay": "Eccli. XX.",
+      "column": "640a",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "640c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. CXVIII",
+      "antecedentColumn": "640c",
+      "ibidResolved": true,
+      "column": "640c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Mic.4",
+      "refDisplay": "Mich. IV",
+      "column": "640d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Isa.14",
+      "refDisplay": "Isa. XIV",
+      "column": "641a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Rom.7",
+      "refDisplay": "Rom. VII",
+      "column": "641a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.8",
+      "refDisplay": "Matth. VIII",
+      "column": "641b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Isa.43",
+      "refDisplay": "Isa. XLIII",
+      "column": "641b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.121",
+      "refDisplay": "Psal. CXXI",
+      "column": "641c",
+      "chunk": 8,
+      "inline": true
+    },
+    {
+      "refKey": "Ps.121",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. CXXI",
+      "antecedentColumn": "641c",
+      "ibidResolved": true,
+      "column": "641d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Col.3",
+      "refDisplay": "Colos. III",
+      "column": "642b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "642b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Eph.4",
+      "refDisplay": "Ephes. IV",
+      "column": "642d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II",
+      "column": "644b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccle. I.",
+      "column": "644d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.38",
+      "refDisplay": "Psal. XXXVIII",
+      "column": "644d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Eccl.3",
+      "refDisplay": "Eccle. III",
+      "column": "645a",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.6",
+      "refDisplay": "Joan. VI",
+      "column": "646b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Sir.1",
+      "refDisplay": "Eccli. I",
+      "column": "647a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Ps.33",
+      "refDisplay": "Psal. XXXIII",
+      "column": "647b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Job.28",
+      "refDisplay": "Job. XXVIII",
+      "column": "647d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccle. I",
+      "column": "648d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Job.5",
+      "refDisplay": "Job V",
+      "column": "649b",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.52",
+      "refDisplay": "Psal. LII",
+      "column": "649c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.13",
+      "refDisplay": "Psal. XIII",
+      "column": "649c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.72",
+      "refDisplay": "Psal. LXXII",
+      "column": "650c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.72",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. LXXII",
+      "antecedentColumn": "650c",
+      "ibidResolved": true,
+      "column": "650c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.72",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. LXXII",
+      "antecedentColumn": "650c",
+      "ibidResolved": true,
+      "column": "650c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.79",
+      "refDisplay": "Psal. LXXIX",
+      "column": "650d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Amos.9",
+      "refDisplay": "Amos IX",
+      "column": "650d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.72",
+      "refDisplay": "Psal. LXXII",
+      "column": "650d",
+      "chunk": 11
+    },
+    {
+      "refKey": "2Kgs.19.30",
+      "refDisplay": "Psal. XXXVII",
+      "refKeyPrinted": "Ps.37",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XXXVII); the locus is 2Kgs.19.30 (Vulgate numbering). Victorine B16, 2026-12-25.",
+      "column": "651a",
+      "chunk": 11
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "651d",
+      "chunk": 12
+    },
+    {
+      "refKey": "1Kgs.8",
+      "refDisplay": "III Reg. VIII",
+      "column": "652b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Prov.8",
+      "refDisplay": "Prov. VIII",
+      "column": "652b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "653b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Gen.12",
+      "refDisplay": "Gen. XII",
+      "column": "653c",
+      "chunk": 12
+    },
+    {
+      "refKey": "Prov.28",
+      "refDisplay": "Prov. XXVIII",
+      "column": "654d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "655a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "655a",
+      "ibidResolved": true,
+      "column": "655a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "655a",
+      "ibidResolved": true,
+      "column": "655a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "655a",
+      "ibidResolved": true,
+      "column": "655a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "655a",
+      "ibidResolved": true,
+      "column": "655b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "655a",
+      "ibidResolved": true,
+      "column": "655b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "655a",
+      "ibidResolved": true,
+      "column": "655b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "655a",
+      "ibidResolved": true,
+      "column": "655b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Luke.16",
+      "refDisplay": "Luc. XVI",
+      "column": "659d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Ps.74",
+      "refDisplay": "Psal. LXXIV",
+      "column": "660c",
+      "chunk": 15
+    },
+    {
+      "refKey": "Ps.103",
+      "refDisplay": "Psal. CIII",
+      "column": "660c",
+      "chunk": 15
+    },
+    {
+      "refKey": "Ps.22",
+      "refDisplay": "Psal. XXII.",
+      "column": "660d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Deut.32",
+      "refDisplay": "Deut. XXXII",
+      "column": "660d",
+      "chunk": 15
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "Joan. II",
+      "column": "660d",
+      "chunk": 15
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. II",
+      "antecedentColumn": "660d",
+      "ibidResolved": true,
+      "column": "660d",
+      "chunk": 15
+    },
+    {
+      "refKey": "2Sam.12",
+      "refDisplay": "II Reg. XII",
+      "column": "661a",
+      "chunk": 15
+    },
+    {
+      "refKey": "2Sam.11.1-2Sam.11.4",
+      "refDisplay": "II Reg. I",
+      "refKeyPrinted": "2Sam.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (II Reg. I); the locus is 2Sam.11.1-2Sam.11.4 (Vulgate numbering). Victorine B16, 2026-12-25.",
+      "column": "661a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "662a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. V",
+      "antecedentColumn": "662a",
+      "ibidResolved": true,
+      "column": "662a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "662a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "662b",
+      "chunk": 16
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II",
+      "column": "662c",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.66.23",
+      "refDisplay": "Isa. VI",
+      "refKeyPrinted": "Isa.6",
+      "corrected": true,
+      "correctionNote": "Migne prints (Isa. VI); the locus is Isa.66.23 (Vulgate numbering). Victorine B16, 2026-12-25.",
+      "column": "662d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "663a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Ps.118.32",
+      "refDisplay": "Psal. CXVII",
+      "refKeyPrinted": "Ps.117",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. CXVII); the locus is Ps.118.32 (Vulgate numbering). Victorine B16, 2026-12-25.",
+      "column": "663c",
+      "chunk": 17
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "664c",
+      "chunk": 17
+    },
+    {
+      "refKey": "Prov.9",
+      "refDisplay": "Prov. IX",
+      "column": "664d",
+      "chunk": 17
+    },
+    {
+      "refKey": "Prov.8",
+      "refDisplay": "Prov. VIII",
+      "column": "665a",
+      "chunk": 17
+    },
+    {
+      "refKey": "Isa.43",
+      "refDisplay": "Isa. XLIII",
+      "column": "666d",
+      "chunk": 18,
+      "inline": true
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "667c",
+      "chunk": 18
+    },
+    {
+      "refKey": "Exod.3",
+      "refDisplay": "Exod. III",
+      "column": "667c",
+      "chunk": 18
+    },
+    {
+      "refKey": "Mark.9",
+      "refDisplay": "Marc. IX",
+      "column": "668d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "668d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Matt.10",
+      "refDisplay": "Matth. X",
+      "column": "669a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "669b",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "669b",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "669c",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "669c",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. V",
+      "antecedentColumn": "669c",
+      "ibidResolved": true,
+      "column": "669c",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "669d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Matt.16",
+      "refDisplay": "Matth. XVI",
+      "column": "673b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Rom.7",
+      "refDisplay": "Rom. VII",
+      "column": "673b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Rom.7",
+      "refDisplay": "ibid.",
+      "antecedent": "Rom. VII",
+      "antecedentColumn": "673b",
+      "ibidResolved": true,
+      "column": "673c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Gal.5",
+      "refDisplay": "Gal. V",
+      "column": "673c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Rom.6",
+      "refDisplay": "Rom. VI",
+      "column": "673d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "Matth. VI",
+      "column": "674b",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "674d",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "Psal. I",
+      "column": "674d",
+      "chunk": 22
+    },
+    {
+      "refKey": "Gal.5",
+      "refDisplay": "Gal. V; I Joan. V",
+      "column": "674d",
+      "chunk": 22
+    },
+    {
+      "refKey": "1John.5",
+      "refDisplay": "Gal. V; I Joan. V",
+      "column": "674d",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.103",
+      "refDisplay": "Psal. CIII",
+      "column": "675a",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.38",
+      "refDisplay": "Psal. XXXVIII",
+      "column": "676b",
+      "chunk": 22
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "Matth. XX",
+      "column": "678c",
+      "chunk": 23
+    },
+    {
+      "refKey": "Ps.18",
+      "refDisplay": "Psal. XVIII",
+      "column": "678c",
+      "chunk": 23
+    },
+    {
+      "refKey": "Ps.121",
+      "refDisplay": "Psal. CXXI",
+      "column": "678c",
+      "chunk": 23
+    },
+    {
+      "refKey": "Matt.11.28-Matt.11.29",
+      "refDisplay": "Matth. I",
+      "refKeyPrinted": "Matt.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (Matth. I); the locus is Matt.11.28-Matt.11.29 (Vulgate numbering). Victorine B16, 2026-12-25.",
+      "column": "680a",
+      "chunk": 23
+    },
+    {
+      "refKey": "Ps.75",
+      "refDisplay": "Psal. LXXV",
+      "column": "680a",
+      "chunk": 23
+    },
+    {
+      "refKey": "1Cor.7",
+      "refDisplay": "I Cor. VII",
+      "column": "680c",
+      "chunk": 23
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "I. Cor. XIII",
+      "column": "625a",
+      "chunk": 2
+    },
+    {
+      "raw": "ibid.",
+      "antecedent": "I. Cor. XIII",
+      "antecedentColumn": "625a",
+      "ibidResolved": true,
+      "column": "625a",
+      "chunk": 2
+    }
+  ],
+  "heads": [
+    {
+      "la": "DE ARCA NOE MORALI. LIBRI IV.",
+      "column": "617",
+      "chunk": 0,
+      "en": "ON THE MORAL ARK OF NOAH. FOUR BOOKS."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "617",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "LIBER PRIMUS",
+      "column": "619",
+      "chunk": 0,
+      "en": "BOOK ONE"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "619",
+      "chunk": 0,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "CAP. PRIMUM. Quae igitur sit differentia, etc.",
+      "column": "619",
+      "chunk": 0,
+      "en": "CHAP. I. What, then, the difference is, etc."
+    },
+    {
+      "la": "CAP. II. Quod duobus modis inhabitet Deus cor hominis, et quod multis nominibus dicatur inhabitatio Dei, et inhabitator Deus, et quod arca sit exemplar aedificii spiritualis.",
+      "column": "621c",
+      "chunk": 1,
+      "en": "CHAP. II. That God inhabits the heart of man in two manners, and that the inhabitation of God, and God the inhabitant, is called by many names, and that the ark is a pattern of the spiritual building."
+    },
+    {
+      "la": "CAP. III. De forma et quantitate arcae secundum litteram.",
+      "column": "626d",
+      "chunk": 3,
+      "en": "CHAP. III. On the form and the size of the ark according to the letter."
+    },
+    {
+      "la": "CAP. IV. De arca Ecclesiae, seu Ecclesia.",
+      "column": "629d",
+      "chunk": 4,
+      "en": "CHAP. IV. On the ark of the Church, or the Church."
+    },
+    {
+      "la": "LIBER SECUNDUS,",
+      "column": "634d",
+      "chunk": 5,
+      "en": "BOOK TWO,"
+    },
+    {
+      "la": "Cujus haec sunt capitula.",
+      "column": "635",
+      "chunk": 5,
+      "en": "Of which these are the chapters."
+    },
+    {
+      "la": "CAP. PRIMUM. De arca sapientiae.",
+      "column": "635",
+      "chunk": 5,
+      "en": "CHAP. I. On the ark of wisdom."
+    },
+    {
+      "la": "CAP. II. De ostio, et fenestra hujus arc ae",
+      "column": "636b",
+      "chunk": 6,
+      "en": "CHAP. II. On the door, and the window of this ark"
+    },
+    {
+      "la": "CAP. III. De quatuor modis exeundi per actionem.",
+      "column": "637a",
+      "chunk": 6,
+      "en": "CHAP. III. On the four manners of going out by action."
+    },
+    {
+      "la": "CAP. IV. De quatuor modis exeundi per contemplationem.",
+      "column": "637c",
+      "chunk": 6,
+      "en": "CHAP. IV. On the four manners of going out by contemplation."
+    },
+    {
+      "la": "CAP. V. Quomodo ramus olivae deportetur ad arcam sapientiae.",
+      "column": "638d",
+      "chunk": 6,
+      "en": "CHAP. V. How the branch of olive is carried to the ark of wisdom."
+    },
+    {
+      "la": "CAP. VI. De tribus mansionibus arcae sapientiae, sive intellectualis.",
+      "column": "639c",
+      "chunk": 7,
+      "en": "CHAP. VI. On the three dwellings of the ark of wisdom, or the intellectual ark."
+    },
+    {
+      "la": "CAP. VII. De columna in medio arcae hujus erecta.",
+      "column": "640c",
+      "chunk": 7,
+      "en": "CHAP. VII. On the pillar set up in the middle of this ark."
+    },
+    {
+      "la": "CAP. VIII. De diversitate arcam ascendentium.",
+      "column": "640d",
+      "chunk": 8,
+      "en": "CHAP. VIII. On the diversity of those ascending the ark."
+    },
+    {
+      "la": "CAP. IX. De ligno vitae, et libro vitae in columna.",
+      "column": "642d",
+      "chunk": 8,
+      "en": "CHAP. IX. On the tree of life, and the book of life on the pillar."
+    },
+    {
+      "la": "CAP. X. De duobus, quae sunt in ligno, et de libro, et ligno vitae.",
+      "column": "643a",
+      "chunk": 8,
+      "en": "CHAP. X. On the two things that are in the tree, and on the book, and the tree of life."
+    },
+    {
+      "la": "CAP. XI. De diversis libris, et quis liber vitae dicatur.",
+      "column": "643b",
+      "chunk": 8,
+      "en": "CHAP. XI. On the diverse books, and which is called the book of life."
+    },
+    {
+      "la": "CAP. XII. De tribus libris.",
+      "column": "643d",
+      "chunk": 8,
+      "en": "CHAP. XII. On the three books."
+    },
+    {
+      "la": "CAP. XIII. De tribus verbis.",
+      "column": "644a",
+      "chunk": 9,
+      "en": "CHAP. XIII. On the three words."
+    },
+    {
+      "la": "CAP. XIV. De tribus lignis vitae.",
+      "column": "644a",
+      "chunk": 9,
+      "en": "CHAP. XIV. On the three trees of life."
+    },
+    {
+      "la": "CAP. XV. Item de tribus libris vitae.",
+      "column": "644c",
+      "chunk": 9,
+      "en": "CHAP. XV. Again on the three books of life."
+    },
+    {
+      "la": "CAP. XVI. Item de tribus verbis.",
+      "column": "645a",
+      "chunk": 9,
+      "en": "CHAP. XVI. Again on the three words."
+    },
+    {
+      "la": "CAP. XVII. De trivus paradisis, et comparatione trium lignorum quae sunt in eis.",
+      "column": "646a",
+      "chunk": 9,
+      "en": "CHAP. XVII. On the three paradises, and the comparison of the three trees that are in them."
+    },
+    {
+      "la": "CAP. XVIII. De arbore sapientiae, et vero ligno vitae, ejusque incrementis, et profectu.",
+      "column": "646b",
+      "chunk": 9,
+      "en": "CHAP. XVIII. On the tree of wisdom, and the true tree of life, and its increases, and progress."
+    },
+    {
+      "la": "LIBER TERTIUS,",
+      "column": "646d",
+      "chunk": 9,
+      "en": "BOOK THREE,"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "646d",
+      "chunk": 9,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "647",
+      "chunk": 9,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAP. PRIMUM. De seminatione arboris sapientiae per timorem.",
+      "column": "647a",
+      "chunk": 10,
+      "en": "CHAP. I. On the sowing of the tree of wisdom through fear."
+    },
+    {
+      "la": "CAP. II. De rigatione arboris sapientiae per gratiam.",
+      "column": "648a",
+      "chunk": 10,
+      "en": "CHAP. II. On the watering of the tree of wisdom through grace."
+    },
+    {
+      "la": "CAP. III. De putrefactione arboris savientiae per dolorem.",
+      "column": "648c",
+      "chunk": 10,
+      "en": "CHAP. III. On the rotting of the tree of wisdom through pain."
+    },
+    {
+      "la": "CAP. IV. De radicatione arboris sapientiae per fidem.",
+      "column": "649a",
+      "chunk": 11,
+      "en": "CHAP. IV. On the rooting of the tree of wisdom through faith."
+    },
+    {
+      "la": "CAP. V. De germinatione arboris sapientiae per devotionem.",
+      "column": "651c",
+      "chunk": 11,
+      "en": "CHAP. V. On the sprouting of the tree of wisdom through devotion."
+    },
+    {
+      "la": "CAP. VI. De ortu arboris sapientiae per compunctionem.",
+      "column": "651d",
+      "chunk": 12,
+      "en": "CHAP. VI. On the rising of the tree of wisdom through compunction."
+    },
+    {
+      "la": "CAP. VII. De incremento arboris sapientiae per desiderium.",
+      "column": "654a",
+      "chunk": 12,
+      "en": "CHAP. VII. On the increase of the tree of wisdom through desire."
+    },
+    {
+      "la": "CAP. VIII. De roboratione arboris sapientiae per charitatem.",
+      "column": "654c",
+      "chunk": 13,
+      "en": "CHAP. VIII. On the invigorating of the tree of wisdom through charity."
+    },
+    {
+      "la": "CAP. IX. De virore arboris sapientiae per spem.",
+      "column": "655b",
+      "chunk": 13,
+      "en": "CHAP. IX. On the greenness of the tree of wisdom through hope."
+    },
+    {
+      "la": "CAP. X. Quomodo frondescat arbor sapientiae per circumspectionem.",
+      "column": "655c",
+      "chunk": 14,
+      "en": "CHAP. X. How the tree of wisdom puts forth leaves through circumspection."
+    },
+    {
+      "la": "CAP. XI Quomodo floreat arbor sapientiae per disciplinam.",
+      "column": "661b",
+      "chunk": 16,
+      "en": "CHAP. XI How the tree of wisdom flowers through discipline."
+    },
+    {
+      "la": "CAP. XII. Quomodo fructificet per virtutem.",
+      "column": "661c",
+      "chunk": 16,
+      "en": "CHAP. XII. How it bears fruit through virtue."
+    },
+    {
+      "la": "CAP. XIII. Quomodo per patientiam, et perseverantiam maturescat.",
+      "column": "661c",
+      "chunk": 16,
+      "en": "CHAP. XIII. How through patience, and perseverance it ripens."
+    },
+    {
+      "la": "CAP. XIV. Quomodo per mortem carpatur.",
+      "column": "661d",
+      "chunk": 16,
+      "en": "CHAP. XIV. How through death it is plucked."
+    },
+    {
+      "la": "CAP. XV. Quomodo per contemplationem cibat",
+      "column": "662a",
+      "chunk": 16,
+      "en": "CHAP. XV. How through contemplation it feeds"
+    },
+    {
+      "la": "LIBER QUARTUS,",
+      "column": "664a",
+      "chunk": 16,
+      "en": "BOOK FOUR,"
+    },
+    {
+      "la": "Cujus haec sunt capitula:",
+      "column": "663",
+      "chunk": 16,
+      "en": "Of which these are the chapters:"
+    },
+    {
+      "la": "CAP. PRIMUM. Ubi et ex quo aedificata domus Dei.",
+      "column": "663",
+      "chunk": 17,
+      "en": "CHAP. I. Where and from what the house of God is built."
+    },
+    {
+      "la": "CAP. II. De ordine et dispositione cogitationum nostrarum, quae finitae non sunt, ut ex eis construatur domus Dei.",
+      "column": "665c",
+      "chunk": 18,
+      "en": "CHAP. II. On the order and arrangement of our thoughts, which are not finite, that out of them the house of God may be constructed."
+    },
+    {
+      "la": "CAP. III. De duobus operibus Dei, id est conditionis et restaurationis, in quibus exercendus est animus, ne a mundo distrahatur.",
+      "column": "667a",
+      "chunk": 18,
+      "en": "CHAP. III. On the two works of God, that is of creation and of restoration, in which the spirit is to be exercised, lest it be distracted by the world."
+    },
+    {
+      "la": "CAP. IV. Quare in abdito, et obscure locutus sit Deus.",
+      "column": "668c",
+      "chunk": 19,
+      "en": "CHAP. IV. Why God has spoken in hiding, and obscurely."
+    },
+    {
+      "la": "CAP. V. Quare cum paucis, et raro loquatur, et locutus sit Deus.",
+      "column": "670c",
+      "chunk": 20,
+      "en": "CHAP. V. Why God speaks, and has spoken, with few, and seldom."
+    },
+    {
+      "la": "CAP. VI. Quod aliter pensant electi opera Dei, et aliter reprobi.",
+      "column": "672a",
+      "chunk": 20,
+      "en": "CHAP. VI. That the elect weigh the works of God in one way, and the reprobate in another."
+    },
+    {
+      "la": "CAP. VII. Duos esse mundos visibilem, et invisibilem.",
+      "column": "672d",
+      "chunk": 21,
+      "en": "CHAP. VII. That there are two worlds, visible, and invisible."
+    },
+    {
+      "la": "CAP. VIII. De tribus speciebus hominum respectu arcae.",
+      "column": "674a",
+      "chunk": 22,
+      "en": "CHAP. VIII. On the three species of men with respect to the ark."
+    },
+    {
+      "la": "CAP. IX. Quae sunt opera restaurationis humanae.",
+      "column": "677b",
+      "chunk": 23,
+      "en": "CHAP. IX. What the works of human restoration are."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "… significatur, quae plena est majestate Dei. Quia divina essentia sicut spirituali creaturae per cognitionem praesidet, ita corpoream creaturam regendo atque disponendo implet. Quod ergo alibi dicitur",
+      "en": "… the majesty of God. Because the divine essence, as it presides over the spiritual creature through cognition, so fills the bodily creature by ruling and arranging it. What therefore is said elsewhere",
+      "column": "622d",
+      "chunk": 1
+    },
+    {
+      "la": "…sius indagare cupiunt earum rerum veritatem, quae de arca Noe secundum litteram referuntur, duo praecipue inquirere debent, videlicet formam et quantitatem arcae. Et de forma quidem sic dicit Origenes",
+      "en": "…f those things which are told of the ark of Noah according to the letter, ought to inquire into two things above all, namely the form and the size of the ark. And of the form indeed Origen speaks thus",
+      "column": "626d",
+      "chunk": 3
+    },
+    {
+      "la": "Prima vox dicit accipe, secunda dicit redde, tertia dicit fuge",
+      "en": "The first voice says receive, the second says render, the third says flee",
+      "column": "638a",
+      "chunk": 6
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

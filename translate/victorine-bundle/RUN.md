@@ -18,7 +18,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 |---|---|---|---|---|---|
 | B14 | 0.16 + 0.20 | 1.69 | 0.36 | 0.29 | **2.70** |
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
-| B16 | 0.16 | 2.13 | 0.35 | | |
+| B16 | 0.16 | 2.13 | 0.36 | 0.29 | **2.94** |
 | B17 | 0.13 | | | | |
 | B18 | 0.28 | | | | |
 
@@ -60,3 +60,6 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B16 HARMONISED** (`translate/victorine-b7/HARMONISE.md`, GLOSSARY § R8; 62 edits). All rulings followed. **INTEGRATED**; ⛔ do not re-chunk 11072. **Blind read (Opus): RUNNING.**
 - **B18 S35 DONE** (0.45M; 0005-0009; 12 `[sic:]`, 12 `[cj:]`). Coordinator read 0006: right, crafts and tools concrete. The foot note re-keyed `*`. **S36 (Book III end, Book IV) RUNNING.** Spent: 10.5M.
 - **B17 S31 DONE** (0011-0016; 1 `[sic:]`, 3 `[cj:]`, 1 `[var:]`; no patch). *Ecce* "See," in the talk and "Behold" in Scripture: YES. 0640A *potuit / posuit*: the harmoniser sets a `[cj:]`. **S32 RUNNING.**
+- **B16 blind read DONE** (0.29M): 23 findings, no negation of ours lost. Nineteen taken (eleven new `[cj:]`), four cruxes only.
+- ✅ **B16 BUILT LOCALLY 2026-12-25** `site/pl/176/de-arca-noe-morali/`: 2.94M against 3.1M; DRAFT About; five index corrections. Preflight 12/13 (polarity on the two works still in stints).
+- **B17 S32, S33 and B18 S36 RUNNING.** Spent: about 11.3M.

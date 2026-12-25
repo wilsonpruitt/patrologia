@@ -120,3 +120,9 @@ Gal 5:17 *Haec autem* (haec enim) · Job 5:7 *Homo ad laborem nascitur* (order) 
 - **0644C** *Et credo, propter decursus aquarum*: "And this, I believe, on account of": the clause leans on the sentence before. *quam sit nihil*: "how the lowest is nothing".
 - **0645C** *verbum quod factum est verbum quod fecit*: "speaks" is supplied in the first two pairs, from *Verbum igitur loquitur verbum*; without it no reader could tell subject from object.
 - **0646C and the list of Book III:** "sprouts", "sprouting" (S26).
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0636B** *centum cubitorum*: the blind reader too wants *trecentorum*. Crux only.
+- **0637D** *opus temporale ... imitatur*: in apposition; the verb drawn to it. "Imitate".
+- **0640B** *habere opere*: `[cj: opera]` set. **0645C** *nec minor in toto*: `[cj: major]` set: the conclusion needs it.
+- **0646B** *Corpus nihil prodest*: `[var:]` set (John 6:64 *caro*); he argues from *corpus*.
