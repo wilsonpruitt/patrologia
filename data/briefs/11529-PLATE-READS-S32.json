@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S32, Victorine bundle B17, De Emmanuele, chunks 0017-0022. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b8/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b8/u0196",
+  "page_map": "translate/victorine-b8/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0640A",
+      "to": "0640D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0639",
+      "source": "s262 c0639.png read by eye in single-column crops at native size, corners checked; u0196 c0639.png read by eye beside it",
+      "found": "Right column from CAPUT VI. Differs from our file once: 640D si eum haec (ours: si cum haec), patch 1. 640B Osce. 1880: Osee. No foot note."
+    },
+    {
+      "from": "0641A",
+      "to": "0642D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0641",
+      "source": "s262 c0641.png read by eye in single-column crops at native size, corners checked; u0196 c0641.png read by eye beside it",
+      "found": "Differs once, a point: 642D non erit istud; puto, patch 2. 641B Chistianus on s262 only. Specks beside many commas in this copy: 1880 used to tell comma from semicolon. 1880: modo for nodo, possnt, praemissam. No foot note."
+    },
+    {
+      "from": "0643A",
+      "to": "0644D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0643",
+      "source": "s262 c0643.png read by eye in single-column crops at native size, corners checked; u0196 c0643.png read by eye beside it",
+      "found": "As our file. 644D Nec non negamus on both. 1880: dignationis, signum, daret. No foot note."
+    },
+    {
+      "from": "0645A",
+      "to": "0646D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0645",
+      "source": "s262 c0645.png read by eye in single-column crops at native size, corners checked; u0196 c0645.png read by eye beside it",
+      "found": "As our file. 646B Achab on both; 646C detestarisa fused on s262, detestaris a in 1880; no stop after (Isa. VII) at 645D. 1880: secernerei, erubescant non, detestabantur, veltem, intelligantur. No foot note."
+    },
+    {
+      "from": "0647A",
+      "to": "0648D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0647",
+      "source": "s262 c0647.png read by eye in single-column crops at native size, corners checked; u0196 c0647.png read by eye beside it",
+      "found": "As our file. 648A possent. 1880: possunt, transacti eo quo. No foot note."
+    },
+    {
+      "from": "0649A",
+      "to": "0650D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0649",
+      "source": "s262 c0649.png read by eye in single-column crops at native size, corners checked; u0196 c0649.png read by eye beside it",
+      "found": "As our file. 649D malitiam, diceretur, sit; 650D perfecit on both. 1880: ultimo, dictat, quando populo, malitia, dicetur, si nobiscum, Haccine, negligentem. No foot note."
+    },
+    {
+      "from": "0651A",
+      "to": "0652C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0651",
+      "source": "s262 c0651.png read by eye in single-column crops at native size, corners checked; u0196 c0651.png read by eye beside it",
+      "found": "As our file, to the end of ch. XVII. 652A nobis cum Deus on both. 1880: cunceptum, futurus esse, manifestum esse. No foot note."
+    }
+  ]
+}

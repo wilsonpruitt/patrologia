@@ -63,3 +63,4 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B16 blind read DONE** (0.29M): 23 findings, no negation of ours lost. Nineteen taken (eleven new `[cj:]`), four cruxes only.
 - ✅ **B16 BUILT LOCALLY 2026-12-25** `site/pl/176/de-arca-noe-morali/`: 2.94M against 3.1M; DRAFT About; five index corrections. Preflight 12/13 (polarity on the two works still in stints).
 - **B17 S32, S33 and B18 S36 RUNNING.** Spent: about 11.3M.
+- **B17 S32 DONE** (0017-0022; 1 `[sic:]`, 2 `[cj:]`; 2 patches, accepted, at integration: 0640D *eum*). The kings' years all hold. Rulings for the harmoniser: 0650D *perfecit / profecit* and 0640A *potuit / posuit* get `[cj:]`; 0641C *a nobis*, 0648D *nostra*: cruxes. **S33 RUNNING. B18 S39 (Book VII, middle) RUNNING beside S36.**
