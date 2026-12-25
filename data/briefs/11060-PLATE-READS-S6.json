@@ -1,0 +1,55 @@
+{
+  "_note": "Stint S6, Victorine tier B, B5 De quinque septenis. The two PL 175 copies are one stereotype (Garnier 1879): one witness. Our file follows another printing. One foot note.",
+  "series": "pl",
+  "volume": 175,
+  "scan": "raw/scans/victorine-b1/pl175-g135 (300 dpi)",
+  "page_map": "translate/victorine-b1/PAGE-MAP.tsv",
+  "second_witness": "pl175-g37, whole pages by eye",
+  "reads": [
+    {
+      "from": "0405B",
+      "to": "0406D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c405",
+      "source": "g135 and g37 c405.png, corners 405/406 (left edge clipped on g37)",
+      "found": "Work begins mid-page under its title. eductum, perverso; reprint quando for quanto. Foot: (50*), one note under both columns."
+    },
+    {
+      "from": "0407A",
+      "to": "0408D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c407",
+      "source": "g135 and g37 c407.png, corners 407/408",
+      "found": "amittit, subveniat; reprint dominatio. electionem. Foot: none."
+    },
+    {
+      "from": "0409A",
+      "to": "0410D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c409",
+      "source": "g135 and g37 c409.png, corners 409/410",
+      "found": "necessitatis, munusculum; reprint veleamus, momento. evidenter, peccatorum. Foot: none."
+    },
+    {
+      "from": "0411A",
+      "to": "0412D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c411",
+      "source": "g135 and g37 c411.png, corners 411/412",
+      "found": "Reprint illus, sinon. Foot: none."
+    },
+    {
+      "from": "0413A",
+      "to": "0414A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c413",
+      "source": "g135 and g37 c413.png, corners 413/414",
+      "found": "Reprint repeats 'non in hoc malum, quod cruciat'. Work ends mid-page; next is Explanatio in Canticum B. Mariae. Foot: none."
+    }
+  ]
+}

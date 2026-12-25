@@ -1,0 +1,37 @@
+{
+  "_note": "Stint S6, Victorine tier B, B2 De artificio meditandi. The three PL 176 copies are one stereotype (Garnier 1879/80): one witness. Our file follows another printing. No foot notes.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b1/pl176-u0176 (300 dpi)",
+  "page_map": "translate/victorine-b1/PAGE-MAP.tsv",
+  "second_witness": "pl176-u176, whole pages by eye; pl176-g05 by OCR",
+  "reads": [
+    {
+      "from": "0993B",
+      "to": "0994D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c993",
+      "source": "u0176 and u176 c993.png, corners 993/994",
+      "found": "Work begins mid-page under its title. Reprint praecepta, te, qui doceant. Foot: none."
+    },
+    {
+      "from": "0995A",
+      "to": "0996D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c995",
+      "source": "u0176 and u176 c995.png, corners 995/996",
+      "found": "ignorantia est secundum scientiam, zelum (both printings). Reprint apirationes, requenter. Foot: none."
+    },
+    {
+      "from": "0997A",
+      "to": "0998A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "c997",
+      "source": "u0176 and u176 c997.png, corners 997/998",
+      "found": "Reprint multum diversa. Work ends mid-page; next is De fructibus carnis et spiritus. Foot: none."
+    }
+  ]
+}
