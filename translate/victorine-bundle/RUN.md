@@ -19,7 +19,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 | B14 | 0.16 + 0.20 | 1.69 | 0.36 | 0.29 | **2.70** |
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
 | B16 | 0.16 | 2.13 | 0.36 | 0.29 | **2.94** |
-| B17 | 0.13 | 2.31 | 0.37 | | |
+| B17 | 0.13 | 2.31 | 0.36 | 0.33 | **3.13** |
 | B18 | 0.28 | | | | |
 
 - **B15 SETUP DONE** (Sonnet; `translate/victorine-b6/SETUP.md`): 23 chunks, no notes, 10 patches, whole text compared line by line with s262, 259 flags all viewed. Coordinator: title is one head (*De praeparatione animi ad contemplationem, liber dictus Benjamin minor*), the heading of the volume part left out; other RULINGs YES. Stints S16-S19; notes `WORK-NOTES.md`.
@@ -72,3 +72,6 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B18 S39 DONE** (0.42M; 0024-0028; 3 `[sic:]`, 11 `[cj:]`, 1 `[d:]`). Coordinator read the first half of 0026 (colors, flowers, the green) and all the `[cj:]`: right, and the best English of the bundle. **S40 RUNNING beside S37 and the B17 harmoniser.** S38 last. Spent: about 13.7M.
 - **B17 HARMONISED** (`translate/victorine-b8/HARMONISE.md`, GLOSSARY § R9; 85 edits). Its two new `[cj:]` (*quod* 0620C, *regum* 0629C) CONFIRMED. § 4 who speaks, § 5 the harshest places: for the About. **INTEGRATED**; ⛔ do not re-chunk 11529. **Blind read (Opus): RUNNING.**
 - **B18 S37 DONE** (0.43M; 0015-0019; 5 `[sic:]`, 9 `[cj:]`, 1 `[var:]`). Coordinator read the first half of 0017 and all the `[cj:]`: right (*moralitatis* from Gregory's letter; *internecionem, dominati* from Isidore); *philosophorum*, *Vilitas* probable. ⚠ Live 11061, 20D mended too (the latter / the former): rides the deploy. **S38 (last) RUNNING, S40 RUNNING, B17 blind read RUNNING.** Spent: about 14.5M.
+- **B17 blind read DONE** (0.33M): 20 findings, no negation of ours lost; every one taken (nine new `[cj:]`; 0641C and 0648D reopened against R9).
+- ✅ **B17 BUILT LOCALLY 2026-12-25** `site/pl/196/de-emmanuele/`: 3.13M against 3.1M; DRAFT About (says plainly that it is a polemic and who speaks); four index corrections. The build tripped on the note key `3*`: re-keyed `*`, with an English note. 11061 rebuilt with its two corrections.
+- **B18 S40 DONE** (0.48M; 0029-0034, the end; 3 `[sic:]`, 8 `[cj:]`; 2 patches, at integration). Coordinator read the last pages and all the `[cj:]`: right, and grand. CONFIRMED (*timorem* 0836A, *immutabiliter* 0830D). For the harmoniser: 834B who speaks; 837C *separati*. **S38 (0020-0023) is the last stint RUNNING.** Spent: about 15.3M.

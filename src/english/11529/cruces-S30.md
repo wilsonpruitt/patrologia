@@ -102,3 +102,7 @@ Better than ours: 0623A *quotquot*. The rest worse: 0614D *nosse* · 0615A *desc
 - **0622C** *prae caeteris*: "than that of the rest".
 - **0624A** *usque ad muscarum participationem*: "to partaking with flies"; "the partaking of flies" would have him eat them.
 - 0619C, 0623C *animadvertere* "observe".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0615D** *procaciter*: "impudently". **0619B** each *Ecce* names the text before it: stops for the colons.
+- **0622C** *Verbum factum est*: a dropped word, not another text: `[cj:]` for the `[var:]`.

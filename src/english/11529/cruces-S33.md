@@ -107,3 +107,6 @@ Better than ours: the two lost stops; 0657C *peregrinatione*. The rest worse: 06
 - **0652C** *quasi a latere*: "as it were by the way". **0655A** a semicolon before "we also do".
 - **0653C *proficit ... profecit*:** left as printed, crux only.
 - Rulings that stand as S33 had them: *terra* earth and land, the word shown at both turns; *proficere* "advance"; 0660B and 0656D markers.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0662D, 0664C-D** *pro hac parte, pro illa parte*: "in this respect, in that respect".

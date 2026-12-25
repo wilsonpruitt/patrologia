@@ -1,0 +1,73 @@
+{
+ "_note": "Stint S40, B18 Eruditio didascalica (Hugh), chunks 0029-0034. b54 = the 1854 printing, which our file follows; u0176, u176, g05 = the reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b9/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b9/u0176",
+ "page_map": "translate/victorine-b9/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0826D",
+   "to": "0826D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c825",
+   "source": "b54 c825.png, foot of the right-hand column only (CAP. XIX to the end of 826; the rest is S39's)",
+   "found": "Letter for letter. No foot note."
+  },
+  {
+   "from": "0827A",
+   "to": "0828D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c827",
+   "source": "b54 c827.png read whole width by eye in six crops, corners 827/828; u0176 whole page by eye; u176, g05 not opened",
+   "found": "Letter for letter. animatis (828B, enlarged 8x); implent, eo continet (828C). A reader's comma after vere unum est (827B). No foot note."
+  },
+  {
+   "from": "0829A",
+   "to": "0830D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c829",
+   "source": "b54 c829.png read whole width by eye in six crops, corners 829/830; u0176 whole page by eye; u176, g05 not opened",
+   "found": "Letter for letter. utrumque, spiritum (829C); ubi, dicimus (829D); mutabiliter non vides (830D). No foot note."
+  },
+  {
+   "from": "0831A",
+   "to": "0832D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c831",
+   "source": "b54 c831.png read whole width by eye in six crops, corners 831/832; u0176 whole page by eye; u176, g05 not opened",
+   "found": "Letter for letter. qua, quia nec (831B-C); oportet confiteamur twice. No foot note."
+  },
+  {
+   "from": "0833A",
+   "to": "0834D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c833",
+   "source": "b54 c833.png read whole width by eye in six crops, corners 833/834; u0176 whole page by eye; u176, g05 not opened",
+   "found": "Letter for letter; 834B faint but legible, checked against u0176. nobis (834B, enlarged). No foot note."
+  },
+  {
+   "from": "0835A",
+   "to": "0836D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c835",
+   "source": "b54 c835.png read whole width by eye in six crops, corners 835/836; u0176 whole page by eye; u176, g05 not opened",
+   "found": "quos (836B, enlarged), our file quod: patch filed. amorem (836A). Psal. xc (836D). No foot note."
+  },
+  {
+   "from": "0837A",
+   "to": "0838D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c837",
+   "source": "b54 c837.png read whole width by eye in six crops, corners 837/838; u0176 whole page by eye; u176, g05 not opened",
+   "found": "Letter for letter. A comma after voluit (838A), wanting in our file: patch filed. veli (838A), voleat (838C). Ends 838D with a short rule. No foot note."
+  }
+ ]
+}

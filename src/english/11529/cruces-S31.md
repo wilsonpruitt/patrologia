@@ -147,3 +147,7 @@ Better than ours: 0630C *ascensionem*. The rest worse: 0626D *fallacitor; praeci
 - **0639C** *audiamus adhuc apertius*: a semicolon before it. A colon after *in sequentibus*, so that Andrew's words are fenced. *Emmanuele: Quid ergo, hic erit*: "of Emmanuel. What then? Will this be".
 - **Question marks against the print** (this replaces PUNCTUATION KEPT AS PRINTED): dropped 0630C *derelinquetur terra?*; set 0637C *multiplicis experientiae*, 0638D *et sibi ipsi!*, 0639D *apertissime vera est* and *justum non est*. 0637C *remanere virgo* is an indirect question and keeps its stop.
 - 0637C and the head of II ix: "diverse", one spelling through the work.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0631B** *Sed quale, inquit, opprobrium*: a hearer asks: "But of what kind, says one, is the reproach?"
+- **0636D** *satisfacit pro Judaeo*: "suffices on the Jew's side".

@@ -128,3 +128,7 @@ X01: s262 *Chistianus* (0641B), seen; 1880 and our file *Christianus*. No marker
 - **0648B-C** *ille, iste*: "the patriarch, the prophet" for the pronouns. "The former, the latter" stood in the wrong order for an English reader.
 - **0649B** two questions the print closes with a stop have "?" (this replaces PUNCTUATION KEPT AS PRINTED); 0647A keeps its mark, since Richard asks.
 - **0651B** *non repetit quia antequam*: "does not resume it so: Because before he eats". **0651C** *potuisset* "could be known".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0640D** *ipsius*: Ahaz: "the king" named twice. **0641C** *a nobis*, **0648D** *nostra*: `[cj: a vobis]`, `[cj: vestra]` set, against R9: Hugo speaks of Richard's teaching (0650A *in hac vestra ... sententia*).
+- **0641D** *hoc posito, quod dico erit*: "this being laid down, will what I say be". **0646A** *cujus malitiam*: Pekah's. **0646C** reordered. **0648A** *nec*: "neither could they".

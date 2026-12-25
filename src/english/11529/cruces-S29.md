@@ -171,3 +171,10 @@ The tables at the head. ⚑ for the harmoniser: *liberatio* deliverance · *pius
 - **0613B** *vocali sub hac ... acceptione*: "under this acceptation of the word".
 - **0612C-D guillemets:** left where the print has them (style, Pattern 6). Jerome's words end at "married woman"; "Willingly, brothers ... a virgin untouched" is Richard. Only this crux tells the reader.
 - *animadvertere* "observe", *advertere* "notice", through the work (0610D).
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0602B-0603A** *Ecce, inquit*: the Jew whom Andrew reports, not Isaiah: "says the objector". *fidem facient* "will convince you".
+- **0603B** *a regionibus Assyriorum*: `[cj: a legionibus]` set (or *regibus*). **0605A** *contemptioso fine*: `[cj: contentioso fune]` set.
+- **0610D** *prius liberanda erat*: "their land", as 0628B says with the noun; "the house of Judah" withdrawn.
+- **0611D** *et ipsum ut, prout dicunt, hic proponitur*: `[cj:]` set: *ut* is put for *et*, as the example shows.
+- **0612C** Jerome's words end at *legisse* (0606A); a mark now says so.

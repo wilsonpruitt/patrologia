@@ -1,0 +1,1184 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6481,
+  "textIdno": 11529,
+  "title": "De Emmanuele",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "601",
+  "colLast": "666a",
+  "counts": {
+    "scripture": 126,
+    "fontes": 0,
+    "heads": 59,
+    "headnotes": 1,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "601a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Gen.24",
+      "refDisplay": "Gen. XXIV",
+      "column": "605b",
+      "chunk": 2
+    },
+    {
+      "refKey": "2Kgs.4",
+      "refDisplay": "IV Reg. IV",
+      "column": "605b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Deut.22",
+      "refDisplay": "Deut. XXII",
+      "column": "606b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isai. VII",
+      "column": "605c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.4",
+      "refDisplay": "Matth. IV",
+      "column": "605d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philip. II",
+      "column": "606c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Isai. VI",
+      "column": "607a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isai. VII",
+      "column": "607b",
+      "chunk": 2
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "607b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "607b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.8",
+      "refDisplay": "Isa., VIII",
+      "column": "609c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Isa.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa., VIII",
+      "antecedentColumn": "609c",
+      "ibidResolved": true,
+      "column": "609d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa., VII",
+      "column": "611d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth., I",
+      "column": "612d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Isa., VI.",
+      "column": "613b",
+      "chunk": 5
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II.",
+      "column": "613b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth., I",
+      "column": "613d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Exod.21",
+      "refDisplay": "Exod. XXI",
+      "column": "614a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "614c",
+      "chunk": 6
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "614c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "615a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "616a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.131",
+      "refDisplay": "Psal. CXXXI",
+      "column": "616a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.109",
+      "refDisplay": "Psal., CIX",
+      "column": "616d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "617b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III",
+      "column": "617c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "617d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III",
+      "column": "617d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II",
+      "column": "618d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.48",
+      "refDisplay": "Psal. XLVIII",
+      "column": "619a",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III",
+      "column": "619a",
+      "chunk": 7
+    },
+    {
+      "refKey": "Isa.26",
+      "refDisplay": "Isa. XXVI",
+      "column": "619b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Isa.56",
+      "refDisplay": "Isai. LVI",
+      "column": "619b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Isa.64",
+      "refDisplay": "Isa. LXIV; I Cor. II",
+      "column": "619b",
+      "chunk": 7
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "Isa. LXIV; I Cor. II",
+      "column": "619b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "619c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isai. VII",
+      "column": "622a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "622c",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I.",
+      "column": "622d",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. I.",
+      "antecedentColumn": "622d",
+      "ibidResolved": true,
+      "column": "622d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.88.49",
+      "refDisplay": "Isa. LXXXVIII.",
+      "refKeyPrinted": "Isa.88",
+      "corrected": true,
+      "correctionNote": "Migne prints (Isa. LXXXVIII.); the locus is Ps.88.49 (Vulgate numbering). Victorine B17, 2026-12-25.",
+      "column": "623b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "623c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Hos.13",
+      "refDisplay": "Ose. XIII",
+      "column": "624b",
+      "chunk": 9
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "624b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Hos.1",
+      "refDisplay": "Osee. I",
+      "column": "624c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "624c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.35",
+      "refDisplay": "Psal. XXXV",
+      "column": "624c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Luke.22",
+      "refDisplay": "Luc. XXII",
+      "column": "624c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "624d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Heb.5",
+      "refDisplay": "Hebr. V",
+      "column": "625a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Sir.1",
+      "refDisplay": "Eccli. I",
+      "column": "625a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Heb.2",
+      "refDisplay": "Hebr. II",
+      "column": "625c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Luke.23",
+      "refDisplay": "Luc. XXIII.",
+      "column": "626c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "Psal. LXVII.",
+      "column": "626c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Gen.3.5",
+      "refDisplay": "Gen. II",
+      "refKeyPrinted": "Gen.2",
+      "corrected": true,
+      "correctionNote": "Migne prints (Gen. II); the locus is Gen.3.5 (Vulgate numbering). Victorine B17, 2026-12-25.",
+      "column": "626d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "626d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Acts.1",
+      "refDisplay": "Act. I",
+      "column": "627a",
+      "chunk": 11
+    },
+    {
+      "refKey": "Heb.5",
+      "refDisplay": "Hebr. V",
+      "column": "627b",
+      "chunk": 11
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III.",
+      "column": "627d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII.",
+      "column": "628a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Dan.10",
+      "refDisplay": "Dan. X",
+      "column": "628c",
+      "chunk": 12
+    },
+    {
+      "refKey": "Dan.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Dan. X",
+      "antecedentColumn": "628c",
+      "ibidResolved": true,
+      "column": "628d",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.12",
+      "refDisplay": "Joan. XII",
+      "column": "628d",
+      "chunk": 12
+    },
+    {
+      "refKey": "Job.41",
+      "refDisplay": "Job XLI",
+      "column": "628d",
+      "chunk": 12
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "629a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. VII",
+      "antecedentColumn": "629a",
+      "ibidResolved": true,
+      "column": "629b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Jude.11",
+      "refDisplay": "Jud. XI",
+      "column": "629c",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "Joan. IV",
+      "column": "629d",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.12",
+      "refDisplay": "Joan. XII",
+      "column": "629d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Rev.20",
+      "refDisplay": "Apoc. XX",
+      "column": "630a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Rev.20",
+      "refDisplay": "ibid.",
+      "antecedent": "Apoc. XX",
+      "antecedentColumn": "630a",
+      "ibidResolved": true,
+      "column": "630a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Luke.8",
+      "refDisplay": "Luc. VIII",
+      "column": "630a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "630b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Isa.26",
+      "refDisplay": "Isa. XXVI",
+      "column": "631a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.48",
+      "refDisplay": "Psal. XLVIII",
+      "column": "631b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI; Isa. XXV",
+      "column": "632b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Isa.25",
+      "refDisplay": "Apoc. XXI; Isa. XXV",
+      "column": "632b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philip. III.",
+      "column": "632d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "634a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Exod.12",
+      "refDisplay": "Exod. XII; Joan. XIX",
+      "column": "635d",
+      "chunk": 15
+    },
+    {
+      "refKey": "John.19",
+      "refDisplay": "Exod. XII; Joan. XIX",
+      "column": "635d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth. I",
+      "column": "636a",
+      "chunk": 15
+    },
+    {
+      "refKey": "2Kgs.16",
+      "refDisplay": "IV Reg. XVI",
+      "column": "638c",
+      "chunk": 16
+    },
+    {
+      "refKey": "2Kgs.16",
+      "refDisplay": "ibid.",
+      "antecedent": "IV Reg. XVI",
+      "antecedentColumn": "638c",
+      "ibidResolved": true,
+      "column": "638c",
+      "chunk": 16
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "642a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Matt.16",
+      "refDisplay": "Matth. XVI",
+      "column": "642d",
+      "chunk": 18
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "643a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "645d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Ezek.14.14",
+      "refDisplay": "Ezech. IV",
+      "refKeyPrinted": "Ezek.4",
+      "corrected": true,
+      "correctionNote": "Migne prints (Ezech. IV); the locus is Ezek.14.14 (Vulgate numbering). Victorine B17, 2026-12-25.",
+      "column": "646d",
+      "chunk": 20
+    },
+    {
+      "refKey": "Luke.17",
+      "refDisplay": "Luc. XVII.",
+      "column": "647a",
+      "chunk": 20
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "647b",
+      "chunk": 20
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "648c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "648c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Dan.9",
+      "refDisplay": "Dan. IX",
+      "column": "648d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II",
+      "column": "652c",
+      "chunk": 23
+    },
+    {
+      "refKey": "Heb.5",
+      "refDisplay": "Hebr. V",
+      "column": "653b",
+      "chunk": 23
+    },
+    {
+      "refKey": "Dan.10",
+      "refDisplay": "Dan. X",
+      "column": "653d",
+      "chunk": 23
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "654a",
+      "chunk": 23
+    },
+    {
+      "refKey": "2Cor.1",
+      "refDisplay": "II Cor. I",
+      "column": "655c",
+      "chunk": 24
+    },
+    {
+      "refKey": "Isa.45",
+      "refDisplay": "Isa. XLV",
+      "column": "657a",
+      "chunk": 24
+    },
+    {
+      "refKey": "Ps.44",
+      "refDisplay": "Psal. XLIV",
+      "column": "657b",
+      "chunk": 24
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "657d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. VII",
+      "antecedentColumn": "657d",
+      "ibidResolved": true,
+      "column": "657d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Luke.22",
+      "refDisplay": "Luc. XXII",
+      "column": "658a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.44",
+      "refDisplay": "Psal. XLIV",
+      "column": "659a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "659b",
+      "chunk": 25
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Luc. I",
+      "antecedentColumn": "659b",
+      "ibidResolved": true,
+      "column": "659c",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV",
+      "column": "659d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.115",
+      "refDisplay": "Psal. CXV",
+      "column": "659d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV",
+      "column": "659d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Isa.4",
+      "refDisplay": "Isa. IV",
+      "column": "659d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "660a",
+      "chunk": 26
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "660b",
+      "chunk": 26
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "661b",
+      "chunk": 26
+    },
+    {
+      "refKey": "Matt.17.5",
+      "refDisplay": "Matth. VII",
+      "refKeyPrinted": "Matt.7",
+      "corrected": true,
+      "correctionNote": "Migne prints (Matth. VII); the locus is Matt.17.5 (Vulgate numbering). Victorine B17, 2026-12-25.",
+      "column": "661c",
+      "chunk": 26
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "661d",
+      "chunk": 26
+    },
+    {
+      "refKey": "Ps.45",
+      "refDisplay": "Psal. XLV",
+      "column": "662d",
+      "chunk": 27
+    },
+    {
+      "refKey": "Ps.45",
+      "refDisplay": "Psal. XLV",
+      "column": "663a",
+      "chunk": 27
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV.",
+      "column": "663a",
+      "chunk": 27
+    },
+    {
+      "refKey": "Ps.140",
+      "refDisplay": "Psal. CXL",
+      "column": "663b",
+      "chunk": 27
+    },
+    {
+      "refKey": "Deut.6",
+      "refDisplay": "Deut. VI; Matth. XXII; Luc. X",
+      "column": "663d",
+      "chunk": 27
+    },
+    {
+      "refKey": "Matt.22",
+      "refDisplay": "Deut. VI; Matth. XXII; Luc. X",
+      "column": "663d",
+      "chunk": 27
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Deut. VI; Matth. XXII; Luc. X",
+      "column": "663d",
+      "chunk": 27
+    },
+    {
+      "refKey": "Rom.6",
+      "refDisplay": "Rom. VI",
+      "column": "664c",
+      "chunk": 27
+    },
+    {
+      "refKey": "Rom.7",
+      "refDisplay": "Rom. VII",
+      "column": "664c",
+      "chunk": 27
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "DE EMMANUELE LIBRI DUO.",
+      "column": "601",
+      "chunk": 0,
+      "en": "ON EMMANUEL, TWO BOOKS."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "601",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "OBJECTIONES MAGISTRI ANDREAE Secundum quod Judaei solent nobis opponere de nostro Emmanuele.",
+      "column": "601",
+      "chunk": 1,
+      "en": "OBJECTIONS OF MASTER ANDREW According to what the Jews are wont to object to us concerning our Emmanuel."
+    },
+    {
+      "la": "VERBA HIERONYMI.",
+      "column": "604d",
+      "chunk": 2,
+      "en": "THE WORDS OF JEROME."
+    },
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "606b",
+      "chunk": 2,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Refellitur Judaeorum sententia et Christianorum confirmatur.",
+      "column": "606b",
+      "chunk": 2,
+      "en": "CHAPTER I. The opinion of the Jews is refuted, and that of the Christians confirmed."
+    },
+    {
+      "la": "CAPUT II. Quae sunt illa quae nobis solent Judaei, vel judaizantes opponere ad ea quae sentimus de nostro Emmanuele.",
+      "column": "607b",
+      "chunk": 3,
+      "en": "CHAPTER II. What are the things that the Jews, or the judaizers, are wont to object to us, against what we hold of our Emmanuel."
+    },
+    {
+      "la": "CAPUT III. Quomodo Judaei putant totum quod dicitur de Emmanuele intelligi debere de filio prophetissae.",
+      "column": "608b",
+      "chunk": 3,
+      "en": "CHAPTER III. How the Jews think that the whole of what is said of Emmanuel ought to be understood of the son of the prophetess."
+    },
+    {
+      "la": "CAPUT IV. Quam impudens omnino hoc loco videatur Judaeorum assertio.",
+      "column": "608d",
+      "chunk": 3,
+      "en": "CHAPTER IV. How altogether shameless the assertion of the Jews seems in this place."
+    },
+    {
+      "la": "CAPUT V. Quomodo propriae objectionis argumentis refellitur sententia Judaicae assertionis.",
+      "column": "610a",
+      "chunk": 4,
+      "en": "CHAPTER V. How by the arguments of their own objection the opinion of the Jewish assertion is refuted."
+    },
+    {
+      "la": "CAPUT VI. Quomodo ex beati Hieronymi responsione sufficienter refellitur quod nobis opponunt de virgine.",
+      "column": "612b",
+      "chunk": 5,
+      "en": "CHAPTER VI. How from the answer of blessed Jerome that is sufficiently refuted which they object to us concerning the virgin."
+    },
+    {
+      "la": "CAPUT VII. Quomodo Christiani confutandi sunt qui in Isaiae verbis de sententiae nostrae veritate diffidunt.",
+      "column": "613b",
+      "chunk": 5,
+      "en": "CHAPTER VII. How those Christians are to be confuted who in the words of Isaiah distrust the truth of our opinion."
+    },
+    {
+      "la": "CAPUT VIII. Quomodo ad ea quae dicuntur de nostro Emmanuele circumstantia litterae videtur non reclamare sed acclamare.",
+      "column": "614b",
+      "chunk": 6,
+      "en": "CHAPTER VIII. How the context of the letter seems not to cry out against the things that are said of our Emmanuel, but to cry out in their support."
+    },
+    {
+      "la": "CAPUT IX. De his quae ad signi commendationem pertinere videntur, a quo, quare, vel qualibus detur.",
+      "column": "615d",
+      "chunk": 6,
+      "en": "CHAPTER IX. On the things that seem to pertain to the commendation of the sign, by whom, why, or to what sort of men it is given."
+    },
+    {
+      "la": "CAPUT X. Quomodo ex signi qualitate perpenditur quod tollendae primae praevaricationis causa datum videatur.",
+      "column": "617a",
+      "chunk": 7,
+      "en": "CHAPTER X. How from the quality of the sign it is perceived that it seems to have been given for the sake of removing the first transgression."
+    },
+    {
+      "la": "CAPUT XI. Quomodo ex prima praevaricatione triplex damnum, et secundum damnum triplex, triplex promissum, et item secundum triplicem promissionem triplex signum.",
+      "column": "618c",
+      "chunk": 7,
+      "en": "CHAPTER XI. How from the first transgression there is a threefold loss, and according to the threefold loss, a threefold promise, and likewise according to the threefold promise a threefold sign."
+    },
+    {
+      "la": "CAPUT XII. De signo recuperandae incorruptibilitatis.",
+      "column": "619c",
+      "chunk": 8,
+      "en": "CHAPTER XII. On the sign of incorruptibility to be recovered."
+    },
+    {
+      "la": "CAPUT XIII. De signo recuperandae dignitatis.",
+      "column": "621d",
+      "chunk": 9,
+      "en": "CHAPTER XIII. On the sign of dignity to be recovered."
+    },
+    {
+      "la": "CAPUT XIV. De signo recuperandae felicitatis.",
+      "column": "623c",
+      "chunk": 9,
+      "en": "CHAPTER XIV. On the sign of happiness to be recovered."
+    },
+    {
+      "la": "CAPUT XV. Ad quam humilem scientiam Deus propter hominem descendit, qui et bonorum et malorum nostrorum experientiam suscepit.",
+      "column": "624d",
+      "chunk": 10,
+      "en": "CHAPTER XV. To how lowly a knowledge God descended for the sake of man, who took upon himself the experience both of our goods and of our evils."
+    },
+    {
+      "la": "CAPUT XVI. Quod per humilem illam quam suscepit supereminentis scientiae plenitudinem naturae nostrae acquisivit.",
+      "column": "626b",
+      "chunk": 11,
+      "en": "CHAPTER XVI. That through that lowly knowledge which he took upon himself he acquired for our nature the fullness of a supereminent knowledge."
+    },
+    {
+      "la": "CAPUT XVII. Quod in passione nostri Emmanuelis multi captivati sunt ex spiritibus malignis.",
+      "column": "628a",
+      "chunk": 12,
+      "en": "CHAPTER XVII. That in the passion of our Emmanuel many of the malignant spirits were taken captive."
+    },
+    {
+      "la": "CAPUT XVIII. Quid in signum generalis damnationis in Christi passione inchoata est quaedam captivitas daemonum, sicut in Christi ascensione glorificatio resurgentium.",
+      "column": "629d",
+      "chunk": 13,
+      "en": "CHAPTER XVIII. That for a sign of the general damnation a certain captivity of the demons was begun in the passion of Christ, just as in the ascension of Christ the glorification of those who rise again."
+    },
+    {
+      "la": "CAPUT XIX. Quod ex incarnatione nostri Emmanuelis factus est Deus quasi unus ex nobis.",
+      "column": "631a",
+      "chunk": 13,
+      "en": "CHAPTER XIX. That from the incarnation of our Emmanuel God has been made as one of us."
+    },
+    {
+      "la": "CAPUT XX. Quod homo factus est velut Deus, et quod homo verus factus est verus Deus.",
+      "column": "632a",
+      "chunk": 13,
+      "en": "CHAPTER XX. That man has been made as God, and that true man has been made true God."
+    },
+    {
+      "la": "CAPUT XXI Quod sit versum in materiam laudis, illud opprobrium exprobantis; ecce Adam factus est quasi unus ex nobis.",
+      "column": "632c",
+      "chunk": 14,
+      "en": "CHAPTER XXI That the reproach of him who upbraids has been turned into matter for praise; behold, Adam has been made as one of us."
+    },
+    {
+      "la": "LIBER SECUNDUS In quo introducuntur Hugo et Richardus altercantes",
+      "column": "634b",
+      "chunk": 14,
+      "en": "BOOK TWO In which Hugo and Richard are brought in disputing"
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "634b",
+      "chunk": 14,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Praelibatio materiae de qua agitur in hoc opere.",
+      "column": "633d",
+      "chunk": 14,
+      "en": "CHAPTER I. A foretaste of the matter that is treated in this work."
+    },
+    {
+      "la": "CAPUT II. Quod dicta prophetia non possit veraciter intelligi, nisi de sola beata Virgine Maria.",
+      "column": "635b",
+      "chunk": 15,
+      "en": "CHAPTER II. That the said prophecy cannot be truly understood, except of the blessed Virgin Mary alone."
+    },
+    {
+      "la": "CAPUT III. Post datam rationem quae satisfaciat Christiano, datur et alia quae satisfacere debeat Judaeo.",
+      "column": "637b",
+      "chunk": 15,
+      "en": "CHAPTER III. After a reason has been given that satisfies a Christian, another too is given that ought to satisfy a Jew."
+    },
+    {
+      "la": "CAPUT IV. Quomodo auctoritas libri Regum convincit quod partus virginis tollendi timoris gratia datus non sit.",
+      "column": "638a",
+      "chunk": 16,
+      "en": "CHAPTER IV. How the authority of the book of Kings proves that the birth from the virgin was not given for the sake of removing fear."
+    },
+    {
+      "la": "CAPUT V. Quomodo cavillatorum controversia sit sibi ipsi contraria.",
+      "column": "639a",
+      "chunk": 16,
+      "en": "CHAPTER V. How the controversy of the cavilers is contrary to itself."
+    },
+    {
+      "la": "CAPUT VI. Quomodo rationes sub Judaeorum nomine positae videntur sibi contrariae.",
+      "column": "640a",
+      "chunk": 17,
+      "en": "CHAPTER VI. How the reasons set down under the name of the Jews seem contrary to themselves."
+    },
+    {
+      "la": "CAPUT VII. Cujus rei signum convenienter dici possit partus quem Dominus proponit.",
+      "column": "641b",
+      "chunk": 18,
+      "en": "CHAPTER VII. Of what thing the birth which the Lord sets forth can fittingly be called the sign."
+    },
+    {
+      "la": "CAPUT VIII. Unde perpendi possit in cujus rei signum datum non sit, vel quomodo sit illis datum a quibus nunquam est visum.",
+      "column": "643a",
+      "chunk": 19,
+      "en": "CHAPTER VIII. Whence it can be perceived of what thing the sign was not given, or how it was given to those by whom it was never seen."
+    },
+    {
+      "la": "CAPUT IX. Quod electio boni soleat diversis modis accipi.",
+      "column": "644b",
+      "chunk": 19,
+      "en": "CHAPTER IX. That the choice of good is wont to be taken in diverse manners."
+    },
+    {
+      "la": "CAPUT X. Unde perpendi possit quod de regibus Rasim, et Phacee, dictum non sit: Derelinquetur terra a facie duorum regum suorum.",
+      "column": "645a",
+      "chunk": 19,
+      "en": "CHAPTER X. Whence it can be perceived that it was not said of the kings Rezin, and Pekah: The land will be forsaken from the face of its two kings."
+    },
+    {
+      "la": "CAPUT XI. Quod in his duobus regibus non illos duos qui in regno Israel adhuc supererant intelligere debemus.",
+      "column": "645d",
+      "chunk": 20,
+      "en": "CHAPTER XI. That in these two kings we ought not to understand those two who still remained in the kingdom of Israel."
+    },
+    {
+      "la": "CAPUT XII. Quod in duobus regibus non intelliguntur duae personae tantum, sed gemina series regum secundum geminum regnandi modum.",
+      "column": "646d",
+      "chunk": 20,
+      "en": "CHAPTER XII. That in the two kings are understood not two persons only, but a twofold series of kings according to a twofold manner of reigning."
+    },
+    {
+      "la": "CAPUT XIII. Quomodo defectus Israelitici regni praedicitur, vel qua ex causa ad alienigenam transfertur.",
+      "column": "647c",
+      "chunk": 20,
+      "en": "CHAPTER XIII. How the failing of the kingdom of Israel is foretold, or from what cause it is transferred to an alien."
+    },
+    {
+      "la": "CAPUT XIV. Defectus Israelitici regni, et adventus Emmanuelis nostri, quomodo possunt alteruter ex altero perpendi.",
+      "column": "648a",
+      "chunk": 21,
+      "en": "CHAPTER XIV. How the failing of the kingdom of Israel, and the coming of our Emmanuel, can be perceived each from the other."
+    },
+    {
+      "la": "CAPUT XV. Quomodo concordet electio temporis cum qualitate personae adventantis.",
+      "column": "649a",
+      "chunk": 21,
+      "en": "CHAPTER XV. How the choice of the time agrees with the quality of the person who comes."
+    },
+    {
+      "la": "CAPUT XVI. Quod ab hora conceptionis suae coepit bonorum et malorum nostrorum experientiam capere et habere.",
+      "column": "650a",
+      "chunk": 22,
+      "en": "CHAPTER XVI. That from the hour of his conception he began to take and to have the experience of our goods and evils."
+    },
+    {
+      "la": "CAPUT XVII. Quod illum dicendi modum propheta elegit, qui ad occultandum sacramentum convenientior fuit.",
+      "column": "651b",
+      "chunk": 22,
+      "en": "CHAPTER XVII. That the prophet chose that manner of speaking, which was more suitable for concealing the sacrament."
+    },
+    {
+      "la": "CAPUT XVIII. Quomodo Jesus intelligitur non solum aetate, verum etiam sapientia profecisse.",
+      "column": "652c",
+      "chunk": 23,
+      "en": "CHAPTER XVIII. How Jesus is understood to have advanced not only in age, but in wisdom also."
+    },
+    {
+      "la": "CAPUT XIX. Quid in dictis duobus juxta allegoriam intelligere debeamus.",
+      "column": "653c",
+      "chunk": 23,
+      "en": "CHAPTER XIX. What we ought to understand in the said two according to allegory."
+    },
+    {
+      "la": "CAPUT XX. Quod oportet, si fieri posset, hanc materiam semper prae oculis habere, et in ejus admirationem jugi occupatione animos suspendere.",
+      "column": "654d",
+      "chunk": 23,
+      "en": "CHAPTER XX. That we ought, if it could be done, to have this matter always before our eyes, and in wonder at it to hold our spirits suspended with unceasing occupation."
+    },
+    {
+      "la": "CAPUT XXI. Quid mystice intelligendum sit de butyro, vel quae sit ejusmodi cibi comestio.",
+      "column": "655a",
+      "chunk": 24,
+      "en": "CHAPTER XXI. What is to be understood mystically of the butter, or what the eating of food of this kind is."
+    },
+    {
+      "la": "CAPUT XXII. Quomodo in butyro summa et intima suavitas intelligi possit, vel unde hic cibus Emmanueli nostro abundarit.",
+      "column": "655d",
+      "chunk": 24,
+      "en": "CHAPTER XXII. How in butter the highest and inmost pleasantness can be understood, or whence this food abounded for our Emmanuel."
+    },
+    {
+      "la": "CAPUT XXIII. De spirituali, et summae dulcedinis melle, et quod ejusmodi cibo Emmanuel satiatus sit ab hora conceptionis suae.",
+      "column": "656d",
+      "chunk": 24,
+      "en": "CHAPTER XXIII. On the honey that is spiritual, and of the highest sweetness, and that Emmanuel was sated with food of this kind from the hour of his conception."
+    },
+    {
+      "la": "CAPUT XXIV. Quomodo Emmanuel ex accepta beatitudine confirmatus sit in omni bonitate.",
+      "column": "657c",
+      "chunk": 25,
+      "en": "CHAPTER XXIV. How Emmanuel was confirmed in all goodness from the blessedness that he had received."
+    },
+    {
+      "la": "CAPUT XXV. Quomodo Deus beatam Virginem mirificaverit, quae talem fructum facere meruit.",
+      "column": "659b",
+      "chunk": 25,
+      "en": "CHAPTER XXV. How God made wondrous the blessed Virgin, who merited to bear such a fruit."
+    },
+    {
+      "la": "CAPUT XXVI. Quod nisi ad plenum purgata fuisset, talem fructum facere non posset.",
+      "column": "659d",
+      "chunk": 26,
+      "en": "CHAPTER XXVI. That, unless she had been purged to the full, she could not have borne such a fruit."
+    },
+    {
+      "la": "CAPUT XXVII. Quod ante Emmanuelis conceptum liberata sit a gemina radice vitiorum omnium.",
+      "column": "661b",
+      "chunk": 26,
+      "en": "CHAPTER XXVII. That before the conception of Emmanuel she was delivered from the twofold root of all the vices."
+    },
+    {
+      "la": "CAPUT XXVIII. Quod solum illud remansit in Virgine quod erat ad poenam; illud recessit, quod erat ad culpam.",
+      "column": "662a",
+      "chunk": 26,
+      "en": "CHAPTER XXVIII. That in the Virgin that alone remained which was for punishment; that withdrew, which was for fault."
+    },
+    {
+      "la": "CAPUT XXIX. Quod Emmanuelis nostri puerpera in omni fuerit virtutum consummatione perfecta.",
+      "column": "662d",
+      "chunk": 27,
+      "en": "CHAPTER XXIX. That the childbearer of our Emmanuel was perfect in every consummation of the virtues."
+    },
+    {
+      "la": "CAPUT XXX. Quod dicta puerpera in omni dono quod acceperat videtur consummata, pariter et confirmata.",
+      "column": "663d",
+      "chunk": 27,
+      "en": "CHAPTER XXX. That the said childbearer seems to have been consummated, and equally confirmed, in every gift that she had received."
+    },
+    {
+      "la": "CAPUT XXXI. Quod prae caeteris sanctis hoc singulariter habuit, quod a vitiis quidem nec impugnari potuit.",
+      "column": "664b",
+      "chunk": 27,
+      "en": "CHAPTER XXXI. That beyond the other saints she had this singularly, that she could not even be assailed by the vices."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…dicit; nam dicit sacerdotem summum, et sacerdotem sacerdotum. Sed et hoc loco debemus intelligere alma, hoc nomen non simpliciter, nec nisi per expressionem virginem significare. Denique B. Hieronymus",
+      "en": "…im the highest priest, and the priest of priests. But in this place too we ought to understand *alma*, this name, not to signify virgin simply, nor except by way of expression. Finally, blessed Jerome",
+      "column": "612c",
+      "chunk": 5
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}
