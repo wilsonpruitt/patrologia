@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S16, B15 Benjamin minor, chunks 0000-0004. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint. Depth 'read': every line read by eye on both copies against our Latin, for sense, pointing and doubtful words; not a word-by-word collation (setup had made that for words and letters on s262).",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b6/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b6/u0196",
+  "page_map": "translate/victorine-b6/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0001A",
+      "to": "0002D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0001",
+      "source": "s262 c0001.png in three whole-width strips by eye, columns 1/2 by position (title page, no corner numbers); u0196 c0001.png read by eye beside it",
+      "found": "Title block and ch. I-II. Agrees with our file. 0002C diligere, parentes; propria quaeque relinquere: semicolon after parentes on both copies. 0002B two questions closed with a stop. No foot note."
+    },
+    {
+      "from": "0003A",
+      "to": "0004D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0003",
+      "source": "s262 c0003.png in three whole-width strips by eye, corners 3/4; u0196 c0003.png read by eye beside it",
+      "found": "Ch. II end-V. Agrees with our file; the stop after requiratur (0003D) is worn away in s262, present in 1880. No foot note."
+    },
+    {
+      "from": "0005A",
+      "to": "0006D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0005",
+      "source": "s262 c0005.png in three whole-width strips by eye, corners 5/6; u0196 c0005.png read by eye beside it",
+      "found": "Ch. V-VIII. tumulenta (0005C), carnalium delectationem cibos (0005B), perstrepentium cogitationum ... patimur (0005D), possunt esse ordinati, modo inordinati (0006B-C), quando illud est ad quod (0006B): all plain on both copies. No foot note."
+    },
+    {
+      "from": "0007A",
+      "to": "0008D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0007",
+      "source": "s262 c0007.png in three whole-width strips by eye, corners 7/8; u0196 c0007.png read by eye beside it",
+      "found": "Ch. VIII end-XII. quae novit (0008C), qui semper (0008D) plain on both copies. No foot note."
+    },
+    {
+      "from": "0009A",
+      "to": "0010D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0009",
+      "source": "s262 c0009.png in three whole-width strips by eye, corners 9/10; u0196 c0009.png read by eye beside it",
+      "found": "Ch. XII-XV. cognoverit? (0009B), nostra, Si (0009B; 1880 nostra. Si), mala nostra; ut pie ignoscat, (0009B, both), (Gen. XXIX) (0009D) plain. No foot note."
+    },
+    {
+      "from": "0011A",
+      "to": "0012D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0011",
+      "source": "s262 c0011.png in three whole-width strips by eye, corners 11/12; u0196 c0011.png read by eye beside it",
+      "found": "Ch. XV-XVIII. altera educit (0011D) plain on both copies. No foot note."
+    },
+    {
+      "from": "0013A",
+      "to": "0014D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0013",
+      "source": "s262 c0013.png in three whole-width strips by eye, corners 13/14; u0196 c0013.png read by eye beside it",
+      "found": "Ch. XVIII end-XXI. Dan in judicium vocat (0013D) plain on both copies (the j of judicium is broken in s262); (Mich. I.) (0014A); et cogitationibus castigare (0014B) plain. No foot note."
+    },
+    {
+      "from": "0015A",
+      "to": "0016A",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0015",
+      "source": "s262 c0015.png in three whole-width strips by eye, corners 15/16; u0196 c0015.png read by eye beside it",
+      "found": "Ch. XXI end-XXII. de quo solo dubitatur (0015A) plain in s262; 1880 ne quo solo. Below 0016A S17's. No foot note."
+    }
+  ]
+}
