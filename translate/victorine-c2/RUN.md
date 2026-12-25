@@ -6,7 +6,7 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.33 | S57 .37 S58 .38 S59 .45 | | | |
+| 0.33 | S57 .37 S58 .38 S59 .45 S61 .39 | | | |
 
 - **SETUP, first pass DONE** (Sonnet, 0.14M; `SETUP.md`): 56 chunks, ten stints S57-S66, 2 foot notes, 46 patches, 300 of 707 flags viewed, cols 41-80 line by line. RULINGs YES. The author: one encyclopaedia page only; more to be read before the About. **Second pass (Sonnet; cols 81-174A): RUNNING.**
 - Plan: S57 alone; then S58, S59, S60; then S61, S62, S63; then S64, S65, S66 (S66 is short: one agent may take S65 and S66).
@@ -14,4 +14,5 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 - **SETUP, second pass DONE** (Sonnet, 0.19M; `SETUP2.md`): cols 81-174A line by line; 14 patches, 33 new flags. Coordinator saw 0149D *de praeteritis dolere*, 0135B *datum*, 0162D *earum* on the plate: right.
 - **S58 DONE** (0.38M; 0006-0010; 4 `[sic:]`, 6 `[cj:]`). Coordinator read 0010 whole and half of 0008: right, "wills" and "wills to be" apart throughout, no negative lost. Markers CONFIRMED. *universitas* "universe" (*universitas creaturae* "the whole of creation"), *approbare* "approve" of the will, "prove" of an argument: YES. **For the harmoniser: 0067A set `[cj:]` *et quod etiam contra ejus voluntatem fit* / *quod etiam* (the intruded *et* leaves *non fiat* without its subject and loses the paradox).**
 - **S59 DONE** (0.45M; 0011-0016; 2 `[sic:]`, 4 `[cj:]`, 2 `[var:]`; 3 pending patches). Coordinator read 0012 and 0015 against the Latin: right, *aliud / alius*, *aliquem hominem / hominem* and "as man" exact, no negative lost. Markers CONFIRMED (72B stays). *concedere* "grant" (harmoniser: S57's two "concede" in 0003), *defectus* defects, 76A, 80B crux only: YES. **Found: TEI 10943 (PL 171, *Tractatus theologicus*, printed under Hildebert) is the same text with variants: a second witness.**
-- **S60, S61, S62 RUNNING.**
+- **S61 DONE** (0.39M; 0025-0030; 2 `[sic:]`, 4 `[cj:]`, 4 `[var:]`; no patch; 10943 bears out all six). Coordinator read 0027 and 0029: right, *vitium / actus*, *actu / reatu* plain, no negative lost. Markers CONFIRMED. *vitium* "flaw" against act and of nature: YES (S60's 95B to follow, harmoniser). 101C, 97B, 104B crux only. *fortitudo* strength.
+- **S60, S62, S63 RUNNING.**

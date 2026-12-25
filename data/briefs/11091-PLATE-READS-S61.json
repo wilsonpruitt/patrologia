@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S61, C2 Summa sententiarum, chunks 0025-0030. b54 = the 1854 printing, which our file follows. The 1879 impression (u0176) opened by eye only in strips, at 96D, 97B, 101B, 101C, 101D, 103B, 103D, 105D, 106A, 108C.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c2/b54",
+  "second_witness": "raw/scans/victorine-c2/u0176 (strips)",
+  "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0096C",
+      "to": "0096D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0095 (right column from ch. VI)",
+      "source": "b54 c0095.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *ubi elatio* plain. No foot note."
+    },
+    {
+      "from": "0097A",
+      "to": "0098D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0097",
+      "source": "b54 c0097.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *haec maxima erat*: the *a* touched by a reader's pen; read *erat*, as 1879. No foot note."
+    },
+    {
+      "from": "0099A",
+      "to": "0100D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0099",
+      "source": "b54 c0099.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. Nothing. No foot note."
+    },
+    {
+      "from": "0101A",
+      "to": "0102D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0101",
+      "source": "b54 c0101.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *plenitudo sapientiae*, *de passione*, *fuerit inclinatur* plain. No foot note."
+    },
+    {
+      "from": "0103A",
+      "to": "0104D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0103",
+      "source": "b54 c0103.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *Filii Dei* plain; *alioquin* set as one word, parted by a reader's stroke; no stop after *non habet*. The comma after *ex nobis* (103D) is ink. No foot note."
+    },
+    {
+      "from": "0105A",
+      "to": "0106D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0105",
+      "source": "b54 c0105.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *Sic omnes*, *in illa natura* plain. Foot: signature line only. No foot note."
+    },
+    {
+      "from": "0107A",
+      "to": "0108D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0107",
+      "source": "b54 c0107.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *scilicet sicut solemus* plain. No foot note."
+    },
+    {
+      "from": "0109A",
+      "to": "0110A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0109 (to the end of ch. XII)",
+      "source": "b54 c0109.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *Rom. x*, *Propterea* plain. No foot note."
+    }
+  ]
+}
