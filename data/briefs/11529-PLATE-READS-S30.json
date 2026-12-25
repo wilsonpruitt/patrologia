@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S30, Victorine bundle B17, De Emmanuele, chunks 0006-0010. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b8/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b8/u0196",
+  "page_map": "translate/victorine-b8/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0614B",
+      "to": "0614D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0613",
+      "source": "s262 c0613.png read whole height by eye in single-column crops, corners checked; u0196 c0613.png read by eye beside it",
+      "found": "Words and points as our file, from CAPUT VIII to the foot; the upper part and col. 613 are S29's. The point after concipiet (614D) is worn, a comma in 1880. No foot note."
+    },
+    {
+      "from": "0615A",
+      "to": "0616D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0615",
+      "source": "s262 c0615.png read whole height by eye in single-column crops, corners checked; u0196 c0615.png read by eye beside it",
+      "found": "Words and points as our file. 616B Dominus dabit, ipse. No foot note. 1880: simultatione, sigum, In quod."
+    },
+    {
+      "from": "0617A",
+      "to": "0618D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0617",
+      "source": "s262 c0617.png read whole height by eye in single-column crops, corners checked; u0196 c0617.png read by eye beside it",
+      "found": "Words and points as our file. 617A rei; 618A fragiliori fortior. No foot note. 1880: regi, dicitur, a converso."
+    },
+    {
+      "from": "0619A",
+      "to": "0620D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0619",
+      "source": "s262 c0619.png read whole height by eye in single-column crops, corners checked; u0196 c0619.png read by eye beside it",
+      "found": "Words and points as our file. 619D praecipitur; 620C concupiscientia, quam; 620D partes. No foot note. 1880 the same in all four."
+    },
+    {
+      "from": "0621A",
+      "to": "0622D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0621",
+      "source": "s262 c0621.png read whole height by eye in single-column crops, corners checked; u0196 c0621.png read by eye beside it",
+      "found": "Words and points as our file. 622C Verbum factum est, without caro, 1880 too. No foot note. 1880: cum for eum."
+    },
+    {
+      "from": "0623A",
+      "to": "0624D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0623",
+      "source": "s262 c0623.png read whole height by eye in single-column crops, corners checked; u0196 c0623.png read by eye beside it",
+      "found": "Words and points as our file. 623A quoquot; 623B locator Isa. LXXXVIII. No foot note. 1880: quotquot, cum puerum."
+    },
+    {
+      "from": "0625A",
+      "to": "0626B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0625",
+      "source": "s262 c0625.png read whole height by eye in single-column crops, corners checked; u0196 c0625.png read by eye beside it",
+      "found": "Words and points as our file, to descendisse; the rest of col. 626 is S31's. 625A omnis; 626B primus. No foot note seen. 1880: omnia, prius, experentiam, cognoscitur comparatione."
+    }
+  ]
+}

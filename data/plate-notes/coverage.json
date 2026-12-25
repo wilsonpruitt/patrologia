@@ -2355,11 +2355,11 @@
    "series": "pl",
    "volume": 176,
    "tier": 2,
-   "coverage": "spot",
+   "coverage": "full",
    "notes_recovered": 0,
    "notes_placed": 0,
    "columns": "0617-0680D",
-   "method": "Plate spot check at setup, 2026-12-25 (Sonnet setup B16, translate/victorine-b7/SETUP.md + FOOT-INVENTORY.tsv): original 1854 printing (bim1854v176, p=(col+1)/2) rendered at 300 dpi for ALL 32 pages (617-680); every page seen at overview scale on four contact sheets (8 pages each) and pages 617-626 (5 pages) in three whole-width strips each; corner numbers machine-read on 7 of 32 pages and read by eye on 617 and 679 on b54 and on 617, 649, 679 of the three reprints (the other b54 pages identified by the map and by text agreement); automated small-type detector (small.py) run over all 32 pages (flags only on ordinary inline citations and body lines, none on foot text); reprints u0176, u176, g05 seen at corner checks (617, 649, 679) and on zooms of the lacuna sites. Result: no foot-of-page conjecture notes, no asterisks, no Forte/al. variants on any page seen; only inline Scripture locators (129, kept as [n:] by the chunker). Pages 627-679 were not seen whole-width at reading scale, so the zero is a checked zero by overview and detector, not a full reading. No figure of the ark is printed (see FOOT-INVENTORY.tsv)."
+   "method": "2026-12-25: ALL 32 pages then read whole at native size on b54, word, letter and foot, by the translating stints S24-S27 (data/briefs/11072-PLATE-READS-S*.json, depth full): no foot note. Before that: Plate spot check at setup, 2026-12-25 (Sonnet setup B16, translate/victorine-b7/SETUP.md + FOOT-INVENTORY.tsv): original 1854 printing (bim1854v176, p=(col+1)/2) rendered at 300 dpi for ALL 32 pages (617-680); every page seen at overview scale on four contact sheets (8 pages each) and pages 617-626 (5 pages) in three whole-width strips each; corner numbers machine-read on 7 of 32 pages and read by eye on 617 and 679 on b54 and on 617, 649, 679 of the three reprints (the other b54 pages identified by the map and by text agreement); automated small-type detector (small.py) run over all 32 pages (flags only on ordinary inline citations and body lines, none on foot text); reprints u0176, u176, g05 seen at corner checks (617, 649, 679) and on zooms of the lacuna sites. Result: no foot-of-page conjecture notes, no asterisks, no Forte/al. variants on any page seen; only inline Scripture locators (129, kept as [n:] by the chunker). Pages 627-679 were not seen whole-width at reading scale, so the zero is a checked zero by overview and detector, not a full reading. No figure of the ark is printed (see FOOT-INVENTORY.tsv)."
   },
   {
    "idno": "11087",
