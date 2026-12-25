@@ -1,0 +1,1146 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11529, applied by chunk-work.mjs BEFORE the transform, in order. 2026-12-25 Victorine tier B run 17 setup (translate/victorine-b8/SETUP.md): plate-vs-TEI letter fixes (s262 decides; the 1880 reprints only vote), Hebrew restored from the plate, the title block, and a paragraph break before each speaker label of Book II so every turn of the dialogue is its own paragraph. Faults that s262 itself prints are NOT patched (SETUP.md); neither are reprint-only variants.",
+    "patches": [
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0602B",
+            "find": "adhibuit et dues quibus",
+            "replace": "adhibuit et ducs quibus",
+            "why": "PLATE s262 (enlarged x1.6) prints ducs qui-/bus (Migne's own misprint for duos; u0196, g104 print duos quibus). Our TEI dues is neither. Patched to the plate's letters, crux for the stint (read: duos)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0605A",
+            "find": "Virgo Hebraice   appellatur",
+            "replace": "Virgo Hebraice כחילא appellatur",
+            "why": "PLATE s262 605A: Hebrew word the TEI leaves blank. Restored; s262 first letter bet/kaf ambiguous, g104/u0196 print kaf (RULING 3)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0605A",
+            "find": "positum est,   quod praeter LXX",
+            "replace": "positum est, עלמה quod praeter LXX",
+            "why": "PLATE 605A: Hebrew alma restored (s262 enlarged x3, all copies agree)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0605A",
+            "find": "Porro   apud eos",
+            "replace": "Porro עלמה apud eos",
+            "why": "PLATE 605A: Hebrew alma restored (all copies agree)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0605B",
+            "find": "In Hebraeo scriptum est,  .",
+            "replace": "In Hebraeo scriptum est, העלים פמני.",
+            "why": "PLATE 605B (enlarged x6): two Hebrew words, 2 Kgs 4:27 (ha-elim mimmeni); Migne prints pe for mem in the second word (all copies); s262 first letter he/het blotted, reprints he (RULING 3)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0618C",
+            "find": "Quomodo ex prima proevaricatione triplex",
+            "replace": "Quomodo ex prima praevaricatione triplex",
+            "why": "PLATE s262 (enlarged x2.2) praevaricatione; TEI proevaricatione is an OCR/encoding fault."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0622B",
+            "find": "Aut quae eit ratio nominis",
+            "replace": "Aut quae erit ratio nominis",
+            "why": "PLATE s262 (enlarged x2) and all reprints: erit; TEI eit is a dropped letter."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0622B",
+            "find": "secundum participationem gratiae catenus non fuit",
+            "replace": "secundum participationem gratiae eatenus non fuit",
+            "why": "PLATE s262 (enlarged x2; blotted, eatenus) and g104/cur/u0196 eatenus; TEI catenus is a non-word (e read as c). Letter patch, no negative touched."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0630B",
+            "find": "ut Christus creditur non solus surrexisse",
+            "replace": "Christus creditur non solus surrexisse",
+            "why": "PLATE s262 630B line 1: the plate sets Et sic-/ut Christus (sicut broken across the line); TEI has sicut at end of 630A AND a second ut at 630B = doubled ut. Word lost: 1 (ut, dittography)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0634C",
+            "find": "ratiocinatio jam me an",
+            "replace": "ratiocinatio jam me ad",
+            "why": "PLATE 634C line 5 (s262 x2: blotted an/ad; g104 clear ad; sense: ad ancipitem sententiam, cf. 634C `ad ancipitem sententiam perduxit`). TEI an is the blot read as n."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636A",
+            "find": "vellem a te iteruri voce grandiori",
+            "replace": "vellem a te iterari voce grandiori",
+            "why": "PLATE 636A (s262 x3, g104 iterari): TEI iteruri is a non-word (a read as u)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0642B",
+            "find": "catenus ut non esset",
+            "replace": "eatenus ut non esset",
+            "why": "PLATE 642B (s262 x4): eatenus (e with a blot accent); TEI catenus non-word (e read as c). Letter patch."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0642C",
+            "find": "participationem a vellere tentabant",
+            "replace": "participationem avellere tentabant",
+            "why": "PLATE 642C-D line (s262 native): avellere is ONE word, as everywhere in this chapter (avellamus, avellere); TEI splits it a vellere. Word count -1 (space only)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0601",
+            "find": "<div1>\n        <head>PROLOGUS.</head>\n<p>In quemdam",
+            "replace": "<div1>\n        <head>DE EMMANUELE LIBRI DUO.</head>\n<p><pb n=\"0601\"/></p>\n</div1>\n\n<div1>\n        <head>PROLOGUS.</head>\n<p>In quemdam",
+            "why": "PLATE s262 p601 (u0196, g104, cur agree): full-width title DE EMMANUELE / LIBRI DUO., a rule, then PROLOGUS. The TEI has only the head PROLOGUS. Main title a plain head in a section of its own, LIBRI DUO. a lesser title line (type=book-title), as in 11544. The sheet-top anchor 0601 is moved to the head of the page (see next patch); no word added or lost except the two title lines. One head with the printed lines joined (coordinator)."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0601",
+            "find": "        <head>OBJECTIONES MAGISTRI ANDREAE <hi>Secundum quod Judaei solent nobis opponere de nostro Emmanuele.</hi> </head>\n\n<pb n=\"0601\"/>\n<p>",
+            "replace": "        <head>OBJECTIONES MAGISTRI ANDREAE <hi>Secundum quod Judaei solent nobis opponere de nostro Emmanuele.</hi> </head>\n\n<p>",
+            "why": "PLATE p601: the 0601 anchor stands at the top of the sheet (above the title, whose first line is at the head of 601A); it is now placed there (previous patch) instead of after the Prologue and the head OBJECTIONES. Anchor moved, not duplicated or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0634C",
+            "find": "solidare non potuit. RICH.",
+            "replace": "solidare non potuit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0634C): turn 2 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0634D",
+            "find": "prius irretitum inveni. HUGO.",
+            "replace": "prius irretitum inveni.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0634D): turn 3 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0635A",
+            "find": "et contentiose agere. RICH.",
+            "replace": "et contentiose agere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0635A): turn 4 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0635A",
+            "find": "animum tuum movere. HUGO.",
+            "replace": "animum tuum movere.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0635A): turn 5 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0635A",
+            "find": "datis\nsatis peregrina. RICH.",
+            "replace": "datis\nsatis peregrina.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0635A): turn 6 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0635B",
+            "find": "tibi sufficienter respondeamus. HUGO.",
+            "replace": "tibi sufficienter respondeamus.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0635B): turn 7 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0635D",
+            "find": "est in\nChristo. RICH.",
+            "replace": "est in\nChristo.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0635D): turn 9 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0635D",
+            "find": "concepisse, virginem peperisse?\nHUGO.",
+            "replace": "concepisse, virginem peperisse?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0635D): turn 10 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0635D",
+            "find": "nec\nspero futurum. RICH.",
+            "replace": "nec\nspero futurum.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0635D): turn 11 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0635D",
+            "find": "et pariet\nfilium.</hi> HUGO.",
+            "replace": "et pariet\nfilium.</hi></p>\n<p>HUGO.",
+            "why": "PLATE s262 (0635D): turn 12 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636A",
+            "find": "<pb n=\"0636A\"/>\nvirgo. RICH.",
+            "replace": "<pb n=\"0636A\"/>\nvirgo.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0636A): turn 13 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636A",
+            "find": "virgine\nMaria completam? HUGO.",
+            "replace": "virgine\nMaria completam?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0636A): turn 14 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636A",
+            "find": "<note>(Matth. I)</note>\n            </hi>. RICH.",
+            "replace": "<note>(Matth. I)</note>\n            </hi>.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0636A): turn 15 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636A",
+            "find": "iterari voce grandiori. HUGO.",
+            "replace": "iterari voce grandiori.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0636A): turn 16 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636B",
+            "find": "in utero\nhabebit. RICH.",
+            "replace": "in utero\nhabebit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0636B): turn 17 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636B",
+            "find": "non illico respondes?\nHUGO.",
+            "replace": "non illico respondes?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0636B): turn 18 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636C",
+            "find": "hoc evangelista affirmat. RICH.",
+            "replace": "hoc evangelista affirmat.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0636C): turn 19 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636C",
+            "find": "sic scriptum contendit?\nHUGO.",
+            "replace": "sic scriptum contendit?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0636C): turn 20 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636C",
+            "find": "sint verba diversa. RICH.",
+            "replace": "sint verba diversa.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0636C): turn 21 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636D",
+            "find": "in utero habebit. HUGO.",
+            "replace": "in utero habebit.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0636D): turn 22 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636D",
+            "find": "virginem\ndesignasse concedat. RICH.",
+            "replace": "virginem\ndesignasse concedat.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0636D): turn 23 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636D",
+            "find": "satisfacit pro Judaeo.\nHUGO.",
+            "replace": "satisfacit pro Judaeo.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0636D): turn 24 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0636D",
+            "find": "nolite gloriari praepropere. RICH.",
+            "replace": "nolite gloriari praepropere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0636D): turn 25 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637A",
+            "find": "semine\nconcepisse describit. HUGO.",
+            "replace": "semine\nconcepisse describit.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0637A): turn 26 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637B",
+            "find": "semine\nconcepisse consentit. RICH.",
+            "replace": "semine\nconcepisse consentit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0637B): turn 27 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637B",
+            "find": "Domino datum\nfuerit? HUGO.",
+            "replace": "Domino datum\nfuerit?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0637B): turn 29 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637C",
+            "find": "testimonium.\n<pb n=\"0637C\"/>\nRICH.",
+            "replace": "testimonium.\n<pb n=\"0637C\"/></p>\n<p>RICH.",
+            "why": "PLATE s262 (0637C): turn 30 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637C",
+            "find": "usum multiplicis experientiae.\nHUGO.",
+            "replace": "usum multiplicis experientiae.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0637C): turn 31 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637C",
+            "find": "experientiae.</p>\n<p>HUGO. Minime. RICH.",
+            "replace": "experientiae.</p>\n<p>HUGO. Minime.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0637C): turn 32 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637C",
+            "find": "diversas regiones contingere?\nHUGO.",
+            "replace": "diversas regiones contingere?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0637C): turn 33 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637C",
+            "find": "respondeat\npro semetipso. RICH.",
+            "replace": "respondeat\npro semetipso.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0637C): turn 34 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637C",
+            "find": "possit remanere virgo. HUGO.",
+            "replace": "possit remanere virgo.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0637C): turn 35 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637C",
+            "find": "Minime absque\ndubio. RICH.",
+            "replace": "Minime absque\ndubio.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0637C): turn 36 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637D",
+            "find": "ante conceptionem\namittit? HUGO.",
+            "replace": "ante conceptionem\namittit?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0637D): turn 37 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637D",
+            "find": "concipiendi virginem\ninvenit. RICH.",
+            "replace": "concipiendi virginem\ninvenit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0637D): turn 38 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637D",
+            "find": "invenit hora pariendi? HUGO.",
+            "replace": "invenit hora pariendi?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0637D): turn 39 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637D",
+            "find": "ullo modo credere! RICH.",
+            "replace": "ullo modo credere!</p>\n<p>RICH.",
+            "why": "PLATE s262 (0637D): turn 40 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0637D",
+            "find": "respondeas pro Judaeo? HUGO.",
+            "replace": "respondeas pro Judaeo?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0637D): turn 41 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638A",
+            "find": "qui tunc instabat. RICH.",
+            "replace": "qui tunc instabat.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0638A): turn 42 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638A",
+            "find": "saltem acquiesces auctoritati? HUGO.",
+            "replace": "saltem acquiesces auctoritati?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0638A): turn 44 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638B",
+            "find": "vel\nauctoritate probari. RICH.",
+            "replace": "vel\nauctoritate probari.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0638B): turn 45 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638B",
+            "find": "aliquando decipi posse?\nHugo.",
+            "replace": "aliquando decipi posse?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0638B): turn 46 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638B",
+            "find": "posse?</p>\n<p>HUGO. Absit! RICH.",
+            "replace": "posse?</p>\n<p>HUGO. Absit!</p>\n<p>RICH.",
+            "why": "PLATE s262 (0638B): turn 47 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638B",
+            "find": "timorem non dedit. HUGO.",
+            "replace": "timorem non dedit.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0638B): turn 48 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638B",
+            "find": "nihil omnino manifestius. RICH.",
+            "replace": "nihil omnino manifestius.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0638B): turn 49 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638D",
+            "find": "acciperet qui acciperet? HUGO.",
+            "replace": "acciperet qui acciperet?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0638D): turn 50 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638D",
+            "find": "timorem datum fuisse. RICH.",
+            "replace": "timorem datum fuisse.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0638D): turn 51 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638D",
+            "find": "et sibi ipsi! HUGO.",
+            "replace": "et sibi ipsi!</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0638D): turn 52 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0638D",
+            "find": "sed quasi illorum. RICH.",
+            "replace": "sed quasi illorum.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0638D): turn 53 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0639A",
+            "find": "<pb n=\"0639A\"/>\naliena. HUGO.",
+            "replace": "<pb n=\"0639A\"/>\naliena.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0639A): turn 54 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0639A",
+            "find": "quod velitis dicere. RICH.",
+            "replace": "quod velitis dicere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0639A): turn 55 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0639D",
+            "find": "si\nista tacuisset? HUGO.",
+            "replace": "si\nista tacuisset?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0639D): turn 57 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0639D",
+            "find": "Judaeorum sententiam exposuisse.\nRICH.",
+            "replace": "Judaeorum sententiam exposuisse.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0639D): turn 58 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0639D",
+            "find": "et falsam posuisset. HUGO.",
+            "replace": "et falsam posuisset.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0639D): turn 59 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0640A",
+            "find": "mutuis vulneribus jugulare.\nRICH.",
+            "replace": "mutuis vulneribus jugulare.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0640A): turn 60 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0640D",
+            "find": "subire non praesumpsit.\nHUGO.",
+            "replace": "subire non praesumpsit.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0640D): turn 62 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0640D",
+            "find": "ironiam dixisse putatis. RICH.",
+            "replace": "ironiam dixisse putatis.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0640D): turn 63 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641A",
+            "find": "per ironiam texuit? HUGO.",
+            "replace": "per ironiam texuit?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0641A): turn 64 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641A",
+            "find": "summo labore dissolvere. RICH.",
+            "replace": "summo labore dissolvere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0641A): turn 65 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641A",
+            "find": "evadendi\nexitum quaeris. HUGO.",
+            "replace": "evadendi\nexitum quaeris.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0641A): turn 66 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641A",
+            "find": "pulsant ad quaestionem. RICH.",
+            "replace": "pulsant ad quaestionem.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0641A): turn 67 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641B",
+            "find": "gratia datum fuisse. HUGO.",
+            "replace": "gratia datum fuisse.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0641B): turn 68 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641B",
+            "find": "his ulterius haesitaverit. RICH.",
+            "replace": "his ulterius haesitaverit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0641B): turn 69 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641B",
+            "find": "summa diligentia pertractare.\nHUGO.",
+            "replace": "summa diligentia pertractare.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0641B): turn 70 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641C",
+            "find": "ad rem pertinere. RICH.",
+            "replace": "ad rem pertinere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0641C): turn 72 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641C",
+            "find": "et subsequentibus coaptari? HUGO.",
+            "replace": "et subsequentibus coaptari?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0641C): turn 73 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641D",
+            "find": "nulla mentio fit.\nRICH.",
+            "replace": "nulla mentio fit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0641D): turn 74 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641D",
+            "find": "tibi deberet sufficere.\nHUGO.",
+            "replace": "tibi deberet sufficere.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0641D): turn 75 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0641D",
+            "find": "dixistis, ad superaedificationem. RICH.",
+            "replace": "dixistis, ad superaedificationem.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0641D): turn 76 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0642A",
+            "find": "ad Judam debellandum? HUGO.",
+            "replace": "ad Judam debellandum?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0642A): turn 77 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0642C",
+            "find": "irreparabiliter evertere\nparabant? RICH.",
+            "replace": "irreparabiliter evertere\nparabant?</p>\n<p>RICH.",
+            "why": "PLATE s262 (0642C): turn 78 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0642D",
+            "find": "potest adversus Ecclesiam. HUGO.",
+            "replace": "potest adversus Ecclesiam.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0642D): turn 79 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0642D",
+            "find": "nullo tempore avelletur. RICH.",
+            "replace": "nullo tempore avelletur.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0642D): turn 80 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0642D",
+            "find": "tibi videtur majus? HUGO.",
+            "replace": "tibi videtur majus?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0642D): turn 81 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0642D",
+            "find": "ista, quam illa. RICH.",
+            "replace": "ista, quam illa.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0642D): turn 82 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0643A",
+            "find": "praeferendus esset conjicere. RICH.",
+            "replace": "praeferendus esset conjicere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0643A): turn 84 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0643D",
+            "find": "quod principaliter intendit.\nHUGO.",
+            "replace": "quod principaliter intendit.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0643D): turn 85 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0643D",
+            "find": "promittebatur nunquam videndum? RICH.",
+            "replace": "promittebatur nunquam videndum?</p>\n<p>RICH.",
+            "why": "PLATE s262 (0643D): turn 86 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0644A",
+            "find": "cohaeredes autem Christi.\nHUGO.",
+            "replace": "cohaeredes autem Christi.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0644A): turn 87 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0644A",
+            "find": "amplius oporteat interrogare. RICH.",
+            "replace": "amplius oporteat interrogare.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0644A): turn 88 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0644C",
+            "find": "movent\ndiscutienda transire. RICH.",
+            "replace": "movent\ndiscutienda transire.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0644C): turn 90 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0644C",
+            "find": "suppeditant promptum habebis.\nHUGO.",
+            "replace": "suppeditant promptum habebis.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0644C): turn 91 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0644D",
+            "find": "per experientiam nescivit.\nRICH.",
+            "replace": "per experientiam nescivit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0644D): turn 92 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0644D",
+            "find": "esse electionem boni? HUGO.",
+            "replace": "esse electionem boni?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0644D): turn 93 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0644D",
+            "find": "secernere et acceptare. RICH.",
+            "replace": "secernere et acceptare.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0644D): turn 94 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645A",
+            "find": "Scripturarum auctoritate comprobatur. HUGO.",
+            "replace": "Scripturarum auctoritate comprobatur.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0645A): turn 96 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645B",
+            "find": "merito placere debuisset.\nRICH.",
+            "replace": "merito placere debuisset.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0645B): turn 97 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645B",
+            "find": "nostra magis accedit. HUGO.",
+            "replace": "nostra magis accedit.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0645B): turn 98 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645B",
+            "find": "istam quam illam. RICH.",
+            "replace": "istam quam illam.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0645B): turn 99 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645C",
+            "find": "evadendi exitum patere.\nHUGO.",
+            "replace": "evadendi exitum patere.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0645C): turn 100 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645C",
+            "find": "regibus istis sentire. RICH.",
+            "replace": "regibus istis sentire.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0645C): turn 101 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645C",
+            "find": "tu sentias inde. HUGO.",
+            "replace": "tu sentias inde.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0645C): turn 102 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645C",
+            "find": "Phacee filium Romeliae. RICH.",
+            "replace": "Phacee filium Romeliae.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0645C): turn 103 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645C",
+            "find": "quibus derelinquenda praedicitur. HUGO.",
+            "replace": "quibus derelinquenda praedicitur.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0645C): turn 104 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645D",
+            "find": "quem\nfilium Isaiae. RICH.",
+            "replace": "quem\nfilium Isaiae.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0645D): turn 106 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0645D",
+            "find": "sit vellem\naudire. HUGO.",
+            "replace": "sit vellem\naudire.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0645D): turn 107 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646B",
+            "find": "et matrem vocare. RICH.",
+            "replace": "et matrem vocare.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0646B): turn 108 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646B",
+            "find": "locum non haberet.\nHUGO.",
+            "replace": "locum non haberet.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0646B): turn 109 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646B",
+            "find": "<p>HUGO. Quid illud? RICH.",
+            "replace": "<p>HUGO. Quid illud?</p>\n<p>RICH.",
+            "why": "PLATE s262 (0646B): turn 110 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646C",
+            "find": "duorum regum suorum. HUGO.",
+            "replace": "duorum regum suorum.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0646C): turn 111 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646C",
+            "find": "Syriae oporteat intelligere. RICH.",
+            "replace": "Syriae oporteat intelligere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0646C): turn 112 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646C",
+            "find": "sententia nulla esset.\nHUGO.",
+            "replace": "sententia nulla esset.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0646C): turn 113 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646D",
+            "find": "duorum regum suorum.</hi> \nRICH.",
+            "replace": "duorum regum suorum.</hi></p>\n<p>RICH.",
+            "why": "PLATE s262 (0646D): turn 114 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646D",
+            "find": "tantum personas accipis?\nHUGO.",
+            "replace": "tantum personas accipis?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0646D): turn 116 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0646D",
+            "find": "illorum mores viventium. RICH.",
+            "replace": "illorum mores viventium.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0646D): turn 117 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0647A",
+            "find": "<note>(Luc. XVII.)</note>\n            </hi> HUGO.",
+            "replace": "<note>(Luc. XVII.)</note>\n            </hi></p>\n<p>HUGO.",
+            "why": "PLATE s262 (0647A): turn 118 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0647A",
+            "find": "hominum genera intelligo. RICH.",
+            "replace": "hominum genera intelligo.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0647A): turn 119 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0647A",
+            "find": "eamdem acceptionem\nintelligimus? HUGO.",
+            "replace": "eamdem acceptionem\nintelligimus?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0647A): turn 120 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0647A",
+            "find": "huic acceptioni\nconcinere. RICH.",
+            "replace": "huic acceptioni\nconcinere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0647A): turn 121 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0648D",
+            "find": "per prophetam\npraedicitur. HUGO.",
+            "replace": "per prophetam\npraedicitur.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0648D): turn 124 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0648D",
+            "find": "<note>(Dan. IX)</note>\n            </hi>. RICH.",
+            "replace": "<note>(Dan. IX)</note>\n            </hi>.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0648D): turn 125 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650A",
+            "find": "ad quaestionem\npulsaret. RICH.",
+            "replace": "ad quaestionem\npulsaret.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0650A): turn 128 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650A",
+            "find": "jure debeat movere. HUGO.",
+            "replace": "jure debeat movere.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0650A): turn 129 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650C",
+            "find": "n=\"0650C\"/>\nregum suorum? RICH.",
+            "replace": "n=\"0650C\"/>\nregum suorum?</p>\n<p>RICH.",
+            "why": "PLATE s262 (0650C): turn 130 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650C",
+            "find": "primo participem\nfieri? HUGO.",
+            "replace": "primo participem\nfieri?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0650C): turn 131 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650C",
+            "find": "audire quod\nnescio. RICH.",
+            "replace": "audire quod\nnescio.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0650C): turn 132 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650C",
+            "find": "putas participem\nfuisse? HUGO.",
+            "replace": "putas participem\nfuisse?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0650C): turn 133 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650D",
+            "find": "temporum\nintervalla perfecit. RICH.",
+            "replace": "temporum\nintervalla perfecit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0650D): turn 134 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650D",
+            "find": "inter nos erat. HUGO.",
+            "replace": "inter nos erat.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0650D): turn 135 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650D",
+            "find": "meam sententiam ponere. RICH.",
+            "replace": "meam sententiam ponere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0650D): turn 136 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650D",
+            "find": "ignorare\nnon potuit. HUGO.",
+            "replace": "ignorare\nnon potuit.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0650D): turn 137 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0650D",
+            "find": "<p>HUGO. Nil verius. RICH.",
+            "replace": "<p>HUGO. Nil verius.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0650D): turn 138 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0651C",
+            "find": "est, nulla erit. RICH.",
+            "replace": "est, nulla erit.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0651C): turn 140 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0651C",
+            "find": "utramque sufficere\npossit. HUGO.",
+            "replace": "utramque sufficere\npossit.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0651C): turn 141 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0651C",
+            "find": "proponitis audire\nexspecto. RICH.",
+            "replace": "proponitis audire\nexspecto.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0651C): turn 142 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652C",
+            "find": "et tempus discretionis. HUGO.",
+            "replace": "et tempus discretionis.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0652C): turn 143 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652C",
+            "find": "omnino aliter esse. RICH.",
+            "replace": "omnino aliter esse.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0652C): turn 145 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652C",
+            "find": "<note>(Luc. II)</note>\n            </hi>.\nHUGO.",
+            "replace": "<note>(Luc. II)</note>\n            </hi>.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0652C): turn 146 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652D",
+            "find": "n=\"0652D\"/>\nopinionem solam. RICH.",
+            "replace": "n=\"0652D\"/>\nopinionem solam.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0652D): turn 147 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652D",
+            "find": "quaeso, an\nveram? HUGO.",
+            "replace": "quaeso, an\nveram?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0652D): turn 148 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652D",
+            "find": "mihi videtur, falsam. RICH.",
+            "replace": "mihi videtur, falsam.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0652D): turn 149 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652D",
+            "find": "secundum solam opinionem?\nHUGO.",
+            "replace": "secundum solam opinionem?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0652D): turn 150 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652D",
+            "find": "Imo secundum veritatem. RICH.",
+            "replace": "Imo secundum veritatem.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0652D): turn 151 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652D",
+            "find": "quidem secundum\nveritatem? HUGO.",
+            "replace": "quidem secundum\nveritatem?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0652D): turn 152 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652D",
+            "find": "ratione\nmanifesta colligere. RICH.",
+            "replace": "ratione\nmanifesta colligere.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0652D): turn 153 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0652D",
+            "find": "diversas\nacceptiones accommodare. HUGO.",
+            "replace": "diversas\nacceptiones accommodare.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0652D): turn 154 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0653A",
+            "find": "inveniam.\n<pb n=\"0653A\"/>\nRICH.",
+            "replace": "inveniam.\n<pb n=\"0653A\"/></p>\n<p>RICH.",
+            "why": "PLATE s262 (0653A): turn 155 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0653A",
+            "find": "ipsam pertinere sapientiam? HUGO.",
+            "replace": "ipsam pertinere sapientiam?</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0653A): turn 156 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0653A",
+            "find": "vel proficere potuisse. RICH.",
+            "replace": "vel proficere potuisse.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0653A): turn 157 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0653C",
+            "find": "profecit ad\nsapientiam. HUGO.",
+            "replace": "profecit ad\nsapientiam.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0653C): turn 158 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0653C",
+            "find": "etiam secundum\nallegoriam. RICH.",
+            "replace": "etiam secundum\nallegoriam.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0653C): turn 160 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0654B",
+            "find": "ibi posuimus concurrere.\nHUGO.",
+            "replace": "ibi posuimus concurrere.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0654B): turn 161 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0654C",
+            "find": "ista non\nsufficiunt. RICH.",
+            "replace": "ista non\nsufficiunt.</p>\n<p>RICH.",
+            "why": "PLATE s262 (0654C): turn 162 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0654D",
+            "find": "amplius velis interrogare HUGO.",
+            "replace": "amplius velis interrogare</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0654D): turn 164 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0655A",
+            "find": "Emmanuelis.\n<pb n=\"0655A\"/>\nRICH.",
+            "replace": "Emmanuelis.\n<pb n=\"0655A\"/></p>\n<p>RICH.",
+            "why": "PLATE s262 (0655A): turn 165 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0655A",
+            "find": "qui student brevitati. HUGO.",
+            "replace": "qui student brevitati.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0655A): turn 166 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0655A",
+            "find": "occupatione animos suspendere! RICH.",
+            "replace": "occupatione animos suspendere!</p>\n<p>RICH.",
+            "why": "PLATE s262 (0655A): turn 167 opens with the label RICH. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        },
+        {
+            "work": "11529 Richard, De Emmanuele (PL 196)",
+            "col": "0664D",
+            "find": "vel verbosum fuisse.\nHUGO.",
+            "replace": "vel verbosum fuisse.</p>\n<p>HUGO.",
+            "why": "PLATE s262 (0664D): turn 173 opens with the label HUGO. printed small-capital in the line (checked on the plate); the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph. No word added or lost."
+        }
+    ]
+}

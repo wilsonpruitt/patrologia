@@ -19,6 +19,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 | B14 | 0.16 + 0.20 | | | | |
 | B15 | 0.23 | | | | |
 | B16 | 0.16 | | | | |
+| B17 | 0.13 | | | | |
 
 - **B15 SETUP DONE** (Sonnet; `translate/victorine-b6/SETUP.md`): 23 chunks, no notes, 10 patches, whole text compared line by line with s262, 259 flags all viewed. Coordinator: title is one head (*De praeparatione animi ad contemplationem, liber dictus Benjamin minor*), the heading of the volume part left out; other RULINGs YES. Stints S16-S19; notes `WORK-NOTES.md`.
 - **B14 SETUP, first pass** (Sonnet, 0.16M): not enough: pages seen in strips only, 301 flags not enlarged, Hebrew left out. **Second pass (Sonnet, `translate/victorine-b5/SETUP2-BRIEF.md`): RUNNING.** 32 foot notes recovered. Ruling: Hebrew restored from the plate. Stints will be S20-S23.
@@ -31,3 +32,5 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B15 S19 DONE** (0.49M; 0016-0022, to the end; 6 `[sic:]`, 4 `[cj:]`, 3 `[var:]`). **All 23 chunks translated; stints 2.00M.** Coordinator read 0019 and 0022 and the markers: right, no negative lost. All `[cj:]` CONFIRMED (*incomprehensibile* 0058C; *mysterii* 0059A). Rulings for the harmoniser: (a) *theoriae* in the heads of LXXVI and wherever it stands: an English word (not "theories"), said in the crux. (b) *oblectamentum* "enjoyment" where contemplation is meant, "amusement" elsewhere: YES. (c) *damnum / detrimentum*: one way through the work. (d) *status*: one rule. (e) 0058C "in whom I have well pleased myself": YES. (f) *montem apprehendere* "lay hold of": YES. (g) 0053C the lost member (*secunda juxta rationem*, Thomas the Cistercian, PL 206.0417D): crux, and a line in the About. (h) 0053A pointing: YES. (i) 0038C *suis favoribus non favere*: make it clear. (j) 0054D "that it be rather a punishment": "so that it is".
 - **B15 harmonise (Opus): RUNNING.**
 - **B14 S20 DONE** (0.42M; 0000-0005; 1 `[sic:]`, 4 `[cj:]`). Coordinator read 0003 and part of 0000 and 0005: right, the glosses short and plain. Title joined, note 24 moved to its head. For the harmoniser: 0037A "had brought forth, that is, brought forth" (*produxerant, id est produxerunt*): show the two tenses; 0038A *in hoc quod Deus notet*. **S21 RUNNING.**
+- **B17 SETUP DONE** (Sonnet, 0.13M, a model of its kind): 28 chunks, all 33 pages line by line at native size, 173 speeches each its own paragraph, 2 foot notes, 15 letter and Hebrew patches, 4 wrong locators. Coordinator saw the garbled *bethula* at 605A himself. Title one head. RULINGs YES. Stints S29-S33; `translate/victorine-b8/WORK-NOTES.md`.
+- **B18 setup (Sonnet): RUNNING** (stints from S34).

@@ -1,0 +1,5 @@
+id	chunk	col	type	ours (in chunk)	other reading	status	instruction
+F377	0024	0657C	letters	perigrinatione	peregrinatione	open - s262 prints perigrinatione; reprints peregrinatione; ours = s262, not patched; stint reads peregrinatione	translate ours (= the plate); read as the note says; flag in the English only if the sense needs it
+F400	0026	0660D	letters	quoslibet	quolibet	open - reprints quolibet; ours quoslibet = s262	translate ours (= s262, the 1855 plate); the variant is reprint-only; do not annotate unless the sense differs
+X02	0024	0656C	letters	vel	ver	open - s262 and all three reprints print `ver malitiam repellere` (OCR-checked); sense vel; ours = plate, not patched	translate ours (= the plate); read as the note says; flag in the English only if the sense needs it
+X03	0024	0656D	letters	flagitatione	fagitatione	open - all four copies print fagitatione (OCR-checked); stint reads flagitatione	translate ours (= the plate); read as the note says; flag in the English only if the sense needs it

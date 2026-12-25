@@ -1,0 +1,7 @@
+id	chunk	col	type	ours (in chunk)	other reading	status	instruction
+F303	0020	0646C	insert	detestarisa	a.	open - s262 prints detestarisa fused (no space, 646C line end `detestarisa fa-`); reprints detestaris a; ours = s262; stint reads detestaris a facie	translate ours (= the plate); read as the note says; flag in the English only if the sense needs it
+F307	0020	0648A	letters	possent	possunt	open - reprints possunt; ours possent = s262	translate ours (= s262, the 1855 plate); the variant is reprint-only; do not annotate unless the sense differs
+F323	0021	0649D	letters	malitiam	malitia	open - reprints malitia; ours malitiam = s262	translate ours (= s262, the 1855 plate); the variant is reprint-only; do not annotate unless the sense differs
+F324	0021	0649D	letters	diceretur:	dicetur	open - reprints dicetur; ours diceretur = s262	translate ours (= s262, the 1855 plate); the variant is reprint-only; do not annotate unless the sense differs
+F325	0021	0649D	letters	sit	si	open - reprints si; ours sit = s262	translate ours (= s262, the 1855 plate); the variant is reprint-only; do not annotate unless the sense differs
+X01	0017	0641B	letters	Christianus	Chistianus (s262 only)	open - s262 prints Chistianus (r lacking; enlarged x3); u0196, g104, cur and our TEI Christianus. Not patched (Migne s262 type); stint reads Christianus	translate ours (= the plate); read as the note says; flag in the English only if the sense needs it

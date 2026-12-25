@@ -1,0 +1,438 @@
+id	col	chunk	type	ours(TEI)	alt	u0196	g104	cur	s262	verdict	note
+F001	0601A	0001	nonword	infamantur		(absent)	(absent)	(absent)	infamantur (=)	N noise (reprint OCR or hyphen)	
+F002	0601A	0001	nonword	imperitiores,	amantur.imperitiores,	(absent)	amantur.imperitiores,	(absent)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F003	0601A	0001	letters	Ad	An	An	(absent)	An	Ad (=)	N noise (reprint OCR or hyphen)	
+F004	0601A	0001	letters	quaedam	quidam	quidam	(absent)	quidam.	quedam (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F005	0601A	0001	nonword	Emmanuele.	Emmat;uele.	(absent)	Emmat;uele.	(absent)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F006	0601A	0001	nonword	becula,	babetur-becula,	babetur-becula,	(absent)	(absent)	becula, (=)	N noise (reprint OCR or hyphen)	
+F007	0601B	0001	letters	tibi	übi	übi	(absent)	übi	tibi (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F008	0602A	0001	neg1	non	nou	non (=)	nou	non (=)	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F009	0602B	0001	letters	imperat	imperet	imperet	imperet	imperet	imperat (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F010	0602B	0001	letters	detrahe,	detrahere,	detrahere,	detrahere,	detrahere,	detrahe, (=)	N noise (reprint OCR or hyphen)	
+F011	0602B	0001	letters	dues	duos.	duos.	duos.	duos	ducs	C crux (ours = plate)	s262 prints ducs qui-/bus (Migne misprint for duos); patched to the plate letters dues->ducs; stint reads duos
+F012	0602B	0001	letters	rationabiliter	rationabili-	rationabili-	rational;ifi-	rationabili-	rationabili	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F013	0601A	0001	insert	testimonio	ad	testimonio (=)	(absent)	testimonio (=)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F014	0601A	0001	insert	OBJECTIONES	M.	OBJECTIONES (=)	(absent)	ODJECTIONES	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F015	0603B	0001	letters	notis	natis	natis	natis	natis	notis (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F016	0603B	0001	nonword	praedare.	prsedare. / preedarc. / przdare.	prsedare.	preedarc.	przdare.	proedare. (=)	N noise (reprint OCR or hyphen)	
+F017	0603C	0001	del	ab		(absent)	(absent)	(absent)	ab (=)	N noise (reprint OCR or hyphen)	
+F018	0603D	0001	del	solis,		(absent)	(absent)	(absent)	solis, (=)	N noise (reprint OCR or hyphen)	
+F019	0603D	0001	letters	et	est	est	est	est	et (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F020	0604A	0001	letters	sensus	sensum	sensum	(absent)	sensum	sensus. (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F021	0606B	0002	letters	puellae	puella	puelle (=)	puelle (=)	(absent)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F022	0605C	0002	nonword	praevidentiae,	preevidentie,	(absent)	(absent)	preevidentie,	previdenti,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F023	0605D	0002	nonword	infatuatur.	infaluatur.	(absent)	(absent)	infaluatur.	infatuatur. (=)	N noise (reprint OCR or hyphen)	
+F024	0605D	0002	nonword	planam	plainam	(absent)	(absent)	plainam	planam (=)	N noise (reprint OCR or hyphen)	
+F025	0607A	0002	letters	ex	er	ex (=)	er	er	ex (=)	N noise (reprint OCR or hyphen)	
+F026	0607A	0002	letters	ad	ab	ad (=)	ad (=)	ad (=)	ad (=)	N noise (reprint OCR or hyphen)	
+F027	0607A	0002	nonword	Excaeca	Exceaca / Excoca	Exceaca	Excoca	(absent)	Ezceca	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F028	0607B	0002	neg1	non	mon.	non (=)	mon.	non (=)	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F029	0607B	0002	letters	VII)	vi).	vi).	vi).	(absent)	vi).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F030	0607B	0002	letters	quae	qua	quao	qua	qua	que (=)	N noise (reprint OCR or hyphen)	
+F031	0607B	0002	letters	quae	qua	quao	qua	qua	que (=)	N noise (reprint OCR or hyphen)	
+F032	0607C	0003	nonword	submurmurant,	submurmurant,imo / submuriurant,imo / submurinurant,imo	submurmurant,imo	submuriurant,imo	submurinurant,imo	subniurmurant,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F033	0608A	0003	letters	profundum	fundum	fundum	/undum	fundum	profundum (=)	N noise (reprint OCR or hyphen)	
+F034	0608A	0003	letters	quomodo	modo	quomodo (=)	modo	modo	quomodo (=)	N noise (reprint OCR or hyphen)	
+F035	0608A	0003	letters	quae	qua	qua	quie	qua	quz	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F036	0608B	0003	letters	rei	rex	rex	rex	rex	rei (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F037	0608B	0003	neg1	nunquam	quam	nunquam (=)	nunquam (=)	nunquam (=)	nunquam (=)	N noise (reprint OCR or hyphen)	
+F038	0608B	0003	nonword	prophetissae	prophetissee / prophelisse / prophetiss;	prophetissee	prophelisse	prophetiss;	propheüiss	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F039	0608C	0003	nonword	prophetissae.	prophetissz. / proplhietissse, / prophetissee.	prophetissz.	proplhietissse,	prophetissee.	prophetisse. (=)	N noise (reprint OCR or hyphen)	
+F040	0608C	0003	nonword	prophetissae	prophetissc / prophelissie / prophetissie	prophetissc	prophelissie	prophetissie	prophetisse (=)	N noise (reprint OCR or hyphen)	
+F041	0608C	0003	neg1	non	nou	non (=)	non (=)	nou	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F042	0608D	0003	letters	nunquam	quam	nunquam (=)	quam	quam	nunquam (=)	N noise (reprint OCR or hyphen)	
+F043	0608D	0003	letters	accessione	ascensione	ascensione	(absent)	ascensione	accessione (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F044	0607A	0002	insert	ea	à	ea (=)	ea. (=)	ea (=)	'ea (=)	N noise (reprint OCR or hyphen)	
+F045	0607B	0002	insert	mereatur	in-	mereatur (=)	mereatur (=)	mereatur (=)	mereatur (=)	N noise (reprint OCR or hyphen)	
+F046	0609D	0003	letters	quia	qui	qui	qui	qui	quia (=)	N noise (reprint OCR or hyphen)	
+F047	0610A	0003	letters	Judaicae	Judaica	Judaica	Judaica	Judaica	Judaica:	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F048	0610C	0004	letters	ac	ad	ad	ad	ad	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F049	0610B	0004	insert	indifferenter	hoe	indifferenter (=)	indifferenter (=)	indifferenter (=)	indifferenter (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F050	0610C	0004	insert	naturae,	et	nature (=)	nature (=)	nature (=)	naturz,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F051	0611A	0004	del	non		(absent)	(absent)	(absent)	non (=)	N noise (reprint OCR or hyphen)	
+F052	0611B	0004	neg1	nec	noe	noe	nec (=)	(absent)	nec (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F053	0611C	0004	del	hoc		(absent)	Jioc	(absent)	hoc (=)	N noise (reprint OCR or hyphen)	
+F054	0611D	0004	letters	VII)	vi.	vi.	vit).	vi).	vii). (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F055	0611D	0004	del	hoc		hoc (=)	hoc (=)	hoc (=)	hoc (=)	N noise (reprint OCR or hyphen)	
+F056	0611D	0004	del	ac		(absent)	ao	(absent)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F057	0612A	0004	letters	debeat	beat	debeat (=)	beat	beat	debeat (=)	N noise (reprint OCR or hyphen)	
+F058	0612A	0004	neg1	Nihil	Nil	Nihil (=)	Nil	Nihil (=)	Nihil (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F059	0612B	0004	neg1	ne	me	ne (=)	ne (=)	me	ne (=)	N noise (reprint OCR or hyphen)	
+F060	0612C	0005	letters	summum,	mum,	summum, (=)	mum,	mum,	summum, (=)	N noise (reprint OCR or hyphen)	
+F061	0612D	0005	letters	dedit	dit	dedit (=)	dit	dit	dedit (=)	N noise (reprint OCR or hyphen)	
+F062	0612D	0005	letters	suorum	rum	rum	rum	suoà'6	suorum (=)	N noise (reprint OCR or hyphen)	
+F063	0611D	0004	insert	in	hoe	in (=)	in (=)	in (=)	in (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F064	0612A	0004	insert	in	hoe	in (=)	in (=)	iu	in (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F065	0612C	0005	insert	significare.	care.	signifi	care.	signifiiV€	significare. (=)	N noise (reprint OCR or hyphen)	
+F066	0612D	0005	insert	(Matth.,	1).	(Matt,	(Matth., (=)	(Matth., (=)	(Matth., (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F067	0613B	0005	nonword	Excaeca	Excuca / peiera	Excuca	(absent)	peiera	Kxcaca	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F068	0613D	0005	nonword	exponentem.	velexponentem. / expoam. / expoentem.	velexponentem.	expoam.	expoentem.	exponentem. (=)	N noise (reprint OCR or hyphen)	
+F069	0614B	0005	letters	possumus,	sumus,	sumus,	sumus,	possumus, (=)	possumus, (=)	N noise (reprint OCR or hyphen)	
+F070	0614B	0005	letters	est	et	et	et	et	est (=)	N noise (reprint OCR or hyphen)	
+F071	0614B	0005	letters	quae	qua	qua	qua	qux	que (=)	N noise (reprint OCR or hyphen)	
+F072	0614D	0006	letters	posse	nosse	nosse	nosse	nosse	posse (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F073	0613B	0005	insert	Cor.	n.)	Cor. (=)	Cor. (=)	Cor. (=)	Cor. (=)	N noise (reprint OCR or hyphen)	
+F074	0613D	0005	insert	dicit:	Hoe	dieit	(absent)	dicit: (=)	dicit (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F075	0613D	0005	insert	(Matth.,	1).	(Matth., (=)	(absent)	atth.,	(Matth., (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F076	0614A	0005	insert	illius	multa-	illius (=)	illius (=)	illius (=)	illius (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F077	0614B	0005	insert	sententiae	vi«	sententie (=)	sententie (=)	sententiz	sententi:e (=)	N noise (reprint OCR or hyphen)	
+F078	0615A	0006	letters	dictum	tum	tum	tum	ium	dictum (=)	N noise (reprint OCR or hyphen)	
+F079	0615B	0006	neg1	non	ion	non (=)	non (=)	ion	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F080	0615B	0006	letters	Indignum	dignum	qmndignum	dignum	dignum	Indiguum	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F081	0615B	0006	letters	quaedam	quidam.	queedam	quedam (=)	quedam (=)	quxdam	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F082	0616A	0006	letters	quis	qui	quis (=)	qui	qui	quis (=)	N noise (reprint OCR or hyphen)	
+F083	0616A	0006	letters	erat,	era	erat, (=)	era	era	erat, (=)	N noise (reprint OCR or hyphen)	
+F084	0616A	0006	letters	quiddam	quid	quiddam (=)	quid	quid.	quiddam (=)	N noise (reprint OCR or hyphen)	
+F085	0616B	0006	letters	quo	quod	quod	quod	quod	quo (=)	N noise (reprint OCR or hyphen)	
+F086	0616B	0006	letters	itaque	que	itaque (=)	que	que	itaque (=)	N noise (reprint OCR or hyphen)	
+F087	0616C	0006	del	a		(absent)	(absent)	(absent)	a (=)	N noise (reprint OCR or hyphen)	
+F088	0616C	0006	neg1	non	no	non (=)	non (=)	no	non (=)	N noise (reprint OCR or hyphen)	
+F089	0616C	0006	del	a		(absent)	(absent)	(absent)	a (=)	N noise (reprint OCR or hyphen)	
+F090	0616D	0006	neg1	nec	Hec	nec (=)	(absent)	nec (=)	nec (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F091	0615A	0006	insert	eodem	dic-	codem	eodem (=)	eodem (=)	eodem (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F092	0615A	0006	insert	(Isa.	vu).	(sa.	(Isa. (=)	(fsa..	(1sa.	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F093	0616A	0006	insert	proficiebat,	bat,	proficiebat, (=)	proficit	proficie	proüiciebat,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F094	0616B	0006	insert	sit	au	sit (=)	sit (=)	sit (=)	sit (=)	N noise (reprint OCR or hyphen)	
+F095	0616B	0006	insert	gloriam	di	gloriam (=)	gloriam (=)	gloriam (=)	gloriam (=)	N noise (reprint OCR or hyphen)	
+F096	0616B	0006	insert	Propter	hoe	Propter (=)	Proptei	Propitei	Propter (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F097	0617A	0006	letters	rei	regi	regi	regi	regi	rel	V reprint-only variant	reprints regi (sense better); ours rei = s262 (enlarged strip)
+F098	0617A	0006	nonword	tollendae	lenda& / tol- / lend	lenda&	tol-	lend	tollenda	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F099	0617B	0007	letters	VII)	vi).	vi).	vi).	(absent)	vri).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F100	0617D	0007	nonword	evestigio	vestigio / vesgio	vestigio	(absent)	vesgio	evesligio	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F101	0617D	0007	letters	In	[n	[n	Jn (=)	/n	/n	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F102	0617D	0007	nonword	sublatione	suhlatione / sublai&aüse / sublaone	suhlatione	sublai&aüse	sublaone	sublatione (=)	N noise (reprint OCR or hyphen)	
+F103	0618A	0007	nonword	fructificatur,	fruelificatur, / tificatur, / lificatur,	fruelificatur,	tificatur,	lificatur,	fractificatur,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F104	0618C	0007	letters	praesignat	signat	signat	signat	preesignat	przsignat	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F105	0618D	0007	neg1	non	mon / nn	mon	non (=)	nn	non (=)	N noise (reprint OCR or hyphen)	
+F106	0617A	0006	insert	quod	tol-	quod (=)	quod (=)	quod (=)	quod (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F107	0617C	0007	insert	Sed	a	Sed (=)	Sed (=)	Sed (=)	Sed (=)	N noise (reprint OCR or hyphen)	
+F108	0617D	0007	insert	(Luc.	1).	(Luc. (=)	(Luc. (=)	(Luc. (=)	(Luc. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F109	0618A	0007	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F110	0618A	0007	insert	tanta	si-	tanta (=)	tanta (=)	tanta (=)	tanta (=)	N noise (reprint OCR or hyphen)	
+F111	0618D	0007	insert	(Gen.	n),	(Gen. (=)	(Gen. (=)	(Gen. (=)	(Gen. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F112	0619A	0007	letters	tui	(ui	(ui	(ui	tui (=)	tui (=)	N noise (reprint OCR or hyphen)	
+F113	0619B	0007	letters	(Isa.	(Isai	(Isai	(Isai	(Isai	(absent)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F114	0619B	0007	letters	quae	qua	qua	qua	quao	qua	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F115	0619C	0007	letters	recuperandae	recuperanda	recuperandee	recuperandree	recuperandse	recuperande (=)	N noise (reprint OCR or hyphen)	
+F116	0619C	0007	letters	VII)	vi),	vi),	vi).	vi).	vir).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F117	0619D	0008	nonword	virgineae.	virgines. / virginete, / virginec.	virgines.	virginete,	virginec.	virginem.	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F118	0619D	0008	nonword	conceptura,	conteptura, / con£eptura, / concepinra,	conteptura,	con£eptura,	concepinra,	con€eptura,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F119	0620A	0008	nonword	puerperae	puerpers / pue / puerperzm	puerpers	pue	puerperzm	puerpera	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F120	0620A	0008	letters	horae	hor:	hore (=)	hor:	hor	hore (=)	N noise (reprint OCR or hyphen)	
+F121	0620B	0008	neg1	non	no	non (=)	non (=)	non (=)	non (=)	N noise (reprint OCR or hyphen)	
+F122	0620B	0008	letters	credatur	datur	credatur (=)	credatur (=)	credatur (=)	credatur (=)	N noise (reprint OCR or hyphen)	
+F123	0620B	0008	letters	concepit.	cepit.	concepit. (=)	cepit.	cepit.	concepit. (=)	N noise (reprint OCR or hyphen)	
+F124	0620C	0008	letters	mundare	dare	mundare (=)	dare	dare	mundare (=)	N noise (reprint OCR or hyphen)	
+F125	0619B	0007	insert	dejectum	tum	dejec-	dejec-	dejec-	dejectum (=)	N noise (reprint OCR or hyphen)	
+F126	0619B	0007	insert	Cor.	n).	Cor. (=)	Cor. (=)	Cor. (=)	Cor. (=)	N noise (reprint OCR or hyphen)	
+F127	0621A	0008	letters	traheret;	trahe-	trahe-	trahe-	trahe-	traheret; (=)	N noise (reprint OCR or hyphen)	
+F128	0621D	0008	letters	recuperandae	recuperanda	.Designorecuperanda	recuperanda	recuperanda	rccuperande	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F129	0622A	0009	letters	VII)	vit).	vit).	(absent)	vit).	vit).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F130	0622A	0009	neg1	Non	n	Non (=)	Non (=)	n	Non (=)	N noise (reprint OCR or hyphen)	
+F131	0622B	0009	letters	eit	erit	erit	erit	erit	erit	P patched	plate differs from TEI; patched (see data/tei-patches/11529.json)
+F132	0622B	0009	letters	catenus	eatenus	eatenus	eatenus	eatenus	eatenus	P patched	plate differs from TEI; patched (see data/tei-patches/11529.json)
+F133	0622C	0009	letters	eum	cum	oum	cum	cum	eum (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F134	0622C	0009	letters	nostrae	nostra	nostre (=)	nostrie	nostre (=)	nostre (=)	N noise (reprint OCR or hyphen)	
+F135	0622B	0009	insert	nec	hoe	nec (=)	nec (=)	nec. (=)	nec (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F136	0622C	0009	insert	(Luc.	1).	(Luc. (=)	iLuc.	(Luc. (=)	(Luc. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F137	0622D	0009	insert	(Joan.	1.)	(Joan. (=)	(Joan. (=)	(Joan. (=)	(Joan. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F138	0623A	0009	letters	quoquot	quotquot	quotquot	quotquot	quotquot	quoquot (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F139	0623C	0009	letters	et	e£	et (=)	et (=)	et (=)	el	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F140	0623C	0009	letters	VII)	vi).	vi).	vi).	vi).	(absent)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F141	0623C	0009	letters	admirandae	admiranda	admiranda	admirande (=)	admiranda	adinirande	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F142	0624A	0009	letters	parum	rum	parum (=)	rum	rum	parum (=)	N noise (reprint OCR or hyphen)	
+F143	0624A	0009	letters	facta	faeta	faeta	facta (=)	faeta	facta (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F144	0624B	0009	letters	XIII)	xui)	(absent)	xui)	xui.	xni).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F145	0624C	0009	letters	domus	mus	domus (=)	mus	mus	domus (=)	N noise (reprint OCR or hyphen)	
+F146	0624C	0009	letters	XXII)	xxu).	xxu).	(absent)	xxu);	xxi).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F147	0624D	0009	del	VII)		(absent)	vi).	(absent)	vii). (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F148	0623D	0009	insert	certe	hoe	certe (=)	certe (=)	certe (=)	certe (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F149	0624A	0009	insert	descendit	p	descendit (=)	des	descendit (=)	descendil	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F150	0624C	0009	insert	(Osee.	1).	(Osee. (=)	(Osee. (=)	(Osee. (=)	(Osee. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F151	0624D	0009	insert	(Isa.	vu).	(Isa. (=)	(Isa. (=)	(Isa. (=)	(Isa. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F152	0625A	0010	letters	omnis	omnia	omnia	omnia	ommia	onis	V reprint-only variant	reprints omnia; ours omnis = s262 (Vulgate Sir 1:1 omnis)
+F153	0626B	0010	letters	primus	prius	prius	prius	prius	primus (=)	V reprint-only variant	reprints prius; ours primus = s262
+F154	0626B	0010	letters	naturae	natura	natura	naturae (=)	natura	nature (=)	N noise (reprint OCR or hyphen)	
+F155	0626B	0010	letters	nostrae	nostra	nostra	nostrae (=)	nostra	nostre (=)	N noise (reprint OCR or hyphen)	
+F156	0626C	0011	letters	XXIII.)	xxi).	xxui).	xxi).	xxi).	xxu.)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F157	0626C	0011	del	LXVII.)		uxvir).	(absent)	(absent)	(absent)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F158	0626D	0011	letters	VII)	vi).	vi).	(absent)	vi).	vi).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F159	0625A	0010	insert	(Eccli.	1,	(Eccli. (=)	(Eccli. (=)	(Eccli. (=)	(Eccli. (=)	N noise (reprint OCR or hyphen)	
+F160	0625C	0010	insert	(Hebr.	m).	(Hebr. (=)	(Hebr. (=)	(Hebr. (=)	(Ilebr.	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F161	0626D	0011	insert	(Gen.	n);	(Gen. (=)	(Gen. (=)	(Gen. (=)	(Gen. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F162	0626D	0011	insert	inquit,	praecipit	inquit, (=)	inquit, (=)	inquit, (=)	inquil,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F163	0627A	0011	letters	ab	ad.	ad.	ad	ad	ab (=)	N noise (reprint OCR or hyphen)	
+F164	0627B	0011	neg1	non	Bon	non (=)	non (=)	non (=)	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F165	0627C	0011	letters	quaedam	quidam	quidam	quiedam	quidam	quzdam	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F166	0628B	0012	letters	illius	illis.	illis.	illis	illis	illius (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F167	0628B	0012	letters	est	et	et	et	et	est (=)	N noise (reprint OCR or hyphen)	
+F168	0628C	0012	neg1	non	on	non (=)	non (=)	non (=)	non (=)	N noise (reprint OCR or hyphen)	
+F169	0628C	0012	letters	ejusmodi	hujusmodi	hujusmodi	hujusmodi	hujusmodi	ejusmodi (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F170	0628A	0011	insert	coelum,	p	ccelum,	ccelum,	ccelum,	collum,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F171	0628C	0012	insert	forte	hoe	forte (=)	forte (=)	forte (=)	forte (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F172	0628D	0012	insert	Nec	hoe	Nee	Nec (=)	iec	Nec (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F173	0629A	0012	del	VII)		vi),	(absent)	(absent)	vii). (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F174	0629B	0012	letters	Seon	Sen	Sen	Sen	Sen	Seon (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F175	0629C	0012	letters	quae	qua	qua	qux	qua	que (=)	N noise (reprint OCR or hyphen)	
+F176	0630B	0013	del	ut		(absent)	(absent)	(absent)	(absent)	P patched	plate differs from TEI; patched (see data/tei-patches/11529.json)
+F177	0630B	0013	letters	VII)	vi).	vi).	vi).	(absent)	(absent)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F178	0630C	0013	letters	assensionem	ascensionem	ascensionem	ascensionem	ascensionem	assensionem (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F179	0630D	0013	letters	factum	faetum	faetum	factum (=)	faetum	factum (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F180	0630D	0013	letters	aeternae	sterne	sterne	«eternie	sterne	tern:	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F181	0631C	0013	del	pietatem		(absent)	(absent)	(absent)	pietatem (=)	N noise (reprint OCR or hyphen)	
+F182	0631D	0013	letters	confessionis.	confessio-	confessio-	confessio-	confessio-	confessio-	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F183	0632B	0013	letters	Isa.	/sa.	Jsa. (=)	/sa.	[sa.	Isa. (=)	N noise (reprint OCR or hyphen)	
+F184	0632C	0013	del	de		(absent)	(absent)	(absent)	de (=)	V reprint-only variant	reprints lack de (per ironiam Adam); ours = s262 de Adam primo
+F185	0632C	0013	letters	Pater	Pateret	Pater (=)	Pater (=)	Pater (=)	Pater (=)	N noise (reprint OCR or hyphen)	
+F186	0632D	0014	letters	glorificato,	glorificatio,	glorificatio,	glorificatio,	glorificatio,	glorificato, (=)	V reprint-only variant	reprints glorificatio; ours glorificato = s262
+F187	0631B	0013	insert	ab	hoe	ab (=)	ab (=)	ab (=)	ab (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F188	0631D	0013	insert	hominum	num	homi-	homi-	homi-	hominum (=)	N noise (reprint OCR or hyphen)	
+F189	0633A	0014	nonword	configuratus	guratis / confi- / configuratis	guratis	confi-	configuratis	guratus	V reprint-only variant	reprints configuratis; ours configuratus = s262
+F190	0633A	0014	letters	Dic	Die	Die	Dic (=)	Die	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F191	0634C	0014	letters	an	ad	ad	ad	ad	am	P patched	plate differs from TEI; patched (see data/tei-patches/11529.json)
+F192	0634C	0014	nonword	RICH.	Rtcu, / Rucn. / Ricu.	Rtcu,	Rucn.	Ricu.	Ric.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F193	0634C	0014	nonword	araneae	aranew / aranesm / aranem	aranew	aranesm	aranem	aranez	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F194	0634A	0014	insert	(Luc.	1.	(Luc. (=)	(Luc. (=)	(absent)	(Luc. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F195	0634C	0014	insert	Ista	p	Ista (=)	lata	Ista (=)	lsta	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F196	0635A	0014	nonword	RICH.	Ric. / Rrcg.	Ric.	(absent)	Rrcg.	Rucn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F197	0635D	0015	nonword	RICH.	Ricm. / Ricu. / Rucg.	Ricm.	Ricu.	Rucg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F198	0635D	0015	letters	RICH.	Ric.	Ricm.	Ricu.	Rucg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F199	0635D	0015	neg1	Non	Nou	Non (=)	Non (=)	Nou	Non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F200	0635D	0015	del	hoc		(absent)	lioc.	(absent)	hoc (=)	N noise (reprint OCR or hyphen)	
+F201	0636A	0015	nonword	RICH.	Rica.	Rica.	(absent)	(absent)	Rucg.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F202	0636A	0015	del	RICH.		Rica.	(absent)	(absent)	Rucg.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F203	0636A	0015	nonword	RICH.	Rucg. / Rica / Racg.	Rica.	(absent)	(absent)	Rucg.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F204	0636A	0015	letters	iteruri	iterari	iterari	iterari	iterari	iterari	P patched	plate differs from TEI; patched (see data/tei-patches/11529.json)
+F205	0636B	0015	nonword	RICH.	R:cg. / Ricm. / Ricg.	R:cg.	Ricm.	Ricg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F206	0636C	0015	nonword	RICH.	Ricg. / Ricm. / Jucg.	Ricg.	Ricm.	Jucg.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F207	0636C	0015	nonword	RICH.	Rica.	Ricg.	Ricm.	Jucg.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F208	0636C	0015	del	RICH.		Ricg.	Ricm.	Jucg.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F209	0636C	0015	letters	tamen	men	íamen	men	men	tamen (=)	N noise (reprint OCR or hyphen)	
+F210	0636D	0015	neg1	nisi	misi / uis	nisi (=)	nisi (=)	nisi (=)	nisi (=)	N noise (reprint OCR or hyphen)	
+F211	0636D	0015	nonword	RICH.	Ricg. / Rica. / Ricu.	Ricg.	Rica.	Ricu.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F212	0636D	0015	nonword	RICH.	Ricg. / Hics,	Ricg.	Rica.	Ricu.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F213	0635D	0015	insert	Recte	hoe	Recte (=)	Recte (=)	Recte (=)	Recte (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F214	0636A	0015	insert	(Matth.	1).	(Matth. (=)	(Matth. (=)	(Matth. (=)	(Matth. (=)	N noise (reprint OCR or hyphen)	
+F215	0636B	0015	insert	quoniam	hoe	quoniam (=)	quoniam (=)	quoniam (=)	quoniam (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F216	0636C	0015	insert	nunquam	ta»	nunquam (=)	nunquam (=)	nunquam (=)	nunquam (=)	N noise (reprint OCR or hyphen)	
+F217	0637A	0015	letters	potes;	potest;	potest;	potest;	potest;	potes; (=)	N noise (reprint OCR or hyphen)	
+F218	0637B	0015	neg1	nec	hec	nec (=)	nec (=)	nee	nec (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F219	0637B	0015	nonword	RICH.	Hrcg. / Hrcn. / Ricm.	Hrcg.	Hrcn.	Ricm.	Rucu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F220	0637B	0015	letters	quae	qua	que (=)	quie.	qus»	qua.	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F221	0637B	0015	nonword	RICH.	Rien, / Ricu.	Hrcg.	Hrcn.	Ricm.	Rucu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F222	0637B	0015	neg1	non	Jon	non (=)	non (=)	Jon	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F223	0637C	0015	nonword	RICH.	Ricmg. / Rica. / Ricg.	Ricmg.	Rica.	Ricg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F224	0637C	0015	nonword	RICH.	Ricn. / Rica. / Ricu.	Ricmg.	Rica.	Ricg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F225	0637C	0015	nonword	RICH.	Jucg. / Ric. / Ricu.	Ricmg.	Rica.	Ricg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F226	0637C	0015	nonword	RICH.	Rucu. / Hrcg. / Ricm.	Ricmg.	Rica.	Ricg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F227	0637D	0015	nonword	RICH.	Rrcw. / Ricg.	(absent)	Rrcw.	Ricg.	Ricg.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F228	0637D	0015	nonword	concipiendi	eoncipiendi / ebnelpiendi / Deipiendi	concipiendi (=)	coneipiendi	concipiendi (=)	concipiendi (=)	N noise (reprint OCR or hyphen)	
+F229	0637D	0015	letters	ullo	uno	uno	uno	uno	ullo (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F230	0637D	0015	nonword	RICH.	Ricu. / Rici. / Rica.	(absent)	Rrcw.	Ricg.	Ricg.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F231	0638A	0015	nonword	RICH.	Ricu. / Ric. / Ricg.	Rrcu.	Rich. (=)	Ricn.	Iucm.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F232	0638B	0016	nonword	RICH.	Ric. / Ricu.. / Rrcm.	Rica.	Ricu.	Ricu.	Rucu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F233	0638B	0016	nonword	RICH.	Ricu. / Ricir.	Rica.	Ricu.	Ricu.	Rucu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F234	0638D	0016	nonword	RICH.	Rrcg.	(absent)	(absent)	Rrcg.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F235	0638D	0016	del	RICH.		(absent)	(absent)	Rrcg.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F236	0638D	0016	nonword	RICH.	Rucg.	(absent)	(absent)	Rrcg.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F237	0638D	0016	del	RICH.		(absent)	(absent)	Rrcg.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F238	0637A	0015	insert	esse	À	esse (=)	esse (=)	esse (=)	esse (=)	N noise (reprint OCR or hyphen)	
+F239	0637A	0015	insert	et	hoe	et (=)	et (=)	et (=)	et (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F240	0637A	0015	insert	secundum	hoe	sccundum	seeun-	secundum (=)	secundum (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F241	0638B	0016	insert	super	hae	super (=)	super (=)	super (=)	super (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F242	0638C	0016	insert	quomodo	do	quomo!	quomodo (=)	quomo!	quomodo (=)	N noise (reprint OCR or hyphen)	
+F243	0639A	0016	del	sum		(absent)	(absent)	(absent)	sum (=)	N noise (reprint OCR or hyphen)	
+F244	0639A	0016	nonword	RICH.	Ricu. / Riu. / Rucu.	Ricu.	Riu.	Rucu.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F245	0639D	0016	letters	ipsi	ipsa	ipsa	ipsa	ipsa	ipsi (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F246	0639D	0016	letters	proposuistis	posuistis	posuistis	posuistis	posuistis	posuistis	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment (pro-|posuistis across the 639D/640A break)
+F247	0640A	0016	letters	agere,	age.	agere, (=)	age.	age-	agere (=)	N noise (reprint OCR or hyphen)	
+F248	0640A	0016	nonword	RICH.	Rucu. / Rica.	Rica.	Rics.	Rica.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F249	0640A	0016	letters	trucidatus	datus	trucidatus (=)	datus	datus	trucidatus (=)	N noise (reprint OCR or hyphen)	
+F250	0640B	0017	letters	Osce	Osee	Osee	Osee	Osee	Osce (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F251	0640D	0017	nonword	RICH.	Ric. / Ricm.	Ric.	(absent)	Ricm.	Ricm.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F252	0639D	0016	insert	Certe	hoe	Gerte	Certe (=)	Certe (=)	Certe (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F253	0640A	0016	insert	agere,	re,	agere, (=)	age.	age-	agere (=)	N noise (reprint OCR or hyphen)	
+F254	0641A	0017	letters	quae	qui	qui	que (=)	qui^	que (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F255	0641A	0017	nonword	RICH.		(absent)	(absent)	(absent)	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F256	0641A	0017	letters	nodo	modo	modo	modo	modo	nodo (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F257	0641A	0017	nonword	RICH.	Bici. / Rick. / Ricir.	(absent)	(absent)	(absent)	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F258	0641B	0017	nonword	RICH.	RrcH. / Ricii.	RrcH.	Ricii.	(absent)	Rtcn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F259	0641C	0018	del	HUGO.		Hcco.	(absent)	(absent)	Huco.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F260	0641C	0018	nonword	RICH.	Ricu. / Hicu.	Ricu.	Hicu.	(absent)	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F261	0641D	0018	nonword	RICH.	Rrcr. / Ricu. / Rrcu,	Rrcr.	Ricu.	Rrcu,	Rucn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F262	0641D	0018	nonword	RICH.		Rrcr.	Ricu.	Rrcu,	Rucn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F263	0642A	0018	letters	tandem	dem	dem	dem	dem	tandemi	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F264	0642A	0018	letters	VII)	vi).	vi).	vit).	vi.	vi).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F265	0642C	0018	letters	vellere	avellere	avellere	avellere	avellere	avellere	P patched	plate differs from TEI; patched (see data/tei-patches/11529.json)
+F266	0642C	0018	nonword	RICH.	RrcH. / Rica. / Ricu.	RrcH.	Rica.	Ricu.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F267	0642D	0018	letters	praemissum	promissam	promissam	promissam	premissam	praemissum (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F268	0642D	0018	nonword	RICH.	Rrcg. / Rics. / Rrcu.	Rrcg.	Rics.	Rrcu.	Ricm.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F269	0642D	0018	nonword	RICH.	Ruca.	Rrcg.	Rics.	Rrcu.	Ricm.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F270	0642D	0018	insert	Hoc	absque 21	Hoc (=)	Hoo	Hoc (=)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F271	0643A	0018	del	VII)		vi).	(absent)	(absent)	(absent)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F272	0643A	0018	letters	dignationi	dignationis	dignationis	dignationis	dignationis	dignationi (=)	N noise (reprint OCR or hyphen)	
+F273	0643A	0018	letters	divinae	divini	divinie	divini	divini	divinze	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F274	0643A	0018	nonword	RICH.	Rucn. / Iucu. / Ricg.	Rucn.	Iucu.	Ricg.	Iucu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F275	0643D	0019	neg1	non	nou	non (=)	non (=)	nou	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F276	0644A	0019	letters	terrae	terree	terre (=)	terree	terree	terr.e (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F277	0644A	0019	nonword	RICH.	Ricg. / Rucu. / Ricu.	Ricg.	Rucu.	Ricu.	Rucu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F278	0644C	0019	nonword	RICH.	Rcg. / Ricg. / Ricu.	Rcg.	Ricg.	Ricu.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F279	0644D	0019	nonword	RICH.	Rtcr. / Rica.	Rtcr.	Rica.	(absent)	Rucn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F280	0644D	0019	nonword	RICH.		Rtcr.	Rica.	(absent)	Rucn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F281	0643A	0018	insert	signum	pro-	signum (=)	signum (=)	signum (=)	signum (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F282	0643B	0019	insert	in	p	in (=)	in (=)	in (=)	in (=)	N noise (reprint OCR or hyphen)	
+F283	0644B	0019	insert	Juxta	hoe	Juxta (=)	Juxta (=)	Juxta (=)	Juxta (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F284	0645A	0019	nonword	RICH.	Ruca. / Ricn.	Ruca.	(absent)	Ricn.	Iucn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F285	0645B	0019	nonword	RICH.	Rrcg. / Riém. / Rrcu.	Ricu.	Ricu.	Rrcu.	Ricg.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F286	0645B	0019	letters	nos	non	nos (=)	nos (=)	nos (=)	nos (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F287	0645C	0019	nonword	RICH.	Ricn. / Ricu. / Rica.	Ricu.	Ricu.	Ric,	icu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F288	0645C	0019	neg1	nec	rec	nec (=)	nec (=)	nec (=)	nec (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F289	0645D	0019	letters	VII)	vi).	vi).	vim).	vi,	vii) (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F290	0645D	0019	neg1	non	mon	mon	non (=)	non (=)	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F291	0645D	0019	del	vellem		veltem	(absent)	(absent)	vellem (=)	N noise (reprint OCR or hyphen)	
+F292	0646B	0020	nonword	RICH.	Ricg. / Rica. / Ricu.	Ricg.	Rica.	Ricu.	Ruca.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F293	0646C	0020	letters	detestarisa	detestaris	detestaris	detestaris	detestaris	detestarisa (=)	N noise (reprint OCR or hyphen)	
+F294	0646C	0020	letters	terrae	terree	terre (=)	terree	terree	terrz	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F295	0646C	0020	nonword	RICH.	Iucg. / Ricn.	Iucg.	Ricn.	(absent)	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F296	0646D	0020	del	A		(absent)	(absent)	(absent)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F297	0646D	0020	nonword	RICH.	Rucn. / Rica, / Rc.	Rucn.	Rica,	Rc.	Rucn,	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F298	0646D	0020	letters	intelliguntur	intelligantur	intelligantur	intelligantur	tutelligantur	intelliguntur (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F299	0646D	0020	neg1	Noe,	ANoe,	Noe, (=)	Noe, (=)	ANoe,	Noe, (=)	N noise (reprint OCR or hyphen)	
+F300	0646D	0020	nonword	RICH.	Ries, / Rica. / Ricg.	Rucn.	Rica,	Rc.	Rucn,	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F301	0645A	0019	insert	secernere,	À	secernorei	secernerei	secernerei	secernere, (=)	N noise (reprint OCR or hyphen)	
+F302	0645B	0019	insert	et	p	et (=)	et (=)	?et (=)	et (=)	N noise (reprint OCR or hyphen)	
+F303	0646C	0020	insert	detestarisa	a.	detestaris	detestaris	detestaris	detestarisa (=)	C crux (ours = plate)	s262 prints detestarisa fused (no space, 646C line end `detestarisa fa-`); reprints detestaris a; ours = s262; stint reads detestaris a facie
+F304	0646C	0020	insert	posuit	se-	posuit (=)	posuit (=)	posuit (=)	posuit (=)	N noise (reprint OCR or hyphen)	
+F305	0647A	0020	nonword	RICH.	Ricu. / Rica.	Ricu.	Rica.	(absent)	Rucu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F306	0647A	0020	nonword	RICH.	Rcg. / Ricu. / Hicn.	Ricu.	Rica.	(absent)	Rucu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F307	0648A	0020	letters	possent	possunt	possunt	possunt	possunt	posseut	V reprint-only variant	reprints possunt; ours possent = s262
+F308	0648A	0020	nonword	Emmanuelis	Emmanue- / EmmanueHis	Emmanue-	(absent)	EmmanueHis	Emmanuelis (=)	N noise (reprint OCR or hyphen)	
+F309	0648A	0020	nonword	RICH.	Rici. / Rica.	(absent)	Rici.	Rica.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F310	0648B	0021	letters	ex	eo	ex (=)	ex (=)	ex (=)	ex (=)	N noise (reprint OCR or hyphen)	
+F311	0648C	0021	letters	(Isa.	sa.	(Isa. (=)	sa.	(sa.	(Isa. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F312	0648C	0021	neg1	Non	Jon	Non (=)	Jon	Non (=)	Non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F313	0648C	0021	letters	XLIX)	xix).	xix).	xix).	xix).	xvix).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F314	0648D	0021	nonword	lectitatur	Jectitatur / lecti / lectitatui	Jectitatur	lecti	lectitatui	lecti:atue	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F315	0648D	0021	nonword	RICH.	Ricg. / Ricu.	Ricg.	Ricu.	(absent)	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F316	0648C	0021	insert	(Isa.	vu).	(Isa. (=)	sa.	(sa.	(Isa. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F317	0648D	0021	insert	in	hae	in (=)	in (=)	in (=)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F318	0649A	0021	letters	ultima	ultimo	ultimo	ultimo	ultimo	ultima (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F319	0649A	0021	letters	personae	persona	persona	persona	persona	persone (=)	N noise (reprint OCR or hyphen)	
+F320	0649A	0021	nonword	RICH.	Rrcu. / Rrcg.	Rrcu.	(absent)	Rrcg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F321	0649B	0021	letters	dicat:	dictat	dietat	dictat	dictat	dicat (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F322	0649D	0021	del	in		(absent)	(absent)	(absent)	in (=)	N noise (reprint OCR or hyphen)	
+F323	0649D	0021	letters	malitiam	malitia	malitia	malitia	malitia	malitiam (=)	V reprint-only variant	reprints malitia; ours malitiam = s262
+F324	0649D	0021	letters	diceretur:	dicetur	dicetur	(absent)	dicetur	djceretur (=)	V reprint-only variant	reprints dicetur; ours diceretur = s262
+F325	0649D	0021	letters	sit	si	si	si	si	sit (=)	V reprint-only variant	reprints si; ours sit = s262
+F326	0650A	0021	letters	coepit	capit	cayit	capit	capit	cepit (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F327	0650A	0021	del	si		st	(absent)	(absent)	si (=)	N noise (reprint OCR or hyphen)	
+F328	0650C	0022	nonword	RICH.	Rricg. / Ricu. / Ric.	Rricg.	Ricu.	Ric.	Rucm.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F329	0650C	0022	letters	egenae	egens	egens	egens	egens	egenis	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F330	0650C	0022	letters	negligenter,	negligentem,	negligentem,	negligentem,	negligentem,	negligenter, (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F331	0650C	0022	letters	Dic	Die	Die	Dic (=)	Die	Dic (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F332	0650A	0021	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F333	0650A	0021	insert	audire,	$1	audire, (=)	audire, (=)	audire, (=)	audire, (=)	N noise (reprint OCR or hyphen)	
+F334	0650D	0022	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F335	0651C	0022	nonword	RICH.	Rica, / Rici. / Rrcu.	Rrcu,	RicH.. (=)	RrcH.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F336	0651C	0022	nonword	excaecaretur,	exeecaretur, / exescaretur, / execearetur,	exeecaretur,	exescaretur,	execearetur,	exemcaretur,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F337	0651D	0022	neg1	non	on	non (=)	non (=)	non (=)	non (=)	N noise (reprint OCR or hyphen)	
+F338	0652A	0022	letters	esset	esse	esse	esse	esse	esset (=)	N noise (reprint OCR or hyphen)	
+F339	0652A	0022	neg1	non	nom	non (=)	non (=)	non (=)	non (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F340	0652B	0022	letters	esset	esse	esse	esse	esse	esset (=)	N noise (reprint OCR or hyphen)	
+F341	0652C	0022	letters	XVIII.	XVII.	XVII.	XVIII. (=)	XVII.	XVIII. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F342	0652C	0022	nonword	RICH.	Ric. / Ricu. / Rics.	Ric.	Ricu.	Rics.	Ricn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F343	0652C	0022	del	hoc		(absent)	(absent)	(absent)	hoc (=)	N noise (reprint OCR or hyphen)	
+F344	0652D	0023	nonword	RICH.	Rick. / Ricn. / Ricg.	Rick.	Ricn.	Ricg.	Rucm.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F345	0652D	0023	nonword	RICH.	Ricg. / Rica. / Ricu.	Rick.	Ricn.	Ricg.	Rucm.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F346	0652D	0023	nonword	RICH.	Ricg. / Ricu. / Rrcu.	Rick.	Ricn.	Ricg.	Rucm.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F347	0652D	0023	letters	Dic	Die	Die	Dic (=)	Die	Dic (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F348	0651C	0022	insert	nihilominus	hoe	nihilominus (=)	nihilominus (=)	nihilominus (=)	nihilominus (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F349	0651C	0022	insert	ex	hae	ex (=)	ex (=)	ex (=)	ex (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F350	0652A	0022	insert	ex	hae	ex (=)	ex (=)	ex (=)	ex (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F351	0652C	0022	insert	evangelista	hoe	evangelista (=)	evangelista (=)	evangelista (=)	evangelista (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F352	0653A	0023	nonword	RICH.	Ricg,	Ricg,	(absent)	(absent)	Rucn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F353	0653A	0023	nonword	RICH.	Rica. / Rucu.	Ricg,	(absent)	(absent)	Rucn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F354	0653C	0023	nonword	RICH.	RrcH. / Ricmg. / Ricm.	RrcH.	Ricmg.	Ricm.	Ricn.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F355	0653D	0023	letters	tentationum	tentationem	tentationem	tentationem	tentationem	tentationum (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F356	0654A	0023	del	VII)		vi).	(absent)	(absent)	vi).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F357	0654B	0023	letters	hujus	jus	jus	hujus (=)	jus	hujus (=)	N noise (reprint OCR or hyphen)	
+F358	0654C	0023	letters	tu	(u.	tu (=)	(u.	(u	tu (=)	N noise (reprint OCR or hyphen)	
+F359	0654C	0023	nonword	RICH.	Rrcu. / Rica. / Ricr.	Rrcu.	Rica.	Ricr.	Ricu.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F360	0654D	0023	nonword	excaecaretur.	exermecaretur. / exceecaretur. / exccecaretur.	exermecaretur.	exceecaretur.	exccecaretur.	excacaretur.	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F361	0654D	0023	nonword	RICH.	Ricu. / Rica. / Ricg.	Ricu.	Rica.	Ricg.	Ruca.	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F362	0655A	0023	letters	RICH.	RICHARDI	RICHARDI	Rica.	RICHARDI	RICHARDI	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F363	0655A	0023	nonword	RICH.	Rücu,. / Rucn.	RICHARDI	Rica.	RICHARDI	RICHARDI	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F364	0655B	0024	letters	lactis,	laetis,	laetis,	lactis, (=)	laetis,	lactis, (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F365	0655C	0024	letters	conscientiae	conscientia	conscientia	 conscientie (=)	conscientia	conscientie (=)	N noise (reprint OCR or hyphen)	
+F366	0656A	0024	letters	tenaciae	tenaci	tenaci	tenaci»	tenaeie	tenaciz	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F367	0656D	0024	letters	atque	que	atque (=)	que	que	atque (=)	N noise (reprint OCR or hyphen)	
+F368	0656D	0024	letters	summae	summa	summa	summa	summi	summe (=)	N noise (reprint OCR or hyphen)	
+F369	0656D	0024	letters	suae.	sua.	sue. (=)	suse,	sue. (=)	sux.	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F370	0656D	0024	nonword	RICH.	RucH. / Rucm. / Ricg.	RucH.	Rucm.	Ricg.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F371	0655B	0024	insert	lacte.	p	lacte. (=)	lacte. (=)	lacte. (=)	lacte. (=)	N noise (reprint OCR or hyphen)	
+F372	0655C	0024	insert	exsultatio	so-	exsultatio (=)	exsultatio (=)	exsultatio (=)	exsultatio (=)	N noise (reprint OCR or hyphen)	
+F373	0655C	0024	insert	Cor.	1.	Cor. (=)	Cor. (=)	Cor. (=)	Cor. (=)	N noise (reprint OCR or hyphen)	
+F374	0656C	0024	insert	corruptibile	hoe	corruptibile (=)	ptibile	corrupüibile	corruptibile (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F375	0657A	0024	nonword	gignendo,	gBignendo, / »ndo, / &ignendo,	gBignendo,	»ndo,	&ignendo,	gignendo, (=)	N noise (reprint OCR or hyphen)	
+F376	0657B	0024	del	hac		(absent)	(absent)	(absent)	hac (=)	N noise (reprint OCR or hyphen)	
+F377	0657C	0024	letters	perigrinatione	peregrinatione	peregrinatione	peregrinatione	peregrinatione	perigrinatione (=)	C crux (ours = plate)	s262 prints perigrinatione; reprints peregrinatione; ours = s262, not patched; stint reads peregrinatione
+F378	0657C	0024	nonword	supercoelesti	superecelesti / supercaeluleedine / supercclesti	superecelesti	supercaeluleedine	supercclesti	supercelesti (=)	N noise (reprint OCR or hyphen)	
+F379	0657C	0024	letters	est	et	est (=)	(absent)	est (=)	(absent)	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F380	0657D	0025	nonword	RICH.	Rica. / Ricu.	Rica.	(absent)	Ricu.	(absent)	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F381	0657D	0025	del	VII)		(absent)	(absent)	(absent)	vi),	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F382	0657D	0025	letters	ad	ab	ad (=)	ad (=)	ad (=)	ad (=)	N noise (reprint OCR or hyphen)	
+F383	0658A	0025	letters	iste	ista	ista	ista	ista	iste (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F384	0658A	0025	letters	XXII)	xxi).	xxi).	xxit.	xxi).	xxi),	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F385	0658C	0025	letters	Quo	Quod	Quod	Quod	Quod	Quo (=)	N noise (reprint OCR or hyphen)	
+F386	0657B	0024	insert	De	hae	De (=)	De (=)	De (=)	De (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F387	0657C	0024	insert	iste	hoe	iste (=)	iste (=)	iste (=)	iste (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F388	0657D	0025	insert	(Isa.	vu).	(Isa. (=)	(Isa. (=)	(Isa. (=)	(absent)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F389	0659A	0025	letters	et	e£	et (=)	et (=)	et (=)	et (=)	N noise (reprint OCR or hyphen)	
+F390	0659B	0025	letters	quae	qua	qu&	qua	qua	que (=)	N noise (reprint OCR or hyphen)	
+F391	0659B	0025	letters	partum	partem	partem	partem	partem	partum (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F392	0659C	0025	letters	quae	qu:	qu:	qu&	qui	quz	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F393	0659D	0025	letters	In	/n	In (=)	/n	[n	n	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F394	0659D	0025	letters	terrae	terra	terra	terre (=)	terra	terra:	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F395	0660A	0026	nonword	RICH.	Rica. / Ricu. / Ricn.	Rica.	Ricu.	Ricn.	BicR,	N noise (speaker label)	label verified small-cap on the plate, see TURNS-11529.tsv
+F396	0660A	0026	letters	terrae	terree	terree	terree	terre (=)	terrze	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F397	0660A	0026	letters	posset.	posse,	posse,	posse.	posse.	posset. (=)	N noise (reprint OCR or hyphen)	
+F398	0660B	0026	del	VII)		vi.	(absent)	(absent)	(absent)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F399	0660B	0026	letters	terendo	terrendo.	terrendo.	terrendo	terrendo	terendo (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F400	0660D	0026	letters	quoslibet	quolibet	quolibet	quolibet	quolibet	quoshbet	V reprint-only variant	reprints quolibet; ours quoslibet = s262
+F401	0660D	0026	letters	ignorantiae?	ignoranti	ignoranti	ignoranti?	ignorantie? (=)	ignoranti	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F402	0659B	0025	insert	(Luc.	1).	(Luc. (=)	(Luc. (=)	(Luc. (=)	(Luc. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F403	0660B	0026	insert	(Isa.	vn).	(Isa. (=)	(Isa. (=)	(Isa. (=)	(Isa. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F404	0660B	0026	insert	suos,	(3),	suos (=)	suos (=)	suos (=)	suos (=)	N noise (reprint OCR or hyphen)	
+F405	0660C	0026	insert	opprimit,	p	opprimit, (=)	opprimit, (=)	opprimit, (=)	opprimit, (=)	N noise (reprint OCR or hyphen)	
+F406	0660D	0026	insert	subjecit	fide.	subjecit (=)	subjecit (=)	subjecit (=)	subjecit (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F407	0661C	0026	letters	detersit	detorsit	detorsit	delorsit	detorsit	detersit (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F408	0662A	0026	letters	XXVIII.	XXVII.	XXVII.	XXVIII. (=)	XXVII,	XXVIII. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F409	0662A	0026	del	a		à (=)	a (=)	a (=)	a (=)	N noise (reprint OCR or hyphen)	
+F410	0662B	0026	letters	Quae,	Qui,	Que, (=)	Qui,	Qui,	Quz,	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F411	0662D	0026	letters	XLV)	x,v).	xxv).	x,v).	xv).	xwv).	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F412	0661A	0026	insert	in	A.	in (=)	in (=)	in (=)	in (=)	N noise (reprint OCR or hyphen)	
+F413	0661B	0026	insert	(Luc.	1).	(Luc. (=)	(Luc. (=)	(Luc. (=)	(Luc. (=)	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F414	0661D	0026	insert	Virgini,	ni,	Virgi	Virgi.	Virgi.	Virgini, (=)	N noise (reprint OCR or hyphen)	
+F415	0663A	0027	letters	auferuntur,	auferentur,	auferentur,	aufcrentur,	auferentur,	auferuntur, (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F416	0663A	0027	letters	In	|n	In (=)	|n	(n	In (=)	N noise (reprint OCR or hyphen)	
+F417	0663B	0027	letters	quaedam	quadam	quadam	quedam (=)	quadam	quaedam (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F418	0663C	0027	letters	aliqua	reliqua	aliqua (=)	aliqua (=)	aliqua (=)	aliqua (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F419	0663C	0027	letters	exussit,	excussit,	excussit,	excussit,	excussit,	exussit, (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F420	0663D	0027	letters	VI;	vt;	vt;	v1;	vt;	v1;	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F421	0663D	0027	letters	XXII;	xxu	xxu	xxu	xxi;	xxu;	N noise (locator)	locator read on the s262 strip; matches ours; reprint OCR drops/misreads small-cap numerals
+F422	0663D	0027	del	hac		(absent)	(absent)	(absent)	hac (=)	N noise (reprint OCR or hyphen)	
+F423	0663D	0027	nonword	exaestuantis	ecxcasluantis / extstuantís / exiestuantis	ecxcasluantis	extstuantís	exiestuantis	exsstuantis	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F424	0663D	0027	letters	aliquid	quid	quid	quid	ali-	aliquid (=)	N noise (reprint OCR or hyphen)	
+F425	0664C	0027	letters	convenire	venire	venire	venire	venire	convenire (=)	N noise (reprint OCR or hyphen)	
+F426	0664D	0027	del	ad		ad (=)	ad (=)	ad (=)	ad (=)	N noise (reprint OCR or hyphen)	
+F427	0664D	0027	letters	patientiae	patienti,	patienti,	patientie (=)	patienti:	patientis	N noise (OCR)	s262 strip viewed: ours = s262; the flag is OCR noise, a ligature or a line-break fragment
+F428	0663A	0027	insert	justitia	de	justitia (=)	justitia (=)	justitia (=)	justitia (=)	N noise (reprint OCR or hyphen)	
+F429	0663A	0027	insert	De	hae	De (=)	De (=)	De (=)	De (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F430	0663A	0027	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F431	0663D	0027	insert	ex	hae	ex (=)	ex (=)	ex (=)	ex (=)	N noise (reprint OCR)	s262 = ours on the strip; reprint reading is OCR noise or a line-break fragment (reprint image not separately inspected)
+F432	0664A	0027	insert	confirmatus	tus	confirmaB	confirmaB	confirma-	confirmatus (=)	N noise (reprint OCR or hyphen)	
+X01	0641B	0017	letters	Christianus	Chistianus (s262 only)	Christianus (=)	Christianus (=)	Christianus (=)	Chistianus	C crux (s262 only; ours = reprints)	s262 prints Chistianus (r lacking; enlarged x3); u0196, g104, cur and our TEI Christianus. Not patched (Migne s262 type); stint reads Christianus
+X02	0656C	0024	letters	vel	ver	ver	ver	ver	ver	C crux (ours = all four copies)	s262 and all three reprints print `ver malitiam repellere` (OCR-checked); sense vel; ours = plate, not patched
+X03	0656D	0024	letters	flagitatione	fagitatione	fagitatione	fagitatione	fagitatione	fagitatione	C crux (ours = all four copies)	all four copies print fagitatione (OCR-checked); stint reads flagitatione
+X04	0654D	0023	punct	interrogare.	interrogare. HUGO.	.	.	.	blot	N noise	s262 shows a blot (.;) after interrogare; reprints and ours `interrogare.`; punctuation only
+X05	0638B	0016	case	Hugo.	HUGO.				HUGO.	P patched	speaker label printed in the same small capitals as every other label; TEI mixed case; normalised inside the speech-paragraph patch

@@ -1,0 +1,16 @@
+# Patch drafts for 11529. Each: (col, find, replace, why). Build with tools/build_patch.py
+P=[]
+def add(col,find,rep,why): P.append(dict(col=col,find=find,replace=rep,why=why))
+add('0602B','adhibuit et dues quibus','adhibuit et ducs quibus','PLATE s262 (enlarged x1.6) prints ducs qui-/bus (Migne\'s own misprint for duos; u0196, g104 print duos quibus). Our TEI dues is neither. Patched to the plate\'s letters, crux for the stint (read: duos).')
+add('0605A','Virgo Hebraice   appellatur','Virgo Hebraice כחילא appellatur','PLATE s262 605A: Hebrew word the TEI leaves blank. Restored; s262 first letter bet/kaf ambiguous, g104/u0196 print kaf (RULING 3).')
+add('0605A','positum est,   quod praeter LXX','positum est, עלמה quod praeter LXX','PLATE 605A: Hebrew alma restored (s262 enlarged x3, all copies agree).')
+add('0605A','Porro   apud eos','Porro עלמה apud eos','PLATE 605A: Hebrew alma restored (all copies agree).')
+add('0605B','In Hebraeo scriptum est,  .','In Hebraeo scriptum est, העלים פמני.','PLATE 605B (enlarged x6): two Hebrew words, 2 Kgs 4:27 (ha-elim mimmeni); Migne prints pe for mem in the second word (all copies); s262 first letter he/het blotted, reprints he (RULING 3).')
+add('0618C','Quomodo ex prima proevaricatione triplex','Quomodo ex prima praevaricatione triplex','PLATE s262 (enlarged x2.2) praevaricatione; TEI proevaricatione is an OCR/encoding fault.')
+add('0622B','Aut quae eit ratio nominis','Aut quae erit ratio nominis','PLATE s262 (enlarged x2) and all reprints: erit; TEI eit is a dropped letter.')
+add('0622B','secundum participationem gratiae catenus non fuit','secundum participationem gratiae eatenus non fuit','PLATE s262 (enlarged x2; blotted, eatenus) and g104/cur/u0196 eatenus; TEI catenus is a non-word (e read as c). Letter patch, no negative touched.')
+add('0630B','ut Christus creditur non solus surrexisse','Christus creditur non solus surrexisse','PLATE s262 630B line 1: the plate sets Et sic-/ut Christus (sicut broken across the line); TEI has sicut at end of 630A AND a second ut at 630B = doubled ut. Word lost: 1 (ut, dittography).')
+add('0634C','ratiocinatio jam me an','ratiocinatio jam me ad','PLATE 634C line 5 (s262 x2: blotted an/ad; g104 clear ad; sense: ad ancipitem sententiam, cf. 634C `ad ancipitem sententiam perduxit`). TEI an is the blot read as n.')
+add('0636A','vellem a te iteruri voce grandiori','vellem a te iterari voce grandiori','PLATE 636A (s262 x3, g104 iterari): TEI iteruri is a non-word (a read as u).')
+add('0642B','catenus ut non esset','eatenus ut non esset','PLATE 642B (s262 x4): eatenus (e with a blot accent); TEI catenus non-word (e read as c). Letter patch.')
+add('0642C','participationem a vellere tentabant','participationem avellere tentabant','PLATE 642C-D line (s262 native): avellere is ONE word, as everywhere in this chapter (avellamus, avellere); TEI splits it a vellere. Word count -1 (space only).')
