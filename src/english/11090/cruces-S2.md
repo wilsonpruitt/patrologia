@@ -33,7 +33,7 @@ Chunks 0000–0006, the whole work. Plates: three copies of the Garnier 1879/80 
 
 ## Our file does not construe, the plate does: English follows the plate, patches filed
 0956B *unicum. sed* · 0959D *cummuniter* · 0962A *praecoma* (plate *praeconia*, "praises") · 0962C *Pulcrha* · 0964D *chararitate* · 0966B *perlusa* (plate *perfusa*, "suffused") · 0967A *vitutum* · **0968A *Et fecisti promo omnia saepe cum mihi consumptus videbar***.
-- **0968A: patch ACCEPTED, ruling (k).** All three copies print *Et sæpe cum mihi consumptus videbar*, and PL 40.854 has *Et saepe mihi cum consumptus videbar*. Our file adds *fecisti promo omnia*, which does not construe (*promo* "I bring out"), and no witness on disk has it. Its likely older form is *fecisti pro me omnia*, "thou hast done all things for me"; compare *Haec omnia mihi fecisti* at the end of the same list. The English follows the plate and PL 40.
+- **0968A, settled.** The original printing of 1854 (seen by the coordinator, 2026-12-24) has *Et saepe cum mihi consumptus videbar*, as the reprint does, and PL 40.854 *Et saepe mihi cum*. The words *fecisti promo omnia* that stood in our file are in no printing: a slip of the digital text, now removed.
 
 ## Our file construes and is kept; the plate's reading recorded
 - **0954A *Ille magis sibi injuriam facit*: the plate prints *Hic*, clearly, in all three copies.** Both construe and mean the same. Kept "That man".
@@ -80,6 +80,7 @@ No foot-of-page note, key or editorial note on any of the 10 pages (three copies
 
 
 ## After the blind reads (2026-12-24)
+- The 1854 printing also has **0951** *Hameris levae* and *nisi charitati* (an old reader of that copy has corrected it by hand to *misi*), and **0954A** *Ille magis* and *amor esse, si desint*.
 - **0964C** *Ministri regis multas eligant*: the subjunctive construes ("Let the ministers choose many; the king himself chooses one"). The `[cj:]` *eligunt* is withdrawn.
 - **0954B** *pulchritudinis coaequare*: the verb wants a dative (*pulchritudini*), or a noun is lost. `[sic:]` fired, as at 0964C and 0966B.
 - **0957C** *non juste … vindicent*: they do claim more, but not justly. **0969A** *ejus offensio*: the offending of him. **0969B** *Et quo hoc etiam didici*: taken as "And from it" (the reprint has *Ex quo*). **0970C** *consoleris*: an exhortation. **0966B** *delibuta*: anointed.
