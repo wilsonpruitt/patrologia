@@ -1,0 +1,64 @@
+{
+  "_note": "Stint S12, Victorine tier B third run, B12 De vanitate mundi, Book IV. b54 = the 1854 printing, which our file follows.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b3/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b3/u0176",
+  "page_map": "translate/victorine-b3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0729A",
+      "to": "0730D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c729",
+      "source": "b54 c729.png read whole, corners 729/730; u0176, g05, u176 by OCR collation of the whole column text and by eye at every difference",
+      "found": "No fault against our file but cohihere (worn b). No letter before Cum tempus. No foot note."
+    },
+    {
+      "from": "0731A",
+      "to": "0732D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c731",
+      "source": "b54 c731.png read whole, corners 731/732; u0176, g05, u176 by OCR collation of the whole column text and by eye at every difference",
+      "found": "Letter for letter with our file; Sed judas with a small j. No foot note."
+    },
+    {
+      "from": "0733A",
+      "to": "0734D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c733",
+      "source": "b54 c733.png read whole, corners 733/734; u0176, g05, u176 by OCR collation of the whole column text and by eye at every difference",
+      "found": "si: first letter blotted, reprint ei; cunabala, armata tyrannide. as our file. No foot note."
+    },
+    {
+      "from": "0735A",
+      "to": "0736D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c735",
+      "source": "b54 c735.png read whole, corners 735/736; u0176, g05, u176 by OCR collation of the whole column text and by eye at every difference",
+      "found": "conservationem over the line; libentis; inimieorum. No foot note."
+    },
+    {
+      "from": "0737A",
+      "to": "0738D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c737",
+      "source": "b54 c737.png read whole, corners 737/738; u0176, g05, u176 by OCR collation of the whole column text and by eye at every difference",
+      "found": "taureis (our file laureis); precihus (worn b); iu fine; two inline al. variants. No foot note."
+    },
+    {
+      "from": "0739A",
+      "to": "0740C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c739",
+      "source": "b54 c739.png read whole, corners 739/740; u0176, g05, u176 by OCR collation of the whole column text and by eye at every difference",
+      "found": "Work ends 740C above a double rule. As our file. No foot note."
+    }
+  ]
+}

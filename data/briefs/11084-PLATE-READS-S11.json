@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S11, Victorine tier B third run, B12 De vanitate mundi, chunks 0005-0009. b54 = the 1854 printing, which our file follows, read first and whole; u0176 = the 1879/80 reprint, read whole beside it.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b3/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b3/u0176",
+  "page_map": "translate/victorine-b3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0715A",
+      "to": "0716D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c715",
+      "source": "b54 and u0176 c715.png, corners 715/716; b54 at 600 dpi for single words",
+      "found": "reete 0716A (reprint recte); Verbi. quae, fuerat. et with full points. Foot: none."
+    },
+    {
+      "from": "0717A",
+      "to": "0718D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c717",
+      "source": "b54 and u0176 c717.png, corners 717/718",
+      "found": "D. twice running at 0718C; Matth. xxviii; des:derantem (i blotted); betros. Foot: none."
+    },
+    {
+      "from": "0719A",
+      "to": "0720D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c719",
+      "source": "b54 and u0176 c719.png, corners 719/720",
+      "found": "domus. hoc est; paradiso; in plaga; qui divina providentia. Foot: none."
+    },
+    {
+      "from": "0721A",
+      "to": "0722D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c721",
+      "source": "b54 and u0176 c721.png, corners 721/722",
+      "found": "Head and rubric of Book III as our file; erit? Totum capiat; si neque; fuisse in sua puritate perstitisset; spiritualis naturae; infimitas. Foot: none."
+    },
+    {
+      "from": "0723A",
+      "to": "0724D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c723",
+      "source": "b54 and u0176 c723.png, corners 723/724",
+      "found": "ad id quod facti erant; Lamech. qui; Thubal [Jubal]; margin letter C for D at 0724D. Foot: none."
+    },
+    {
+      "from": "0725A",
+      "to": "0726D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c725",
+      "source": "b54 and u0176 c725.png, corners 725/726",
+      "found": "ex ipsa ... ordine; referente claustra. Foot: none."
+    },
+    {
+      "from": "0727A",
+      "to": "0728D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c727",
+      "source": "b54 and u0176 c727.png, corners 727/728; b54 at 600 dpi for single words",
+      "found": "perpaucitate one word; Agialeus with a raised point (our file a hyphen); [al. imitato], [al. polluerat]. Foot: none."
+    },
+    {
+      "from": "0729A",
+      "to": "0730A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c729",
+      "source": "b54 and u0176 c729.png, corners 729/730",
+      "found": "End of Book III above the double rule; Book IV below is S12. Foot: none."
+    }
+  ]
+}

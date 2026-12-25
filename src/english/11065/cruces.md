@@ -1672,3 +1672,6 @@ contradiction is real and is the SOURCE's — most likely a dropped `nec` before
 
 **Keep this finding: Migne's question marks in this work are reliable evidence.** Where
 his pointing is declarative, that is a positive signal, not a shrug — do not re-litigate.
+
+## Added 2026-12-25
+- **0206C** *facilitatem tamen conferre non possunt*: so in both reprint copies of PL 175 (seen). Hugh uses the same page to close *De vanitate mundi* (PL 176.740C), and there Migne prints *felicitatem*, "happiness", which the argument wants. `[cj:]` fired.
