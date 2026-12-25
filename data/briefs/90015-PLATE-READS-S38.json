@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0044-0048 (stint S38). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S38.tsv (131 rows: 128 vl, 1 vl-prose, 2 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 77)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ, the feet of PA1013 and PA1021 by eye. Word level only.",
+  "reads": [
+    {
+      "from": "1008A",
+      "to": "1008D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n542",
+      "source": "archive n542, corners 1007 / 1008; Google Lyon LN69JIR37F8C PA1007",
+      "found": "Read from DISC. Sufficiunt plane (1008A) on. No word differs. VL 8 and NOTA a recovered; keys 1-7 stand before it and are S37's."
+    },
+    {
+      "from": "1009A",
+      "to": "1010D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n543",
+      "source": "archive n543, corners 1009 / 1010; Google Lyon LN69JIR37F8C PA1009",
+      "found": "1010A: cre-|brissimasque; our file has rebrissimasque: patch. VL 1-19 and 11* recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1011A",
+      "to": "1012D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n544",
+      "source": "archive n544, corners 1011 / 1012; Google Lyon LN69JIR37F8C PA1011",
+      "found": "1012D: Dominationes; et; our file has a hyphen: patch. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1013A",
+      "to": "1014D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n545",
+      "source": "archive n545, corners cut / 1014; Google Lyon LN69JIR37F8C PA1013",
+      "found": "Left edge of col. 1013 cut on the archive scan, read on Lyon; foot of 1013 read on Lyon and Michigan. No word differs. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1015A",
+      "to": "1016D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n546",
+      "source": "archive n546, corners 1015 / 1016; Google Lyon LN69JIR37F8C PA1015",
+      "found": "No word differs. VL 1-13 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1017A",
+      "to": "1018D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n547",
+      "source": "archive n547, corners 1017 / 1018; Google Lyon LN69JIR37F8C PA1017",
+      "found": "1017D: clamaverint; our file has clameverint: patch. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "1019A",
+      "to": "1020D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n548",
+      "source": "archive n548, corners 1019 / 1020; Google Lyon LN69JIR37F8C PA1019",
+      "found": "No word differs. VL 1-13 recovered (12 is Floss's conjecture, vl-prose). NOTAE: checked zero."
+    },
+    {
+      "from": "1021A",
+      "to": "1022D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n549",
+      "source": "archive n549, corners 1021 / 1022; Google Lyon LN69JIR37F8C PA1021",
+      "found": "1022C: the Greek of the explicit has accents on the archive copy, none on Lyon and in our file. VL 1-34 and NOTA a recovered. The work ends here; nothing below the NOTAE."
+    }
+  ]
+}

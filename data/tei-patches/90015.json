@@ -151,6 +151,30 @@
    "find": "omnium provisor, si nihil crearet",
    "replace": "omnium provisor, si nihil crearet.",
    "why": "stop on the archive copy; ends the paragraph (S34)"
+  },
+  {
+   "col": "1010A",
+   "find": "occultissimas rebrissimasque",
+   "replace": "occultissimas crebrissimasque",
+   "why": "c clear on the archive copy, broken over the line (S38)"
+  },
+  {
+   "col": "1012D",
+   "find": "Dominationes-et ipsae",
+   "replace": "Dominationes; et ipsae",
+   "why": "semicolon on the archive copy; only its point inked on Lyon (S38)"
+  },
+  {
+   "col": "1017D",
+   "find": "etiamsi clameverint,",
+   "replace": "etiamsi clamaverint,",
+   "why": "both copies (S38)"
+  },
+  {
+   "col": "1022A",
+   "find": "Wulfade , et in",
+   "replace": "Wulfade, et in",
+   "why": "layout (S38)"
   }
  ]
 }
