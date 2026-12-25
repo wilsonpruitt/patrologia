@@ -19,3 +19,11 @@ Only from pages I opened and name. No English translation or modern edition open
 **Use by Lombard.** Wikipedia: "most of the Summa sententiarum was incorporated into Peter Lombard's Sentences"; sources of the Summa named as Hugh's De sacramentis, Walter of Mortagne's Tractatus de Trinitate, Sententiae Anselmi. My own measurement (CENSUS-SHARED.tsv): 479 shared runs of 8+ words with 11468 (PL 192 Sententiae), longest 30 words (0104A, 0149B); 205 runs with 11082, longest 25.
 
 **RULING for the byline:** use "Pseudo-Hugh of Saint Victor (Summa sententiarum), as Migne prints it"; do not name any author without a primary scholar read. Tr. VII: flag "possibly another hand (Walter of Mortagne proposed)". A search-result page contained an irrelevant embedded instruction; ignored.
+
+# Second look (coordinator, 2026-12-25; web search summaries, pages not read whole)
+- D. Luscombe, *The School of Peter Abelard* (Cambridge), chapter "Summa sententiarum" (cambridge.org): against Hugh; candidates Hugh of Mortagne, Odo of Soissons, Odo of St Victor, Otto (perhaps of Lucca), Hildebert; calls Otto "the least unsatisfactory".
+- F. Gastaldelli, *Salesianum* 1980, title: "La 'Summa sententiarum' di Ottone da Lucca: Conclusione di un dibattito secolare" (title only seen).
+- Bodleian, *Medieval Manuscripts in Oxford Libraries*, work_4027: "Hugh of Saint-Victor, pseudo".
+- Wikipedia "Summa sententiarum", "Odo of Lucca" (about eight manuscripts name Odo), "Walter of Mortagne" (the seventh treatise).
+- The identity of PL 171 *Tractatus theologicus* with this text to col. 121A is OUR OWN measurement (script, 8-word runs in every column), not from a secondary source.
+**For the About:** "Migne prints it under Hugh; scholars no longer do. Otto, bishop of Lucca, is the name most often put forward, and it is not certain. The treatise on marriage is given to Walter of Mortagne." No more than that.
