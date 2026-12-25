@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S55, C1 Benjamin major, chunks 0044-0049. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c1/u0196 only at the doubtful words (crops by eye at 0174C, 0176B, 0177C; elsewhere its OCR and that of g104)",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0173A",
+      "to": "0174D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0173",
+      "source": "s262 c0173.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. non cujusque bonis (enlarged); non habet without a comma; diligeris; Hoc autem tres (enlarged). No foot note."
+    },
+    {
+      "from": "0175A",
+      "to": "0176D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0175",
+      "source": "s262 c0175.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. caeteris digna; it saepe (enlarged); supernorum desideriorum (enlarged); viri without tres. No foot note."
+    },
+    {
+      "from": "0177A",
+      "to": "0178D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0177",
+      "source": "s262 c0177.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter but semetipa for semetipsa, 0178D (enlarged; patch). vel potius; calor dici (enlarged). No foot note."
+    },
+    {
+      "from": "0179A",
+      "to": "0180D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0179",
+      "source": "s262 c0179.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. exhibet, Perpende; in divinorum arcanorum sublimius (enlarged). No foot note."
+    },
+    {
+      "from": "0181A",
+      "to": "0182D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0181",
+      "source": "s262 c0181.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. Quoniam modo (enlarged); obliviscetur. The band letter A of col. 182 is printed C: no weight. No foot note."
+    },
+    {
+      "from": "0183A",
+      "to": "0184D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0183",
+      "source": "s262 c0183.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. Psal. XLVI; per quem; miserationis, operatio; observavit (enlarged); desetor at the line end (enlarged). No foot note."
+    },
+    {
+      "from": "0185A",
+      "to": "0186D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0185",
+      "source": "s262 c0185.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. affluentiam esse causam affluendi (enlarged); superbis with a worn s (enlarged). No foot note."
+    },
+    {
+      "from": "0187A",
+      "to": "0187C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0187",
+      "source": "s262 c0187.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "As far as the end of CAPUT XIV. Letter for letter. No foot note."
+    }
+  ]
+}

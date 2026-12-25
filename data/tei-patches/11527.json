@@ -140,6 +140,97 @@
    "find": "mysticorum\nintellectum sententiis",
    "replace": "mysticorum\nintellectuum sententiis",
    "why": "PLATE s262 (enlarged, 300 dpi): PLATE s262 202A line 12-13: 'et mysti- | corum intellectuum sententiis deaurari' (genitive plural intellectuum); TEI intellectum."
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0063D",
+   "find": "hodie, et eras, in diem",
+   "replace": "hodie, et cras, in diem",
+   "why": "PLATE (stints, enlarged): s262 cras, plain (Ex 19:10)"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0064C",
+   "find": "omnium instruxit\ncum de arca",
+   "replace": "omnium instruxit\neum de arca",
+   "why": "PLATE (stints, enlarged): s262 eum, plain"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0070A",
+   "find": "oculos\ntuos; et vide",
+   "replace": "oculos\ntuos, et vide",
+   "why": "PLATE (stints, enlarged): s262 comma"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0076D",
+   "find": "semper iu coelestibus",
+   "replace": "semper in coelestibus",
+   "why": "PLATE (stints, enlarged): worn n; 1880 in"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0072D",
+   "find": "inter intelligibilia deputando",
+   "replace": "inter intelligibilia deputanda",
+   "why": "PLATE (stints, enlarged): last letter a scrap in s262; 1880 deputanda; only -a construes"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0080A",
+   "find": "contemplatio\nnum genera",
+   "replace": "contemplationum genera",
+   "why": "PLATE (stints, enlarged): one word broken at the line end"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0092A",
+   "find": "spe\nculationis",
+   "replace": "speculationis",
+   "why": "PLATE (stints, enlarged): one word broken at the line end"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0096C",
+   "find": "cogitare potuisset\nSed forte",
+   "replace": "cogitare potuisset.\nSed forte",
+   "why": "PLATE (stints, enlarged): faint stop in s262; 1880 plain"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0139A",
+   "find": "et spiritualium creaturarum scientiam comparere",
+   "replace": "et spiritalium creaturarum scientiam comparere",
+   "why": "PLATE (stints, enlarged): s262 spiritalium"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0154A",
+   "find": "Quum sit pene impossibile",
+   "replace": "Quam sit pene impossibile",
+   "why": "PLATE (stints, enlarged): worn a in s262; 1880 Quam; cf ch. XIV"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0168D",
+   "find": "juxta Bescleel exemplum",
+   "replace": "juxta Beseleel exemplum",
+   "why": "PLATE (stints, enlarged): worn e"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0124A",
+   "find": "extendere non poteris",
+   "replace": "extendere non poteris.",
+   "why": "PLATE (stints, enlarged): low stop on the plate"
+  },
+  {
+   "work": "11527 Richard, Benjamin major (PL 196)",
+   "col": "0188B",
+   "find": "unde et tecte\nde ea",
+   "replace": "unde et recte\nde ea",
+   "why": "PLATE (stints, enlarged): worn first letter, t or r; 1880 recte; sense"
   }
  ]
 }

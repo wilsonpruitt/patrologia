@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S56, C1 Benjamin major, chunks 0050-0054. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "u0196 and g104 only by their OCR at the doubtful words, not by eye",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0187C",
+      "to": "0188D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0187",
+      "source": "s262 c0187.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Left column from CAPUT XV, and the right; the rest is S55's. animi quae; nunc temporis; tecte with a worn first letter (enlarged); (Psal. LXVII) as printed. Otherwise letter for letter. No foot note."
+    },
+    {
+      "from": "0189A",
+      "to": "0190D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0189",
+      "source": "s262 c0189.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. saep, with a gap (enlarged). No foot note."
+    },
+    {
+      "from": "0191A",
+      "to": "0192D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0191",
+      "source": "s262 c0191.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. terrae noctis (enlarged). NONNULLAE head full width in mid-page; both halves of columns 191 and 192 under it read. No foot note."
+    },
+    {
+      "from": "0193A",
+      "to": "0194D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0193",
+      "source": "s262 c0193.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. altari inferiori; ejusmoni (enlarged); inter ea quae subjacent rationi; cubitum omnium. Foot: signature PATROL. CXCVI. 7 only."
+    },
+    {
+      "from": "0195A",
+      "to": "0196D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0195",
+      "source": "s262 c0195.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. occasione; Dei dispensatione. No foot note."
+    },
+    {
+      "from": "0197A",
+      "to": "0198D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0197",
+      "source": "s262 c0197.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. sapentiam; hac primo; intellectibiles; prior est altitudine twice; ferendo; contradicat with a comma. No foot note."
+    },
+    {
+      "from": "0199A",
+      "to": "0200D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0199",
+      "source": "s262 c0199.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. sagarum; locum unum; in terrasilis in two words; immensa (all enlarged but locum unum). No foot note."
+    },
+    {
+      "from": "0201A",
+      "to": "0202B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0201",
+      "source": "s262 c0201.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. erigimus; intellectuum; perfusionem; no stop after debent habere. The work ends above a double rule; the next work follows. No foot note."
+    }
+  ]
+}
