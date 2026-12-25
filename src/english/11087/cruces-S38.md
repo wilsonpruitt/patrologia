@@ -95,3 +95,7 @@ Where this section and the lines above differ, this section holds.
 **Terms:** *investigare* "investigate" 802A-B, 810B, as in VI.12 · *invenire* "invent", *inventione* "in invention" 809C-D, as I.XII and II-III: the arts are "invented" throughout.
 **Sense:** 809C "a habit of the spirit, agreeing with reason" (the habit agrees, not the spirit). 806C one "both" too many. 803D *perplexae ad solvendum* "perplexing to solve". 812B, the editor: "but as a kind of appendix to it". 813A-B "When there was nothing, to make something be".
 **Points:** 803B *Vis et ipsas bases agnoscere.*: a question, as its twins at 803A and 803D (this file kept the stop). 813B *qualis potentia erat.* "!", *quamvis exiguum.* "?".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **808A** *intentione*: `[cj: internecione]` set. **811B** *facta*: `[cj: fata]` set. **813A** *universitate*: `[cj: immensitate]` set, for the grid.
+- Head of VII.15 *De tribus similibus*: probably *simul*, "the three together". No marker in a heading.

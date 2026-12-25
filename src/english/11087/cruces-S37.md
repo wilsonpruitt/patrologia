@@ -95,3 +95,6 @@ Where this section and the lines above differ, this section holds.
 **Terms:** *artifex* "artificer" 789C, as in Books I-II (the live 11061 has "craftsman" in the shared passage) · *Paralipomenon* 801A, as 779B and 783D, where he explains the name (was Chronicles).
 **Sense:** 798C "ready to give, to everyone who asks, a reason for that faith" (it could be read "who asks a reason"). 799B "this order ..., between history, allegory, tropology, which of these goes before". 802A "his Son".
 **Points:** 794C no colon between "I" and "will set forth". 794D comma after "by teaching". 796A "In Sion, but in peace: one ought to be Sion"; *in Sion esse* is perhaps meant. 796B "worthy of praise; but there I spoke". 800A *Quoties ... numerum.*: "!". 801A *quaeris;* comma.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **800A** *dispositiones ad invicem controversiis*: `[cj: dispositis]` set. **800B** *ullum*: `[sic:]`, for *illum*.

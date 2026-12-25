@@ -137,3 +137,8 @@ Where this section and the lines above differ, this section holds.
 - 825D *Quidquid ... huic idem est esse*, twice: "in whatever is from itself, being and that which it is are the same"; the second time *sequitur necessario* takes *qui aliunde esse non accepit*.
 - 816A "by protecting it" ("the defense, by defending"). 815A "four things".
 **Points:** 822A semicolon after "ought". 825A *esse videtur.*: "?", since *Cur* opens it (this file kept the stop).
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **814B** *invisibilium*: `[cj: invisibilem]` set. **815A** *invisibilis Dei sapientia*: "the invisible wisdom of God". **815C** *adesse*: *ad esse*, "into being"; `[sic:]`.
+- **815D-816A** the active verbs restored: heaven and earth hold the rest.
+- **817D** *prima*: `[cj: trina]` set. **825A** *videtur*: `[cj: videt]` set: the man must himself see it.

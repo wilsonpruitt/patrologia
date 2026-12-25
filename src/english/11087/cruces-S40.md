@@ -100,3 +100,7 @@ Where this section and the lines above differ, this section holds.
 **837C *separati*** stays as printed; "separated through the law", from what he does not say. Crux only.
 **Terms:** *investigatio* "investigation" 831A, 835A, 835B (S39) · *immobilis* "immobile" 830C · *exhibere* "deliver", of a thing promised, 837A as 805D.
 **Sense:** 827D *vel ... vel* set after "in the same place". 830A *nunc tale, nunc vero tale*: "now as of this kind, and now as of that". 830D "is called vision, and is called wisdom" (no "both").
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **827D** the first *vel*: `[cj:]` set. With it, essence becomes a fourth formal change, of which ch. XX does not clear God.
+- **830B** *nihil suum*: `[cj: recedit]` set; a verb of departing is lost. **834D** *tolerare*: "outlast".
