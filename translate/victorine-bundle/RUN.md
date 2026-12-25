@@ -1,0 +1,18 @@
+# RUN: Victorine bundle B14-B18
+**GO: Wilson 2026-12-25: "Yes on all. We can also bundle a few more Victor texts together that would cost around 15 to 20,000,000 so you don't have to keep coming back and asking."** Opus. CEILING 20M tokens for the five together.
+The go is for the translation work. The five Abouts, the deploy, the push of the finished works and "ours" are asked ONCE, at the end (or when a natural stop comes), all together.
+
+| # | idno | work | PL cols | words | est. | folder |
+|---|---|---|---|---|---|---|
+| B14 | 11054 | Hugh, *Adnotationes elucidatoriae in Pentateuchon* | 175.29A-86D | 23,521 | 2.8M | `translate/victorine-b5/` |
+| B15 | 11528 | Richard, *Benjamin minor* | 196.1A-64A | 24,242 | 2.9M | `translate/victorine-b6/` |
+| B16 | 11072 | Hugh, *De arca Noe morali* | 176.617-680D | 25,596 | 3.1M | `translate/victorine-b7/` |
+| B17 | 11529 | Richard, *De Emmanuele* | 196.601-666A | 25,802 | 3.1M | `translate/victorine-b8/` |
+| B18 | 11087 | Hugh, *Eruditio didascalica* (*Didascalicon*) | 176.741-838D | 38,703 | 4.6M | `translate/victorine-b9/` |
+
+Sum 137,864 words, about 16.5M at 120K per 1,000 words. B19 *De Trinitate* (41,527 words, about 5.0M) would pass the ceiling: not in the bundle.
+Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md`. Glossary `translate/victorine-b1/GLOSSARY.md`, all sections; each harmoniser adds its own. **If spending passes 18M with work still open, stop at the end of the work in hand and report.**
+
+## Log and spending
+| work | setup | stints | harmonise | blind | total |
+|---|---|---|---|---|---|

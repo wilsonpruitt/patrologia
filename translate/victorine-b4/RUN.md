@@ -26,5 +26,5 @@ An English translation is in print (2013, in copyright): nobody opens it or reca
 
 ## BUILT LOCALLY 2026-12-25: `site/pl/196/de-statu-interioris-hominis/`; preflight 13/13; DRAFT About; eight index corrections. Coordinator viewed the head.
 **MEASURED COST: 2.08M** (setup 0.34, stints 1.20, harmonise 0.32, blind read 0.22) against 2.0M quoted: 122K per 1,000 words.
-- ⬜ Wilson: DRAFT About → strip → ours → rebuild → ONE deploy → push.
+- ✅ **LIVE, ours 2026-12-25** (Wilson: "Yes on all"): dpl_3aUeGbdAQM9JBJ5TiVnHQLCKD5zF, live page identical to local.
 - NEXT: B14 Hugh, *Adnotationes in Pentateuchon* (11054, 23,521 words, PL 175.29A-86D; only the 1879 reprint of PL 175 is on disk): ≈2.8M, own go.
