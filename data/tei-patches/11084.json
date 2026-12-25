@@ -1127,6 +1127,48 @@
             "find": "situs loco rum, quae",
             "replace": "situs locorum, quae",
             "why": "PLATE p719 (b54 1854; u0176, g05, u176 all print locorum): one word. b54 sets a small kerning gap in locorum (checked at 300 dpi: letters o-r-u-m run on, no hyphen, no line end); the TEI split it into loco rum. Space removed; no letter changed."
+        },
+        {
+            "work": "11084",
+            "col": "0711B",
+            "find": "ahsorbere",
+            "replace": "absorbere",
+            "why": "PLATE (1854). S10."
+        },
+        {
+            "work": "11084",
+            "col": "0727D",
+            "find": "Agialeus - et",
+            "replace": "Agialeus; et",
+            "why": "PLATE (1854). S11."
+        },
+        {
+            "work": "11084",
+            "col": "0737D",
+            "find": "cum laureis",
+            "replace": "cum taureis",
+            "why": "PLATE (1854). WRONG WORD: 1854 taureis, bull's-hide whips. S12."
+        },
+        {
+            "work": "11084",
+            "col": "0730D",
+            "find": "cohihere",
+            "replace": "cohibere",
+            "why": "PLATE (1854). S12."
+        },
+        {
+            "work": "11084",
+            "col": "0737C",
+            "find": "precihus",
+            "replace": "precibus",
+            "why": "PLATE (1854). S12."
+        },
+        {
+            "work": "11084",
+            "col": "0709C",
+            "find": "in hamo anteponitur",
+            "replace": "in hamo anteponitur,",
+            "why": "PLATE (1854): comma at the line end. S10."
         }
     ]
 }
