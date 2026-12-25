@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S10, Victorine tier B third run, B12 De vanitate mundi, title to 715A. b54 = the 1854 printing, which our file follows, read first and whole; u0176 = the 1879/80 reprint, read whole beside it.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-b3/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b3/u0176",
+  "page_map": "translate/victorine-b3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0703",
+      "to": "0704D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c703",
+      "source": "b54 and u0176 c703.png, corners 703/704",
+      "found": "sianatos (broken g), remansi sumus, in arcam, cordis oculos. Foot: none."
+    },
+    {
+      "from": "0705A",
+      "to": "0706D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c705",
+      "source": "b54 and u0176 c705.png, corners 705/706",
+      "found": "conversionis, pisce, ab uno sursum fundo, innumerabilies. Foot: none."
+    },
+    {
+      "from": "0707A",
+      "to": "0708D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c707",
+      "source": "b54 and u0176 c707.png, corners 707/708",
+      "found": "Adhucconvertere, non tribuit, linitur. Foot: none."
+    },
+    {
+      "from": "0709A",
+      "to": "0710D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c709",
+      "source": "b54 and u0176 c709.png, corners 709/710",
+      "found": "anteponitur, with comma (our file without); formata, terrae noctis, propositivi, ab alia. Foot: none."
+    },
+    {
+      "from": "0711A",
+      "to": "0712D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c711",
+      "source": "b54 and u0176 c711.png, corners 711/712",
+      "found": "absorbere (our file ahsorbere); ut in patria es. Foot: none."
+    },
+    {
+      "from": "0713A",
+      "to": "0714D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c713",
+      "source": "b54 and u0176 c713.png, corners 713/714",
+      "found": "immutabilitatis vicissitudine, imo quasi diluvium; pen commas of a reader at 0714B-C. Foot: signature only."
+    },
+    {
+      "from": "0715A",
+      "to": "0715A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c715",
+      "source": "b54 c715.png, corners 715/716; u0176 714 foot",
+      "found": "to transveharis; page also read on for the seam. Foot: none."
+    }
+  ]
+}
