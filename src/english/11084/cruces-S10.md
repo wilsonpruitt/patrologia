@@ -98,3 +98,15 @@ Plate: PL 176, cols 703-715A, every page read whole on `b54` (1854, which our fi
 | *virtus* | strength (of the body, 0709B) · power (of things, 0710A) · virtue | |
 | *poenitere* (0705B) | regret | ⚑ R2 "be penitent" is of sin |
 | *amator* | lover | |
+
+## HARMONISE R4 (2026-12-25; over the lines above where they differ)
+- **0703D** *etiam si intercurrat*: the subject is the gaze: "even if it runs over what lies between". No *nihil* is wanted.
+- **0706A** *animos non cohibuistis?*: "you did not restrain your spirits ...?" An inverted "did you not" would say in English that they had.
+- **0706D (2), 0708D** *hostis* foe; *inimicus* (0708A) enemy, as in Book IV.
+- **0707D** *quod se scit cum odio omnium possidere*: "that which, as he knows, he possesses with the hatred of all". *alienus* "a stranger to".
+- **0708B-C** *pudice, pudicitia*: "decently, decency", apart from *castitas* chastity and *modestia* modesty (R3).
+- **0708C** *hoc excepto*: "when this is taken away", wedlock.
+- **0711B** *Quantum vanitas subjicit!*: "supplies from beneath", as the vein does the river: then vein, course and whirlpool each do their own work.
+- **0711D, 0712A** *Iste est*: "This is the one", of the world, which is "it" just before.
+- **0713B** *omnia, quae in hoc mundo sunt caduca*: "all things that in this world are perishable".
+- *transire* and *praeterire* are both "pass by": they never stand in one clause (0711B-C and 0713B-C are the nearest).

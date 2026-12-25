@@ -133,3 +133,19 @@ Where the Latin differs, the English differs: 0740B *vanitatem despiciat* (11065
 | *contumacia · pertinacia* | stubbornness · obstinacy | |
 | *poena* | punishment | |
 | *repromissio · promissio* | promise | two Latin words |
+
+## HARMONISE R4 (2026-12-25; over the lines above where they differ)
+- **The closing page (0739B-0740C) no longer follows 11065** (ruling g): *animus* "spirit", *mutabilis, mutabilitas* "mutable, mutability", *transire* "pass by", *status* "standing" (0713C), *appetere* "reach for", *experimentum* "experience", *agnoscere* "recognize", the words on which the whole dialogue is built. Live 11065 (Homily XIII, 175.204D-206D) has for the same Latin "soul", "changeable, changeableness", "pass, pass away", "state", "seek", "experiment", "acknowledge".
+- *mirabilia, mirabilis, mirari* "wonders, wonderful, wonder" through the Book, as in Books I-III; *miraculum* miracle. *fluctuatio, fluctuare* "tossing, toss".
+- **0729D** *omen invenit*: "met the omen of the parables" (Jotham's fable). **0730B** *casus* "misfortunes".
+- **0732A** *dicit Deus ut traderet*: "God speaks, to deliver". *in terra aliena* "in a strange land", as 0712D.
+- **0732B** *infulis*: "the priestly fillets"; the adjective is ours.
+- **0733A** *quem vivus sitiit, mortuus bibit*: "when living ... when dead".
+- **0734B** *cum virum implesset aetate corporis*: "had filled up the measure of a man" (Eph 4:13).
+- **0735A** *et qualibus non est multum laboris ostendere, ut ... sit*: "that ... may be", a purpose.
+- **0735B** *miratus est prius amatus sterilis*: "when before it had been loved barren".
+- **0735C** *studiosissime* "most earnestly" (0704C). **0735D** *exemplaribus* "exemplars" (0721C).
+- **0736B** *in vocationem acquisitionis*: cf. 1 Pet 2:9 *populus acquisitionis*, a people God has got for his own.
+- **0737B** *Et erat haud modicum nisi*: still as printed; a marker is proposed in `translate/victorine-b3/HARMONISE.md`.
+- **0737C** *decoranda*: "she, who was to be graced in the martyrdom of blood". *nunquam ... aemulationi futurus sine stupore spectabilis*: "one on whom emulation should never look ... without amazement".
+- **0738B** *ut mandaretur placabilis*: "that it might be commanded to be placable": bearable as printed, so no marker.

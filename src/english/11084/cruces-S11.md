@@ -129,3 +129,15 @@ Plate: PL 176, cols 715-730A, every page read whole on `b54` (1854, which our fi
 | **Love words:** *amor* | love | 0715D, 0716A, 0719D, 0725B; *amare* 0716B, D, 0719C, 0720A |
 | *diligere, dilectus* | cherish, beloved | 0716C, 0717D, 0718C, 0722A; 0726D, 0727A |
 | *charitas* | charity | 0717D, 0721B, C, 0722A-C, 0723A |
+
+## HARMONISE R4 (2026-12-25; over the lines above where they differ)
+- **0725B-D** *poenituit Deum*, seven times: "repented" (ruling l). "Be penitent" (R2) is for the sinner and the sacrament.
+- **0725C** *Non enim alibi potuisset esse malum, quod nostrum erat, nisi in suo quod suum non erat*: "the evil which was ours, and was not his own, could not have been elsewhere than in his own". Both relatives belong to *malum*.
+- **0726B** *ut non dicam subsistat*: "to say nothing of holding its ground". The first *non* is carried to the second verb: "and would not be wholly dissolved".
+- **0726C** *Et erat genus humanum, stirpe jam triplici, totum ut cresceret*: "And the human race was now of a threefold stock, that the whole of it might grow".
+- **0726D, 0727A** *transire* "pass over", only here, for the name Heber (ruling m). Crossing a river, an army or a border (0729D, 0731C, 0733A, 0738D) it is "cross".
+- **0727C-D** *alterutrum hinc ... provocet, illinc ... confirmet*: "by turns, on this side ... on that side"; "me" is ours, *provocet* having no object.
+- **0728C** *viscera sua ... in viscera sua ulciscentem*: "her own flesh and blood" (the son she bore), "his own flesh and blood" (the mother he killed). English says it of child and parent alike, so the one Latin word stays one. At 0733B *viscera* is "bowels": countries tear themselves. *justo scelere* "in a wicked deed that was just".
+- **0722B** *quanto magis ineffabilis erit*: "that wisdom" for the unexpressed subject.
+- **0723A** *paulominus humiliati*: "humbled by a little" (Ps 8:6); "a little less" would mean that they were humbled less than others.
+- **0728C** *Nec decuit ... aliis studiis ampliari, nisi ut*: "by any other endeavors than that ...".

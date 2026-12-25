@@ -214,3 +214,35 @@ Shared Scripture, added to R1: Ps 31:1-2 "Blessed are they whose iniquities have
 
 **Form:** *Sion*, not Zion. Hugh's inscriptions on the drawing follow a colon, roman, without quotation marks. A full stop that the print sets inside a clause, before a small letter, is a comma in English, with a crux.
 Shared Scripture: Prov 6:12-14 "A man apostate, a useless man, walks with a perverse mouth, winks with the eyes, scrapes with the foot, speaks with the finger, with a depraved heart devises evil, and at every time sows quarrels"; Prov 10:19 "In much speaking sin will not be wanting"; Cant 3:7 "surround the little bed of Solomon"; Matt 18:20 "there I am in the midst of them".
+
+## R4. Settled by harmonise of the third run, 2026-12-25 (B12 = 11084 *De vanitate mundi*). New or changed rows only; § R4 over § R3
+| Latin | English | limits |
+|---|---|---|
+| *mutabilis, mutabilitas · mutatio, mutare · instabilis* | mutable, mutability · change · unstable | not "changeable"; live 11065 has it |
+| *transire* | pass by; *rebus transeuntibus* "passing things"; *transitus* passing (by) | "pass through" oneself, a stage; "pass beyond" oneself; "pass over" on the name Heber, and *totus transire in Deum* (R1); "cross" a river |
+| *praeterire · pertransire* | pass by; *praeterita* things past · pass through | if *transire* and *praeterire* ever share a clause, crux |
+| *fluere · defluere · labi* | flow · flow away · slip away | |
+| *fluctuare, fluctuatio · jactari* | toss, tossing · be tossed | not "waver" |
+| *stare · status · consistere · subsistere · permanere* | stand · standing · stand fast · subsist (a mind: hold its ground; a traveler: stop) · abide | |
+| *vanitas vanitatum* | vanity of vanities | the questions and the refrain of the dialogue: head of `src/english/11084/cruces-S10.md` |
+| *opera conditionis · opera restaurationis · reparatio, reparare* | works of creation · works of restoration · reparation, repair | *conditio* "condition" of a state (0721D-0722A, 0739C, 0740A) |
+| *mirabilia · mirabilis · mirari · miraculum · admirabilis* | wonders · wonderful · wonder · miracle · admirable | not "marvel" |
+| *poenitere*, of God | repent | of a sinner "be penitent" (R2); of a man's regret for an act "regret" |
+| *hostis · inimicus* | foe · enemy | |
+| *aemulatio* | emulation | rivalry in good; "jealousy" in B8 (R1). *zelare* be jealous (of) |
+| *studium* | endeavor; "study, studies" of a school | *studiose* earnestly |
+| *pudicitia, pudicus* | decency, decent | beside *castitas* chastity, *modestia* modesty, *verecundia* bashfulness. ⚠ 11076 ch. on the table has *pudice* "chastely" |
+| *nuptiae* | wedding, the feast; wedlock, the state | R1 "wedding" |
+| *conversari* | pass one's life | *conversatio* manner of life |
+| *viscera* | flesh and blood, of child or parent; bowels, of a country or a body | |
+| *scelus · crimen* | wicked deed · crime | |
+| *munus gratiae* | gift of grace | else "present" (R1) |
+| *ira* | anger; *vasa irae* "vessels of wrath" | |
+| *exiguus · eximius · abjectus* | scant · eminent, extraordinary · abject | |
+| *felix, felicitas · beatus · beatificare* | happy, happiness · blessed · make blessed, call blessed | |
+| *foedus · testamentum · pactum · foederatio* | covenant · testament · pact · covenant | |
+| *agmen · exercitus · turma · turba* | host · army · troop · crowd | |
+| *salum, sal · diluvium · gubernator* | salt sea · flood · pilot | the ark steers through them; R3 for the ark |
+| *lignum* | wood, of the ark as saving wood (0715A, 0726A) | "tree" of life (R3) |
+
+Where this work repeats 11065 (closing page) it has its own words; 0721B-0723B is shared with 11082 (*De sacramentis*), to which this wording is offered. Names of kings and peoples: `cruces-S12.md`.
