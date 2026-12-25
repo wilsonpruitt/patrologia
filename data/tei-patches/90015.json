@@ -127,6 +127,30 @@
    "find": "Ego, autem nulli derogans",
    "replace": "Ego autem nulli derogans",
    "why": "a risen space, not a comma (S36)"
+  },
+  {
+   "col": "0949A",
+   "find": "occurrit quantuplex rationalis",
+   "replace": "occurrit quintuplex rationalis",
+   "why": "clear on the archive copy and Lyon; five contemplations follow (S34)"
+  },
+  {
+   "col": "0955D",
+   "find": "substantiali et\net a Deo facto",
+   "replace": "substantiali et\na Deo facto",
+   "why": "one et on both copies (S34)"
+  },
+  {
+   "col": "0960D",
+   "find": "vitiorum et malefacterum",
+   "replace": "vitiorum et malefactorum",
+   "why": "o clear on the archive copy (S34)"
+  },
+  {
+   "col": "0952B",
+   "find": "omnium provisor, si nihil crearet",
+   "replace": "omnium provisor, si nihil crearet.",
+   "why": "stop on the archive copy; ends the paragraph (S34)"
   }
  ]
 }
