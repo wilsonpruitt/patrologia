@@ -33,3 +33,6 @@ Stints: S7 = B10 · S8 = B11 first half · S9 = B11 second half (cut where setup
 **MEASURED COST: 2.15M** (setup 0.19 · check of four live works 0.16 · stints 1.16 · harmonise 0.31 · blind reads 0.33) against 1.9M quoted. Without the live check 99K per 1,000 words.
 - ⬜ Wilson: two DRAFT Abouts → strip → ours ×2 → rebuild → ONE deploy (carries 11090 0969B *Ex quo* and the 1854 notes of 11090, 11077, 11071) → push.
 - NEXT: B12 *De vanitate mundi* (11084, 14,925 words, PL 176.703-740): ≈1.5M, own go.
+
+## ✅ B10, B11 LIVE 2026-12-25 (Wilson: "approve deploy and start") — dpl_FoYnJVs7FZRi4eCmgMqDHoJqNG6P; ours ×2; the deploy also carried 11090 0969B *Ex quo* and the 1854 notes. Pushed.
+- NEXT: B12 `translate/victorine-b3/RUN.md`.
