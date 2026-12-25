@@ -35,6 +35,69 @@
             "find": "<head>CAP XII. <hi>",
             "replace": "<head>CAP. XII. <hi>",
             "why": "PLATE p937/938 (1854, u0176, g05 read CAP. XII.): the TEI lacks the stop after CAP, unlike every other head."
+        },
+        {
+            "work": "11076",
+            "col": "0933A",
+            "find": "rigore moliatur.",
+            "replace": "rigore molliatur.",
+            "why": "PLATE. 1854 mol-|liatur; reprint molliatur. S8."
+        },
+        {
+            "work": "11076",
+            "col": "0937A",
+            "find": "digni sunt, qui in propositio",
+            "replace": "digni sunt, qui in proposito",
+            "why": "PLATE. 1854 propo-|sito. S8."
+        },
+        {
+            "work": "11076",
+            "col": "0937A",
+            "find": "et pretium, et. quid in bysso",
+            "replace": "et pretium, et quid in bysso",
+            "why": "PLATE. no point in either printing. S8."
+        },
+        {
+            "work": "11076",
+            "col": "0936D",
+            "find": "propter Deum despiciunt",
+            "replace": "propter Deum despiciunt,",
+            "why": "PLATE. comma in both printings. S8."
+        },
+        {
+            "work": "11076",
+            "col": "0939C",
+            "find": "Decalvabit Dominus filiarum Sion",
+            "replace": "Decalvabit Dominus verticem filiarum Sion",
+            "why": "PLATE. A DROPPED WORD, clear in both printings (Isa. 3:17). S9."
+        },
+        {
+            "work": "11076",
+            "col": "0941A",
+            "find": "quasi bos ad victimam, ductus,",
+            "replace": "quasi bos ad victimam ductus,",
+            "why": "PLATE. no comma in either printing. S9."
+        },
+        {
+            "work": "11076",
+            "col": "0941B",
+            "find": "inordina as gesticulationes",
+            "replace": "inordinatas gesticulationes",
+            "why": "PLATE. sort crushed in 1854, clear in the reprint. S9."
+        },
+        {
+            "work": "11076",
+            "col": "0947C",
+            "find": "Ne ventites te",
+            "replace": "Ne ventiles te",
+            "why": "PLATE. 1854 tall l with a nicked serif; reprint ventiles; Ecclus 5:11. S9."
+        },
+        {
+            "work": "11076",
+            "col": "0951A",
+            "find": "tero cui multo",
+            "replace": "vero cui multo",
+            "why": "PLATE. worn v in 1854; reprint vero. S9."
         }
     ]
 }
