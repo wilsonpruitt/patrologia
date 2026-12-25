@@ -1,0 +1,48 @@
+import sys,json,csv
+from sweep import *
+from PIL import Image,ImageDraw
+CP=['pl196-u0196','pl196-g104','pl196-cur','pl196-s262']
+OUT='/private/tmp/claude-501/s/826141793762/scratchpad/vicB6-setup/sheets/'
+os.makedirs(OUT,exist_ok=True)
+rows=[]; crops=[]
+n=0
+for idno in WORKS:
+    T,fl=run(idno)
+    cache={}
+    for f in fl:
+        n+=1; fid=f'F{n:03d}'
+        pg=f['page']; i=f['i']
+        A=[t for t in T if t['page']==pg]; ai=A.index(T[i]) if T[i] in A else None
+        reads={}; ims=[]
+        for c in CP:
+            key=(c,pg)
+            if key not in cache:
+                B=ocr_tokens(c,pg); cache[key]=match_page(A,B)
+            read,ins=cache[key]
+            r=read[ai]
+            txt='(absent)' if (r and r[0]=='del') else (r[1]['t'] if r and r[1] else '?')
+            reads[c]=txt if not (r and r[0]=='eq') else txt+' (=)'
+            j=ai
+            while j>0 and (read[j] is None or read[j][1] is None): j-=1
+            b=read[j][1] if read[j] and read[j][1] else None
+            if b is None:
+                ims.append((c,Image.new('L',(760,56),200))); continue
+            im=Image.open(ROOT+f'raw/scans/victorine-b6/{c.split("-")[1]}/c{pg}.png').convert('L')
+            cx=b['x']+b['w']//2; cy=b['y']+b['ht']//2
+            x0=max(0,cx-380); ims.append((c,im.crop((x0,cy-30,x0+760,cy+26))))
+        rows.append([fid,idno,f['col'],f['typ'],f['tei'],f['alt'],f['ncop'],f['eq'],';'.join(x[3:] for x in f['copies']),reads['pl196-u0196'],reads['pl196-g104'],reads['pl196-cur'],reads['pl196-s262']])
+        crops.append((fid,f,ims))
+with open('/Users/wilsonpruitt/patrologia/raw/scans/victorine-b6/sweep-data/flags-raw.tsv','w') as o:
+    o.write('id\twork\tcol\ttype\ttei\talt\tn_against\tn_agree\twhich\tu0196\tg104\tcur\ts262\n')
+    for r in rows: o.write('\t'.join(map(str,r))+'\n')
+PER=7
+for s in range(0,len(crops),PER):
+    part=crops[s:s+PER]
+    H=sum(14+len(ims)*58 for _,_,ims in part)
+    o=Image.new('L',(780,H),255); d=ImageDraw.Draw(o); y=0
+    for fid,f,ims in part:
+        d.text((2,y),f"{fid} {f['idno']} {f['col']} {f['typ']} TEI=[{f['tei']}] alt=[{f['alt']}]",fill=0); y+=14
+        for c,im in ims:
+            o.paste(im,(16,y)); d.text((0,y+20),{'pl196-u0196':'a','pl196-g104':'g','pl196-cur':'b','pl196-s262':'54'}[c],fill=0); y+=58
+    o.save(OUT+f'sheet{s//PER+1:02d}.png')
+print(n,len(crops)//PER+1)

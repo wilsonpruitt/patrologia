@@ -1,0 +1,5 @@
+stint	chunks	parts	cols	words	cut_at	note
+S16	0000-0004	Title block, ch. I-XXII	0001A-0016A	5774	0004|0005: between CAPUT XXII and CAPUT XXIII (chapter boundary; XXIII opens 0016B)	chapter boundary, no cut inside a chapter
+S17	0005-0010	ch. XXIII-XLII	0016B-0032A	6496	0010|0011: between CAPUT XLII and CAPUT XLIII (chapter boundary; XLIII opens 0032B)	chapter boundary
+S18	0011-0015	ch. XLIII-LXIV	0032B-0046B	5656	0015|0016: between CAPUT LXIV and CAPUT LXV (chapter boundary; LXV opens 0046C)	chapter boundary
+S19	0016-0022	ch. LXV-LXXXVII	0046C-0064A	6799	end of work (ends 0064A, divinae revelatione humana ratio applaudit.)	6,799 words, 4.6% over the 6,500 cap (RULING 6 in SETUP.md): a fifth stint would be a tail of about 2,300 words (chunks 0020-0022) and every alternative cut leaves S18 or S19 over the cap

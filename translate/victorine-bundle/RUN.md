@@ -16,3 +16,6 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 ## Log and spending
 | work | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|---|
+| B15 | 0.23 | | | | |
+
+- **B15 SETUP DONE** (Sonnet; `translate/victorine-b6/SETUP.md`): 23 chunks, no notes, 10 patches, whole text compared line by line with s262, 259 flags all viewed. Coordinator: title is one head (*De praeparatione animi ad contemplationem, liber dictus Benjamin minor*), the heading of the volume part left out; other RULINGs YES. Stints S16-S19; notes `WORK-NOTES.md`.

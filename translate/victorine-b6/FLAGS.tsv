@@ -1,0 +1,283 @@
+id	col	chunk	type	ours(TEI)	alt	u0196	g104	cur	s262	class	verdict
+F001	0001B	0000	neg1	non	on	non (=)	on	non (=)	non (=)	N	N (line-break/OCR; s262 text = TEI)
+F002	0001B	0000	del	si		(absent)	(absent)	(absent)	si (=)	N	N (line-break/OCR; s262 text = TEI)
+F003	0001C	0000	letters	quantumcunque	quantumcumque	quantumcumque	1cumque	quantumcumque	quantumcunque (=)	V	V (reprints quantumcumque; s262 quantumcunque = TEI)
+F004	0002A	0000	del	VII.)		vi).	(absent)	(absent)	vii.) (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F005	0002B	0000	letters	Liae	Li	Lie (=)	Li	Li:	Liz	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F006	0002C	0000	letters	quaeque	quique	queque (=)	quique	quique	quaque	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F007	0001C	0000	insert	(Sap.	vm).	(Sap. (=)	(absent)	(Sap. (=)	(Sap. (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F008	0002C	0000	insert	esse,	1	esse, (=)	esse, (=)	esse, (=)	esse, (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F009	0003D	0000	neg1	non	nom	non (=)	non (=)	nom	non (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F010	0003D	0000	letters	justitiae.	justitia.	justitia.	justitiz.	justitia.	justitia.	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F011	0003D	0000	del	hoc		(absent)	(absent)	hos	hoc (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F012	0003D	0000	letters	saepe	spes	sepe (=)	sepe (=)	sepe (=)	sepe (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F013	0004A	0000	letters	antiquae	antiqua	antiqua	que	antiqua	antique (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F014	0004A	0000	neg1	nisi	misi	misi	nisi (=)	nisi (=)	nisi (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F015	0004B	0000	neg1	non	nom	non (=)	non (=)	non. (=)	non (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F016	0004B	0000	letters	discernere,	cernere,	discernere, (=)	cernere,	cernere,	discernere, (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F017	0004B	0000	letters	dictum	tum	dictum (=)	tum	tum	dietum	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F018	0004C	0000	nonword	subserviat	subserviat,rationi,sens:	(absent)	subserviat,rationi,sens:	(absent)	subserviat (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F019	0004D	0001	letters	nunquam	quam	nunquam (=)	quam	quam	nunquam (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F020	0003B	0000	insert	luminum,	p num,	num,	lumi-	luimi-	luminuin,	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F021	0003C	0000	insert	asseritur,	tur,	asseri-	asscri-	asseritur, (=)	asseritur, (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F022	0003C	0000	insert	(Sap.	1).	(Sap. (=)	(Sap. (=)	(absent)	(Sap. (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F023	0003D	0000	insert	qui	hoe	qui (=)	qui (=)	qui (=)	qui (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F024	0004D	0001	insert	suae	(hoe	suc	su	suie	suz	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F025	0004D	0001	insert	(Rom	1),	(Rom (=)	(Rom (=)	(Rom (=)	(Rom (=)	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F026	0005A	0001	letters	suae	sus	sus	sus	suc	sux	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F027	0005A	0001	letters	quaelibet	quilibet	quilibet	(absent)	quilibet	quzlibet	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F028	0005C	0001	nonword	Liae.	Lise, / Lic.	Lise,	(absent)	Lic.	Liz.	N	N (OCR, line-break and hyphenation noise; s262 = TEI at each)
+F029	0005C	0001	letters	exstinguere	extinguere	extinguere	extinguere	extinguere	exstinguere (=)	V	V (reprints extinguere; s262 exstinguere = TEI)
+F030	0005D	0001	letters	ad	ab	ad (=)	ad (=)	ad (=)	ad (=)	N	N
+F031	0005D	0001	letters	exstinguitur.	extinguitur.	extinguitur.	extinguitur.	éxtinguitur,	exstinguitur, (=)	V	V (reprints extinguere; s262 exstinguere = TEI)
+F032	0005D	0001	nonword	Balae	Bake / Bal»	Bake	(absent)	Bal»	Bake	N	N
+F033	0006A	0001	letters	explicaverit,	explicavit,	explicavit,	explicavit,	explicavit,	explicaverit, (=)	V	V (reprints explicavit; s262 explicaverit = TEI)
+F034	0006B	0001	letters	dici	diei	diei	dici (=)	diei	dici (=)	N	N
+F035	0006B	0001	neg1	non	nox	non (=)	non (=)	nox	non (=)	N	N
+F036	0006B	0001	nonword	Liae	Liz / Lire / Li:	Lise	Lim	Lim	Liz«	N	N
+F037	0006C	0001	letters	si	ei	ei	ei	ei	si (=)	V	V (reprints ei non esset; s262 si non esset = TEI; viewed)
+F038	0006D	0001	del	esse		(absent)	(absent)	(absent)	esse (=)	N	N
+F039	0005A	0001	insert	extrinsecus,	Secus,	extrin-	extrin-	extrin-	extrinse-	N	N
+F040	0005D	0001	insert	docemur.	MINOR. 6	docemur. (=)	docemur. (=)	docemur. (=)	docemur. (=)	N	N
+F041	0006C	0001	insert	(Psal.	xu).	(Psal. (=)	(Psal. (=)	(Psg!.	(Psal. (=)	N	N
+F042	0006D	0001	insert	Ruben,	hoe	Ruben, (=)	Ruben, (=)	Ruben, (=)	Ruben, (=)	N	N
+F043	0007B	0001	letters	Quid	Qui	Qui	Qui	Qui	Quid (=)	N	N
+F044	0007D	0002	letters	XCIII)	xcu).	xcm).	xcu).	xcu).	xcui).	N	N
+F045	0008A	0002	letters	exsultatione	exultatione	exultatione	exultatione	exultatione	exsultatione (=)	V	V (exsultatione s262=TEI; reprints exultatione)
+F046	0008A	0002	letters	copulamus,	copulatus,	copulatus,	copulatus,	copulatus,	copulamus, (=)	V	V (copulamus s262=TEI; reprints copulatus)
+F047	0008B	0002	letters	Judas,	das,	das,	das,	Judas, (=)	Judas, (=)	N	N
+F048	0008C	0002	letters	vera	vere	vere	vere	vere	vera (=)	V	V (vera s262=TEI; reprints vere)
+F049	0008C	0002	del	quid		quid (=)	quid (=)	quid (=)	quid (=)	N	N
+F050	0007D	0002	insert	Paracletus,	hoe	Paraeletus,	Paracletus, (=)	Paraeletus,	Paracletus, (=)	N	N
+F051	0008C	0002	insert	secum	quod	secum (=)	secum (=)	secum (=)	secum (=)	N	N
+F052	0009C	0002	letters	id	in	in	in	in	id (=)	V	V (id est s262=TEI; reprints in est)
+F053	0009C	0002	letters	Liae.	Lite.	Lite.	Lite.	Lite.	Lie. (=)	N	N
+F054	0010A	0002	letters	quin	quid	quid	quid	quid	quin (=)	V	V (quin s262=TEI; reprints quid)
+F055	0010D	0003	letters	specierum	spe-	spe-	spe-	spe-	spe-	N	N
+F056	0011A	0003	letters	suae	sus	suc	sus	sus	suze	N	N
+F057	0011D	0003	letters	illud	illum	illum	illum	illum	illud (=)	V	V (illud s262=TEI; reprints illum)
+F058	0012B	0003	letters	est	et	et	et	et	e«t	V	V (est s262=TEI; reprints et)
+F059	0011B	0003	insert	enim	p	enim (=)	enim (=)	enim (=)	enim (=)	N	N
+F060	0011D	0003	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N	N
+F061	0013A	0003	letters	haec	hac	hiec	hiec	hiec	hzc	N	N
+F062	0013C	0004	letters	nascitur.	nasci-	nascitur. (=)	nasci-	nasci-	nascitur. (=)	N	N
+F063	0014A	0004	letters	qui	qué	qué	qui (=)	qué	qui (=)	N	N
+F064	0014C	0004	letters	primae	prima	prima	prima	prima	prime (=)	N	N
+F065	0014D	0004	letters	custodiat,	custodit,	custodit,	custodit,	custodit,	custodiat, (=)	V	V (custodiat s262=TEI; reprints custodit)
+F066	0014A	0004	insert	quid	hoe	quid (=)	quid (=)	quid (=)	quid (=)	N	N
+F067	0014A	0004	insert	(Mich.	1.)	(Mich. (=)	(Mich. (=)	CMich.	(Mich. (=)	N	N
+F068	0014A	0004	insert	(Sap.	1).	(Sap. (=)	(Sap. (=)	(Sap. (=)	(Sap. (=)	N	N
+F069	0015A	0004	letters	de	ne	ne	ne	ne	de (=)	V	V (de quo s262=TEI; reprints ne quo)
+F070	0015B	0004	letters	lumine)	mine)	mine)	mine)	mine)	lumine) (=)	N	N
+F071	0015D	0004	letters	aeternitate?	ceternitate	ceternitate	teternitate	ceternitate	cmternitate?	N	N
+F072	0015D	0004	del	et		et (=)	et (=)	et. (=)	eL	N	N
+F073	0016A	0004	letters	secundae.	secunda.	secunda.	secunda.	secunda.	secunda.	N	N
+F074	0016B	0005	letters	Est	Et	Est (=)	Est (=)	Est (=)	Est (=)	N	N
+F075	0016B	0005	nonword	Nephtalim	NepAtalim / lim / NepAtaUim	Nephtalim (=)	Nephtalim (=)	Nephtalim (=)	Nephitalim	N	N
+F076	0016B	0005	letters	XLIX)	xix).	xix).	xix).	xuix).	x1ix).	N	N
+F077	0016C	0005	letters	ut	et	et	et	et	ut (=)	V	V (ut ipse s262=TEI; reprints et ipse)
+F078	0016C	0005	letters	terrae	terree	terree	terre (=)	terree	terrz	N	N
+F079	0016D	0005	letters	secundae.	secunda.	secunda.	secunt	secunda.	secunda.	N	N
+F080	0015B	0004	insert	videlicet	lu-	videlicet (=)	videlicet (=)	videlicet (=)	vide"cet	N	N
+F081	0015D	0004	insert	inaccessibilem	(1	inaccessibilem (=)	inaccessibilem (=)	inaccessibilem (=)	inaccessibilem (=)	N	N
+F082	0016D	0005	insert	fortassis	hoe	fortassis (=)	fortassis (=)	fortassis (=)	fortassis (=)	N	N
+F083	0017A	0005	del	IV)		(absent)	1v).	(absent)	1v).	N	N
+F084	0017B	0005	letters	quae	qua	quce	qu&	que (=)	que (=)	N	N
+F085	0017C	0005	letters	quae	qua	quae (=)	qua	qua	que (=)	N	N
+F086	0017D	0005	letters	Feliciter;	Felici-	Felici-	Felici-	Felici-	liciter	N	N
+F087	0018B	0005	letters	patientiae	patientis	patientiee	patientis	patientis	patienti:	N	N
+F088	0018B	0005	letters	(Act.	(Act.v);	(Act.v);	(Act.v);	(Act.v);	(Act. (=)	N	N
+F089	0018C	0005	letters	calcat	caleat	caleat	calcat (=)	caleat	calcat (=)	N	N
+F090	0018C	0005	letters	affligi	affigi	affigi	affigi	affigi	affligi (=)	N	N
+F091	0018B	0005	insert	(Rom.	xu).	(Rom. (=)	(Rom. (=)	(Rom. (=)	(Rom. (=)	N	N
+F092	0018D	0005	insert	(Jac.	1).	(Jac. (=)	(Jac. (=)	(Jac. (=)	(Jac. (=)	N	N
+F093	0018D	0005	insert	quod	Seri-	quod (=)	quod (=)	quod (=)	quod (=)	N	N
+F094	0019B	0006	letters	Liae.	Li:.	Li:.	Li».	Lie. (=)	Liz.	N	N
+F095	0020C	0006	nonword	praepeditur?	prcepeditur? / priepeditur? / Tircepeditur	prcepeditur?	priepeditur?	Tircepeditur	preepeditur?	N	N
+F096	0020D	0006	letters	sanc	sane	sane	(absent)	sane	sanc (=)	P	P (sanc -> sane at 0020D)
+F097	0020D	0006	letters	Jacob	Ja-	Ja-	Ja-	Ja-	Ja-	N	N
+F098	0019A	0005	insert	calamitatem,	À	calamitatem, (=)	calamitatem, (=)	calamitatem, (=)	calamitatem (=)	N	N
+F099	0021A	0006	nonword	Liae,	Lice, / Lic, / Liz,	Lice,	Lic,	Liz,	Liz,	N	N
+F100	0021C	0006	nonword	Liae,	Lite, / Lire, / Lice,	Lite,	Lire,	Lice,	Liz,	N	N
+F101	0021C	0006	nonword	Zelphae	Zelphie / Zelphs / Zelphi	Zelphe (=)	Zelphe (=)	Zelphe (=)	Zelphe (=)	N	N
+F102	0021D	0006	neg1	nisi	misi	misi	nisi (=)	nisi (=)	nisi (=)	N	N
+F103	0021D	0006	letters	vigilique	vigili-	vigili-	vigili-	vigili-	vigilique (=)	N	N
+F104	0022A	0007	nonword	Zelphae	Zelphee / Zelphie / Zelpha	Zelphee	Zelphie	Zelpha	Zelph:ze	N	N
+F105	0022B	0007	neg1	non	mon	mon	non (=)	non (=)	non (=)	N	N
+F106	0023C	0007	letters	convertant,	vertant,	vertant,	vertant,	vertant,	convertant (=)	N	N (corrected: noise; s262 = TEI)
+F107	0023D	0007	letters	Dimittite,	Dimitte,	Dimitte,	Dimitte,	Dimitte,	Dimittite (=)	N	N (corrected: noise; s262 = TEI)
+F108	0023D	0007	letters	iterum	rum	iterum (=)	iterum (=)	iterum (=)	iterum (=)	N	N (F121 hac: present in all, OCR miss)
+F109	0024A	0007	letters	multa	inulta	inulta	multa (=)	inulta	multa (=)	N	N (F121 hac: present in all, OCR miss)
+F110	0024B	0007	letters	In	/n	/n	/n	/n	In (=)	N	N (F121 hac: present in all, OCR miss)
+F111	0024D	0008	letters	justitiam,	justi-	justi-	justi-	justi-	justil	N	N (F121 hac: present in all, OCR miss)
+F112	0023C	0007	insert	se	con.	se (=)	se (=)	se (=)	se (=)	N	N (F121 hac: present in all, OCR miss)
+F113	0024B	0007	insert	augere	re	augeC	augeum	auge*	augere (=)	N	N (F121 hac: present in all, OCR miss)
+F114	0025C	0008	letters	quae	qua	qua	quee	qua	qui	N	N (F121 hac: present in all, OCR miss)
+F115	0025C	0008	letters	(Philip.	(Philipp.	(Philipp.	(Philipp.	(Philipp.	(Philip. (=)	N	N (F121 hac: present in all, OCR miss)
+F116	0026A	0008	letters	(Philip.	(Philipp.	(Philipp.	(Philipp.	(Philipp.	(Philip. (=)	N	N (F121 hac: present in all, OCR miss)
+F117	0025B	0008	insert	Cor.	1.	Cor. (=)	Cor. (=)	Cor. (=)	Cor. (=)	N	N (F121 hac: present in all, OCR miss)
+F118	0026A	0008	insert	(Philip.	w).	(Philipp.	(Philipp.	(Philipp.	(Philip. (=)	N	N (F121 hac: present in all, OCR miss)
+F119	0027A	0008	letters	LXIV)	xxiv).	xxiv).	(absent)	xxiv).	Lx).	N	N (F121 hac: present in all, OCR miss)
+F120	0027C	0009	letters	XLIX)	xix).	xix).	x1ix).	xix).	xrix).	N	N (F121 hac: present in all, OCR miss)
+F121	0027D	0009	del	hac		(absent)	hao	(absent)	(absent)	N	N (F121 hac: present in all, OCR miss)
+F122	0027D	0009	letters	factus	actus	actus	actus	aetus.	factus (=)	V	V (factus s262=TEI; reprints actus)
+F123	0028A	0009	letters	condignae	condigna	condigna	condigno	condigna	condigne (=)	N	N (corrected: noise; s262 = TEI)
+F124	0028A	0009	letters	(Rom.	(Hom.	(Rom. (=)	(Hom.	Hom.	(Rom. (=)	N	N (F121 hac: present in all, OCR miss)
+F125	0028A	0009	letters	te	(e	(e	(e	(e	te (=)	N	N (F121 hac: present in all, OCR miss)
+F126	0027A	0008	insert	Cor.	xu).	Cor. (=)	Cor. (=)	Cor. (=)	Cor. (=)	N	N (F121 hac: present in all, OCR miss)
+F127	0027D	0009	insert	Pro	hae	Pro (=)	Pro (=)	Pro (=)	Pro (=)	N	N
+F128	0028A	0009	insert	apud	p	apud. (=)	apud (=)	apud (=)	apud. (=)	N	N
+F129	0029A	0009	letters	Vae	Vie	Vie	Vie	Vie	Va»	N	N
+F130	0029A	0009	letters	terram;	ter.	ter.	ter;	terram; (=)	terram; (=)	N	N
+F131	0029D	0009	del	quod		(absent)	(absent)	(absent)	quod (=)	N	N
+F132	0030B	0010	letters	tentationum	tentationem	tentationem	tentationem	tentationem	tentationum (=)	V	V (tentationum s262=TEI; reprints tentationem)
+F133	0030C	0010	letters	XXXII)	xxxi).	xxxi).	xxxi).	xxxi).	xxxii). (=)	N	N
+F134	0030D	0010	letters	Domino	Do-	Do-	Do-	Do-	Do-	N	N
+F135	0029A	0009	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N	N
+F136	0029B	0009	insert	efficit	pro-	efficit (=)	efficit (=)	efficit (=)	efficit (=)	N	N
+F137	0029D	0009	insert	IV)	MINOR. 30	1v).	iv), (=)	v).	wv).	N	N
+F138	0031D	0010	neg1	non	&on	non (=)	&on	non (=)	non (=)	N	N
+F139	0031D	0010	del	es		(absent)	(absent)	(absent)	es (=)	V	V (quisquis es in utroque s262=TEI; reprints omit es)
+F140	0032A	0010	letters	utique	que	utique (=)	que	que	utique (=)	N	N
+F141	0032A	0010	letters	veri	erit	erat	erit	erit	veri (=)	V	V (Quod veri s262=TEI; reprints erit; also crux for stint)
+F142	0032B	0011	letters	quaedam	quidam	quedam (=)	quidam	quidam	quz»dam	N	N
+F143	0032D	0011	letters	insidiatorem	insidiatorum	insidiatorum	insidiatorum	insidiatorum	insidiatorem (=)	V	V (insidiatorem s262=TEI; reprints insidiatorum)
+F144	0032D	0011	letters	suae	su&	su&	su	suse	sux	N	N
+F145	0031B	0010	insert	experientiam	p	experientiam (=)	experientiam (=)	experientiam (=)	experientiam (=)	N	N
+F146	0032A	0010	insert	amplius	uti-	amplius (=)	amplius (=)	amplius (=)	amplius (=)	N	N
+F147	0032C	0011	insert	Tim.	n).	Tim. (=)	Tim. (=)	Tin.	Tim. (=)	N	N
+F148	0033A	0011	neg1	non	mon	non (=)	non (=)	non (=)	non (=)	N	N
+F149	0033A	0011	letters	melius	medius	medius	medius	medius	melius (=)	V	V (in melius s262=TEI; reprints in medius)
+F150	0033B	0011	del	ejus		(absent)	(absent)	(absent)	ejus (=)	V	V (exclamat mater ejus Lia s262=TEI; reprints clamat mater Lia)
+F151	0033C	0011	letters	est?	es?	es?	es?	es?	est? (=)	V	V (non est? s262=TEI; reprints non es?)
+F152	0034A	0011	letters	corripi	corripiet	corripiet	corripiet	corripiet	corripi (=)	N	N
+F153	0034A	0011	letters	cognosciutr,	cognoscitur,	cognoscitur,	cognoscitur,	cognoscitur,	cognoscitur,	P	P (cognosciutr -> cognoscitur at 0034A)
+F154	0033C	0011	insert	in	háe	in (=)	(absent)	in (=)	in (=)	N	N
+F155	0033C	0011	insert	Joan.	1.)	(IJoan.	(1Joan.	(IJoan.1.)	Joan. (=)	V	V (non est? s262=TEI; reprints non es?)
+F156	0034D	0011	insert	sordidaris.	2	sordidaris, (=)	sordidaris. (=)	sordidaris. (=)	sordidaris. (=)	N	N
+F157	0035A	0011	letters	verecundiam	verecundia	verecundia	verecundia	verecundia	verecundiam (=)	V	V (verecundiam s262=TEI; reprints verecundia)
+F158	0035A	0011	letters	tu	iu	tu (=)	tu (=)	tu (=)	tu. (=)	N	N
+F159	0035C	0012	letters	adjectio	abjectio	abjectio	abjectio	abjeetio	adjectio (=)	V	V (adjectio s262=TEI; reprints abjectio)
+F160	0035D	0012	neg1	non	nou	non (=)	non (=)	non (=)	non (=)	N	N
+F161	0036C	0012	letters	amorem	rem	amorem (=)	rem	rem	amorem (=)	N	N
+F162	0036C	0012	letters	modestiae	modestia	modestia	modestia	modestia	modestie (=)	N	N
+F163	0036D	0012	letters	impudentes	dentes	impudentes (=)	dentes	dentes	impudentes (=)	N	N
+F164	0036D	0012	nonword	humerus	Auwserus / merus / Aumerus	Auwserus	merus	Aumerus	Awmerus	N	N
+F165	0036D	0012	letters	Qui	Quid	Quid	Quid	Quid	Qui (=)	V	V (Qui enim s262=TEI; reprints Quid enim)
+F166	0035C	0012	insert	Sed	hoe	Sed (=)	Sed (=)	Sed (=)	Sed (=)	N	N
+F167	0037A	0012	letters	excellentiae	excellenti»	excellentiwe	excellentie (=)	excellentite	excellentie (=)	N	N
+F168	0037A	0012	neg1	non	»n	non (=)	non (=)	non (=)	non (=)	N	N
+F169	0037A	0012	insert	credit,	hae,	credit, (=)	credit, (=)	credit, (=)	credit, (=)	N	N
+F170	0040D	0014	letters	efficitur,	effici-	effici-	effici-	 eilici-	etfici.	N	N
+F171	0039A	0013	insert	arguere,	p	arguere; (=)	arguere, (=)	arguere, (=)	arguere, (=)	N	N
+F172	0041A	0014	letters	exspectare	expectare	expectare	expectare	expeetare	exspectare (=)	V	V (exspectare s262=TEI; reprints expectare)
+F173	0041B	0014	letters	sane	sanet	samet	sanet	sanet	same	V	V (sane et s262=TEI; reprints sanet et)
+F174	0041C	0014	letters	in	id	id	id	id.	in (=)	N	N
+F175	0041C	0014	letters	de	te	de (=)	de (=)	de (=)	de (=)	N	N
+F176	0042A	0014	letters	tristitia;	tristia	tristia	tristia	tristia	tristitia (=)	V	V (tristitia s262=TEI; reprints tristia)
+F177	0042A	0014	letters	isti	iste	iste	iste	iste	isti (=)	V	V (isti s262=TEI; reprints iste)
+F178	0042B	0014	letters	mens	men	men	men	men	mens (=)	V	V (mens s262=TEI; reprints men a suis)
+F179	0042B	0014	letters	consilium	concilium	consilium (=)	consilium (=)	consilium (=)	consilium (=)	N	N
+F180	0042C	0014	letters	vigor	virgo	virgo	virgo	virgo	vigor (=)	V	V (vigor s262=TEI; reprints virgo)
+F181	0042D	0014	letters	quando	quanto	quanto	quanto	quanto	quando (=)	V	V (quando s262=TEI; reprints quanto)
+F182	0041C	0014	insert	debeat	cor-	debeat (=)	debeat (=)	debeat (=)	debeat (=)	N	N
+F183	0042D	0014	insert	et	in-	et (=)	et (=)	et (=)	et (=)	N	N
+F184	0043B	0014	del	talis		(absent)	(absent)	(absent)	talis (=)	N	N
+F185	0043C	0014	neg1	non	nom	non (=)	non (=)	non (=)	non (=)	N	N
+F186	0044A	0015	letters	XLIX)	xix).	xix).	xix).	Xiax.	xix).	N	N
+F187	0044B	0015	letters	timorem	morem	timorem (=)	morem	morem	timorem (=)	N	N
+F188	0044B	0015	letters	aliquid	quid	quid	quid	aliquid (=)	aliquid (=)	N	N
+F189	0044C	0015	letters	ad	a	ad (=)	ad (=)	ad (=)	ad (=)	N	N
+F190	0044D	0015	neg1	nunquam	quam	nunquam (=)	quam	nunquam (=)	nunquam (=)	N	N
+F191	0044D	0015	letters	quo	quod	quod	quod	quod	quo (=)	N	N
+F192	0044D	0015	neg1	non	mon	non (=)	non (=)	non (=)	non (=)	N	N
+F193	0043A	0014	insert	debeamus.	p	debeamus,Sed	debeamus.Sed	debeamus.Sed	debesmus.	N	N
+F194	0043D	0015	insert	si	I	si (=)	si (=)	si (=)	si (=)	N	N
+F195	0045C	0015	letters	sibi	tibi	tibi	tibi	tibi	sibi (=)	N	N
+F196	0045D	0015	letters	nunquam	numquam	nunquam (=)	nunquam (=)	nunquam (=)	nunquam (=)	N	N
+F197	0046A	0015	letters	ostendi	ostende	ostende	ostende	ostende	ostendi (=)	V	V (ostendi s262=TEI; reprints ostende)
+F198	0046A	0015	letters	suarum	rum	rum	suarum (=)	rum	suarum (=)	N	N
+F199	0046B	0015	del	a		(absent)	(absent)	(absent)	a (=)	V	V (quia a timore s262=TEI; reprints omit a)
+F200	0046B	0015	letters	eum	cum	cum	cum	cum	cum	P	P (eum -> cum at 0046B; s262 and all reprints cum)
+F201	0046D	0016	nonword	secedit.		(absent)	(absent)	(absent)	secedit. (=)	N	N
+F202	0046D	0016	letters	ingreditur,	ingredietur,	ingredietur,	ingredietur,	ingredietur,	ingreditur; (=)	V	V (ingreditur s262=TEI; reprints ingredietur)
+F203	0046A	0015	insert	eo	hoe	eo (=)	eo (=)	eo (=)	eo (=)	N	N
+F204	0047A	0016	letters	partis	paris	paris	par	paris	partis (=)	V	V (partis s262=TEI; reprints paris)
+F205	0047B	0016	letters	unam	una	una	una	una	unam (=)	V	V (unam s262=TEI; reprints una)
+F206	0048A	0016	letters	animi	amici	amici	amici	amici	animi (=)	V	V (animi s262=TEI; reprints amici)
+F207	0048A	0016	letters	non	nos	non (=)	non (=)	non (=)	non (=)	N	N
+F208	0048D	0016	del	non		non (=)	non (=)	non (=)	non (=)	N	N
+F209	0047D	0016	insert	in	pre.	in (=)	in (=)	in (=)	in (=)	N	N
+F210	0048D	0016	insert	sensualitatis,	nec	sensualitatis, (=)	sensualitatis, (=)	sensualitatis, (=)	sensualitatis, (=)	N	N
+F211	0049C	0017	letters	prudentiae	prudenti	prudenti	prudentic	prudenti:	prudenti:	N	N
+F212	0049C	0017	letters	XLIX)	xix).	xix).	xLix). (=)	xix).	xLix). (=)	N	N
+F213	0050C	0017	insert	iniquitas.	Hoe	iniquitas. (=)	iniquitas. (=)	iniquitas. (=)	iniquitas. (=)	N	N
+F214	0050C	0017	insert	corrumpit,	hoe	corrumpit, (=)	corrumpit, (=)	corrumpit, (=)	corrumpit, (=)	N	N
+F215	0052A	0018	del	IV)		(absent)	1v).	(absent)	iw).	N	N
+F216	0052B	0018	del	hoc,		(absent)	(absent)	(absent)	hoc, (=)	N	N
+F217	0052D	0018	letters	namque	que	que	que	que	namque (=)	N	N
+F218	0051D	0018	insert	(Rom.	1),	(om.	(Rom. (=)	(Zom.	(Rom. (=)	N	N
+F219	0051D	0018	insert	(Gen.	1),	(Gen, (=)	(Gen. (=)	(Gen. (=)	(Gen. (=)	N	N
+F220	0051D	0018	insert	Cor.	Xu),	Cor. (=)	Cor. (=)	Cor. (=)	Cor. (=)	N	N
+F221	0052A	0018	insert	apparere.	Hoe	apparere. (=)	apparere. (=)	apparere. (=)	apparere. (=)	N	N
+F222	0052B	0018	insert	et	hoe,	rit,et	et (=)	rit,et	rit,et	N	N
+F223	0053A	0018	letters	scit	sit	sit	(absent)	sit	scil	V	V (Deus scit s262=TEI; reprints Deus sit)
+F224	0053B	0018	letters	quodlibet	quolibet	quolibet	quolibet	quolibet	quodlibet (=)	V	V (quodlibet s262=TEI; reprints quolibet)
+F225	0053B	0018	del	hoc		(absent)	(absent)	(absent)	hoc (=)	N	N
+F226	0053C	0018	del	hac		(absent)	(absent)	(absent)	bac.	N	N
+F227	0053D	0018	letters	terrae	terree.	terrze	terree.	terree	terre (=)	N	N
+F228	0054C	0018	letters	XXIII)	xxu).	xxu).	xxu).	xxin).	xxm).	N	N
+F229	0054D	0019	nonword	allectus,		(absent)	(absent)	(absent)	allectus, (=)	N	N
+F230	0053B	0018	insert	Ad	hoe	(absent)	(absent)	(absent)	Ad (=)	N	N
+F231	0053C	0018	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N	N
+F232	0054D	0019	insert	suavitate	al-	suavitate (=)	suavitate (=)	suavitate (=)	suavitate (=)	N	N
+F233	0055C	0019	letters	XVII)	xvi).	xvi).	xvi).	xvi).	xvi).	N	N
+F234	0057A	0019	letters	dixi	diri	dixi (=)	diri	diri	dixi (=)	N	N
+F235	0057D	0020	letters	si	ei	ei	ei	ei	.si (=)	V	V (si vult s262=TEI; reprints ei vult)
+F236	0058A	0020	letters	quae	qua	qua	quz	quae (=)	que (=)	N	N
+F237	0058C	0020	letters	semetipsam	semetipsum	semetipsum	semetipsum	semetipsum	semetipsam (=)	V	V (semetipsam s262=TEI; reprints semetipsum)
+F238	0058C	0020	letters	complacui.	complaeui.	complaeui.	complacui. (=)	complaeui.	comp'acui.	N	N
+F239	0058C	0020	letters	complacui	complaeui	complaeui	complacui (=)	complacwi	complacui (=)	N	N
+F240	0057B	0019	insert	quantum	tum	quan-	quan-	quan-	quantum (=)	N	N
+F241	0057B	0019	insert	transfiguratum,	ratum,	transfigu-	transfigu-	transtigu-	transfiguratum, (=)	N	N
+F242	0057C	0020	insert	non	re-	non (=)	non (=)	non (=)	nonei	N	N
+F243	0057D	0020	insert	forte	se	forte (=)	forte (=)	forte (=)	forte (=)	N	N
+F244	0058D	0020	insert	verba	aliter	verba (=)	verba (=)	verba. (=)	verba (=)	N	N
+F245	0059C	0020	letters	ista	isto	isto	isto	isto	ista (=)	V	V (ista s262=TEI; reprints isto)
+F246	0059C	0020	letters	ipsam	ipsum	ipsum	ipsum	ipsum	ipsam (=)	V	V (ipsam s262=TEI; reprints ipsum)
+F247	0060A	0021	letters	LXVII)	xxvi).	ixvi).	xxvi).	xxvi).	1xvi).	N	N
+F248	0060B	0021	letters	dici	diei	diei	dici (=)	diei	dici (=)	N	N
+F249	0060C	0021	letters	illa	illo	illo	illo	illo	illa (=)	N	N
+F250	0060D	0021	neg1	non	mon	non (=)	non (=)	mon	non (=)	N	N
+F251	0060D	0021	letters	XXXIII)	xxxi).	xxxi).	xxxut).	xxxi).	xxxii).	N	N
+F252	0060A	0021	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N	N
+F253	0061A	0021	nonword	Mirandae	Mirandc / Mirandez / Mirandze	Mirandc	Mirandez	Mirandze	Mirande (=)	N	N
+F254	0061A	0021	del	VII)		vi).	(absent)	(absent)	(absent)	N	N
+F255	0061B	0021	letters	ego	ergo	ergo	ergo	ergo	ego (=)	V	V (ego s262=TEI; reprints ergo)
+F256	0062B	0021	letters	contemplatione,	contemplationem,	contemplationem,	contemplationem,	contemplationem,	contemplatione, (=)	V	V (contemplatione s262=TEI; reprints contemplationem)
+F257	0062C	0022	letters	est	es	es	es	es	est (=)	N	N
+F258	0062D	0022	letters	meditatie	meditatio	meditatio	meditatio	meditatio	meditatic	P	P (meditatie -> meditatio at 0062D)
+F259	0061C	0021	insert	contemplationum.	I	contemplationum. (=)	contemplationum. (=)	contemplationum. (=)	cóutemplationum.	N	N
+X01	0020D	0006	eye-pass	hilareseat	hilarescat					P	TEI letter fault; patched
+X02	0020D	0006	eye-pass	sanc quam	sane quam					P	TEI letter fault; patched (also flag F096)
+X03	0033D	0011	eye-pass	deliciunt	dejiciunt (s262 de-/jiciunt)					P	s262 de-/jiciunt, enlarged; the three reprints print deliciunt (l for j); patched to s262; RULING 4
+X04	0039A	0013	eye-pass	soevientes	saevientes					P	TEI letter fault; patched
+X05	0048A	0016	eye-pass	Prius non oportet	Prius nos oportet					P	TEI letter fault; patched
+X06	0048B	0016	eye-pass	aquierere	aquicrere (s262 aquic-/rere)					P	patched to plate letters; Migne misprint for acquirere stays (crux X09)
+X07	0036C	0012	eye-pass	CAPUT L (head)	plate CAPUL L.					M	Migne type fault in the head (T read as L); ours reads CAPUT; head kept, not patched, not marked
+X08	0059C	0020	eye-pass	Quod (head LXXXIII)	s262 Quoa; g104/cur Quod					V	s262 type fault; ours = the reprints; kept, no marker
+X09	0048B	0016	eye-pass	aquicrere (after patch)	acquirere					open	Migne misprint on s262, g104, cur; crux, not corrected
+X10	0025A	0008	eye-pass	in necessitates pauperum	in necessitatibus pauperum (sense)					open	Migne own type (case); not patched; crux
+X11	0025D	0008	eye-pass	spiritualibus solis; illa dulcedo	does not construe					open	Migne own text/punctuation as printed on s262; not patched; crux
+X12	0035A	0011	eye-pass	debeat talem prolem tam sero Lia concipiat, vel pariat	mood (concipiat/pariat)					open	Migne own; not patched; crux
+X13	0039A	0013	eye-pass	irati sunt vade	valde (sense)					open	Migne own type (vade for valde); not patched; crux
+X14	0040B	0013	eye-pass	Erratuum	Erratum / Erratorum					open	Migne own; kept; crux
+X15	0053A	0018	eye-pass	ad illud se non quidem, isse	does not construe					open	Migne own printed text; not patched; crux
+X16	0058C	0020	eye-pass	(Matth. xi) for Hic est Filius meus	Matt. xvii (actual)					open	printed locator wrong; Migne own; recorded in CENSUS.md; not patched
+X17	0046B	0015	eye-pass	eum -> cum						P	patched (also flag F200)
+X18	0034A	0011	eye-pass	cognosciutr	cognoscitur					P	patched (also flag F153)
+X19	0062D	0022	eye-pass	meditatie	meditatio					P	patched (also flag F258)
+X20	0009D	0001	eye-pass	(Gen. XXIX) for Gen 30:1 (Da mihi liberos)	Gn 30:1					open	Migne locator one chapter short; recorded in CENSUS.md; not patched
+X21	0014A	0003	eye-pass	(Mich. I.) for Vae qui cogitatis inutile	Mi 2:1					open	Migne locator wrong; not patched
+X22	0027A	0009	eye-pass	(I Cor. XII) for Sive in corpore ... Deus scit	2 Cor 12:2					open	printed I Cor. xii (enlarged on s262); Migne own; not patched
+X23	0048C	0016	eye-pass	(Prov. XXI) for Qui cum consilio cuncta agit	Sir 32:24 (nearest)					open	locator does not find the words; Migne own; not patched

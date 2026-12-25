@@ -1,0 +1,75 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11528, applied by chunk-work.mjs BEFORE the transform. 2026-12-25 Victorine bundle B15 setup (translate/victorine-b6/SETUP.md): the title block from the plate and plate-vs-TEI letter fixes (s262 decides; the 1880 reprints only vote). Faults that s262 itself prints are NOT patched; neither are reprint-only variants.",
+    "patches": [
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0001A",
+            "find": "<body>\t\n\n\n<div2>\n        <head>CAPUT PRIMUM.",
+            "replace": "<body>\t\n\n\n<div2>\n        <head>DE PRAEPARATIONE ANIMI AD CONTEMPLATIONEM, LIBER DICTUS BENJAMIN MINOR.</head>\n<p></p>\n</div2>\n\n<div2>\n        <head>CAPUT PRIMUM.",
+            "why": "PLATE p22 (all four copies): the work's title block, DE PRAEPARATIONE ANIMI AD CONTEMPLATIONEM / LIBER DICTUS / BENJAMIN MINOR., stands above CAPUT PRIMUM and is missing from the TEI. One plain head with the printed lines joined (as 11084). RICHARDI SANCTI VICTORIS / OPERUM PARS PRIMA / EXEGETICA above it is the heading of a part of the volume, not of this work: left out. Coordinator's ruling 2026-12-25."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0020D",
+            "find": "non hilareseat.",
+            "replace": "non hilarescat.",
+            "why": "PLATE s262 and all reprints: hilarescat; TEI hilareseat is an OCR letter fault (c read as e). Letter patch, no negative touched."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0020D",
+            "find": "Notandum sanc quam",
+            "replace": "Notandum sane quam",
+            "why": "PLATE s262 and all reprints: sane quam; TEI sanc is an OCR letter fault (e read as c)."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0033D",
+            "find": "humilitate deliciunt,",
+            "replace": "humilitate dejiciunt,",
+            "why": "PLATE s262 (de-/jiciunt, enlarged; line break): dejiciunt, which construes (cum se in id unde alios corripiunt); the three reprints print deliciunt, which is not a word here. TEI follows the reprints. s262 decides. The l/j confusion in the reprints is listed in FLAGS.tsv; no marker."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0034A",
+            "find": "cognosciutr,",
+            "replace": "cognoscitur,",
+            "why": "PLATE s262 and all reprints: cognoscitur; TEI cognosciutr is a digitisation fault (letter transposition)."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0039A",
+            "find": "soevientes ob",
+            "replace": "saevientes ob",
+            "why": "PLATE s262 and reprints: saevientes (the plate's ae ligature, spelled ae in this TEI); TEI soevientes is an OCR fault (a read as o)."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0046B",
+            "find": "necesse est ut eum timor Domini",
+            "replace": "necesse est ut cum timor Domini",
+            "why": "PLATE s262, u0196, cur (enlarged): cum; TEI eum is an OCR letter fault (c read as e)."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0048B",
+            "find": "Prius non oportet in singulis",
+            "replace": "Prius nos oportet in singulis",
+            "why": "PLATE s262: nos oportet (the sentence is addressed to us: nonnisi per magna experimenta erudimur. Prius nos oportet ... exerceri); TEI non is a letter fault."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0048B",
+            "find": "bona aquierere",
+            "replace": "bona aquicrere",
+            "why": "PLATE s262, g104, cur: aquic-/rere (a line break in the plate), Migne's own misprint for acquirere; TEI aquierere differs from the plate by one letter (e for c). Patched to the plate's letters; the misprint itself is NOT corrected and goes to the stint as a crux."
+        },
+        {
+            "work": "11528 Richard, Benjamin minor (PL 196)",
+            "col": "0062D",
+            "find": "quoties meditatie in",
+            "replace": "quoties meditatio in",
+            "why": "PLATE u0196, g104, cur: meditatio; s262 has a worn sort reading meditatic; TEI meditatie is a digitisation fault. Patched to meditatio (reprints, with s262's worn final sort)."
+        }
+    ]
+}
