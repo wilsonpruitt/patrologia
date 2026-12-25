@@ -128,3 +128,8 @@ The whole work read once as one book, Latin beside English. Rulings and the mark
 - **104D** (head, as the list): "to those who came after." / "to those who come after."
 - **105C** (posteris, as the head): "imputed to all who came after, and not the others," / "imputed to all who come after, and not the others,"
 - **105D** (condonare): "that that sin was afterwards forgiven to the first parents." / "that that sin was afterwards pardoned to the first parents."
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0097B** `[cj:]` *erat* / *erit* (so 10943). **0099D** *Haec ... haec*: "the one ... the other". **0100D** *locum istum*: "this place"; the colon after *idem dicit* is kept, since 10943 gives the words to Augustine. **0101C** *de passione*: no marker, 10943 has it too.
+- **0102D-0103A** *in bonis et in malis*: of men; "in the good and in the evil". **0103D** *alioquin* is now a `[cj:]`.
+- **0108C** the marker reworded: one adversative, as in 10943. **0108D** *quod*: relative both times. **0109D** `[cj:]` *Propterea* / *Praeterea* (so 10943).

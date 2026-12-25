@@ -132,3 +132,6 @@ The whole work read once as one book, Latin beside English. Rulings and the mark
 - **135B** (videtur velle): "which Augustine seems to maintain, On the One Baptism," / "which Augustine seems to hold, On the One Baptism,"
 - **136B** (link): "The decrees of others deny it: which we rather believe." / "The decrees of others deny it: and these we rather believe."
 - **138B** (discernere): "by it the faithful are discerned from the unfaithful;" / "by it the faithful are set apart from the unfaithful;"
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0129C** `[cj:]` *intelligit* / *intendit* (Lombard *intendens*). **0135A** `[cj:]` *possint* / *possit*, of the water. **0138A** `[cj:]` *judicium* / *indicium*.

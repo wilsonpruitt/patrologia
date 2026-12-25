@@ -154,3 +154,6 @@ The whole work read once as one book, Latin beside English. Rulings and the mark
 **Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
 
 145B *qui* · 146A *quae* · 151A *Aliis*. The reason for each stands under MARKERS above; the count there is the stint's.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0139D-0140A** *ibi*: "in heaven". **0144D** *vel sicut*: what is NOT to be thought here; "as there is". **0147C** the condition joined to its question. **0152B** *videtur habere*: "it appears that he has it".

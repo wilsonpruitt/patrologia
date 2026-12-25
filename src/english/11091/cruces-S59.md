@@ -106,3 +106,8 @@ The whole work read once as one book, Latin beside English. Rulings and the mark
 - **76A** (nolle): "to which it belongs not to will to die." / "to which it belongs to be unwilling to die."
 - **78D** (relative on the wrong noun): "not from the soul, who are not to be believed, since Pope Leo" / "not from the soul; these are not to be believed, since Pope Leo"
 - **79B** (who speaks: the author's answer set off by a stop): "neither, therefore, was he then man, and how frivolous this is, is manifest." / "neither, therefore, was he then man. How frivolous this is, is manifest."
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0069D** *Homines ex debito faciunt*: "do so". **0071C** *assumptus est in unionem*: the verb; "Man was assumed into".
+- **0072B** the marker stays: 10943 has *In hoc vero differentiae inveniuntur*, and two rival opinions follow; that the print can be defended is said above.
+- **0075C** the marker now shows the comma moved: *dominaretur, per propassionem coepit*. **0079B** `[cj:]` *nunc non desiit* / *tunc*, as at 0080A.

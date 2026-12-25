@@ -155,3 +155,6 @@ The whole work read once as one book, Latin beside English. Rulings and the mark
 **Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
 
 47A *distinctae*. The reason for each stands under MARKERS above; the count there is the stint's.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0049A** *in seipso*: goes with what follows; the stop moved in the English. **0053A** a comma after "Son". **0055A** *pariter*: "together".

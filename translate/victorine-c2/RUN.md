@@ -6,7 +6,7 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.33 | S57 .37 S58 .38 S59 .45 S60 .37 S61 .39 S62 .41 S63 .36 S64 .39 S65+S66 .40 (3.52) | 0.59 | | 4.44 |
+| 0.33 | S57 .37 S58 .38 S59 .45 S60 .37 S61 .39 S62 .41 S63 .36 S64 .39 S65+S66 .40 (3.52) | 0.59 | 0.28 + 0.30 | **5.03** |
 
 - **SETUP, first pass DONE** (Sonnet, 0.14M; `SETUP.md`): 56 chunks, ten stints S57-S66, 2 foot notes, 46 patches, 300 of 707 flags viewed, cols 41-80 line by line. RULINGs YES. The author: one encyclopaedia page only; more to be read before the About. **Second pass (Sonnet; cols 81-174A): RUNNING.**
 - Plan: S57 alone; then S58, S59, S60; then S61, S62, S63; then S64, S65, S66 (S66 is short: one agent may take S65 and S66).
@@ -23,3 +23,5 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 - **All 56 chunks translated; stints 3.52M; spent 3.85M.** Eight patches of the stints (68 rows in all); re-chunking gives the same text. 110B `[sic: *ilis*]` set.
 - **HARMONISED** (0.59M; `HARMONISE.md`, GLOSSARY § R13; 124 changes, all 56 chunks read whole; 13 bare wrong endings to the cruces, 67A added: 107 markers). Coordinator: YES to all four points. **INTEGRATED** (stamped; verify and plate-gate OK). ⛔ do not re-chunk 11091.
 - **Blind reads A (0000-0027) and B (0028-0055), Opus: RUNNING** (`data/briefs/VICC2-BLIND-READ-A.md`, `-B.md`).
+- **Both blind reads taken** (A 0.28M, 23 findings; B 0.30M, 15). A: 20 taken (0060A *alius et aliud*, 0061B, 0071C the worst); 0072B marker kept (10943), 0100D colon kept (10943), 0101C and heading XIV crux only. B: all 15 taken (0160D *nisi* the worst). 65 `[cj:]`, 30 `[sic:]`, 21 `[var:]`.
+- **C2 BUILT LOCALLY 2026-12-25** `site/pl/176/summa-sententiarum/`: 5.03M against the stop line 6.5M; byline "Ps.-Hugh of Saint Victor" (`data/author-overrides.json` key 11091, `author-bios.json`); DRAFT About; 13 locator corrections; preflight 13/13; verify and plate-gate OK; page looked at. WAITING on Wilson: About, deploy, push, "ours".

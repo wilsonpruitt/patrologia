@@ -127,3 +127,6 @@ The whole work read once as one book, Latin beside English. Rulings and the mark
 **Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
 
 83B *acceperat* · 83B *quos* · 85B *quidam*. The reason for each stands under MARKERS above; the count there is the stint's.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0081D** *per rationem naturaliter insitam*: goes with *intelligentia*; the stop moved in the English. **0083C** *Homicida*: "manslayer". **0087D** *sanctum sanctorum*: Christ (Dan. 9:24), "the Holy One of the holy". **0089A, 0090A** *ante omnem diem*: "before any day".

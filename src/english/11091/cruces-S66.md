@@ -57,3 +57,6 @@ The whole work read once as one book, Latin beside English. Rulings and the mark
 - **168D** (relative on the wrong noun): "permits a woman to be reconciled to her husband who, having put away a husband who was a fornicator, does not will to remain unmarried." / "permits a woman who, having put away a husband who was a fornicator, does not will to remain unmarried, to be reconciled to her husband."
 - **170A** (stop): "unmarried [n: (ibid.)] For this" / "unmarried [n: (ibid.)]. For this"
 - **171B** (order): "except by the consent of both, under pretext of no religion ought a spouse to put away a spouse," / "except by the consent of both, under no pretext of religion ought a spouse to put away a spouse,"
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0169B** *judicat ... remanere*: a ruling; "is to remain". **0170D** *ejus probatione*: "proof of this".

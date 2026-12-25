@@ -131,3 +131,6 @@ The whole work read once as one book, Latin beside English. Rulings and the mark
 **Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
 
 158B *quis* · 162C *qui* · 164C *filiola*. The reason for each stands under MARKERS above; the count there is the stint's.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0160D** `[cj:]` *ne vir talem ducat* / *ne vir nisi talem*: as printed, a man is forbidden a wife of his own religion. **0163C** *vel infra*: "or nearer". **0165A** *superveniret*: "outlive".
