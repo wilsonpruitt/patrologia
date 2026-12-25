@@ -301,6 +301,41 @@
             "find": "paranetos",
             "replace": "paranctos",
             "why": "PLATE b54 (x5) and the reprint: paranctos (stint S36). Migne's own misprint for parakletos."
+        },
+        {
+            "work": "11087",
+            "col": "0836B",
+            "find": "dies nostri\nquod habemus",
+            "replace": "dies nostri\nquos habemus",
+            "why": "PLATE b54 (1854) and the reprint (stint S40)"
+        },
+        {
+            "work": "11087",
+            "col": "0838A",
+            "find": "tres dies habere voluit",
+            "replace": "tres dies habere voluit,",
+            "why": "PLATE b54 (1854) and the reprint (S40): comma"
+        },
+        {
+            "work": "11087",
+            "col": "0812A",
+            "find": "neeromantia",
+            "replace": "necromantia",
+            "why": "PLATE b54 (1854) and the reprint (S38)"
+        },
+        {
+            "work": "11087",
+            "col": "0809D",
+            "find": "de\nscendunt",
+            "replace": "descendunt",
+            "why": "PLATE b54 (1854) and the reprint (S38): one word over a line end"
+        },
+        {
+            "work": "11087",
+            "col": "0808A",
+            "find": "subjungit nunc tantum",
+            "replace": "subjungit nunc tantam",
+            "why": "PLATE b54 (1854), enlarged, and the reprint: tantam (stint S38)."
         }
     ]
 }

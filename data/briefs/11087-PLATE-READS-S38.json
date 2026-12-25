@@ -1,0 +1,73 @@
+{
+ "_note": "Stint S38, B18 Eruditio didascalica (Hugh), chunks 0020-0023. b54 = the 1854 printing, which our file follows; u0176, u176, g05 = the reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b9/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b9/u0176",
+ "page_map": "translate/victorine-b9/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0802A",
+   "to": "0802D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c801",
+   "source": "b54 c801.png read by eye, right column (left is S37's), in crops of the full column width; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin with u176 and g05",
+   "found": "CAP. IV from its head. Letter for letter. No foot note."
+  },
+  {
+   "from": "0803A",
+   "to": "0804D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c803",
+   "source": "b54 c803.png read by eye, both columns, corners 803/804, in crops of the full column width; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin with u176 and g05",
+   "found": "scripta (803B) plain, reprint Scriptura; lectorum (804C). No foot note."
+  },
+  {
+   "from": "0805A",
+   "to": "0806D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c805",
+   "source": "b54 c805.png read by eye, both columns, corners 805/806, in crops of the full column width; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin with u176 and g05",
+   "found": "nubilus (806A). Reprint inintroductus (805A). No foot note."
+  },
+  {
+   "from": "0807A",
+   "to": "0808D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c807",
+   "source": "b54 c807.png read by eye, both columns, corners 807/808, in crops of the full column width; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin with u176 and g05",
+   "found": "tantam (808A), our file tantum: patch. operiemus, potest (807D); expositione non aperitur (807A). Reprint legendis (807C). No foot note."
+  },
+  {
+   "from": "0809A",
+   "to": "0810D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c809",
+   "source": "b54 c809.png read by eye, both columns, corners 809/810, in crops of the full column width; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin with u176 and g05",
+   "found": "de | scendunt without a hyphen (809D): patch. invisibilibus visibilium causis (809D); orationem (810B). Signature PATROL. CLXXVI. 26 at the foot, no note."
+  },
+  {
+   "from": "0811A",
+   "to": "0812D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c811",
+   "source": "b54 c811.png read by eye, both columns and the full-width list, corners 811/812, in crops of the full column width; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin with u176 and g05",
+   "found": "necromantia (812A), our file neeromantia: patch. aruspi-|scina (812A). Editor's sentence and list full width under LIBER SEPTIMUS. No foot note."
+  },
+  {
+   "from": "0813A",
+   "to": "0813D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c813",
+   "source": "b54 c813.png read by eye, left column down to CAP. III (the rest is S39's), corner 813, in crops of the full column width; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin with u176 and g05",
+   "found": "honoruscopa twice; a reader's comma after erat (813A). No foot note."
+  }
+ ]
+}
