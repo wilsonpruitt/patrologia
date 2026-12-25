@@ -141,3 +141,7 @@ Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine
 | col | printed | read |
 |---|---|---|
 | 0091B | *contemplationum* | *contemplationem* |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0085C** *quomodo ... sufficere poterat*: an exclamation, "how well could it suffice".
+- **0090A** *infra lignum*: "below the edge of the wood". **0091C** *vix tandem*: "at length, with difficulty".

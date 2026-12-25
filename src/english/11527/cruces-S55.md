@@ -126,3 +126,8 @@ Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine
 |---|---|---|
 | 0174D | *Hoc* | *Hos* |
 | 0176B | *per supernorum desideriorum* | *per supernorum desiderium* |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0174B** `[cj:]` *invisae* / *in visae*: wonder comes of seeing. One word in s262, seen.
+- **0180C** `[cj:]` *sublimius* / *sublimia*, for the `[sic:]`; "depth" is gone.
+- *nimietas* as a noun: "overabundance".

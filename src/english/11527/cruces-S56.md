@@ -122,3 +122,8 @@ Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine
 | 0195D | there where they appear more wonderful, | there where it appears more wonderful, | number |
 | 0196A | every divine arrangement fights for the | every divine arrangement does battle for the | *militare*, as 0103A |
 | 0192A | By what degrees the excess of | By what degrees excess of | head: article, as in the other heads |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0188C** `[cj:]` *cooperatrici animae* / *gratiae*: the feminine wants a feminine noun. *nunc temporis*: "then".
+- **0190B** *tetigit*: turned to the passive. **0191A-B** *communis sensus*: "the sense common to all".
+- **0199A** *Quod ... edocemur in summis, retinendum in intimis, conversamur in viis*: one thing in three places; reworded.

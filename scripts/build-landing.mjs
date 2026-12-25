@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-25 session: Victorine tier C begins
+  'pl/196/benjamin-major',
   // — 2026-12-25 session: Victorine bundle B14-B18
   'pl/196/de-trinitate',
   'pl/176/eruditio-didascalica',

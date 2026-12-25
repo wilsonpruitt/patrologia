@@ -142,3 +142,7 @@ The line "Jas 1:17 ... nor shadow of alteration" (Wording fixed) is superseded: 
 | col | printed | read |
 |---|---|---|
 | 0155D | *hoc* | *hos* |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0143D** *maxime*: "chiefly". **0149D** *quid faciat*: "what he does"; **0150A** *reperit*: he found the door shut.
+- **0151A** `[cj:]` *modo in altera* / *modo in una, modo in altera*, for the `[sic:]`.

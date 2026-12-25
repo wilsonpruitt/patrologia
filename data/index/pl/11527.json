@@ -1,0 +1,2110 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6479,
+  "textIdno": 11527,
+  "title": "Benjamin major",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "63b",
+  "colLast": "202b",
+  "counts": {
+    "scripture": 214,
+    "fontes": 0,
+    "heads": 112,
+    "headnotes": 0,
+    "unparsed": 2
+  },
+  "scripture": [
+    {
+      "refKey": "Ps.131",
+      "refDisplay": "Psal. CXXXI",
+      "column": "63c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Lev.11",
+      "refDisplay": "Levit. XI",
+      "column": "63d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Exod.29.37",
+      "refDisplay": "Exod. XIX",
+      "refKeyPrinted": "Exod.19",
+      "corrected": true,
+      "correctionNote": "Migne prints (Exod. XIX); the locus is Exod.29.37 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "63d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "Sap. VII",
+      "column": "64b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Wis.9",
+      "refDisplay": "Sap. IX",
+      "column": "64b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Wis.8",
+      "refDisplay": "Sap. VIII",
+      "column": "64c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X",
+      "column": "64d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.33",
+      "refDisplay": "Psal. XXXIII.",
+      "column": "64d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.45",
+      "refDisplay": "Psal. XLV",
+      "column": "66a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.72",
+      "refDisplay": "Psal. LXXII",
+      "column": "66b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Lam.1",
+      "refDisplay": "Thren. I",
+      "column": "66b",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.17.5",
+      "refDisplay": "Joan. XII",
+      "refKeyPrinted": "John.12",
+      "corrected": true,
+      "correctionNote": "Migne prints (Joan. XII); the locus is John.17.5 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "66b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Luke.24",
+      "refDisplay": "Luc. XXIV",
+      "column": "66b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.50",
+      "refDisplay": "Psal. L",
+      "column": "66b",
+      "chunk": 0
+    },
+    {
+      "refKey": "1Pet.1",
+      "refDisplay": "I Petr. I",
+      "column": "66b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Luke.9",
+      "refDisplay": "Luc. IX",
+      "column": "69a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ezek.1",
+      "refDisplay": "Ezech. I",
+      "column": "70a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Wis.3",
+      "refDisplay": "Sap. III",
+      "column": "70a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.106",
+      "refDisplay": "Psal. CVI",
+      "column": "70a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.49.18",
+      "refDisplay": "Isa. LIX",
+      "refKeyPrinted": "Isa.59",
+      "corrected": true,
+      "correctionNote": "Migne prints (Isa. LIX); the locus is Isa.49.18 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "70a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Hab.3",
+      "refDisplay": "Habac. III",
+      "column": "70a",
+      "chunk": 2,
+      "inline": true
+    },
+    {
+      "refKey": "Ps.54.7",
+      "refDisplay": "Psal. XLV.",
+      "refKeyPrinted": "Ps.45",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XLV); the locus is Ps.54.7 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "75b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Col.3",
+      "refDisplay": "Coloss. III",
+      "column": "75c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ps.138",
+      "refDisplay": "Psal. CXXXVIII",
+      "column": "76a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Phil.1",
+      "refDisplay": "Philipp. I",
+      "column": "76a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ezek.1",
+      "refDisplay": "Ezech. I",
+      "column": "76b",
+      "chunk": 5
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "76b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Eccl.9",
+      "refDisplay": "Eccle. IX",
+      "column": "76c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philipp. III",
+      "column": "76d",
+      "chunk": 5
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "II Cor. XII",
+      "column": "76d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccle. I",
+      "column": "79d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.8",
+      "refDisplay": "Psal. VIII.",
+      "column": "79d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.112.3",
+      "refDisplay": "Psal. CXVIII",
+      "refKeyPrinted": "Ps.118",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. CXVIII); the locus is Ps.112.3 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "79d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.144",
+      "refDisplay": "Psal. CXLIV",
+      "column": "79d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Eccl.3.11",
+      "refDisplay": "Eccle. VII",
+      "refKeyPrinted": "Eccl.7",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccle. VII); the locus is Eccl.3.11 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "80c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "80c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.63",
+      "refDisplay": "Psal. LXIII.",
+      "column": "80c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.75",
+      "refDisplay": "Psal. LXXV",
+      "column": "81b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.48",
+      "refDisplay": "Psal. XLVIII",
+      "column": "81b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.142",
+      "refDisplay": "Psal. CXLII",
+      "column": "84c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.91",
+      "refDisplay": "Psal. XCI",
+      "column": "84c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.103",
+      "refDisplay": "Psal. CIII",
+      "column": "84c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "Sap. VII",
+      "column": "85d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "ibid.",
+      "antecedent": "Sap. VII",
+      "antecedentColumn": "85d",
+      "ibidResolved": true,
+      "column": "85d",
+      "chunk": 8
+    },
+    {
+      "refKey": "1Pet.3",
+      "refDisplay": "I Petr. III",
+      "column": "85d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.35.7",
+      "refDisplay": "Psal. LV",
+      "refKeyPrinted": "Ps.55",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. LV); the locus is Ps.35.7 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "86a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.103",
+      "refDisplay": "Psal. CIII",
+      "column": "86c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.144",
+      "refDisplay": "Psal. CXLIV.",
+      "column": "88a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "88d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Job.5",
+      "refDisplay": "Job V",
+      "column": "89a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.18",
+      "refDisplay": "Psal. XVIII",
+      "column": "89a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philipp. III",
+      "column": "91c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "93c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. V",
+      "antecedentColumn": "93c",
+      "ibidResolved": true,
+      "column": "93c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ezek.1",
+      "refDisplay": "Ezech. I",
+      "column": "93c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Rev.14",
+      "refDisplay": "Apoc. XIV",
+      "column": "93c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Sir.24.20",
+      "refDisplay": "Eccle. XXIV",
+      "refKeyPrinted": "Eccl.24",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccle. XXIV); the locus is Sir.24.20 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "93d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Sir.24.20",
+      "refDisplay": "ibid.",
+      "antecedent": "Eccle. XXIV",
+      "antecedentColumn": "93d",
+      "ibidResolved": true,
+      "column": "93d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.132",
+      "refDisplay": "Psal. CXXXII",
+      "column": "93d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Isa.55",
+      "refDisplay": "Isa. LV",
+      "column": "94a",
+      "chunk": 11
+    },
+    {
+      "refKey": "Eph.2",
+      "refDisplay": "Ephes. II",
+      "column": "94a",
+      "chunk": 11
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "95c",
+      "chunk": 12
+    },
+    {
+      "refKey": "Ps.54",
+      "refDisplay": "Psal. LIV",
+      "column": "96b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.54",
+      "refDisplay": "Psal. LIV",
+      "column": "96d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.40.10",
+      "refDisplay": "Psal. XLVIII",
+      "refKeyPrinted": "Ps.48",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XLVIII); the locus is Ps.40.10 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "98a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.40.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XLVIII",
+      "antecedentColumn": "98a",
+      "ibidResolved": true,
+      "column": "98a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.41",
+      "refDisplay": "Psal. XLI",
+      "column": "98a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.126",
+      "refDisplay": "Psal. CXXVI",
+      "column": "98a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.54",
+      "refDisplay": "Psal. LIV",
+      "column": "98d",
+      "chunk": 13
+    },
+    {
+      "refKey": "2Tim.4",
+      "refDisplay": "II Tim. IV",
+      "column": "105d",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "I Cor. I",
+      "column": "112a",
+      "chunk": 19
+    },
+    {
+      "refKey": "1Cor.4",
+      "refDisplay": "I Cor. IV.",
+      "column": "112b",
+      "chunk": 19
+    },
+    {
+      "refKey": "1Cor.4",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Cor. IV.",
+      "antecedentColumn": "112b",
+      "ibidResolved": true,
+      "column": "112b",
+      "chunk": 19
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "II Cor. XII",
+      "column": "112b",
+      "chunk": 19
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V.",
+      "column": "112d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Matt.23",
+      "refDisplay": "Matth. XXIII",
+      "column": "112d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Isa.64",
+      "refDisplay": "Isa. LXIV; I Cor. II.",
+      "column": "114c",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "Isa. LXIV; I Cor. II.",
+      "column": "114c",
+      "chunk": 20
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "116a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.63",
+      "refDisplay": "Psal. LXIII",
+      "column": "116a",
+      "chunk": 21
+    },
+    {
+      "refKey": "1Cor.4",
+      "refDisplay": "I Cor. IV",
+      "column": "116a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Acts.9",
+      "refDisplay": "Act. IX",
+      "column": "116b",
+      "chunk": 21
+    },
+    {
+      "refKey": "2Cor.4",
+      "refDisplay": "II Cor. IV",
+      "column": "116b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Job.27",
+      "refDisplay": "Job XXVII",
+      "column": "116c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.76",
+      "refDisplay": "Psal. LXXVI",
+      "column": "116c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccle. I.",
+      "column": "117a",
+      "chunk": 21
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "118a",
+      "chunk": 22
+    },
+    {
+      "refKey": "Jer.17",
+      "refDisplay": "Jer. XVII",
+      "column": "118b",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "119b",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.8",
+      "refDisplay": "Psal. VIII",
+      "column": "120a",
+      "chunk": 23
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "120a",
+      "chunk": 23
+    },
+    {
+      "refKey": "Ps.5",
+      "refDisplay": "Psal. V",
+      "column": "120b",
+      "chunk": 23
+    },
+    {
+      "refKey": "Song.1.6",
+      "refDisplay": "Cant. V",
+      "refKeyPrinted": "Song.5",
+      "corrected": true,
+      "correctionNote": "Migne prints (Cant. V); the locus is Song.1.6 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "120b",
+      "chunk": 23
+    },
+    {
+      "refKey": "Isa.38",
+      "refDisplay": "Isa. XXXVIII",
+      "column": "120b",
+      "chunk": 23
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "122d",
+      "chunk": 24
+    },
+    {
+      "refKey": "Ps.68",
+      "refDisplay": "Psal. LXVIII",
+      "column": "122d",
+      "chunk": 24
+    },
+    {
+      "refKey": "Job.19.4",
+      "refDisplay": "Job VI",
+      "refKeyPrinted": "Job.6",
+      "corrected": true,
+      "correctionNote": "Migne prints (Job VI); the locus is Job.19.4 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "122d",
+      "chunk": 24
+    },
+    {
+      "refKey": "Ps.72.25",
+      "refDisplay": "Psal. LXXVIII.",
+      "refKeyPrinted": "Ps.78",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. LXXVIII); the locus is Ps.72.25 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "123a",
+      "chunk": 24
+    },
+    {
+      "refKey": "Ps.12",
+      "refDisplay": "Psal. XII",
+      "column": "123d",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV.",
+      "column": "124d",
+      "chunk": 24
+    },
+    {
+      "refKey": "John.15",
+      "refDisplay": "Joan. XV",
+      "column": "125b",
+      "chunk": 25
+    },
+    {
+      "refKey": "Rom.9",
+      "refDisplay": "Rom. IX",
+      "column": "125b",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "I Cor. XII.",
+      "column": "125c",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "ibid.",
+      "antecedent": "I Cor. XII.",
+      "antecedentColumn": "125c",
+      "ibidResolved": true,
+      "column": "125c",
+      "chunk": 25
+    },
+    {
+      "refKey": "Isa.1",
+      "refDisplay": "Isai. I",
+      "column": "125c",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.80",
+      "refDisplay": "Psal. LXXX",
+      "column": "125c",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.69",
+      "refDisplay": "Psal. LXIX",
+      "column": "125d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.78",
+      "refDisplay": "Psal. LXXVIII",
+      "column": "125d",
+      "chunk": 25
+    },
+    {
+      "refKey": "John.3",
+      "refDisplay": "Joan. III",
+      "column": "126b",
+      "chunk": 25
+    },
+    {
+      "refKey": "2Cor.1",
+      "refDisplay": "II Cor. I",
+      "column": "128c",
+      "chunk": 26
+    },
+    {
+      "refKey": "Ps.33",
+      "refDisplay": "Psal. XXXIII",
+      "column": "128d",
+      "chunk": 26
+    },
+    {
+      "refKey": "Gal.5",
+      "refDisplay": "Galat. V",
+      "column": "134b",
+      "chunk": 28
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "I Cor. XII",
+      "column": "134b",
+      "chunk": 28,
+      "inline": true
+    },
+    {
+      "refKey": "Exod.25",
+      "refDisplay": "Exod. XXV",
+      "column": "135b",
+      "chunk": 28
+    },
+    {
+      "refKey": "John.17",
+      "refDisplay": "Joan. XVII",
+      "column": "139c",
+      "chunk": 29
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "140a",
+      "chunk": 30
+    },
+    {
+      "refKey": "Exod.25.40",
+      "refDisplay": "Exod. XXVII",
+      "refKeyPrinted": "Exod.27",
+      "corrected": true,
+      "correctionNote": "Migne prints (Exod. XXVII); the locus is Exod.25.40 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "141a",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Cor.3",
+      "refDisplay": "II Cor. III",
+      "column": "141c",
+      "chunk": 30
+    },
+    {
+      "refKey": "Exod.25",
+      "refDisplay": "Exod. XXV",
+      "column": "142a",
+      "chunk": 31
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "142b",
+      "chunk": 31
+    },
+    {
+      "refKey": "Ezek.28",
+      "refDisplay": "Ezech. XXVIII",
+      "column": "142b",
+      "chunk": 31
+    },
+    {
+      "refKey": "Ps.85",
+      "refDisplay": "Psal. LXXXV",
+      "column": "142b",
+      "chunk": 31
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isa. XL",
+      "column": "142b",
+      "chunk": 31
+    },
+    {
+      "refKey": "Ps.82",
+      "refDisplay": "Psal. LXXXII.",
+      "column": "142c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "Psal. IV",
+      "column": "142c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Ps.38",
+      "refDisplay": "Psal. XXXVIII",
+      "column": "142c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Ps.38",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXXVIII",
+      "antecedentColumn": "142c",
+      "ibidResolved": true,
+      "column": "142c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Exod.15",
+      "refDisplay": "Exod. XV.",
+      "column": "142d",
+      "chunk": 31
+    },
+    {
+      "refKey": "Exod.25",
+      "refDisplay": "Exod. XXV",
+      "column": "143d",
+      "chunk": 31
+    },
+    {
+      "refKey": "2Cor.12.2",
+      "refDisplay": "II Cor. XVIII",
+      "refKeyPrinted": "2Cor.18",
+      "corrected": true,
+      "correctionNote": "Migne prints (II Cor. XVIII); the locus is 2Cor.12.2 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "144b",
+      "chunk": 31
+    },
+    {
+      "refKey": "Gen.18",
+      "refDisplay": "Gen. XVIII",
+      "column": "145d",
+      "chunk": 32
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "III Reg. XIX",
+      "column": "145d",
+      "chunk": 32
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "III Reg. XIX",
+      "column": "146b",
+      "chunk": 32
+    },
+    {
+      "refKey": "Rev.3",
+      "refDisplay": "Apoc. III",
+      "column": "147c",
+      "chunk": 32
+    },
+    {
+      "refKey": "2Cor.3.18",
+      "refDisplay": "I Cor. III",
+      "refKeyPrinted": "1Cor.3",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Cor. III); the locus is 2Cor.3.18 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "148a",
+      "chunk": 32
+    },
+    {
+      "refKey": "Gen.18",
+      "refDisplay": "Gen. XVIII",
+      "column": "148c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Isa.28",
+      "refDisplay": "Isa. XXVIII",
+      "column": "149b",
+      "chunk": 33
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "149d",
+      "chunk": 33
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Ibid.",
+      "antecedent": "Cant. V",
+      "antecedentColumn": "149d",
+      "ibidResolved": true,
+      "column": "150a",
+      "chunk": 33
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. V",
+      "antecedentColumn": "149d",
+      "ibidResolved": true,
+      "column": "150a",
+      "chunk": 33
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "150b",
+      "chunk": 33
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. II",
+      "antecedentColumn": "150b",
+      "ibidResolved": true,
+      "column": "150b",
+      "chunk": 33
+    },
+    {
+      "refKey": "Isa.28",
+      "refDisplay": "Isa. XXVIII",
+      "column": "151b",
+      "chunk": 34
+    },
+    {
+      "refKey": "John.15",
+      "refDisplay": "Joan. XV",
+      "column": "155b",
+      "chunk": 36
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "155c",
+      "chunk": 36
+    },
+    {
+      "refKey": "Ps.35",
+      "refDisplay": "Psal. XXXV",
+      "column": "155d",
+      "chunk": 36
+    },
+    {
+      "refKey": "Exod.25",
+      "refDisplay": "Exod. XXV",
+      "column": "156a",
+      "chunk": 37
+    },
+    {
+      "refKey": "Ps.144",
+      "refDisplay": "Psal. CXLIV",
+      "column": "156d",
+      "chunk": 37
+    },
+    {
+      "refKey": "Jas.1.17",
+      "refDisplay": "Jac. V",
+      "refKeyPrinted": "Jas.5",
+      "corrected": true,
+      "correctionNote": "Migne prints (Jac. V); the locus is Jas.1.17 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "157a",
+      "chunk": 37
+    },
+    {
+      "refKey": "Jas.1.17",
+      "refDisplay": "Jac. V",
+      "refKeyPrinted": "Jas.5",
+      "corrected": true,
+      "correctionNote": "Migne prints (Jac. V); the locus is Jas.1.17 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "158c",
+      "chunk": 38
+    },
+    {
+      "refKey": "Col.2",
+      "refDisplay": "Coloss. II",
+      "column": "159b",
+      "chunk": 38
+    },
+    {
+      "refKey": "Exod.25",
+      "refDisplay": "Exod. XXV",
+      "column": "163b",
+      "chunk": 40
+    },
+    {
+      "refKey": "Exod.25",
+      "refDisplay": "ibid.",
+      "antecedent": "Exod. XXV",
+      "antecedentColumn": "163b",
+      "ibidResolved": true,
+      "column": "163b",
+      "chunk": 40
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "Psal. IV",
+      "column": "165c",
+      "chunk": 41
+    },
+    {
+      "refKey": "Exod.3",
+      "refDisplay": "Exod. III",
+      "column": "165d",
+      "chunk": 41
+    },
+    {
+      "refKey": "Exod.25",
+      "refDisplay": "Exod. XXV",
+      "column": "166a",
+      "chunk": 41
+    },
+    {
+      "refKey": "Dan.2.1",
+      "refDisplay": "Dan. VIII",
+      "refKeyPrinted": "Dan.8",
+      "corrected": true,
+      "correctionNote": "Migne prints (Dan. VIII); the locus is Dan.2.1 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "169c",
+      "chunk": 42
+    },
+    {
+      "refKey": "Gen.41.1",
+      "refDisplay": "Gen. XLIII",
+      "refKeyPrinted": "Gen.43",
+      "corrected": true,
+      "correctionNote": "Migne prints (Gen. XLIII); the locus is Gen.41.1 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "169c",
+      "chunk": 42
+    },
+    {
+      "refKey": "Gen.13",
+      "refDisplay": "Gen. XIII",
+      "column": "170c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Deut.34",
+      "refDisplay": "Deut. XXXIV",
+      "column": "170c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Matt.17",
+      "refDisplay": "Matth. XVII",
+      "column": "170c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Isa.49.18",
+      "refDisplay": "Gen. XIII",
+      "refKeyPrinted": "Gen.13",
+      "corrected": true,
+      "correctionNote": "Migne prints (Gen. XIII); the locus is Isa.49.18 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "171c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Isa.60",
+      "refDisplay": "Isai. LX.",
+      "column": "171c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Ps.115",
+      "refDisplay": "Psal. CXV",
+      "column": "171c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Jer.31",
+      "refDisplay": "Jer. XXXI",
+      "column": "172a",
+      "chunk": 43
+    },
+    {
+      "refKey": "Hab.2",
+      "refDisplay": "Habac. II",
+      "column": "172b",
+      "chunk": 43
+    },
+    {
+      "refKey": "Jer.2",
+      "refDisplay": "Jer. II",
+      "column": "172b",
+      "chunk": 43
+    },
+    {
+      "refKey": "Ps.63",
+      "refDisplay": "Psal. LXIII",
+      "column": "173a",
+      "chunk": 44
+    },
+    {
+      "refKey": "Deut.32.11",
+      "refDisplay": "Deut. XXXI",
+      "refKeyPrinted": "Deut.31",
+      "corrected": true,
+      "correctionNote": "Migne prints (Deut. XXXI); the locus is Deut.32.11 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "173b",
+      "chunk": 44
+    },
+    {
+      "refKey": "Ps.54",
+      "refDisplay": "Psal. LIV.",
+      "column": "173c",
+      "chunk": 44
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isa. XL",
+      "column": "173c",
+      "chunk": 44
+    },
+    {
+      "refKey": "Song.3",
+      "refDisplay": "Cant. III.",
+      "column": "174d",
+      "chunk": 44
+    },
+    {
+      "refKey": "Song.6",
+      "refDisplay": "Cant. VI.",
+      "column": "174d",
+      "chunk": 44
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "Cant. VIII.",
+      "column": "175a",
+      "chunk": 44
+    },
+    {
+      "refKey": "Gen.18",
+      "refDisplay": "Gen. XVIII",
+      "column": "176d",
+      "chunk": 45
+    },
+    {
+      "refKey": "Luke.15",
+      "refDisplay": "Luc. XV.",
+      "column": "177a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Acts.12",
+      "refDisplay": "Act. XII",
+      "column": "177b",
+      "chunk": 45
+    },
+    {
+      "refKey": "John.3",
+      "refDisplay": "Joan. III",
+      "column": "177c",
+      "chunk": 45
+    },
+    {
+      "refKey": "Song.6",
+      "refDisplay": "Cant. VI.",
+      "column": "178b",
+      "chunk": 46
+    },
+    {
+      "refKey": "2Cor.3",
+      "refDisplay": "II Cor. III",
+      "column": "179a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Song.6",
+      "refDisplay": "Cant. VI.",
+      "column": "179a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Song.6",
+      "refDisplay": "Cant. VI",
+      "column": "179b",
+      "chunk": 46
+    },
+    {
+      "refKey": "1Kgs.10",
+      "refDisplay": "III Reg. X",
+      "column": "180d",
+      "chunk": 47
+    },
+    {
+      "refKey": "Acts.12",
+      "refDisplay": "Act. XII",
+      "column": "181a",
+      "chunk": 47
+    },
+    {
+      "refKey": "1Kgs.10",
+      "refDisplay": "III Reg. X",
+      "column": "181b",
+      "chunk": 47
+    },
+    {
+      "refKey": "Rev.1",
+      "refDisplay": "Apoc. I",
+      "column": "181d",
+      "chunk": 47
+    },
+    {
+      "refKey": "1Cor.6",
+      "refDisplay": "I Cor. VI",
+      "column": "182c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "182c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Acts.12",
+      "refDisplay": "Act. XII",
+      "column": "183a",
+      "chunk": 48
+    },
+    {
+      "refKey": "1John.2.27",
+      "refDisplay": "Joan. II",
+      "refKeyPrinted": "John.2",
+      "corrected": true,
+      "correctionNote": "Migne prints (Joan. II); the locus is 1John.2.27 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "183c",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.56.4",
+      "refDisplay": "Psal. XLVI",
+      "refKeyPrinted": "Ps.46",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XLVI); the locus is Ps.56.4 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "183d",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.56.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XLVI",
+      "antecedentColumn": "183d",
+      "ibidResolved": true,
+      "column": "183d",
+      "chunk": 48
+    },
+    {
+      "refKey": "Acts.12",
+      "refDisplay": "Act. XII.",
+      "column": "184c",
+      "chunk": 48
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "Cant. VIII.",
+      "column": "185a",
+      "chunk": 49
+    },
+    {
+      "refKey": "Job.30",
+      "refDisplay": "Job XXX.",
+      "column": "185b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Isa.48",
+      "refDisplay": "Isai. XLVIII",
+      "column": "185b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.85",
+      "refDisplay": "Psal. LXXXV",
+      "column": "185b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.39",
+      "refDisplay": "Psal. XXXIX",
+      "column": "185c",
+      "chunk": 49
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "Cant. VIII.",
+      "column": "185c",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.113",
+      "refDisplay": "Psal. CXIII",
+      "column": "186b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III.",
+      "column": "186b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Sir.10",
+      "refDisplay": "Eccli. X.",
+      "column": "186c",
+      "chunk": 49
+    },
+    {
+      "refKey": "1Cor.13",
+      "refDisplay": "I Cor. XIII",
+      "column": "187b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "188a",
+      "chunk": 50
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "Cant. VIII.",
+      "column": "188b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.76.3",
+      "refDisplay": "Psal. LXVII",
+      "refKeyPrinted": "Ps.67",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. LXVII); the locus is Ps.76.3 (Vulgate numbering). Victorine C1, 2026-12-25.",
+      "column": "188d",
+      "chunk": 50
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isai. XL",
+      "column": "188d",
+      "chunk": 50
+    },
+    {
+      "refKey": "Isa.28",
+      "refDisplay": "Isai. XXVIII",
+      "column": "189b",
+      "chunk": 50
+    },
+    {
+      "refKey": "2Kgs.3",
+      "refDisplay": "IV Reg. III",
+      "column": "189d",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "Psal. XXXI",
+      "column": "190c",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.49",
+      "refDisplay": "Psal. XLIX",
+      "column": "190d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "Psal. LXVII",
+      "column": "190d",
+      "chunk": 51
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "II Cor. XII",
+      "column": "192b",
+      "chunk": 51
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "198a",
+      "chunk": 53
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "BENJAMIN MAJOR.",
+      "column": "63b",
+      "chunk": 0,
+      "en": "BENJAMIN MAJOR."
+    },
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "63b",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De contemplatione ejusque commendatione.",
+      "column": "63b",
+      "chunk": 0,
+      "en": "CHAPTER ONE. On contemplation and its commendation."
+    },
+    {
+      "la": "CAPUT II. Quod sit utilis, vel grata haec gratia proficientibus in ea.",
+      "column": "65b",
+      "chunk": 0,
+      "en": "CHAPTER II. That this grace is useful, or pleasing, to those who advance in it."
+    },
+    {
+      "la": "CAPUT III. De contemplationis proprietate, vel in quo differat a meditatione, vel cogitatione.",
+      "column": "66c",
+      "chunk": 1,
+      "en": "CHAPTER III. On the property of contemplation, or in what it differs from meditation, or thought."
+    },
+    {
+      "la": "CAPUT IV. Definitio singulorum, contemplationis, meditationis, cogitationis.",
+      "column": "67c",
+      "chunk": 1,
+      "en": "CHAPTER IV. The definition of each, of contemplation, of meditation, of thought."
+    },
+    {
+      "la": "CAPUT V. Quod contemplationis modus multiformiter agitur.",
+      "column": "68c",
+      "chunk": 2,
+      "en": "CHAPTER V. That the manner of contemplation is carried out in many forms."
+    },
+    {
+      "la": "CAPUT VI. Quot sint vel quae contemplationis genera.",
+      "column": "70b",
+      "chunk": 3,
+      "en": "CHAPTER VI. How many, or which, are the kinds of contemplation."
+    },
+    {
+      "la": "CAPUT VII Quae, quibus sint communia.",
+      "column": "72c",
+      "chunk": 4,
+      "en": "CHAPTER VII. Which things are common to which."
+    },
+    {
+      "la": "CAPUT VIII. Quae sint singulorum propria.",
+      "column": "73c",
+      "chunk": 4,
+      "en": "CHAPTER VIII. Which things are proper to each."
+    },
+    {
+      "la": "CAPUT IX. Qua sibi quaeque proportione respondeant, vel quomodo invicem permiscere soleant.",
+      "column": "74b",
+      "chunk": 4,
+      "en": "CHAPTER IX. By what proportion they answer each to each, or how they are wont to mingle with one another."
+    },
+    {
+      "la": "CAPUT X. Quod vix soli perfecti ad omnia sex contemplationum genera proficiunt.",
+      "column": "75a",
+      "chunk": 5,
+      "en": "CHAPTER X. That only the perfect, and they scarcely, advance to all six kinds of contemplations."
+    },
+    {
+      "la": "CAPUT XI. Quomodo prima quatuor contemplationum genera mystice describantur.",
+      "column": "77a",
+      "chunk": 5,
+      "en": "CHAPTER XI. How the first four kinds of contemplations are mystically described."
+    },
+    {
+      "la": "CAPUT XII. Quomodo novissima duo contemplationum genera mystice designentur.",
+      "column": "78a",
+      "chunk": 6,
+      "en": "CHAPTER XII. How the last two kinds of contemplations are mystically designated."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "80a",
+      "chunk": 6,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "CAPUT PRIMUM. Primum contemplationis genus consistit in consideratione et admiratione rerum visibilium.",
+      "column": "80a",
+      "chunk": 6,
+      "en": "CHAPTER ONE. The first kind of contemplation stands in the consideration of visible things and wonder at them."
+    },
+    {
+      "la": "CAPUT II. Quod sit copiosa hujus contemplationis materia, vel quomodo philosophi se exercuerunt in ea.",
+      "column": "80b",
+      "chunk": 7,
+      "en": "CHAPTER II. That the matter of this contemplation is copious, or how the philosophers exercised themselves in it."
+    },
+    {
+      "la": "CAPUT III. De triplici distinctione primae speculationis.",
+      "column": "81c",
+      "chunk": 7,
+      "en": "CHAPTER III. On the threefold distinction of the first speculation."
+    },
+    {
+      "la": "CAPUT IV. Quod primus gradus hujus speculationis consideratur in materia, forma et natura.",
+      "column": "82b",
+      "chunk": 7,
+      "en": "CHAPTER IV. That the first degree of this speculation is considered in matter, form and nature."
+    },
+    {
+      "la": "CAPUT V Quod secundus gradus consideratur in operatione naturae et industriae.",
+      "column": "83a",
+      "chunk": 8,
+      "en": "CHAPTER V. That the second degree is considered in the working of nature and of industry."
+    },
+    {
+      "la": "CAPUT VI. Quod tertius hujus speculationis gradus consistat tam in humanis quam in divinis constitutionibus.",
+      "column": "83d",
+      "chunk": 8,
+      "en": "CHAPTER VI. That the third degree of this speculation stands in human as well as in divine constitutions."
+    },
+    {
+      "la": "CAPUT VII. Quod secundum contemplationis genus constat in consideranda et admiranda rerum visibilium ratione",
+      "column": "85a",
+      "chunk": 8,
+      "en": "CHAPTER VII. That the second kind of contemplation consists in considering and wondering at the reason of visible things."
+    },
+    {
+      "la": "CAPUT VIII. Quam sit copiosa hujus contemplationis materia.",
+      "column": "86a",
+      "chunk": 9,
+      "en": "CHAPTER VIII. How copious is the matter of this contemplation."
+    },
+    {
+      "la": "CAPUT IX. Quomodo philosophi se in hujus contemplationis materia exercuerint.",
+      "column": "87a",
+      "chunk": 9,
+      "en": "CHAPTER IX. How the philosophers exercised themselves in the matter of this contemplation."
+    },
+    {
+      "la": "CAPUT X. De distinctione secundae contemplationis.",
+      "column": "88a",
+      "chunk": 9,
+      "en": "CHAPTER X. On the distinction of the second contemplation."
+    },
+    {
+      "la": "CAPUT XI. De proprietate secundae contemplationis.",
+      "column": "89a",
+      "chunk": 10,
+      "en": "CHAPTER XI. On the property of the second contemplation."
+    },
+    {
+      "la": "CAPUT XII. De tertio contemplationis genere.",
+      "column": "89d",
+      "chunk": 10,
+      "en": "CHAPTER XII. On the third kind of contemplation."
+    },
+    {
+      "la": "CAPUT XIII. Quomodo in hoc contemplationis genere incipiat homo fieri spiritualis.",
+      "column": "90c",
+      "chunk": 10,
+      "en": "CHAPTER XIII. How in this kind of contemplation man begins to be made spiritual."
+    },
+    {
+      "la": "CAPUT XIV. De distinctione eorum quae ad hanc speculationem pertinent.",
+      "column": "91c",
+      "chunk": 11,
+      "en": "CHAPTER XIV. On the distinction of those things that pertain to this speculation."
+    },
+    {
+      "la": "CAPUT XV. Quod hoc contemplationis genus recte in quinque gradus dividitur.",
+      "column": "93a",
+      "chunk": 11,
+      "en": "CHAPTER XV. That this kind of contemplation is rightly divided into five degrees."
+    },
+    {
+      "la": "CAPUT XVI. Quod illa quae ad hanc speculationem pertinent aliter adhuc distingui possunt.",
+      "column": "94b",
+      "chunk": 12,
+      "en": "CHAPTER XVI. That those things which pertain to this speculation can be distinguished in yet another way."
+    },
+    {
+      "la": "CAPUT XVII. Quod in hac speculatione corporeae similitudinis manuductione utimur.",
+      "column": "95d",
+      "chunk": 13,
+      "en": "CHAPTER XVII. That in this speculation we use the hand-leading of a bodily likeness."
+    },
+    {
+      "la": "CAPUT XVIII. Quod hoc contemplationis genus constat in ratione secundum imaginationem.",
+      "column": "99a",
+      "chunk": 14,
+      "en": "CHAPTER XVIII. That this kind of contemplation stands in reason, according to imagination."
+    },
+    {
+      "la": "CAPUT XIX. Quomodo ad permissionem, vel operationem Dei pertineat quidquid radius contemplationis perlustrat.",
+      "column": "99c",
+      "chunk": 14,
+      "en": "CHAPTER XIX. How whatever the ray of contemplation surveys pertains to the permission, or the working, of God."
+    },
+    {
+      "la": "CAPUT XX. Quod Dei sapientia, cum sit simplex et una, diversis considerationibus in contemplationem adducitur, et modo scientia, modo praescientia, modo dispositio vel praedestinatio nominatur.",
+      "column": "101a",
+      "chunk": 14,
+      "en": "CHAPTER XX. That the wisdom of God, although it is simple and one, is brought into contemplation by diverse considerations, and is named now knowledge, now foreknowledge, now arrangement or predestination."
+    },
+    {
+      "la": "CAPUT XXI. Quod divina sapientia secundum diversos contemplationis modos in quibusdam videatur mirabilior, in quibusdam jucundior.",
+      "column": "101d",
+      "chunk": 15,
+      "en": "CHAPTER XXI. That the divine wisdom, according to the diverse manners of contemplation, seems in some things more wonderful, in some more joyous."
+    },
+    {
+      "la": "CAPUT XXII. In qua speculatione divina praescientia, vel scientia appareat mirabilior.",
+      "column": "103b",
+      "chunk": 15,
+      "en": "CHAPTER XXII. In which speculation the divine foreknowledge, or knowledge, appears more wonderful."
+    },
+    {
+      "la": "CAPUT XXIII. In qua speculatione divina praedestinatio appareat jucundior.",
+      "column": "104a",
+      "chunk": 15,
+      "en": "CHAPTER XXIII. In which speculation the divine predestination appears more joyous."
+    },
+    {
+      "la": "CAPUT XXIV. In qua rerum speculatione soleat divina dispositio jucundior apparere.",
+      "column": "104c",
+      "chunk": 16,
+      "en": "CHAPTER XXIV. In which speculation of things the divine arrangement is wont to appear more joyous."
+    },
+    {
+      "la": "CAPUT XXV. Quod contemplationis spectaculum semper comitari debent magna admiratio et ingens exsultatio.",
+      "column": "106a",
+      "chunk": 16,
+      "en": "CHAPTER XXV. That great wonder and immense exultation ought always to accompany the spectacle of contemplation."
+    },
+    {
+      "la": "CAPUT XXVI. Quod secundum modum admirationis et exsultationis variatur modus contemplationis.",
+      "column": "107b",
+      "chunk": 16,
+      "en": "CHAPTER XXVI. That according to the manner of wonder and exultation the manner of contemplation is varied."
+    },
+    {
+      "la": "CAPUT XXVII. Quod in omni rerum mutabilium contemplatione necesse sit divinae sapientiae considerationi inhaerere.",
+      "column": "107c",
+      "chunk": 17,
+      "en": "CHAPTER XXVII. That in every contemplation of mutable things it is necessary to cling to the consideration of the divine wisdom."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "108d",
+      "chunk": 17,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De materia quartae contemplationis ejusque proprietate.",
+      "column": "108d",
+      "chunk": 17,
+      "en": "CHAPTER ONE. On the matter of the fourth contemplation and its property."
+    },
+    {
+      "la": "CAPUT II. Quomodo differat, vel quantum emineat hoc contemplationis genus primo vel secundo.",
+      "column": "110c",
+      "chunk": 18,
+      "en": "CHAPTER II. How this kind of contemplation differs from the first or the second, or how far it stands out beyond them."
+    },
+    {
+      "la": "CAPUT III. Item quomodo differat, vel superemineat secundo.",
+      "column": "111d",
+      "chunk": 19,
+      "en": "CHAPTER III. Again, how it differs from the second, or stands out above it."
+    },
+    {
+      "la": "CAPUT IV. Quomodo differat, vel quantum superemineat tertio.",
+      "column": "113d",
+      "chunk": 20,
+      "en": "CHAPTER IV. How it differs from the third, or how far it stands out above it."
+    },
+    {
+      "la": "CAPUT V. Quantum valeat fortiter insistere huic contemplationi, vel quomodo ad ipsam proficiat mens ex multa consideratione et cognitione sui.",
+      "column": "115a",
+      "chunk": 21,
+      "en": "CHAPTER V. How much it avails to press on strongly with this contemplation, or how the mind advances to it from much consideration and cognition of itself."
+    },
+    {
+      "la": "CAPUT VI. Quomodo ex speculatione sui spiritualium intelligentia comparatur, seu etiam amissa reparatur.",
+      "column": "116d",
+      "chunk": 21,
+      "en": "CHAPTER VI. How from speculation upon oneself the understanding of spiritual things is acquired, or even, when lost, is restored."
+    },
+    {
+      "la": "CAPUT VII. Quomodo ex speculatione sui accepta intelligentia ad omnia dilatatur.",
+      "column": "117c",
+      "chunk": 22,
+      "en": "CHAPTER VII. How the understanding received from speculation upon oneself is enlarged to all things."
+    },
+    {
+      "la": "CAPUT VIII. De sensu triplici, per quos discurrere habet consideratio sui.",
+      "column": "118a",
+      "chunk": 22,
+      "en": "CHAPTER VIII. On the threefold sense, through which the consideration of oneself has to run to and fro."
+    },
+    {
+      "la": "CAPUT IX. De sensu intellectuali, quo solo possunt invisibilia videri.",
+      "column": "118d",
+      "chunk": 22,
+      "en": "CHAPTER IX. On the intellectual sense, by which alone invisible things can be seen."
+    },
+    {
+      "la": "CAPUT X. De intellectuali specula, ejusque supereminentia.",
+      "column": "119d",
+      "chunk": 23,
+      "en": "CHAPTER X. On the intellectual watchtower, and its supereminence."
+    },
+    {
+      "la": "CAPUT XI. De triplici distinctione quartae speculationis.",
+      "column": "121b",
+      "chunk": 23,
+      "en": "CHAPTER XI. On the threefold distinction of the fourth speculation."
+    },
+    {
+      "la": "CAPUT XII. De subdistinctione primi gradus hujus contemplationis.",
+      "column": "121d",
+      "chunk": 23,
+      "en": "CHAPTER XII. On the subdistinction of the first degree of this contemplation."
+    },
+    {
+      "la": "CAPUT XIII. Quomodo in primo hujus contemplationis gradu mens exercere se debeat, vel quantum ejusmodi exercitatio valeat.",
+      "column": "122b",
+      "chunk": 24,
+      "en": "CHAPTER XIII. How in the first degree of this contemplation the mind ought to exercise itself, or how much an exercising of this kind avails."
+    },
+    {
+      "la": "CAPUT XIV. Designatio eorum, quae in hoc speculationis gradu comprehendi non possunt.",
+      "column": "123c",
+      "chunk": 24,
+      "en": "CHAPTER XIV. Designation of those things which in this degree of speculation cannot be comprehended."
+    },
+    {
+      "la": "CAPUT XV. Quod nec illa negligere debemus, quae nonnisi ex parte comprehendimus.",
+      "column": "124a",
+      "chunk": 24,
+      "en": "CHAPTER XV. That we ought not to neglect even those things which we comprehend only in part."
+    },
+    {
+      "la": "CAPUT XVI. De subdistinctione secundi gradus contemplationis.",
+      "column": "125a",
+      "chunk": 25,
+      "en": "CHAPTER XVI. On the subdistinction of the second degree of contemplation."
+    },
+    {
+      "la": "CAPUT XVII. Quod quaedam similiter in secundo hujus contemplationis gradu sunt, quae comprehendi non possunt.",
+      "column": "126a",
+      "chunk": 25,
+      "en": "CHAPTER XVII. That likewise in the second degree of this contemplation there are certain things which cannot be comprehended."
+    },
+    {
+      "la": "CAPUT XVIII. De prima et secunda distinctione hujus contemplationis, earumque differentia.",
+      "column": "126d",
+      "chunk": 25,
+      "en": "CHAPTER XVIII. On the first and the second distinction of this contemplation, and the difference between them."
+    },
+    {
+      "la": "CAPUT XIX. Quod nullo sensu nostro comprehendi valeant quae ad tertiam diffinitionem spectant.",
+      "column": "128a",
+      "chunk": 26,
+      "en": "CHAPTER XIX. That those things which belong to the third definition can be comprehended by no sense of ours."
+    },
+    {
+      "la": "CAPUT XX. Quomodo hoc contemplationis genus possit in quinque gradus dividi, et quae pertineant ad primum gradum.",
+      "column": "129a",
+      "chunk": 26,
+      "en": "CHAPTER XX. How this kind of contemplation can be divided into five degrees, and what things pertain to the first degree."
+    },
+    {
+      "la": "CAPUT XXI. De consideratione eorum quae pertinent ad secundum gradum.",
+      "column": "129d",
+      "chunk": 26,
+      "en": "CHAPTER XXI. On the consideration of those things which pertain to the second degree."
+    },
+    {
+      "la": "CAPUT XXII. De consideratione eorum quae pertinent ad gradum tertium.",
+      "column": "131a",
+      "chunk": 27,
+      "en": "CHAPTER XXII. On the consideration of those things which pertain to the third degree."
+    },
+    {
+      "la": "CAPUT XXIII. De consideratione eorum quae pertinent ad gradum quartum.",
+      "column": "132a",
+      "chunk": 27,
+      "en": "CHAPTER XXIII. On the consideration of those things which pertain to the fourth degree."
+    },
+    {
+      "la": "CAPUT XXIV. De consideratione eorum quae pertinent ad gradum quintum.",
+      "column": "133b",
+      "chunk": 28,
+      "en": "CHAPTER XXIV. On the consideration of those things which pertain to the fifth degree."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "136a",
+      "chunk": 28,
+      "en": "BOOK FOUR."
+    },
+    {
+      "la": "CAPUT PRIMUM. De quinto et sexto contemplationum generibus.",
+      "column": "136a",
+      "chunk": 28,
+      "en": "CHAPTER ONE. On the fifth and the sixth kinds of contemplations."
+    },
+    {
+      "la": "CAPUT II. Quod rationem humanam excedant, quae ad has novissimas speculationes spectant.",
+      "column": "135d",
+      "chunk": 28,
+      "en": "CHAPTER II. That those things exceed human reason which look to these last speculations."
+    },
+    {
+      "la": "CAPUT III. Quod ea quae supra rationem sunt, gemina distributione distingui possunt, et quae cui generi subsunt.",
+      "column": "136d",
+      "chunk": 29,
+      "en": "CHAPTER III. That those things which are above reason can be distinguished by a twin distribution, and which fall under which kind."
+    },
+    {
+      "la": "CAPUT IV. Quod sint aliena ab omni imaginatione quae pertinent ad haec contemplationum genera.",
+      "column": "138a",
+      "chunk": 29,
+      "en": "CHAPTER IV. That those things are alien from all imagination which pertain to these kinds of contemplations."
+    },
+    {
+      "la": "CAPUT V. Quae sit supereminentia harum novissimarum contemplationum.",
+      "column": "138c",
+      "chunk": 29,
+      "en": "CHAPTER V. What the supereminence of these last contemplations is."
+    },
+    {
+      "la": "CAPUT VI. Quod sit arduum, vel difficile in haec novissima contemplationum genera gratiam sibi comparare.",
+      "column": "139c",
+      "chunk": 30,
+      "en": "CHAPTER VI. That it is arduous, or difficult, to acquire for oneself grace for these last kinds of contemplations."
+    },
+    {
+      "la": "CAPUT VII. Quod frustra homo ad hos theoricos excessus nititur, nisi divinis revelationibus adjuvetur.",
+      "column": "140c",
+      "chunk": 30,
+      "en": "CHAPTER VII. That in vain does man strive toward these excesses of beholding, unless he is helped by divine revelations."
+    },
+    {
+      "la": "CAPUT VIII. Quod quintum contemplationis genus similitudinum rationem admittit, sextum vero totius similitudinis proprietatem excedit.",
+      "column": "141d",
+      "chunk": 31,
+      "en": "CHAPTER VIII. That the fifth kind of contemplation admits the reason of likenesses, but the sixth exceeds the property of all likeness."
+    },
+    {
+      "la": "CAPUT IX. Quomodo per haec duo contemplationum genera temperatur cuique amor, et approbatio sui.",
+      "column": "143d",
+      "chunk": 31,
+      "en": "CHAPTER IX. How through these two kinds of contemplations each man's love, and approval, of himself is tempered."
+    },
+    {
+      "la": "CAPUT X. Cum quanta animi aviditate debeant, vel soleant spirituales viri his novissimis contemplationum generibus inhiare.",
+      "column": "145a",
+      "chunk": 32,
+      "en": "CHAPTER X. With how great an avidity of spirit spiritual men ought, or are wont, to gape after these last kinds of contemplations."
+    },
+    {
+      "la": "CAPUT XI. Quomodo post multam desiderii sui fatigationem alii soleant, alii non soleant ex visitante gratia super semetipsos levari.",
+      "column": "146c",
+      "chunk": 32,
+      "en": "CHAPTER XI. How, after much wearying of their desire, some are wont, others are not wont, to be raised above their own selves by visiting grace."
+    },
+    {
+      "la": "CAPUT XII. Quod ea quae per excessum mentis solent videri, alia possunt, alia omnino non possunt ad communem intelligentiam inclinari.",
+      "column": "148a",
+      "chunk": 33,
+      "en": "CHAPTER XII. That of the things which are wont to be seen through excess of mind, some can, others altogether cannot, be bent down to the common understanding."
+    },
+    {
+      "la": "CAPUT XIII. Quod omni hora anima sancta et contemplativa ad susceptionem gratiae debeat esse parata.",
+      "column": "149a",
+      "chunk": 33,
+      "en": "CHAPTER XIII. That at every hour the holy and contemplative soul ought to be prepared for the receiving of grace."
+    },
+    {
+      "la": "CAPUT XIV. Quam sit paucorum, ad susceptionem gratiae animum semper habere paratum.",
+      "column": "150d",
+      "chunk": 34,
+      "en": "CHAPTER XIV. How few they are who always have their spirit prepared for the receiving of grace."
+    },
+    {
+      "la": "CAPUT XV. Quod sit arduum, vel difficile, cuivis perfectae animae seipsam ad semetipsam totam colligere, et in solo Divinitatis desiderio requiescere.",
+      "column": "152c",
+      "chunk": 35,
+      "en": "CHAPTER XV. That it is arduous, or difficult, for any perfect soul to gather itself whole to its own self, and to rest in the desire of the Divinity alone."
+    },
+    {
+      "la": "CAPUT XVI. Quam sit pene impossibile cuivis animae seipsam extra semetipsam totam effundere, et supra semetipsam ire.",
+      "column": "154a",
+      "chunk": 36,
+      "en": "CHAPTER XVI. How it is almost impossible for any soul to pour itself out whole outside its own self, and to go above its own self."
+    },
+    {
+      "la": "CAPUT XVII. De his quae specialiter pertinent ad quintum genus contemplationis.",
+      "column": "156a",
+      "chunk": 37,
+      "en": "CHAPTER XVII. On those things which pertain specially to the fifth kind of contemplation."
+    },
+    {
+      "la": "CAPUT XVIII. De his quae specialiter pertinent ad sextum genus contemplationis.",
+      "column": "158a",
+      "chunk": 38,
+      "en": "CHAPTER XVIII. On those things which pertain specially to the sixth kind of contemplation."
+    },
+    {
+      "la": "CAPUT XIX. De mutua collatione duarum novissimarum speculationum.",
+      "column": "160b",
+      "chunk": 39,
+      "en": "CHAPTER XIX. On the mutual comparison of the last two speculations."
+    },
+    {
+      "la": "CAPUT XX. De mutua collatione trium novissimarum speculationum.",
+      "column": "161c",
+      "chunk": 39,
+      "en": "CHAPTER XX. On the mutual comparison of the last three speculations."
+    },
+    {
+      "la": "CAPUT XXI. Quod frequentationem trium novissimarum speculationum semper comitetur frequentia divinarum revelationum.",
+      "column": "163a",
+      "chunk": 40,
+      "en": "CHAPTER XXI. That the frequenting of the last three speculations is always accompanied by a frequency of divine revelations."
+    },
+    {
+      "la": "CAPUT XXII. Quod in omni contemplationis genere contingit contemplantem mente excedere.",
+      "column": "164c",
+      "chunk": 41,
+      "en": "CHAPTER XXII. That in every kind of contemplation it befalls him who contemplates to pass out in excess of mind."
+    },
+    {
+      "la": "CAPUT XXIII. Quod excedendi donum alii fortuitum habent, alii tam quasi ex virtute possident.",
+      "column": "166c",
+      "chunk": 42,
+      "en": "CHAPTER XXIII. That some have the gift of passing out in excess as a thing of chance, others now possess it as it were by a power."
+    },
+    {
+      "la": "LIBER QUINTUS.",
+      "column": "168c",
+      "chunk": 42,
+      "en": "BOOK FIVE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quod tribus modis in gratiam contemplationis proficimus.",
+      "column": "168c",
+      "chunk": 42,
+      "en": "CHAPTER ONE. That we advance into the grace of contemplation in three manners."
+    },
+    {
+      "la": "CAPUT II. Quibus modis soleat omnis contemplatio contingere, mentis videlicet dilatatione, mentis sublevatione, mentis alienatione.",
+      "column": "169d",
+      "chunk": 43,
+      "en": "CHAPTER II. In what manners all contemplation is wont to come about, namely by enlargement of the mind, by lifting up of the mind, by alienation of mind."
+    },
+    {
+      "la": "CAPUT III. De mentis dilatatione, quibus modis soleat accrescere.",
+      "column": "171c",
+      "chunk": 43,
+      "en": "CHAPTER III. On enlargement of the mind, in what manners it is wont to increase."
+    },
+    {
+      "la": "CAPUT IV. De mentis sublevatione, quibus soleat gradibus assurgere.",
+      "column": "172d",
+      "chunk": 44,
+      "en": "CHAPTER IV. On lifting up of the mind, by what degrees it is wont to rise up."
+    },
+    {
+      "la": "CAPUT V. Quod triplici ex causa fieri soleat humanae mentis excessus.",
+      "column": "174a",
+      "chunk": 44,
+      "en": "CHAPTER V. That excess of the human mind is wont to come about from a threefold cause."
+    },
+    {
+      "la": "CAPUT VI. Quod primus excedendi modus surgat ex magnitudine devotionis.",
+      "column": "175a",
+      "chunk": 44,
+      "en": "CHAPTER VI. That the first manner of passing out in excess rises from greatness of devotion."
+    },
+    {
+      "la": "CAPUT VII. Quod primus excedendi modus, quandoque fiat ex sola ferventis desiderii exaestuatione.",
+      "column": "175d",
+      "chunk": 45,
+      "en": "CHAPTER VII. That the first manner of passing out in excess at times comes about from the surging of fervent desire alone."
+    },
+    {
+      "la": "CAPUT VIII. Quod primus excedendi modus, quandoque fiat, tam exaestuanti devotione, quam ex adjuncta sibi divina revelatione.",
+      "column": "176c",
+      "chunk": 45,
+      "en": "CHAPTER VIII. That the first manner of passing out in excess at times comes about as well by surging devotion as from divine revelation joined to it."
+    },
+    {
+      "la": "CAPUT IX. Quod secundus excedendi modus fieri soleat ex magnitudine admirationis.",
+      "column": "178a",
+      "chunk": 46,
+      "en": "CHAPTER IX. That the second manner of passing out in excess is wont to come about from greatness of wonder."
+    },
+    {
+      "la": "CAPUT X. Quod secundus excedendi modus quandoque a sola admiratione incipit, et in ferventissimum devotionis desiderium desinit.",
+      "column": "179a",
+      "chunk": 46,
+      "en": "CHAPTER X. That the second manner of passing out in excess at times begins from wonder alone, and ends in a most fervent desire of devotion."
+    },
+    {
+      "la": "CAPUT XI. Quod secundus excedendi modus, quandoque a sola admiratione inchoat, et in eodem tenore perseverat.",
+      "column": "179d",
+      "chunk": 46,
+      "en": "CHAPTER XI. That the second manner of passing out in excess at times begins from wonder alone, and perseveres in the same tenor."
+    },
+    {
+      "la": "CAPUT XII. Quod in secundo excedendi modo, quandoque divina revelatio nostrae meditationi occurrit.",
+      "column": "180d",
+      "chunk": 47,
+      "en": "CHAPTER XII. That in the second manner of passing out in excess, divine revelation at times comes to meet our meditation."
+    },
+    {
+      "la": "CAPUT XIII. Quod in secundo excedendi modo, divina revelatio quandoque etiam nostram meditationem praevenit.",
+      "column": "182c",
+      "chunk": 48,
+      "en": "CHAPTER XIII. That in the second manner of passing out in excess, divine revelation at times even goes before our meditation."
+    },
+    {
+      "la": "CAPUT XIV. Quod tertius excedendi modus fieri soleat ex magnitudine jucunditatis.",
+      "column": "184d",
+      "chunk": 49,
+      "en": "CHAPTER XIV. That the third manner of passing out in excess is wont to come about from greatness of joyousness."
+    },
+    {
+      "la": "CAPUT XV. Quod quilibet mentis excessus humanae industriae vel meriti modum excedit.",
+      "column": "187c",
+      "chunk": 50,
+      "en": "CHAPTER XV. That every excess of mind whatever exceeds the limit of human effort or merit."
+    },
+    {
+      "la": "CAPUT XVI. Quod in tertio maxime excedendi modo totum pendet ex divino beneficio.",
+      "column": "188b",
+      "chunk": 50,
+      "en": "CHAPTER XVI. That in the third manner of passing out in excess, above all, the whole depends on the divine benefit."
+    },
+    {
+      "la": "CAPUT XVII. Qui ad hunc tertium ejusmodi gratiae gradum profecerit, unde in idipsum adjuvari possit.",
+      "column": "189b",
+      "chunk": 50,
+      "en": "CHAPTER XVII. Whence he who has advanced to this third degree of a grace of this kind can be helped toward that very thing."
+    },
+    {
+      "la": "CAPUT XVIII. Quid maxime soleat valere ad innovationem ejusmodi gratiae.",
+      "column": "190b",
+      "chunk": 51,
+      "en": "CHAPTER XVIII. What is wont to avail most for the renewal of a grace of this kind."
+    },
+    {
+      "la": "CAPUT XIX. Quibus gradibus excrescat humanae mentis excessus.",
+      "column": "192a",
+      "chunk": 51,
+      "en": "CHAPTER XIX. By what degrees excess of the human mind grows up."
+    },
+    {
+      "la": "NONNULLAE ALLEGORIAE TABERNACULI FOEDERIS Cum recapitulatione brevissima contentorum in praefato opere de gratia contemplationis.",
+      "column": "192c",
+      "chunk": 52,
+      "en": "SOME ALLEGORIES OF THE TABERNACLE OF THE COVENANT With a very brief recapitulation of the things contained in the aforesaid work on the grace of contemplation."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [
+    {
+      "raw": "(Baruch. III)",
+      "reason": "unknown-book",
+      "column": "123c",
+      "chunk": 24
+    },
+    {
+      "raw": "(Philipo. II)",
+      "reason": "unknown-book",
+      "column": "125b",
+      "chunk": 25
+    }
+  ],
+  "proseNotes": []
+}

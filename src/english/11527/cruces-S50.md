@@ -144,3 +144,11 @@ Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine
 | 0097C | *notitiam* | *notitia* |
 | 0099B | *expressae* | *expressa* |
 | 0110B | *intelligentia* | *intelligentiae* |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0095D** *In hac ei speculatione*: *enim*; "For in this speculation".
+- **0100A-B, 0101C, 0110A** *modus*: "limit". **0100B** `[cj:]` *duximus* / *diximus*.
+- **0102C** *in Dei rebus occultis*: the argument is about the hidden things of men; *Dei* may be an intruder. No marker.
+- **0103D** `[cj:]` *delectationem minime* / *ad delectationem minime*: as printed the second corner would not pertain to forsaking, against 0100C. The English now follows the print.
+- **0105B** *similis per omnia*: "alike in every respect".
+- **0106D** `[cj:]` *e sapientiae auro* / *et*.

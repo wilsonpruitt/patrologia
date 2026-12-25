@@ -133,3 +133,8 @@ Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine
 | col | printed | read |
 |---|---|---|
 | 0124B | *experientia* | *experientiae* |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0110C** `[cj:]` *secunda per secundum* / *quarta per quartum*: he compares the first with the fourth.
+- **0111C** `[cj:]` *cognitionis* / *cognitione*.
+- **0116C** *serva ... et coepisti*: a command and its result; "keep thy heart, and thou hast begun".

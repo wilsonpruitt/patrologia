@@ -148,3 +148,10 @@ Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine
 | col | printed | read |
 |---|---|---|
 | 0161C | *ab illo* | *ab illis* |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0158C** *qui nunquam esse incoepit, sine quo Pater nunquam*: of the Son; the order mended. *transit*: "passes away".
+- **0160B** *praecavendum ut*: "care is to be taken".
+- **0160D** `[cj:]` *vere Trinitatis* / *verae*: *veram Trinitatis fidem* just before.
+- **0161C, 0164C** *subjacere*: "fall under".
+- **0162B** `[cj:]` *regendum accepit* / *sic Deus in mundo suo*: the lost half of the comparison; no longer a question.

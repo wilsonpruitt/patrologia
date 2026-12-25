@@ -6,7 +6,7 @@ Sister work: *Benjamin minor* 11528 (live, ours), GLOSSARY § R6: its words for 
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.415 | S48 .66 S49 .32 S50 .40 S51 .34 S52 .37 S53 .43 S54 .42 S55 .39 S56 .42 (3.75) | 0.63 | | 4.79 |
+| 0.415 | S48 .66 S49 .32 S50 .40 S51 .34 S52 .37 S53 .43 S54 .42 S55 .39 S56 .42 (3.75) | 0.63 | 0.31 + 0.28 | **5.38** |
 
 - **SETUP, first pass DONE** (Sonnet, 0.295M; `SETUP.md`): 55 chunks, nine stints S48-S56, no foot notes or figures, 9 patches, 253 of 617 flags viewed; only 44 of 140 columns line by line. RULINGs YES. **Second pass (Sonnet, `SETUP2-BRIEF.md`; the other 96 columns): RUNNING.** Terms fixed in `WORK-NOTES.md`.
 - Plan: S48 alone (it settles the vocabulary); then S49, S50, S51; then S52, S53, S54; then S55, S56.
@@ -25,3 +25,5 @@ Sister work: *Benjamin minor* 11528 (live, ours), GLOSSARY § R6: its words for 
 - **HARMONISED** (0.63M; `HARMONISE.md`, GLOSSARY § R12; 85 edits, all 55 chunks read whole; 21 bare wrong endings moved from markers to cruces: 99 markers left). Coordinator: YES to all, 0063C "for you" and the moved markers too; 0088A, 0127A kept. **INTEGRATED** (stamped, 159 paragraphs, 2,701 sentences; verify and plate-gate OK). ⛔ do not re-chunk 11527.
 - **Blind reads A (0000-0027) and B (0028-0054), Opus: RUNNING** (`data/briefs/VICC1-BLIND-READ-A.md`, `-B.md`).
 - **Blind read B taken** (0.31M; 22 findings; the scheme and the doctrine hold). 21 taken: two that said the reverse (0160B *praecavendum ut*, 0158C *qui nunquam*), *subjacere* "fall under" (0161C, 0164C), 0149D-0150A who comes and who finds the door shut, new `[cj:]` 0151A, 0160D *verae*, 0162B, 0174B *in visae* (one word on the plate, seen by the coordinator), 0180C *sublimia*, 0188C (*gratiae*, against the reader's *cooperatori*: the printed form is feminine). 0146D *Sabaoth* stays a crux. "Overmuch" as a noun is now "overabundance"; "have to" for *habere* with infinitive "are to".
+- **Blind read A taken** (0.28M; 18 findings; the scheme holds). 15 taken; 0102C *Dei*, 0131B *ira*, 0065D *Quod* cruces only. *modum excedere* is "limit" through the work (as live 11528, 11530), GLOSSARY § R12. New `[cj:]` 0067B, 0100B, 0103D, 0106D, 0110C, 0111C.
+- **C1 BUILT LOCALLY 2026-12-25** `site/pl/196/benjamin-major/`: 5.38M against the stop line 6.5M; 67 `[cj:]`, 34 `[sic:]`, 5 `[d:]`, 3 `[var:]`; DRAFT About; 24 locator corrections; preflight 13/13; verify and plate-gate OK; page looked at. WAITING on Wilson: About, deploy, push, "ours".

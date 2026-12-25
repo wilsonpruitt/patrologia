@@ -148,3 +148,8 @@ The line "Jas 1:17 no transmutation" and "2 Cor 3:18 from brightness into bright
 | 0130D | *temporis* | *tempora* |
 | 0134D | *citharoedo* | *citharoedus* |
 | 0141B | *operationem* | *operatione* |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0131B** *ira ... ingens ira*: every other pair sets two states side by side; the second *ira* is doubtful. No marker.
+- **0133B** *Quis tibi ... erit ille virtutum numerus*: "What to thee ... will that number of virtues be".
+- **0139A-B** *extrema*: "last". **0139C** *perducere habent*: "are to bring us all the way".

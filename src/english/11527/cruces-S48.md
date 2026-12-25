@@ -188,3 +188,9 @@ Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine
 | 0073D | *contemplationem* | *contemplationum* |
 | 0074B | *novissimo* | *novissima* |
 | 0075C | *contemplationem* | *contemplationum* |
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0067B** `[cj:]` *in corporeis* / *in incorporeis*: both members of *sicut ... sic* say "bodily" as printed, and the proof is empty.
+- **0071D, 0068B** *modum excedere, supergredi*: "limit", and so through the work.
+- **0074D** *se habere ad rationem*: "stand in relation to reason".
+- **0077D** *nulli se permisceri*: "with none of it", of imagination.
