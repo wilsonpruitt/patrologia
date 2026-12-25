@@ -5,6 +5,11 @@
 - **S29 owns the vocabulary of Isaiah 7:** *virgo* virgin · *juvencula* young woman · *adolescentula* girl · *puella* maid? (S29 settles the three; one English each through the work) · *alma* and *bethula* stay as words · *abscondita* hidden · *signum* sign · *concipere, parere* conceive, bear · *Emmanuel* · *prophetissa* prophetess · *integritas* integrity (of virginity) · *corruptio* · *humana natura* · *littera* letter, *historia* history, *sensus* sense. Isa 7:14-16 stands dozens of times: one wording, following the printed Latin where it varies; a table at the head of S29's cruces FOR THE LATER STINTS with the verse, the terms, the kings (Ahaz, Pekah, Rezin, Hezekiah, Hoshea; Damascus, Samaria), and the form of the chapter heads.
 - Chronology is an argument here (years of Ahaz, Pekah, Hoshea, Hezekiah; the age of the child): do the sums; one that fails is a crux.
 - The logic is of dilemmas (*aut ... aut, si ... si non*) and irony; Hugo's objections must be as good in English as in Latin. Negatives 558: read each against the Latin alone.
-- Hebrew and Greek type copied as in the Latin chunk; 605A Migne's *bethula* is garbled (`כחילא`, seen by the coordinator on the 1880 copy too): keep, crux. Foot notes (2) and (3*) are Migne's: `[cn:]` stays Latin only; see `translation-style.md` § 19.
+- Hebrew and Greek type copied as in the Latin chunk; 605A Migne's *bethula* is garbled (`בחילא` in 1855; the 1880 reprint has kaf): keep, crux. Foot notes (2) and (3*) are Migne's: `[cn:]` stays Latin only; see `translation-style.md` § 19.
 - Jerome's words (0002) are from his Commentary on Isaiah, book III: check Migne's own Jerome in `sources/pl/tei/` (PL 24) if it is on disk; differences to the crux.
 - The end (656-666), on the Virgin and grace, is devotional and slower: let the tone change.
+
+## After S29 (coordinator, 2026-12-25): binds S30-S33
+- S29's tables at the head of `src/english/11529/cruces-S29.md` bind: the Isaiah verses, virgin / young woman / damsel / girl / childbearer / hidden, *becula* and *alma* as words, the names, Andrew's sentences that return at 0639A-0640C (reuse the English). "Deliverance" for *liberatio*: YES. All markers CONFIRMED.
+- 0601A-0604D is Andrew reporting the Jews; CENSUS § 1 is wrong there.
+- *Achab* for Ahaz (0630D, 0646A): `[cj:]` after you have seen the plate.

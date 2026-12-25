@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S29, Victorine bundle B17, De Emmanuele, chunks 0000-0005. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b8/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b8/u0196",
+  "page_map": "translate/victorine-b8/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0601",
+      "to": "0602B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0601",
+      "source": "s262 c0601.png read whole width by eye in six crops, corners checked; u0196 c0601.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+      "found": "No letter differs from our file. 0602B ducs. Points as ours, comma for comma. No foot note."
+    },
+    {
+      "from": "0603A",
+      "to": "0604D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0603",
+      "source": "s262 c0603.png read whole width by eye in six crops, corners checked; u0196 c0603.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+      "found": "Letter for letter and point for point with our file. Foot note (2) keyed at Quando autem dicitur, in the Latin as cn: 2."
+    },
+    {
+      "from": "0605A",
+      "to": "0606D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0605",
+      "source": "s262 c0605.png read whole width by eye in six crops, corners checked; u0196 c0605.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+      "found": "Words and points as our file. The first Hebrew word begins with what looks like bet, not kaf (enlarged x3): patches file no. 1. First letter of the second word at 0605B blotted. No foot note."
+    },
+    {
+      "from": "0607A",
+      "to": "0608D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0607",
+      "source": "s262 c0607.png read whole width by eye in six crops, corners checked; u0196 c0607.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+      "found": "Letter for letter with our file. 0608D universiculo one word. No foot note."
+    },
+    {
+      "from": "0609A",
+      "to": "0610D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0609",
+      "source": "s262 c0609.png read whole width by eye in six crops, corners checked; u0196 c0609.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+      "found": "Letter for letter with our file. No foot note."
+    },
+    {
+      "from": "0611A",
+      "to": "0612D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0611",
+      "source": "s262 c0611.png read whole width by eye in six crops, corners checked; u0196 c0611.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+      "found": "Words as our file; 0611D Sed with a broken d (looks like Sel). pareat 0612B plain. Guillemets open before Quantum, close after intacta. No foot note."
+    },
+    {
+      "from": "0613A",
+      "to": "0614B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0613",
+      "source": "s262 c0613.png read whole width by eye in six crops, corners checked; u0196 c0613.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+      "found": "Letter for letter with our file to the end of ch. VII. absolvere 0614B plain, across the line end absol-|vere. The rest of the page is S30's."
+    }
+  ]
+}
