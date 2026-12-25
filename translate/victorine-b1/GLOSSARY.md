@@ -479,3 +479,35 @@ Title, seven lists and heads, the words of philosophy: head of `src/english/1108
 
 Books and Fathers in their usual English names (Ezra, Joshua, Hosea); "Paralipomenon" where he explains the name, and so throughout. Shared Scripture: Ps 95:2 "Proclaim from day to day his salvation"; Isa 4:1 as 11083; Ps 91:5-7 as 11065; Matt 3:17 "This is my beloved Son, in whom I have well pleased myself"; 2 Cor 3:6 "The letter kills, but the Spirit gives life".
 Shared matter: 832A "The Father is from no one, the Son is from the Father alone" is offered to 11082; 755C-765B, 810C-812B stand in short in 11101.
+
+## R11. Settled by harmonise of the bundle, 2026-12-25 (B19 = 11530 Richard, *De Trinitate*). New or changed rows only; § R11 over § R10
+Persons, substance, existence: `translate/victorine-b10/WORK-NOTES.md` and head of `src/english/11530/cruces-S44.md` (the definitions, *quis / quid*, *alius / aliud*). Formulas of proof and the Creed: `cruces-S41.md`. Love: `cruces-S43.md`. Origin and procession, giving and receiving: `cruces-S45.md`. Kinship, breath, image, Word: `cruces-S46.md`, `cruces-S47.md`.
+
+| Latin | English | limits |
+|---|---|---|
+| *persona* | he, himself, who; "a person from oneself" in a general statement | "it" only 946C-D, *existens per se solum*, where the lifeless are included, and in the passage shared with 11546 |
+| *substantia · essentia · existentia · subsistentia* | substance · essence · existence · subsistence | it, itself, which |
+| *animus* | mind | the whole of this work; R1 "spirit" elsewhere |
+| *supremus · summus · summe* | supreme · highest · supremely, "in the highest degree" | R8 "topmost" of the ark |
+| *dilectio · condilectus, condilectio* | dilection · fellow-beloved, fellow-dilection | |
+| *consocialis · consors · consortium · communicare* | companionable · sharer · fellowship · share | *communicabilis* communicable: the tie is lost |
+| *gratuitus · debitus · permistus* (*amor*) | gratuitous · owed · mixed | |
+| *obtinentia · alietas · alteritas · germanitas* | obtaining · otherness · alterity · kinship | |
+| *habitudo* | relation | |
+| *transumere · transferre* | carry over · transfer | of names, from man to God |
+| *perpendere* | weigh, of an act asked for or done with care (*si bene perpendis*) · perceive, of what comes of it (*perpendimus quod*, *facile est perpendere*) | R9 "perceive" |
+| *congruentia, congruens* | fitness, fitting, of proportion and order (957B, 959D, 970C) · congruence, of likeness between two persons (984C-985C) | *convenientia* agreement |
+| *doctrina* | teaching | also of him who learns, 989C: he argues from *docere*; R10 "learning" |
+| *documentum* | teaching, of the faith · proof | |
+| *jucunditas · delectatio* | delight · enjoyment | R1 joyousness, delight |
+| *corporeus, incorporeus · corporalis* | corporeal, incorporeal · bodily | |
+| *in ore omnium* | in the mouth of all | |
+| *nullo modo, vel in modico* | in no manner, not even a little | *vel* "even" |
+| *constat · colligitur · convincitur* | it is established · it is gathered · it is proved conclusively | |
+| *eo ipso · idipsum · aliud aliquid quam* | by that very fact · the very same thing · any other thing than | |
+| *idem ipsum est totum quod est* | everything that it is, is the very same thing | |
+| *fuit quando nihil fuit* | there was a time when it was nothing (of all things: when there was nothing) | |
+| *pietas* | piety, of God too, 974D-975A | R1 tenderness |
+
+**Form.** No quotation marks of ours: "thou sayest", "they say", "he says" carry an opponent's words. A question that the print closes with a full stop has its mark in English, each listed in the cruces. *ingenitus, genitus* of the persons: small letters.
+Shared Scripture: Rom 1:20 without *a creatura mundi* "The invisible things of God are seen, being understood through the things that have been made"; Isa 7:9 (Old Latin) "Unless you believe you will not understand".

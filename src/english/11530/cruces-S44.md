@@ -115,3 +115,67 @@ V-X, XII, XIII, XVI-XIX, XXI-XXV and Book V ch. I-II hold as printed. XI holds. 
 As in the tables. Also: *instinctus* prompting · *magisterium* teaching · *acceptio* acceptation · *aequipollens* equivalent · *propagatio* propagation · *decisio* portion cut off · *concursio* meeting · *alteratio, alterari* alteration, be altered · *descriptio · definitio* description · definition · *inconveniens* what is unfitting (S42 the same) · *altrinseca similitudo* likeness on either side · *proportionalis, proportionalitas* proportional, proportionality · *habitudo* relation (S42 the same) · *conditio* condition (947B; R4 "creation") · *per excessum* by way of digression · *documentum* proof (948B, as ruled) · *concretio* concretion · *capacitas localis* local capacity · ⚑ *concordialis* concordant · ⚑ *munus* gift (937B; R1 "present").
 
 **Beside S43 (read when both were on disk):** 0932D has the same fault as 0943C (*substantias* for *subsistentias*), marked by S43 too. *in ore omnium* is "on the lips of all" at 0933A (S43) and "in the mouth of all" at 0944C (here, *sonat*) ⚑ harmoniser.
+
+## HARMONISE R11 (2026-12-25, Opus): over the lines above where they differ
+- 0944A-B *transumunt*: "carry over". 0933C-D *transferre* "transfer", another verb.
+- 0949D *a seipsa*: "from himself". 0945D *de divina persona, quod sit*: "that he is".
+- ⚑ **0946C-D** *existens per se solum*: "one existing by itself alone" stays: at that point of the definition the thing named may be lifeless (*commune est omnibus individuis tam animatis quam inanimatis*), and *rationalis existentia* is added afterwards. "The words" is supplied twice, where he quotes his own definition.
+- 0943C *substantiae, vel substantiae quibus videntur subesse*: *quibus* taken with *eorum quae eis solent inesse*, "and under which they seem to be". The marker is unchanged.
+- 0937D *subsistere*: "stand under", with the Latin, as he explains it himself at 0942B and in the next words (*subjectum esse*).
+- *corporeus, incorporeus* "corporeal, incorporeal" (0936C, 0947C-0948A), as at 0921D; *corporalis* "bodily".
+- **Stops mended:** 0933D, 0936D, 0940D, 0942B (question mark), 0942C, 0945B, 0946B, 0947D-0948A (one question, with the comparison whole; over "kept"), 0948B a comma, 0948D, 0949D (colon), 0950B a full stop at the end of the chapter, where the print has none · 0943A *non plures substantias esse. Quia*: comma, and the stop after *proprietate* (over "stop kept").
+- 0947B *perpendere* "perceive" (result); 0934C, 0943D "weigh" (an act asked for).
+
+**Every change, was / is** (only the words that changed; order and points included)
+- 0933D: the mind, therefore / the mind; therefore
+- 0934A: is much between / is a great difference between
+- 0934A: is much between / is a great difference between
+- 0934C: thou perceive well / thou weigh well
+- 0934D: it is answered / the answer is given
+- 0936C: bodily, and by another bodiless, / corporeal, and by another incorporeal,
+- 0936D: it. That / it, that
+- 0937C: well that, namely, which / well that which
+- 0937C: as that, namely, which / as that which
+- 0937D: subsisting, *subsistere*, as well, that is, / it to stand under, *subsistere*, that is, both
+- 0937D: subject, as to / subject, and to
+- 0938C: quality; as / quality. As
+- 0938C: its origin existence / its origin, existence
+- 0940D: property. But / property; but
+- 0941A: but neither can it / nor even can
+- 0942A: had this, it / had it so, it
+- 0942B: another property. For / another property? For
+- 0942C: supremely simple, it / supremely simple; it
+- 0942C: cannot be but / can be only
+- 0943A: substances. Because / substances, because
+- 0943A: property, unity, / property. Unity,
+- 0943C: in them they / in them, and under which they seem to be, they
+- 0943C: "or subsistences"] to which they seem to be under. But / "or subsistences"]. But
+- 0943D: we perceive it / we weigh it
+- 0944A: how they should call / how to call
+- 0944A: to this name / to this, name
+- 0944A: they transfer from / they carry over from
+- 0944D: whole and the only being / whole being
+- 0944D: be defined. For, / be defined, and that alone. For,
+- 0945B: person, whether, / person. Whether,
+- 0945B: to be individual, / to be, individual,
+- 0945C: as is open / as lies open
+- 0945C: to be understood / that we are to understand
+- 0945D: that it is / that he is
+- 0946B: divine likeness, from / divine likeness; from
+- 0946C: that which is said, existing, / the word existing
+- 0946C: also by / also the words by
+- 0946D: to that which was / to what was
+- 0946D: is joined, / are joined the words
+- 0946D: of the manner of rational existence one / one manner of rational existence
+- 0947C: a bodiless / an incorporeal
+- 0947D: of bodily concretion, / of corporeal concretion,
+- 0947D: simplicity? That it / simplicity, and
+- 0948A: bodily and a bodiless / corporeal and an incorporeal
+- 0948B: has length breadth, / has length, breadth,
+- 0948C: be two bodies, above all / be, two bodies, especially
+- 0948D: divine being, divine / divine being; divine
+- 0949A: differing, and set-apart existing. / an existing that differs, and is set apart.
+- 0949D: say that which by / say what by
+- 0949D: daily experiences, it / daily experiences: it
+- 0949D: from itself, such / from himself, such
+- 0950B: higher reason / higher reason.

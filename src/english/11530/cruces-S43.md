@@ -124,3 +124,62 @@ III holds once giver and receiver are restored (marker) · IV holds with the com
 
 ## TERMS
 As in the tables. New: *consoliditas* joint firmness ⚑ · *condelectari* take enjoyment together · *anxiari* suffer anxiety · *praecipuus* foremost (S41) · *praerogativa* prerogative · *unanimitas* oneness of minds · *beatitudo* blessedness ⚑ (R6 beatitude) · *largitas* lavishing · *obtentus* obtaining · *completio* completion, beside *consummatio* · *omniformitas, omniformis, omnifarius* omniformity, omniform, omnifarious · *exterminabilis* destructible · *circumscriptibilis* circumscribable · *capabilis, capere* graspable, grasp · *vestigium* trace · *compendiosus* compendious · *supermundanus* supermundane · *celsitudo* loftiness · *facultas* ability (R5) · *assignare, determinare* assign, determine ⚑ S44 · *acceptio* acceptation (R3) · *recentiores* the more recent · *obumbratio* overshadowing · *transmutatio* change.
+
+## HARMONISE R11 (2026-12-25, Opus): over the lines above where they differ
+- **0920D** *Sed si divinitas ipsa, ut diximus, pro certo erit divina substantia*: s262 seen again, as our file. As printed it says only that divinity will be the divine substance, and the step to *unam eamdemque substantiam communem habere* is wanting. The adjective is carried on from *hic evidenter apparet communis esse pluribus personis*: "But if divinity itself is common, as we have said, so for certain will be the divine substance" (0898D has it in full: *Si autem aliquibus communis fuerit, communis itaque erit, et substantia illa*). "Common" and "so" are supplied; the full stop after *divinitas ipsa* is then right and is restored. No marker set: see HARMONISE.md § 5.
+- **0917C** *convincit, et probat plenitudo felicitatis simili ratione approbat*: the comma followed: *et probat* goes with *plenitudo felicitatis*.
+- **0926D** *ibi impenditur, unde ... nihil optetur*: "bestowed on one from whom nothing is wished for".
+- **0924D** *solus* "being alone" kept; the order is now such that it cannot be read as "alone possesses".
+- *in ore omnium* "in the mouth of all" (0933A), with 0919A and 0944C. · *supremus* "supreme", as here, is now the rule for the work. · *perpendere* "weigh" (0927A): the rule is in GLOSSARY § R11.
+- 0918C *plenitudo gloriae.*: question mark. · 0929D *quaelibet sola per se*: "by himself".
+
+**Every change, was / is** (only the words that changed; order and points included)
+- 0917C: proves conclusively, and proves, about / proves conclusively about
+- 0917C: happiness approves / happiness both proves and approves
+- 0917D: a thing without which / without this
+- 0918C: glory be. For / glory be? For
+- 0918D: would contradict that / would deny that
+- 0919B: that had to be which he willed to be, whose will was omnipotent. And what he once willed, he always willed, whose will was immutable. / what he whose will was omnipotent willed to be, had to be. And what he whose will was immutable once willed, he always willed.
+- 0919C: A plurality of persons true charity demands, an eternity of persons true immutability. / True charity demands a plurality of persons, true immutability an eternity of persons.
+- 0919D: supremely cherished, who / supremely cherished who
+- 0920B: that in those named, / that, if between those named, who are
+- 0920B: cherished, in order that there / cherished, there
+- 0920C: what we made mention of / as to that of which we made mention
+- 0920C: defined nothing about it, that divinity / defined nothing, divinity
+- 0920D: itself, as we have said, will for certain / itself is common, as we have said, so for certain will
+- 0920D: itself, it / itself. It
+- 0921A: wonder is it of him, / wonder, if he
+- 0921A: his works; what / his works, what
+- 0921B: how he may read, and / a way to read, and to
+- 0922C: will that be able to / can that
+- 0923A: that whole which / everything that
+- 0923C: them of the / them from the
+- 0923D: the fullness of happiness will not be able to be. / there can be no fullness of happiness.
+- 0923D: A great failing of charity it is beyond doubt, / It is beyond doubt a great failing of charity,
+- 0924D: But him who is supremely good, the / But the
+- 0924D: allow to / allow him who is supremely good to
+- 0924D: nor him who is supremely blessed, does / nor does
+- 0924D: allow not / allow him who is supremely blessed not
+- 0924D: enjoyment. The delights of such sweetness he does not possess, being alone, who / enjoyment. He who
+- 0925A: a fellow-beloved. A / a fellow-beloved, being alone, does not possess the delights of such sweetness. A
+- 0926A: neither can the fullness of power without the fullness of wisdom. / the fullness of power cannot be without the fullness of wisdom either.
+- 0926C: in every wholeness / in all the wholeness
+- 0926D: there, from where / on one from whom
+- 0926D: which he would not have at all any source from which he could draw, / and he would have nowhere at all from which he could draw them,
+- 0928B: a glory without difference, / an undiffering glory,
+- 0928C: the whole of what / everything that
+- 0929A: the whole of what / everything that
+- 0929A: same thing, as / same thing as
+- 0929D: by itself. But / by himself. But
+- 0931B: cannot be. (marker) / cannot be (marker)
+- 0931B: not be?"] Who, / not be?"]. Who,
+- 0931C: all, what it / all, how it
+- 0931C: does not by seeing / in seeing does not
+- 0931C: and by seeing / and in seeing
+- 0932A: by all, by / by all those by
+- 0932D: Greeks, about the name of subsistence we / Greeks, we
+- 0932D: in silence. Some / in silence the name of subsistence. Some
+- 0933A: on the lips / in the mouth
+
+## COORDINATOR, 2026-12-25
+- **0920D**: the English renders the print again, with `[cj:]` *communis* (over the HARMONISE line).

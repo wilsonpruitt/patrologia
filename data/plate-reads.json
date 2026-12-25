@@ -61346,6 +61346,546 @@
      "found": "Letter for letter. A comma after voluit (838A), wanting in our file: patch filed. veli (838A), voleat (838C). Ends 838D with a short rule. No foot note."
     }
    ]
+  },
+  "11530": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "raw/scans/victorine-b10/s262 (300 dpi)",
+   "second_witness": "raw/scans/victorine-b10/u0196",
+   "page_map": "translate/victorine-b10/PAGE-MAP.tsv",
+   "reads": [
+    {
+     "from": "0887C",
+     "to": "0888D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0887",
+     "source": "s262 c0887.png read whole by eye, corners checked; u0196 c0887.png read by eye beside it",
+     "found": "spe et (888C) with a gap inside the word, seen enlarged; 1880 speret, de quod, podest. No foot note."
+    },
+    {
+     "from": "0889A",
+     "to": "0890D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0889",
+     "source": "s262 c0889.png read whole by eye, corners checked; u0196 c0889.png read by eye beside it",
+     "found": "plenisque, quas (890C) plain; stop after spiritualia (890A). 1880: secuti, accipimus, possumus; plenisque and quas the same. No foot note."
+    },
+    {
+     "from": "0891A",
+     "to": "0892D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0891",
+     "source": "s262 c0891.png read whole by eye, corners checked; u0196 c0891.png read by eye beside it",
+     "found": "No difference from our file seen. 1880: possent, Haec ... haec, possibibile, no comma after intelligetis. No foot note."
+    },
+    {
+     "from": "0893A",
+     "to": "0894D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0893",
+     "source": "s262 c0893.png read whole by eye, corners checked; u0196 c0893.png read by eye beside it",
+     "found": "quandoque (893A), quae sit ibi (893B), a semetipsa (894A), existentiam context plain. Stop lost after esse (894A). 1880: nec a semetipso for et a semetipso (893D); stop after esse; the rest the same. No foot note."
+    },
+    {
+     "from": "0895A",
+     "to": "0896D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0895",
+     "source": "s262 c0895.png read whole by eye, corners checked; u0196 c0895.png read by eye beside it",
+     "found": "existentiam producit (895B), et semetipsa esse (896A) plain. 1880: possibilatem, omnino est without non, oportet ub; both cruxes the same. No foot note."
+    },
+    {
+     "from": "0897A",
+     "to": "0898D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0897",
+     "source": "s262 c0897.png read whole by eye, corners checked; u0196 c0897.png read by eye beside it",
+     "found": "de ipsa sapientia twice (897B), quod consequens non est (898D) plain, seen enlarged; no stop after esset (898B); quoa in the head of XVII, worn d. 1880: stop after esset, quod; both cruxes the same. No foot note."
+    },
+    {
+     "from": "0899A",
+     "to": "0900D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0899",
+     "source": "s262 c0899.png read whole by eye, corners checked; u0196 c0899.png read by eye beside it",
+     "found": "angustius (900B) with n, seen enlarged; neutrum nihil (900C) plain. 1880: augustius. No foot note."
+    },
+    {
+     "from": "0901A",
+     "to": "0902D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0901",
+     "source": "s262 c0901.png read whole by eye, corners checked; u0196 c0901.png read by eye beside it",
+     "found": "consideraratione, considetione (901A), catholicae tradita fide ipsa (901C), possibile (902A), non patitur (902B), ab aeterno. Verum (902D): seen enlarged. 1880: consideratione twice, comma after verum fuit (902D); the others the same. No foot note."
+    },
+    {
+     "from": "0903A",
+     "to": "0903A",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0903",
+     "source": "s262 c0903.png read whole by eye, corners checked",
+     "found": "To the end of ch. II only; the rest is S42's. No difference from our file seen. 1880 not opened for this page. No foot note."
+    },
+    {
+     "from": "0903B",
+     "to": "0904D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0903",
+     "source": "s262 c0903.png read whole by eye, corners checked; u0196 c0903.png read by eye beside it",
+     "found": "altercatione (903C) plain. enlm (903B): l or an i with a filled dot, not decided. No stop after comprehenditur (904B). 1880: enim, et aeternitas, Manifestate, incomprehensurabilis; altercatione the same. No foot note."
+    },
+    {
+     "from": "0905A",
+     "to": "0906D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0905",
+     "source": "s262 c0905.png read whole by eye, corners checked; u0196 c0905.png read by eye beside it",
+     "found": "nec esse non poterunt (905A), nitio (906B), magnitudinem ad mensuram without verb (906D) plain. 1880: beatitudine, solo, initio, aeternam esse, hoc et; the first and third cruxes the same. No foot note."
+    },
+    {
+     "from": "0907A",
+     "to": "0908D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0907",
+     "source": "s262 c0907.png read whole by eye, corners checked; u0196 c0907.png read by eye beside it",
+     "found": "quod potentia sit communicabilis (907B) plain, whole word inside the line. 1880 the same; modum, incommutabilis (908B). No foot note."
+    },
+    {
+     "from": "0909A",
+     "to": "0910D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0909",
+     "source": "s262 c0909.png read whole by eye, corners checked; u0196 c0909.png read by eye beside it",
+     "found": "deseruit (909D), Quod enim (910A) plain; gap without stop after unitatis (909C). 1880 the same but a stop after unitatis, deesse. No foot note."
+    },
+    {
+     "from": "0911A",
+     "to": "0912D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0911",
+     "source": "s262 c0911.png read whole by eye, corners checked; u0196 c0911.png read by eye beside it",
+     "found": "sicut omnino sunt (911D), diversi formium, multarum proprietate (912B), super eminenti in the head (912D) plain. 1880 the same. No foot note."
+    },
+    {
+     "from": "0913A",
+     "to": "0914D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0913",
+     "source": "s262 c0913.png read whole by eye, corners checked; u0196 c0913.png read by eye beside it",
+     "found": "convencitur (913C, over a line end), incommu-|talibilis (914A), non tamem (914B), exibet plain. 1880: convincitur, terra in, studii, tamen, exhibet, incommutalibilis; ch. XXIV headed XXIII. No foot note."
+    },
+    {
+     "from": "0915A",
+     "to": "0916D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0915",
+     "source": "s262 c0915.png read whole by eye, corners checked; u0196 c0915.png read by eye beside it",
+     "found": "quanto anterior (916A), quodammodo in the head (915C) plain; no stop after actualiter non est (915A). 1880: quanto and quodammodo the same, stop present, possibile (916D). No foot note."
+    },
+    {
+     "from": "0917A",
+     "to": "0917B",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0917",
+     "source": "s262 c0917.png read whole by eye, corners checked; u0196 c0917.png read by eye beside it",
+     "found": "No difference from our file seen, to the end of ch. II. No foot note."
+    },
+    {
+     "from": "0917A",
+     "to": "0918D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0917",
+     "source": "s262 c0917.png read whole by eye in two half-page crops, corners checked; u0196 c0917 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "eum deesse et qui cui exhibere (917C-D); comma before si sic esset (918B); stop after plenitudo gloriae (918C). 1880: contradictionem; the rest the same. No foot note."
+    },
+    {
+     "from": "0919A",
+     "to": "0920D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0919",
+     "source": "s262 c0919.png read whole by eye in two half-page crops, corners checked; u0196 c0919 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "personae quae (919B), flagrat quod (919D), gap before cretionis (919D), pluritate (920D). 1880: discretionis, utriusque twice, eandemque; the rest the same. No foot note."
+    },
+    {
+     "from": "0921A",
+     "to": "0922D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0921",
+     "source": "s262 c0921.png read whole by eye in two half-page crops, corners checked; u0196 c0921 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "Num (921C), aeque beata, In (921D), head XI quo diversa Trinitas (922B): the same in 1880. No foot note."
+    },
+    {
+     "from": "0923A",
+     "to": "0924D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0923",
+     "source": "s262 c0923.png read whole by eye in two half-page crops, corners checked; u0196 c0923 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "qui a split (923C); erubescendi (924A) where our file has crubescendi, seen enlarged; summae felici (924A), in illam summa (924B). 1880: quia, erubescendi. No foot note."
+    },
+    {
+     "from": "0925A",
+     "to": "0926D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0925",
+     "source": "s262 c0925.png read whole by eye in two half-page crops, corners checked; u0196 c0925 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "illius ... illius ... illius ... istius (925C), praecipue (925C), vere (926B), vera dignitate (926B), qua with a gap (926B, seen enlarged). 1880: quam, no quae after abundarent; the rest the same. No foot note."
+    },
+    {
+     "from": "0927A",
+     "to": "0928D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0927",
+     "source": "s262 c0927.png read whole by eye in two half-page crops, corners checked; u0196 c0927 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "Head XX agitur (927C). 1880: igitur. No foot note."
+    },
+    {
+     "from": "0929A",
+     "to": "0930D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0929",
+     "source": "s262 c0929.png read whole by eye in two half-page crops, corners checked; u0196 c0929 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "genti apoterit (930B). LIBER QUARTUS without stop. 1880: intelligentia poterit. No foot note."
+    },
+    {
+     "from": "0931A",
+     "to": "0932D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0931",
+     "source": "s262 c0931.png read whole by eye in two half-page crops, corners checked; u0196 c0931 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "comprehendi non potest? idcirco (931B), tres substantias, et unam (932D). 1880: quiquid, no de before expertis, substantias for subsistentias (932B), Ab, ac si; the two cruxes the same. No foot note."
+    },
+    {
+     "from": "0933A",
+     "to": "0933B",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0933",
+     "source": "s262 c0933.png read whole by eye in two half-page crops, corners checked (933 to the end of ch. IV only); u0196 c0933 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+     "found": "simpliciores, quique (933A). 1880: Alioquin. No foot note."
+    },
+    {
+     "from": "0933B",
+     "to": "0934D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0933",
+     "source": "s262 c0933.png read whole by eye, corners checked; u0196 c0933.png: OCR compared",
+     "found": "No difference from our file. 934B-C no verb after Ad nomen autem personae. No foot note."
+    },
+    {
+     "from": "0935A",
+     "to": "0936D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0935",
+     "source": "s262 c0935.png read whole by eye, corners checked; u0196 c0935.png: OCR compared",
+     "found": "No difference from our file. sapienti (936A), vel omnino (935D) plain. No foot note."
+    },
+    {
+     "from": "0937A",
+     "to": "0938D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0937",
+     "source": "s262 c0937.png read whole by eye, corners checked; u0196 c0937.png: lower half read by eye, the rest OCR compared",
+     "found": "antequam (937C), praecipuum (938D) plain, seen enlarged; comma before tam secundum (938C). 1880 the same. No foot note."
+    },
+    {
+     "from": "0939A",
+     "to": "0940D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0939",
+     "source": "s262 c0939.png read whole by eye, corners checked; u0196 c0939.png: seen enlarged at the doubtful places, the rest OCR compared",
+     "found": "quidam (939B), etsi (939D), mistorum, procreatione, procreatur (940A) plain, seen enlarged; quaerere with a further letter fused to it (939D). 1880 the same, but quaerere. No foot note."
+    },
+    {
+     "from": "0941A",
+     "to": "0942D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0941",
+     "source": "s262 c0941.png read whole by eye, corners checked; u0196 c0941.png: OCR compared",
+     "found": "No difference from our file. Et idem eadem (941C). No foot note."
+    },
+    {
+     "from": "0943A",
+     "to": "0944D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0943",
+     "source": "s262 c0943.png read whole by eye, corners checked; u0196 c0943.png: read whole by eye",
+     "found": "existenti (943A), vel substantiae (943C), Idcirco aut (943D) plain, seen enlarged; 944A dicat and idcirco both with a clogged c (our file idcireo). 1880: tres substantias for subsistentias (943B), idcirco, posuit, dotandum. Locator (lib. vii De Trinitate, c. 4) in the text. No foot note."
+    },
+    {
+     "from": "0945A",
+     "to": "0946D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0945",
+     "source": "s262 c0945.png read whole by eye, corners checked; u0196 c0945.png: lower half read by eye, the rest OCR compared",
+     "found": "Etsi (945D), in ipso (946B), intelligere significatur (945C) plain. 1880 the same, but drops pluribus naturis alius est communis (946D). No foot note."
+    },
+    {
+     "from": "0947A",
+     "to": "0948D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0947",
+     "source": "s262 c0947.png read whole by eye, corners checked; u0196 c0947.png: seen enlarged at 947B, the rest OCR compared",
+     "found": "alteri se-|cus at a line end (947B), seen enlarged; 1880 alteri secus inside a line. Question mark after appropinquare (947D). Head of Book V cuts the page. No foot note."
+    },
+    {
+     "from": "0949A",
+     "to": "0950B",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0949",
+     "source": "s262 c0949.png read whole by eye, corners checked; u0196 c0949.png: OCR compared",
+     "found": "profecto (949D) plain; no stop after investigetur (950B). To the end of ch. II as far as chunk 0020 goes. No foot note."
+    },
+    {
+     "from": "0949D",
+     "to": "0950D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0949",
+     "source": "s262 c0949.png read whole by eye (lower two thirds; the head of the page is S44's); u0196 c0949.png: OCR compared",
+     "found": "From 0950C (ch. III) mine; the upper part is S44's. Letter for letter with our file. principium,inquam tight; no foot note."
+    },
+    {
+     "from": "0951A",
+     "to": "0952D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0951",
+     "source": "s262 c0951.png read whole by eye, corners checked; u0196 c0951.png: OCR compared; first lines by eye enlarged (also g104)",
+     "found": "0951A hoc est (h worn at the top, first word of the page) against our file's non est: patch. All else as our file: inter hos medius, Ex rebus quas, sua mediatione. Rom. 1 locator plain. No foot note."
+    },
+    {
+     "from": "0953A",
+     "to": "0954D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0953",
+     "source": "s262 c0953.png read whole by eye, corners checked; u0196 c0953.png: OCR compared",
+     "found": "0953A utique in quantum against our file's utique quantum: patch. ejusdem existentias, omnes sibi simul, eam solum remanere, mediatio, convinci as our file. No foot note."
+    },
+    {
+     "from": "0955A",
+     "to": "0956D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0955",
+     "source": "s262 c0955.png read whole by eye, corners checked; u0196 c0955.png: OCR compared; 955B by eye enlarged",
+     "found": "0955B attestatur, quam illa quam (enlarged). semetipso. et (0955A) and esse, quod est (0955A) as our file. ejusmodi 0955D; si quarta 0956D. No foot note."
+    },
+    {
+     "from": "0957A",
+     "to": "0958D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0957",
+     "source": "s262 c0957.png read whole by eye, corners checked; u0196 c0957.png: OCR compared",
+     "found": "No difference. quas 0957C; Nec nisi sola 0957D; CAPUT XII without a stop. No foot note."
+    },
+    {
+     "from": "0959A",
+     "to": "0960D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0959",
+     "source": "s262 c0959.png read whole by eye, corners checked; u0196 c0959.png: OCR compared",
+     "found": "No difference. Inprimis 0959D; non in una tantum 0960C; no comma after arithmetica 0960C. No foot note."
+    },
+    {
+     "from": "0961A",
+     "to": "0962D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0961",
+     "source": "s262 c0961.png read whole by eye, corners checked; u0196 c0961.png: OCR compared; 961C by eye enlarged",
+     "found": "No difference. animadverte 0961C (enlarged); patet 0961D; procedente 0962B; summae diligentibus 0962C. Foot: signature only. No foot note."
+    },
+    {
+     "from": "0963A",
+     "to": "0964D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0963",
+     "source": "s262 c0963.png read whole by eye, corners checked; u0196 c0963.png: OCR compared; 963D by eye enlarged",
+     "found": "Read to the end of ch. XX (0964B) and beyond to the foot. alicui 0963C; habeant 0963D (enlarged); eapropter 0964A. No difference. No foot note."
+    },
+    {
+     "from": "0964B",
+     "to": "0964D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0963",
+     "source": "s262 c0963.png read whole by eye in three crops (from 964B), corners checked; u0196 c0963 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+     "found": "ch. XXI-XXII beginning; nothing. 1880 the same. No foot note."
+    },
+    {
+     "from": "0965A",
+     "to": "0966D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0965",
+     "source": "s262 c0965.png read whole by eye in three crops, corners checked; u0196 c0965 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+     "found": "nemo dicitur sic accipere quasi si hoc, deserti (965B), sive (966B), all seen enlarged in both; stop before etiam si (966A); dersonae, a turned p (966D). No foot note."
+    },
+    {
+     "from": "0967A",
+     "to": "0968D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0967",
+     "source": "s262 c0967.png read whole by eye in three crops, corners checked; u0196 c0967 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+     "found": "Non tantummodo (968A), seen enlarged in both; Rom. viii (967D); the head of Book VI cuts the page. No foot note."
+    },
+    {
+     "from": "0969A",
+     "to": "0970D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0969",
+     "source": "s262 c0969.png read whole by eye in three crops, corners checked; u0196 c0969 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+     "found": "transumere. possumus and pro cedentem with a gap (969C); quiquid (970A); Filius ab uno solo procedit (970C). 1880: quidquid, procedentem, admonetur; Filius ab uno solo procedit the same, seen. No foot note."
+    },
+    {
+     "from": "0971A",
+     "to": "0972D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0971",
+     "source": "s262 c0971.png read whole by eye in three crops, corners checked; u0196 c0971 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+     "found": "fruatur. (972B); illa cui (972C). 1880: illi. No foot note."
+    },
+    {
+     "from": "0973A",
+     "to": "0974D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0973",
+     "source": "s262 c0973.png read whole by eye in three crops, corners checked; u0196 c0973 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+     "found": "principalitas (973A) plain; quam, forti (973D), both seen enlarged in both. 1880: quid ab innascibili, illam quam, oculorum, dicitur. No foot note."
+    },
+    {
+     "from": "0975A",
+     "to": "0976D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0975",
+     "source": "s262 c0975.png read whole by eye in three crops, corners checked; u0196 c0975 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+     "found": "sine quo nul-|lus (975A), pro | similitudinis (976C) seen enlarged; ut si dicam (975D); penses idem verbum esse, invenies (976D). 1880: pendes, eorumque. No foot note."
+    },
+    {
+     "from": "0977A",
+     "to": "0977C",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0977",
+     "source": "s262 c0977.png read whole by eye in three crops, corners checked; u0196 c0977 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+     "found": "veritatis corde concipitur (977A), seen enlarged in both. To the end of ch. XII. No foot note."
+    },
+    {
+     "from": "0977D",
+     "to": "0978D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0977",
+     "source": "s262 c0977.png read whole by eye from 977D, corners checked; u0196 c0977.png: OCR compared",
+     "found": "non solus (head of XIII), rarione (978B, line end), relucet in plain. No difference from our file. No foot note."
+    },
+    {
+     "from": "0979A",
+     "to": "0980D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0979",
+     "source": "s262 c0979.png read whole by eye, corners checked; u0196 c0979.png: OCR compared",
+     "found": "quo habet, inspiratur. ut (979A), omne (979B), ad esse (980A) plain. No difference from our file. No foot note."
+    },
+    {
+     "from": "0981A",
+     "to": "0982D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0981",
+     "source": "s262 c0981.png read whole by eye, corners checked; u0196 c0981.png: OCR compared",
+     "found": "item (981B, seen enlarged), Producendi (982B), existendi (982D) plain. No difference from our file. No foot note."
+    },
+    {
+     "from": "0983A",
+     "to": "0984D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0983",
+     "source": "s262 c0983.png read whole by eye, corners checked; u0196 c0983.png: OCR compared",
+     "found": "sicut, (984A) plain; full stop after fateatur (983A). No difference from our file. No foot note."
+    },
+    {
+     "from": "0985A",
+     "to": "0986D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0985",
+     "source": "s262 c0985.png read whole by eye, corners checked; u0196 c0985.png: OCR compared",
+     "found": "986C differentia sine quam maxima plain; 986D no stop before (Hebr. I), seen enlarged: setup's patch right. No difference from our file. No foot note."
+    },
+    {
+     "from": "0987A",
+     "to": "0988D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0987",
+     "source": "s262 c0987.png read whole by eye, corners checked; u0196 c0987.png: OCR compared",
+     "found": "possit esse (987D), a divinorum (988A), sapienti Filii (988D) plain. No difference from our file. No foot note."
+    },
+    {
+     "from": "0989A",
+     "to": "0990D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0989",
+     "source": "s262 c0989.png read whole by eye, corners checked; u0196 c0989.png: OCR compared, the lines round 990C by eye",
+     "found": "ejus sapientia (989A) plain; no stop at the worn line end after sapientia (990B); hahet/habet (990C) seen enlarged and not decided; 990D duobus est sapientia, vel plain. No other difference from our file. No foot note."
+    },
+    {
+     "from": "0991A",
+     "to": "0992B",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "c0991",
+     "source": "s262 c0991.png read whole by eye (our columns), corners checked; u0196 c0991.png: OCR compared",
+     "found": "Ecce hanc acceptionem, scientia? (991A), om-|potentiae (992A) plain. The work ends 992B, then a double rule and the next work. No difference from our file. No foot note."
+    }
+   ]
   }
  }
 }

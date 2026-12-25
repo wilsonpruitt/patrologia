@@ -5,7 +5,7 @@ Method, briefs and rules as the bundle: `translate/victorine-bundle/RUN.md`, `da
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.345 | 2.96 | H | | | |
+| 0.345 | 2.96 | 0.47 | R | | | |
 
 - **SETUP DONE** (Sonnet, 0.345M; `SETUP.md`): 37 chunks, no foot notes, 16 patches, 529 flags viewed, all columns line by line with s262. Seven stints S41-S47. Coordinator: RULINGs YES except CENSUS § 7: the passage shared with 11546 takes OUR live English. Terms fixed in `WORK-NOTES.md` before the first stint.
 - Plan: S41 alone (it settles the vocabulary); then S42, S43, S44 together; then S45, S46; then S47.
@@ -18,3 +18,4 @@ Method, briefs and rules as the bundle: `translate/victorine-bundle/RUN.md`, `da
 - **S47 DONE** (0.37M; 0031-0036, to the end; 3 `[cj:]`, 7 `[sic:]`). **All 37 chunks translated; stints 2.96M; spent 3.30M.** Coordinator read 0035 and 0036 against the Latin: right, the opponents as strong as in the Latin, no negative lost; the ending is good. Markers CONFIRMED. 990C *habet* stays (three reprints; doubtful in s262). Quotation marks in ch. XXII: to come out (house rule). The shared passage: 11546's words, this work's "thou" and small letters. Stints' four patches (924A, 944A, 951A, 953A) are in the Latin chunks and the patch file.
 - **11546 (live, ours), found by S47:** 994C *non tam a sapientia quam potentia* contradicts the next sentence; our passage here has *vera tam ... quam*: a `[cj:]` is wanted there; sentence 31 leaves out *merito*. For the coordinator at the build; would ride the deploy.
 - **HARMONISE (Opus; `data/briefs/VICB10-HARMONISE-BRIEF.md`) RUNNING.**
+- **HARMONISED** (0.47M; `HARMONISE.md`, GLOSSARY § R11; 213 edits, all 37 chunks read whole). Coordinator: rulings YES; 0920D set as `[cj:]` (*communis*). **INTEGRATED.** ⛔ do not re-chunk 11530. Spent 3.77M. **Blind reads A (0000-0018) and B (0019-0036), Opus: RUNNING.**

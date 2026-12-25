@@ -134,3 +134,40 @@ One more variant of 1880: 0952C *meditatione* for *mediatione* (OCR).
 
 ## TERMS
 As in the tables at the head. Also: *concatenatio* chain · *progressio · prosecutio · deductio · protractio* progression · pursuit · derivation · drawing out · *consequentia* consequence · *tenor* tenor · *numerositas* numerousness · *solitudo* solitude · *compositor · distributor · partitio · distributio · participatio* composer · distributor · partition · distribution · participation · *auctor* author · *beneficium* benefit · *arbitrium* choice · *dualitas · trinitas · quaternarius numerus* duality · trinity (small letter, of number) · fourfold number · *dispositio* arrangement · *geminatio atque communio proprietatis* the doubling and the communion of a property · *proportionabilitas* proportionality · *venustas* grace ⚑ (*gratia* does not stand near) · *alteritas* alterity (S44) · *congruentia, congruens* fitness, fitting · *praetendere · confundere* hold out · confound · *nodus* knot · *scrupulus* scruple · *calumnia* cavil ⚑ (R9 *cavillatio*) · *descriptio · determinare* description · determine · *effectus benevolentiae* effect of benevolence · *obnoxius* beholden (R1; S42 "subject" of things) · *inordinatus* disordered (S42) · *discretio singularum* the setting apart of each (S44) · *omniformis* omniform (S43).
+
+## HARMONISE R11 (2026-12-25, Opus): over the lines above where they differ
+- **0959A** *nullo modo, vel in modico*: *vel* "even": "in no manner, not even a little" (was "in no manner, or only in a small thing", which let in a doubt). One negative more in English than before.
+- 0960C "with the second": supplied; the Latin has *in duobus quidem* and names only *cum quarta*.
+- **Stops mended:** 0951D, 0952A, 0952C, 0954C (the verb brought forward, two sentences), 0956A (question mark), 0957D (comma: *Nec nisi sola*), 0959D (comma for the colon; over "kept"), 0960C and 0961D commas, 0963C (question mark after *dicemus*).
+- 0963D *quin potius esse ex differenti proprietate habeant*: looked at again; stays "or rather to have being from a differing property", his fixed phrase (0943A).
+- 0963A *sic summus ut*: "highest in such a way, that".
+
+**Every change, was / is** (only the words that changed; order and points included)
+- 0951D: power: for / power. For
+- 0952A: incommunicable existence, we / incommunicable existence; we
+- 0952C: to two but / to two; but
+- 0954A: a way in which it could / room to
+- 0954A: ought to cherish / ought to, cherish
+- 0954C: be inquired; that / be inquired. The demonstration of clear reason brought forward above has found that
+- 0954C: equal worth, the demonstration of clear reason brought forward above has found. But / equal worth. But
+- 0956A: unbegettable one than / unbegettable one, than
+- 0956A: of wisdom. For / of wisdom? For
+- 0956B: divine being unless / divine being, unless
+- 0956D: if a / if there could have been a
+- 0956D: the divinity had been able to be, he / the divinity, he
+- 0957A: a fifth person had been able to be / there could have been a fifth person
+- 0957D: only. Nor / only, nor
+- 0958A: have it from elsewhere than from himself to draw origin. / draw origin from elsewhere than from himself.
+- 0958B: any other, must / any other must
+- 0959A: or only in a small thing / not even a little,
+- 0959D: lacking: it is established / lacking, it is established,
+- 0959D: as that of / as something of
+- 0960C: indeed is so in two, but in one alone is he in concord with the fourth. / is in concord with the second in two indeed, but with the fourth in one alone.
+- 0960C: arithmetical mean according / arithmetical mean, according
+- 0961A: say, if / say: If
+- 0961A: and receiving in / and receiving, in
+- 0961D: gratuitous love the / gratuitous love, the
+- 0962B: elsewhere the whole that / elsewhere all that
+- 0963A: so highest, / highest in such a way,
+- 0963B: so highest, / highest in such a way,
+- 0963C: this, is / this? Is

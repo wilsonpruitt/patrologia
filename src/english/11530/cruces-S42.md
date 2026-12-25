@@ -91,3 +91,65 @@ No `[var:]`. 0916C *quaesivi et non inveni illum, vocavi et non respondit mihi*:
 ## TERMS (new in this stint)
 *immensi, aeterni* (plural) several immense, several eternals · *diuturnitas* duration ⚑ (S41 "length of time", 0890A: here time would spoil the definition) · *incommensurabilis* incommensurable · *supergredi* go beyond · *allegatio* allegation · *habitudo* relation ⚑ S45-S47 · *impartitio* imparting · *primordialis materia* primordial matter · *obnoxius* subject (to time, to mutability) ⚑ GLOSSARY R1 "beholden" of persons, 0963 · *ad mensuram habere* have to a measure · *substantialitas* substantiality; *generalis, specialis, individualis* general, special, individual · *corporalitas, humanitas, Danielitas* corporality, humanity, Danielity ⚑ S44 · *abuti, abusio, abusive* misuse, by misuse · *aequivocus, aequivocatio, praedicatio* equivocal, equivocation, predication · *dictio* word · *dominium, dominatio, ditio* dominion, lordship, dominion · *expetenda* things to be sought after · *universaliter perfectum, universitas* universally perfect, universality · *usquequaque* in every respect · *beatus, beari, beatitudo* blessed, be made blessed, beatitude (S41) · *commutabilis* mutable · *unice* uniquely · *concretio* concretion · *conformitas* conformity · *consummatio* consummation · *inaestimabilis* inestimable · *supereminens* supereminent · *multiplicitas* multiplicity · *inesse* be in; *inhaerere* inhere · *subjectum* subject · *quantitas, qualitas, situs* quantity, quality, position · *concludi, secludi* be shut in, be shut out · *localiter* locally · *uniformis, multiformis* uniform, multiform · *permissio* permission · *passio, propassio* passion, propassion · *praedicamentum* predicament · *consignificare* consignify · *relative* relatively · *supersedere* forbear.
 **Book III, for S43:** *condignus* of equal worth ⚑ (S46-S47 meet it often) · *exhibere* show (as S43) · *privatus amor* private love ⚑ · *inordinatus* disordered ⚑ · *in alterum tendere* reach toward another one ⚑ · *aestuans animus* a burning mind ⚑.
+
+## HARMONISE R11 (2026-12-25, Opus): over the lines above where they differ
+- **Words supplied:** 0906D "has" before *magnitudinem ad mensuram*, so that the printed clause has its verb and the reading in the marker takes its place cleanly; the marker is unchanged · 0906D "to participate" for *hoc ipsum* · 0907B "if" for the lost *si* · 0909A "has wisdom ... has it" (*Dicimus item ipsum hominem, dicimus nihilominus Deum sapientiam habere*: the one infinitive serves both).
+- *supremus* "supreme" (0910B, was "topmost"); *summus* is "highest", *summe* "supremely".
+- **Stops mended:** 0903B, 0910A question marks for full stops · 0904B a full stop at the end of the chapter, where the print has none · 0911A comma before *Sicut ex his* (over "kept, a fragment") · 0913C question mark after *Quid ergo* · 0915D the brackets round *non dico ex Scripturarum testimoniis* are commas: with them the sentence did not run.
+- 0911A, 0912A *idem ipsum est totum quod est*: "everything that it is, is the very same thing"; so 0928C, 0929A.
+- 0911B-C *nec ab his aliud atque aliud potentem vel sapientem fore*: "nor is it a thing other than these to be powerful or wise": "apart from these" said the contrary.
+
+**Every change, was / is** (only the words that changed; order and points included)
+- 0903B: made worse. For / made worse? For
+- 0903B: has nothing except from himself, and moreover is not able to have it? / neither has, nor is able to have, anything except from himself?
+- 0903D: eternal which lacks both / to be eternal which lacks both,
+- 0903D: having eternity and being / one to have eternity and to be
+- 0904A: eternal, that the / eternal, and the
+- 0904A: is great are / is great, are
+- 0904B: infinite greatness / a greatness that is infinite,
+- 0904B: measure, *mensura* ## / measure, *mensura*. ##
+- 0905B: it or even can be, either is / it, or even can be from it, is either
+- 0905B: or is according / or according
+- 0905C: required it as because grace worked / requires it as because grace works
+- 0905C: could equally also / and could equally
+- 0905D: matter and all material things, by means of matter, that all immaterial things and universally all things / matter, and all material things by means of matter, and all immaterial things, and universally all things,
+- 0906A: doubt when / doubt a time when
+- 0906B: being eternal. / eternal being.
+- 0906D: a measure, this is / a measure is
+- 0906D: very thing is / very thing, to participate, is
+- 0906D: itself, greatness / itself, has greatness
+- 0907B: immensity and eternity itself will / if immensity and eternity itself are to
+- 0908B: So surely, then, can divinity itself not be communicable, / As surely, then,
+- 0908C: ones. Behold, how divinity itself is incommunicable we have shown so openly, / ones, so surely divinity itself cannot be communicable. Behold, we have shown so openly how divinity itself is incommunicable,
+- 0909A: man himself, we / man himself has wisdom, we
+- 0909A: has wisdom, and / has it, and
+- 0909C: proves and proves conclusively / proves, and proves conclusively,
+- 0909C: it will be able to be / it can be
+- 0909C: to each of whom it is proper, to exist only from themselves. / although it is proper to each of them to exist only from himself.
+- 0910A: there will be able to be / there can be
+- 0910A: there will be able to be / there can be
+- 0910A: there will be able to be / there can be
+- 0910A: all things. For / all things? For
+- 0910A: any Lord, but / any Lord but
+- 0910B: the topmost place / the supreme place
+- 0910C: himself the whole that / himself all that
+- 0911A: the whole that it is / everything that it is,
+- 0911A: reason. As / reason, as
+- 0911B: these, this about his goodness, this about his beatitude we / these, we
+- 0911B: consequence. For these indeed just as the ones above / consequence about his goodness, and about his beatitude. For these indeed, just as the ones above,
+- 0911B: nor, apart from these, is it one thing and another / nor is it a thing other than these
+- 0911C: is it anything / is to be good or blessed anything
+- 0911C: from themselves, to be good or blessed. From / from themselves. From
+- 0912A: the whole that it is / everything that it is,
+- 0912B: If the whole that / If everything that
+- 0913A: each asking he / each question he
+- 0913B: how he can / a way to
+- 0913C: not any one / not one
+- 0913C: any other thing. What then, if / another thing. What then? If
+- 0914C: whatever is done, unless it were done at his nod / unless whatever is done were done at his nod,
+- 0916B: treated, in / treated, and that in
+- 0915D: conclusively (I / conclusively, I
+- 0915D: the Scriptures), but / the Scriptures, but
+- 0916C: to me; He / to me: He
+- 0916D: perhaps even / perhaps that even
+- 0917A: a person, who / a person who

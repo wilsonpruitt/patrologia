@@ -130,3 +130,47 @@ Where the Latin is the same the English is that of the live 11546, word for word
 
 ## TERMS
 As in the table. ⚑ *congruentia* · ⚑ *doctrina* · ⚑ *clarificare*. Also: *appetitivus · votivus* a thing of appetite · a thing wished for (S43) · *enodatio* unraveling (S41) · *astruere* maintain · *invidere* begrudge · *jugulari* have one's throat cut · *pertinaciter* stubbornly · *refellere* refute · *paupertas loquelae* poverty of speech · *calx operis* the close of the work · *eliquescere · incandescere · exardescere* melt away · grow white-hot · blaze up · *immissio* sending in · *malignitas* malignity · *frivolus* frivolous.
+
+## HARMONISE R11 (2026-12-25, Opus): over the lines above where they differ
+- **Quotation marks:** all ours are out (0985B, 0986C-0987C). "But thou sayest to this perhaps:", "they say", "But they say:", "he says" carry the opponents. No order had to be changed; no name or label is added. The irony at 0987B stands.
+- **979B-980B:** the words of 11546 stay ("mode", "being-able", "the person ... which"); "thou" at 0980A twice; *ingenitus, genitus* small, in the head too. The table above is to be read so.
+- 0983D-0984A *pro eo quod utraque simile non habet*: "not for this, that there is a like thing which each of the two does not have".
+- 0992A *ex bonitatis plenitudine*: "from the fullness of goodness" (was "by").
+- **Stops mended:** 0979B colon before *Quare* · 0983A, 0990C question marks (over "kept") · 0983C comma before *Sicut non in omni* · 0991A a full stop for the question mark (over "kept").
+- *congruentia* "congruence" here, "fitness" in V and VI.IV: two senses, see GLOSSARY § R11.
+
+**Every change, was / is** (only the words that changed; order and points included)
+- 0979A: has the whole that / has all that
+- 0979A: both the whole that / both all that
+- 0979B: Unbegotten, wisdom to the Begotten, / unbegotten, wisdom to the begotten,
+- 0979B: elsewhere. Why / elsewhere: why
+- 0979B: Unbegotten, wisdom to the Begotten, / unbegotten, wisdom to the begotten,
+- 0980A: goodness, you must / goodness, thou must
+- 0980A: You see / Thou seest
+- 0980A: the Unbegotten, which / the unbegotten, which
+- 0980A: Begotten, which is from the Unbegotten / begotten, which is from the unbegotten
+- 0980B: Unbegotten and from the Begotten. / unbegotten and from the begotten.
+- 0980B: the Unbegotten is / the unbegotten is
+- 0980B: the Begotten is / the begotten is
+- 0981C: if each were / if both were
+- 0983A: its parent. But / its parent? But
+- 0983C: naturally. Just / naturally, just
+- 0983D: that each / that there is a like thing which each
+- 0984A: have what is like, but for this, that each of the two has what is like. / have, but for this, that there is a like thing which each of the two has.
+- 0984A: perhaps, just / perhaps: Just
+- 0985B: "as," *qualis*, and "such," / the words as, *qualis*, and such,
+- 0986C: perhaps: "Where there / perhaps: Where there
+- 0986D: its figure." But / its figure. But
+- 0987A: cut. "But what / cut. But what
+- 0987A: thus," they say; "well / thus, they say; well
+- 0987B: [0987B] substance." A / [0987B] substance. A
+- 0987B: say: "If the / say: If the
+- 0987B: the same?" Without / the same? Without
+- 0987C: "I do not grasp it," he says, "I do not understand it"; / I do not grasp it, he says, I do not understand it;
+- 0988A: reason what the / reason that which the
+- 0988C: conclusively, what some about unbegotten substance have not yet believed. / conclusively what some have not yet believed about unbegotten substance.
+- 0988D: generation, it is established is / generation is established to be
+- 0990C: other another. Finally, / other another? Finally,
+- 0991A: same knowledge? What / same knowledge. What
+- 0992A: unless he / except one who
+- 0992A: be; by the / be; from the

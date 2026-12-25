@@ -153,3 +153,56 @@ As in the tables above. ⚑ *animus* spirit / mind · ⚑ *documentum* proof / t
 
 ## RULED by the coordinator, 2026-12-25 (over the lines above)
 *animus* MIND in the whole work (0890D, 0901C twice changed; where *mens* stands beside it, a crux) · *documentum* "teaching" where it is of the faith (0892C changed; 0915C), "proof" at 948B, 964C · *jucunditas, jucundus* delight, delightful · *delectatio, delectari, delectabilis* enjoyment, take enjoyment, enjoyable · *posse* "power"; 11546's "being-able" stays in the shared passage only. All markers of S41 CONFIRMED.
+
+## HARMONISE R11 (2026-12-25, Opus): over the lines above where they differ
+- **Stops of the print mended in the English:** 0890A *ad spiritualia. Primo occurrit*: one sentence, "Those who ascend ... are met first by" (over the crux above, which kept the stop) · 0896D *omnis essentia. Omnis itaque ... natura, non itaque*: "and therefore all nature" joined to *a qua est omnis essentia*, then a full stop (over the semicolon) · 0898C head of XVII: the semicolons that broke up *idem sit quod ipsa potentia* are gone (over "Kept").
+- **Words supplied:** 0897B "since" for the lost *cum* · 0898B "divinity" for *illam* · 0894C "their being" for *illud*.
+- *fuit quando nihil fuit* "there was a time when it was nothing" (0894A), "... when there was nothing" (0894D), and at 0906A: the short form was not English. It is his daily phrase of things that begin; he argues nothing here from *tempus*.
+- 0897C *diversa aliqua ... esse non potest*: "no diverse substance can be", for "some diverse substance cannot", which could mean that others can.
+
+**Every change, was / is** (only the words that changed; order and points included)
+- 0887C: there be able to be? / be possible?
+- 0889B: something more shall we / we shall
+- 0889B: in these matters, [0889C] / something more in these matters, [0889C] we
+- 0890A: it is not permitted / we may not ascend
+- 0890A: third. For those who / third. Those who
+- 0890A: spiritual. First there meets them the consideration of immortality. Second the consideration of incorruptibility. Third / spiritual, are met first by the consideration of immortality, second by the consideration of incorruptibility, third by
+- 0893B: from what / on what grounds
+- 0893C: from what / on what grounds
+- 0893D: beginning, from which / beginning, and which
+- 0893D: draw back, we / draw back from, we
+- 0894A: was when / was a time when
+- 0894B: experiences; what in / experiences; and as in
+- 0894B: the same we see / so we see the same
+- 0894C: that this is / that their being is
+- 0894D: and by that indeed / and thereby indeed
+- 0894D: was when / was a time when
+- 0895B: by the working of nature itself it / nature by its own working
+- 0895B: Will the working / Will there be no working
+- 0895B: nature be none, or / nature, or will it
+- 0896B: is not except from / is only from
+- 0896C: not itself except from / itself from nothing but
+- 0896D: essence. All nature therefore, rational as well as irrational; the / essence, and therefore all nature, rational as well as irrational. The
+- 0896D: not except from itself, so surely it cannot be except / from nothing but itself, so surely it can be nothing but
+- 0897B: Otherwise it is not able without power and wisdom to be powerful or wise; / Otherwise, since without power and wisdom it is not able to be powerful or wise,
+- 0897C: some diverse substance cannot / no diverse substance can
+- 0897C: this perhaps. What / this perhaps: What
+- 0897C: hesitation I affirm; / hesitation, I affirm
+- 0897C: what to the other is possible in whole, this / to do what is possible to the other in whole,
+- 0897D: In the primordial substance, therefore, it seems to be by nature, / It seems, therefore, to be naturally in the primordial substance
+- 0898B: gave that to / gave divinity to
+- 0898B: it has a higher, / then it has a higher, it
+- 0898B: retained that for / retained it for
+- 0898C: thing; which power itself is; / thing which power itself is,
+- 0899B: Whatever best, then, / Whatever best thing, then,
+- 0899B: this according / this is comprehended by his power according
+- 0899B: of wholeness is comprehended by his power, the / of wholeness, the
+- 0900A: and what / and of what
+- 0900A: persuades without / persuades them without
+- 0900A: human judgment reaches that is higher. / higher thing human judgment reaches.
+- 0900C: All those things, therefore, and assuredly those alone he can do, which assuredly [0900D] to have been able to do / He can do, therefore, all those things, and assuredly those alone, the ability [0900D] to do which
+- 0900D: said, some / said, assuredly some
+- 0901D: from nothing [0902C] he could not be, / he could not be from nothing, [0902C]
+- 0902C: wisdom, which God is, / wisdom which God is
+- 0903A: then, from / then, that which was always true, and which indeed will always be true, had its true being from
+- 0903A: that had true being which was always true; which indeed will always be true, surely / surely the

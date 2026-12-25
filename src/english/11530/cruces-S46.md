@@ -146,3 +146,42 @@ John 20:22, John 16:13 and Ps 44:2 as the Vulgate. Rom 1:20 *Dei* for *ipsius*, 
 
 ## TERMS
 As in the tables. Also: *pannicul(i)* swaddling rags · *serica* silks · *unda* wave · *affluentia* flood, of love flowing out ⚑ (*affluens* elsewhere) · *effluere, infundi* flow out, be poured in · *phantasia* fantasy · *praeeminentia* pre-eminence · *protoplastus* the first-formed man · *propagatio* propagation (S44) · *creatrix gratia* creating grace · *obtinuit usus* usage has prevailed · *vocabulum* word · *nuncupatio* title · *denominatio* naming · *appropriatio* appropriation · *perplexio, perplexitas* perplexity · *sagacitas* sagacity · *allegatio* allegation (S42) · *peregrinus* foreign (S43, 0929B) · *attrectatio* handling · *indicativus* indicative · *unctio* unction · *vehiculum, indumentum* vehicle, garment · *paternus* paternal · *multiformis, multiformitas* of many forms, multiformity · ⚑ *principalitas* principality (kept for the root; it does not mean a realm) · ⚑ *transumere* carry over, *transferre* transfer (S44 has "transfer" for *transumere*, 0944A) · ⚑ *pietas* piety, of God too.
+
+## HARMONISE R11 (2026-12-25, Opus): over the lines above where they differ
+- **0974C** *Quod ergo utrumque pari ratione convenit*, as ruled: "Since both of these, then, belong to both of them by an equal reason": both names, spirit and holy, belong to both, Father and Son. s262 seen again: *utrumque* plain, no *utrique*. "To both of them" is supplied from *utrumque de utroque veraciter dici potest* just before. No marker: the print denies nothing.
+- **0975A** "no spirit".
+- **0974D** *Hic sane spiritus quando spirat, de multorum cordibus facit*: the comma moved (over "Kept"), as the next sentence shows.
+- **ch. VII read twice** against the Latin, every negative: right; only the question mark at 0972B was wanting.
+- 0966D *Sed iterum de ea, quia hanc ...*: one sentence, "as to this, since ...", the third person "he, his".
+- 0968C-D *quid divinum in se simile habeat*: "what likeness to the divine it has in itself".
+- 0974C *vehementius spirat? In his ... flagrat*: one question (over "kept").
+
+**Every change, was / is** (only the words that changed; order and points included)
+- 0966B: that whatever is communicable to all, there each person loves / that, just as each person there loves whatever is communicable to all
+- 0966C: then, will / then? Will
+- 0966D: again concerning it, because this which thou thinkest a prerogative, / again, as to this, since
+- 0966D: given before, the / given before the
+- 0966D: rather were / rather that this which thou thinkest a prerogative were
+- 0966D: that one's, will that one / his, will he
+- 0966D: the rest and / the rest, and
+- 0967A: no difference in the Trinity / in the Trinity no difference
+- 0968B: discussed. And / discussed, and
+- 0968D: divine thing it has in itself that is like. / likeness to the divine it has in itself.
+- 0970B: from there where / from where
+- 0970C: from there where / from where
+- 0970C: from there where / from where
+- 0972A: and another and / and another, and
+- 0972B: to him. But / to him? But
+- 0972D: is principally according / is principal according
+- 0973B: Son. Since / Son, since
+- 0973B: person, is principal indeed which is immediate; / person which is immediate is indeed principal;
+- 0974C: What therefore in both its parts belongs / Since both of these, then, belong to both of them
+- 0974C: received as / received them as
+- 0974C: more vehemently? which / more vehemently, which
+- 0974D: to impiety, this / to impiety: this
+- 0974D: indeed when it breathes, from the hearts of many / indeed, when it breathes from the hearts of many,
+- 0975A: Holy Spirit, this / Holy Spirit; this
+- 0975A: no Spirit is / no spirit is
+- 0975B: Holy Spirit is / Holy Spirit, is
+- 0976A: manner, that is / manner, what each is in himself is
+- 0976A: for each which he is in himself, but that is as it were without which is the relation he has to another. / him, but the relation which he has to another is as it were without.
