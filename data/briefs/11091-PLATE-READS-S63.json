@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S63, C2 Summa sententiarum, chunks 0037-0041. b54 = the 1854 printing, which our file follows. The 1879 impression (u0176) opened by eye only in strips, at the marker sites and 130D, 131D, 136A, 138A.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c2/b54",
+  "second_witness": "raw/scans/victorine-c2/u0176 (strips)",
+  "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0125A",
+      "to": "0126D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0125",
+      "source": "b54 c0125.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *effectus*: a reader's stroke over the first letter, the *e* seen under it; 1879 *effectus*. No foot note."
+    },
+    {
+      "from": "0127A",
+      "to": "0128C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0127",
+      "source": "b54 c0127.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. Title and headings of Tract. V compared. *institututum* plain. No foot note."
+    },
+    {
+      "from": "0129A",
+      "to": "0130D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0129",
+      "source": "b54 c0129.png read by eye in three enlarged parts, against our file",
+      "found": "One difference: *ex lib. v* with a stop (0130D), pending patch. Corners read. *sta-stum*, *unctio*, *hesterna die* plain; *immunes* broken type; no stop after *propria fides*. No foot note."
+    },
+    {
+      "from": "0131A",
+      "to": "0132D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0131",
+      "source": "b54 c0131.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees but for a stray bracket after *(Marc. ii).* (F725). Corners read. *assumpsit: Quod* plain; no colon after *Dominus* (0131C). No foot note."
+    },
+    {
+      "from": "0133A",
+      "to": "0134D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0133",
+      "source": "b54 c0133.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *Romanus pontifex : Non*, *auctoritatate*, *in Ecclesia , catholica*, *voluntatem*, *nibil* plain. No foot note."
+    },
+    {
+      "from": "0135A",
+      "to": "0136D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0135",
+      "source": "b54 c0135.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *considera ti* with a gap; *Opportet*, *baptizatis* plain. No foot note."
+    },
+    {
+      "from": "0137A",
+      "to": "0138C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0137",
+      "source": "b54 c0137.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. Title and headings of Tract. VI compared. *judicium*, *in generatione* plain. Foot: signature line only. No foot note."
+    },
+    {
+      "from": "0139A",
+      "to": "0139A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0139 (left column to the end of ch. I)",
+      "source": "b54 c0139.png read by eye in one enlarged part, against our file",
+      "found": "Our file agrees, to the end of ch. I. Corners read. No foot note."
+    }
+  ]
+}

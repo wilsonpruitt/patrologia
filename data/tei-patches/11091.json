@@ -420,6 +420,62 @@
             "find": "sunt rectae tamen",
             "replace": "sunt tectae tamen",
             "why": "PASS2 PLATE b54 p161/162: 'sunt tectae tamen' (t with crossbar, 'sacro velamine sunt tectae'); reprints b54/u176/u0176 'tect-'; sense (covered by the veil). TEI 'rectae' is a misreading."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0074A",
+            "find": "sapientiam, falsum erit.\nDeum in omni bono",
+            "replace": "sapientiam, falsum erit\nDeum in omni bono",
+            "why": "PASS3 PLATE no stop at the line end on b54 (S59)"
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0074C",
+            "find": "dicunt. Solus Spiritus",
+            "replace": "dicunt: Solus Spiritus",
+            "why": "PASS3 PLATE colon on b54, upper point worn (S59)"
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0081C",
+            "find": "diceret Lucifer; <hi>Ascendam",
+            "replace": "diceret Lucifer: <hi>Ascendam",
+            "why": "PASS3 PLATE colon on b54 (S59)"
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0082D",
+            "find": "Deinde formatis\n<pb n=\"0083A\"/>",
+            "replace": "Deinde formati,\n<pb n=\"0083A\"/>",
+            "why": "PASS3 PLATE b54 formati,; 1879 and 10943 formati (S60)"
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0089C",
+            "find": "gurgiti, parlim",
+            "replace": "gurgiti, partim",
+            "why": "PASS3 PLATE worn italic t on b54 (S60)"
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0110B",
+            "find": "<hi>iris qui",
+            "replace": "<hi>ilis qui",
+            "why": "PASS3 PLATE b54: broken l, seen by the coordinator; 1879 ilis (S62)"
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0112D",
+            "find": "non faciat (Amos, III)</hi>",
+            "replace": "non faciat <note>(Amos, III)</note></hi>",
+            "why": "PASS3 PLATE locator, as every other (S62)"
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0130D",
+            "find": "ex lib V De\nunico",
+            "replace": "ex lib. V De\nunico",
+            "why": "PASS3 PLATE stop on b54 (S63)"
         }
     ]
 }

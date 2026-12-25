@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S64, C2 Summa sententiarum, chunks 0042-0047. b54 = the 1854 printing, which our file follows. The 1879 impression (u0176) opened by eye only in strips, at 144A-B, 149B-C, 152D; elsewhere its OCR was read by script at the marker sites.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c2/b54",
+  "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0139A",
+      "to": "0140D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0139",
+      "source": "b54 c0139.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *in vinum confluit*, *appellantur*, the comma before *Hujus* plain. No foot note."
+    },
+    {
+      "from": "0141A",
+      "to": "0142D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0141",
+      "source": "b54 c0141.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. Foot note (2) at the last line of col. 141, keyed before *quod videtis*: in our Latin after *corpus*. *in manus Basilii* plain."
+    },
+    {
+      "from": "0143A",
+      "to": "0144D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0143",
+      "source": "b54 c0143.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees in all but *Chri-ti* (143C), where b54 has lost the *s* and our file has *Christi*: no patch. *in.se*, *Augnstinus*, *intelligitur; significatur*, *species, panis* plain. No foot note."
+    },
+    {
+      "from": "0145A",
+      "to": "0146D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0145",
+      "source": "b54 c0145.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *qui aliud*, *praesentiam quae*, *Deus et homo est*, *exeommunicati*, *appropinquabit* (twice) plain. No foot note."
+    },
+    {
+      "from": "0147A",
+      "to": "0148D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0147",
+      "source": "b54 c0147.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *maximus* small letter under a reader's ink; *Jacob. viii* plain. No foot note."
+    },
+    {
+      "from": "0149A",
+      "to": "0150D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0149",
+      "source": "b54 c0149.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *excommunicatio*, *est enim poenitens* plain; *etsi* three times, each parted by a reader's stroke. No foot note."
+    },
+    {
+      "from": "0151A",
+      "to": "0152D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0151",
+      "source": "b54 c0151.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. *Aliis*, *existit Sicut* (no stop), *excommunicat enim*, *obedire* (no stop) plain; the comma after *eam* touched by a reader's pen. No foot note."
+    },
+    {
+      "from": "0153A",
+      "to": "0154C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0153 (to the end of Tract. VI)",
+      "source": "b54 c0153.png read by eye in three enlarged parts, against our file",
+      "found": "Our file agrees. Corners read. Nothing. No foot note."
+    }
+  ],
+  "second_witness": "raw/scans/victorine-c2/u0176 (strips)"
+}

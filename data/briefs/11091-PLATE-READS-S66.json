@@ -1,0 +1,46 @@
+{
+  "_note": "Stint S66, C2 Summa sententiarum, chunks 0053-0055. b54 = the 1854 printing, which our file follows. 1879 (u0176, g05) through its OCR at the marker sites; u0176 by eye in strips at 155C, 156B, 160A, 163A, 163C, 164A, 166A.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c2/b54",
+  "second_witness": "raw/scans/victorine-c2/u0176, g05 (OCR; seven places by eye)",
+  "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0168A",
+      "to": "0168D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0167",
+      "source": "b54 c0167.png read whole width by eye in two strips at native size, word by word against our file",
+      "found": "Corners 167/168. *nex* (167A), *Agothosalatrix*, *urbici* (167C) plain. *augere* (167B) under a reader's stroke. A worn point after *Pastorum* (168D). Words agree. No foot note."
+    },
+    {
+      "from": "0169A",
+      "to": "0170D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0169",
+      "source": "b54 c0169.png read whole width by eye in two strips at native size, word by word against our file",
+      "found": "Corners 169/170. *eum* (169A), *spiritualis* (169C), *sea* (169D), *dicesserit* (170A) plain. Commas in ink after *personis* and *nuptiarum* (170D) are a reader's. Words agree. No foot note."
+    },
+    {
+      "from": "0171A",
+      "to": "0172D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0171",
+      "source": "b54 c0171.png read whole width by eye in two strips at native size, word by word against our file",
+      "found": "Corners 171/172. The canon of Chalon in italics. Words agree. No foot note."
+    },
+    {
+      "from": "0173A",
+      "to": "0174A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0173",
+      "source": "b54 c0173.png read whole width by eye in its upper half, native size, word by word against our file",
+      "found": "Corners 173/174. Five lines, then the rule and the next work. Words agree. No foot note."
+    }
+  ]
+}
