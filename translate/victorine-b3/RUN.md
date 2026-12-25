@@ -26,5 +26,5 @@ Stints: S10, S11, S12, cut at book boundaries where the lengths allow. Then harm
 ## BUILT LOCALLY 2026-12-25: `site/pl/176/de-vanitate-mundi/`; preflight 13/13; DRAFT About; nine index corrections live. Coordinator viewed the head.
 **MEASURED COST: 1.71M** (setup 0.22 · stints 0.96 · harmonise 0.30 · blind read 0.23) against 1.5M quoted: 113K per 1,000 words. Price dialogues and dense work at 115K.
 - ⚠ Preflight does not run `verify-english`: run it last, after every edit (it caught a marker form here that preflight passed).
-- ⬜ Wilson: DRAFT About → strip → ours → rebuild → ONE deploy (carries 11065 0206C `[cj: felicitatem]`) → push.
+- ✅ **LIVE, ours 2026-12-25** (Wilson: "Yes on the about and deploy then start on the next one"): dpl_5hTk76nW5CvqRpPBc6Gv56okX5Yx, live pages identical to local; 11065 0206C marker live too.
 - NEXT: B13 Richard, *De statu interioris hominis* (11544, 17,094 words, PL 196.1115C-1160B; the 1855 printing is on disk): ≈2.0M, own go.
