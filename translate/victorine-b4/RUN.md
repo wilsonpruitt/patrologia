@@ -12,3 +12,5 @@ An English translation is in print (2013, in copyright): nobody opens it or reca
 
 ## Log
 - 2026-12-25: opened; setup (Sonnet) launched.
+- **SETUP DONE** (Sonnet, 0.34M; `SETUP.md`). 16 chunks, no notes at the foot, title restored, 7 letter patches, every page compared with the 1855 plate line by line; no negative lost. 8 wrong locators listed. Coordinator: *perlustrans* 1116C and *alternationibus* 1123A joined (a gap in one word, no letter changed); RULINGs 1, 3-9 YES. ⚠ Re-chunk only with `--target 1250`.
+- **S13 (0000-0004), S14 (0005-0009), S15 (0010-0015), Opus: RUNNING.** Brief `data/briefs/VICB4-STINT-BRIEF.md`.

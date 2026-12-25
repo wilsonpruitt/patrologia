@@ -1,0 +1,68 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11544, applied by chunk-work.mjs BEFORE the transform. 2026-12-25 Victorine tier B run 4 setup (translate/victorine-b4/SETUP.md): the title block from the plate and plate-vs-TEI letter fixes (s262 decides; the 1880 reprints only vote). Faults that s262 itself prints are NOT patched (SETUP.md section 4); neither are reprint-only variants.",
+    "patches": [
+        {
+            "work": "11544 Richard, De statu interioris hominis (PL 196)",
+            "col": "1115C",
+            "find": "<div1>\n        <head>PROLOGUS.</head>\n\n<pb n=\"1115C\"/>",
+            "replace": "<div1>\n        <head>DE STATU INTERIORIS HOMINIS.</head>\n<p><pb n=\"1115C\"/></p>\n</div1>\n\n<div1>\n        <head>PROLOGUS.</head>\n",
+            "why": "PLATE p1115/1116 (s262, u0196, g104, cur): the full-width main title DE STATU INTERIORIS HOMINIS. stands above PROLOGUS. in band C, below the end of the preceding work; the TEI has no title. It is the section head of a section of its own (without a head before the first one the page builder drops text; model: 11084, 11541), and the 1115C anchor is kept in front of the title, where the plate letter C stands."
+        },
+        {
+            "work": "11544",
+            "col": "1131C",
+            "find": "gratiam sane integrum\nveraciter",
+            "replace": "gratiam sane integram\nveraciter",
+            "why": "PLATE s262 (in-/tegram) and all three reprints: integram, agreeing with gratiam; TEI integrum. Letter patch, no negative touched."
+        },
+        {
+            "work": "11544",
+            "col": "1150B",
+            "find": "secundo vuinus,",
+            "replace": "secundo vulnus,",
+            "why": "PLATE s262 vul-/nus (line break), reprints vulnus; TEI vuinus is a non-word, our file."
+        },
+        {
+            "work": "11544",
+            "col": "1155C",
+            "find": "surget corpus\nspiritate",
+            "replace": "surget corpus\nspiritale",
+            "why": "PLATE s262 zoomed: spiritale (I Cor. xv); reprints spiritale; TEI spiritate."
+        },
+        {
+            "work": "11544",
+            "col": "1157C",
+            "find": "id quod\neum <note>(I Cor. XV)",
+            "replace": "id quod\nsum <note>(I Cor. XV)",
+            "why": "PLATE s262 zoomed and u0196/g104/cur: Gratia Dei sum id quod sum; TEI eum."
+        },
+        {
+            "work": "11544",
+            "col": "1158A",
+            "find": "nomen haereditavi <note>",
+            "replace": "nomen haereditavit <note>",
+            "why": "PLATE s262: haereditavit (Hebr. i); reprints -vit; TEI haereditavi."
+        },
+        {
+            "work": "11544",
+            "col": "1158D",
+            "find": "Contra vitiorum morbos curruptionemque\n<pb n=\"1159A\"/>",
+            "replace": "Contra vitiorum morbos corruptionemque\n<pb n=\"1159A\"/>",
+            "why": "PLATE s262: corru-/ptionemque across the column break (1159A opens ptionemque naturae); TEI curruptionemque, a non-word, our file."
+        },
+        {
+            "work": "11544",
+            "col": "1116C",
+            "find": "curiositate per\nlustrans simul",
+            "replace": "curiositate perlustrans\nsimul",
+            "why": "Line-end break: s262 prints per / lustrans over two lines, the 1880 copies per-/lustrans with the hyphen. One word; letters unchanged. Coordinator's ruling 2026-12-25."
+        },
+        {
+            "work": "11544",
+            "col": "1123A",
+            "find": "momentaneis alter nationibus",
+            "replace": "momentaneis alternationibus",
+            "why": "A gap inside one word on the plate (alter nationi-bus); there is no such pair of words. Letters unchanged. Coordinator's ruling 2026-12-25."
+        }
+    ]
+}

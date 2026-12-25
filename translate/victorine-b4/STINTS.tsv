@@ -1,0 +1,4 @@
+stint	chunks	parts	cols	words	cut_at	note
+S13	0000-0004	Title, Prologue, Tractatus I ch. I-XXI	1115C-1131C	6193	0004|0005: between CAPUT XXI and CAPUT XXII (a chapter boundary; CAPUT XXII opens 1131D)	chapter boundary, no cut inside a chapter; Tr I ch. XXI ends 1131C
+S14	0005-0009	Tractatus I ch. XXII-XXXVI	1131D-1144C	5275	0009|0010: between CAPUT XXXVI and CAPUT XXXVII (chapter boundary; XXXVII opens 1144D)	chapter boundary; chunk 0009 ends within col 1144C with the end of ch. XXXVI
+S15	0010-0015	Tractatus I ch. XXXVII; Tractatus II whole (VII ch.); Tractatus III whole (VIII ch.)	1144D-1160B	5973	end of work (ends 1160B, neque fota eleo (Isa. I))	S15 takes over Tr I ch. XXXVII (926w in chunk 0010 with Tr II ch. I): the alternative cut at the head of TRACTATUS SECUNDUS would give 6193 / 6201 / 5047 words and falls inside chunk 0010, which the chunker will not split; balance 6193 / 5275 / 5973 chosen (RULING 6)

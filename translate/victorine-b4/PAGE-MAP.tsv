@@ -1,0 +1,5 @@
+copy	file	pdf_page_formula	pdf_page_for_col_1115	corners_read	note
+s262 (1855, THE CONTROL: our file follows it)	raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf	(odd col+127)/2	621	1115/1116 (p621), 1137/1138 (p632), 1159/1160 (p643): all three read	1-bit JBIG2 (600 ppi source); renders raw/scans/victorine-b4/s262/c<odd>.png at 300 dpi. 1115 and 1159 carry the running head RICHARDI S. VICTORIS OPP. PARS II. - THEOLOGICA; 1137 DE STATU INTERIORIS HOMINIS. - TRACT. I.
+u0196 (1880, cleanest)	raw/scans/pl196/w-u0196/patrologiaecursu0196mign.pdf	(odd col+45)/2	580	1115/1116 (p580), 1137/1138 (p591), 1159/1160 (p602): all three read	JPX colour + 1-bit mask; renders .../u0196/
+g104 (1880, Google scan)	raw/scans/pl196/patrologiaecurs104unkngoog.pdf	(odd col+41)/2	578	1115/1116 (p578), 1137/1138 (p589), 1159/1160 (p600): all three read	renders .../g104/
+cur (1880)	raw/scans/pl196/w-cur196mign/patrologiaecur196mign.pdf	(odd col+41)/2	578	1115/1116 (p578), 1137/1138 (p589), 1159/1160 (p600): all three read	renders .../cur/
