@@ -1,0 +1,3 @@
+# NOTE: whole-text letter coverage is partial (see SETUP.md section 4): items below are the ones that the sweep and the eye left open. The stint reads every page at the plate anyway and files further spots in its own cruces file.
+work	col	TEI_reads	plate_copies_read	verdict	what_the_stint_must_do
+11541 (B8)	1207C-1224D	-	s262 + u0196, g104, cur read	NONE OPEN	Sweep flags were OCR noise, apart from the printing differences listed in SETUP.md. 325 words in this work are confirmed by no OCR copy (OCR failure, not disagreement): the stint reads them at the plate in the page pass.

@@ -1,0 +1,4 @@
+# NOTE: whole-text letter coverage is partial (see SETUP.md section 4): items below are the ones that the sweep and the eye left open. The stint reads every page at the plate anyway and files further spots in its own cruces file.
+work	col	TEI_reads	plate_copies_read	verdict	what_the_stint_must_do
+11074 (B2)	0993B	quae sunt in praecepto et voto	u0176, g05, u176: "praecepta"	D	Three Garnier copies agree against the TEI; TEI follows a printing not on disk. praecepta (neuter plural: "things that are in precepts and vow") also construes. Do not patch. Translate from the plate reading if the page-by-page read confirms praecepta, and say so in a crux.
+11060 (B5)	0405B	note (50*)	g135 and g37	DONE	The one foot note of the nine works, injected as [cn: * | ...]. The English needs a translated [nt: ...] at the same point (asterisk layer).

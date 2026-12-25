@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11090, applied by chunk-work.mjs BEFORE the transform. 2026-12-24 Victorine tier B setup (translate/victorine-b1/SETUP.md): title blocks from the plate (RULING 4 of victorine-a) and plate-vs-TEI letter fixes listed in SETUP.md. Letter differences that are only printing differences (TEI follows an earlier printing than the scans on disk for PL175/176) are NOT patched: see SETTLE files.",
+    "patches": [
+        {
+            "work": "11090 Hugh, Soliloquium de arrha animae (PL 176)",
+            "col": "0951",
+            "find": "<head>PROLOGUS.</head>",
+            "replace": "<head type=\"book-title\">SOLILOQUIUM DE ARRHA ANIMAE.</head>\n        <head>PROLOGUS.</head>",
+            "why": "PLATE p951/952 (u0176, g05, u176): the full-width title SOLILOQUIUM DE ARRHA ANIMÆ. stands above PROLOGUS.; the TEI has only the second heading (SOLILOQUIUM DE ARRHA ANIMAE. Interlocutores sunt homo et anima.) after the prologue, and keeps it."
+        }
+    ]
+}

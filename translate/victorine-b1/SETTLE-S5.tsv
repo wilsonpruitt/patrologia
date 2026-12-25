@@ -1,0 +1,4 @@
+# NOTE: whole-text letter coverage is partial (see SETUP.md section 4): items below are the ones that the sweep and the eye left open. The stint reads every page at the plate anyway and files further spots in its own cruces file.
+work	col	TEI_reads	plate_copies_read	verdict	what_the_stint_must_do
+11540 (B7)	1160D	Beatus vir qui non abiit	s262 OCR "Beati"; 1880 copies lack the word in OCR	?	OCR only; look at the plate. Not a confirmed difference.
+11540 (B7)	all	-	-	NOTE	329 words confirmed by no OCR copy; the stint reads every page at the plate.

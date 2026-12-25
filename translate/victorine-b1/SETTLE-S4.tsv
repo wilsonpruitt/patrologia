@@ -1,0 +1,6 @@
+# NOTE: whole-text letter coverage is partial (see SETUP.md section 4): items below are the ones that the sweep and the eye left open. The stint reads every page at the plate anyway and files further spots in its own cruces file.
+work	col	TEI_reads	plate_copies_read	verdict	what_the_stint_must_do
+11533 (B1)	1194C	relinquit	s262: relinquit; u0196, g104, cur: reliquit	PRINTING DIFFERENCE	TEI follows the 1855 printing (s262). Not patched. Translate relinquit.
+11533 (B1)	1194C	quonam	s262: quonam; 1880 copies: quoniam	PRINTING DIFFERENCE	Same. Not patched; quonam is not a Latin word, the sense is quoniam: the stint should say so in a crux, as a plate reading of the 1855 printing.
+11533 (B1)	1194D	diei de peccato patris	all four copies: dici	P (patched)	data/tei-patches/11533.json. Done, no further action.
+11538 (B6)	all	-	s262 + three 1880 copies	NONE OPEN	243 words confirmed by no copy (OCR); read at the plate in the page pass.

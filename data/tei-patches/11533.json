@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11533, applied by chunk-work.mjs BEFORE the transform. 2026-12-24 Victorine tier B setup (translate/victorine-b1/SETUP.md): title blocks from the plate (RULING 4 of victorine-a) and plate-vs-TEI letter fixes listed in SETUP.md. Letter differences that are only printing differences (TEI follows an earlier printing than the scans on disk for PL175/176) are NOT patched: see SETTLE files.",
+    "patches": [
+        {
+            "work": "11533 Richard, De differentia peccati mortalis et venialis (PL 196)",
+            "col": "1194D",
+            "find": "poterat diei de peccato patris",
+            "replace": "poterat dici de peccato patris",
+            "why": "PLATE (PL196 1855 Petit-Montrouge printing, whose line breaks our TEI follows: Google s262; corners 1193/1194; and the three 1880 Garnier copies u0196, g104, cur): the line reads \"poterat dici de peccato patris\". Our TEI has the non-word diei. Digitisation slip; no [sic:]."
+        }
+    ]
+}

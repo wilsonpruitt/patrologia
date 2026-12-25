@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11060, applied by chunk-work.mjs BEFORE the transform. 2026-12-24 Victorine tier B setup (translate/victorine-b1/SETUP.md): title blocks from the plate (RULING 4 of victorine-a) and plate-vs-TEI letter fixes listed in SETUP.md. Letter differences that are only printing differences (TEI follows an earlier printing than the scans on disk for PL175/176) are NOT patched: see SETTLE files.",
+    "patches": [
+        {
+            "work": "11060 Hugh, De quinque septenis (PL 175)",
+            "col": "0405B",
+            "find": "<head>CAP. I.-- <hi>Quaenam sint quinque septena in sacra Scriptura contenta.</hi> </head>",
+            "replace": "<head type=\"book-title\">DE QUINQUE SEPTENIS SEU SEPTENARIIS</head>\n<head type=\"book-title\">OPUSCULUM</head>\n        <head>CAP. I.-- <hi>Quaenam sint quinque septena in sacra Scriptura contenta.</hi> </head>",
+            "why": "PLATE p405/406 (g135, g37; corners 405/406 read): the full-width title DE QUINQUE SEPTENIS SEU SEPTENARIIS / OPUSCULUM (no full stops) stands above Cap. I and is missing from the TEI."
+        }
+    ]
+}

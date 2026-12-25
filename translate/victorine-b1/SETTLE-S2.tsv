@@ -1,0 +1,5 @@
+# NOTE: whole-text letter coverage is partial (see SETUP.md section 4): items below are the ones that the sweep and the eye left open. The stint reads every page at the plate anyway and files further spots in its own cruces file.
+work	col	TEI_reads	plate_copies_read	verdict	what_the_stint_must_do
+11090 (B9)	0958B	ista concedi debuerunt	u0176, g05, u176: "concedit"	D	The three Garnier 1879/80 copies print concedit; TEI has concedi, which construes (passive infinitive). Our TEI follows a printing not on disk. Do NOT patch; read concedi as the text, name the divergence in the crux file only if a witness of the 1854 printing is found. Look at the three crops again before ruling.
+11090 (B9)	0958C	amore sponsi tui gloriari	u0176, g05, u176: "sponse" (printed as seen, no ligature)	D	Three copies agree against the TEI. sponse tui is not construable as printed; probably a misprint of sponsi or an ae-ligature misread. Look at the sort at 400 dpi; no patch until read. Translate from sponsi tui and note the doubt.
+11090 (B9)	0956B	(imminuat)	all three: "im-|minuat" across the line break	NOT A DIFFERENCE	hyphen break, TEI imminuat is right. Recorded to stop a re-check.

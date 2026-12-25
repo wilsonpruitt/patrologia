@@ -1,0 +1,92 @@
+{
+  "workIdno": 6020,
+  "textIdno": 11060,
+  "title": "De V septenis",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "series": "pl",
+  "volume": 175,
+  "colFirst": "0405B",
+  "colLast": "0414A",
+  "sourceWords": 3482,
+  "sourceNotes": 11,
+  "sourcePbMarks": 32,
+  "chunkCount": 3,
+  "chunks": [
+    {
+      "workIdno": 6020,
+      "textIdno": 11060,
+      "work": "De V septenis",
+      "authors": [
+        "Hugo de S. Victore"
+      ],
+      "series": "pl",
+      "volume": 175,
+      "chunk": 0,
+      "chunkCount": 3,
+      "colContext": "0405B",
+      "colFirst": "0405B",
+      "colLast": "0407C",
+      "heads": [
+        "CAP. I.-- *Quaenam sint quinque septena in sacra Scriptura contenta.*",
+        "CAP. II.-- *Quantam perniciem homini inferant septem vitia mortalia.*"
+      ],
+      "words": 963,
+      "noteCount": 1,
+      "incipit": "DE QUINQUE SEPTENIS SEU SEPTENARIIS OPUSCULUM ## CAP."
+    },
+    {
+      "workIdno": 6020,
+      "textIdno": 11060,
+      "work": "De V septenis",
+      "authors": [
+        "Hugo de S. Victore"
+      ],
+      "series": "pl",
+      "volume": 175,
+      "chunk": 1,
+      "chunkCount": 3,
+      "colContext": "0407C",
+      "colFirst": "0407D",
+      "colLast": "0410C",
+      "heads": [
+        "CAP. III.-- *Quibus sancti Spiritus donis tres primae Dominicae orationis petitiones respondeant: et quibus vitiis medeantur.*",
+        "CAP. IV.-- *Quibus item donis quatuor postremae petitiones accommodentur, et quibus malis remedium praestent.*"
+      ],
+      "words": 1206,
+      "noteCount": 6,
+      "incipit": "Sequuntur itaque septem petitiones contra septem vitia: quibus"
+    },
+    {
+      "workIdno": 6020,
+      "textIdno": 11060,
+      "work": "De V septenis",
+      "authors": [
+        "Hugo de S. Victore"
+      ],
+      "series": "pl",
+      "volume": 175,
+      "chunk": 2,
+      "chunkCount": 3,
+      "colContext": "0410C",
+      "colFirst": "0410D",
+      "colLast": "0414A",
+      "heads": [
+        "CAP. V.-- *De septem donis Spiritus sancti, seorsum.*"
+      ],
+      "words": 1318,
+      "noteCount": 4,
+      "incipit": "Scriptum est: Si enim vos cum sitis mali,"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/11060.tsv",
+    "rows": 1,
+    "injected": 1,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

@@ -57,3 +57,7 @@ The heaviest works on love go first, so that the glossary is made where the word
 - 2026-12-24: brief written; TEI for all nine checked on disk. Nothing started.
 - 2026-12-24: Wilson gave the go and ruled the love words. Setup opened.
 - 2026-12-24: `SETUP-BRIEF.md` written; setup agent (Sonnet) launched.
+- 2026-12-24: **SETUP DONE** (Sonnet, 0.19M; `SETUP.md`). 34 chunks, 38,118 words. Our PL 196 follows the 1855 printing (`s262` on disk); for PL 175/176 only the 1879/80 reprints are on disk. One foot note in all nine (B5, 405B). One text patch (B1 1194D *dici*). B9: 34 turns, already split.
+  ⚠ The letter check was partial: 500 flagged places, about half never looked at. Coordinator put all of them into `FLAGS-S1..S6.tsv`; the stints settle each on the page. Seen in the word-loss rows: no lost negative; real leads 11090 0954A *Ille* / *Hic* (three copies), 11538 1204B *unum* / *illum*.
+- **Coordinator on the RULINGS:** S-1 changed: where our file construes, keep it; where it does not and the reprint does, patch toward the reprint (R2 of tier A). S-2, S-3 YES. S-4: byline stays Migne's; the About says that Dumeige (1955) edited it as Ives's and that this is contested.
+- Stamping after the stints' patches, at integration. Round 1 = S1, S2, S3 (Opus): RUNNING.

@@ -1,0 +1,60 @@
+{
+  "workIdno": 6037,
+  "textIdno": 11077,
+  "title": "De laude charitatis",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "0969D",
+  "colLast": "0976D",
+  "sourceWords": 2671,
+  "sourceNotes": 16,
+  "sourcePbMarks": 26,
+  "chunkCount": 2,
+  "chunks": [
+    {
+      "workIdno": 6037,
+      "textIdno": 11077,
+      "work": "De laude charitatis",
+      "authors": [
+        "Hugo de S. Victore"
+      ],
+      "series": "pl",
+      "volume": 176,
+      "chunk": 0,
+      "chunkCount": 2,
+      "colContext": "0969D",
+      "colFirst": "0969D",
+      "colLast": "0971A",
+      "heads": [
+        "PROLOGUS."
+      ],
+      "words": 140,
+      "noteCount": 1,
+      "incipit": "Servo Christi Petro, H., gustare et videre quoniam"
+    },
+    {
+      "workIdno": 6037,
+      "textIdno": 11077,
+      "work": "De laude charitatis",
+      "authors": [
+        "Hugo de S. Victore"
+      ],
+      "series": "pl",
+      "volume": 176,
+      "chunk": 1,
+      "chunkCount": 2,
+      "colContext": "0971A",
+      "colFirst": "0971B",
+      "colLast": "0976D",
+      "heads": [
+        "DE LAUDE CHARITATIS."
+      ],
+      "words": 2534,
+      "noteCount": 15,
+      "incipit": "Tam multos jam laudatores charitas habuisse cognoscitur, ut"
+    }
+  ]
+}

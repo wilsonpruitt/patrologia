@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11074, applied by chunk-work.mjs BEFORE the transform. 2026-12-24 Victorine tier B setup (translate/victorine-b1/SETUP.md): title blocks from the plate (RULING 4 of victorine-a) and plate-vs-TEI letter fixes listed in SETUP.md. Letter differences that are only printing differences (TEI follows an earlier printing than the scans on disk for PL175/176) are NOT patched: see SETTLE files.",
+    "patches": [
+        {
+            "work": "11074 Hugh, De artificio meditandi (PL 176)",
+            "col": "0993B",
+            "find": "<head>De artificio meditandi</head>",
+            "replace": "<head type=\"book-title\">DE MEDITANDO SEU MEDITANDI ARTIFICIO</head>\n<head type=\"book-title\">OPUSCULUM AUREUM.</head>",
+            "why": "PLATE p993/994 (u0176, g05, u176, corners read): the full-width title block is DE MEDITANDO SEU MEDITANDI ARTIFICIO / OPUSCULUM AUREUM. (no full stop after ARTIFICIO, one after AUREUM). Replaces the Corpus Corporum head, which echoes only a modern short title (RULING 4 of victorine-a: title block from the plate; head type=book-title as 11513)."
+        }
+    ]
+}

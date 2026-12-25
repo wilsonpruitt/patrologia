@@ -36,3 +36,12 @@ Never a shared file; never run `chunk-work`, `inject-plate-notes` or `mark-sente
 
 ## At the end
 `## TERMS` at the foot of each cruces file: Latin to English as used, ⚑ where it may clash. Report: chunks; pages with corners read; notes; SETTLE table; patches; markers with reasons; negation counts both sides; speaker turns both sides (B9); cruces that need a person; tokens used, if you can see them. Final reply at most 40 lines. Finish the range.
+
+## Added after setup (coordinator, 2026-12-24; binds, over the lines above where they differ)
+- **Images:** `raw/scans/victorine-b1/<copy>/c<odd column>.png` (300 dpi). Copies: `pl196-s262` (1855, **our file follows it: read it first**, 1-bit), `pl196-u0196` (1880, the cleanest), `pl196-g104`, `pl196-cur`; `pl176-u0176`, `pl176-g05`, `pl176-u176`; `pl175-g135`, `pl175-g37`. PDFs for a closer crop: `PAGE-MAP.tsv`.
+- **The letter check before you was partial.** `FLAGS-S<N>.tsv` holds every place where the OCR of two copies differs from our file, or a negative was not confirmed; about half were never looked at. Most are noise (*hoe* = *hoc*, a hyphen, a roman numeral). Settle EVERY row on the page and give the count and the real ones in your report. `SETTLE-S<N>.tsv` is the short list of open spots.
+- **Printings.** PL 196: 1855 = our file; the 1880 copies are a corrected reprint, so a difference there is a printing variant. PL 175/176: only 1879/80 reprints are on disk, our file follows another printing.
+  Rule for both: our file construes: keep it, one crux line for the variant. Our file does NOT construe and the reprint does: follow the reprint and file a pending patch (PL 196: only if s262 itself differs from our file; if s262 prints our file's form, that is Migne's own: `[sic:]` or `[cj:]`, the 1880 reading named in the crux). No `[sic:]` in PL 175/176 works unless a reprint on disk prints the same form.
+- No foot notes in your works, except the one in B5 (S6): `[cn: * | ...]` needs a translated `[nt: ...]`.
+- `## ` heads and the title line above them are translated too. The Latin is NOT stamped yet: no ⟦s⟧ or ⟦p⟧ ids; keep the paragraphs one for one.
+- B6 byline: Migne's (Richard). The doubt goes in the About, not in the text.

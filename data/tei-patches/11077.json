@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11077, applied by chunk-work.mjs BEFORE the transform. 2026-12-24 Victorine tier B setup (translate/victorine-b1/SETUP.md): title blocks from the plate (RULING 4 of victorine-a) and plate-vs-TEI letter fixes listed in SETUP.md. Letter differences that are only printing differences (TEI follows an earlier printing than the scans on disk for PL175/176) are NOT patched: see SETTLE files.",
+    "patches": [
+        {
+            "work": "11077 Hugh, De laude charitatis (PL 176)",
+            "col": "0969D",
+            "find": "<head>PROLOGUS.</head>",
+            "replace": "<head type=\"book-title\">DE LAUDE CHARITATIS</head>\n        <head>PROLOGUS.</head>",
+            "why": "PLATE p969/970 (u0176, g05, u176): the title DE LAUDE CHARITATIS (no full stop) stands above PROLOGUS. and is missing from the TEI; the second head DE LAUDE CHARITATIS. at 0971A (treatise proper) is in the TEI and is kept."
+        }
+    ]
+}

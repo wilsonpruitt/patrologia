@@ -1,0 +1,4 @@
+# NOTE: whole-text letter coverage is partial (see SETUP.md section 4): items below are the ones that the sweep and the eye left open. The stint reads every page at the plate anyway and files further spots in its own cruces file.
+work	col	TEI_reads	plate_copies_read	verdict	what_the_stint_must_do
+11077 (B4)	all	-	-	NONE OPEN	no spot left open in B4. Sweep flags on PL176 pages were all OCR noise (ae/e, c/e, hyphen cuts).
+11071 (B3)	all	-	-	NONE OPEN	no spot left open in B3.

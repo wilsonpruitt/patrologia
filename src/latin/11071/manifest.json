@@ -1,0 +1,60 @@
+{
+  "workIdno": 6031,
+  "textIdno": 11071,
+  "title": "De amore sponsi ad sponsam",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "0987B",
+  "colLast": "0994A",
+  "sourceWords": 2440,
+  "sourceNotes": 10,
+  "sourcePbMarks": 24,
+  "chunkCount": 2,
+  "chunks": [
+    {
+      "workIdno": 6031,
+      "textIdno": 11071,
+      "work": "De amore sponsi ad sponsam",
+      "authors": [
+        "Hugo de S. Victore"
+      ],
+      "series": "pl",
+      "volume": 176,
+      "chunk": 0,
+      "chunkCount": 2,
+      "colContext": "0987B",
+      "colFirst": "0987B",
+      "colLast": "0989B",
+      "heads": [
+        "De amore sponsi ad sponsam"
+      ],
+      "words": 679,
+      "noteCount": 1,
+      "incipit": "Ibo mihi ad montem Myrrhae, et ad colles"
+    },
+    {
+      "workIdno": 6031,
+      "textIdno": 11071,
+      "work": "De amore sponsi ad sponsam",
+      "authors": [
+        "Hugo de S. Victore"
+      ],
+      "series": "pl",
+      "volume": 176,
+      "chunk": 1,
+      "chunkCount": 2,
+      "colContext": "0989B",
+      "colFirst": "0989C",
+      "colLast": "0994A",
+      "heads": [
+        "De amore sponsi ad sponsam (cont.)"
+      ],
+      "words": 1771,
+      "noteCount": 9,
+      "incipit": "Loquar, inquit, sponsae meae. Duobus modis loquitur Deus"
+    }
+  ]
+}

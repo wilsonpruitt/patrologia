@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11540, applied by chunk-work.mjs BEFORE the transform. 2026-12-24 Victorine tier B setup (translate/victorine-b1/SETUP.md): title blocks from the plate (RULING 4 of victorine-a) and plate-vs-TEI letter fixes listed in SETUP.md. Letter differences that are only printing differences (TEI follows an earlier printing than the scans on disk for PL175/176) are NOT patched: see SETTLE files.",
+    "patches": [
+        {
+            "work": "11540 Richard, De potestate ligandi et solvendi (PL 196)",
+            "col": "1159C",
+            "find": "<head>CAPUT PRIMUM.</head>",
+            "replace": "<head type=\"book-title\">TRACTATUS</head>\n<head type=\"book-title\">DE POTESTATE LIGANDI ET SOLVENDI.</head>\n         <head>CAPUT PRIMUM.</head>",
+            "why": "PLATE p1159/1160 (s262 and the 1880 copies): TRACTATUS / DE POTESTATE LIGANDI ET SOLVENDI. in two lines, mid-page, above CAPUT PRIMUM; missing from the TEI."
+        }
+    ]
+}
