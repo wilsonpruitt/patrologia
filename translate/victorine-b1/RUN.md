@@ -85,3 +85,6 @@ The heaviest works on love go first, so that the glossary is made where the word
 - 2026-12-24, beside R2: 18 TEI patches merged into `data/tei-patches/` (each find string matches once; NOT yet re-chunked); plate reads of all nine spliced into `data/plate-reads.json`; nine DRAFT Abouts in `ABOUT-DRAFTS.json` (not yet in `data/work-about.json`).
   ⬜ Found: Hugh's live bio ends "The present piece is a short exposition of the Magnificat", wrong on every other page of his; to drop with Wilson's OK.
 - **NEXT after R2:** coordinator reads the changes → re-chunk the seven patched works, stamp all nine, align → verify, plate-gate → blind reads A (Hugh) and B (Richard) → fixes → build.
+- **R2 HARMONISED** (0.38M; `HARMONISE-R2.md`, GLOSSARY § R2; 75 changes, 16 of sense). Coordinator went through all of them: accepted, 1202D *nil poenae* "no pain" included.
+- **INTEGRATED (coordinator):** 18 patches in, 7 works re-chunked (boundaries unchanged), all nine stamped (128 paragraphs, 2,080 sentences; 125 align by sentence, 3 of 11541 as paragraphs); verify OK, plate-gate OK ×9 (0951 *Hameris levae* seen by the coordinator on two copies). ⛔ **THE LATIN IS STAMPED: do not re-chunk these nine.**
+- **Blind reads A (Hugh) and B (Richard)** (Opus): RUNNING. Spent before them: 0.19 setup + 2.29 stints + 0.69 harmonise = **3.17M**.
