@@ -18,7 +18,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 |---|---|---|---|---|---|
 | B14 | 0.16 + 0.20 | 1.69 | 0.36 | 0.29 | **2.70** |
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
-| B16 | 0.16 | | | | |
+| B16 | 0.16 | 2.13 | | | |
 | B17 | 0.13 | | | | |
 | B18 | 0.28 | | | | |
 
@@ -54,3 +54,5 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B16 S26 DONE** (0.56M; 0010-0015; 6 `[cj:]`, 6 `[sic:]`, 1 `[var:]`; 5 patches, accepted, at integration: 0658B *diaboli* was missing from our file, and setup had called it a reprint variant). Coordinator read the first half of 0012: right. Rulings for the harmoniser: "sprout" in 0009 (0646C and the list) and 0003 (0628B); 0641B "kingdom of heaven"; 0653B `[cj: *per fidem radicat*; read *per fidem radicat, per devotionem germinat*, "takes root through faith, sprouts through devotion"]`. **S27 (with S28's chunks, 0016-0023, to the end) RUNNING.**
 - **B17 S29 DONE** (0.51M; 0000-0005; 2 `[sic:]`, 2 `[cj:]`, 2 `[var:]`). Coordinator read 0001 and 0004 (halves): right; the Jewish case is put as strongly in English as in Latin. 0605A Hebrew: the 1855 plate has *bet*, seen by the coordinator (his earlier look was at the 1880 copy); patched in both columns. For the About: 0601A-0604D is Andrew reporting the Jews; harsh places listed in S29's cruces. **S30 RUNNING.**
 - **B18 S34 DONE** (0.52M; 0000-0004; 4 `[sic:]`, 12 `[cj:]`, 1 `[var:]`; no patch: ours = b54 word for word). Coordinator read the second half of 0000 and all the `[cj:]`: right. *studium* "study" in this work: YES. 742B Hugh quotes "Varro in Periphysion": source not known (for the About and for the Hugh-Eriugena thread). **S35 RUNNING.** Spent so far on the bundle: 8.7M.
+- **B16 S27 (with S28) DONE** (0.56M; 0016-0023, to the end; 7 `[sic:]`, 5 `[cj:]`, 1 `[var:]`, 1 `[d:]`). **All 24 chunks translated; stints 2.13M.** Coordinator read the end of 0023: right, and beautiful. Markers CONFIRMED (*vilitas* 0669D probable). All stints' patches are in (14; two of points left out); 0646B `[sic: *dediceritis*]` set. Further rulings for the harmoniser: (a) three dwellings in Books II-IV against five in Book I: crux, for the About. (b) *distinguere*: one rule. (c) *aestus, statio, mereri*: S27's exceptions stand if the passages need them. (d) 11073's formulas alike. (e) coverage of 11072 may now be called full: the stints read every page.
+- **B16 harmonise (Opus): RUNNING.**

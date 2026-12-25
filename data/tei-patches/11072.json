@@ -126,6 +126,104 @@
             "find": "Quam, etc.\n\n</LACUNA>",
             "replace": "Quam, etc.\n",
             "why": "closes the LACUNA tag opened at 0680C; text unchanged."
+        },
+        {
+            "work": "11072",
+            "col": "0632C",
+            "find": "a spiritualibus spiritualibus spirituali",
+            "replace": "a spiritualibus spirituali",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (stint S24): the word once"
+        },
+        {
+            "work": "11072",
+            "col": "0631D",
+            "find": "contignus",
+            "replace": "contiguus",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S24)"
+        },
+        {
+            "work": "11072",
+            "col": "0630D",
+            "find": "et quod ab initio.",
+            "replace": "et quod ab initio",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S24): no stop"
+        },
+        {
+            "work": "11072",
+            "col": "0642A",
+            "find": "red\nduntur",
+            "replace": "redduntur",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S25): one word over a line end"
+        },
+        {
+            "work": "11072",
+            "col": "0644D",
+            "find": "repotisset",
+            "replace": "repetisset",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S25)"
+        },
+        {
+            "work": "11072",
+            "col": "0646B",
+            "find": "dediceretis",
+            "replace": "dediceritis",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S25)"
+        },
+        {
+            "work": "11072",
+            "col": "0658B",
+            "find": "Invidia est dum ipso",
+            "replace": "Invidia diaboli est dum ipso",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S26): a word lost in our file"
+        },
+        {
+            "work": "11072",
+            "col": "0654C",
+            "find": "amplius extra",
+            "replace": "amplius exire",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S26)"
+        },
+        {
+            "work": "11072",
+            "col": "0656A",
+            "find": "in se tomuissent",
+            "replace": "in se tumuissent",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S26)"
+        },
+        {
+            "work": "11072",
+            "col": "0658A",
+            "find": "aut supernonere eis",
+            "replace": "aut superponere eis",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S26)"
+        },
+        {
+            "work": "11072",
+            "col": "0647D",
+            "find": "Job testatur - Mare",
+            "replace": "Job testatur: Mare",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S26)"
+        },
+        {
+            "work": "11072",
+            "col": "0675B",
+            "find": "mundantium",
+            "replace": "inundantium",
+            "why": "PLATE b54 (1854) and u0176, read enlarged (S27)"
+        },
+        {
+            "work": "11072",
+            "col": "0662A",
+            "find": "ad nuptias. Regis",
+            "replace": "ad nuptias Regis",
+            "why": "PLATE b54 and u0176: no stop (stint S27)"
+        },
+        {
+            "work": "11072",
+            "col": "0642D",
+            "find": "<head>CAP IX.",
+            "replace": "<head>CAP. IX.",
+            "why": "PLATE b54: CAP. IX. (stint S25)"
         }
     ]
 }
