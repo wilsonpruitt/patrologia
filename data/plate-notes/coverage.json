@@ -15,6 +15,22 @@
  "rule": "Do NOT retrofit the completed corpus (Wilson, 2026-08-18) — recover notes for NEW works at chunking time. Shipping new works is the funding lever; retrofits are invisible to a reader. Correctness gates are unaffected by this. | 2026-08-19 (Wilson): the plate spot check is PART OF CHUNKING. Every newly chunked work gets 1 page read at the plate (2 where a work division falls mid-page, since notes sit mid-page there) before it is translated. A checked zero is recorded coverage \"spot\"; notes found are recovered to <idno>.tsv and the work re-chunked so inject-plate-notes places them. Never inherit a sibling book's zero: PL 113 rests on 19 pages across 4 books and PL 114 on 8, and it is the work in hand that ships.",
  "works": [
   {
+   "idno": "11529",
+   "series": "pl",
+   "volume": 196,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 2,
+   "notes_placed": 2,
+   "columns": "0601A-0666A, all 33 plate sheets (PDF p352-384 of s262) read whole at native size in four crops each, 2026-12-25",
+   "method": "2026-12-25 Victorine bundle run 17 setup (translate/victorine-b8/SETUP.md, PASS-LOG.md): every sheet, both columns, read at 300 dpi in quarter-column crops against the TEI (control s262, 1855; u0196, g104, cur vote); two foot notes found, both Migne's own: (2) at the foot of 603 (source reference for the Jerome extract) and (3*) 'Hic deest aliquid.' at the foot of 659; keys are ABSENT from the TEI and re-inserted by anchor. No note keyed (1) exists in the work: the printed sequence begins at (2) (SETUP.md RULING). Nothing at the foot of the other 31 sheets.",
+   "data": "data/plate-notes/11529.tsv",
+   "verified": "2026-12-25",
+   "sequence_gaps_documented": [
+    1
+   ]
+  },
+  {
    "idno": "90001",
    "series": "pl",
    "volume": 129,

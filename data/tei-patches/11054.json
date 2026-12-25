@@ -5,8 +5,8 @@
             "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
             "col": "0029A",
             "find": "<head>QUORUM HAEC SUNT CAPITA:</head>",
-            "replace": "<head>ADNOTATIONES ELUCIDATORIAE IN PENTATEUCHON.</head>\n<head type=\"book-title\">QUORUM HAEC SUNT CAPITA:</head>",
-            "why": "PLATE p29 (g135, g37, u175, uv175): title block ADNOTATIONES ELUCIDATORIAE / IN PENTATEUCHON, / QUORUM HAEC SUNT CAPITA: ; the TEI keeps only the last line (RULING 4 of victorine-a)."
+            "replace": "<head>ADNOTATIONES ELUCIDATORIAE IN PENTATEUCHON, QUORUM HAEC SUNT CAPITA:</head>",
+            "why": "PLATE p29 (g135, g37, u175, uv175): title block ADNOTATIONES ELUCIDATORIAE / IN PENTATEUCHON, / QUORUM HAEC SUNT CAPITA: ; the TEI keeps only the last line (RULING 4 of victorine-a). One head with the printed lines joined, in the printed order (coordinator, as 11084)."
         },
         {
             "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",

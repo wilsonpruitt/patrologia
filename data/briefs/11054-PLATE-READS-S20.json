@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S20, Victorine bundle B14, 11054, chunks 0000-0005. All copies on disk are the 1879 reprint; our file follows another printing. g37 and u175 were opened by eye only at the marker sites (crops).",
+  "series": "pl",
+  "volume": 175,
+  "scan": "raw/scans/victorine-b5/g135 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b5/g37, u175 (crops at marker sites; OCR for the rest)",
+  "page_map": "translate/victorine-b5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0029A",
+      "to": "0030B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c29",
+      "source": "g135 c29.png read whole width by eye, corners 29/30 read; every word also compared by script with the OCR of g135, g37, u175, uv175, and each place where three copies differ from our file looked at",
+      "found": "29A-30B. Title in three lines, then the list, then CAP. I. The key (24) is NOT on this page. stellulla; quinque ; τευΧος,; verum (30A); sapientis antiquorum; full stop after vili portione. Note (20)."
+    },
+    {
+      "from": "0031A",
+      "to": "0032D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c31",
+      "source": "g135 c31.png read whole width by eye, corners 31/32 read; every word also compared by script with the OCR of g135, g37, u175, uv175, and each place where three copies differ from our file looked at",
+      "found": "31A-32D. eorumdem; Aristarchus; Pythagoram (21); progessionibus (32C). Note (21)."
+    },
+    {
+      "from": "0033A",
+      "to": "0034D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c33",
+      "source": "g135 c33.png read whole width by eye, corners 33/34 read; every word also compared by script with the OCR of g135, g37, u175, uv175, and each place where three copies differ from our file looked at",
+      "found": "33A-34D. figuravitam, adesse suum, qui ad comparationem, opportuit, estimaverunt, eadem capacitatem, informi potest dici, nomine terræ appellantur, volontate, qui fuit. Notes (22), (23), (24); (24) keyed on the head of CAP. VI, col 34."
+    },
+    {
+      "from": "0035A",
+      "to": "0036D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c35",
+      "source": "g135 c35.png read whole width by eye, corners 35/36 read; every word also compared by script with the OCR of g135, g37, u175, uv175, and each place where three copies differ from our file looked at",
+      "found": "35A-36D. igne naturæ; tantam relucent; Tria autem; tristiam. Notes (25), (26)."
+    },
+    {
+      "from": "0037A",
+      "to": "0038D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c37",
+      "source": "g135 c37.png read whole width by eye, corners 37/38 read; every word also compared by script with the OCR of g135, g37, u175, uv175, and each place where three copies differ from our file looked at",
+      "found": "37A-38D. bestiali et stultitia; Dominium; supraprositæ (38A); Quam produxerant aquæ and Non enim pluerat Deus in roman. Note (27)."
+    },
+    {
+      "from": "0039A",
+      "to": "0040D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c39",
+      "source": "g135 c39.png read whole width by eye, corners 39/40 read; every word also compared by script with the OCR of g135, g37, u175, uv175, and each place where three copies differ from our file looked at",
+      "found": "39A-40D. et unum prohibuit (no solum); Vel sexto, die sicut; argumentum. No note."
+    },
+    {
+      "from": "0041A",
+      "to": "0042D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c41",
+      "source": "g135 c41.png read whole width by eye, corners 41/42 read; every word also compared by script with the OCR of g135, g37, u175, uv175, and each place where three copies differ from our file looked at",
+      "found": "41A-42D. Nota, Dominus, affirmavit; misericordia Dei ? No printed A, B, C beside the upper half of col 41. Note (28)."
+    },
+    {
+      "from": "0043A",
+      "to": "0044A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c43",
+      "source": "g135 c43.png read whole width by eye, corners 43/44 read; every word also compared by script with the OCR of g135, g37, u175, uv175, and each place where three copies differ from our file looked at",
+      "found": "43A-44A (the rest of 44 is S21's). Semem tuum; ibi. Emisit eum; defecisse. Emittamus. Note (29); note (30) is S21's."
+    }
+  ]
+}
