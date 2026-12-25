@@ -1,0 +1,1122 @@
+[
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0703",
+  "find": "<head>LIBER PRIMUS</head>",
+  "replace": "<head>DE VANITATE MUNDI ET RERUM TRANSEUNTIUM USU LIBRI QUATUOR,</head>\n<p><hi>In quorum duobus collocutores signatos inveni singulis litteris D I, quibus docens et interrogans satis indicantur intelligendi.</hi></p>\n        <head>LIBER PRIMUS</head>",
+  "why": "PLATE p703 (b54 1854; u0176, g05 agree): full-width title DE VANITATE MUNDI / ET / RERUM TRANSEUNTIUM USU / LIBRI QUATUOR, then an italic argument naming the speakers' letters D and I, stand above LIBER PRIMUS; the TEI has only the book head. The title is the section head (without a plain head before the first ## the page builder drops everything above it). Argument transcribed from b54 (docens, interrogans) with the printed gaps kept as printed: b54 prints a gap between D and I; all four copies print sianatos (broken g) for signatos - see FLAGS-S10.tsv."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0704",
+  "find": "<div3 moved_from_p=\"true\">\n            <head>I.</head>\n          <p>\n Vere nunc",
+  "replace": "<p>\nI. Vere nunc",
+  "why": "PLATE (b54): this I. is the speaker label of a turn (Book I, I. Vere nunc fateor), set in the line like every other D./I.; the TEI made it a section head (div3/head), which would print I. as a heading and split the dialogue. Label and text kept, only the markup changed; paragraph opened for the turn."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0704",
+  "find": "Deum in cunctis mirabilem invenis, omnes hoc\njam cognoverunt.</p>\n        </div3>",
+  "replace": "Deum in cunctis mirabilem invenis, omnes hoc\njam cognoverunt.</p>",
+  "why": "PLATE: closes the paragraph of the turn whose I. label was a div3 head (see previous patch); </div3> removed with its opening tag."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0717",
+  "find": "<div3 moved_from_p=\"true\">\n            <head>I.</head>\n          <p>\n Quomodo intrabimus",
+  "replace": "<p>\nI. Quomodo intrabimus",
+  "why": "PLATE (b54): this I. is the speaker label of a turn (Book II, I. Quomodo intrabimus), set in the line like every other D./I.; the TEI made it a section head (div3/head), which would print I. as a heading and split the dialogue. Label and text kept, only the markup changed; paragraph opened for the turn."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0717",
+  "find": "eo.  D. Ab alto\nexordio interrogationes tuae initium sumunt.\n</p>\n        </div3>",
+  "replace": "eo.  D. Ab alto\nexordio interrogationes tuae initium sumunt.\n</p>",
+  "why": "PLATE: closes the paragraph of the turn whose I. label was a div3 head (see previous patch); </div3> removed with its opening tag."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0703B",
+  "find": "re sic dileximus te? I. Quid vides, o\nhomo?  D. Ni",
+  "replace": "re sic dileximus te?</p>\n<p>I. Quid vides, o\nhomo?  D. Ni",
+  "why": "PLATE (b54, 0703B): turn 2 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0703B",
+  "find": " Quid vides, o\nhomo?  D. Nihil melius quam fugere. ",
+  "replace": " Quid vides, o\nhomo?</p>\n<p>D. Nihil melius quam fugere. ",
+  "why": "PLATE (b54, 0703B): turn 3 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0703B",
+  "find": " melius quam fugere. I. Non satis intelligo\nquid d",
+  "replace": " melius quam fugere.</p>\n<p>I. Non satis intelligo\nquid d",
+  "why": "PLATE (b54, 0703B): turn 4 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0703B",
+  "find": "sitan consolabor te.  D. Consurge,\net ascende, et a",
+  "replace": "sitan consolabor te.</p>\n<p>D. Consurge,\net ascende, et a",
+  "why": "PLATE (b54, 0703B): turn 5 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0703C",
+  "find": " posteriora futuris. I. Quando rem ipsam videro,\nd",
+  "replace": " posteriora futuris.</p>\n<p>I. Quando rem ipsam videro,\nd",
+  "why": "PLATE (b54, 0703C): turn 6 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0703C",
+  "find": " tu sic conturbaris.  D. Oculus carnis quanto\nsubli",
+  "replace": " tu sic conturbaris.</p>\n<p>D. Oculus carnis quanto\nsubli",
+  "why": "PLATE (b54, 0703C): turn 7 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705A",
+  "find": "difficultate videbo.\n<pb n=\"0705A\"/>\nD. Vides igitur mundum istum?",
+  "replace": "difficultate videbo.</p>\n<p><pb n=\"0705A\"/>\nD. Vides igitur mundum istum?",
+  "why": "PLATE (b54, 0705A): turn 9 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705A",
+  "find": "igitur mundum istum? I. Video et bene.\nNunquam tam",
+  "replace": "igitur mundum istum?</p>\n<p>I. Video et bene.\nNunquam tam",
+  "why": "PLATE (b54, 0705A): turn 10 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705A",
+  "find": "igenter\nconsideravi. D. Quid ergo tibi videtur? Qu",
+  "replace": "igenter\nconsideravi.</p>\n<p>D. Quid ergo tibi videtur? Qu",
+  "why": "PLATE (b54, 0705A): turn 11 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705A",
+  "find": "is est\nspecies ejus? I. Pulchra valde. Miror tale ",
+  "replace": "is est\nspecies ejus?</p>\n<p>I. Pulchra valde. Miror tale ",
+  "why": "PLATE (b54, 0705A): turn 12 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705A",
+  "find": "Miror tale opus Dei.\n D. Deum in cunctis mirabilem ",
+  "replace": "Miror tale opus Dei.</p>\n<p>D. Deum in cunctis mirabilem ",
+  "why": "PLATE (b54, 0705A): turn 13 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705A",
+  "find": "? Quid tibi videtur? I. Magnum quoque\nin his decor",
+  "replace": "? Quid tibi videtur?</p>\n<p>I. Magnum quoque\nin his decor",
+  "why": "PLATE (b54, 0705A): turn 14 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705A",
+  "find": "talia facere possit.  D. Si bene\n<pb n=\"0705B\"/>\nco",
+  "replace": "talia facere possit.</p>\n<p>D. Si bene\n<pb n=\"0705B\"/>\nco",
+  "why": "PLATE (b54, 0705A): turn 15 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705B",
+  "find": "nordinate admiraris. I. Quamvis multum\ncontra meam",
+  "replace": "nordinate admiraris.</p>\n<p>I. Quamvis multum\ncontra meam",
+  "why": "PLATE (b54, 0705B): turn 16 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705B",
+  "find": "iuturnior invenitur.  D. Primum\n<pb n=\"0705C\"/>\nde ",
+  "replace": "iuturnior invenitur.</p>\n<p>D. Primum\n<pb n=\"0705C\"/>\nde ",
+  "why": "PLATE (b54, 0705B): turn 17 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705C",
+  "find": "anta et\nqualia sunt. I. Magna et admiranda satis m",
+  "replace": "anta et\nqualia sunt.</p>\n<p>I. Magna et admiranda satis m",
+  "why": "PLATE (b54, 0705C): turn 18 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705C",
+  "find": "tu aliter existimas?  D. Prorsus\naliter existimo, e",
+  "replace": "tu aliter existimas?</p>\n<p>D. Prorsus\naliter existimo, e",
+  "why": "PLATE (b54, 0705C): turn 19 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705C",
+  "find": "que existimare volo.\n I. Non sum tam pertinax, quin",
+  "replace": "que existimare volo.</p>\n<p>I. Non sum tam pertinax, quin",
+  "why": "PLATE (b54, 0705C): turn 20 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705C",
+  "find": "libet, et sequar te.  D. \nRespice omnia, et conside",
+  "replace": "libet, et sequar te.</p>\n<p>D. \nRespice omnia, et conside",
+  "why": "PLATE (b54, 0705C): turn 21 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705C",
+  "find": " diligenter singula. I.\nRespicio et considero, et ",
+  "replace": " diligenter singula.</p>\n<p>I.\nRespicio et considero, et ",
+  "why": "PLATE (b54, 0705C): turn 22 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705C",
+  "find": "rare\nvelis exspecto. D. Quid vides? I. Navigantes\n",
+  "replace": "rare\nvelis exspecto.</p>\n<p>D. Quid vides? I. Navigantes\n",
+  "why": "PLATE (b54, 0705C): turn 23 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705C",
+  "find": "p>\n<p>D. Quid vides? I. Navigantes\nvideo in mari, ",
+  "replace": "p>\n<p>D. Quid vides?</p>\n<p>I. Navigantes\nvideo in mari, ",
+  "why": "PLATE (b54, 0705C): turn 24 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": "do laetitiam augere.\n D. Quid tibi videtur? I. Quid",
+  "replace": "do laetitiam augere.</p>\n<p>D. Quid tibi videtur? I. Quid",
+  "why": "PLATE (b54, 0705D): turn 25 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": ". Quid tibi videtur? I. Quid? nisi magnum\ngaudium,",
+  "replace": ". Quid tibi videtur?</p>\n<p>I. Quid? nisi magnum\ngaudium,",
+  "why": "PLATE (b54, 0705D): turn 26 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": "na) magna felicitas.  D. Istud ergo est, propter\nqu",
+  "replace": "na) magna felicitas.</p>\n<p>D. Istud ergo est, propter\nqu",
+  "why": "PLATE (b54, 0705D): turn 27 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": " mundus placet tibi. I. Et cur displicere\ndebeat i",
+  "replace": " mundus placet tibi.</p>\n<p>I. Et cur displicere\ndebeat i",
+  "why": "PLATE (b54, 0705D): turn 28 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": "icere\ndebeat ignoro.  D. Fige paulisper oculum, et ",
+  "replace": "icere\ndebeat ignoro.</p>\n<p>D. Fige paulisper oculum, et ",
+  "why": "PLATE (b54, 0705D): turn 29 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": "um dum videas finem. I. Persequor\neuntes, et quid ",
+  "replace": "um dum videas finem.</p>\n<p>I. Persequor\neuntes, et quid ",
+  "why": "PLATE (b54, 0705D): turn 30 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": "d sequatur exspecto. D. Quid vides?\n I. Timeo dice",
+  "replace": "d sequatur exspecto.</p>\n<p>D. Quid vides?\n I. Timeo dice",
+  "why": "PLATE (b54, 0705D): turn 31 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": "p>\n<p>D. Quid vides?\n I. Timeo dicere quod tamen ce",
+  "replace": "p>\n<p>D. Quid vides?</p>\n<p>I. Timeo dicere quod tamen ce",
+  "why": "PLATE (b54, 0705D): turn 32 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": "n celare non possum.  D. \nQuid igitur vides? I. Vid",
+  "replace": "n celare non possum.</p>\n<p>D. \nQuid igitur vides? I. Vid",
+  "why": "PLATE (b54, 0705D): turn 33 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0705D",
+  "find": " \nQuid igitur vides? I. Video undique nigrescere c",
+  "replace": " \nQuid igitur vides?</p>\n<p>I. Video undique nigrescere c",
+  "why": "PLATE (b54, 0705D): turn 34 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706A",
+  "find": "i, heu quid laudavi?\n D. Quid est? I. O miseri, qui",
+  "replace": "i, heu quid laudavi?</p>\n<p>D. Quid est? I. O miseri, qui",
+  "why": "PLATE (b54, 0706A): turn 35 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706A",
+  "find": "</p>\n<p>D. Quid est? I. O miseri, quid vobis cum m",
+  "replace": "</p>\n<p>D. Quid est?</p>\n<p>I. O miseri, quid vobis cum m",
+  "why": "PLATE (b54, 0706A): turn 36 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706B",
+  "find": "in pastum accipiunt.  D. Quid tibi videtur,\nquale e",
+  "replace": "in pastum accipiunt.</p>\n<p>D. Quid tibi videtur,\nquale e",
+  "why": "PLATE (b54, 0706B): turn 37 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706B",
+  "find": "st hoc opus hominum? I. Vanitas est, et vanitas\nva",
+  "replace": "st hoc opus hominum?</p>\n<p>I. Vanitas est, et vanitas\nva",
+  "why": "PLATE (b54, 0706B): turn 38 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706B",
+  "find": "t vanitas\nvanitatum.  D. Converte te nunc ad aliud,",
+  "replace": "t vanitas\nvanitatum.</p>\n<p>D. Converte te nunc ad aliud,",
+  "why": "PLATE (b54, 0706B): turn 39 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706B",
+  "find": "c ad aliud, et\nvide. I. Conversus sum, et video.  ",
+  "replace": "c ad aliud, et\nvide.</p>\n<p>I. Conversus sum, et video.  ",
+  "why": "PLATE (b54, 0706B): turn 40 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706B",
+  "find": "ersus sum, et video.  D. Quid vides? I.\nVideo homin",
+  "replace": "ersus sum, et video.</p>\n<p>D. Quid vides? I.\nVideo homin",
+  "why": "PLATE (b54, 0706B): turn 41 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706B",
+  "find": "p>\n<p>D. Quid vides? I.\nVideo homines pergentes vi",
+  "replace": "p>\n<p>D. Quid vides?</p>\n<p>I.\nVideo homines pergentes vi",
+  "why": "PLATE (b54, 0706B): turn 42 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706B",
+  "find": "orum, absque numero.  D. Unde putas\n<pb n=\"0706C\"/>",
+  "replace": "orum, absque numero.</p>\n<p>D. Unde putas\n<pb n=\"0706C\"/>",
+  "why": "PLATE (b54, 0706B): turn 43 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "unt, aut quo vadunt? I. Videtur quod homines\nde re",
+  "replace": "unt, aut quo vadunt?</p>\n<p>I. Videtur quod homines\nde re",
+  "why": "PLATE (b54, 0706C): turn 44 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "prospere incedentes. D. Quid tibi videtur?\n I. Stu",
+  "replace": "prospere incedentes.</p>\n<p>D. Quid tibi videtur?\n I. Stu",
+  "why": "PLATE (b54, 0706C): turn 45 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": ". Quid tibi videtur?\n I. Studium satis laboriosum e",
+  "replace": ". Quid tibi videtur?</p>\n<p>I. Studium satis laboriosum e",
+  "why": "PLATE (b54, 0706C): turn 46 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "s solatia\npraestant.  D. Exspecta, et videbis tantu",
+  "replace": "s solatia\npraestant.</p>\n<p>D. Exspecta, et videbis tantu",
+  "why": "PLATE (b54, 0706C): turn 47 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "ntum\ncapiet fructum. I. Fructus praesens est, si p",
+  "replace": "ntum\ncapiet fructum.</p>\n<p>I. Fructus praesens est, si p",
+  "why": "PLATE (b54, 0706C): turn 48 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "rmanens\nesse potest.  D. Sustine parumper, quod\nfut",
+  "replace": "rmanens\nesse potest.</p>\n<p>D. Sustine parumper, quod\nfut",
+  "why": "PLATE (b54, 0706C): turn 49 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "rum est cito veniet. I. Jam longius processerunt.\n",
+  "replace": "rum est cito veniet.</p>\n<p>I. Jam longius processerunt.\n",
+  "why": "PLATE (b54, 0706C): turn 50 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "ongius processerunt.\n D. Quid vides? I. Cuneum arma",
+  "replace": "ongius processerunt.</p>\n<p>D. Quid vides? I. Cuneum arma",
+  "why": "PLATE (b54, 0706C): turn 51 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "p>\n<p>D. Quid vides? I. Cuneum armatorum de fauce ",
+  "replace": "p>\n<p>D. Quid vides?</p>\n<p>I. Cuneum armatorum de fauce ",
+  "why": "PLATE (b54, 0706C): turn 52 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706C",
+  "find": "eo ne insidiae sint.  D. Timor\n<pb n=\"0706D\"/>\ntard",
+  "replace": "eo ne insidiae sint.</p>\n<p>D. Timor\n<pb n=\"0706D\"/>\ntard",
+  "why": "PLATE (b54, 0706C): turn 53 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0706D",
+  "find": "olorem non effugiet. I. Uno pariter impetu\ndescend",
+  "replace": "olorem non effugiet.</p>\n<p>I. Uno pariter impetu\ndescend",
+  "why": "PLATE (b54, 0706D): turn 54 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707A",
+  "find": "morte\nmajor miseria.  D. Quid tibi videtur, quale e",
+  "replace": "morte\nmajor miseria.</p>\n<p>D. Quid tibi videtur, quale e",
+  "why": "PLATE (b54, 0707A): turn 55 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707A",
+  "find": "st hoc\nopus hominis? I. Vanitas est, et vanitas va",
+  "replace": "st hoc\nopus hominis?</p>\n<p>I. Vanitas est, et vanitas va",
+  "why": "PLATE (b54, 0707A): turn 56 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707A",
+  "find": "re ad alia, et vide. I. Conversus\nsum, et video. D",
+  "replace": "re ad alia, et vide.</p>\n<p>I. Conversus\nsum, et video. D",
+  "why": "PLATE (b54, 0707A): turn 58 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707A",
+  "find": "ersus\nsum, et video. D. Quid vides? I. Video domum",
+  "replace": "ersus\nsum, et video.</p>\n<p>D. Quid vides? I. Video domum",
+  "why": "PLATE (b54, 0707A): turn 59 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707A",
+  "find": "p>\n<p>D. Quid vides? I. Video domum divitis.\n<pb n",
+  "replace": "p>\n<p>D. Quid vides?</p>\n<p>I. Video domum divitis.\n<pb n",
+  "why": "PLATE (b54, 0707A): turn 60 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": "Video domum divitis.\n<pb n=\"0707B\"/>\nD. Quid ibi vides? I. Rerum o",
+  "replace": "Video domum divitis.</p>\n<p><pb n=\"0707B\"/>\nD. Quid ibi vides? I. Rerum o",
+  "why": "PLATE (b54, 0707B): turn 61 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": ">\nD. Quid ibi vides? I. Rerum omnium affluentiam.\n",
+  "replace": ">\nD. Quid ibi vides?</p>\n<p>I. Rerum omnium affluentiam.\n",
+  "why": "PLATE (b54, 0707B): turn 62 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": "uritate felicitatem. D. Quid tibi videtur?\n I. Nih",
+  "replace": "uritate felicitatem.</p>\n<p>D. Quid tibi videtur?\n I. Nih",
+  "why": "PLATE (b54, 0707B): turn 63 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": ". Quid tibi videtur?\n I. Nihil ego hic dolendum vel",
+  "replace": ". Quid tibi videtur?</p>\n<p>I. Nihil ego hic dolendum vel",
+  "why": "PLATE (b54, 0707B): turn 64 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": "id existimandum sit.  D. Talem ergo felicem\nputas? ",
+  "replace": "id existimandum sit.</p>\n<p>D. Talem ergo felicem\nputas? ",
+  "why": "PLATE (b54, 0707B): turn 65 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": " ergo felicem\nputas? I. Cur non putem nescio.  D. ",
+  "replace": " ergo felicem\nputas?</p>\n<p>I. Cur non putem nescio.  D. ",
+  "why": "PLATE (b54, 0707B): turn 66 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": "ur non putem nescio.  D. Quid ergo\nplus felicem fac",
+  "replace": "ur non putem nescio.</p>\n<p>D. Quid ergo\nplus felicem fac",
+  "why": "PLATE (b54, 0707B): turn 67 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": " an paucis indigere?\n I. Magis paucis indigere quam",
+  "replace": " an paucis indigere?</p>\n<p>I. Magis paucis indigere quam",
+  "why": "PLATE (b54, 0707B): turn 68 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": "uam multa possidere.\n D. Ergo felicius est nullis i",
+  "replace": "uam multa possidere.</p>\n<p>D. Ergo felicius est nullis i",
+  "why": "PLATE (b54, 0707B): turn 69 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": "est nullis indigere? I. Felicius\nplane.  D. Non er",
+  "replace": "est nullis indigere?</p>\n<p>I. Felicius\nplane.  D. Non er",
+  "why": "PLATE (b54, 0707B): turn 70 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": "p>I. Felicius\nplane.  D. Non ergo felix existimandu",
+  "replace": "p>I. Felicius\nplane.</p>\n<p>D. Non ergo felix existimandu",
+  "why": "PLATE (b54, 0707B): turn 71 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707B",
+  "find": " multis non indiget. I. Sed tamen\n<pb n=\"0707C\"/>\n",
+  "replace": " multis non indiget.</p>\n<p>I. Sed tamen\n<pb n=\"0707C\"/>\n",
+  "why": "PLATE (b54, 0707B): turn 72 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0707C",
+  "find": "m inopia coangustat.\n D. Si mala pauperis et diviti",
+  "replace": "m inopia coangustat.</p>\n<p>D. Si mala pauperis et diviti",
+  "why": "PLATE (b54, 0707C): turn 73 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708A",
+  "find": "iseriam non\nvidebas. I. Si sic diviti est, inimicu",
+  "replace": "iseriam non\nvidebas.</p>\n<p>I. Si sic diviti est, inimicu",
+  "why": "PLATE (b54, 0708A): turn 74 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708A",
+  "find": "ssidere concupiscit.  D. Quid ergo tibi videtur,\nqu",
+  "replace": "ssidere concupiscit.</p>\n<p>D. Quid ergo tibi videtur,\nqu",
+  "why": "PLATE (b54, 0708A): turn 75 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708A",
+  "find": "st hoc opus hominum? I. Hoc quoque\nvanitas est et ",
+  "replace": "st hoc opus hominum?</p>\n<p>I. Hoc quoque\nvanitas est et ",
+  "why": "PLATE (b54, 0708A): turn 76 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708A",
+  "find": "t vanitas vanitatum.  D. Converte nunc\nte ad alia, ",
+  "replace": "t vanitas vanitatum.</p>\n<p>D. Converte nunc\nte ad alia, ",
+  "why": "PLATE (b54, 0708A): turn 77 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708A",
+  "find": "te ad alia, et vide. I. Conversus sum, et video.  ",
+  "replace": "te ad alia, et vide.</p>\n<p>I. Conversus sum, et video.  ",
+  "why": "PLATE (b54, 0708A): turn 78 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708A",
+  "find": "ersus sum, et video.  D. \n<pb n=\"0708B\"/>\nQuid tu v",
+  "replace": "ersus sum, et video.</p>\n<p>D. \n<pb n=\"0708B\"/>\nQuid tu v",
+  "why": "PLATE (b54, 0708A): turn 79 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708B",
+  "find": "8B\"/>\nQuid tu vides? I. Video nuptias celebrari.  ",
+  "replace": "8B\"/>\nQuid tu vides?</p>\n<p>I. Video nuptias celebrari.  ",
+  "why": "PLATE (b54, 0708B): turn 80 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708B",
+  "find": "o nuptias celebrari.  D. Quid\ntibi in eis videtur? ",
+  "replace": "o nuptias celebrari.</p>\n<p>D. Quid\ntibi in eis videtur? ",
+  "why": "PLATE (b54, 0708B): turn 81 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708B",
+  "find": "tibi in eis videtur? I. Magna laetitia ibi est, ma",
+  "replace": "tibi in eis videtur?</p>\n<p>I. Magna laetitia ibi est, ma",
+  "why": "PLATE (b54, 0708B): turn 82 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0708C",
+  "find": "equuntur, non videt?  D. Recte de bonis nuptiarum\nj",
+  "replace": "equuntur, non videt?</p>\n<p>D. Recte de bonis nuptiarum\nj",
+  "why": "PLATE (b54, 0708C): turn 83 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0709C",
+  "find": "gaudium, quod vides. I. Nihil per omnia\ncontradici",
+  "replace": "gaudium, quod vides.</p>\n<p>I. Nihil per omnia\ncontradici",
+  "why": "PLATE (b54, 0709C): turn 84 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0709C",
+  "find": " sunt rationes tuae.  D. Quid\nergo tibi videtur, qu",
+  "replace": " sunt rationes tuae.</p>\n<p>D. Quid\nergo tibi videtur, qu",
+  "why": "PLATE (b54, 0709C): turn 85 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0709C",
+  "find": "st hoc opus hominum?\n I. Vanitas est hoc quoque, et",
+  "replace": "st hoc opus hominum?</p>\n<p>I. Vanitas est hoc quoque, et",
+  "why": "PLATE (b54, 0709C): turn 86 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0709C",
+  "find": "te ad aliud et vide? I. Conversus\nsum, et video. D",
+  "replace": "te ad aliud et vide?</p>\n<p>I. Conversus\nsum, et video. D",
+  "why": "PLATE (b54, 0709C): turn 88 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0709C",
+  "find": "ersus\nsum, et video. D. Quid vides? I. Scholam dis",
+  "replace": "ersus\nsum, et video.</p>\n<p>D. Quid vides? I. Scholam dis",
+  "why": "PLATE (b54, 0709C): turn 89 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0709C",
+  "find": "p>\n<p>D. Quid vides? I. Scholam discentium\nvideo. ",
+  "replace": "p>\n<p>D. Quid vides?</p>\n<p>I. Scholam discentium\nvideo. ",
+  "why": "PLATE (b54, 0709C): turn 90 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0710A",
+  "find": "radicanda plantatur. D. Imago veritatis fallit te.",
+  "replace": "radicanda plantatur.</p>\n<p>D. Imago veritatis fallit te.",
+  "why": "PLATE (b54, 0710A): turn 91 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0710D",
+  "find": "c patriam requirant. I. Si sic est,\nut dicis, omni",
+  "replace": "c patriam requirant.</p>\n<p>I. Si sic est,\nut dicis, omni",
+  "why": "PLATE (b54, 0710D): turn 92 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0710D",
+  "find": "dio suo decipiantur.  D. \nProrsus sic esse et conve",
+  "replace": "dio suo decipiantur.</p>\n<p>D. \nProrsus sic esse et conve",
+  "why": "PLATE (b54, 0710D): turn 93 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0710D",
+  "find": "s incedere nolebant. I. Vere fateor\nquod omnino in",
+  "replace": "s incedere nolebant.</p>\n<p>I. Vere fateor\nquod omnino in",
+  "why": "PLATE (b54, 0710D): turn 94 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0712A",
+  "find": "s satis demonstrant.\n D. Quid ergo tibi videtur, qu",
+  "replace": "s satis demonstrant.</p>\n<p>D. Quid ergo tibi videtur, qu",
+  "why": "PLATE (b54, 0712A): turn 95 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0712A",
+  "find": "st hoc opus hominum?\n I. Video plane quod et hoc va",
+  "replace": "st hoc opus hominum?</p>\n<p>I. Video plane quod et hoc va",
+  "why": "PLATE (b54, 0712A): turn 96 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713A",
+  "find": "rtum ubi requiescat. I. Sicut olim cum\nmundum istu",
+  "replace": "rtum ubi requiescat.</p>\n<p>I. Sicut olim cum\nmundum istu",
+  "why": "PLATE (b54, 0713A): turn 97 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713B",
+  "find": "a, esse transitoria? I. Res ipsa probat, etiam\nsi ",
+  "replace": "a, esse transitoria?</p>\n<p>I. Res ipsa probat, etiam\nsi ",
+  "why": "PLATE (b54, 0713B): turn 99 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713B",
+  "find": " ego non cognoverim.  D. Quid ergo illis erit, qui\n",
+  "replace": " ego non cognoverim.</p>\n<p>D. Quid ergo illis erit, qui\n",
+  "why": "PLATE (b54, 0713B): turn 100 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713B",
+  "find": "\nin istis confidunt? I. Quid nisi ut inanes et vac",
+  "replace": "\nin istis confidunt?</p>\n<p>I. Quid nisi ut inanes et vac",
+  "why": "PLATE (b54, 0713B): turn 101 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713B",
+  "find": " ipsa quae diligunt?\n D. Bonum est ergo fugere hinc",
+  "replace": " ipsa quae diligunt?</p>\n<p>D. Bonum est ergo fugere hinc",
+  "why": "PLATE (b54, 0713B): turn 102 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713B",
+  "find": " mansionem\nquaerere. I. Nihil melius, sed quaeso t",
+  "replace": " mansionem\nquaerere.</p>\n<p>I. Nihil melius, sed quaeso t",
+  "why": "PLATE (b54, 0713B): turn 103 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713B",
+  "find": " permanere\npossimus?  D. Interim considera mundum\nh",
+  "replace": " permanere\npossimus?</p>\n<p>D. Interim considera mundum\nh",
+  "why": "PLATE (b54, 0713B): turn 104 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713B",
+  "find": "ecurrentium aquarum.\n I. Video plane nihil esse sta",
+  "replace": "ecurrentium aquarum.</p>\n<p>I. Video plane nihil esse sta",
+  "why": "PLATE (b54, 0713B): turn 105 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713B",
+  "find": "nia ire\nin praeceps.  D. Deinde cogita amatores huj",
+  "replace": "nia ire\nin praeceps.</p>\n<p>D. Deinde cogita amatores huj",
+  "why": "PLATE (b54, 0713B): turn 106 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713C",
+  "find": "o deorsum rapiuntur. I. Nihil convenientius\ndici p",
+  "replace": "o deorsum rapiuntur.</p>\n<p>I. Nihil convenientius\ndici p",
+  "why": "PLATE (b54, 0713C): turn 107 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713C",
+  "find": " inhaerent defluunt.  D. Puto autem\nte non ambigere",
+  "replace": " inhaerent defluunt.</p>\n<p>D. Puto autem\nte non ambigere",
+  "why": "PLATE (b54, 0713C): turn 108 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713C",
+  "find": "ernitate subsistant. I. Nemo\nest qui ambigat.  D. ",
+  "replace": "ernitate subsistant.</p>\n<p>I. Nemo\nest qui ambigat.  D. ",
+  "why": "PLATE (b54, 0713C): turn 109 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713C",
+  "find": "emo\nest qui ambigat.  D. Contemplare ergo Deum quas",
+  "replace": "emo\nest qui ambigat.</p>\n<p>D. Contemplare ergo Deum quas",
+  "why": "PLATE (b54, 0713C): turn 110 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713C",
+  "find": "que instabilem esse. I. Manifesta\nres est, prosequ",
+  "replace": "que instabilem esse.</p>\n<p>I. Manifesta\nres est, prosequ",
+  "why": "PLATE (b54, 0713C): turn 111 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713C",
+  "find": "uere incoeptum tuum.  D. Deinde\nconsidera humanum a",
+  "replace": "uere incoeptum tuum.</p>\n<p>D. Deinde\nconsidera humanum a",
+  "why": "PLATE (b54, 0713C): turn 112 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713D",
+  "find": "em necdum pertingat. I. Pulchra\nest, et admodum pl",
+  "replace": "em necdum pertingat.</p>\n<p>I. Pulchra\nest, et admodum pl",
+  "why": "PLATE (b54, 0713D): turn 113 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713D",
+  "find": "cet dispositio ista.  D. Si\nautem animus his, quae ",
+  "replace": "cet dispositio ista.</p>\n<p>D. Si\nautem animus his, quae ",
+  "why": "PLATE (b54, 0713D): turn 114 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713D",
+  "find": " divisus\ndissipatur. I. Perquam periculosa est ist",
+  "replace": " divisus\ndissipatur.</p>\n<p>I. Perquam periculosa est ist",
+  "why": "PLATE (b54, 0713D): turn 115 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0713D",
+  "find": "rsus colligi possit.  D. Potest omnino si\nse iterum",
+  "replace": "rsus colligi possit.</p>\n<p>D. Potest omnino si\nse iterum",
+  "why": "PLATE (b54, 0713D): turn 116 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0714A",
+  "find": "itudine, requiescat. I. Quia\nprius de diluvio ment",
+  "replace": "itudine, requiescat.</p>\n<p>I. Quia\nprius de diluvio ment",
+  "why": "PLATE (b54, 0714A): turn 117 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0714C",
+  "find": " plenius concupisco.  D. Recolis\nquid primum tibi p",
+  "replace": " plenius concupisco.</p>\n<p>D. Recolis\nquid primum tibi p",
+  "why": "PLATE (b54, 0714C): turn 118 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0714C",
+  "find": "persuadere coeperim? I. Recolo;\ndixisti enim mundu",
+  "replace": "persuadere coeperim?</p>\n<p>I. Recolo;\ndixisti enim mundu",
+  "why": "PLATE (b54, 0714C): turn 119 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0714D",
+  "find": "tituisti in\nsupremo.  D. Profecto haec idcirco addu",
+  "replace": "tituisti in\nsupremo.</p>\n<p>D. Profecto haec idcirco addu",
+  "why": "PLATE (b54, 0714D): turn 120 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0715A",
+  "find": "niculo transveharis? I. Novae istae\nsimilitudines ",
+  "replace": "niculo transveharis?</p>\n<p>I. Novae istae\nsimilitudines ",
+  "why": "PLATE (b54, 0715A): turn 121 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0715A",
+  "find": " semetipso\nportatur?  D. Quando mentis oculum ad in",
+  "replace": " semetipso\nportatur?</p>\n<p>D. Quando mentis oculum ad in",
+  "why": "PLATE (b54, 0715A): turn 122 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0715C",
+  "find": "bilitatem invenimus. I. O arcam salutarem,\no portu",
+  "replace": "bilitatem invenimus.</p>\n<p>I. O arcam salutarem,\no portu",
+  "why": "PLATE (b54, 0715C): turn 123 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0715D",
+  "find": "is possit pervenire.  D. Quia semel rerum\nsimilitud",
+  "replace": "is possit pervenire.</p>\n<p>D. Quia semel rerum\nsimilitud",
+  "why": "PLATE (b54, 0715D): turn 124 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0717D",
+  "find": "mus in domum Domini?  D. In\n<pb n=\"0718A\"/>\nmultitu",
+  "replace": "mus in domum Domini?</p>\n<p>D. In\n<pb n=\"0718A\"/>\nmultitu",
+  "why": "PLATE (b54, 0717D): turn 126 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718A",
+  "find": " misericordiae ejus. I. Quid est in multitudine\nmi",
+  "replace": " misericordiae ejus.</p>\n<p>I. Quid est in multitudine\nmi",
+  "why": "PLATE (b54, 0718A): turn 127 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718A",
+  "find": "\nmisericordiae ejus?  D. Quia multa est miseria\nnos",
+  "replace": "\nmisericordiae ejus?</p>\n<p>D. Quia multa est miseria\nnos",
+  "why": "PLATE (b54, 0718A): turn 128 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718A",
+  "find": "iseria\nnos retardat. I. Ecce ingredimur in domum D",
+  "replace": "iseria\nnos retardat.</p>\n<p>I. Ecce ingredimur in domum D",
+  "why": "PLATE (b54, 0718A): turn 129 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718A",
+  "find": " permanebimus in ea?  D. Donec transeat\niniquitas, ",
+  "replace": " permanebimus in ea?</p>\n<p>D. Donec transeat\niniquitas, ",
+  "why": "PLATE (b54, 0718A): turn 130 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718B",
+  "find": "tum\naliquid habebit. I. Et postquam ingressi\nfueri",
+  "replace": "tum\naliquid habebit.</p>\n<p>I. Et postquam ingressi\nfueri",
+  "why": "PLATE (b54, 0718B): turn 131 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718B",
+  "find": ", quid ibi faciemus?  D. \nErimus in pace perpetua e",
+  "replace": ", quid ibi faciemus?</p>\n<p>D. \nErimus in pace perpetua e",
+  "why": "PLATE (b54, 0718B): turn 132 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718B",
+  "find": "nec\ntimor futurorum. I. Quid ergo faciemus ibi, si",
+  "replace": "nec\ntimor futurorum.</p>\n<p>I. Quid ergo faciemus ibi, si",
+  "why": "PLATE (b54, 0718B): turn 133 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718B",
+  "find": " si non\nlaborabimus?  D. Unum est ibi omnium contem",
+  "replace": " si non\nlaborabimus?</p>\n<p>D. Unum est ibi omnium contem",
+  "why": "PLATE (b54, 0718B): turn 134 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718B",
+  "find": "tenter demonstrarem.\n I. Imo vero hoc vehementer ex",
+  "replace": "tenter demonstrarem.</p>\n<p>I. Imo vero hoc vehementer ex",
+  "why": "PLATE (b54, 0718B): turn 135 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718C",
+  "find": "iderii sui perducit.  D. Habitaculum\nillud interius",
+  "replace": "iderii sui perducit.</p>\n<p>D. Habitaculum\nillud interius",
+  "why": "PLATE (b54, 0718C): turn 136 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0718C",
+  "find": "ergo parvulus facit?\n D. Non est sollicitus, nec co",
+  "replace": "ergo parvulus facit?</p>\n<p>D. Non est sollicitus, nec co",
+  "why": "PLATE (b54, 0718C): turn 137 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0719C",
+  "find": "feliciter possidere. I. Dic, oro apertius, quaenam",
+  "replace": "feliciter possidere.</p>\n<p>I. Dic, oro apertius, quaenam",
+  "why": "PLATE (b54, 0719C): turn 138 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0719C",
+  "find": "tasti, oblectamenta.  D. Arbores\nfructiferae sunt h",
+  "replace": "tasti, oblectamenta.</p>\n<p>D. Arbores\nfructiferae sunt h",
+  "why": "PLATE (b54, 0719C): turn 139 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0720A",
+  "find": " oculis considerare. I. Arctius\nipsa bona amabimus",
+  "replace": " oculis considerare.</p>\n<p>I. Arctius\nipsa bona amabimus",
+  "why": "PLATE (b54, 0720A): turn 140 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0720A",
+  "find": " moneri\nstuduerimus.  D. Tuum ergo erit ex omnibus,",
+  "replace": " moneri\nstuduerimus.</p>\n<p>D. Tuum ergo erit ex omnibus,",
+  "why": "PLATE (b54, 0720A): turn 141 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0720D",
+  "find": "tibus erit subjecta. I. Ecce ad principium\nmundi i",
+  "replace": "tibus erit subjecta.</p>\n<p>I. Ecce ad principium\nmundi i",
+  "why": "PLATE (b54, 0720D): turn 142 opens with the label I. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0720D",
+  "find": "cupiens nihil video.  D. Ab alto\nexordio interrogat",
+  "replace": "cupiens nihil video.</p>\n<p>D. Ab alto\nexordio interrogat",
+  "why": "PLATE (b54, 0720D): turn 143 opens with the label D. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0721A",
+  "find": "ter Deum\nnihil fuit.  R. Si consideres omne quod es",
+  "replace": "ter Deum\nnihil fuit.</p>\n<p>R. Si consideres omne quod es",
+  "why": "PLATE (b54, 0721A): turn 145 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0721B",
+  "find": "sset nihil accessit.  A. Quare ergo fecit Deus\ncrea",
+  "replace": "sset nihil accessit.</p>\n<p>A. Quare ergo fecit Deus\ncrea",
+  "why": "PLATE (b54, 0721B): turn 146 opens with the label A. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0721B",
+  "find": "n est per\ncreaturam?  R. Charitate non necessitate ",
+  "replace": "n est per\ncreaturam?</p>\n<p>R. Charitate non necessitate ",
+  "why": "PLATE (b54, 0721B): turn 147 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0721D",
+  "find": "a pietatis dignatio.  A. Cum constet rationalem\n<pb",
+  "replace": "a pietatis dignatio.</p>\n<p>A. Cum constet rationalem\n<pb",
+  "why": "PLATE (b54, 0721D): turn 148 opens with the label A. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0722A",
+  "find": " patientis accessit?  R. Quoniam\nad hoc in parte hu",
+  "replace": " patientis accessit?</p>\n<p>R. Quoniam\nad hoc in parte hu",
+  "why": "PLATE (b54, 0722A): turn 149 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0722C",
+  "find": "onem sunt\nhumiliati.  R. Sed recompensatur glorific",
+  "replace": "onem sunt\nhumiliati.</p>\n<p>R. Sed recompensatur glorific",
+  "why": "PLATE (b54, 0722C): turn 151 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0723B",
+  "find": "t\na quo facti erant.  A. Quia propositum nostrum ad",
+  "replace": "t\na quo facti erant.</p>\n<p>A. Quia propositum nostrum ad",
+  "why": "PLATE (b54, 0723B): turn 152 opens with the label A. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0723B",
+  "find": "arrationem deflecte.\n R. Posuit ergo Deus hominem i",
+  "replace": "arrationem deflecte.</p>\n<p>R. Posuit ergo Deus hominem i",
+  "why": "PLATE (b54, 0723B): turn 153 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0723C",
+  "find": " deinde qualis fuit?  R. Protoplastus\nAdam ejectus ",
+  "replace": " deinde qualis fuit?</p>\n<p>R. Protoplastus\nAdam ejectus ",
+  "why": "PLATE (b54, 0723C): turn 155 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0725A",
+  "find": "simus eum qui fecit.\n R. Breviter ad memoriam revoc",
+  "replace": "simus eum qui fecit.</p>\n<p>R. Breviter ad memoriam revoc",
+  "why": "PLATE (b54, 0725A): turn 159 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0726A",
+  "find": "ormam\ndemonstrarent.  A. Magna valde et stupenda su",
+  "replace": "ormam\ndemonstrarent.</p>\n<p>A. Magna valde et stupenda su",
+  "why": "PLATE (b54, 0726A): turn 160 opens with the label A. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0726B",
+  "find": "uditionem\nstudeamus.  R. Noe intra claustra arcae s",
+  "replace": "uditionem\nstudeamus.</p>\n<p>R. Noe intra claustra arcae s",
+  "why": "PLATE (b54, 0726B): turn 161 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0727D",
+  "find": "atientiae\nconfirmet.  R. Erant temporibus illis mal",
+  "replace": "atientiae\nconfirmet.</p>\n<p>R. Erant temporibus illis mal",
+  "why": "PLATE (b54, 0727D): turn 163 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0729A",
+  "find": "\npericulo admiramur.  A. Revertamur iterum ad domes",
+  "replace": "\npericulo admiramur.</p>\n<p>A. Revertamur iterum ad domes",
+  "why": "PLATE (b54, 0729A): turn 164 opens with the label A. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0732D",
+  "find": "tes iterum veniamus.  R. Assyriorum\nregnum, cum mul",
+  "replace": "tes iterum veniamus.</p>\n<p>R. Assyriorum\nregnum, cum mul",
+  "why": "PLATE (b54, 0732D): turn 167 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0733B",
+  "find": "crescit, ut corruat.  A. Satis est\nhaec modo pro ex",
+  "replace": "crescit, ut corruat.</p>\n<p>A. Satis est\nhaec modo pro ex",
+  "why": "PLATE (b54, 0733B): turn 168 opens with the label A. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0733C",
+  "find": "vindicaret imperium.  R. Licet pro Judaeae imperio\n",
+  "replace": "vindicaret imperium.</p>\n<p>R. Licet pro Judaeae imperio\n",
+  "why": "PLATE (b54, 0733C): turn 169 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0735D",
+  "find": "mplaribus\nsuscitare.  R. Duodecim viri in primis mu",
+  "replace": "mplaribus\nsuscitare.</p>\n<p>R. Duodecim viri in primis mu",
+  "why": "PLATE (b54, 0735D): turn 171 opens with the label R. printed in the line; the TEI runs it on inside one long paragraph. Paragraph break before the label so that every turn is its own paragraph (words unchanged, markup only)."
+ }
+]

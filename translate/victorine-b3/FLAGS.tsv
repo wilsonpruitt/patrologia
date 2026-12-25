@@ -1,0 +1,179 @@
+id	col	chunk	type	ours(TEI)	alt	u0176	g05	u176	b54	verdict	note
+F001	0703B	0000	del	PRIMUS		(absent)	(absent)	(absent)	(absent)	N noise/ no real difference	OCR misses the large head LIBER PRIMUS; b54 prints it
+F002	0703C	0000	del	quo		quo (=)	quo (=)	quo (=)	quo (=)	N noise/ no real difference	quo ascendere present in all copies (hyphen)
+F003	0703C	0000	letters	angusta	augusta	augusta	auguSta	augusta	angusta (=)	V printing variant: ours = b54, kept	reprints augu-|sta (augusta); b54 and ours angusta. ours construes, kept
+F004	0704B	0000	letters	subtilitate	subtili-	subtili-	tate	subtili-	subtilitate (=)	N noise/ no real difference	line-break hyphen subtili-|tate
+F005	0704B	0000	letters	suae	sus	sus	suse	sus	sux	N noise/ no real difference	OCR of suae
+F006	0704D	0000	nonword	inhaerebam,	inhsrebam,mentem / inhserebam,mentem / inharebam,mentem	inhsrebam,mentem	inhserebam,mentem	inharebam,mentem	inh:erebam, (=)	N noise/ no real difference	line-break hyphen inhaere-|bam
+F007	0704D	0000	insert	expeditus	p	expeditus (=)	expeditus (=)	expeditus (=)	expeditus (=)	N noise/ no real difference	OCR noise
+F008	0705A	0000	letters	D.	DE	DE	DE	DE	D. (=)	N noise/ no real difference	running head
+F009	0705B	0000	letters	Dic	Die	Die	Dic (=)	Die	Dic (=)	N noise/ no real difference	OCR Die for Dic (b54 Dic)
+F010	0705D	0000	letters	acri	aeri	aeri	acri (=)	aeri	acri (=)	N noise/ no real difference	OCR acri/aeri
+F011	0707A	0000	nonword	prospicio,		(absent)	(absent)	(absent)	prospicio, (=)	N noise/ no real difference	b54 prints prospicio (OCR garble)
+F012	0707A	0000	letters	video.	DE	DE	DE	DE	video. (=)	N noise/ no real difference	running head
+F013	0707A	0000	letters	Sed	S.	S.	(absent)	S.	Sed (=)	N noise/ no real difference	running head
+F014	0707A	0000	letters	utrum	VICTORE	VICTORE	VICTORE	VICTORE	utrum (=)	N noise/ no real difference	running head
+F015	0707A	0000	letters	cadentes,	dentes,	dentes,	dentes,	dentes,	cadentes, (=)	N noise/ no real difference	line-break hyphen cadentes
+F016	0707C	0001	letters	familiarium,	familiarum,	familiarum,	familiarum,	familiarum,	familiarium, (=)	N noise/ no real difference	line-break hyphen familiarum
+F017	0707D	0001	letters	pravitatis	gravitatis	gravitatis	gravitatis	gravitatis	pravitatis (=)	V printing variant: ours = b54, kept	reprints gravitatis; b54 and ours pravitatis (seen on p707 crop, plate prints pravitatis); ours construes, kept
+F018	0708A	0001	letters	confidens,	fidens,	fidens,	fidens,	fidens,	confidens, (=)	N noise/ no real difference	line-break hyphen confidens
+F019	0708A	0001	letters	quae,	qua,	qua,	qua,	quie,	quz,	N noise/ no real difference	OCR quae/qua
+F020	0708C	0001	letters	sentiantur.	sentiatur.	sentiatur.	sentiatur.	sentiatur.	sentiantur. (=)	V printing variant: ours = b54, kept	reprints sentiatur; b54 and ours sentiantur (damna sentiantur) construes
+F021	0708C	0001	insert	volumus,	mus,	volu.	volumus, (=)	volu	volumus, (=)	N noise/ no real difference	line-break hyphen volumus
+F022	0709A	0001	letters	infirmitatis	VANITATE	VANITATE	VANITATE	VANITATE	infirmitatis (=)	N noise/ no real difference	running head
+F023	0710A	0001	letters	quanto	quando	quando	quando	quando	quanto (=)	V printing variant: ours = b54, kept	reprints quando manifestius; b54 and ours quanto manifestius (quanto..tanto)
+F024	0710A	0001	insert	hominum	illa	hominum (=)	hominum (=)	hominum (=)	hominum (=)	N noise/ no real difference	reprint spacing illa queandos; b54 illaqueandos
+F025	0710B	0001	insert	sunt	p	suntista	suntista	suntista	sunt (=)	N noise/ no real difference	reprint run-on suntista; b54 sunt ista
+F026	0710C	0001	insert	quibus	c;	quibus (=)	quibus (=)	quibus (=)	quibus (=)	N noise/ no real difference	OCR noise
+F027	0710D	0001	insert	in	p	in (=)	in (=)	in (=)	in (=)	N noise/ no real difference	OCR noise
+F028	0711A	0002	nonword	detrectet.		(absent)	(absent)	(absent)	detrectet. (=)	N noise/ no real difference	b54 prints detrectet
+F029	0711A	0002	letters	homines	HUGONIS	HUGONIS	HUGONIS	HUGONIS	homines (=)	N noise/ no real difference	running head
+F030	0711A	0002	nonword	instantium,		(absent)	(absent)	(absent)	instantiunf,	N noise/ no real difference	b54 prints instantium (blurred final letters)
+F031	0712A	0002	letters	et	e	et (=)	et (=)	et (=)	eT (=)	N noise/ no real difference	OCR noise
+F032	0712A	0003	del	SECUNDUS.		(absent)	(absent)	(absent)	(absent)	N noise/ no real difference	head SECUNDUS (b54 LIBER SECUNDUS.)
+F033	0711B	0003	letters	quae	qua	quiae	quse	quae (=)	quie	N noise/ no real difference	OCR quae/qua
+F034	0712A	0003	letters	dileximus,	dilexi	dilexi	mus,	dilexi	dilewimus,	N noise/ no real difference	line-break hyphen dilexi-mus
+F035	0712C	0003	letters	igitur	tur	tur	tur	tur	igitur (=)	N noise/ no real difference	OCR noise (igitur)
+F036	0712C	0003	letters	es?	est?	est?	est	est?	es? (=)	N noise/ no real difference	OCR noise
+F037	0712D	0003	letters	desidero.	desiderio.	desiderio.	desiderio.	desiderio.	«desidero. (=)	V printing variant: ours = b54, kept	reprints desiderio; b54 and ours desidero (p711 crop); ours construes, kept
+F038	0712A	0003	insert	LIBER	S	LIBER (=)	LIBER (=)	LIBER (=)	(absent)	N noise/ no real difference	head
+F039	0711A	0003	insert	(Eccle.	11),	(Eccle. (=)	Eccle. (=)	(Eccle. (=)	(Eccle. (=)	N noise/ no real difference	(Eccle. II) roman numeral
+F040	0712A	0003	insert	dileximus,	mus,	dilexi	mus,	dilexi	dilewimus,	N noise/ no real difference	line-break hyphen dilexi-mus
+F041	0713A	0003	letters	praeteritorum	torum	torum	torum	torum	przeteritoi-	N noise/ no real difference	line-break hyphen praeterito-rum
+F042	0713C	0003	letters	D.	De	(absent)	(absent)	(absent)	D. (=)	N noise/ no real difference	OCR De for D.
+F043	0714A	0003	nonword	immutabilitatis		(absent)	(absent)	(absent)	immutabilitatis. (=)	N noise/ no real difference	b54 prints immutabilitatis (hyphen in reprint)
+F044	0714A	0003	letters	quae	qua	quze	qui	qua	qui	N noise/ no real difference	OCR quae/qua
+F045	0714B	0003	letters	aeternis	sternis	sternis	sternis	:xternis	zternis	N noise/ no real difference	OCR aeternis
+F046	0714C	0003	letters	quid	qui	qui	qui	qui	quid (=)	V printing variant: ours = b54, kept	reprints qui ad propositum; b54 and ours quid ad propositum
+F047	0714C	0003	letters	possit.	sit.	sit.	Sit.	sit.	possit. (=)	N noise/ no real difference	line-break pos-|sit
+F048	0714D	0003	letters	pervenire	venire	venire	venire	venire	pervenire (=)	N noise/ no real difference	line-break per-|venire
+F049	0714B	0003	insert	quasi	dic	quasi (=)	quasi (=)	quasi (=)	quasi (=)	N noise/ no real difference	OCR noise
+F050	0715A	0003	letters	hujus	HUGONIS	HUGONIS	HUGONIS	HUGONIS	Lujus	N noise/ no real difference	running head
+F051	0715A	0003	letters	hoc	O	O	O	O	hoc (=)	N noise/ no real difference	running head
+F052	0715A	0003	letters	arcam,	cam,	cam,	cam,	cam,	.arcam, (=)	N noise/ no real difference	OCR noise arcam
+F053	0715A	0003	letters	novam	novum	novum	novum	novum	novam (=)	V printing variant: ours = b54, kept	reprints novum; b54 and ours novam; kept (agrees with fem. noun)
+F054	0715A	0003	del	ad		(absent)	(absent)	(absent)	ad (=)	V printing variant: ours = b54, kept	reprints omit ad (est, quem locum); b54 and ours est, ad quem locum
+F055	0715B	0004	letters	quaedam	quadam	quadam	quadam	quaedam (=)	quxdam	N noise/ no real difference	OCR quaedam
+F056	0715B	0004	nonword	longinquum,		(absent)	(absent)	(absent)	longinquum, (=)	N noise/ no real difference	b54 prints longinquum
+F057	0715C	0004	letters	his	iis	iis	iis	iis	bis	V printing variant: ours = b54, kept	reprints ab iis; b54 and ours ab his
+F058	0715C	0004	del	in		in (=)	in (=)	in (=)	in (=)	N noise/ no real difference	in present in all copies
+F059	0716A	0004	letters	ac	ad	ad	ad	ad	ac (=)	V printing variant: ours = b54, kept	reprints semper ad magis sursum; b54 and ours semper ac magis sursum
+F060	0716A	0004	nonword	reete		(absent)	(absent)	(absent)	reete (=)	N noise/ no real difference	OCR noise
+F061	0716B	0004	letters	quae	qua	qu&	qus	qui	qua:	N noise/ no real difference	OCR quae/qua
+F062	0716D	0004	letters	verae	ver:	verz	ver:	ver:	verz	N noise/ no real difference	OCR verae
+F063	0715C	0004	insert	per	nos	per (=)	per (=)	per (=)	per (=)	N noise/ no real difference	spacing: reprints per nos metipsos, b54 and ours per nosmetipsos
+F064	0716B	0004	insert	sunt,	c	sunt, (=)	sunt, (=)	sunt, (=)	sunt, (=)	N noise/ no real difference	OCR noise
+F065	0717A	0004	letters	Dei	DE	DE	DE	DE	Dei (=)	N noise/ no real difference	running head
+F066	0717A	0004	letters	ita	VANITATE	VANITATE	VANITATB	VANITATE	ita (=)	N noise/ no real difference	running head
+F067	0717B	0004	letters	gratiae,	gratis,	gratis,	gratis,	gratiz,	gratise,	N noise/ no real difference	band letter B and different line division in reprint
+F068	0717C	0004	letters	finibus	fini-.	fini-.	finibus (=)	fini-	finibus (=)	N noise/ no real difference	band letter D in the gutter
+F069	0718B	0004	letters	ingressi	ingressu	ingressu	ingressu	ingressu	ingressi (=)	N noise/ no real difference	OCR noise
+F070	0717C	0004	insert	salutem	vel sub scripta,	salutem (=)	salutem (=)	salutem (=)	saluiem	V printing variant: ours = b54, kept	g05 (and u0176/u176 OCR) read vel sub scripta, vel sub naturali lege, vel sub scripta, vel tandem; b54 and ours: vel sub naturali lege, vel sub scripta, vel tandem. Reprint-only repeated phrase, not in b54; kept
+F071	0717C	0004	insert	finibus	bus	fini-.	finibus (=)	fini-	finibus (=)	N noise/ no real difference	band letter D
+F072	0717D	0004	insert	(Cant.	1),	(Cant. (=)	(Cant. (=)	(Cant. (=)	(Cant. (=)	N noise/ no real difference	(Cant. I) roman numeral
+F073	0718C	0004	insert	quod	des	quod (=)	quod (=)	quod (=)	quod (=)	O open: b54 damaged, ours construes, kept	b54 prints des:derantem (i blurred), reprints des derantem (letter lost): all four copies damaged; ours desiderantem construes (quod desiderantem animum); reading i is not visible on any copy, kept as ours
+F074	0718C	0004	insert	simplici,	ci,	simpliD	simpliD	simpli)	simplici, (=)	N noise/ no real difference	line-break hyphen simpli-|ci
+F075	0719A	0005	letters	loco	locorum,	locorum,	locorum,	locorum,	locorum,	P PATCHED (ours != b54)	b54 and all reprints locorum (one word; b54 shows a small gap, no hyphen, mid-line); TEI loco rum -> PATCHED locorum
+F076	0719A	0005	letters	exsilium,	exilium,	exilium,	exilium,	exilium,	exsilium, (=)	V printing variant: ours = b54, kept	reprints exilium; b54 and ours exsilium
+F077	0719C	0005	letters	appetere	petere	petere	petere	petere	appetere (=)	N noise/ no real difference	line-break hyphen appe-|tere
+F078	0719D	0005	letters	tandem	dem	dem	tanEm	dem	tandem. (=)	N noise/ no real difference	band letter A in gutter
+F079	0720A	0005	letters	Deambulabimus	ambulabimus	ambulabimus	ambulabimus	ambulabimus	Deambulabimus (=)	N noise/ no real difference	line-break De-|ambulabimus
+F080	0720A	0005	letters	quae	qu&	qu&	qu&	qua	qua	N noise/ no real difference	OCR quae/qua
+F081	0720A	0005	letters	quae	qua	qu&	qu&	qua	qua	N noise/ no real difference	OCR quae/qua
+F082	0720D	0005	nonword	Interloquuntur		(absent)	(absent)	(absent)	(absent)	V printing variant: ours = b54, kept	reprints summunt; b54 and ours sumunt; kept
+F083	0720A	0005	insert	perveniamus.	De	perveniamus. (=)	perveniamus. (=)	perveniamus. (=)	perveniamus. (=)	N noise/ no real difference	line-break De-|ambulabimus
+F084	0721D	0006	letters	excellentiae	excellentis	excellentis	excellentis	excellenti,	excellentis	N noise/ no real difference	line-break Crea-|toris; excellentiae printed
+F085	0722C	0006	nonword	luteae	lute / lutse / lutce	lute	lutse	lutce	lutez	V printing variant: ours = b54, kept	reprints lutae substantiae; b54 and ours luteae
+F086	0722C	0006	letters	gratiae	grati:	grati:	gratie (=)	grati:	gratiz	N noise/ no real difference	OCR gratiae
+F087	0721A	0006	insert	volvo,	qua-	volvo, (=)	volvo, (=)	volvo, (=)	volvo, (=)	N noise/ no real difference	band letter A; reprint line division
+F088	0721C	0006	insert	de	te	de (=)	de (=)	de (=)	de (=)	V printing variant: ours = b54, kept	b54 and ours: de terra facto; reprints add te (de terra te facto) - confirmed on p721 crop; ours kept
+F089	0722D	0006	insert	glorificatione	am-	glorificatione (=)	(absent)	glorificatione (=)	glorificatione (=)	N noise/ no real difference	line-break hyphen am-|plius
+F090	0723A	0006	letters	exsultant.	exultant.	exultant.	exultant.	exultant.	exsultant. (=)	N noise/ no real difference	OCR exultant
+F091	0724B	0006	nonword	aedificavitque	zedificavitque / sedificavitque / zdificavitque	zedificavitque	sedificavitque	zdificavitque	zedificavitque	N noise/ no real difference	b54 prints aedificavitque
+F092	0724B	0006	nonword	Maviael		(absent)	(absent)	(absent)	Maviael (=)	N noise/ no real difference	proper name Maviael printed in b54 (Maviael, Maviael vero)
+F093	0724B	0006	del	Maviael		(absent)	(absent)	(absent)	Maviael (=)	N noise/ no real difference	proper name Maviael printed
+F094	0724C	0006	letters	quia	qui	qui	qui	qui	quia (=)	V printing variant: ours = b54, kept	reprints qui nimirum; b54 and ours quia nimirum
+F095	0724C	0006	nonword	Thubal	Thwmal / Thuwmal / Thwumal	Thwmal	Thuwmal	Thwumal	Thubal (=)	V printing variant: ours = b54, kept	name: b54 and ours Thubal [Jubal]; reprints Thumal (italic) [Jubal]
+F096	0724C	0006	letters	cithara	cithare	cithare	cithare	cithare	cithara (=)	V printing variant: ours = b54, kept	reprints cithare; b54 and ours cithara
+F097	0723C	0006	insert	signum	I	signum (=)	eignum	signum (=)	signum (=)	N noise/ no real difference	band letter D, different line division
+F098	0724B	0006	insert	appellavit	vit	appella.	appella.	appella.	appellavit (=)	N noise/ no real difference	line-break appella-|vit
+F099	0725B	0007	letters	pulchrae,	pulchra,	pulchro,	pulchra,	pulchra,	pulchre, (=)	N noise/ no real difference	OCR pulchrae
+F100	0726A	0007	letters	Anno	Àmo	Àmo	Amo	Amo	Anno (=)	N noise/ no real difference	b54 Anno; reprint OCR reads Amo (nn as m in three copies of one printing)
+F101	0726A	0007	letters	aquae	aqua	aqua	aqua	aquc	aque (=)	N noise/ no real difference	OCR aquae
+F102	0726B	0007	letters	Quae	Quas	Quas	Quas	Qui?	Quis	N noise/ no real difference	OCR Quae
+F103	0726C	0007	del	et		et (=)	et (=)	et (=)	et (=)	N noise/ no real difference	band letter C
+F104	0726C	0007	nonword	VII-X)	vrr-x). / vn-x). / vir-x).	vrr-x).	vn-x).	vir-x).	vii-x (=)	N noise/ no real difference	roman numeral VII-X
+F105	0726B	0007	insert	Deo	c;	Deo (=)	Deo (=)	Deo (=)	Deo (=)	N noise/ no real difference	OCR
+F106	0727B	0007	letters	XXII)	xxi).	xxii). (=)	xxi).	xxi).	xiu).	N noise/ no real difference	roman numeral XXII
+F107	0727B	0007	del	hoc		(absent)	hoo	(absent)	hoc (=)	N noise/ no real difference	hoc present in all copies
+F108	0727B	0007	letters	angustiae.	angustis.	angustis.	angustis.	angustie. (=)	angustis.	N noise/ no real difference	OCR angustiae
+F109	0727B	0007	letters	separaretur	separetur	separetur	separetur	separetur	separaretur (=)	V printing variant: ours = b54, kept	reprints separetur; b54 and ours separaretur
+F110	0728B	0008	letters	maleficii	malefici	malefici	malefici	malefici	maleficii (=)	V printing variant: ours = b54, kept	reprints malefici; b54 and ours maleficii
+F111	0728B	0008	letters	ut	u*	ut (=)	u*	u*	ut (=)	N noise/ no real difference	OCR ut
+F112	0728B	0008	letters	Babyloniae	Babylonis	Babylonis	Babylonis:	Babylonize	Babylonie (=)	N noise/ no real difference	OCR Babyloniae
+F113	0728C	0008	nonword	ulciscentem	ulciscent2m / ulciscent / uleiscentam	ulciscent2m	ulciscent	uleiscentam	ulciscentem (=)	N noise/ no real difference	line-break ul-|ciscentem
+F114	0728C	0008	nonword	trucidatae	trucidatze / trucidat; / trucidatee	trucidatze	trucidat;	trucidatee	trucidatze	N noise/ no real difference	OCR trucidatae
+F115	0728C	0008	letters	Babyloniae	Babylonis	Babylonis	Babylonis	Babylonis	Babrlonize	N noise/ no real difference	OCR Babyloniae
+F116	0727B	0007	insert	Post	hoe	Post (=)	Post (=)	Post (=)	Post (=)	N noise/ no real difference	different line division
+F117	0730A	0008	nonword	inardesco.		(absent)	(absent)	(absent)	inardesco. (=)	N noise/ no real difference	b54 prints inardesco
+F118	0730A	0008	letters	historiae	hist	hist	hist	hist	oris	N noise/ no real difference	OCR historiae
+F119	0729D	0009	letters	area,	arca,	arca,	arca,	arca,	(absent)	N noise/ no real difference	OCR arca
+F120	0730A	0008	letters	rhammus	mus	mus	mus	rham:	rhammus (=)	N noise/ no real difference	line-break rham-|mus
+F121	0730B	0009	letters	(Jud.	(Jd.	(/ud.	(Jud. (=)	(absent)	(ud.	N noise/ no real difference	band letter B
+F122	0730C	0009	letters	extulit	tulit	tulit	tulit	tulit	extulit (=)	N noise/ no real difference	band letter C
+F123	0730C	0009	del	(Jud.		(absent)	(Jub.	(absent)	(Jud. (=)	V printing variant: ours = b54, kept	g05 reads (Jub. XVI) in this reference; b54 and ours (Jud. XVI); only g05 line seen
+F124	0730C	0009	letters	stultitiae	stultis	stultis	stultis	stultis	stultilim	N noise/ no real difference	line-break stulti-|tiae
+F125	0730D	0009	letters	cohihere	cohibere	cohibere	cohibere	cohibere	cohihere (=)	N noise/ no real difference	OCR cohibere
+F126	0730D	0009	neg1	non	mon	mon	non (=)	non (=)	non (=)	N noise/ no real difference	non present
+F127	0729B	0009	insert	(Exod.	11);	(Exod. (=)	(Exod. (=)	(Eod.	(absent)	N noise/ no real difference	roman numeral; band letter B
+F128	0729D	0009	insert	(Josue.	1).	(Josue, (=)	(Josue, (=)	(Joswe,	(absent)	N noise/ no real difference	roman numeral
+F129	0730A	0008	insert	temporibus	p	temporibus (=)	temporibus (=)	temporibus (=)	temporibus (=)	N noise/ no real difference	OCR noise
+F130	0730D	0009	insert	Reg.	1).	Reg. (=)	Reg. (=)	Reg. (=)	Reg. (=)	N noise/ no real difference	roman numeral
+F131	0730D	0009	insert	contestatur	(7	contestatur (=)	contestatur (=)	contestatur (=)	contestatur (=)	N noise/ no real difference	roman numeral
+F132	0730D	0009	insert	Reg.	1).	Reg. (=)	Reg. (=)	Reg. (=)	Reg. (=)	N noise/ no real difference	roman numeral
+F133	0731D	0009	letters	I)	(Mi-	(Mi-	(absent)	(Mi-	(absent)	N noise/ no real difference	roman numeral; Mi-|chae
+F134	0731D	0009	letters	subversionem	versionem	versionem	subversionem (=)	versionem	subversionem (=)	N noise/ no real difference	OCR; sub-|versionem
+F135	0732A	0009	letters	provocaret	provocare	provocare	provocare	provocare	provocaret (=)	V printing variant: ours = b54, kept	b54 p731 right col prints non timuit ne provocaret Dominum; ours same; reprints non timuit provocare Dominum; kept
+F136	0732A	0009	letters	Babyloniae,	Babylonis,	Babylonis,	Babylonis,	Babyloni:e, (=)	Babyloni:ze,	N noise/ no real difference	OCR Babyloniae
+F137	0731A	0009	insert	Reg.	1	Reg. (=)	Reg. (=)	Reg. (=)	Reg. (=)	N noise/ no real difference	roman numeral
+F138	0731A	0009	insert	Reg.	1.	Reg. (=)	Reg. (=)	Reg. (=)	Reg. (=)	N noise/ no real difference	roman numeral
+F139	0731C	0009	insert	Reg.	1).	Reg. (=)	Reg. (=)	Reg. (=)	Reg. (=)	N noise/ no real difference	roman numeral
+F140	0731D	0009	insert	Ninivitis	sub-	Ninivitis (=)	Ninivitis (=)	Ninivitis (=)	Ninivitis (=)	N noise/ no real difference	line-break Ninivitis sub-
+F141	0731D	0009	insert	(Jonae.	1]).	(Jo"«.1,	(Jonc.1,	(Jon«c.1,	(Jone. (=)	N noise/ no real difference	roman numeral
+F142	0731D	0009	insert	et	con-	et (=)	et (=)	et (=)	et (=)	N noise/ no real difference	line-break ci-|bum
+F143	0733C	0010	letters	prophetiae	prophetis	prophetis	prophetis	prophetis	prophetize	N noise/ no real difference	OCR prophetiae
+F144	0733C	0010	letters	si	ei	ei	ei	ei	Ai	O open: b54 damaged, ours construes, kept	b54 smudged at line start (Tamen [s?]i diligentem, blot over first letter); g05 prints Tamen ei diligentem; ours si diligentem construes (si ... attendimus); kept, reading of b54 first letter not certain
+F145	0734B	0010	letters	aetate	state	?etate (=)	state	state	state.	N noise/ no real difference	OCR aetate
+F146	0734C	0010	insert	crimine	p	crimine (=)	crimíne (=)	crimine (=)	crimine (=)	N noise/ no real difference	OCR noise
+F147	0735A	0010	letters	gentibus	HUGONIS	HUGONIS	HUGONIS	HUGONIS	gentibus (=)	N noise/ no real difference	running head
+F148	0735A	0010	neg1	ne	no	ne (=)	ne (=)	no	ne (=)	N noise/ no real difference	ne present
+F149	0735C	0010	letters	conservationem	conversationem	conversationem	conversationem	conversationem	conservalionem	V printing variant: ours = b54, kept	b54 p735 breaks con-|servationem tamen attingere; ours conservationem; reprints conversationem; kept b54
+F150	0736A	0011	nonword	coruscanti	Iuminicoruscanti / ]uminicoruscanti / luminicorusceanti	Iuminicoruscanti	]uminicoruscanti	luminicorusceanti	coruscanti (=)	N noise/ no real difference	TEI has lumini | coruscanti on two lines; printed lumini coruscanti
+F151	0736C	0011	letters	inimieorum,	inimicorum,	inimicorum,	inimicorum,	inimicorum,	inimieorum, (=)	N noise/ no real difference	OCR inimicorum
+F152	0736D	0011	letters	Romae	Rom:	Rom:	Romse	Rom:	Romz	N noise/ no real difference	OCR Romae
+F153	0736D	0011	insert	triumphans	ascenderat, et	triumphans (=)	triumphans (=)	triumphans (=)	triumphans (=)	N noise/ no real difference	OCR noise
+F154	0737A	0011	letters	et	DE	DE	DE	DE	et. (=)	N noise/ no real difference	running head
+F155	0737A	0011	nonword	haereditaret,	hesereditaret, / hsereditaret, / hareditaret,	hesereditaret,	hsereditaret,	hareditaret,	hzreditaret,	N noise/ no real difference	OCR haereditaret
+F156	0737A	0011	letters	derisit	risit	risit	risit	derisit (=)	derisit (=)	N noise/ no real difference	line-break de-|risit
+F157	0737B	0011	letters	incendia	incendio	incendio	incendio	incendio	incendia (=)	V printing variant: ours = b54, kept	b54 p737 prints flagra quoque et incendia superavit; ours same; reprints incendio; kept
+F158	0737C	0011	letters	precihus	precibus	precibus	precibus	precibus	precilius	N noise/ no real difference	OCR precibus
+F159	0737C	0011	nonword	Cyricus	Cyri'eus	(absent)	(absent)	Cyri'eus	Cyricus (=)	N noise/ no real difference	line-break Cyri-|cus; band letter D
+F160	0737D	0011	letters	constantiae	constantis	constantia	constantis	constantis:	constantiz	N noise/ no real difference	OCR constantiae
+F161	0737D	0011	nonword	Thebaeorum	Thebseorum / Thebzxorum / Thebaoorum	Thebseorum	Thebzxorum	Thebaoorum	Thebzorum	N noise/ no real difference	OCR Thebaeorum
+F162	0738A	0011	letters	territus	ritus	ritus	ritus	ritus	territus (=)	N noise/ no real difference	band letter A within territus (ter-|ritus)
+F163	0738A	0011	del	ut		ut (=)	ut (=)	ut (=)	ut (=)	N noise/ no real difference	ut present
+F164	0738A	0011	letters	iu	in	in	in	in	iu (=)	N noise/ no real difference	OCR in
+F165	0738B	0011	nonword	Ceciditque	novit.Ceeciditque / novit.Ceciditque / nonnovit.Ceciditque	novit.Ceeciditque	novit.Ceciditque	nonnovit.Ceciditque	Ceciditque (=)	N noise/ no real difference	OCR
+F166	0738C	0011	letters	principum	principium	principium	principium	principium	principum (=)	V printing variant: ours = b54, kept	reprints principium cum indicibus; b54 and ours principum
+F167	0738D	0012	letters	viri	vir	vir	vir	vir	vid	N noise/ no real difference	OCR viri
+F168	0737A	0011	insert	tyrannum	de-	tyrannum (=)	tyrannum (=)	tyrannum (=)	tyrannum (=)	N noise/ no real difference	band letter B; line-break de-|rivit
+F169	0737B	0011	insert	paruit,	du-	paruit, (=)	paruit, (=)	paruit, (=)	paruit, (=)	N noise/ no real difference	band letter C; line-break du-|plici
+F170	0738A	0011	insert	continere	ait	continere (=)	continere (=)	continere (=)	continere (=)	N noise/ no real difference	line-break con-|tinere
+F171	0739A	0012	letters	et	DE	DE	DE	DE	el	N noise/ no real difference	running head
+F172	0739A	0012	letters	autem	VICTORE	VICTORE	VICTORE	VICTORE	autem (=)	N noise/ no real difference	running head
+F173	0739C	0012	del	et		et (=)	et (=)	et (=)	et (=)	N noise/ no real difference	band letter C
+F174	0740A	0012	letters	suae	sus	sus	sus	su:	suz	N noise/ no real difference	OCR suae
+F175	0740A	0012	letters	habenda.	anima,	anima,	anima,	anima,	habenda. (=)	N noise/ no real difference	page-foot alignment
+F176	0740A	0012	letters	Quia	VI.	VI.	VI.	VI.	Quia (=)	N noise/ no real difference	alignment; see foot inventory p739/740
+F177	0740C	0012	letters	abjiciendum,	adjiciendum,	adjiciendum,	adjiciendum,	adjieiendum,	abjiciendum (=)	N noise/ no real difference	line-break abji-|ciendum
+F178	0739B	0012	insert	sit	E	sit (=)	sit (=)	sit (=)	sit (=)	N noise/ no real difference	band letter B

@@ -1,0 +1,17 @@
+# Victorine tier B, third run: stint brief (2026-12-25). Binds S10, S11, S12 (Opus). 11084, Hugh, *De vanitate mundi*
+Wilson's go: 2026-12-25. Work folder `translate/victorine-b3/`.
+**First read `data/briefs/VICB1-STINT-BRIEF.md`: all of it binds**, then the "Plate" part of `data/briefs/VICB2-STINT-BRIEF.md` (the 1854 printing `b54` first, whole, `u0176` beside it; what to do when they differ), with these changes:
+
+- **Read:** `translate/victorine-b3/RUN.md`, `SETUP.md`, your row in `STINTS.tsv` (⚠ last line: chunk numbers in the other tables are one lower than the files), `TURNS-11084.tsv`, your `FLAGS-S<N>.tsv`, `CENSUS.md`, `PAGE-MAP.tsv` · `translate/victorine-b1/GLOSSARY.md` §§ A, R1, R2, R3 (the later over the earlier; § R3 has the ark) · for the voice of a Hugh dialogue `src/english/11090/0001.md`, `0004.md`; for his ark `src/english/11073/0001.md`.
+- **Files:** `src/english/11084/NNNN.md`, `cruces-S<N>.md`, `data/briefs/11084-PLATE-READS-S<N>.json`, `11084-PENDING-TEI-PATCHES-S<N>.md`, `translate/victorine-b3/reports/S<N>.md`. Images `raw/scans/victorine-b3/<copy>/c<odd>.png`.
+- **Setup did NOT compare the whole text with the page, only the flags. You do it: our Latin against b54, line by line.** Last time that found a dropped word no OCR had flagged.
+
+## The dialogue
+- **Labels as printed letters, translated: Books I-II `D.` stays "D.", `I.` stays "I." · Books III-IV `A.` stays "A.", `R.` stays "R."** The title and the rubrics (Migne's editor, not Hugh) explain them: *docens* the one who teaches, *interrogans* the one who asks; Anima the Soul, Ratio Reason. Never write the names out in the turns; never add, move or change a label. Book II and Book IV open without one: so on the plate: crux. 718C has *D.* twice running: keep; crux.
+- *tu* is "thou" between the speakers. The world is addressed as *tu* at the opening ("O unclean world").
+- *mundus* world, *mundus / immundus* clean, unclean: he plays on it (703B): crux at the first place. *saeculum* age. *vanitas* vanity. *mutabilitas* mutability, *instabilitas* instability, *fluere, defluere* flow, flow away: keep them apart; the argument is made of them.
+- The visions (the ship, the caravan, the rich man's house, the wedding, the school): concrete, quick, exact words for things, trades and tools; the question that closes each (*Quid tibi videtur?*) worded alike every time, and the refrain (*vanitas est, et vanitas vanitatum*) alike every time. **S10 settles both and S11 follows its wording if the file is already there; the harmoniser makes them one.**
+- *oculus carnis / oculus cordis* eye of the flesh / eye of the heart. *affectus* affection. *cor* heart. *intentio* intention. *meditatio, contemplatio, cogitatio* as § R1.
+- **S12, Book IV:** sacred and profane history: names of kings, peoples and places in the usual English where certain, the printed form in the crux; order and numbers as printed; a clash with the Vulgate or with himself goes to the cruces. The closing page (740A-C) repeats 11065 (Hugh on Ecclesiastes, PL 175.206): read our live English there (`src/english/11065/`) and word it alike unless § A forbids; Book III 722-723 repeats 11082 (*De sacramentis*, no English yet): say so in the crux.
+- *arca* is the ark of § R3 where he means the ark; *navis* ship.
+- `[al. ...]` in the text is Migne's own variant: carry it in the Latin as it stands, translate it in the English where it changes the sense (`[al. "..."]`), as the live Hugh pages do (grep `\[al\.` in `src/english/`), and say so in the crux.

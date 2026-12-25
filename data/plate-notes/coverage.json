@@ -2289,6 +2289,17 @@
    "notes_placed": 0,
    "columns": "0925A-0952B",
    "method": "EVERY page of the work viewed whole-width at the plate at setup, 2026-12-24 (Sonnet setup, translate/victorine-b2/SETUP.md + FOOT-INVENTORY.tsv; u0176 viewed whole-width on every page, plus 1854 and g05 on flagged and note pages, and an automated small-type detector over all pages of all four copies, 300 dpi renders). PL176: Garnier u0176 (p=(col+13)/2), u176 (p=(col+17)/2), g05 (p=(col+19)/2 to col 941, +23 from 943), 1854 Petit-Montrouge bim1854v176 (p=(col+1)/2), corner numbers read first. No foot-of-page notes, keys, Forte conjectures or marginal variants on any page; running text carries only the inline parenthetical citations already in the TEI."
+  },
+  {
+    "idno": "11084",
+    "series": "pl",
+    "volume": 176,
+    "tier": 3,
+    "coverage": "full",
+    "notes_recovered": 0,
+    "notes_placed": 0,
+    "columns": "0703B-0740C",
+    "method": "EVERY page of the work (19 pages, 703-739) viewed whole-width at the plate at setup, 2026-12-25 (Sonnet setup, translate/victorine-b3/SETUP.md + FOOT-INVENTORY.tsv): the 1854 Petit-Montrouge printing (bim1854v176, p=(col+1)/2) viewed in half-page crops at 300 dpi on every page, corner numbers read first (703/704, 721/722, 739/740 on the printing and on u0176, u176, g05); reprints viewed on flagged spots and the title page; plus an automated small-type detector (small.py) over all pages of all four copies. No foot-of-page notes, keys, asterisks, Forte conjectures or marginal variants on any page; the only apparatus is Migne's inline bracketed variants (al. imitato, al. polluerat, al. mercabatur, al. apicem) and inline parenthetical Scripture citations, already in the TEI. Printer's signature PATROL. CLXXVI. and sheet no. 23 at the foot of 713 (not a note). Pen marginalia on the 1854 copy at 713/714 are library annotation, not print."
   }
  ],
  "fields": {

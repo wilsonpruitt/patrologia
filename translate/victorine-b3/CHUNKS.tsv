@@ -1,0 +1,14 @@
+chunk	book	cols	words	notes	first_words	last_words	starts_with_label	ends_with_complete_turn
+0000	I	0703B-0707A	1595	0	*In quorum duobus collocutores signatos inveni	I. Video domum divitis.	no (in-turn or title)	yes
+0001	I	0707B-0710D	1568	0	D. Quid ibi vides?	viventes per iter virtutis incedere nolebant.	yes	yes
+0002	I	0711A-0712A	82	0	I. Vere fateor quod omnino ineptum	hoc vanitas, et vanitas vanitatum est.	yes	yes
+0003	II	0711-0715A	1578	1	Longum est per singula vanitatem hujus	arcam, sive navem nomines) adminiculo transveharis?	no (in-turn or title)	yes
+0004	II	0715B-0718C	1550	2	I. Novae istae similitudines tuae in	(Matth. XXVIII)]*. Quid ergo parvulus facit?	yes	yes
+0005	II	0718D-0720D	940	1	D. Non est sollicitus, nec concupiscit,	alto exordio interrogationes tuae initium sumunt.	yes	yes
+0006	III	0721-0725A	1603	6	A. Quoties Dei aeternitatem mente volvo,	quo pacto fixam quamdam providentiam attendo.	yes	yes
+0007	III	0725B-0727D	1244	9	R. Quid mirum? Quia enim Deus	illinc malorum despectio exemplum patientiae confirmet.	yes	yes
+0008	III	0728A-0730A	574	0	R. Erant temporibus illis mali potentes	illa fastidio, tantum ad ista inardesco.	yes	yes
+0009	IV	0729-0732D	1516	28	Cum tempus jam advenisset, ut educeret	ut ad nostra recentes iterum veniamus.	no (in-turn or title)	yes
+0010	IV	0733A-0735D	1211	1	R. Assyriorum regnum, cum multa tyrannide,	aemulationem proposita inspectione novis exemplaribus suscitare.	yes	yes
+0011	IV	0736A-0738C	1123	0	R. Duodecim viri in primis mundum	signo gloriae sublimato potestas adversa prosperari.	yes	NO: next chunk opens mid-turn
+0012	IV	0738D-0740C	721	1	Post haec ergo in toto mundo	tamen ad mutabilitatem temporis non mutetur.	no (in-turn or title)	yes

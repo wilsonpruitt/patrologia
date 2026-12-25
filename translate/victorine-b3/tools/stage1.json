@@ -1,0 +1,37 @@
+[
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0703",
+  "find": "<head>LIBER PRIMUS</head>",
+  "replace": "<head>DE VANITATE MUNDI ET RERUM TRANSEUNTIUM USU LIBRI QUATUOR,</head>\n<p><hi>In quorum duobus collocutores signatos inveni singulis litteris D I, quibus docens et interrogans satis indicantur intelligendi.</hi></p>\n        <head>LIBER PRIMUS</head>",
+  "why": "PLATE p703 (b54 1854; u0176, g05 agree): full-width title DE VANITATE MUNDI / ET / RERUM TRANSEUNTIUM USU / LIBRI QUATUOR, then an italic argument naming the speakers' letters D and I, stand above LIBER PRIMUS; the TEI has only the book head. The title is the section head (without a plain head before the first ## the page builder drops everything above it). Argument transcribed from b54 (docens, interrogans) with the printed gaps kept as printed: b54 prints a gap between D and I; all four copies print sianatos (broken g) for signatos - see FLAGS-S10.tsv."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0704",
+  "find": "<div3 moved_from_p=\"true\">\n            <head>I.</head>\n          <p>\n Vere nunc",
+  "replace": "<p>\nI. Vere nunc",
+  "why": "PLATE (b54): this I. is the speaker label of a turn (Book I, I. Vere nunc fateor), set in the line like every other D./I.; the TEI made it a section head (div3/head), which would print I. as a heading and split the dialogue. Label and text kept, only the markup changed; paragraph opened for the turn."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0704",
+  "find": "Deum in cunctis mirabilem invenis, omnes hoc\njam cognoverunt.</p>\n        </div3>",
+  "replace": "Deum in cunctis mirabilem invenis, omnes hoc\njam cognoverunt.</p>",
+  "why": "PLATE: closes the paragraph of the turn whose I. label was a div3 head (see previous patch); </div3> removed with its opening tag."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0717",
+  "find": "<div3 moved_from_p=\"true\">\n            <head>I.</head>\n          <p>\n Quomodo intrabimus",
+  "replace": "<p>\nI. Quomodo intrabimus",
+  "why": "PLATE (b54): this I. is the speaker label of a turn (Book II, I. Quomodo intrabimus), set in the line like every other D./I.; the TEI made it a section head (div3/head), which would print I. as a heading and split the dialogue. Label and text kept, only the markup changed; paragraph opened for the turn."
+ },
+ {
+  "work": "11084 Hugh, De vanitate mundi (PL 176)",
+  "col": "0717",
+  "find": "eo.  D. Ab alto\nexordio interrogationes tuae initium sumunt.\n</p>\n        </div3>",
+  "replace": "eo.  D. Ab alto\nexordio interrogationes tuae initium sumunt.\n</p>",
+  "why": "PLATE: closes the paragraph of the turn whose I. label was a div3 head (see previous patch); </div3> removed with its opening tag."
+ }
+]
