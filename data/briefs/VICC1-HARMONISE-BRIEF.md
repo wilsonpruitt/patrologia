@@ -1,0 +1,16 @@
+# Harmonise brief: C1 = 11527, Richard, *Benjamin major* (2026-12-25, Opus)
+**`data/briefs/VICBUNDLE-HARMONISE-BRIEF.md` binds, and through it `VICB4-HARMONISE-BRIEF.md` points 1 to 8**, with idno 11527, F = `translate/victorine-c1/`, nine cruces files S48-S56, and `## R12` at the end of the GLOSSARY. Rulings: `F/WORK-NOTES.md` and the log lines in `F/RUN.md`; the later over the earlier.
+Read all 55 chunks, Latin beside English, in order, as one book. Nine hands made it, from one table; the seams are your work.
+
+**Rulings still to be carried out**
+1. **Jas 1:17** one wording (0138B, 0157A, 0158C): "no change, nor overshadowing of vicissitude" (live 11530). **2 Cor 3:18** "from brightness to brightness" (0141C as 0148A, 0178D). Every verse quoted twice: one wording where the Latin is the same (Exodus 25; Cant 3:6, 6:9, 8:5; Ps 54:7; Ps 63:7; 1 Cor 2:9; 1 Cor 13:12; Gen 13:14).
+2. 0070C "are amazed, how many": give the indirect question its link ("consider how many", "are amazed at how many"); so elsewhere after wonder, attend, consider.
+3. One rule each: *aestimatio, aestimare* (reckoning / estimation / appraise) · *nimietas* (0117D "abundance", Book V "overmuch") · *anagogicus* (anagogic / anagogical) · *habitus* (bearing 0140A / habit S56) · *reparare, reparatio* · *industria* ("effort" beside grace, "industry" in works: is the line clean?) · *promovere, promotio* (move forward / advance) · *munus, donum, praemium* · *abalienatio* beside *alienatio* · *alias / aliorsum / illuc / eo* (0117C had *eo* "thither" wrong: look at every *eo*).
+4. **The scheme.** Every place where the six kinds, the parts of the ark, the corners and rings, the three heavens, the degrees of the fourth kind, the three manners of Book V and their degrees are named: the same words as in the tables, and the *Nonnullae allegoriae* the same words as the books. *supra / praeter / infra / contra* and *secundum* each against the Latin alone.
+5. Pronouns: Richard's *haec ... illa*, *hic ... ille* often need "the former ... the latter"; four in one paragraph blind the reader. Name the thing where the Latin leaves no doubt.
+6. Markers (about 125, of which about 60 are `[cj:]`, `[d:]` or `[var:]`): weigh each for need and place. A bare wrong ending that no reader could stumble over, and that the English does not have to carry, may go to the crux; say which you moved. A marker must never leave the English sentence unreadable. Same fault, same treatment (*raris / rarae*, *Quoniam / Quonam*).
+7. The closing sentence of each chapter against its head; back-references (*ut superius diximus*) worded as the place he means.
+
+**What matters most:** a reader with no Latin must be able to say, after each chapter, what it showed. Where a sentence is right and still cannot be followed at one reading, reorder it. Do not flatten him: he climbs, repeats, exults and scolds, and the English must too.
+Collect for the About: how the five books run and what the last piece adds; three or four phrases a reader will remember; what the reader should be told ("beside reason", "excess of mind", "speculation"); what in Migne's text most needed mending, with one or two examples.
+You may take up to about 0.6M tokens. Final reply at most 40 lines, as the briefs say.
