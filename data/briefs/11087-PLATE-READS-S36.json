@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S36, B18 Eruditio didascalica (Hugh), chunks 0010-0014. b54 = the 1854 printing, which our file follows; u0176, u176, g05 = the reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b9/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b9/u0176",
+ "page_map": "translate/victorine-b9/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0772A",
+   "to": "0772D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c771",
+   "source": "b54 c771.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "Column 772 from CAP. X down (771 and the head of 772 are S35's). Qnam (772C) enlarged 6x: n on the plate, our file Quam. divisimus. commendando (772D) as ours. A closing guillemet after investigat without an opening one. No foot note."
+  },
+  {
+   "from": "0773A",
+   "to": "0774D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c773",
+   "source": "b54 c773.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "Letter for letter. Alio qui (773B) with a space, joined by a reader's pen; spirituale (774A); legem contemnas (774B); scructator (774C); valgium (774D). No foot note."
+  },
+  {
+   "from": "0775A",
+   "to": "0776D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c775",
+   "source": "b54 c775.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "Letter for letter. ob omnibus (775A), doloreque, Eleatem, Tersilochum, Oedippi (776A), revocare without a verb, in sensibus (776B). quantum (775C) under a reader's pen. u0176 c775 upper three quarters read by eye: the same. No foot note."
+  },
+  {
+   "from": "0777A",
+   "to": "0778D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c777",
+   "source": "b54 c777.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "Letter for letter. rotam, deprimi (777C), inveniunt (778C). Verses at 777B and 778A set as lines. LIBER QUARTUS with a comma. u0176 c777 read by eye: the same; its own slips qui omne solum, qua fortasse. No foot note."
+  },
+  {
+   "from": "0779A",
+   "to": "0780D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c779",
+   "source": "b54 c779.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "babet (779A) enlarged 8x and on u0176. Hebrew enlarged 4x: plate has qof-vav-he-lamed-tav at 779B and medial mem at 780C, against our file: patches. cyno:h a broken t. No foot note."
+  },
+  {
+   "from": "0781A",
+   "to": "0782D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c781",
+   "source": "b54 c781.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "Letter for letter. Hebrew enlarged 4x: medial kaph in malach (782B): patch. in mortem, incendentes (782D). No foot note."
+  },
+  {
+   "from": "0783A",
+   "to": "0784D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c783",
+   "source": "b54 c783.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "Hebrew enlarged 4x: qof-vav-he-lamed-tav at 783A (broken) and 783B: patches. paranctos (784A) enlarged 5x: c, not e: patch. simi-|tudinem across the line. quartus est, deditus, Marcus, Lucas plain. No foot note."
+  },
+  {
+   "from": "0785A",
+   "to": "0786D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c785",
+   "source": "b54 c785.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "Letter for letter. area ... in imo notata (785A), consilia (786A; reprint concilia), quasi consilium (786B), illis (786C). u0176 c785 upper half read by eye. No foot note."
+  },
+  {
+   "from": "0787A",
+   "to": "0787B",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c787",
+   "source": "b54 c787.png read by eye in enlarged crops covering the text columns, corner numbers read; compared with our Latin word, letter and point; u0176 by eye where named, else the reprint by OCR at the doubtful places only",
+   "found": "Column 787 down to hic taceo (the rest is S37's). Letter for letter. No foot note."
+  }
+ ]
+}

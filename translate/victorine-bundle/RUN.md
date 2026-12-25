@@ -64,3 +64,6 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - ✅ **B16 BUILT LOCALLY 2026-12-25** `site/pl/176/de-arca-noe-morali/`: 2.94M against 3.1M; DRAFT About; five index corrections. Preflight 12/13 (polarity on the two works still in stints).
 - **B17 S32, S33 and B18 S36 RUNNING.** Spent: about 11.3M.
 - **B17 S32 DONE** (0017-0022; 1 `[sic:]`, 2 `[cj:]`; 2 patches, accepted, at integration: 0640D *eum*). The kings' years all hold. Rulings for the harmoniser: 0650D *perfecit / profecit* and 0640A *potuit / posuit* get `[cj:]`; 0641C *a nobis*, 0648D *nostra*: cruxes. **S33 RUNNING. B18 S39 (Book VII, middle) RUNNING beside S36.**
+- **B18 S36 DONE** (0.48M; 0010-0014; 6 `[sic:]`, 15 `[cj:]`, 1 `[var:]`; 6 patches in). Coordinator read III.14 (humility) and III.20 (exile): right, and as good as anything in the bundle. All `[cj:]` CONFIRMED (12 rest on a source). *saeculum*, *impudica*, "interpreters": YES. 783C Obadiah for Ezra: crux.
+- ⚠ **Live work changed locally: 11061, 16D** "the work of Philo the Jew" (was "Certain Jews affirm this to be Philo's"). REBUILD 11061 at the end; it rides the bundle's deploy; tell Wilson.
+- **B18 S37, S39 and B17 S33 RUNNING.** Spent: about 12.7M.

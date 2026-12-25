@@ -357,3 +357,5 @@ Conjecture: **Judaeorum for Medorum (Judith 1:1, 'Arphaxad itaque rex Medorum');
 
 Within the same sentence the Jews are the besieged subject people, not an empire subjugating many nations: 'Judaeos rebellare conantes in Bethulia obsedit, atque, Achior principe filiorum Amon narrante, didicit ipsum esse populum qui, nuper a captivitate reversus, eadem montana possedit.' A people that has only just come back from captivity and holds a few hill-towns cannot at the same moment be the power that 'multas gentes suo imperio subjugavit' and takes the field against Assyria; and the chronological puzzle Hugh then poses ('quo tempore haec gesta sint, vel quis fuerit Nabuchodonosor iste') turns entirely on the return from captivity, which presupposes the Jews as the subject party.
 
+
+- **16D, 2026-12-25** *Hunc quidam Judaei Philonis esse affirmant*: "Some affirm this to be the work of Philo the Jew", not "Certain Jews affirm". Jerome's sentence, which Hugh repeats in the *Didascalicon* (PL 176.784A), has *Judaei Philonis* as one name (found by stint S36 of 11087).

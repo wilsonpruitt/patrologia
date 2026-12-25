@@ -19,3 +19,6 @@
 ## After S35 (coordinator): binds S36-S40
 - S35's table and terms bind; all twelve `[cj:]` CONFIRMED (21 parts and 28 steps reckoned; *sagmatum*, *mattularum*, *sationi* from the matter). *doctrina* "learning" where the learner is meant, "teaching" where the teacher is. The starred note is keyed `*` now.
 - 11101 (*Excerptiones*, PL 177.197-204) repeats much of Books I-III and VI.14-15 from another print: the best control. S38 above all.
+
+## After S36 (coordinator): binds S37, S38, S40
+- S36's names of the books and Fathers bind (usual English: Ezra, Joshua, Hosea). Werner of St Blasien (10602, PL 157) copies III.14: another control for passages he took from this work.
