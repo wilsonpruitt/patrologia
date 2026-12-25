@@ -20,7 +20,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
 | B16 | 0.16 | 2.13 | 0.36 | 0.29 | **2.94** |
 | B17 | 0.13 | 2.31 | 0.36 | 0.33 | **3.13** |
-| B18 | 0.28 | 3.24 | | | |
+| B18 | 0.28 | 3.24 | H | | |
 
 - **B15 SETUP DONE** (Sonnet; `translate/victorine-b6/SETUP.md`): 23 chunks, no notes, 10 patches, whole text compared line by line with s262, 259 flags all viewed. Coordinator: title is one head (*De praeparatione animi ad contemplationem, liber dictus Benjamin minor*), the heading of the volume part left out; other RULINGs YES. Stints S16-S19; notes `WORK-NOTES.md`.
 - **B14 SETUP, first pass** (Sonnet, 0.16M): not enough: pages seen in strips only, 301 flags not enlarged, Hebrew left out. **Second pass (Sonnet, `translate/victorine-b5/SETUP2-BRIEF.md`): RUNNING.** 32 foot notes recovered. Ruling: Hebrew restored from the plate. Stints will be S20-S23.
@@ -77,3 +77,4 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B18 S40 DONE** (0.48M; 0029-0034, the end; 3 `[sic:]`, 8 `[cj:]`; 2 patches, at integration). Coordinator read the last pages and all the `[cj:]`: right, and grand. CONFIRMED (*timorem* 0836A, *immutabiliter* 0830D). For the harmoniser: 834B who speaks; 837C *separati*. **S38 (0020-0023) is the last stint RUNNING.** Spent: about 15.3M.
 - **B18 S38 DONE** (0.45M; 0020-0023; 4 `[sic:]`, 3 `[cj:]`; 4 patches with S40's, in). **All 35 chunks translated; stints 3.24M.** Coordinator read the first half of 0021 and the opening of VI.15: right. Markers CONFIRMED (*nisi* lost 0807A; the line lost at 0809D from 11101). Rulings for the harmoniser: (a) 808C *veterum / verorum*: `[cj:]`, Augustine is the source. (b) *ordo* "course" of stones in the building, "order" elsewhere: YES. (c) *mathematica vana*, *honoruscopa*, *praestigia* as S38. (d) 834B: who speaks; make it plain or crux. (e) *studium* "study", *decor* "comeliness", *oblectamentum* "enjoyment" in this work. (f) the shared passages with live 11061 alike, but 11061 was mended in two places today (16D, 20D): follow the mended page. (g) the seven `CAPITULA` lists and all heads against each other, by script. (h) one list of unidentified sources and corrupt names, for the About. (i) the editor's sentence at the head of Book VII is kept apart.
 - **B18 harmonise (Opus): RUNNING.** Spent: about 15.8M.
+- **B18 HARMONISED** (`translate/victorine-b9/HARMONISE.md`, GLOSSARY § R10; about 105 edits). *investigare* "investigate" YES. **INTEGRATED**; ⛔ do not re-chunk 11087. **Two blind readers (Opus): A 0000-0017, B 0018-0034: RUNNING.**

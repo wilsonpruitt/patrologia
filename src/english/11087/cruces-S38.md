@@ -83,8 +83,15 @@ As the tables of S34-S37 and S39. New or ⚑:
 - ⚑ *vir* 808A-B: "man", "husband" at *vir noster*
 - *enuntiatio* statement · *prolatio* utterance · *pronuntiatio* pronouncing · *imminutus* diminished · *constructio, continuatio* construction, continuation
 - *circumstantia* circumstance 807C; "context" with *scripturae* 808D (R9)
-- *investigatio, investigare* "investigation" in VI.12, as S36's III.10; "track out" elsewhere (S34, S39)
+- *investigatio, investigare* "investigation" in VI.12, as S36's III.10; and everywhere else since R10
 - *doctrina* "learning" at 805C, 809B, 809D, 810B: the pupil's order. *consummatus* perfect
 - *mantice* mantic · *necromantia, gaeomantia, hydromantia, aerimantia, pyromantia* necromancy, geomancy, hydromancy, aeromancy, pyromancy · *mathematica vana* "vain mathematics" ⚑ (R7 "astrology"; here augury falls under it, and 753A plays on the word) · *aruspicina, augurium, auspicium, horoscopia* haruspicy, augury, auspice, horoscopy · *genethliaci* casters of nativities (R7) · *sortilegium, sortilegi* casting of lots, casters of lots · *maleficium, malefici* sorcery, sorcerers · ⚑ *praestigium, praestigia* conjuring(s) · *ligatura* ligature
 - *virtus* 813B "strength", beside *potentia* "power" (R7)
 - *permista* mingled · *lenitas* softness · *crementum, decrementum* increase, decrease
+
+## HARMONISE R10 (2026-12-25): what changed in this stretch
+Where this section and the lines above differ, this section holds.
+**New marker, 808C** (coordinator's ruling a): *veterum*, plain on b54, enlarged; read *verorum*. Augustine, *De Genesi ad litteram* I.21.41 (7302): *in tanta multitudine verorum intellectuum*. `[cj:]`.
+**Terms:** *investigare* "investigate" 802A-B, 810B, as in VI.12 · *invenire* "invent", *inventione* "in invention" 809C-D, as I.XII and II-III: the arts are "invented" throughout.
+**Sense:** 809C "a habit of the spirit, agreeing with reason" (the habit agrees, not the spirit). 806C one "both" too many. 803D *perplexae ad solvendum* "perplexing to solve". 812B, the editor: "but as a kind of appendix to it". 813A-B "When there was nothing, to make something be".
+**Points:** 803B *Vis et ipsas bases agnoscere.*: a question, as its twins at 803A and 803D (this file kept the stop). 813B *qualis potentia erat.* "!", *quamvis exiguum.* "?".

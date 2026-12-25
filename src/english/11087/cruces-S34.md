@@ -127,7 +127,7 @@ Title **SEVEN BOOKS OF DIDASCALIC INSTRUCTION** · *LIBER SECUNDUS* ... **BOOK T
 | XIII | On the sensible qualities of things. | alike |
 | XIV | On the fourfold usefulness of things. | alike (word order only) |
 | XV | On the three like things: and how great is the excellence of the divine workmanship above the human. | Head: no colon |
-| XVI | That among the three invisible things of God wisdom is the first to be tracked out. | Head: comma after *God* |
+| XVI | That among the three invisible things of God wisdom is the first to be investigated. (R10) | Head: comma after *God* |
 | XVII | How through the rational creature it is shown that the Creator of things is eternal. | alike |
 | XVIII | That from the fourfold motion of things the eternity of the Creator too is proved. | alike |
 | XIX | That the Creator of things is one and immutable. | alike |
@@ -260,3 +260,16 @@ The table above. ⚑ where it may clash:
 - ⚑ *armatura* "armature", *theatrica* "theatrics".
 - ⚑ *infernum* "hell". *honestum* "the honorable".
 - ⚑ *meaning* for *sententia* in VI.8-11 (WORK-NOTES); elsewhere "opinion", "saying" (742A "opinion").
+
+## HARMONISE R10 (2026-12-25): what changed in this stretch
+Where this section and the lines above differ, this section holds.
+**Terms:** *investigare* "investigate" through the whole work (was "track out" here): 744A-C, 747C, 749A-B; so the **list and head of VII.XVI: "wisdom is the first to be investigated"** · *doctrina* "learning" 741A ("holds the prior place in learning"; 772C the same thought) · *coelum* "heaven" 755D · *fabrilis scientia* "smith's knowledge" 743A (as II.23) · *foveri* "fostered" 747A ("cherish" is only *diligere*).
+**Sense:**
+- 741B "These three are treated one by one". 741D *cui* turned: "whereas what it is itself was able to be enough for it". 742C "and to contain" (a second infinitive after "is said").
+- 743C *varium, de quibus potest capere ... judicium*: "a varied and multiform judgment of the things of which it can take one". 744B the *oportet agnoscere* brought forward.
+- 745C *quae ... similitudo sola est*: of both, knowledge and virtue: "which alone are our likeness". *amittere id quod est*: "that which he is" (was "that which is").
+- 746A *a causis suis primordialibus* goes with *prodit*: "comes forth into act from its primordial causes". The semicolon before *solo* is a comma. 745D-746A colon after "one thing": comma.
+- 752C-D *animi incorporalitatem considerationemque*: "the incorporeality of the spirit, and the consideration of it".
+- 753B *non uniformiter* "not uniformly". 753D-754D *fiunt*: "that makes 3".
+- 755B the relative *quae* is the form, not the spirit: "a visible form ..., which is impressed on the spirit and consists in the imagination"; *cujus* is quantity.
+**Points:** 754C two colons inside the clause (*profusa:*, *dispensanda:*) are commas.

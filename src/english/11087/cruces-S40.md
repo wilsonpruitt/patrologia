@@ -91,3 +91,12 @@ S39's table, and:
 | *vivificare* | quicken | |
 
 ⚑ where it may clash: *virtus Dei* "power" against S34's "virtue"; *discretio* "distinctness" 838C (S34 "distinction", R5 "discernment"); *poenitere* "repent" 829D of man too (R2, R4); *unum* "one thing" at 832B, 833B only; *moderamen* "moderation".
+
+## HARMONISE R10 (2026-12-25): what changed in this stretch
+Where this section and the lines above differ, this section holds.
+**The three sentences on *esse quod est*, taken alike** (this file above took 827B otherwise):
+827B *cui totum est unum esse, et simplex esse quod est*: "for which to be is wholly one, and to be that which it is, is simple" · 827C *totum unum et simplex est esse quod est*: "to be that which he is, is wholly one and simple" · 829B *cui totum unum est esse quod est*: "for whom to be that which he is, is wholly one".
+**Who speaks, 834A-D** (ruling d). The Father, from *Ego mihi complacui in ipso* (Hugh unfolding the verse) through *Magni consilii Angelus*, where the marker gives *vobis*, to *ad ejus redire imitationem*: first person, "your", "with me". From *O homo* God is "he", and *Si ergo nolumus* is Hugh's own "we". The print marks no change, and the head calls the whole the Father's exhortation; no marks are supplied.
+**837C *separati*** stays as printed; "separated through the law", from what he does not say. Crux only.
+**Terms:** *investigatio* "investigation" 831A, 835A, 835B (S39) · *immobilis* "immobile" 830C · *exhibere* "deliver", of a thing promised, 837A as 805D.
+**Sense:** 827D *vel ... vel* set after "in the same place". 830A *nunc tale, nunc vero tale*: "now as of this kind, and now as of that". 830D "is called vision, and is called wisdom" (no "both").

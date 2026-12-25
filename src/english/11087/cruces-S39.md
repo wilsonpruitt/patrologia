@@ -28,7 +28,7 @@ b54 = the 1854 printing (control, our file follows it). Reprint = u0176, u176, g
 | Latin | English | limits |
 |---|---|---|
 | *cognitio · agnitio · notitia* | cognition · recognition · acquaintance | *cognoscere* know, *agnoscere* recognize |
-| *investigare, investigatio · inquirere, inquisitio* | track out, tracking out · inquire, inquiry | S34's head XVI |
+| *investigare, investigatio · inquirere, inquisitio* | investigate, investigation · inquire, inquiry | R10; list and head XVI |
 | *mirari, admirari, miratio · mirabilis · mirandus* | wonder (at), wonder · wonderful · to be wondered at | R4 |
 | *janua · via · aditus* | door · way · entrance | |
 | *essentia · esse · id quod est · existentia* | essence · being, to be · that which it is · existence | *idem est esse et id quod est* "being and that which it is are the same" |
@@ -127,3 +127,13 @@ The table at the head. ⚑ where it may clash:
 - ⚑ *digitus* "digit" throughout 817C-818B, for finger and toe.
 - ⚑ *tempora anni* "times of the year", beside *tempora* "times".
 - ⚑ *animalis homo* "the animal man", *motus animalis* "animal motion".
+
+## HARMONISE R10 (2026-12-25): what changed in this stretch
+Where this section and the lines above differ, this section holds.
+**Terms:** *investigare, investigatio* "investigate, investigation" for "track out", so with S36 and S38: the third kind of meditation, "the investigation of the divine works" (772D), is this Book. List and head XVI with it; 814A, 823C twice · *immobilis, mobilia* "immobile", "mobile things" 815D, 824C, as II.VII and II.XV.
+**Sense:**
+- 821C *Quid ... commemorem*: "why should I call to mind" for all three, and *Quia tam multa sunt* gives the reason.
+- 822B *Gratum est ejusmodi, quod*: "Pleasing is that which". *alia vero creatura*: "the other creatures", all but man.
+- 825D *Quidquid ... huic idem est esse*, twice: "in whatever is from itself, being and that which it is are the same"; the second time *sequitur necessario* takes *qui aliunde esse non accepit*.
+- 816A "by protecting it" ("the defense, by defending"). 815A "four things".
+**Points:** 822A semicolon after "ought". 825A *esse videtur.*: "?", since *Cur* opens it (this file kept the stop).

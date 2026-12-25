@@ -439,3 +439,43 @@ Isaiah 7-8 and the kings: the tables at the head of `src/english/11529/cruces-S2
 | *pietas* | tenderness, of God, of Christ, and of Joseph (0612D) | R1; "piety" 0615A, against *impietas* |
 
 Shared Scripture: Ps 44:8 as R5; Ps 48:13 "Man, when he was in honor, did not understand; he was compared to senseless beasts, and was made like to them"; Gen 3:5 "you will be as gods, knowing good and evil"; Gen 3:22 "Behold, Adam has been made as one of us"; Gen 49:10 "The scepter will not be taken away from Judah, and a leader from his thigh, until he comes who is to be sent"; Luke 1:42 "Blessed art thou among women, and blessed is the fruit of thy womb"; John 1:14 "The Word was made flesh, and dwelt among us"; Ps 84:12-13 "Truth has sprung from the land ... our land will give its fruit"; 1 Cor 15:53 "This corruptible must put on incorruption".
+
+## R10. Settled by harmonise of the bundle, 2026-12-25 (B18 = 11087 Hugh, *Eruditio didascalica* / *Didascalicon*). New or changed rows only; § R10 over § R9
+Title, seven lists and heads, the words of philosophy: head of `src/english/11087/cruces-S34.md`. The vocabulary of Book VII: head of `cruces-S39.md`. Checked by script against the Latin.
+
+**The arts**
+
+| Latin | English | limits |
+|---|---|---|
+| *theorica · practica · mechanica · logica* | the theoretical · the practical · the mechanical · logic | "mechanical, that is, adulterine" is his etymology |
+| *theologia · mathematica · physica* | theology · mathematics · physics | *mathematica* "astrology" in 11054 (R7); here "vain mathematics", of divination |
+| *solitaria · privata · publica* | the solitary · the private · the public | ethical, economic, political; moral, dispensative, civil |
+| *lanificium · armatura · navigatio · agricultura · venatio · medicina · theatrica* | wool-working · armature · navigation · farming · hunting · medicine · theatrics | |
+| *ratio disserendi · dissertiva · demonstratio, probabilis, sophistica* | the method of discourse · the discursive · demonstration, the probable, the sophistical | |
+| *intellectibilis · intelligibilis · naturalis* | intellectible · intelligible · natural | |
+| *artifex* | artificer | R8 "craftsman" |
+
+**Other rows**
+
+| Latin | English | limits |
+|---|---|---|
+| *studium* | study | the pursuit of wisdom, the arts, Scripture; "endeavor" of bare zeal |
+| *doctrina* | learning, of the reader · teaching, of the master | R3 |
+| *investigare, investigatio* | investigate, investigation | *inquirere* inquire · *perquirere, scrutari, rimari* search out, search |
+| *invenire · reperire* (an art) | invent · find out | |
+| *vis · potentia · virtus* | force · power · virtue; power (of God) | *vis animae* "force of the soul" |
+| *cognitio · agnitio · notitia · scientia* | cognition · recognition · acquaintance · knowledge, science | R6 |
+| *intellectus* | intellect; concept (beside *vox*) | |
+| *littera · sensus · sententia* | letter · sense · meaning | he defines the three, 771D, 806D |
+| *immensitas · decor · utilitas* | immensity · comeliness · usefulness | the marks of power, wisdom, kindness |
+| *situs · motus · species · qualitas* | position · motion · appearance · quality | *species* "species" in logic |
+| *simulacrum · imago* | image | |
+| *oblectamentum* | enjoyment | R1, R6 "amusement" |
+| *coelum* | heaven | the sky too |
+| *esse · id quod est · esse quod est* | being, to be · that which it is · to be that which he is | |
+| *ordo* | order; "course" of stones | |
+| *basis · fundamentum · fabrica · structura* | base · foundation · fabric · structure | |
+| *mansuetus, vilis, parcitas, exsilium* | meek · vile · frugality · exile | the reader's virtues, III.14-20 |
+
+Books and Fathers in their usual English names (Ezra, Joshua, Hosea); "Paralipomenon" where he explains the name, and so throughout. Shared Scripture: Ps 95:2 "Proclaim from day to day his salvation"; Isa 4:1 as 11083; Ps 91:5-7 as 11065; Matt 3:17 "This is my beloved Son, in whom I have well pleased myself"; 2 Cor 3:6 "The letter kills, but the Spirit gives life".
+Shared matter: 832A "The Father is from no one, the Son is from the Father alone" is offered to 11082; 755C-765B, 810C-812B stand in short in 11101.

@@ -106,3 +106,14 @@ As S34's table. New or ⚑:
 - *doctrina* 771B "learning" ⚑ · *studium* 768B "endeavor" (of zeal), else study
 - *musica mundana* the music of the world · *primus, secundus* of numbers: prime, secondary · *fovere* foster; soothe (infirmity)
 - *ingenium* talent: 771A has *talentum Dei* close by; the English makes a play the Latin has not.
+
+## HARMONISE R10 (2026-12-25): what changed in this stretch
+Where this section and the lines above differ, this section holds.
+**Terms:** *doctrina* "learning" 763D, 769C · *inventio* "invention" 757B (geometry's, as the rest) · *coelum* "heaven" 756A, 766B · *utilitas civitatis* "profit" 760A · *nec moveat* "trouble" 762D, as 745A · *ad perfectum* "to perfection" 771B.
+**Sense:**
+- 758D *ideoque nihil vere simplex est*: "nothing in it", i.e. in mathematics; two words of ours, since the bare sentence would say that nothing in the world is simple.
+- 759B one verb, *appellamus*, for two groups: logic is named from eloquence (*sapientia* is not its name), the mechanical and the ethical "prudence or knowledge". Colon after "voice": comma.
+- 759D *cunctorum saluti ... medetur*: "brings healing to the welfare of all".
+- 760B *haec tuta, haec honesta ... vita*: one noun for the four: "this life becomes safe, this honorable ...".
+- 762B *habent* "include". 764A-B "is that which teaches". 765C *physicam ... reperit ..., describit*: the two verbs set apart, "found out among the Greeks, and Pliny describes among the Latins".
+**Points:** 760A *dicitur;* the semicolon dropped. 764D-765A *univocari. In inferioribus*: semicolon, as the infinitive hangs on *dicamus*. 765B-C "21; if thou wilt reckon".

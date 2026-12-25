@@ -117,3 +117,11 @@ As the tables of S34 and S35. New or ⚑:
 - *agiographa* hagiographa, *agiographi* hagiographers · *interpretes* interpreters (live 11061 "translators") ⚑ · *vulgaris (interpretatio)* the Common, as 11061 · *sententia* 781B "meaning"
 - *concionator, concio, coetus* assembly-speaker, assembly, gathering · *comitatus* company · *conventus* convening · *commeatus* leave · *symbolum* Creed · *area* space
 - *oblectamentum* enjoyment, of meditation (R6) · *dilector* him who cherishes · *utilitas* usefulness
+
+## HARMONISE R10 (2026-12-25): what changed in this stretch
+Where this section and the lines above differ, this section holds.
+**Sense:**
+- 772C *Cumque ... didicerit ... erudit*: two subjects. "when ... a man has now learned ...: then meditation at once instructs the soul". "A man" and "meditation" are ours, for "it".
+- 773B "answered" stood twice; once now, inside the marks as printed.
+**Points:** 773D "it is enough for you: you have drunk". 774A two questions given their mark (*non verecundaris;* *in imo;*). 775C "that men mock thee?" 777D-778A "But what will the scholars ... they are?" 776A *amentiae; Oedippi*: comma (this file kept the semicolon, which cut the subject from its verb). 786A *sanxerunt; post*: comma.
+**Not changed:** *investigare* "investigate" is this stint's word and now the whole work's. *interpretes* interpreters (live 11061 translators).
