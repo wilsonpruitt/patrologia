@@ -1,0 +1,43 @@
+work	column	marker or patch	our Latin file now (src/latin)	1854 printing has	verdict
+11090	0951	[sic: Hameris levae]	Hameris levae degentibus	Hameris levæ degentibus (two words)	CONFIRMED
+11090	0951	[cj: nisi charitati vestrae; read misi]	nisi charitati vestrae	nisi charitati vestræ (an old reader has pen-corrected nisi to misi in the margin)	CONFIRMED
+11090	0952C	[cj: ad fluendum se; read fruendum]	ad fluendum se desideria	ad fluendum se desideria	CONFIRMED
+11090	0954A	[cj: amor esse, si desint; read desinit, si]	amor esse, si desint in alterum	amor esse, si desint in alterum (also Ille magis at 0954A, as our file)	CONFIRMED
+11090	0954B	[sic: pulchritudinis]	pulchritudinis coaequare	pulchritudi-nem, pulchritudinis coæquare	CONFIRMED
+11090	0954D	[cj: neque alienae libidini ... prostituis; read teque]	neque alienae libidini turpiter et impudice prostituis	neque alienæ libidini turpiter et impudice prostituis	CONFIRMED
+11090	0955A	[cj: In signis est arrha ejus; read Insignis]	In signis est arrha ejus	In / signis est arrha ejus (In at line end, signis a separate word)	CONFIRMED
+11090	0955D	[cj: quid illi debeat; read debeas]	quid illi debeat	quid illi / debeat	CONFIRMED
+11090	0958A	[cj: additionem bonorum; read ad ditionem]	additionem bonorum referendum sit	ad?i- / tionem bonorum referendum sit: one letter between ad and i- lies under an old reader's heavy pen stroke; the rest is as our file	ILLEGIBLE
+11090	0959D	[sic: quidam]	quasi quidam societati	quasi quidam societati	CONFIRMED
+11090	0961D	[cj: amisso vel immunito; read imminuto]	amisso vel immunito	eo amisso vel immunito	CONFIRMED
+11090	0963B	[cj: non ad alia quoque; read nisi]	non ad alia quoque quae restant audienda, festinarem	non ad alia quoque quæ restant audienda, festinarem	CONFIRMED
+11090	0964C	[sic: suppletu]	suppletu excolerentur	suppletu exco-lerentur	CONFIRMED
+11090	0964C	[var: Vulg. oleo myrrhino]	oleo myrtino	oleo myrtino	CONFIRMED
+11090	0965D	[cj: per singula mihi ediscere; read edisserere]	per singula mihi ediscere	per singula mihi ediscere	CONFIRMED
+11090	0966B	[sic: ab mensam]	perfusa ab mensam venis	perfusa ab mensam venis	CONFIRMED
+11090	0967C	[cj: quid non dereliquisti me; read quia]	quid non dereliquisti me	quid non dereliquisti me	CONFIRMED
+11090	0969C	[cj: te nunc diligere; read tunc]	te nunc diligere dignatus est	te nunc diligere digna-tus est	CONFIRMED
+11090	0970C	[sic: utquam]	(utquam dulcis sit agnoscas)	(utquam dulcis sit agnoscas)	CONFIRMED
+11077	0971C	[var: Vulg. Certus sum enim; he prints Spero autem]	Spero autem, quia neque mors	Spero autem, quia neque mors	CONFIRMED
+11071	0987B	[var: Vulg. vadam ad montem myrrhae, et ad collem thuris]	Ibo mihi ad montem Myrrhae, et ad colles Libani	Ibo mihi ad montem Myrrhæ, et ad colles Libani	CONFIRMED
+11071	0990B (words stand at 0990A in our Latin; anchor [0990B] follows them)	[var: Vulg. coronaberis: de capite Amana...]	venies [veni], coronaberis	venies [veni], coronaberis (ibid.)	CONFIRMED
+11071	0990C	[var: Vulg. animale for carnale]	quod carnale est, prius est	quod carnale est, prius	CONFIRMED
+11071	0990D	[sic: super fluitatem]	ad super fluitatem pertinet	ad super fluitatem pertinet (gap between super and the fl ligature is narrow but present)	CONFIRMED
+11071	0991B	[cj: Seir, quod interpretatur; read Savir]	legatur Seir, quod interpretatur	legatur Seir, quod interpretatur	CONFIRMED
+11074	0995A	[cj: quae ignorantia est secundum scientiam, zelum]	quae ignorantia est secundum scientiam, zelum non habet	quæ ignorantia est secun-dum scientiam, zelum non habet	CONFIRMED
+11090	0956B	PATCH: unicum. sed -> unicum, sed	unicum, sed et unice (patched)	unicum. sed et unice (full stop, as the unpatched TEI)	DIFFERS: 1854 has a full stop after unicum; patch to comma follows the reprint, not 1854
+11090	0959D	PATCH: cummuniter -> communiter	communiter tecum (patched)	cummuniter tecum	DIFFERS: 1854 prints cummuniter (the TEI form); patch follows the reprint
+11090	0962A	PATCH: praecoma -> praeconia	praeconia ad alium	præconia ad alium (i small but present)	CONFIRMED
+11090	0962C	PATCH: Pulcrha -> Pulchra	Pulchra facta (patched)	Pulcrha facta (c r h a)	DIFFERS: 1854 prints Pulcrha (the TEI form); patch follows the reprint
+11090	0964D/0965A	PATCH: chararitate -> charitate	sed charitate	sed cha- / ritate	CONFIRMED
+11090	0966B	PATCH: perlusa ab mensam -> perfusa ab mensam	perfusa ab mensam	perfusa ab mensam	CONFIRMED
+11090	0967A	PATCH: vitutum -> virtutum	gratiam virtutum	gratiam virtutum	CONFIRMED
+11090	0968A	PATCH: Et fecisti promo omnia saepe cum -> Et saepe cum	Et saepe cum mihi consumptus videbar	Et sæpe cum mihi consumptus videbar	CONFIRMED
+11077	0975D	PATCH: est. et -> est, et	Deus tecum est, et permanet (patched)	Deus tecum est. et permanet (full stop, then lower-case et)	DIFFERS: 1854 has a full stop after est; patch to comma follows the reprint
+11071	0991A	PATCH: aptitus -> appetitus	Seir in valle est appetitus (patched)	Seir in valle est ap- / titus carnis in voluptate: aptitus	DIFFERS: 1854 has aptitus (the TEI form); patch to appetitus follows the reprint; the two preceding members (0990D-0991A) print appetitus
+11071	0993A	PATCH: generate -> generat	perfidiam generat, ac deinde	perfidiam generat, ac deinde	CONFIRMED
+11090	0955B	variant: partubus (reprint partibus)	redivivis partubus	redivivis par- / tubus (partubus)	CONFIRMED
+11090	0958B	variant: concedi (reprint concedit)	bonis ac malis ista concedi debuerunt	ista concedi debuerunt	CONFIRMED
+11090	0958B	variant: aut felicitate (reprint felicitate)	de societate aut felicitate malorum	de societate aut felicitate malorum	CONFIRMED
+11090	0958C	variant: sponsi (reprint sponse)	amore sponsi tui	amore sponsi tui	CONFIRMED
+11090	0969B	variant: Et quo hoc (reprint Ex quo)	Et quo hoc etiam didici	Ex quo hoc etiam didici (the x clear, not t)	DIFFERS: 1854 has Ex quo, as the reprint; our Et quo is not in either printing

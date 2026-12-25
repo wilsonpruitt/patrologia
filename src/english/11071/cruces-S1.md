@@ -80,3 +80,5 @@ The table for both works stands in `src/english/11077/cruces-S1.md`. Only here:
 
 ## Harmonise R2 (2026-12-24)
 - 0989A-B, on sin, fault and remission, now in the words of 11533 and 11540: *poenitere* "be penitent" (was "repent"), *indulgentia* "pardon" (was "indulgence"), *mulctare* "penalize" (was "mulct"). *venia* two lines on is also "pardon".
+
+**Checked on the original printing of 1854** (2026-12-24): every marker of this work stands. It has one small fault that our Latin corrects from the reprint: 0991A *aptitus* for *appetitus* (over a line end).

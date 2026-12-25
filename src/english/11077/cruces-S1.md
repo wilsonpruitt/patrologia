@@ -100,3 +100,5 @@ None on the plate (every foot seen); none missed.
 | *avaritia · gula · luxuria · superbia · invidia · ira · tristitia* | avarice · gluttony · lust · pride · envy · anger · sadness | ⚑ for B5's seven vices |
 | *conversatio* | manner of life | |
 | *pius* (of God) · *benignus* | tender · kind | R1, with B9; *pius* of men "pious" |
+
+**Checked on the original printing of 1854** (2026-12-24): every marker of this work stands. It has one small fault that our Latin corrects from the reprint: 0975D *Deus tecum est. et permanet* (a stop for a comma).

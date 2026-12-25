@@ -38,7 +38,7 @@ Chunks 0000–0006, the whole work. Plates: three copies of the Garnier 1879/80 
 ## Our file construes and is kept; the plate's reading recorded
 - **0954A *Ille magis sibi injuriam facit*: the plate prints *Hic*, clearly, in all three copies.** Both construe and mean the same. Kept "That man".
 - 0954B *faciat* / *faciam* · *infimam* / *infinam* · *solitarium* / *solitariam*. 0955A *est arrha* / *et arrha*. 0955B *partubus* "births" / *partibus* "parts": a real difference of sense; *redivivis* and *antiqua innovans* favor ours. 0955D *diligas* / *diligat*. 0956B *abstergat* / *eostergat*. 0956D *amare* / *amore*. 0957A *ad obsequium* / *ab obsequium*. 0957C *sibi vindicent* / *tibi vindicent*. 0958B *concedi* / *concedit* · *aut felicitate* / *felicitate*. 0958C *sponsi* / *sponse* (a plain *e*, no ligature). 0958D *bonos* / *bono*. 0959B *ut unius* / *et unius* · *jucunditate* / *judicunditate*. 0959D *dilecta es* / *est*. 0960A *potes* / *potest*. 0960B *quo tibi* / *quod tibi* · *praelata es* / *est*. 0960D *quantum superat* / *tantum superat*. 0963A *sanctior* / *sanctio* · *est* / *et* · *resurrexi!* / *resurrexi.* 0963C *sortiri* / *sortire*. 0963D *potes* / *potest*. 0964C *ibique* / *ubique*. 0968D *sui* / *suis*. 0969B *Et quo* / *Ex quo* · *miraris* / *minaris*. 0970A *suscipias* / *suspicias*. 0970C *satietatis* / *sapietatis*.
-- 0969B *Et quo hoc etiam didici*: *Ex quo* reads better, but ours construes ("And whereby I have learned this also …, I now recognize") and stands by the rule.
+- 0969B: see "After the blind reads".
 - 0957C *et si quidem*: the plate sets *et si* with a hair space; no difference. Rendered "even if indeed".
 - 0959B: the plate has a dash after ANIMA., and a full stop at 0963A *resurrexi*. Not patched.
 
@@ -80,10 +80,11 @@ No foot-of-page note, key or editorial note on any of the 10 pages (three copies
 
 
 ## After the blind reads (2026-12-24)
+- **Checked on the 1854 printing** (every marker of this work, `translate/victorine-b2/CHECK-1854-B1-B9.tsv`): all stand; at 0958A one letter of *additionem* lies under an old pen stroke. It also has three small faults that our Latin corrects from the reprint: 0956B *unicum. sed*, 0959D *cummuniter*, 0962C *Pulcrha*.
 - The 1854 printing also has **0951** *Hameris levae* and *nisi charitati* (an old reader of that copy has corrected it by hand to *misi*), and **0954A** *Ille magis* and *amor esse, si desint*.
 - **0964C** *Ministri regis multas eligant*: the subjunctive construes ("Let the ministers choose many; the king himself chooses one"). The `[cj:]` *eligunt* is withdrawn.
 - **0954B** *pulchritudinis coaequare*: the verb wants a dative (*pulchritudini*), or a noun is lost. `[sic:]` fired, as at 0964C and 0966B.
-- **0957C** *non juste … vindicent*: they do claim more, but not justly. **0969A** *ejus offensio*: the offending of him. **0969B** *Et quo hoc etiam didici*: taken as "And from it" (the reprint has *Ex quo*). **0970C** *consoleris*: an exhortation. **0966B** *delibuta*: anointed.
+- **0957C** *non juste … vindicent*: they do claim more, but not justly. **0969A** *ejus offensio*: the offending of him. **0969B** *Ex quo hoc etiam didici*: both printings have *Ex*; the *Et* of our file was a slip of the digital text, now corrected. **0970C** *consoleris*: an exhortation. **0966B** *delibuta*: anointed.
 
 ## TERMS (as used; reasons; ⚑ = may clash)
 **Settled in harmonise R1 (2026-12-24): GLOSSARY § R1 governs. The rows below are conformed to it.**

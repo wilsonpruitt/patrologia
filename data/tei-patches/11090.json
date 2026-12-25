@@ -63,6 +63,13 @@
             "find": "Et fecisti promo omnia saepe cum",
             "replace": "Et saepe cum",
             "why": "PLATE. three reprint copies and PL 40.854 (Et saepe mihi cum) have no fecisti promo omnia; coordinator ruling (k); the crux keeps the words and the likely older form fecisti pro me omnia. S2."
+        },
+        {
+            "work": "11090",
+            "col": "0969B",
+            "find": "Et quo hoc\netiam",
+            "replace": "Ex quo hoc\netiam",
+            "why": "PLATE. The 1854 printing (PDF p. 485) and the 1879/80 reprint both have \"Ex quo hoc etiam didici\"; \"Et\" is in no printing. The English (\"And from it I have learned\") is recast. Applied by hand to the stamped Latin 2026-12-24."
         }
     ]
 }
