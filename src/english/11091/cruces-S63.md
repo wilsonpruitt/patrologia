@@ -113,3 +113,22 @@ Matt. 3:11 shortened · Eph. 2:4-5 *Deus* placed after *nos*, *nostris* added ·
 ## TERMS
 As WORK-NOTES and the tables, and: *affectus* affection · *honestus* honorable ⚑ (the glossary's "seemly" is of dress and bearing; here it defines charity) · *acceptio* acceptation · *legalia* the things of the law · *signaculum* seal · *insinuare* make known · *efficacia* efficacy · *subsistentia* subsistence · *singularitas* singularity · *facinus, facinorosus* crime, evildoer · *vetustas* oldness · *determinare* determine · *iteratio, iterare* repetition, repeat · *obumbratio* overshadowing · *mimice* in mimicry · *puer, parvulus* child, little one · *irritus* void · *mitissima poena* the mildest punishment · *Tullius* Tully · *Deusdedit, Melciades, Zacharias, Rabanus, Haimo* as printed.
 Shared Scripture: John 3:5 as S62; Rom. 10:10 "With the heart one believes unto justice; but with the mouth confession is made unto salvation"; Gal. 3:27 "have put on Christ"; Matt. 22:37 "with the whole heart, with the whole soul, with the whole mind"; Mal. 1:2-3 "Jacob I have cherished, Esau I have held in hatred".
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0037-0041, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **126B** (link): "For which it is to be seen what it is to say, God cherishes this man, which is, God approves" / "And for this it is to be seen what it is to say, God cherishes this man, that is, God approves"
+- **128A** (who presumed): "Some say that they presumed upon the baptism of John," / "Some say that the former presumed upon the baptism of John,"
+- **125B** (videtur velle): "And this Augustine seems to maintain, saying thus:" / "And this Augustine seems to hold, saying thus:"
+- **130B** (licet): "authority it is lawful to immerse once only," / "authority it is allowed to immerse once only,"
+- **130C** (stop): "no faith of their own is required Adults too," / "no faith of their own is required. Adults too,"
+- **131C** (approbare of an argument): "authority and reason seem to approve." / "authority and reason seem to prove."
+- **131D** (who speaks: the "I" is Augustine's; "he says" is ours): "Blessed Cyprian took from him no slight proof." / "Blessed Cyprian, he says, took from him no slight proof."
+- **133D** (link): "permitted to faithful laymen, from the sayings of Isidore the bishop." / "permitted to faithful laymen; so from the sayings of Isidore the bishop."
+- **133A** (the authority worded as at 147B): "The sinner, in whatever hour he has groaned, will live in life [var" / "In whatsoever hour the sinner shall have groaned, he shall live in life [var"
+- **133D** (licitus): "to whom it is granted, or lawful, to baptize." / "to whom it is granted, or licit, to baptize."
+- **133D** (licitus): "and that it is not lawful for its ministry" / "and that it is not licit for its ministry"
+- **133A** (videtur velle): "Which this authority seems to maintain:" / "Which this authority seems to hold:"
+- **135B** (videtur velle): "which Augustine seems to maintain, On the One Baptism," / "which Augustine seems to hold, On the One Baptism,"
+- **136B** (link): "The decrees of others deny it: which we rather believe." / "The decrees of others deny it: and these we rather believe."
+- **138B** (discernere): "by it the faithful are discerned from the unfaithful;" / "by it the faithful are set apart from the unfaithful;"

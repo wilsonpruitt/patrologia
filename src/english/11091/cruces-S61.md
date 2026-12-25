@@ -107,3 +107,24 @@ b54 = the 1854 printing, the control, which our file follows. "1879" = u0176, se
 ## TERMS
 As WORK-NOTES and the tables, and: *vitium* flaw ⚑ (vice 96C and 100B, of elation and of the prince of vices: the eye of the blind, the vessel, the child's soul cannot have a "vice"; S60 has "vice" at 95B) · *habilitas, habilis* ability, able · *adjutorium* help · *proficere, profectus* advance · *promereri* earn merit, merit · *elatio* elation · *dejicere* cast down · *comprimere* put down · *industria* design · *secundum aliquid, absolute* in a certain respect, absolutely · *ordinatus, ordo* ordained, order · *pudicitia* decency (§ R4) · *fortitudo* strength ⚑ S62 · *peccatum alienum, proprium* another's sin, one's own · *poenalis, poenalitas* penal, penalty · *regenerari, renasci* be regenerated, be reborn · *effigiatus* shaped · *humores* humors · *veritas humanae naturae* truth of human nature · *ingenium* wit · *indifferens* without difference · *cherubin* cherubim · *puer* child · *anni discretionis* years of discernment · *dimittere* forgive (of concupiscence, 107C), *remittere* remit · *De baptismo parvulorum* On the Baptism of Little Children · *De gratia et libero arbitrio* On Grace and Free Choice · *De civitate Dei* On the City of God · *De fide ad Petrum* On the Faith to Peter · *Retractationes* the Retractations.
 Shared Scripture: Rom. 7:18 "To will lies near me, but to accomplish the good I do not find"; Ps. 50:7 "In sins did my mother conceive me"; Rom. 5:19 "Through the disobedience of one many were made sinners"; Rom. 5:12 "In whom all sinned".
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0025-0030, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **96D** (cum adversative): "that he first sinned, while the authority says" / "that he first sinned, whereas the authority says"
+- **97A** (link): "For which it is to be seen that God set in the first man" / "And for this it is to be seen that God set in the first man"
+- **97C** (the noun marked as a noun): "It is asked: did will go before that sin?" / "It is asked: did the will go before that sin?"
+- **97C** (same): "not that will went before that in time; for it is not true that will goes before every sin in time, since will itself too is a sin," / "not that the will went before that in time; for it is not true that the will goes before every sin in time, since the will itself too is a sin,"
+- **97C** (same): "that every evil proceeds from will;" / "that every evil proceeds from the will;"
+- **98C** (verb): "The same question about the angels" / "There is the same question about the angels"
+- **98D** (head, as the list): "On the grace had before the sin." / "On the grace had before sin."
+- **98D** (link): "For which it is to be seen that without added grace" / "And for this it is to be seen that without added grace"
+- **99A** (quod posset): "did not have the willing of what he was able." / "did not have the willing of what he was able to do."
+- **100C** (idiom): "Yet let no one think us to say that he had it" / "Yet let no one think that we say he had it"
+- **101D** (relative on the wrong noun; discernere): "free choice discerns us from them, with which all merit rests." / "free choice sets us apart from them, and with it all merit rests."
+- **102C** (comparison): "For thus then it could not be compelled, so neither can it now;" / "For just as it could not then be compelled, so neither can it now;"
+- **103C** (flecti, as 78A, 84D): "therefore it can be bent to either side." / "therefore it can be turned to either side."
+- **104D** (Jerome worded as at 85A): "God alone it is on whom sin cannot fall; the rest, since they are of free choice, can be bent to either side." / "God alone is he into whom sin cannot fall; the rest, since they have free choice, can be turned to either side."
+- **104D** (head, as the list): "to those who came after." / "to those who come after."
+- **105C** (posteris, as the head): "imputed to all who came after, and not the others," / "imputed to all who come after, and not the others,"
+- **105D** (condonare): "that that sin was afterwards forgiven to the first parents." / "that that sin was afterwards pardoned to the first parents."

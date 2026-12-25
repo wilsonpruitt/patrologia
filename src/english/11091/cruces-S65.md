@@ -116,3 +116,18 @@ VI, VIII, IX, X, XIV differ in English as in Latin. I, II and XVII differ in Lat
 ## TERMS
 The table above, and: *exordium* beginning · *redintegratio* renewal · *quaestus* gain · *remunerabilis* worthy of reward · *criminosus, abominabilis* criminal, abominable · *satisfactio* satisfaction · *maneries* kind · *idoneus* suitable · *dos, dotare* dowry, dower · *solemnia* solemnities · *mysterium* mystery · *concubina* concubine · *propositum* purpose · *clanculo* secretly · *habitus religionis* habit of religion · *vomitus* vomit · *praesumptio potestativa* presumption of power · *insinuare* make known (S63) · *quasi, econtrario* as if, on the contrary · *amittere* let go ⚑ (S63 "lose", of standing) · *fornicatio, adulterium* never exchanged.
 Shared Scripture: Matt. 19:6 "What God has joined let not man separate"; Gen. 1:28 "Increase and multiply"; 1 Cor. 7:5 "Do not defraud one another".
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0048-0052, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **160A** (stop inside the sentence): "For what Augustine and Isidore say; that they are called" / "For what Augustine and Isidore say, that they are called"
+- **162B** (marker out of the italics, in the common form): "they wish to marry in Christ [var: Vulg. "when they have grown wanton in Christ, they wish to marry"]; having damnation" / "they wish to marry in Christ [var: Vulg. Cum enim luxuriatae fuerint in Christo, nubere volunt, "when they have grown wanton in Christ, they wish to marry"]; having damnation"
+- **166B** (stop): "a conjugal union cannot come about, yet it seems with reason" / "a conjugal union cannot come about; yet it seems with reason"
+- **166C** (stop): "cannot enter upon matrimony But if" / "cannot enter upon matrimony. But if"
+- **166D** (stop): "of the stability of marriage The Lord," / "of the stability of marriage. The Lord,"
+- **167C** (nihil horum): "But if there is nothing of these, and thou hast not learned" / "But if none of these things is so, and thou hast not learned"
+- **167A** (stop): "[n: (II Cor. VII.)] But if" / "[n: (II Cor. VII.)]. But if"
+
+**Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
+
+158B *quis* · 162C *qui* · 164C *filiola*. The reason for each stands under MARKERS above; the count there is the stint's.

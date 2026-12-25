@@ -128,3 +128,29 @@ Ps. 22:5 *mensam* after *meo* · John 6:54 shortened · Matt. 26:26 cut short ·
 ## TERMS
 As WORK-NOTES and the tables, and: *viaticum* viaticum · *eucharistia* eucharist · *rediviva peccata* sins that revive · *sapor* savor · *intinctus* dipped · *tuitio* protection · *postis* doorpost · *praestigia* tricks · *delusio, deceptio, illusio* delusion, deception, illusion · *supercilium* haughtiness · *exsecratio* execration · *monumentum, sepulcrum* tomb · *solemnis poenitentia* solemn penitence · *condonare* pardon ⚑ (a fourth Latin word for it) · *ad mortem peccare, criminaliter peccare* sin unto death, sin criminally · *irrigari, compluitur* be watered, is rained upon · *Dialogi libro quarto* the fourth book of the Dialogue · *Tractatus Evangeliorum* the Tractate on the Gospels ⚑ · *Vita sancti Basilii* the Life of Saint Basil · *liber Sententiarum Prosperi* the book of the Sentences of Prosper · *Eusebius Emisenus* Eusebius of Emesa · *hostia* victim ⚑ (142C, 145B, 154B: "host" would be the modern word) · *infirmi* the sick.
 Shared: Ps. 31:5, Ezek. 18 "In whatsoever hour", Matt. 16:19, John 11:44, 2 Kgs. 12:13 as live 11540; Jas. 5:16 and Matt. 3:8 as 11540.
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0042-0047, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **139C** (capital of the quotation): "Whence Ambrose: understand that" / "Whence Ambrose: Understand that"
+- **139D** (the clause made whole): "does not lack its own form, but there visibly; on the altar lying hidden invisibly under a form that is another's." / "does not lack its own form, but there has it visibly; on the altar it lies hidden invisibly under a form that is another's."
+- **140D** (number): "third the very efficacy of the sacrament, which are called the spiritual flesh of Christ and the power of the sacrament, as we have said." / "third the very efficacy of the sacrament, which is called the spiritual flesh of Christ and the power of the sacrament, as we have said."
+- **147A** (link): "confesses with the mouth, unless he also brings forth" / "confesses with the mouth, and unless he also brings forth"
+- **145A** (videtur velle): "And this the Apostle seems to mean, saying:" / "And this the Apostle seems to hold, saying:"
+- **147C** (a condition without conclusion in the print, made a question): "And if before the confession of the mouth he has been loosed from sin. But if" / "And what if before the confession of the mouth he has been loosed from sin? But if"
+- **147D** (stop): "he says to the disciples, Loose him [n: (Joan. XI)], this was not" / "he says to the disciples, Loose him [n: (Joan. XI)]; this was not"
+- **148A** (stop inside the sentence): "for God of himself. And through himself he forgives sins when he wills, but men" / "for God of himself and through himself forgives sins when he wills, but men"
+- **148A** (stop): "as God does of himself: Likewise:" / "as God does of himself. Likewise:"
+- **147B** (videtur velle): "Which that authority seems to mean:" / "Which that authority seems to hold:"
+- **149B** (stop inside the sentence): "that yet he commits others; still either is ignorant" / "that yet he commits others, still either is ignorant"
+- **150C** (stop): "truly obtains remission, even if he should then die he would" / "truly obtains remission; even if he should then die he would"
+- **150D** (stop): "he sins unto death all return, even if he should then die he would" / "he sins unto death all return; even if he should then die he would"
+- **151C** (stop): "ungrateful for the benefit received So also" / "ungrateful for the benefit received. So also"
+- **151D** (videtur velle): "Which Gregory seems to mean, on Ezekiel," / "Which Gregory seems to hold, on Ezekiel,"
+- **152C** (relative on the wrong noun): "They alone, while placed in the flesh, have the power of binding and loosing, as the holy apostles had it, who hold to the examples of those apostles together with their teaching." / "They alone who, placed in the flesh, hold to the examples of the holy apostles together with their teaching, have the power of binding and loosing as those apostles had it."
+- **152C** (order): "That they cannot is not held from those authorities; but that they cannot rightly." / "Those authorities do not hold that they cannot; but that they cannot rightly."
+- **152D** (relative, stop at the end): "and justly the Church does this, which in this he ought to obey" / "and the Church, which he ought to obey in this, does it justly."
+
+**Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
+
+145B *qui* · 146A *quae* · 151A *Aliis*. The reason for each stands under MARKERS above; the count there is the stint's.

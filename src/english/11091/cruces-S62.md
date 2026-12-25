@@ -111,3 +111,21 @@ Ezek. 18:2-4, 20 drawn together, *manducaverunt* · Exod. 20:5 *reddo* (Deut. 5:
 ## TERMS
 As WORK-NOTES and the tables, and: *imputare* impute · *suggestio, impulsus, motus* suggestion, impulse, movement · *privatio · corruptio · integritas* privation · corruption · wholeness · *indifferens* indifferent · *substantive, adjective* as a substantive, as an adjective · *exhibitio, exhibere* showing, show · *vitium capitale* capital vice · *superbia, invidia, ira, acidia, tristitia, avaritia, gula, luxuria* pride, envy, anger, sloth, sadness, avarice, gluttony, lust · *habitus* habit · *aspiratio* inbreathing · *gehenna* gehenna · *reverentia* reverence · *hostia* victim · *parvuli, majores* little ones, the older · *perfecti, mediocres, pessimi* the perfect, the middling, the very bad · *paedagogus* schoolmaster · *latria, dulia* roman, as printed · *idolum, simulacrum, forma* idol, image, form · *homicidium, homicida* homicide · *sacrilegium, rapina, usura* sacrilege, robbery, usury · *mendacium, mentiri* lie · *perjurium, pejerare* perjury, commit perjury · *obtemperare* comply with · *super Parabolas* on the Proverbs ⚑ · *in Moralibus* in the Morals ⚑.
 Shared Scripture: 1 John 4:18 "Perfect charity casts out fear"; 1 Tim. 6:10 "Cupidity is the root of all evils"; Matt. 5:28 "He who has looked on a woman to covet her, has already committed adultery with her"; 1 Cor. 10:4 "But the rock was Christ"; John 3:5 "Unless a man has been born again of water and the Holy Spirit, he cannot enter into the kingdom of God" ⚑ S63.
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0031-0036, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **110B** (marker beside its word): "to those who have hated me [sic: ilis]. For" / "to those [sic: ilis] who have hated me. For"
+- **111C** (link): "For which it is to be seen that good is said in different senses." / "And for this it is to be seen that good is said in different senses."
+- **111B** (constat): "it is certain that he makes these too." / "it is established that he makes these too."
+- **113C** (head, as the list): "What are the ways of sinning." / "What the ways of sinning are."
+- **114C** (head, as the list): "What is the difference between gifts and virtues, and what are the seven gifts of the Holy Spirit." / "What the difference is between gifts and virtues, and what the seven gifts of the Holy Spirit are."
+- **115C** (hic ... iste named): "but the latter makes one cease from evil work and not from the will; the former both from work and from will." / "but the servile makes one cease from evil work and not from the will; the initial both from work and from will."
+- **116A** (constat): "That filial fear was in him is certain." / "That filial fear was in him is established."
+- **120A** (reparare): "that it might repair the natural law," / "that it might restore the natural law,"
+- **120C** (beatitudo): "The promises of the New, eternal beatitude." / "The promises of the New, eternal blessedness."
+- **122A** (homicida, as 83C): "many are homicides; whence: He who hates his brother is a homicide" / "many are manslayers; whence: He who hates his brother is a manslayer"
+- **122B** (fornicari, as 169C): "all who fornicate away from thee" / "all who commit fornication away from thee"
+- **122B** (licet): "For a judge it is lawful to kill," / "To a judge it is allowed to kill,"
+- **123C** (licet): "For it is lawful to conceal the truth" / "For it is allowed to conceal the truth"
+- **123A** (videtur velle): "But Augustine does not seem to mean this," / "But Augustine does not seem to hold this,"

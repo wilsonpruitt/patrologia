@@ -77,3 +77,25 @@ Isa. 6 / Rom. 11:8 *Dedit eis oculos, ut non videant* · Matt. 18:10 shortened �
 ## TERMS
 As WORK-NOTES, `cruces-S57.md`, and: *singulatim, conjunctim* singly, jointly · *singularis, singularitas* singular, singularity · *discretus, discernere* discerned, discern; *distinctus* distinguished · *determinatio* determination · *individuus* individual (person), undivided (Trinity) · *benignitas* kindness · *dispositio, disponere* arrangement, arrange; *ordinator* orderer · *falli* be deceived · *latere* be hidden · *praescitus, praevisus* foreknown, foreseen · *reprobus, reprobatus* reprobate · *massa* mass · *obstinatio* obstinacy · *beneplacitum* good pleasure · *sinere* allow · *approbare* approve, of the will (S57 "prove", of an argument) ⚑ · *velle esse* will to be · *bonum in se, ad aliud* good in itself, for something else · *nolle* will not; *non velle* does not will · *gratum habere* hold pleasing · *evenire* come to pass, *fieri* come about · *universitas* universe ⚑ · *De consolatione philosophiae* On the Consolation of Philosophy · *De doctrina Christiana* On Christian Teaching · *Quaestiones Veteris et Novae Legis* Questions of the Old and New Law ⚑ S59 · *Retractationes* Retractations · *De praedestinatione* On Predestination · *De spiritu et littera* On the Spirit and the Letter · *ad Renatum* to Renatus · *Gillebertus* Gilbert.
 Shared: Jerome to Damasus (59A) as 11530, 0932C; Matt. 3:17 as § R6; Rom. 9:18 "On whom he wills he has mercy, and whom he wills he hardens"; Rom. 9:19 "Who resists his will?"; Ps. 110:2 "Great are the works of the Lord, sought out unto all his wills".
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0006-0010, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **55C** (link of the broken clause): "is said according to substance; for it can be declared of the single persons, the Father" / "is said according to substance, since it can be declared of the single persons, the Father"
+- **55D** (noluit refused): "but he did will singularity not to be; so that" / "but singularity he refused; so that"
+- **57A** (tres res dixit): "said three things, having regard to the plurality of the persons;" / "spoke of three things, having regard to the plurality of the persons;"
+- **57D** (incommutabilis): "strong, incorrupt, unchangeable, and" / "strong, incorrupt, immutable, and"
+- **58C** (to whom it happened): "yet it is not said that anything has happened to the substance of God, but to that creature in relation to which it is said." / "yet something is said to have happened, not to the substance of God, but to that creature in relation to which it is said."
+- **58D** (who is confuted): "Whom authority and reason confute." / "These men authority and reason confute."
+- **63D** (Augustine named, not the author): "But what he meant to be understood we do not know," / "But what Augustine meant to be understood we do not know,"
+- **64A** (God named): "it is asked whether from eternity he cherished the predestined." / "it is asked whether God from eternity cherished the predestined."
+- **65D** (order): "where Scripture speaks of the good pleasure of God itself, and where" / "where Scripture speaks of the very good pleasure of God, and where"
+- **65D** (link): "For which it is to be seen that some things" / "And for this it is to be seen that some things"
+- **66B** (order): "For which is it better should be, those things which are good" / "For of which is it better that they be, of those things which are good"
+- **66B** (order): "in themselves only, or those which, even if" / "in themselves only, or of those which, even if"
+- **66D** (ut ... aut): "is always fulfilled, as concerning us or by us." / "is always fulfilled, whether concerning us or by us."
+- **67A** (ruling 2, new marker): "and what comes about even against his will (because" / "and what comes about even against his will [cj: et quod etiam contra ejus voluntatem fit; read quod etiam contra ejus voluntatem fit, "that should not come about beside his will which comes about even against his will"] (because"
+
+**Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
+
+58A *substantia* · 64A *damnandis* · 66D *quae*. The reason for each stands under MARKERS above; the count there is the stint's.

@@ -50,3 +50,10 @@ FLAGS-S66: every row looked at on b54, which has our reading each time. Real: 16
 
 ## TERMS
 Table in `cruces-S65.md`, and: *reconciliare* reconcile · *perpetrare, purgare* commit, cleanse · *particeps moechationis* partaker in her adultery · *incestu maculare* stain with incest · *scelus, sceleratus* wicked deed, wicked · *imbecillitas* weakness · *probatio* proof · *lavacrum* washing · *praelatus* prelacy · *reverentia tua, sanctitas vestra* thy reverence, your holiness · *accedere* accede · *numerositas* number · *verecundia* shame ⚑ (glossary R4 "bashfulness") · *superstes* survivor.
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0053-0055, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **168D** (relative on the wrong noun): "permits a woman to be reconciled to her husband who, having put away a husband who was a fornicator, does not will to remain unmarried." / "permits a woman who, having put away a husband who was a fornicator, does not will to remain unmarried, to be reconciled to her husband."
+- **170A** (stop): "unmarried [n: (ibid.)] For this" / "unmarried [n: (ibid.)]. For this"
+- **171B** (order): "except by the consent of both, under pretext of no religion ought a spouse to put away a spouse," / "except by the consent of both, under no pretext of religion ought a spouse to put away a spouse,"

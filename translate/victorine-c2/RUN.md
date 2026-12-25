@@ -6,7 +6,7 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.33 | S57 .37 S58 .38 S59 .45 S60 .37 S61 .39 S62 .41 S63 .36 S64 .39 S65+S66 .40 (3.52) | | | 3.85 |
+| 0.33 | S57 .37 S58 .38 S59 .45 S60 .37 S61 .39 S62 .41 S63 .36 S64 .39 S65+S66 .40 (3.52) | 0.59 | | 4.44 |
 
 - **SETUP, first pass DONE** (Sonnet, 0.14M; `SETUP.md`): 56 chunks, ten stints S57-S66, 2 foot notes, 46 patches, 300 of 707 flags viewed, cols 41-80 line by line. RULINGs YES. The author: one encyclopaedia page only; more to be read before the About. **Second pass (Sonnet; cols 81-174A): RUNNING.**
 - Plan: S57 alone; then S58, S59, S60; then S61, S62, S63; then S64, S65, S66 (S66 is short: one agent may take S65 and S66).
@@ -21,4 +21,5 @@ Method, briefs and rules as C1: `translate/victorine-c1/RUN.md`, `data/briefs/VI
 - **S64 DONE** (0.39M; 0042-0047; 4 `[sic:]`, 7 `[cj:]`, 3 `[var:]`). Coordinator read 0043 and 0045: right, "some" and the author's answer plain. Markers CONFIRMED. *hostia* victim, *condonare* pardon: YES. 142B crux only.
 - **S65+S66 DONE** (0.40M; 0048-0055; 12 `[sic:]`, 11 `[cj:]`, 1 `[var:]`). The agent had not reread 0053, 0055, the end of 0054, 0051 ch. X: the coordinator read all of these against the Latin: right, no permission or prohibition turned round, the degrees exact. Markers CONFIRMED. 156B left as our file has it. **Signs of another hand in Tract. VII: strong** (table in `reports/S65.md`).
 - **All 56 chunks translated; stints 3.52M; spent 3.85M.** Eight patches of the stints (68 rows in all); re-chunking gives the same text. 110B `[sic: *ilis*]` set.
-- **HARMONISE (Opus; `data/briefs/VICC2-HARMONISE-BRIEF.md`) RUNNING.**
+- **HARMONISED** (0.59M; `HARMONISE.md`, GLOSSARY § R13; 124 changes, all 56 chunks read whole; 13 bare wrong endings to the cruces, 67A added: 107 markers). Coordinator: YES to all four points. **INTEGRATED** (stamped; verify and plate-gate OK). ⛔ do not re-chunk 11091.
+- **Blind reads A (0000-0027) and B (0028-0055), Opus: RUNNING** (`data/briefs/VICC2-BLIND-READ-A.md`, `-B.md`).

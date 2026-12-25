@@ -99,3 +99,31 @@ Ezek. 28:12-13 *scientia* for *sapientia*, *perfectione decoris* for *perfectus 
 ## TERMS
 As WORK-NOTES and the earlier tables, and: *seraphin, cherubin* seraphim, cherubim, in either spelling · *throni, dominationes, potestates, principatus, virtutes* thrones, dominations, powers, principalities, virtues (live 11064) · *confirmatus, confirmatio* confirmed, confirmation · *conversus, aversus* turned to, turned away · *gratia creatrix* creating grace · *deputatus* deputed · *praeeminere* be preeminent · *primordiales causae* primordial causes · *causaliter* causally · *inserere* insert · *de traduce* by transmission ⚑ S61 · *mora* delay · *praeceptum naturae* precept of nature · *concessa* things granted · *appetitus* appetite · *gula* gluttony · *vana gloria* vainglory · *avaritia* avarice · *tentatio exterior, interior* outward, inward temptation · *delectatio prava* depraved delight · *ad imaginem* to the image · *discernere* set apart ⚑ · *homicida* manslayer ⚑ · *libido* lust · *alimonia* nourishment · *De quantitate animae* On the Quantity of the Soul · *Dialogi* the Dialogues.
 Shared: 89A-C, 91B, 92D as live 11054; 92C, 95D-96C as live 11081, in the spelling and verb forms of § R1; Dan. 7:10 and Isa. 63:1 as 11064; Matt. 25:41 as 11544; Ps. 4:7 as 11527, 11528; Matt. 18:10 as 11072.
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0017-0024, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **82A** (vitium of nature): "that is, without vice. For the supremely good" / "that is, without flaw. For the supremely good"
+- **82B** (vitium of nature): "because they were without vice. And since they were without vice, they" / "because they were without flaw. And since they were without flaw, they"
+- **82B** (vitium of nature): "without misery and without vice." / "without misery and without flaw."
+- **82C** (stop at the end of the chapter): "which belongs to God alone" / "which belongs to God alone."
+- **83A** (object of the verb): "by which they should cherish? Which is so," / "by which they should cherish him? Which is so,"
+- **84D** (stop): "be turned to either side But" / "be turned to either side. But"
+- **84D** (obstinati, one word with 104C): "and the evil so hardened in obstinacy through malice that they cannot do good." / "and the evil so obstinate through malice that they cannot do good."
+- **85B** (obstinati): "And although the evil have been hardened in obstinacy through malice, yet" / "And although the evil are obstinate through malice, yet"
+- **87D** (one seraph, as 50D): "but was called seraphim, because he came" / "but was called a seraph, because he came"
+- **88A** (who speaks: the answer tied to the question): "Because those two orders have this more often," / "It is because those two orders have this more often,"
+- **88B** (stop at the end of the paragraph): "who has been permitted to tempt him" / "who has been permitted to tempt him."
+- **89** (list, as the head and the text): "That free choice has regard to the future only: and on its fourfold state." / "That free choice bears only on the future: and on its fourfold state."
+- **89** (list and head alike; modi peccandi as in the text): "What the manners of sinning are." / "What the ways of sinning are."
+- **91B** (stop): "in his own image, God is known, man therefore is" / "in his own image, God is known; man therefore is"
+- **91D** (vitium of nature): "he was made innocent and without vice." / "he was made innocent and without flaw."
+- **92C** (colon inside the clause): "For that his elation might be confounded: man received" / "For that his elation might be confounded, man received"
+- **95B** (vitium of nature; "could not from any vice" did not construe): "Not that they then could not from any vice, but from the condition of nature," / "Not that they would then be unable from any flaw, but from the condition of nature,"
+- **95B** (vitium of nature): "and yet that was not from vice, but from" / "and yet that was not from a flaw, but from"
+- **96C** (more difficultly): "and it is much more difficultly overcome." / "and it is overcome with much more difficulty."
+- **95C** (licitus): "that they should use lawful things." / "that they should use licit things."
+
+**Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
+
+83B *acceperat* · 83B *quos* · 85B *quidam*. The reason for each stands under MARKERS above; the count there is the stint's.

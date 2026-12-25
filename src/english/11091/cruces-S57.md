@@ -139,3 +139,19 @@ No quotation marks. A name that the print sets off by a full stop, a comma or no
 ## TERMS
 As WORK-NOTES and the tables above, and: *agnitio* recognition · *notitia* knowledge · *cognitio* cognition · *approbare* prove · *argumentum* argument, *probatio* proof · *species* sight · *effectus* effect · *dispositio* arrangement · *actus* act · *situs* position · *inhabitare, inhabitans gratia* indwell, indwelling grace · *deitas, divinitas* deity, divinity · *genitura* begetting, *generatio* generation · *splendor* brightness · *coaevus* coeval · *principium, initium* beginning · *vestigium* trace (footprints, of authorities) · *exemplar* exemplar · *simplices* simple people · *velata in mysterio* veiled in mystery · *aedificatio* building up · *calumniator* slanderer · *profectus* advance · *terminus* limit ⚑ · *Symbolum* Symbol ⚑ · *auctores* authors ⚑ · *inspirare* breathe in ⚑ S61 (gifts).
 Shared Scripture: Heb. 11:1 as 11081; Ps. 44:2 as 11530; Wis. 8:1 as § R6; Jas. 1:17 as § R12; John 1:5 "the darkness did not comprehend it"; Isa. 53:8 "His generation who will tell?"; Matt. 5:48 "Be perfect, as your heavenly Father also is perfect".
+
+## HARMONISE R13 (2026-12-25, Opus): changes in 0000-0005, was / is
+The whole work read once as one book, Latin beside English. Rulings and the marker table: `translate/victorine-c2/HARMONISE.md`. Where a line below differs from the tables above, it binds.
+
+- **43A** (who is not deceived): "have said of those things, whom God would in no manner have deceived, when he was speaking" / "have said of those things; and them God would in no manner have deceived, when he was speaking"
+- **45D** (link): "that unbelief might not be excused by ignorance" / "so that unbelief might not be excused by ignorance"
+- **46D** (order): "knew and believed, this these (even if they did not know it) believed: for they" / "knew and believed, these men too believed (even if they did not know it): for they"
+- **48C** (concedere): "is above all to be conceded of him" / "is above all to be granted of him"
+- **48D** (concedere): "Let them concede, then," / "Let them grant, then,"
+- **49C** (subject named (God)): "yet he is not where he was not; because he is truly" / "yet God is not where he was not; because he is truly"
+- **50B** (isti): "cling too closely to an opinion of Augustine on Genesis:" / "cling too closely to this opinion of Augustine on Genesis:"
+- **54A** (licet): "It is lawful to know that he was born, but it is not lawful to discuss" / "It is allowed to know that he was born, but it is not allowed to discuss"
+
+**Markers moved here from the text** (a bare wrong ending of a right word; the English already read the true form; the print has):
+
+47A *distinctae*. The reason for each stands under MARKERS above; the count there is the stint's.

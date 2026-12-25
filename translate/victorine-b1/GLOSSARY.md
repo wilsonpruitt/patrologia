@@ -543,3 +543,41 @@ The definitions, the six kinds, the small verbs of the scheme, Exodus 25: head o
 
 Shared Scripture: Jas 1:17 "with whom there is no change, nor overshadowing of vicissitude"; 2 Cor 3:18 "beholding the glory of the Lord in a mirror with unveiled face, are transformed into the same image from brightness to brightness, as by the Spirit of the Lord"; Ps 54:7 "Who will give me pinions like a dove's, and I will fly, and be at rest?"; Isa 40:31 "they shall take pinions as eagles"; 1 Cor 2:9 "what eye has not seen, nor ear heard, nor has it ascended into the heart of man"; 2 Cor 12:2 "whether in the body, or out of the body"; John 1:9 "that light which illuminates every man coming into this world"; Isa 28:10 "Send word, send word again; wait, wait again; a little there, a little there"; Cant 3:6, 6:9, 8:5 as in `cruces-S55.md`.
 | *modus* with *excedere, supergredi, transcendere, distendere* (blind read, 2026-12-25) | limit | "manner" else; *metae* bounds |
+
+## R13. Settled by harmonise of C2, 2026-12-25 (11091, *Summa sententiarum*, not by Hugh). New or changed rows only; § R13 over § R12
+Question, objection, answer, a Father's words, titles of books: head of `src/english/11091/cruces-S57.md`. God's will: `cruces-S58.md`. The being able, grace, original sin: `cruces-S61.md`. Sacraments in general, fear, commandments: `cruces-S62.md`. Baptism: `cruces-S63.md`. Eucharist and the keys: `cruces-S64.md`. The words of marriage law: `cruces-S65.md`. "By script": counted against the Latin, chunk by chunk.
+
+| Latin | English | limits |
+|---|---|---|
+| *opponitur, objicitur · concedere · solutio* | it is objected · grant · solution | never "concede" |
+| *auctor · auctoritas* | author, of the Fathers too · authority | by script |
+| *approbare* | prove, of an argument or a text; approve, of a will or a judgment on a thing done | R2 |
+| *videtur velle* (of an author or a text) | seems to hold | "seem to mean" of bare words, 100D |
+| *constat* | it is established | "consist" of parts; "certain" is *certum* |
+| *passio* | suffering; "passion" of Christ's and of the movement of the soul (75C) | *propassio* propassion |
+| *species* | appearance | "species" of pride (114A); "sight" 44D |
+| *hostia* | victim, in the Eucharist too | by script |
+| *effectus · affectus, affectio · efficacia · efficientia* | effect · affection · efficacy · efficiency | by script |
+| *amittere · dimittere · remittere · condonare · ignoscere, venia* | lose ("let go" of a spouse, 169C) · forgive; put away, of a spouse; lay down, of a standing · remit · pardon · pardon | R2 |
+| *discernere, discretus* | set apart, of ranks, things, groups of men · discern, of the mind, and of the divine persons beside *distinguere* | R6 |
+| *vitium* | flaw, of nature and against *actus*; vice, of a habit | R2 "vice" |
+| *honestus, honestas* | honorable, honor | R3 "seemly" is of dress and bearing |
+| *licet · licitus · illicitus · legitimus · fas* | it is allowed · licit · unlawful · lawful · lawful | R8 |
+| *copulare, copula · conjungere, conjunctio · sociari* | unite, union · join, joining · be bound | R1 "coupling" |
+| *persona* | person | R11 |
+| *Symbolum · Credo* | Symbol · Creed | |
+| *poenitentiam agere · poenitens, poenitere* | do penitence · penitent, be penitent | R2 |
+| *homicida · homicidium* | manslayer · homicide | he hears *homo* in it (83C) |
+| *obstinatus · obstinatio* | obstinate · obstinacy | |
+| *flecti (in utramque partem)* | be turned to either side | |
+| *reparare* | restore | R12 |
+| *beatitudo* | blessedness | "beatitude" only as a name of one of the eight (B5) |
+| *incommutabilis, immutabilis* | immutable | |
+| *modus (peccandi)* | way | |
+| *baptismus · unctio · inunctio · robur* | baptism · anointing, of chrism; unction, of the sick · anointing · strength | R1 "vigor" |
+| *conjugium · matrimonium · nuptiae · connubium* | marriage · matrimony · wedlock, wedding · wedded union | *De nuptiis et concupiscentia* "On Marriage and Concupiscence" |
+
+**Definitions, in these words wherever they return:** faith "a voluntary certainty of absent things, established above opinion and below knowledge" · hope "a confidence of future goods, coming from the grace of God and from a good conscience" · charity "an honorable love which is directed to that end to which it ought to be" · person "the individual nature of a rational substance" · free choice "an ability of the rational will by which good is chosen when grace cooperates, or evil when grace forsakes it" · original sin "concupiscence of evil and ignorance of good" · lie "to speak against what one thinks in one's mind" · perjury "a lie confirmed by an oath" · sacrament "the sign of a sacred thing"; "the visible form of invisible grace" · baptism "an immersion made with the invocation of the Trinity" · penitence "to bewail evils done and not to commit things to be bewailed" · marriage "the lawful consent of two suitable persons about their joining".
+
+**Form.** A full stop or comma that the print leaves out inside a paragraph is set in English; one that it sets inside a clause is dropped; both are listed. "And for this it is to be seen that" for *Ad quod videndum est quod*.
+Shared Scripture: Ezek 18 "In whatsoever hour the sinner shall have groaned, he shall be saved" (or "he shall live in life"); Ps 31:5 "I said: I will confess against myself my injustice to the Lord; and thou hast remitted the impiety of my sin"; Rom 5:19 "Through the disobedience of one many were made sinners"; John 3:5 "Unless a man has been born again of water and the Holy Spirit, he cannot enter into the kingdom of God"; Rom 7:18 "To will lies near me, but to accomplish the good I do not find"; 1 Cor 7:5 "Do not defraud one another"; Ps 72:27 "Thou hast destroyed all who commit fornication away from thee"; Matt 19:6 "What God has joined let not man separate".
