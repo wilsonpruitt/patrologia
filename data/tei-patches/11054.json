@@ -236,8 +236,8 @@
             "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
             "col": "78B",
             "find": "michar,  , id est",
-            "replace": "michar, מיכר, id est",
-            "why": "plate 78B Hebrew, LOW CONFIDENCE on the third letter (rounded glyph, kaf or similar, not securely distinguished from mem/vav at this scan); mem yod [?] resh as best read; reported in SETUP.md SECOND PASS"
+            "replace": "michar, מימר, id est",
+            "why": "plate 78B Hebrew as printed: mem yod MEM resh (three copies; stint S23; seen by the coordinator on u175)"
         },
         {
             "work": "11054 Hugh of St Victor, Adnotationes elucidatoriae in Pentateuchon (PL 175)",
@@ -308,6 +308,27 @@
             "find": "dilatavit me dominus",
             "replace": "dilatavit me Dominus",
             "why": "plate 54C: capital D (stint S21)"
+        },
+        {
+            "work": "11054",
+            "col": "66C",
+            "find": "quia gentilis erat",
+            "replace": "quia gentilis erat.",
+            "why": "plate 66C: full stop (stint S22)"
+        },
+        {
+            "work": "11054",
+            "col": "68C",
+            "find": "duo media hominis,",
+            "replace": "duo media hominis.",
+            "why": "plate 68C: full stop (stint S22)"
+        },
+        {
+            "work": "11054",
+            "col": "76A",
+            "find": "dividebatur singulis",
+            "replace": "dividebatur singulis.",
+            "why": "plate 76A: full stop (stint S23)"
         }
     ]
 }

@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S23, Victorine bundle B14, 11054, chunks 0014-0020. All copies on disk are the 1879 reprint; our file follows another printing. g37 and u175 opened by eye as crops at the marker sites and at most places where our word and the reprint differ; not read whole.",
+  "series": "pl",
+  "volume": 175,
+  "scan": "raw/scans/victorine-b5/g135 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b5/g37, u175 (crops at the named sites; OCR for the rest)",
+  "page_map": "translate/victorine-b5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0072B",
+      "to": "0072D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c71",
+      "source": "g135 c71.png read whole width by eye in crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "From Exod. XXIX (the rest is S22's). habebat nisi duos; note key (48*) after quaestio; foot note read."
+    },
+    {
+      "from": "0073A",
+      "to": "0074D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c73",
+      "source": "g135 c73.png read whole width by eye in crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "jejuneravit; deliri; casa; proprietam; visio Deo; in instinctu plain; the clause Eorum item ... reservabatur absent (74D)."
+    },
+    {
+      "from": "0075A",
+      "to": "0076D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c75",
+      "source": "g135 c75.png read whole width by eye in crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "peltem; sic de quibus foret plain; sive sunt; libano; promitiae; upote plain."
+    },
+    {
+      "from": "0077A",
+      "to": "0078D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c77",
+      "source": "g135 c77.png read whole width by eye in crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "sequiter; magis introi-tu tabernaculi, immolabantur (77D, no in, no et); et pede, intestina (78A); Hebrew michar printed mem yod MEM resh in g135, g37, u175; Non in sequentibus; fermentari plain; se hostia. Foot note (49) read."
+    },
+    {
+      "from": "0079A",
+      "to": "0080D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c79",
+      "source": "g135 c79.png read whole width by eye in crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "intelltigamus; alli; ostandatur; [male]; hatrat with tsade; redigerit; santificata."
+    },
+    {
+      "from": "0081A",
+      "to": "0082D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c81",
+      "source": "g135 c81.png read whole width by eye in crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "immundus twice in 81D (g37 and u175 too); iliam; polutam; caeromeniis; mtnistrare; subjunxit once."
+    },
+    {
+      "from": "0083A",
+      "to": "0084D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c83",
+      "source": "g135 c83.png read whole width by eye in crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "moralantur; quan; the mark after mensis fit? (84B); vel est concubinatu; Levit. XXVI. Levit. XXVII. together."
+    },
+    {
+      "from": "0085A",
+      "to": "0086D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c85",
+      "source": "g135 c85.png read whole width by eye in crops, corners read, against our Latin; words also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "hyberbole; summun; Moabitorum; deperiit ad Hesebon; syllaba enim (g37, u175 too); dictum es; bitem; par; Quadranguliis pallis; assumat; Abscondita a Domino; derelinquerunt. Column 86 is whole to its last line; the running head reads IN JUDIC."
+    }
+  ]
+}
