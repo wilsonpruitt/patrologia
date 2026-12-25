@@ -146,3 +146,10 @@ All fourteen `[cj:]` and five `[sic:]` stand (1155C *spiritate* included). Words
 - **1148C-D** *remissius agitur*: "is there more remission in the dealing with those", for the play on *remissio*.
 - **1156B-C** the voice of the Lord has no verb in print; joined to *Quae ... amaritudo* by a comma.
 - **1158D** a stop before the second *in peccatorum medelam*; a semicolon in print.
+
+## BLIND READ, 2026-12-25
+- **1145C** *nam tria illa quae modo adjunguntur*: *nam* only turns to the other member; "whereas".
+- **1152B** *evidenter exterius appareat*: a result after *ita ut*, and a fact: "it evidently appears".
+- **1155A** *super malitiam*: "beyond malice"; "all our" withdrawn.
+- **1158D** *in defectuum cautelam, oleum gloriae*: elsewhere the oil of glory is for fatigue, and *defectus* belongs to grace. Perhaps *defatigationum*. Not marked.
+- **1160A** *non modo non doleat, imo etiam non exhilarescat*: "would not be, I do not say free from pain, but even made cheerful"; as it stood, everyone was in pain.

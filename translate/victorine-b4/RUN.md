@@ -22,3 +22,9 @@ An English translation is in print (2013, in copyright): nobody opens it or reca
 - **Harmonise (Opus): RUNNING.**
 - **HARMONISED** (0.32M; `HARMONISE.md`, GLOSSARY § R5; 126 edits, seen by the coordinator). Ruling (m) not followed, with reason: accepted. 1132A reworded once more ("we cannot have it even stable, I do not say immovable").
 - **INTEGRATED:** plate reads in, stamped (71 paragraphs, 871 sentences), aligned; verify OK, plate-gate OK. ⛔ The Latin is stamped: do not re-chunk 11544. **Blind read (Opus): RUNNING.** Spent before it: 0.34 + 1.20 + 0.32 = 1.86M.
+- **Blind read DONE** (0.22M): 10 findings, all taken (1160A and 1131D in the coordinator's wording); no negation of ours lost, added or reversed, one scope (1160A). New markers 1118B *et*, 1130C *secundum* (seen on s262), 1134C *rectae*; 1158D crux only.
+
+## BUILT LOCALLY 2026-12-25: `site/pl/196/de-statu-interioris-hominis/`; preflight 13/13; DRAFT About; eight index corrections. Coordinator viewed the head.
+**MEASURED COST: 2.08M** (setup 0.34, stints 1.20, harmonise 0.32, blind read 0.22) against 2.0M quoted: 122K per 1,000 words.
+- ⬜ Wilson: DRAFT About → strip → ours → rebuild → ONE deploy → push.
+- NEXT: B14 Hugh, *Adnotationes in Pentateuchon* (11054, 23,521 words, PL 175.29A-86D; only the 1879 reprint of PL 175 is on disk): ≈2.8M, own go.

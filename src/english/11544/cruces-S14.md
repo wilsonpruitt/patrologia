@@ -97,3 +97,8 @@ Words changed: *possibilitas* **capability**, *facultas* ability; *inquietudo* *
 - **1142C-D** stops where print has commas; "is" and "are" supplied in four sentences without a verb.
 - **1136A** *An forte*: turned about, so that the reason follows the question.
 - **1139B** *plane evaderet*: "wholly", not "plainly".
+
+## BLIND READ, 2026-12-25
+- **1131D** *sine culpa tamen amittere non debebat*: "without fault he was not bound to lose it"; "ought not to have lost it" read as a reproach.
+- **1134C** *et recte discretionis metas*: `[cj: rectae]` set, against the note above: *recte* has no verb it suits, and *rectae discretionis* answers *justae aequitatis*.
+- **1141D** *unde et sententiam a corde ... solemus dicere*: an etymology (*sententia* from *sensus*), worded now as at 1147C-D: "opinion, *sententia*, is named from the heart".

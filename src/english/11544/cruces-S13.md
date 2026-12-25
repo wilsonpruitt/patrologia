@@ -93,3 +93,9 @@ All eight `[cj:]`, the `[sic:]` and both `[var:]` stand. Words changed: *possibi
 - **1127A** *insensatos, jam leo ...*: a semicolon in English. *catuli leonum rugientes* has no verb of its own; it hangs on *circuit*.
 - **1127D** the sentence is turned (passive), so that "the King, the kingdom" and "the King of kings" both fit.
 - **1128A** colon before the verse *Absque imperio tuo* (Gen 41:44); a stop in print.
+
+## BLIND READ, 2026-12-25
+- **1118B** *imo est appetitui*: `[cj: et]` set. *est appetitui* does not mean "is over appetite"; with *et* the dative hangs on *praesidet*.
+- **1130C** *secundum gratiam ex usu, gratiam vocare*: `[sic: *secundum*]`, seen on s262; read *secundam*, "the second grace", as the next sentence (*Nam primam gratiam*) shows.
+- **1130B** both members now stand inside "never": "or holds itself up a little even when it has been lifted".
+- **1130D** *si aliquid boni potuisset*: "if he was able", an open condition; as contrary to fact it left him nothing to lose.

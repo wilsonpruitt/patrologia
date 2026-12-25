@@ -1,0 +1,982 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6496,
+  "textIdno": 11544,
+  "title": "De statu interioris hominis",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1115c",
+  "colLast": "1160b",
+  "counts": {
+    "scripture": 95,
+    "fontes": 0,
+    "heads": 57,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Isa.1.5-Isa.1.6",
+      "refDisplay": "Isa. V",
+      "refKeyPrinted": "Isa.5",
+      "corrected": true,
+      "correctionNote": "Migne prints (Isa. V); the locus is Isa.1.5-Isa.1.6 (Vulgate numbering). Victorine B13, 2026-12-25.",
+      "column": "1117b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Job.28",
+      "refDisplay": "Job XXVIII",
+      "column": "1119b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Prov.8",
+      "refDisplay": "Prov. VIII",
+      "column": "1119b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.39",
+      "refDisplay": "Psal. XXXIX",
+      "column": "1119c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Hos.7",
+      "refDisplay": "Ose. VII",
+      "column": "1119c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Prov.4",
+      "refDisplay": "Prov. IV",
+      "column": "1120d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Wis.12",
+      "refDisplay": "Sap. XII.",
+      "column": "1121b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccle. I",
+      "column": "1122a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccle. I",
+      "column": "1123b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Eccle. I",
+      "antecedentColumn": "1123b",
+      "ibidResolved": true,
+      "column": "1124a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.1",
+      "refDisplay": "Isai. I",
+      "column": "1124c",
+      "chunk": 2
+    },
+    {
+      "refKey": "John.15",
+      "refDisplay": "Joan. XV",
+      "column": "1124d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.37",
+      "refDisplay": "Psal. XXXVII",
+      "column": "1125a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III",
+      "column": "1125d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.8",
+      "refDisplay": "Psal. VIII",
+      "column": "1126b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Deut.32",
+      "refDisplay": "Deut. XXXII",
+      "column": "1126b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Job.17",
+      "refDisplay": "Job XVII",
+      "column": "1127b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.21",
+      "refDisplay": "Psal. XXI",
+      "column": "1127b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.6",
+      "refDisplay": "Psal. VI",
+      "column": "1127b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.37",
+      "refDisplay": "Psal. XXXVII",
+      "column": "1127c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.85",
+      "refDisplay": "Psal. LXXXV",
+      "column": "1127d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.2",
+      "refDisplay": "Psal. II",
+      "column": "1128b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Eccl.7",
+      "refDisplay": "Eccle. VII",
+      "column": "1131c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Prov.3",
+      "refDisplay": "Prov. III",
+      "column": "1133d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Isa.5",
+      "refDisplay": "Isa. V",
+      "column": "1134b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.61",
+      "refDisplay": "Psal. LXI",
+      "column": "1134b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.20",
+      "refDisplay": "Prov. XX",
+      "column": "1134b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Lev.19",
+      "refDisplay": "Levit. XIX",
+      "column": "1134b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Prov.4",
+      "refDisplay": "Prov. IV",
+      "column": "1134d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "1134d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Rom.14",
+      "refDisplay": "Rom. XIV",
+      "column": "1135a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Tob.5",
+      "refDisplay": "Tob. V.",
+      "column": "1136a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Job.7",
+      "refDisplay": "Job VII",
+      "column": "1138d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.12.4",
+      "refDisplay": "Psalm. XI",
+      "refKeyPrinted": "Ps.11",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psalm. XI); the locus is Ps.12.4 (Vulgate numbering). Victorine B13, 2026-12-25.",
+      "column": "1138d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.42",
+      "refDisplay": "Psal. XLII",
+      "column": "1139a",
+      "chunk": 8
+    },
+    {
+      "refKey": "John.15",
+      "refDisplay": "Joan. XV",
+      "column": "1140c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.7",
+      "refDisplay": "Matth. VII.",
+      "column": "1140c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Rom.7",
+      "refDisplay": "Rom. VII",
+      "column": "1140c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Isa.1",
+      "refDisplay": "Isa. I",
+      "column": "1140d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "Matth. XX.",
+      "column": "1145a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Isa.1",
+      "refDisplay": "Isa. I",
+      "column": "1145c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Prov.2",
+      "refDisplay": "Prov. II",
+      "column": "1149b",
+      "chunk": 11
+    },
+    {
+      "refKey": "2Cor.7",
+      "refDisplay": "II Cor. VII.",
+      "column": "1152c",
+      "chunk": 12
+    },
+    {
+      "refKey": "Job.5",
+      "refDisplay": "Job. V",
+      "column": "1152c",
+      "chunk": 12
+    },
+    {
+      "refKey": "Matt.19.12",
+      "refDisplay": "Matth. X",
+      "refKeyPrinted": "Matt.10",
+      "corrected": true,
+      "correctionNote": "Migne prints (Matth. X); the locus is Matt.19.12 (Vulgate numbering). Victorine B13, 2026-12-25.",
+      "column": "1153b",
+      "chunk": 12
+    },
+    {
+      "refKey": "1Cor.7",
+      "refDisplay": "I Cor. VII",
+      "column": "1153b",
+      "chunk": 12
+    },
+    {
+      "refKey": "1Cor.7",
+      "refDisplay": "ibid.",
+      "antecedent": "I Cor. VII",
+      "antecedentColumn": "1153b",
+      "ibidResolved": true,
+      "column": "1153c",
+      "chunk": 12
+    },
+    {
+      "refKey": "Heb.12.6",
+      "refDisplay": "Hebr. XI",
+      "refKeyPrinted": "Heb.11",
+      "corrected": true,
+      "correctionNote": "Migne prints (Hebr. XI); the locus is Heb.12.6 (Vulgate numbering). Victorine B13, 2026-12-25.",
+      "column": "1153d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Rom.9",
+      "refDisplay": "Rom. IX",
+      "column": "1153d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Math. XXV",
+      "column": "1153d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Lev.26",
+      "refDisplay": "Levit. XXVI",
+      "column": "1153d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Exod.4",
+      "refDisplay": "Exod. IV",
+      "column": "1154a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Mark.9",
+      "refDisplay": "Marc. IX",
+      "column": "1154a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Eccl.10",
+      "refDisplay": "Eccle. X.",
+      "column": "1154d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Isa.1",
+      "refDisplay": "Isai. I",
+      "column": "1155a",
+      "chunk": 13
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "I Cor. XII",
+      "column": "1155b",
+      "chunk": 13
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "1155c",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.44.8",
+      "refDisplay": "Psal. XLVI",
+      "refKeyPrinted": "Ps.46",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XLVI); the locus is Ps.44.8 (Vulgate numbering). Victorine B13, 2026-12-25.",
+      "column": "1155d",
+      "chunk": 13
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "1155d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ezek.33",
+      "refDisplay": "Ezech. XXXIII",
+      "column": "1156c",
+      "chunk": 14
+    },
+    {
+      "refKey": "Luke.11",
+      "refDisplay": "Luc. XI",
+      "column": "1156c",
+      "chunk": 14
+    },
+    {
+      "refKey": "Matt.7.8",
+      "refDisplay": "Matth. VIII",
+      "refKeyPrinted": "Matt.8",
+      "corrected": true,
+      "correctionNote": "Migne prints (Matth. VIII); the locus is Matt.7.8 (Vulgate numbering). Victorine B13, 2026-12-25.",
+      "column": "1156c",
+      "chunk": 14
+    },
+    {
+      "refKey": "Matt.10",
+      "refDisplay": "Matth. X",
+      "column": "1156d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "1156d",
+      "chunk": 14
+    },
+    {
+      "refKey": "2Cor.4",
+      "refDisplay": "II Cor. IV",
+      "column": "1157a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Col.3.4",
+      "refDisplay": "Coloss. I",
+      "refKeyPrinted": "Col.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (Coloss. I); the locus is Col.3.4 (Vulgate numbering). Victorine B13, 2026-12-25.",
+      "column": "1157a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X",
+      "column": "1157a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII",
+      "column": "1157a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Matt.18",
+      "refDisplay": "Matth. XVIII.",
+      "column": "1157b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Luke.16",
+      "refDisplay": "Luc. XVI",
+      "column": "1157c",
+      "chunk": 14
+    },
+    {
+      "refKey": "2Cor.6.1",
+      "refDisplay": "I Cor. VI",
+      "refKeyPrinted": "1Cor.6",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Cor. VI); the locus is 2Cor.6.1 (Vulgate numbering). Victorine B13, 2026-12-25.",
+      "column": "1157c",
+      "chunk": 14
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "1157c",
+      "chunk": 14
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "ibid.",
+      "antecedent": "I Cor. XV",
+      "antecedentColumn": "1157c",
+      "ibidResolved": true,
+      "column": "1157d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "1157d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Ps.44",
+      "refDisplay": "Psal. XLIV; Hebr. I",
+      "column": "1157d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Heb.1",
+      "refDisplay": "Psal. XLIV; Hebr. I",
+      "column": "1157d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Heb.1",
+      "refDisplay": "Hebr. I",
+      "column": "1158a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philipp. II; Hebr. I",
+      "column": "1158a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Heb.1",
+      "refDisplay": "Philipp. II; Hebr. I",
+      "column": "1158a",
+      "chunk": 14
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "1158a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Col.2",
+      "refDisplay": "Coloss. II",
+      "column": "1158a",
+      "chunk": 14
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "1158b",
+      "chunk": 14
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "1158b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "Psal. XXXI",
+      "column": "1158d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXXI",
+      "antecedentColumn": "1158d",
+      "ibidResolved": true,
+      "column": "1158d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Ps.145",
+      "refDisplay": "Psal. CXLV",
+      "column": "1159a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Ps.93",
+      "refDisplay": "Psal. XCIII",
+      "column": "1159a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Jer.17",
+      "refDisplay": "Jer. XVII",
+      "column": "1159a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Ps.127",
+      "refDisplay": "Psal. CXXVII",
+      "column": "1159b",
+      "chunk": 15
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "1159b",
+      "chunk": 15
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "1159b",
+      "ibidResolved": true,
+      "column": "1160a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I.",
+      "column": "1160a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Acts.5",
+      "refDisplay": "Act. V",
+      "column": "1160a",
+      "chunk": 15
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II.",
+      "column": "1160b",
+      "chunk": 15
+    },
+    {
+      "refKey": "Isa.1",
+      "refDisplay": "Isa. I",
+      "column": "1160b",
+      "chunk": 15
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "DE STATU INTERIORIS HOMINIS.",
+      "column": "1115c",
+      "chunk": 0,
+      "en": "ON THE STATE OF THE INNER MAN."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "1115c",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "TRACTATUS PRIMUS. De statu interioris hominis post lapsum.",
+      "column": "1118a",
+      "chunk": 0,
+      "en": "FIRST TRACTATE. On the state of the inner man after the fall."
+    },
+    {
+      "la": "CAPUT PRIMUM.",
+      "column": "1118a",
+      "chunk": 0,
+      "en": "CHAPTER I."
+    },
+    {
+      "la": "CAPUT II. De tribus principalibus in homine.",
+      "column": "1118b",
+      "chunk": 0,
+      "en": "CHAPTER II. On the three principal things in man."
+    },
+    {
+      "la": "CAPUT III. De dignitate liberi arbitrii.",
+      "column": "1118c",
+      "chunk": 0,
+      "en": "CHAPTER III. On the dignity of free choice."
+    },
+    {
+      "la": "CAPUT IV. De utilitate consilii.",
+      "column": "1119a",
+      "chunk": 0,
+      "en": "CHAPTER IV. On the usefulness of counsel."
+    },
+    {
+      "la": "CAPUT V. De infirmitate carnalis desiderii.",
+      "column": "1119c",
+      "chunk": 1,
+      "en": "CHAPTER V. On the infirmity of carnal desire."
+    },
+    {
+      "la": "CAPUT VI. De principatu liberi arbitrii.",
+      "column": "1119d",
+      "chunk": 1,
+      "en": "CHAPTER VI. On the sovereignty of free choice."
+    },
+    {
+      "la": "CAPUT VII. De virtute utilis consilii.",
+      "column": "1120c",
+      "chunk": 1,
+      "en": "CHAPTER VII. On the power of useful counsel."
+    },
+    {
+      "la": "CAPUT VIII. De inquietudine carnalis desiderii.",
+      "column": "1121c",
+      "chunk": 1,
+      "en": "CHAPTER VIII. On the disquiet of carnal desire."
+    },
+    {
+      "la": "CAPUT IX. De inquietudine humani affectus.",
+      "column": "1121d",
+      "chunk": 1,
+      "en": "CHAPTER IX. On the disquiet of human affection."
+    },
+    {
+      "la": "CAPUT X. De inquietatione carnalis appetitus.",
+      "column": "1122d",
+      "chunk": 2,
+      "en": "CHAPTER X. On the disquieting of carnal appetite."
+    },
+    {
+      "la": "CAPUT XI. De triplici incommodo hominis.",
+      "column": "1124b",
+      "chunk": 2,
+      "en": "CHAPTER XI. On the threefold trouble of man."
+    },
+    {
+      "la": "CAPUT XII. De infirmitate liberi arbitrii.",
+      "column": "1125b",
+      "chunk": 3,
+      "en": "CHAPTER XII. On the infirmity of free choice."
+    },
+    {
+      "la": "CAPUT XIII. Quid sit libertatis vel quid potestatis.",
+      "column": "1125d",
+      "chunk": 3,
+      "en": "CHAPTER XIII. What belongs to liberty, or what to power."
+    },
+    {
+      "la": "CAPUT XIV. De potestate liberi arbitrii ante peccatum.",
+      "column": "1126b",
+      "chunk": 3,
+      "en": "CHAPTER XIV. On the power of free choice before sin."
+    },
+    {
+      "la": "CAPUT XV. De privatione primae potestatis.",
+      "column": "1127a",
+      "chunk": 3,
+      "en": "CHAPTER XV. On the privation of the first power."
+    },
+    {
+      "la": "CAPUT XVI. De recuperatione primae potestatis.",
+      "column": "1127d",
+      "chunk": 3,
+      "en": "CHAPTER XVI. On the recovery of the first power."
+    },
+    {
+      "la": "CAPUT XVII. De perturbatione internae pacis et conflictatione virtutum cum vitiis.",
+      "column": "1128c",
+      "chunk": 4,
+      "en": "CHAPTER XVII. On the disturbance of inward peace and the conflict of the virtues with the vices."
+    },
+    {
+      "la": "CAPUT XVIII. Quomodo vitium vitio resistat.",
+      "column": "1129a",
+      "chunk": 4,
+      "en": "CHAPTER XVIII. How vice resists vice."
+    },
+    {
+      "la": "CAPUT XIX. Quomodo virtus virtuti contradicat.",
+      "column": "1129c",
+      "chunk": 4,
+      "en": "CHAPTER XIX. How virtue contradicts virtue."
+    },
+    {
+      "la": "CAPUT XX. De gratia et natura.",
+      "column": "1130b",
+      "chunk": 4,
+      "en": "CHAPTER XX. On grace and nature."
+    },
+    {
+      "la": "CAPUT XXI. De integritate gratiae ante peccatum.",
+      "column": "1131a",
+      "chunk": 4,
+      "en": "CHAPTER XXI. On the wholeness of grace before sin."
+    },
+    {
+      "la": "CAPUT XXII. De stabilitate gratiae ante peccatum.",
+      "column": "1131c",
+      "chunk": 5,
+      "en": "CHAPTER XXII. On the stability of grace before sin."
+    },
+    {
+      "la": "CAPUT XXIII. De tribus gradibus libertatis, et quod summam libertatem habeat homo.",
+      "column": "1132c",
+      "chunk": 5,
+      "en": "CHAPTER XXIII. On the three degrees of liberty, and that man has the highest liberty."
+    },
+    {
+      "la": "CAPUT XXIV. De ignorantia boni et mali.",
+      "column": "1133a",
+      "chunk": 5,
+      "en": "CHAPTER XXIV. On ignorance of good and evil."
+    },
+    {
+      "la": "CAPUT XXV. De gemino errore judicii.",
+      "column": "1134a",
+      "chunk": 6,
+      "en": "CHAPTER XXV. On the twofold error of judgment."
+    },
+    {
+      "la": "CAPUT XXVI. De quinque gradibus discretionis.",
+      "column": "1135a",
+      "chunk": 6,
+      "en": "CHAPTER XXVI. On the five degrees of discernment."
+    },
+    {
+      "la": "CAPUT XXVII. Quod discretionis gratia modo datur, modo subtrahitur.",
+      "column": "1135d",
+      "chunk": 6,
+      "en": "CHAPTER XXVII. That the grace of discernment is now given, now withdrawn."
+    },
+    {
+      "la": "CAPUT XXVIII. De duobus gradibus deliberationis.",
+      "column": "1136c",
+      "chunk": 7,
+      "en": "CHAPTER XXVIII. On the two degrees of deliberation."
+    },
+    {
+      "la": "CAPUT XXIX. De discretionis et deliberationis norma, et quae talenta, quomodo sint augenda.",
+      "column": "1137d",
+      "chunk": 7,
+      "en": "CHAPTER XXIX. On the norm of discernment and of deliberation, and which talents, and how, are to be increased."
+    },
+    {
+      "la": "CAPUT XXX. Cur non sint quinque gradus deliberationis, sicut et discretionis.",
+      "column": "1138a",
+      "chunk": 7,
+      "en": "CHAPTER XXX. Why there are not five degrees of deliberation, as there are of discernment."
+    },
+    {
+      "la": "CAPUT XXXI. Quod illuminantem gratiam non semper habemus praesentem, nunquam autem sufficientem.",
+      "column": "1138c",
+      "chunk": 8,
+      "en": "CHAPTER XXXI. That we do not always have illuminating grace present, but never have it sufficient."
+    },
+    {
+      "la": "CAPUT XXXII. De concupiscentia mali.",
+      "column": "1139d",
+      "chunk": 8,
+      "en": "CHAPTER XXXII. On the concupiscence of evil."
+    },
+    {
+      "la": "CAPUT XXXIII. Quod totum hominis infirmitati subjacet.",
+      "column": "1140a",
+      "chunk": 8,
+      "en": "CHAPTER XXXIII. That the whole of man is subject to infirmity."
+    },
+    {
+      "la": "CAPUT XXXIV. Quomodo sit inordinatus, vel quam immoderatus affectus.",
+      "column": "1141a",
+      "chunk": 9,
+      "en": "CHAPTER XXXIV. How the affection is disordered, or how immoderate it is."
+    },
+    {
+      "la": "CAPUT XXXV. Quomodo homo ad legitimam integritatis mensuram perducitur.",
+      "column": "1142b",
+      "chunk": 9,
+      "en": "CHAPTER XXXV. How man is led through to the lawful measure of wholeness."
+    },
+    {
+      "la": "CAPUT XXXVI. Quibus gradibus ad integritatis plenitudinem perducimur.",
+      "column": "1143c",
+      "chunk": 9,
+      "en": "CHAPTER XXXVI. By what degrees we are led through to the fullness of wholeness."
+    },
+    {
+      "la": "CAPUT XXXVII. Quod eadem perfectionis forma futura sit in cogitatione, et in affectione.",
+      "column": "1144c",
+      "chunk": 10,
+      "en": "CHAPTER XXXVII. That there will be the same form of perfection in thought and in affection."
+    },
+    {
+      "la": "TRACTATUS SECUNDUS. Hucusque de triplici vitio, nunc de triplici peccato.",
+      "column": "1146b",
+      "chunk": 10,
+      "en": "SECOND TRACTATE. Thus far on the threefold vice, now on the threefold sin."
+    },
+    {
+      "la": "CAPUT PRIMUM.",
+      "column": "1146b",
+      "chunk": 10,
+      "en": "CHAPTER I."
+    },
+    {
+      "la": "CAPUT II. Quid sit vitium, et quid sit peccatum.",
+      "column": "1147a",
+      "chunk": 11,
+      "en": "CHAPTER II. What vice is, and what sin is."
+    },
+    {
+      "la": "CAPUT III. Quod tribus modis peccata contrahimus.",
+      "column": "1148a",
+      "chunk": 11,
+      "en": "CHAPTER III. That we contract sins in three manners."
+    },
+    {
+      "la": "CAPUT IV. Quid quibus peccatis sit proprium.",
+      "column": "1148d",
+      "chunk": 11,
+      "en": "CHAPTER IV. What is proper to which sins."
+    },
+    {
+      "la": "CAPUT V. De peccato triplici, actionis, cogitationis, consuetudinis.",
+      "column": "1149d",
+      "chunk": 12,
+      "en": "CHAPTER V. On the threefold sin, of action, of thought, of custom."
+    },
+    {
+      "la": "CAPUT VI. Quod praedicta singula tribus modis possint accipi.",
+      "column": "1150d",
+      "chunk": 12,
+      "en": "CHAPTER VI. That each of the things aforesaid can be taken in three manners."
+    },
+    {
+      "la": "CAPUT VII. Quid quibus peccatis sit familiare.",
+      "column": "1151b",
+      "chunk": 12,
+      "en": "CHAPTER VII. What is familiar to which sins."
+    },
+    {
+      "la": "TRACTATUS III. Hucusque de triplici peccato, nunc de triplici remedio.",
+      "column": "1152c",
+      "chunk": 12,
+      "en": "THIRD TRACTATE. Thus far on the threefold sin, now on the threefold remedy."
+    },
+    {
+      "la": "CAPUT PRIMUM.",
+      "column": "1152c",
+      "chunk": 12,
+      "en": "CHAPTER I."
+    },
+    {
+      "la": "CAPUT II. De triplici institutione.",
+      "column": "1152d",
+      "chunk": 12,
+      "en": "CHAPTER II. On the threefold instruction."
+    },
+    {
+      "la": "CAPUT III. De triplici comminatione.",
+      "column": "1153c",
+      "chunk": 13,
+      "en": "CHAPTER III. On the threefold threat."
+    },
+    {
+      "la": "CAPUT IV. De triplici promissione.",
+      "column": "1154d",
+      "chunk": 13,
+      "en": "CHAPTER IV. On the threefold promise."
+    },
+    {
+      "la": "CAPUT V. De triplici virtute triplicis promissionis.",
+      "column": "1155c",
+      "chunk": 13,
+      "en": "CHAPTER V. On the threefold power of the threefold promise."
+    },
+    {
+      "la": "CAPUT VI. De triplici levamine contra triplicem dolorem.",
+      "column": "1156a",
+      "chunk": 14,
+      "en": "CHAPTER VI. On the threefold relief against the threefold pain."
+    },
+    {
+      "la": "CAPUT VII. Assignatio triplicis promissionis.",
+      "column": "1157a",
+      "chunk": 14,
+      "en": "CHAPTER VII. The assigning of the threefold promise."
+    },
+    {
+      "la": "CAPUT VIII. Assignatio multiplicis utilitatis in divinis promissionibus, et praedictorum recapitulatio.",
+      "column": "1158b",
+      "chunk": 15,
+      "en": "CHAPTER VIII. The assigning of the manifold usefulness in the divine promises, and a recapitulation of the things aforesaid."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
