@@ -322,6 +322,27 @@
             "find": "filii et Aliae Adam",
             "replace": "filii et filiae Adam",
             "why": "PLATE p157 (b54, enlarged 6x): the word after 'filii et' begins with a lower-case worn f, not a capital A; reprints read filiae (filie). TEI Aliae is the digitization. See FLAGS F626."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0094D",
+            "find": "boni per scientiam et experientiam mali per scientiam\ntantum",
+            "replace": "boni per scientiam et experientiam; mali per scientiam\ntantum",
+            "why": "PASS2 PLATE b54 p93/94 (zoomed 3x): a raised stop stands after 'experientiam' (b54 OCR reads a colon); u0176, u176 and g05 all print 'experientiam; mali'. The TEI had no stop, so 'et experientiam mali' ran together. Stop supplied, no word touched."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0115B",
+            "find": "eos qui occïdunt corpus tantum",
+            "replace": "eos qui occidunt corpus tantum",
+            "why": "PASS2 PLATE b54 p115/116 (zoomed 4x): 'occidunt', a speck over the i that the digitization read as a diaeresis; u0176, u176, g05 all print occidunt. Diaeresis removed, no word touched."
+        },
+        {
+            "work": "11091 Hugh (attrib.), Summa sententiarum (PL 176)",
+            "col": "0117C",
+            "find": "humiliationem quia cum rationalis creatura",
+            "replace": "humiliationem: quia cum rationalis creatura",
+            "why": "PASS2 PLATE b54 p117/118 (zoomed 3x): a raised stop stands after 'Propter humiliationem' (parallel to 'Propter eruditionem;' two lines above); u0176, u176 and g05 all print 'humiliationem: quia'. The TEI had no stop. Stop supplied, no word touched."
         }
     ]
 }

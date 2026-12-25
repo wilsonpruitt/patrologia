@@ -48,3 +48,10 @@ The love words: § A. *animus* spirit, *anima* soul, *mens* mind (R1). A row may
 
 ## Who owns what
 S57 the dialectic, titles of the Fathers' books, faith, Trinity · S58 foreknowledge, will, power, Incarnation · S59 Christ, angels · S60 creation, man, free choice, sin · S61 original sin, gifts, sacraments in general, precepts · S62 baptism · S63 Eucharist · S64 penitence, keys · S65, S66 marriage.
+
+## After S57 (coordinator, 2026-12-25): binds S58-S66
+- **The tables at the head of `src/english/11091/cruces-S57.md` bind** (heads, question and answer, a Father's words and the author's return, titles of books). I read 0000, 0002, 0005 against the Latin: right.
+- RULED: *auctores* "the authors" (the Fathers as writers), *auctoritates* "the authorities" · *De nuptiis et concupiscentia* "On Marriage and Concupiscence" · *Symbolum* "Symbol", *Credo* "Creed" · *a Patre* "from the Father" with every verb · *fas* "lawful" · *esse* with a noun as he argues it.
+- Expect about one place in every 1,000 words where ONE small word in the print spoils a definition, a quotation or a contrast (43D, 45D, 47B, 47D, 49D). Test each definition against the place where he repeats it, and each quotation against what it is quoted to prove.
+- WHO SPEAKS: keep the list in your cruces as S57 did.
+- The last stints have shown that 0.35-0.40M is enough for a stint of this size.

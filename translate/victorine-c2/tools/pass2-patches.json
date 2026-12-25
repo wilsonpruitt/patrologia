@@ -1,0 +1,29 @@
+[
+ {
+  "col": "0094D",
+  "find": "boni per scientiam et experientiam mali per scientiam\ntantum",
+  "replace": "boni per scientiam et experientiam; mali per scientiam\ntantum",
+  "why": "PLATE b54 p93/94 (zoomed 3x): a raised stop stands after 'experientiam' (b54 OCR reads a colon); u0176, u176 and g05 all print 'experientiam; mali'. The TEI had no stop, so 'et experientiam mali' ran together. Stop supplied, no word touched.",
+  "chunk": 24,
+  "cfind": "boni per scientiam et experientiam mali per scientiam tantum",
+  "creplace": "boni per scientiam et experientiam; mali per scientiam tantum"
+ },
+ {
+  "col": "0115B",
+  "find": "eos qui occïdunt corpus tantum",
+  "replace": "eos qui occidunt corpus tantum",
+  "why": "PLATE b54 p115/116 (zoomed 4x): 'occidunt', a speck over the i that the digitization read as a diaeresis; u0176, u176, g05 all print occidunt. Diaeresis removed, no word touched.",
+  "chunk": 33,
+  "cfind": "eos qui occïdunt corpus tantum",
+  "creplace": "eos qui occidunt corpus tantum"
+ },
+ {
+  "col": "0117C",
+  "find": "humiliationem quia cum rationalis creatura",
+  "replace": "humiliationem: quia cum rationalis creatura",
+  "why": "PLATE b54 p117/118 (zoomed 3x): a raised stop stands after 'Propter humiliationem' (parallel to 'Propter eruditionem;' two lines above); u0176, u176 and g05 all print 'humiliationem: quia'. The TEI had no stop. Stop supplied, no word touched.",
+  "chunk": 34,
+  "cfind": "Propter humiliationem quia cum rationalis creatura",
+  "creplace": "Propter humiliationem: quia cum rationalis creatura"
+ }
+]

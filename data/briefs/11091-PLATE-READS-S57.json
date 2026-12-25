@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S57, C2 Summa sententiarum, chunks 0000-0005. b54 = the 1854 printing, which our file follows. The 1879 impression (u0176, u176, g05) compared only through its OCR at the marker sites and at the flagged variants.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c2/b54",
+  "second_witness": "raw/scans/victorine-c2/u0176, u176, g05 (OCR only)",
+  "page_map": "translate/victorine-c2/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0041B",
+      "to": "0041B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0041",
+      "source": "b54 c0041.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 41, 42. Only A and B are lettered on this page, beside the end of the work before. Title, list of tractates, preface, headings I-VI full width. No stop after *unctionis* in the list, as ours. No foot note."
+    },
+    {
+      "from": "0043A",
+      "to": "0044D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0043",
+      "source": "b54 c0043.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 43, 44. Headings VII-XIX across the head. *De omni potentia* (list XIV) two words. *spes et certitudo* (43D), *dicitur credit* (44B), *Hebr. II* (44B) plain. *dixe-|runt* over a line end. No foot note."
+    },
+    {
+      "from": "0045A",
+      "to": "0046D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0045",
+      "source": "b54 c0045.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 45, 46. *apostolis*, *manifestum illi* (45D), *quoniam ; cum* (46A) plain. No stop after *Optatum* (46B), which ends a line. No foot note."
+    },
+    {
+      "from": "0047A",
+      "to": "0048D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0047",
+      "source": "b54 c0047.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 47, 48. *distinctae* (47A), *quia nos credimus, qua credebant* (47B), *illud esse quam* (47D) plain. A reader has inked over the comma after *fidei* (47B). No foot note."
+    },
+    {
+      "from": "0049A",
+      "to": "0050D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0049",
+      "source": "b54 c0049.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 49, 50. *creaturae? verum* (49C), *ab eo cognoscitur* (49D), *intensius* (50A), *et hi ei* (50B) plain. Head of ch. VI has no stop. No foot note."
+    },
+    {
+      "from": "0051A",
+      "to": "0052D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0051",
+      "source": "b54 c0051.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 51, 52. *detur* (52B) plain. *Deus est amor* (52B) without comma. No foot note."
+    },
+    {
+      "from": "0053A",
+      "to": "0054D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0053",
+      "source": "b54 c0053.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corners 53, 54. *imo quomodo* (53C) plain. *Matth. V)* (54C) without opening bracket. The pencilled marks round *semper* and *natus* (54B) are a reader's. No foot note."
+    },
+    {
+      "from": "0055A",
+      "to": "0055A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0055 (left column, upper half, to the end of ch. VIII)",
+      "source": "b54 c0055.png read by eye in enlarged parts, word by word against our file",
+      "found": "Our file agrees. Corner 55. *etenim* plain. The foot of this page was not read by this stint: it is in S58."
+    }
+  ]
+}
