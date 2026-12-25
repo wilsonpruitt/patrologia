@@ -14,6 +14,27 @@
             "find": "<head>CAP. I. </head>\n          <p>\n <hi>De arcae descriptione",
             "replace": "<p>\n CAP. I. <hi>De arcae descriptione",
             "why": "PLATE p681 (all four copies): under CAPITULA. the list runs on as one paragraph, the first entry CAP. I. De arcae descriptione ... set inline like the others (CAP. II. etc.). The TEI made the first entry a section head, which would give the list a false heading CAP. I. before the real CAP. I. De arcae igitur descriptione ut supra. that opens the text. Only the head tag is changed; every word kept."
+        },
+        {
+            "work": "11073",
+            "col": "0681A",
+            "find": "superdueo",
+            "replace": "superduco",
+            "why": "PLATE. 1854 superduco (worn c), reprint plain. S7."
+        },
+        {
+            "work": "11073",
+            "col": "0683C",
+            "find": "in cujus summitate",
+            "replace": "In cujus summitate",
+            "why": "PLATE. capital in both printings. S7."
+        },
+        {
+            "work": "11073",
+            "col": "0688D",
+            "find": "homines scriptae legis, et homines\ngratiae, quasi in alieno",
+            "replace": "homines scriptae legis et homines\ngratiae, quasi in alieno",
+            "why": "PLATE. no comma in either printing. S7."
         }
     ]
 }
