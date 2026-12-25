@@ -1,0 +1,55 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6485,
+  "textIdno": 11533,
+  "title": "De differentia peccati mortalis et venialis",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1191d",
+  "colLast": "1194d",
+  "counts": {
+    "scripture": 3,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Job.21",
+      "refDisplay": "Job. XXI",
+      "column": "1191d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Eccl.3",
+      "refDisplay": "Eccle. III",
+      "column": "1194a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccle. I",
+      "column": "1194a",
+      "chunk": 0
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "De differentia peccati mortalis et venialis",
+      "column": "1191d",
+      "chunk": 0,
+      "en": "On the difference between mortal and venial sin"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

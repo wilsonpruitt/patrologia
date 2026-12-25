@@ -83,6 +83,14 @@ With B6 (S4; mine binds): Ps. 76:3-4 (1215B = 1199A), Ps. 115:3 (1215B = 1196C),
 ## NOTES
 No foot notes on 1207-1224. On page 1207/1208 the end of B6 (1207A-1208B) stands above my title; nothing there taken.
 
+
+## After the blind reads (2026-12-24)
+- *aemulatio* (ruling (f) amended a second time): **"jealousy" throughout** (1208C, 1214A, 1215A, 1224A), one word for one word: the fourth name is announced at 1208C, taken up at 1214A and proved by Cant. 8:6 at 1215A.
+- `[cj:]` fired, each on his own wording or on Scripture: **1207D** *nunc* / *necnon* · **1217A** *sitit* / *sitit Deum* (as he expounds it, 1217A-B) · **1217B** *quae dicitur* / *quae dicit* (the three members before it) · **1224B** *timentes ac morientes* / *viventes* (Num. 16:48).
+- **1220D** *Adiri itaque non potest, quod inaccessibile est*: *quod* is the relative, a general rule, not "because".
+- **1221A** *faciat quod scriptum est*: perhaps *fiat*, "that there may come to be what is written". It construes: no marker.
+- **1208C** *non tamen a charitate*: rendered "not away from charity"; perhaps *nonnisi a charitate*, "and only by charity", as the next sentence says. No marker.
+
 ## TERMS
 **Settled in harmonise R1 (2026-12-24): GLOSSARY § R1 governs; American spelling, no -eth forms. The rows below are conformed to it.**
 

@@ -5,8 +5,8 @@
             "work": "11074 Hugh, De artificio meditandi (PL 176)",
             "col": "0993B",
             "find": "<head>De artificio meditandi</head>",
-            "replace": "<head type=\"book-title\">DE MEDITANDO SEU MEDITANDI ARTIFICIO</head>\n<head type=\"book-title\">OPUSCULUM AUREUM.</head>",
-            "why": "PLATE p993/994 (u0176, g05, u176, corners read): the full-width title block is DE MEDITANDO SEU MEDITANDI ARTIFICIO / OPUSCULUM AUREUM. (no full stop after ARTIFICIO, one after AUREUM). Replaces the Corpus Corporum head, which echoes only a modern short title (RULING 4 of victorine-a: title block from the plate; head type=book-title as 11513)."
+            "replace": "<head>DE MEDITANDO SEU MEDITANDI ARTIFICIO OPUSCULUM AUREUM.</head>",
+            "why": "PLATE p993/994 (u0176, g05, u176, corners read): the full-width title block is DE MEDITANDO SEU MEDITANDI ARTIFICIO / OPUSCULUM AUREUM. (no full stop after ARTIFICIO, one after AUREUM). Replaces the Corpus Corporum head, which echoes only a modern short title (RULING 4 of victorine-a: title block from the plate; head type=book-title as 11513). The main title is the section head (2026-12-24: without one the page builder drops the whole text)."
         }
     ]
 }

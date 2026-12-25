@@ -18,6 +18,16 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-24 session: Victorine tier B, first run: nine short works of Hugh (PL 175, 176) and Richard (PL 196)
+  'pl/176/soliloquium-de-arrha-animae',
+  'pl/196/de-quatuor-gradibus-violentae-charitatis',
+  'pl/176/de-laude-charitatis',
+  'pl/196/de-gradibus-charitatis',
+  'pl/196/de-potestate-ligandi-et-solvendi',
+  'pl/175/de-v-septenis',
+  'pl/176/de-amore-sponsi-ad-sponsam',
+  'pl/176/de-artificio-meditandi',
+  'pl/196/de-differentia-peccati-mortalis-et-venialis',
   // — 2026-12-24 session: Eriugena's Periphyseon, Book V, PL 122.859D–1022D (piece 90015 of 9177), the last
   'pl/122/de-divisione-naturae-liber-v',
   // — 2026-12-24 session: Eriugena's Periphyseon, Book IV, PL 122.741C–860C (piece 90014 of 9177)

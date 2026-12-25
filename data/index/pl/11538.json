@@ -1,0 +1,438 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6490,
+  "textIdno": 11538,
+  "title": "De gradibus charitatis",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1195a",
+  "colLast": "1208b",
+  "counts": {
+    "scripture": 61,
+    "fontes": 1,
+    "heads": 4,
+    "headnotes": 1,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "1Cor.13",
+      "refDisplay": "I Cor. XIII",
+      "column": "1195c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.115",
+      "refDisplay": "Psal. CXV.",
+      "column": "1196c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Eph.3",
+      "refDisplay": "Ephes. III",
+      "column": "1196d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "1197a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Exod.32",
+      "refDisplay": "Exod. XXXII",
+      "column": "1197b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Exod.32",
+      "refDisplay": "ibid.",
+      "antecedent": "Exod. XXXII",
+      "antecedentColumn": "1197b",
+      "ibidResolved": true,
+      "column": "1197c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Isa.64",
+      "refDisplay": "Isa. LXIV",
+      "column": "1197c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ezek.22",
+      "refDisplay": "Ezech. XXII",
+      "column": "1197d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Hos.11",
+      "refDisplay": "Osee XI",
+      "column": "1198c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Job.30",
+      "refDisplay": "Job. XXX",
+      "column": "1199a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.76",
+      "refDisplay": "Psal. LXXVI",
+      "column": "1199a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Luke.6",
+      "refDisplay": "Luc. VI",
+      "column": "1199b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Deut.6",
+      "refDisplay": "Deut. VI",
+      "column": "1199d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.111",
+      "refDisplay": "Psal. CXI",
+      "column": "1199d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.1",
+      "refDisplay": "Cant I",
+      "column": "1199d",
+      "chunk": 1,
+      "inline": true
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "1200a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Eccl.24",
+      "refDisplay": "Eccle. XXIV",
+      "column": "1200b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "1200b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Isa.64",
+      "refDisplay": "Isa. LXIV; I Cor. II",
+      "column": "1200c",
+      "chunk": 1
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "Isa. LXIV; I Cor. II",
+      "column": "1200c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "1200c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.147",
+      "refDisplay": "Psal. CXLVII",
+      "column": "1200c",
+      "chunk": 1
+    },
+    {
+      "refKey": "1John.4",
+      "refDisplay": "I Joan. IV",
+      "column": "1201a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.49",
+      "refDisplay": "Psal. XLIX",
+      "column": "1201d",
+      "chunk": 2
+    },
+    {
+      "refKey": "1John.2",
+      "refDisplay": "I Joan. II",
+      "column": "1201d",
+      "chunk": 2
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "Joan. II",
+      "column": "1202a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Exod.12",
+      "refDisplay": "Exod. XII",
+      "column": "1202a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "1202c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.29",
+      "refDisplay": "Gen. XXIX",
+      "column": "1202c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "1203a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "1203b",
+      "chunk": 2
+    },
+    {
+      "refKey": "1Sam.2",
+      "refDisplay": "I Reg. II",
+      "column": "1203c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "1203c",
+      "chunk": 2
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "Joan. IV",
+      "column": "1203d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Job.33",
+      "refDisplay": "Job. XXXIII",
+      "column": "1204a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.41",
+      "refDisplay": "Isa. XLI",
+      "column": "1204b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Rev.1",
+      "refDisplay": "Apoc. I",
+      "column": "1204c",
+      "chunk": 3
+    },
+    {
+      "refKey": "1Cor.6",
+      "refDisplay": "I Cor. VI",
+      "column": "1205a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "1205b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Eccl.4",
+      "refDisplay": "Eccle. IV",
+      "column": "1205b",
+      "chunk": 3
+    },
+    {
+      "refKey": "1Tim.5",
+      "refDisplay": "I Tim. V",
+      "column": "1205b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Jas.2",
+      "refDisplay": "Jac. II",
+      "column": "1205c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "1205c",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.15",
+      "refDisplay": "Joan. XV",
+      "column": "1205c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.21",
+      "refDisplay": "Psal. XXI",
+      "column": "1205d",
+      "chunk": 3
+    },
+    {
+      "refKey": "2Cor.6",
+      "refDisplay": "II Cor. VI",
+      "column": "1206a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.21",
+      "refDisplay": "Psal. XXI",
+      "column": "1206b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Heb.2",
+      "refDisplay": "Hebr. II",
+      "column": "1206b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII",
+      "column": "1206d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "Psal. XXXI",
+      "column": "1206d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "1206d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Luke.24",
+      "refDisplay": "Luc. XXIV.",
+      "column": "1206d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII.",
+      "column": "1207a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Matt.9",
+      "refDisplay": "Matth. IX.",
+      "column": "1207b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Matt.15",
+      "refDisplay": "Matth. XV",
+      "column": "1207b",
+      "chunk": 4
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "1207b",
+      "chunk": 4
+    },
+    {
+      "refKey": "2Cor.3",
+      "refDisplay": "II Cor. III",
+      "column": "1207b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.13",
+      "refDisplay": "Psal. XIII",
+      "column": "1207b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV",
+      "column": "1207b",
+      "chunk": 4
+    },
+    {
+      "refKey": "John.17",
+      "refDisplay": "Joan. XVII",
+      "column": "1208a",
+      "chunk": 4
+    },
+    {
+      "refKey": "1John.4",
+      "refDisplay": "I Joan. IV",
+      "column": "1208a",
+      "chunk": 4
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "I. Cor. XV.",
+      "column": "1196b",
+      "chunk": 0
+    }
+  ],
+  "heads": [
+    {
+      "la": "CAPUT PRIMUM. De insuperabilitate charitatis.",
+      "column": "1195a",
+      "chunk": 0,
+      "en": "CHAPTER ONE. On the insuperability of charity."
+    },
+    {
+      "la": "CAPUT II. De amoris insatiabilitate.",
+      "column": "1198a",
+      "chunk": 1,
+      "en": "CHAPTER II. On the insatiability of love."
+    },
+    {
+      "la": "CAPUT III. Quod amor incessabiliter videt amatum.",
+      "column": "1200d",
+      "chunk": 2,
+      "en": "CHAPTER III. That love unceasingly sees the one it loves."
+    },
+    {
+      "la": "CAPUT IV. De amoris inseparabilitate.",
+      "column": "1204a",
+      "chunk": 3,
+      "en": "CHAPTER IV. On the inseparability of love."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "… solummodo satagente animo, quomodo redeat in praesentia dulcedo cujus quantamlibet festinationem reputat tarditatem, hoc est, dulcissime, quod aliquando quaesisti, quid sit quod ait beatus Augustinus",
+      "en": "…only with this, how that sweetness may return into presence whose haste, however great, it reckons tardiness; this is, sweetest friend, what thou didst once ask, what it is that blessed Augustine says",
+      "column": "1199c",
+      "chunk": 1
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

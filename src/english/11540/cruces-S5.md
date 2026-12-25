@@ -71,6 +71,10 @@ Exact: Mt. 16:19; Jo. 20:23; Ps. 71:14; Eccle. 4:12; 2 Reg. 12:13; Ps. 31:1, 2, 
 ## NOTES
 No foot notes on 1159-1178. On 1159/1160 the end of another tract stands above the title; on 1177/1178 *De judiciaria potestate* begins below. Nothing there taken.
 
+
+## After the blind reads (2026-12-24)
+- **1163C** *habet illud Joannis Baptistae*: he always says *habes, habetis* (1161A, 1164A, 1177B). `[cj:]` fired. *eum … poenitere*: "the other", the man who did the injury.
+
 ## TERMS
 | Latin | English | flag |
 |---|---|---|

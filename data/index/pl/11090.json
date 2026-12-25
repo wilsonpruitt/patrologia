@@ -1,0 +1,73 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6050,
+  "textIdno": 11090,
+  "title": "Soliloquium de arrha animae",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "951",
+  "colLast": "970d",
+  "counts": {
+    "scripture": 4,
+    "fontes": 0,
+    "heads": 3,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Esth.2",
+      "refDisplay": "Esther. II",
+      "column": "964c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "Matth. XX",
+      "column": "965a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.115",
+      "refDisplay": "Psal. CXV.",
+      "column": "967c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "967d",
+      "chunk": 6
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "PROLOGUS.",
+      "column": "951",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "SOLILOQUIUM DE ARRHA ANIMAE. Interlocutores sunt homo et anima.",
+      "column": "951",
+      "chunk": 1,
+      "en": "SOLILOQUY ON THE EARNEST OF THE SOUL. The speakers are the man and the soul."
+    },
+    {
+      "la": "CONFESSIO.",
+      "column": "967c",
+      "chunk": 6,
+      "en": "CONFESSION."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

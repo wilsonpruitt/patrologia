@@ -1,0 +1,109 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6031,
+  "textIdno": 11071,
+  "title": "De amore sponsi ad sponsam",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "987b",
+  "colLast": "994a",
+  "counts": {
+    "scripture": 10,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "987b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. IV",
+      "antecedentColumn": "987b",
+      "ibidResolved": true,
+      "column": "989c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. IV",
+      "antecedentColumn": "987b",
+      "ibidResolved": true,
+      "column": "989d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. IV",
+      "antecedentColumn": "987b",
+      "ibidResolved": true,
+      "column": "990a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. IV",
+      "antecedentColumn": "987b",
+      "ibidResolved": true,
+      "column": "990b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "992b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Prov.5",
+      "refDisplay": "Prov. V",
+      "column": "992c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Prov.9",
+      "refDisplay": "Prov. IX",
+      "column": "992c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Job.40",
+      "refDisplay": "Job XL",
+      "column": "992c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "992d",
+      "chunk": 1
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "De amore sponsi ad sponsam",
+      "column": "987b",
+      "chunk": 0,
+      "en": "On the love of the bridegroom toward the bride"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

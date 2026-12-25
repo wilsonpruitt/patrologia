@@ -86,6 +86,14 @@ Not Richard's: no numbered analysis, few triads; a letter to one friend, with an
 ## NOTES
 No foot notes on 1195-1208. On 1207/1208 the title and opening of 11541 stand below ours; nothing there taken.
 
+
+## After the blind reads (2026-12-24)
+- **1200C** *Non audeo dicere ipsos*: the print has him not dare to say what he has just said and goes on to prove (none is ever sated, not even those clothed with the second robe). PL 184 (589) *Ideo audeo dicere illos*. `[cj:]` fired.
+- **1201B** *noster reprehenditur*: nothing reproves our love; the reason given (by gift and by debt) shows a repayment. *rependitur* is our conjecture; PL 184 *expenditur justior*, "is spent more justly". `[cj:]` fired.
+- **1203D** *sicut vult quid*: PL 184 *sicut viator, quod*, the pair to *sicut est, quod* before it. `[cj:]` fired.
+- **1199D** *Quo sensu et ergo*: PL 184 *et ego*. `[cj:]` fired.
+- **1203C** *errores persequi*: "hunt down errors": those who prosecute error are in the worst one.
+
 ## TERMS
 Words as GLOSSARY § R1, with these:
 

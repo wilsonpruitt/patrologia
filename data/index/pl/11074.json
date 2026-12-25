@@ -1,0 +1,49 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6034,
+  "textIdno": 11074,
+  "title": "De artificio meditandi",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "993b",
+  "colLast": "998a",
+  "counts": {
+    "scripture": 2,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "993c",
+      "chunk": 0
+    },
+    {
+      "refKey": "2Sam.13",
+      "refDisplay": "II Reg. XIII",
+      "column": "994d",
+      "chunk": 0
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "DE MEDITANDO SEU MEDITANDI ARTIFICIO OPUSCULUM AUREUM.",
+      "column": "993b",
+      "chunk": 0,
+      "en": "ON MEDITATING, OR THE ART OF MEDITATING. A GOLDEN LITTLE WORK."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

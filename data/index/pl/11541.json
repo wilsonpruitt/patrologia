@@ -1,0 +1,530 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6493,
+  "textIdno": 11541,
+  "title": "De quatuor gradibus violentae charitatis",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1207c",
+  "colLast": "1224d",
+  "counts": {
+    "scripture": 79,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "1208d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Hos.1",
+      "refDisplay": "Osee. I",
+      "column": "1208d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "1209a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "1209a",
+      "chunk": 0
+    },
+    {
+      "refKey": "1Cor.6",
+      "refDisplay": "I Cor. VI",
+      "column": "1210c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.141",
+      "refDisplay": "Psal. CXLI",
+      "column": "1210c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Prov.13",
+      "refDisplay": "Prov. XIII",
+      "column": "1210d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.57",
+      "refDisplay": "Psal. LVII",
+      "column": "1211d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "Cant. VIII",
+      "column": "1215a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. VIII",
+      "antecedentColumn": "1215a",
+      "ibidResolved": true,
+      "column": "1215a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. VIII",
+      "antecedentColumn": "1215a",
+      "ibidResolved": true,
+      "column": "1215a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. VIII",
+      "antecedentColumn": "1215a",
+      "ibidResolved": true,
+      "column": "1215a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "1215b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.136",
+      "refDisplay": "Psal. CXXXVI",
+      "column": "1215b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.76",
+      "refDisplay": "Psal. LXXVI",
+      "column": "1215b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.115",
+      "refDisplay": "Psal. CXV.",
+      "column": "1215b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII.",
+      "column": "1215b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.62",
+      "refDisplay": "Psal. LXII",
+      "column": "1215b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philip. III",
+      "column": "1215c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Phil.1",
+      "refDisplay": "Philip. I",
+      "column": "1215c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Hos.7",
+      "refDisplay": "Ose. VII",
+      "column": "1215c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Deut.32",
+      "refDisplay": "Deut. XXXII.",
+      "column": "1215d",
+      "chunk": 2
+    },
+    {
+      "refKey": "John.12",
+      "refDisplay": "Joan. XII",
+      "column": "1215d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Eccl.18",
+      "refDisplay": "Eccle. XVIII.",
+      "column": "1215d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.110",
+      "refDisplay": "Psal. CX",
+      "column": "1216c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "1216c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. CXVIII",
+      "antecedentColumn": "1216c",
+      "ibidResolved": true,
+      "column": "1216c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.117",
+      "refDisplay": "Psal. CXVII",
+      "column": "1216c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Hos.2",
+      "refDisplay": "Osee II",
+      "column": "1216d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Jer.3",
+      "refDisplay": "Jer. III",
+      "column": "1216d",
+      "chunk": 3
+    },
+    {
+      "refKey": "1Cor.6",
+      "refDisplay": "I Cor. VI",
+      "column": "1216d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Isa.26",
+      "refDisplay": "Isa. XXVI",
+      "column": "1216d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "1216d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "1217a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "Cant. VIII",
+      "column": "1217a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gal.4",
+      "refDisplay": "Galat. IV",
+      "column": "1217a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "1217a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Isa.26",
+      "refDisplay": "Isa. XXVI",
+      "column": "1217a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.41",
+      "refDisplay": "Psal. XLI.",
+      "column": "1217b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.62",
+      "refDisplay": "Psal. LXII",
+      "column": "1217b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "1217b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.32",
+      "refDisplay": "Gen. XXXII",
+      "column": "1217b",
+      "chunk": 3
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "II Cor. XII",
+      "column": "1217c",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "1217c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Hos.2",
+      "refDisplay": "Ose II",
+      "column": "1218a",
+      "chunk": 4,
+      "inline": true
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "1218d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Exod.33",
+      "refDisplay": "Exod. XXXIII",
+      "column": "1219a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.112",
+      "refDisplay": "Psal. CXII",
+      "column": "1219a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.26",
+      "refDisplay": "Psal. XXVI",
+      "column": "1219b",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "1219b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.32",
+      "refDisplay": "Gen. XXXII",
+      "column": "1219c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.42",
+      "refDisplay": "Psal. XLII",
+      "column": "1219c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Isa.60",
+      "refDisplay": "Isai. LX.",
+      "column": "1219c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.54",
+      "refDisplay": "Psal. LIV",
+      "column": "1219c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.40",
+      "refDisplay": "Psal. XL",
+      "column": "1219c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philipp. III",
+      "column": "1219d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.141",
+      "refDisplay": "Psal. CXLI",
+      "column": "1220a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Isa.60",
+      "refDisplay": "Isai. LX",
+      "column": "1220a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Isa.60",
+      "refDisplay": "Ibid.",
+      "antecedent": "Isai. LX",
+      "antecedentColumn": "1220a",
+      "ibidResolved": true,
+      "column": "1220b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Eccl.11",
+      "refDisplay": "Eccle. XI",
+      "column": "1220b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.83",
+      "refDisplay": "Psal. LXXXIII",
+      "column": "1220b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.78",
+      "refDisplay": "Psal. LXXVIII",
+      "column": "1220c",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Tim.6",
+      "refDisplay": "I Tim. VI",
+      "column": "1220d",
+      "chunk": 4
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "II Cor. XII",
+      "column": "1220d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "Psal. LXVII",
+      "column": "1221a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Luke.24",
+      "refDisplay": "Luc. XXIV.",
+      "column": "1221c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Cant. V",
+      "column": "1221c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "1221d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philip. II",
+      "column": "1222c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Eph.5",
+      "refDisplay": "Ephes. V",
+      "column": "1222d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gal.2",
+      "refDisplay": "Galat. II",
+      "column": "1223a",
+      "chunk": 5
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "1223b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "1223b",
+      "chunk": 5
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "II Cor. XII",
+      "column": "1223c",
+      "chunk": 5
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "ibid.",
+      "antecedent": "II Cor. XII",
+      "antecedentColumn": "1223c",
+      "ibidResolved": true,
+      "column": "1223c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Phil.4",
+      "refDisplay": "Philip. IV",
+      "column": "1223c",
+      "chunk": 5
+    },
+    {
+      "refKey": "1Cor.9",
+      "refDisplay": "I Cor. IX",
+      "column": "1224a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Exod.32",
+      "refDisplay": "Exod. XXXII.",
+      "column": "1224a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.18",
+      "refDisplay": "Gen. XVIII",
+      "column": "1224b",
+      "chunk": 5
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "DE QUATUOR GRADIBUS VIOLENTAE CHARITATIS.",
+      "column": "1207c",
+      "chunk": 0,
+      "en": "ON THE FOUR DEGREES OF VIOLENT CHARITY."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

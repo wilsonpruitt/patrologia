@@ -1,0 +1,145 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6037,
+  "textIdno": 11077,
+  "title": "De laude charitatis",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "969d",
+  "colLast": "976d",
+  "counts": {
+    "scripture": 16,
+    "fontes": 0,
+    "heads": 2,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Ps.33",
+      "refDisplay": "Psal. XXXIII.",
+      "column": "969d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Gen.4",
+      "refDisplay": "Gen. IV",
+      "column": "971b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Gen.12",
+      "refDisplay": "Gen. XII",
+      "column": "971b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "971c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.8",
+      "refDisplay": "Cant. VIII",
+      "column": "971c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.138",
+      "refDisplay": "Psal. CXXXVIII",
+      "column": "972a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII.",
+      "column": "973b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. CXVIII.",
+      "antecedentColumn": "973b",
+      "ibidResolved": true,
+      "column": "973b",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "973c",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.17",
+      "refDisplay": "Joan. XVII",
+      "column": "973c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "973c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. CXVIII",
+      "antecedentColumn": "973c",
+      "ibidResolved": true,
+      "column": "973d",
+      "chunk": 1
+    },
+    {
+      "refKey": "1John.4",
+      "refDisplay": "I Joan. IV",
+      "column": "974a",
+      "chunk": 1
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "I Cor. XII",
+      "column": "974a",
+      "chunk": 1
+    },
+    {
+      "refKey": "1John.4",
+      "refDisplay": "I Joan. IV",
+      "column": "975b",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "975d",
+      "chunk": 1
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "PROLOGUS.",
+      "column": "969d",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "DE LAUDE CHARITATIS.",
+      "column": "971a",
+      "chunk": 1,
+      "en": "ON THE PRAISE OF CHARITY."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

@@ -51,6 +51,10 @@ Plate: PL 176, cols 969D-976D, read whole on `u0176` and `u176`, spots on `g05`.
 ## NOTES
 None on the plate (every foot seen); none missed.
 
+
+## After the blind reads (2026-12-24)
+- **0972A** *arridere, prosperis … condelectari blandis*: the comma stands one word early in both printings; the English follows the three pairs (*arridere prosperis, condelectari blandis, congratulari laetis*).
+
 ## TERMS (S1, both works; ⚑ = may clash)
 **Settled in harmonise R1 (2026-12-24): GLOSSARY § R1 governs. The rows below are conformed to it.**
 | Latin | English | reason |

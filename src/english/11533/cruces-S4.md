@@ -28,6 +28,10 @@ No `[var:]`. 1191D Job 21:13 *in bono* / in bonis. 1194A Ecclus. 3:15-16 (Migne 
 ## NOTES
 No foot notes. On 1191/1192 the end of the tract before (above the rule) is not ours.
 
+
+## After the blind reads (2026-12-24)
+- **1192D** *inquit*: the objector is the friend addressed (*Dicis, pergis, objicis*; 1194A *inquis*). `[cj:]` fired.
+
 ## TERMS
 | Latin | English | reason / flag |
 |---|---|---|

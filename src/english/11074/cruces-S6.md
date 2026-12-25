@@ -49,6 +49,11 @@ No patch: our file has no non-word.
 ## VULGATE
 - 0993C Ps 36:27: agrees. Rom 14:5, Rom 10:2, Luke 10:35, 2 Sam 13: allusions only. No `[var:]`.
 
+
+## After the blind reads (2026-12-24)
+- **0993D** *Item, si quemadmodum … Et sicut*: now one conditional sentence, the premise and its absurd result, which he then resolves by dividing goods into those of necessity and those of will. "It is to be asked whether" is withdrawn.
+- **0998A** *exercitatio autem virtutis*: "exercise belongs to virtue"; "of them" is withdrawn.
+
 ## TERMS
 *modus* manner · *causa* cause · *ratio* reason · *dispositio* arrangement · *admiratio, admirari* wonder · *quaestio* question · *investigatio* investigation · *inventio* discovery · *mores* conduct (all nine, R2) · *conversatio* manner of life · *opus, operatio* work · *consilium* counsel · *declinare* turn aside · *reus, reatus* guilty, guilt · *culpa* fault · *merere, meritum* merit · *mundus* clean · *sincerus* sincere · *rectus* right · *discretio* discretion · *benignitas* kindness · *motus* movement · *aspiratio* breathing (as B5) · *finis* end · *directio* direction · *afflictio* affliction · *occupatio* occupation ⚑ (being too busy) · *species* appearance · *dimittere* leave undone ⚑ · *fastidire, fastidiosus* weary of, man of distaste · *studiosus* man of endeavor · *possibilitas, impossibilitas* ability, inability · *valere* have the strength for
 

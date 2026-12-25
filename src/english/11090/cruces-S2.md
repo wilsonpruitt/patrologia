@@ -78,6 +78,12 @@ No foot-of-page note, key or editorial note on any of the 10 pages (three copies
 - 0959D *Petro principatus … privilegium amoris*: italic, no locator; not Scripture.
 - Unmarked echoes: Ps 44:8 (*oleo laetitiae*, 0963D), Ps 44:12 (0965C), Ps 37:11 (*lumen oculorum meorum*, 0967C), Tit 3:5 (0966B).
 
+
+## After the blind reads (2026-12-24)
+- **0964C** *Ministri regis multas eligant*: the subjunctive construes ("Let the ministers choose many; the king himself chooses one"). The `[cj:]` *eligunt* is withdrawn.
+- **0954B** *pulchritudinis coaequare*: the verb wants a dative (*pulchritudini*), or a noun is lost. `[sic:]` fired, as at 0964C and 0966B.
+- **0957C** *non juste … vindicent*: they do claim more, but not justly. **0969A** *ejus offensio*: the offending of him. **0969B** *Et quo hoc etiam didici*: taken as "And from it" (the reprint has *Ex quo*). **0970C** *consoleris*: an exhortation. **0966B** *delibuta*: anointed.
+
 ## TERMS (as used; reasons; ⚑ = may clash)
 **Settled in harmonise R1 (2026-12-24): GLOSSARY § R1 governs. The rows below are conformed to it.**
 | Latin | English | reason |

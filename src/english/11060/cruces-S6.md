@@ -104,6 +104,10 @@ Four non-words of our file are patched: `data/briefs/11060-PENDING-TEI-PATCHES-S
 - 0411C 1 Cor 12:11 *operantur* in our Vulgate file (a slip there): *operatur*.
 - 0411D Gen 31:53 *Juravit ergo Jacob per timorem*: without *ergo*, with *Laban* ("to Laban").
 
+
+## After the blind reads (2026-12-24)
+- *poena* at **0412C** (*poena illa medicinalis*) and **0412D** (*ignis sine poena*) is "pain" too: both point back to the sore eye of 0411D-0412A. "Punishment" is kept where it answers *culpa*, and at 0413A-0414A, where the one word means both.
+
 ## TERMS (beyond the table)
 *postulare* request, make request · *petere* ask · *orare* pray · *deprecari* entreat · *exaudire* hearken · *convenientia* agreement · *spoliare, exspoliare* strip · *flagellare* scourge · *ejicere* cast out · *seducere* seduce · *livor* spite · *elatio* elation · *torquere* torture, *cruciare* torment (R2) · *felicitas* happiness · *beatitudo* beatitude · *moeror* sorrow (all nine, R2; *dolor* grief, by the table) · *languor* languor · *morbus* disease · *aegrotus* the sick man · *sanitas* health · *salus* salvation, wholeness (0412A) · *culpa* fault · *poena* pain / punishment (crux) · *illecebra, illicere* allurement, allure · *libido* craving (only here, beside *luxuria*; "lust" in 11538, 11540, 11090) · *refectio* refreshment · *sapor, sapere* savor · *gustus* taste · *appetitus* appetite · *fortitudo* fortitude as the gift ⚑ (strength elsewhere, R1) · *roborare* invigorate · *impendere* spend · *inhaerere* inhere · *illuminare* illumine · *aspirare, aspiratio* breathe, breathing · *praesentire* forefeel · *sensificare* give feeling
 

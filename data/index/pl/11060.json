@@ -1,0 +1,136 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6020,
+  "textIdno": 11060,
+  "title": "De V septenis",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 175,
+  "colFirst": "405b",
+  "colLast": "414a",
+  "counts": {
+    "scripture": 11,
+    "fontes": 0,
+    "heads": 5,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Ps.136",
+      "refDisplay": "Psal. CXXXVI",
+      "column": "406b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Luke.11",
+      "refDisplay": "Luc. XI",
+      "column": "407d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.68.3",
+      "refDisplay": "Psal. VI",
+      "refKeyPrinted": "Ps.6",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. VI); the locus is Ps 68:3 (Vulgate). Victorine B5, stint S6, 2026-12-24.",
+      "column": "408a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.39.2-Ps.39.3",
+      "refDisplay": "Psal. XXXXI",
+      "refKeyPrinted": "Ps.41",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XXXXI); the locus is Ps 39:2-3 (Vulgate). Victorine B5, stint S6, 2026-12-24.",
+      "column": "408a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Matt.4",
+      "refDisplay": "Matth. IV",
+      "column": "409d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "410a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Ibid.",
+      "antecedent": "Matth. V",
+      "antecedentColumn": "410a",
+      "ibidResolved": true,
+      "column": "410c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Luke.11",
+      "refDisplay": "Luc. XI",
+      "column": "410c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "Matth. VI",
+      "column": "410d",
+      "chunk": 2
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "I Cor. XII",
+      "column": "411c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.31",
+      "refDisplay": "Gen. XXXI",
+      "column": "411d",
+      "chunk": 2
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "CAP. I.-- Quaenam sint quinque septena in sacra Scriptura contenta.",
+      "column": "405b",
+      "chunk": 0,
+      "en": "CHAP. I.-- What the five sevens are that are contained in Holy Scripture."
+    },
+    {
+      "la": "CAP. II.-- Quantam perniciem homini inferant septem vitia mortalia.",
+      "column": "405d",
+      "chunk": 0,
+      "en": "CHAP. II.-- How great a ruin the seven mortal vices bring upon man."
+    },
+    {
+      "la": "CAP. III.-- Quibus sancti Spiritus donis tres primae Dominicae orationis petitiones respondeant: et quibus vitiis medeantur.",
+      "column": "407c",
+      "chunk": 1,
+      "en": "CHAP. III.-- To which gifts of the Holy Spirit the first three petitions of the Lord's Prayer answer: and which vices they heal."
+    },
+    {
+      "la": "CAP. IV.-- Quibus item donis quatuor postremae petitiones accommodentur, et quibus malis remedium praestent.",
+      "column": "409a",
+      "chunk": 1,
+      "en": "CHAP. IV.-- To which gifts, likewise, the last four petitions are fitted, and for which evils they furnish a remedy."
+    },
+    {
+      "la": "CAP. V.-- De septem donis Spiritus sancti, seorsum.",
+      "column": "410c",
+      "chunk": 2,
+      "en": "CHAP. V.-- On the seven gifts of the Holy Spirit, separately."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

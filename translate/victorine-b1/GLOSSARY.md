@@ -64,7 +64,7 @@ Where one sentence turns on two of the three words, one crux line gives the Lati
 | *affectus, affectio* | affection | |
 | *arrha · pignus · donum · munus · beneficium · praemium* | earnest · pledge · gift · present · benefit · reward | never exchanged |
 | *tribuere · conferre · largiri · retribuere* | bestow · confer · lavish · render | *largitor* bounteous giver; Ps 115:3 "What shall I render" |
-| *aemulatio* | jealousy in Cant. 8:6 and where he argues to or from it (B8 1214A, 1215A); else zeal (1208C, 1224A) | *zelus* zeal (11535): crux if they meet |
+| *aemulatio* | jealousy, everywhere in B8 and in Cant. 8:6 (amended after the blind reads) | *zelus* zeal (11535): crux if they meet |
 | *studium, studere · conamen* | endeavor · effort | not "zeal" |
 | *exstinguere · vincere · superare* | quench · conquer · overcome (of rank: surpass) | |
 | *satiare · satisfacere · satietas · fastidium · taedium* | sate · satisfy · satiety · distaste · weariness | *fastidire* weary of |

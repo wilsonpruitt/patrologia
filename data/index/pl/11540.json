@@ -1,0 +1,427 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6492,
+  "textIdno": 11540,
+  "title": "De potestate ligandi et solvendi",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1159c",
+  "colLast": "1178b",
+  "counts": {
+    "scripture": 40,
+    "fontes": 0,
+    "heads": 25,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Matt.16",
+      "refDisplay": "Matth. XVI",
+      "column": "1159c",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.20",
+      "refDisplay": "Joan. XX",
+      "column": "1159c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.77",
+      "refDisplay": "Psal. LXXVII",
+      "column": "1160d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "Psal. I",
+      "column": "1161a",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "1161a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.7",
+      "refDisplay": "Psal. VII",
+      "column": "1161a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Rev.20",
+      "refDisplay": "Apoc. XX",
+      "column": "1161b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Luke.18",
+      "refDisplay": "Luc. XVIII",
+      "column": "1161c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Matt.3",
+      "refDisplay": "Matth. III; Luc III",
+      "column": "1161c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Luke.3",
+      "refDisplay": "Matth. III; Luc III",
+      "column": "1161c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Eccl.4",
+      "refDisplay": "Eccle. IV",
+      "column": "1162c",
+      "chunk": 1
+    },
+    {
+      "refKey": "2Sam.13",
+      "refDisplay": "II Reg. XIII",
+      "column": "1162d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ezek.33",
+      "refDisplay": "Ezech. XXXIII",
+      "column": "1162d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.32",
+      "refDisplay": "Psal. XXXII",
+      "column": "1162d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Jas.5",
+      "refDisplay": "Jac. V",
+      "column": "1163c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Luke.3",
+      "refDisplay": "Luc. III",
+      "column": "1163c",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.11",
+      "refDisplay": "Joan. XI",
+      "column": "1166c",
+      "chunk": 2
+    },
+    {
+      "refKey": "2Cor.5",
+      "refDisplay": "II Cor. V",
+      "column": "1166d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.8",
+      "refDisplay": "Matth., VIII",
+      "column": "1168c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Lev.13",
+      "refDisplay": "Levit. XIII",
+      "column": "1169b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Luke.17",
+      "refDisplay": "Luc. XVII",
+      "column": "1169d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Luke.17",
+      "refDisplay": "ibid.",
+      "antecedent": "Luc. XVII",
+      "antecedentColumn": "1169d",
+      "ibidResolved": true,
+      "column": "1170a",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.11",
+      "refDisplay": "Joan. XI",
+      "column": "1170c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isa. XL",
+      "column": "1170d",
+      "chunk": 4
+    },
+    {
+      "refKey": "John.11.43",
+      "refDisplay": "Joan. XI, 43",
+      "column": "1170d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Ezek.33",
+      "refDisplay": "Ezech. XXXIII",
+      "column": "1171c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Matt.24",
+      "refDisplay": "Matth. XXIV",
+      "column": "1172a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Heb.10",
+      "refDisplay": "Hebr. X",
+      "column": "1173d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Lev.5",
+      "refDisplay": "Levit. V",
+      "column": "1173d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Lev.24",
+      "refDisplay": "Levit. XXIV; Deut. XIX",
+      "column": "1173d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Deut.19",
+      "refDisplay": "Levit. XXIV; Deut. XIX",
+      "column": "1173d",
+      "chunk": 5
+    },
+    {
+      "refKey": "1John.3",
+      "refDisplay": "I Joan. III",
+      "column": "1175a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ps.48",
+      "refDisplay": "Psal. XLVIII",
+      "column": "1175b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Luke.6",
+      "refDisplay": "Luc. VI",
+      "column": "1176c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "Matth. VI",
+      "column": "1176d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "Psal. XXXI.",
+      "column": "1177b",
+      "chunk": 6
+    },
+    {
+      "refKey": "1Pet.4",
+      "refDisplay": "I Petr. IV",
+      "column": "1178a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "Psal. XXXI",
+      "column": "1178a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXXI",
+      "antecedentColumn": "1178a",
+      "ibidResolved": true,
+      "column": "1178a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Luke.23",
+      "refDisplay": "Luc. XXIII",
+      "column": "1178b",
+      "chunk": 6
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "CAPUT PRIMUM.",
+      "column": "1159c",
+      "chunk": 0,
+      "en": "CHAPTER ONE."
+    },
+    {
+      "la": "CAPUT II.",
+      "column": "1160c",
+      "chunk": 0,
+      "en": "CHAPTER II."
+    },
+    {
+      "la": "CAPUT III.",
+      "column": "1161b",
+      "chunk": 0,
+      "en": "CHAPTER III."
+    },
+    {
+      "la": "CAPUT IV.",
+      "column": "1162a",
+      "chunk": 1,
+      "en": "CHAPTER IV."
+    },
+    {
+      "la": "CAPUT V.",
+      "column": "1163b",
+      "chunk": 1,
+      "en": "CHAPTER V."
+    },
+    {
+      "la": "CAPUT VI.",
+      "column": "1163d",
+      "chunk": 1,
+      "en": "CHAPTER VI."
+    },
+    {
+      "la": "CAPUT VII.",
+      "column": "1164d",
+      "chunk": 2,
+      "en": "CHAPTER VII."
+    },
+    {
+      "la": "CAPUT VIII.",
+      "column": "1165a",
+      "chunk": 2,
+      "en": "CHAPTER VIII."
+    },
+    {
+      "la": "CAPUT IX.",
+      "column": "1165d",
+      "chunk": 2,
+      "en": "CHAPTER IX."
+    },
+    {
+      "la": "CAPUT X.",
+      "column": "1166b",
+      "chunk": 2,
+      "en": "CHAPTER X."
+    },
+    {
+      "la": "CAPUT XI.",
+      "column": "1167b",
+      "chunk": 2,
+      "en": "CHAPTER XI."
+    },
+    {
+      "la": "CAPUT XII.",
+      "column": "1167c",
+      "chunk": 3,
+      "en": "CHAPTER XII."
+    },
+    {
+      "la": "CAPUT XIII.",
+      "column": "1168b",
+      "chunk": 3,
+      "en": "CHAPTER XIII."
+    },
+    {
+      "la": "CAPUT XIV",
+      "column": "1169a",
+      "chunk": 3,
+      "en": "CHAPTER XIV"
+    },
+    {
+      "la": "CAPUT XV.",
+      "column": "1169c",
+      "chunk": 3,
+      "en": "CHAPTER XV."
+    },
+    {
+      "la": "CAPUT XVI.",
+      "column": "1170a",
+      "chunk": 3,
+      "en": "CHAPTER XVI."
+    },
+    {
+      "la": "CAPUT XVII.",
+      "column": "1170c",
+      "chunk": 4,
+      "en": "CHAPTER XVII."
+    },
+    {
+      "la": "CAPUT XVIII.",
+      "column": "1171a",
+      "chunk": 4,
+      "en": "CHAPTER XVIII."
+    },
+    {
+      "la": "CAPUT XIX.",
+      "column": "1171c",
+      "chunk": 4,
+      "en": "CHAPTER XIX."
+    },
+    {
+      "la": "CAPUT XX.",
+      "column": "1172b",
+      "chunk": 4,
+      "en": "CHAPTER XX."
+    },
+    {
+      "la": "CAPUT XXI.",
+      "column": "1173a",
+      "chunk": 4,
+      "en": "CHAPTER XXI."
+    },
+    {
+      "la": "CAPUT XXII.",
+      "column": "1173c",
+      "chunk": 5,
+      "en": "CHAPTER XXII."
+    },
+    {
+      "la": "CAPUT XXIII.",
+      "column": "1174c",
+      "chunk": 5,
+      "en": "CHAPTER XXIII."
+    },
+    {
+      "la": "CAPUT XXIV.",
+      "column": "1176a",
+      "chunk": 6,
+      "en": "CHAPTER XXIV."
+    },
+    {
+      "la": "CAPUT XXV.",
+      "column": "1176d",
+      "chunk": 6,
+      "en": "CHAPTER XXV."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
