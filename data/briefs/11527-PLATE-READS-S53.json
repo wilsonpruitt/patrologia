@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S53, C1 Benjamin major, chunks 0031-0037. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c1/u0196 (by eye at parts of c0147, c0149, c0153, c0155; elsewhere its OCR at the doubtful words)",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0141D",
+      "to": "0142D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0141",
+      "source": "s262 c0141.png read by eye against our Latin, word by word",
+      "found": "From CAPUT VIII only; the rest is S52's. Letter for letter. LXXXII with its stop. No foot note."
+    },
+    {
+      "from": "0143A",
+      "to": "0144D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0143",
+      "source": "s262 c0143.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. cuique; claritas dignitatem; divinum simile; II Cor. XVIII. No foot note."
+    },
+    {
+      "from": "0145A",
+      "to": "0146D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0145",
+      "source": "s262 c0145.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. CAPUT X at the top of the A band; quod id, quod; adventum metuit, no non; Sabaoth quaestionibus. No foot note."
+    },
+    {
+      "from": "0147A",
+      "to": "0148D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0147",
+      "source": "s262 c0147.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. instrumenti; quando in quod; praeceptae; per id, quo; pereuntem; I Cor. III; exeunte eximus; dicimus (dici-|mus over the line end, plain). No foot note."
+    },
+    {
+      "from": "0149A",
+      "to": "0150D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0149",
+      "source": "s262 c0149.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. ingratae, Quid; obsecro; quid; vo-|luisti, enlarged: v. No foot note."
+    },
+    {
+      "from": "0151A",
+      "to": "0152D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0151",
+      "source": "s262 c0151.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. modo in altera with no first member; ejiciendum turbam. No foot note."
+    },
+    {
+      "from": "0153A",
+      "to": "0154D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0153",
+      "source": "s262 c0153.png read by eye against our Latin, word by word",
+      "found": "Letter for letter but one: head of CAPUT XVI is Quam with a worn a, enlarged (our file Quum; 1880 Quam). inhaerere; digeritur. No foot note."
+    },
+    {
+      "from": "0155A",
+      "to": "0156D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0155",
+      "source": "s262 c0155.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. (Joan. XV) without a stop; bibunt imo; hoc mentis; ad primum contemplationis genus; omne bonum bonum. No foot note."
+    },
+    {
+      "from": "0157A",
+      "to": "0158A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0157",
+      "source": "s262 c0157.png read by eye against our Latin, word by word",
+      "found": "To the end of CAPUT XVII; the rest is S54's. Letter for letter. Jac. V; et posse bonum with no comma. No foot note."
+    }
+  ]
+}

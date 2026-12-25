@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S54, C1 Benjamin major, chunks 0038-0043. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c1/u0196 only at the doubtful words (crops by eye at 0160C-D, 0162C, 0163C, 0165C, 0166C, 0168D, 0169A, 0172A-B; elsewhere its OCR)",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0158A",
+      "to": "0158D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0157",
+      "source": "s262 c0157.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Right column from CAPUT XVIII; the rest is S53's. Letter for letter. (Jac. v) as printed. No foot note."
+    },
+    {
+      "from": "0159A",
+      "to": "0160D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0159",
+      "source": "s262 c0159.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. asseremus; Quod multi ... quam multi; vere Trinitatis; ad utroque. The right edge of s262 is cut close; every line end could be read. No foot note."
+    },
+    {
+      "from": "0161A",
+      "to": "0162D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0161",
+      "source": "s262 c0161.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. ab illo quae; rationis similitudinem; primis cherubin; rationalem trahit; Quomodo igitur ... accepit with a stop; Flius. No foot note."
+    },
+    {
+      "from": "0163A",
+      "to": "0164D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0163",
+      "source": "s262 c0163.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. Deum consideret (over a line end); per tertium; per desuper; admirationis speculum; transit apte without a comma. No foot note."
+    },
+    {
+      "from": "0165A",
+      "to": "0166D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0165",
+      "source": "s262 c0165.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. tegit with a worn t; cum nube illuminatae; qui unum idemque ... cui solus; head: tam quasi (enlarged). No foot note."
+    },
+    {
+      "from": "0167A",
+      "to": "0168D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0167",
+      "source": "s262 c0167.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter but Bescleel: a worn e (patch). LIBER QUINTUS mid-page, full width; no foot note there. No foot note."
+    },
+    {
+      "from": "0169A",
+      "to": "0170D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0169",
+      "source": "s262 c0169.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "Letter for letter. domum Dei; instructionem reddere; meipsum; Gen. XLIII; Dan. VIII. No foot note."
+    },
+    {
+      "from": "0171A",
+      "to": "0172D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0171",
+      "source": "s262 c0171.png read by eye against our Latin, word by word, corner numbers first",
+      "found": "As far as the end of CAPUT III. Letter for letter. Statue tibi in speculam; in hoc longinquum; mittite. No foot note."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Sister work: *Benjamin minor* 11528 (live, ours), GLOSSARY § R6: its words for 
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.415 | S48 .66 S49 .32 S50 .40 S51 .34 | | | 2.13 |
+| 0.415 | S48 .66 S49 .32 S50 .40 S51 .34 S52 .37 S53 .43 S54 .42 | | | 3.35 |
 
 - **SETUP, first pass DONE** (Sonnet, 0.295M; `SETUP.md`): 55 chunks, nine stints S48-S56, no foot notes or figures, 9 patches, 253 of 617 flags viewed; only 44 of 140 columns line by line. RULINGs YES. **Second pass (Sonnet, `SETUP2-BRIEF.md`; the other 96 columns): RUNNING.** Terms fixed in `WORK-NOTES.md`.
 - Plan: S48 alone (it settles the vocabulary); then S49, S50, S51; then S52, S53, S54; then S55, S56.
@@ -15,4 +15,8 @@ Sister work: *Benjamin minor* 11528 (live, ours), GLOSSARY § R6: its words for 
 - **S49 DONE** (0.32M; 0006-0011; 8 `[sic:]`, 6 `[cj:]`, 1 `[d:]`). Coordinator read 0009 (ch. X) and 0010 against the Latin: right, no negative lost. Markers CONFIRMED; 0090D changed to *dedocetur* (one letter from the print). 0088A kept. 0083C crux only.
 - **S50 DONE** (0.40M; 0012-0017; 15 `[sic:]`, 3 `[cj:]`). Coordinator read 0014 (most) and 0016: right, corners and rings plain, no negative lost. Markers CONFIRMED; 0105B *poenae* made `[cj:]`; 0106D crux only. 0098A locator stands for Ps 40.
 - **S51 DONE** (0.34M; 0018-0024; 3 `[sic:]`, 9 `[cj:]`). Coordinator read 0020 and 0022: right; one slip mended (0117C *neque eo desiderio fertur*). Markers CONFIRMED (0123C *rarae* kept: the same misprint as 0081B). 0110C crux only.
-- **S52, S53, S54 RUNNING.**
+- **S52 DONE** (0.37M; 0025-0030; 6 `[sic:]`, 5 `[cj:]`). Coordinator read 0025 (most) and 0029: right, *supra / praeter* apart throughout, no negative lost. Markers CONFIRMED (0127A as 0109B; 0138D *ab infimis* by the sense). Mended stops 0132B, 0136B: crux enough. *aspirans* "that breathes upon us" YES.
+- **S53 DONE** (0.43M; 0031-0037; 3 `[sic:]`, 6 `[cj:]`, 1 `[d:]`). Coordinator read 0032 and 0034: right, lively, no negative lost. Markers CONFIRMED (0146B *non metuit*, 0156C *quintum* kept). Isa 28 "send word, send word again" YES. 0147D *praeceptae* crux only.
+- **S54 DONE** (0.42M; 0038-0043; 5 `[sic:]`, 7 `[cj:]`, 1 `[var:]`). Coordinator read 0038 and 0043: right, *alius / aliud* kept, the three manners plain, no negative lost. Markers CONFIRMED. 0166C head "now", crux; 0162B question, crux; 0170B crux.
+- For the harmoniser: **Jas 1:17 one wording, that of the live 11530: "no change, nor overshadowing of vicissitude"** (0138B, 0157A, 0158C); 2 Cor 3:18 "from brightness to brightness" (0141C); *aestimatio* reckoning / estimation / appraising: one rule.
+- **S55, S56 RUNNING** (the last two).

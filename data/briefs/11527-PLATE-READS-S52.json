@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S52, C1 Benjamin major, chunks 0025-0030. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "none by eye; the OCR of u0196, g104 and cur at the marked and doubtful places only",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0125B",
+      "to": "0126D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0125",
+      "source": "s262 c0125.png read by eye against our Latin, word by word",
+      "found": "From CAPUT XVI. Letter for letter. ad inchoationem; quid ex Dei munere sumus. No foot note."
+    },
+    {
+      "from": "0127A",
+      "to": "0128D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0127",
+      "source": "s262 c0127.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. per eam multiplices; in caeterarum dimensionem; Sic utique sic. No foot note."
+    },
+    {
+      "from": "0129A",
+      "to": "0130D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0129",
+      "source": "s262 c0129.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. magnaliis; loca et temporis. Signature line only at the foot."
+    },
+    {
+      "from": "0131A",
+      "to": "0132D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0131",
+      "source": "s262 c0131.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. moderata ex intentione bona, agitur; stop after manicis ferreis. No foot note."
+    },
+    {
+      "from": "0133A",
+      "to": "0134D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0133",
+      "source": "s262 c0133.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. Spirius; quasi citharoedo. No foot note."
+    },
+    {
+      "from": "0135A",
+      "to": "0136D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0135",
+      "source": "s262 c0135.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. pervia, infra; book head full width in mid-page. No foot note."
+    },
+    {
+      "from": "0137A",
+      "to": "0138D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0137",
+      "source": "s262 c0137.png read by eye against our Latin, word by word",
+      "found": "Letter for letter. cui hujus operis; a novissimis et notissimis. No foot note."
+    },
+    {
+      "from": "0139A",
+      "to": "0140D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0139",
+      "source": "s262 c0139.png read by eye against our Latin, word by word",
+      "found": "spiritalium (enlarged) where our file has spiritualium: pending patch. comparere; et | insuper mundanum. No foot note."
+    },
+    {
+      "from": "0141A",
+      "to": "0141D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0141",
+      "source": "s262 c0141.png read by eye against our Latin, word by word",
+      "found": "Left column to the end of CAPUT VII only; the rest is S53's. Letter for letter. operationem; Exod. XXVII. No foot note."
+    }
+  ]
+}
