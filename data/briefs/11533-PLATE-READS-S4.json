@@ -1,0 +1,28 @@
+{
+ "_note": "Stint-scoped plate reads for 11533, stint S4 (Victorine tier B). Merge into data/plate-reads.json works.11533.reads[].",
+ "series": "pl",
+ "volume": 196,
+ "scan": "raw/scans/victorine-b1/pl196-s262/",
+ "page_map": "PDF page = (odd column + 127) / 2 (s262, 1855)",
+ "second_witness": "raw/scans/victorine-b1/pl196-u0196/ (1880), PDF page = (odd column + 45) / 2",
+ "reads": [
+  {
+   "from": "1191D",
+   "to": "1192D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p659 | u0196 p618",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1191 / 1192 read. No foot notes. 1192D 'Nam in veniale dicitur' CONFIRMED on all copies; 'inquit' CONFIRMED."
+  },
+  {
+   "from": "1193A",
+   "to": "1194D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p660 | u0196 p619",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1193 / 1194 read. No foot notes. 1193C s262 'assertio' with the first s broken; our file 'a sertio' (patch). 1194C 'relinquit', 'quonam' CONFIRMED on s262. 1194D 'dici', 'tam mater quam pater' CONFIRMED; no point after 'assuescere' on s262, a gap in its place."
+  }
+ ]
+}

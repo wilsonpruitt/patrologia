@@ -1,0 +1,73 @@
+{
+ "_note": "Stint-scoped plate reads for 11538, stint S4 (Victorine tier B). Merge into data/plate-reads.json works.11538.reads[].",
+ "series": "pl",
+ "volume": 196,
+ "scan": "raw/scans/victorine-b1/pl196-s262/",
+ "page_map": "PDF page = (odd column + 127) / 2 (s262, 1855)",
+ "second_witness": "raw/scans/victorine-b1/pl196-u0196/ (1880), PDF page = (odd column + 45) / 2",
+ "reads": [
+  {
+   "from": "1195A",
+   "to": "1196D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p661 | u0196 p620",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1195 / 1196 read. No foot notes. 1195A 'infantia' CONFIRMED. 1195D s262 'foedant', blotted; our file 'fuedant' (patch). 1196A 'Quid nisi' CONFIRMED."
+  },
+  {
+   "from": "1197A",
+   "to": "1198D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p662 | u0196 p621",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1197 / 1198 read. No foot notes. 1197A 'muscis morientibus non praevalebit. Praevalet' CONFIRMED on both, with the full stop. 1198B 'capitibus', 1198C 'loco' CONFIRMED. 1198C s262 'infuniculis' as one word; 1880 'in funiculis'. Hos. 11:4 as printed CONFIRMED."
+  },
+  {
+   "from": "1199A",
+   "to": "1200D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p663 | u0196 p622",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1199 / 1200 read. No foot notes. 1199C s262 'dis imulare' with the s fallen out CONFIRMED; 1880 'dissimulare'. 1199D 'ex omni mente', 'dilexerunt te nimis', 1200A 'nihil desiderare', 1200B 'diligentibus te', 1200D 'patientem' CONFIRMED."
+  },
+  {
+   "from": "1201A",
+   "to": "1202D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p664 | u0196 p623",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1201 / 1202 read. No foot notes. 1201B 'quaedam non sint', 1201C 'patribus' CONFIRMED. 1201D 'nequibat,' with a comma, 1202A 'amantem': ours wrong (patches). 1202D 'incircumspecti' CONFIRMED (1880 'incircunspecti')."
+  },
+  {
+   "from": "1203A",
+   "to": "1204D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p665 | u0196 p624",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1203 / 1204 read. No foot notes. 1203A 'concessit' CONFIRMED on both. 1203B 'Vulnerasti me' CONFIRMED. 1204B 'solum unum' CONFIRMED on s262; 1880 'solum illum'. 1204B 'In manibus ardet', 'Paratus', 'Glutinum bonum est' CONFIRMED."
+  },
+  {
+   "from": "1205A",
+   "to": "1206D",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p666 | u0196 p625",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1205 / 1206 read. No foot notes. 1206B 'avelluntur' (worn), 1206C 'scoriam': ours wrong (patches). 1206C 'non ergo ducuntur' CONFIRMED."
+  },
+  {
+   "from": "1207A",
+   "to": "1208B",
+   "depth": "read",
+   "date": "2026-12-24",
+   "pages": "s262 p667 | u0196 p626",
+   "source": "s262 = raw/scans/victorine-b1/pl196-s262/c<odd col>.png (Petit-Montrouge 1855, PDF page = (odd col + 127)/2); u0196 = raw/scans/victorine-b1/pl196-u0196/c<odd col>.png (Garnier 1880, PDF page = (odd col + 45)/2); 300 dpi. Both copies, every page: s262 at full resolution by half columns, u0196 at full width; crops of g104 and cur at the sites named",
+   "found": "Corners 1207 / 1208 read. B6 ends on the upper half of the page, above the title of 11541. No foot notes. 1208A 'non libet', 'Dura', 'personarum divinarum qui', 1208B 'cum comparatione quidem' CONFIRMED on both."
+  }
+ ]
+}
