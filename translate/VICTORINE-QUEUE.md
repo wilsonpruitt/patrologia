@@ -19,6 +19,8 @@ of St Victor's (CLAUDE.md §8): bylines matter here.
 - Cost: ≈ 110–150K tokens per 1,000 words (Boethius tier C measured ≈ 111K; short works with dense notes ≈ 150K).
 - Calibrate each volume's page map at the printed corners; plate spot check at chunking; every page read by the stint.
 
+✅ **Tier A LIVE and ours, 2026-12-15.** ▶ **Tier B, first run (B1–B9): brief written 2026-12-24, `translate/victorine-b1/RUN.md`; awaits "which model, and go".**
+
 ## Tier A — the minor Victorines (42,544 words, ≈ 5–6M)
 | # | idno | work | PL col. | words | notes |
 |---|---|---|---|---|---|
