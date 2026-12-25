@@ -22,3 +22,6 @@
 
 ## After S36 (coordinator): binds S37, S38, S40
 - S36's names of the books and Fathers bind (usual English: Ezra, Joshua, Hosea). Werner of St Blasien (10602, PL 157) copies III.14: another control for passages he took from this work.
+
+## After S39 (coordinator): binds S38, S40
+- S39's table for Book VII binds: *decor* comeliness, *pulchritudo* beauty, *oblectamentum* enjoyment. Its markers CONFIRMED (*serratis*, *agitationibus*, *ira et*, *insensibili*); *pura / pauca* probable.

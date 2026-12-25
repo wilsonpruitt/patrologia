@@ -1,0 +1,73 @@
+{
+ "_note": "Stint S39, B18 Eruditio didascalica (Hugh), chunks 0024-0028. b54 = the 1854 printing, which our file follows; u0176, u176, g05 = the reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b9/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b9/u0176",
+ "page_map": "translate/victorine-b9/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0813D",
+   "to": "0814D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c813",
+   "source": "b54 c813.png read whole width by eye in six crops, corners 813/814; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin; u176, g05 not opened",
+   "found": "CAP. III to the end of 814, corners 813/814 (814 read). credimus (814C) plain. A detached stop after dicens (814C), as ours. Column 813 above CAP. III is S38's. No foot note."
+  },
+  {
+   "from": "0815A",
+   "to": "0816D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c815",
+   "source": "b54 c815.png read whole width by eye in six crops, corners 815/816; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin; u176, g05 not opened",
+   "found": "Letter for letter. adesse, constringant, citra (815C-D, a reader's query in the margin); tra-|cones; cogitationibus. No foot note."
+  },
+  {
+   "from": "0817A",
+   "to": "0818D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c817",
+   "source": "b54 c817.png read whole width by eye in six crops, corners 817/818; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin; u176, g05 not opened",
+   "found": "Letter for letter. ita et concupiscentia, per digitos pedum (817C); illae si with a space, joined by a reader's pen (817D). No foot note."
+  },
+  {
+   "from": "0819A",
+   "to": "0820D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c819",
+   "source": "b54 c819.png read whole width by eye in six crops, corners 819/820; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin; u176, g05 not opened",
+   "found": "Letter for letter. succerio twice; pura; psalmatio; ferratis enlarged. No foot note."
+  },
+  {
+   "from": "0821A",
+   "to": "0822D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c821",
+   "source": "b54 c821.png read whole width by eye in six crops, corners 821/822; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin; u176, g05 not opened",
+   "found": "Letter for letter. confideret (821C); Scripturarum (822D). No foot note."
+  },
+  {
+   "from": "0823A",
+   "to": "0824D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c823",
+   "source": "b54 c823.png read whole width by eye in six crops, corners 823/824; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin; u176, g05 not opened",
+   "found": "Letter for letter. The doubled sentence, struck out by a reader (823D); creaturarum, quae (824A); in sensibili (824C). No foot note."
+  },
+  {
+   "from": "0825A",
+   "to": "0826D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c825",
+   "source": "b54 c825.png read whole width by eye in six crops, corners 825/826; u0176 by eye at the cruxes, elsewhere by OCR run against our Latin; u176, g05 not opened",
+   "found": "To the end of CAP. XVIII, letter for letter. est; quia (825D), our file a comma: patch filed. Pater (826C). No foot note."
+  }
+ ]
+}
