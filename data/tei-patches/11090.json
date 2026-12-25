@@ -7,6 +7,62 @@
             "find": "<head>PROLOGUS.</head>",
             "replace": "<head type=\"book-title\">SOLILOQUIUM DE ARRHA ANIMAE.</head>\n        <head>PROLOGUS.</head>",
             "why": "PLATE p951/952 (u0176, g05, u176): the full-width title SOLILOQUIUM DE ARRHA ANIMÆ. stands above PROLOGUS.; the TEI has only the second heading (SOLILOQUIUM DE ARRHA ANIMAE. Interlocutores sunt homo et anima.) after the prologue, and keeps it."
+        },
+        {
+            "work": "11090",
+            "col": "0956B",
+            "find": "solum\nunicum. sed et unice",
+            "replace": "solum\nunicum, sed et unice",
+            "why": "PLATE. reprint. S2."
+        },
+        {
+            "work": "11090",
+            "col": "0959D",
+            "find": "vel cummuniter tecum",
+            "replace": "vel communiter tecum",
+            "why": "PLATE. reprint and PL 40.852. S2."
+        },
+        {
+            "work": "11090",
+            "col": "0962A",
+            "find": "illa praecoma ad",
+            "replace": "illa praeconia ad",
+            "why": "PLATE. non-word; reprint praeconia. S2."
+        },
+        {
+            "work": "11090",
+            "col": "0962C",
+            "find": "Pulcrha facta",
+            "replace": "Pulchra facta",
+            "why": "PLATE. reprint and PL 40.853. S2."
+        },
+        {
+            "work": "11090",
+            "col": "0964D",
+            "find": "sed chararitate",
+            "replace": "sed charitate",
+            "why": "PLATE. reprint, across the column break. S2."
+        },
+        {
+            "work": "11090",
+            "col": "0966B",
+            "find": "perlusa ab mensam",
+            "replace": "perfusa ab mensam",
+            "why": "PLATE. reprint perfusa; ab mensam is printed so. S2."
+        },
+        {
+            "work": "11090",
+            "col": "0967A",
+            "find": "gratiam vitutum",
+            "replace": "gratiam virtutum",
+            "why": "PLATE. reprint and PL 40.854. S2."
+        },
+        {
+            "work": "11090",
+            "col": "0968A",
+            "find": "Et fecisti promo omnia saepe cum",
+            "replace": "Et saepe cum",
+            "why": "PLATE. three reprint copies and PL 40.854 (Et saepe mihi cum) have no fecisti promo omnia; coordinator ruling (k); the crux keeps the words and the likely older form fecisti pro me omnia. S2."
         }
     ]
 }

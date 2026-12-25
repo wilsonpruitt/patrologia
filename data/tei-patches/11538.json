@@ -7,6 +7,41 @@
             "find": "<head>CAPUT PRIMUM. <hi>De insuperabilitate charitatis.</hi> </head>",
             "replace": "<head type=\"book-title\">TRACTATUS DE GRADIBUS CHARITATIS.</head>\n         <head>CAPUT PRIMUM. <hi>De insuperabilitate charitatis.</hi> </head>",
             "why": "PLATE p1195/1196 (s262, u0196, g104, cur; corners read): one line, TRACTATUS DE GRADIBUS CHARITATIS. above CAPUT PRIMUM; missing from the TEI."
+        },
+        {
+            "work": "11538",
+            "col": "1195D",
+            "find": "fuedant,",
+            "replace": "foedant,",
+            "why": "PLATE. clear on the three 1880 copies, blotted on s262. S4."
+        },
+        {
+            "work": "11538",
+            "col": "1201D",
+            "find": "nequibat.",
+            "replace": "nequibat,",
+            "why": "PLATE. all four copies. S4."
+        },
+        {
+            "work": "11538",
+            "col": "1202A",
+            "find": "carnalia a mantem",
+            "replace": "carnalia amantem",
+            "why": "PLATE. all four copies. S4."
+        },
+        {
+            "work": "11538",
+            "col": "1206B",
+            "find": "avellumur",
+            "replace": "avelluntur",
+            "why": "PLATE. worn on s262, clear in 1880; subject humani spiritus. S4."
+        },
+        {
+            "work": "11538",
+            "col": "1206C",
+            "find": "habet seoriam",
+            "replace": "habet scoriam",
+            "why": "PLATE. all four copies. S4."
         }
     ]
 }

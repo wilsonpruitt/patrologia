@@ -7,6 +7,13 @@
             "find": "<head>PROLOGUS.</head>",
             "replace": "<head type=\"book-title\">DE LAUDE CHARITATIS</head>\n        <head>PROLOGUS.</head>",
             "why": "PLATE p969/970 (u0176, g05, u176): the title DE LAUDE CHARITATIS (no full stop) stands above PROLOGUS. and is missing from the TEI; the second head DE LAUDE CHARITATIS. at 0971A (treatise proper) is in the TEI and is kept."
+        },
+        {
+            "work": "11077",
+            "col": "0975D",
+            "find": "Deus tecum est. et permanet",
+            "replace": "Deus tecum est, et permanet",
+            "why": "PLATE. stop; reprint has the comma. S1."
         }
     ]
 }

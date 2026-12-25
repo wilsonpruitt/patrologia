@@ -1,0 +1,19 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11071, applied by chunk-work.mjs BEFORE the transform. 2026-12-24 Victorine tier B, first run (translate/victorine-b1/RUN.md).",
+    "patches": [
+        {
+            "work": "11071",
+            "col": "0991A",
+            "find": "Seir in valle est aptitus",
+            "replace": "Seir in valle est appetitus",
+            "why": "PLATE. reprint; the two parallel members have appetitus. S1."
+        },
+        {
+            "work": "11071",
+            "col": "0993A",
+            "find": "perfidiam generate, ac deinde",
+            "replace": "perfidiam generat, ac deinde",
+            "why": "PLATE. reprint. S1."
+        }
+    ]
+}

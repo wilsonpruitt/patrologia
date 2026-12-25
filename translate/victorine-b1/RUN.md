@@ -82,3 +82,6 @@ The heaviest works on love go first, so that the glossary is made where the word
   (w) all 18 `[cj:]` stand; 1200A *nonnisi* is ours, and the crux gives PL 184's *non visa* beside it. (x) 1201B *et debito* / *non debito*, 1206C *noscat* / *nesciat*: the print construes: crux only. (y) 1203B stop read as a comma: accepted, with its crux. (z) *poenitentia* "penitence" in B1 too (u); the verb "repent" may stay if B7's "is penitent" and it are settled as one rule. *virtus* in B6: "virtue" where he plays on the word, else § R1.
   (aa) PL 184 is named in the About of B6; no plate read of it. B1's About: *veniale* is from *venia*, "pardon".
 - **Harmonise R2** (Opus; the five works, then all nine): RUNNING.
+- 2026-12-24, beside R2: 18 TEI patches merged into `data/tei-patches/` (each find string matches once; NOT yet re-chunked); plate reads of all nine spliced into `data/plate-reads.json`; nine DRAFT Abouts in `ABOUT-DRAFTS.json` (not yet in `data/work-about.json`).
+  ⬜ Found: Hugh's live bio ends "The present piece is a short exposition of the Magnificat", wrong on every other page of his; to drop with Wilson's OK.
+- **NEXT after R2:** coordinator reads the changes → re-chunk the seven patched works, stamp all nine, align → verify, plate-gate → blind reads A (Hugh) and B (Richard) → fixes → build.

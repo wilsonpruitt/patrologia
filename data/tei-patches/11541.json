@@ -7,6 +7,20 @@
             "find": "<head>De quatuor gradibus violentae charitatis</head>",
             "replace": "<head type=\"book-title\">TRACTATUS</head>\n<head type=\"book-title\">DE QUATUOR GRADIBUS VIOLENTAE CHARITATIS.</head>",
             "why": "PLATE p1207/1208 (s262, u0196, g104, cur): TRACTATUS / DE QUATUOR GRADIBUS VIOLENTÆ CHARITATIS. (AE ligature spelled AE as in the TEI), full width, mid-page; replaces the Corpus Corporum head, which echoes only the title."
+        },
+        {
+            "work": "11541",
+            "col": "1218B",
+            "find": "Aegyptii pareantque",
+            "replace": "Aegyptii pereantque",
+            "why": "PLATE. s262 and u0196. SENSE: perverse ways perish, not obey. S3."
+        },
+        {
+            "work": "11541",
+            "col": "1219B",
+            "find": "iterum iterum que fiduciam",
+            "replace": "iterum iterumque fiduciam",
+            "why": "PLATE. s262 and u0196. S3."
         }
     ]
 }

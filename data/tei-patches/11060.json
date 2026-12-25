@@ -7,6 +7,34 @@
             "find": "<head>CAP. I.-- <hi>Quaenam sint quinque septena in sacra Scriptura contenta.</hi> </head>",
             "replace": "<head type=\"book-title\">DE QUINQUE SEPTENIS SEU SEPTENARIIS</head>\n<head type=\"book-title\">OPUSCULUM</head>\n        <head>CAP. I.-- <hi>Quaenam sint quinque septena in sacra Scriptura contenta.</hi> </head>",
             "why": "PLATE p405/406 (g135, g37; corners 405/406 read): the full-width title DE QUINQUE SEPTENIS SEU SEPTENARIIS / OPUSCULUM (no full stops) stands above Cap. I and is missing from the TEI."
+        },
+        {
+            "work": "11060",
+            "col": "0407B",
+            "find": "amitiit: quia",
+            "replace": "amittit: quia",
+            "why": "PLATE. non-word; reprint amittit. S6."
+        },
+        {
+            "work": "11060",
+            "col": "0407C",
+            "find": "exorata subvemat",
+            "replace": "exorata subveniat",
+            "why": "PLATE. non-word; reprint and 11063 (0402C) subveniat. S6."
+        },
+        {
+            "work": "11060",
+            "col": "0409C",
+            "find": "mensuram neccessitatis",
+            "replace": "mensuram necessitatis",
+            "why": "PLATE. reprint and 11063 (0404C). S6."
+        },
+        {
+            "work": "11060",
+            "col": "0410C",
+            "find": "Accipe manusculum",
+            "replace": "Accipe munusculum",
+            "why": "PLATE. non-word; reprint munusculum. S6."
         }
     ]
 }

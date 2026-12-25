@@ -7,6 +7,13 @@
             "find": "poterat diei de peccato patris",
             "replace": "poterat dici de peccato patris",
             "why": "PLATE (PL196 1855 Petit-Montrouge printing, whose line breaks our TEI follows: Google s262; corners 1193/1194; and the three 1880 Garnier copies u0196, g104, cur): the line reads \"poterat dici de peccato patris\". Our TEI has the non-word diei. Digitisation slip; no [sic:]."
+        },
+        {
+            "work": "11533",
+            "col": "1193C",
+            "find": "Ecce, ut arbitror,\na sertio mea",
+            "replace": "Ecce, ut arbitror, assertio mea",
+            "why": "PLATE. s262 (first s broken to two specks), 1880 as-|sertio. S4."
         }
     ]
 }
