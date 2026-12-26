@@ -1,32 +1,64 @@
-"""lost_lines.py <idno> <scan dir> [cache dir]: OCR every page of the control scan line by line and look for each printed line in our Latin.
-A line whose letters are not found (best partial match < 0.62) is printed: either OCR rubbish, a running head, or a LINE LOST from our file."""
-import sys,re,glob,os,subprocess,difflib,json
-idno,sd=sys.argv[1:3]; R='/Users/wilsonpruitt/patrologia/'; cd=sys.argv[3] if len(sys.argv)>3 else sd+'/ocrlines'; os.makedirs(cd,exist_ok=True)
+"""lost_lines.py <idno> <scan dir> [--test N]: page by page, set the OCR of the printed columns (left, then right) letter by letter against our Latin
+for the same two columns, IN ORDER, and report every printed stretch of 11 letters or more that has nothing opposite it in our file.
+--test N: take N random printed lines out of our text first and say how many the check finds (do this once per run: a check that finds nothing proves nothing)."""
+import sys,re,glob,os,subprocess,difflib,random
+idno,sd=sys.argv[1:3]; R='/Users/wilsonpruitt/patrologia/'; cd=sd+'/ocrlines'; os.makedirs(cd,exist_ok=True)
+N=int(sys.argv[sys.argv.index('--test')+1]) if '--test' in sys.argv else 0
 def norm(s):
     s=s.lower().replace('æ','ae').replace('œ','oe').replace('j','i').replace('v','u'); return re.sub('[^a-z]','',s)
-txt=''
+C={}; cur=None
 for f in sorted(glob.glob(R+f'src/latin/{idno}/0*.md')):
-    t=open(f).read(); t=t[t.index('\n---',4)+4:]
-    txt+=re.sub(r'\[\d{4}[A-D]\]|⟦[^⟧]*⟧|\[n:|\*|#','',t)+'\n'
-T=norm(txt); G={}
-for i in range(len(T)-4): G.setdefault(T[i:i+5],[]).append(i)
-def best(l):
-    c={}
-    for i in range(len(l)-4):
-        for p in G.get(l[i:i+5],()): c[(p-i)//8]=c.get((p-i)//8,0)+1
-    b=0
-    for k in sorted(c,key=c.get,reverse=True)[:4]:
-        p=max(0,k*8-6); w=T[p:p+len(l)+20]; m=difflib.SequenceMatcher(None,l,w,autojunk=False); b=max(b,sum(x.size for x in m.get_matching_blocks() if x.size>1)/len(l))
-    return b
-for f in sorted(glob.glob(sd+'/c[0-9][0-9][0-9][0-9].png')):
+    t=open(f).read(); fm=t[:t.index('\n---',4)]; t=t[t.index('\n---',4)+4:]
+    if cur is None: m=re.search(r'colFirst: "?(\d+)',fm); cur=int(m[1]) if m else None
+    for part in re.split(r'(\[\d{4}[A-D]\])',re.sub(r'⟦[^⟧]*⟧|\[n:|\*|#|\(cont\.\)','',t)):
+        m=re.fullmatch(r'\[(\d{4})[A-D]\]',part)
+        if m: cur=int(m[1])
+        else: C[cur]=C.get(cur,'')+' '+part
+def words(f):
     n=os.path.basename(f)[:-4]; o=f'{cd}/{n}.tsv'
     if not os.path.exists(o): open(o,'w').write(subprocess.run(['tesseract',f,'-','-l','lat','tsv'],capture_output=True,text=True).stdout)
-    L={}
+    W=[]
     for r in open(o).read().splitlines()[1:]:
         t=r.split('\t')
-        if len(t)>11 and t[11].strip(): L.setdefault((t[2],t[3],t[4]),[]).append(t)
-    for k,ws in L.items():
-        s=' '.join(w[11] for w in ws); l=norm(s)
-        if len(l)<12: continue
-        b=best(l)
-        if b<0.62: print(n,'y',ws[0][7],'x',ws[0][6],f'{b:.2f}',s)
+        if len(t)>11 and t[11].strip(): x,y,w,h=map(int,t[6:10]); W.append((x,y,w,h,t[11]))
+    return W
+def cols(W):
+    x0=sorted(w[0] for w in W)[len(W)//50]; x1=sorted(w[0]+w[2] for w in W)[-len(W)//50-1]; mid=(x0+x1)/2
+    out=[]
+    for side in (0,1):
+        S=sorted((w for w in W if (w[0]+w[2]/2>mid)==bool(side) and len(norm(w[4]))>0 and not(abs(w[0]+w[2]/2-mid)<45 and len(w[4])<3)),key=lambda w:w[1]+w[3]/2); L=[]
+        for w in S:
+            c=w[1]+w[3]/2
+            if L and c-L[-1][0]<20: L[-1][1].append(w); L[-1][0]=(L[-1][0]*(len(L[-1][1])-1)+c)/len(L[-1][1])
+            else: L.append([c,[w]])
+        out.append([(c,' '.join(w[4] for w in sorted(ws))) for c,ws in L])
+    return out
+found=tot=hits=0; random.seed(5); pages=sorted(glob.glob(sd+'/c[0-9][0-9][0-9][0-9].png'))
+for f in pages:
+    n=int(os.path.basename(f)[1:5]); W=words(f)
+    if len(W)<60: continue
+    L=cols(W); O='';pos=[]
+    for side in (0,1):
+        for c,s in L[side]:
+            for ch in norm(s): pos.append((side,c,s)); O+=ch
+    T=norm(C.get(n,'')+' '+C.get(n+1,''))
+    if len(T)<200: continue
+    cutout=None
+    if N and random.random()<N/len(pages) and len(T)>1500:
+        i=random.randrange(300,len(T)-300); k=random.choice((18,38,42)); cutout=T[i:i+k]; T=T[:i]+T[i+k:]; tot+=1
+    m=difflib.SequenceMatcher(None,O,T,autojunk=False); B=[b for b in m.get_matching_blocks() if b.size>=4 or b.size==0]
+    a=b=0; rep=[]
+    for x in B:
+        ga,gb=x.a-a,x.b-b
+        if ga-gb>=11: rep.append((ga-gb,a,x.a))
+        a,b=x.a+x.size,x.b+x.size
+    for d,i,j in rep:
+        q=O[i:j]
+        if re.search('richard|uictoris|exeget|apocalyps|libr?i? ?septem|patrol|hugonis|dogmat|opusc|summasent|tractat',q) and pos[i][1]<330: continue
+        ok=cutout and difflib.SequenceMatcher(None,q,cutout,autojunk=False).find_longest_match(0,len(q),0,len(cutout)).size>=6
+        if ok: found+=1; cutout=None; continue
+        hits+=1; s=[]; 
+        for p in pos[i:j]:
+            if not s or s[-1]!=p: s.append(p)
+        print(f'c{n:04d}','LR'[pos[i][0]],'y',int(pos[i][1]),'+%d'%d,q[:70],' || ',s[len(s)//2][2][:80])
+print('reported',hits,('| test: %d of %d removed stretches found'%(found,tot)) if N else '')

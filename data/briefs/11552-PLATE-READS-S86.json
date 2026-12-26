@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S86, C4 In Apocalypsim Joannis, chunks 0061-0066. s262 = the 1855 printing, which our file follows; u0196, g104, cur = one 1880 resetting, by OCR for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0844B",
+      "to": "0844D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0843 (right column, from Chapter II)",
+      "source": "s262 c0843 (right column, from Chapter II) read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees with our file, last line too. No foot note."
+    },
+    {
+      "from": "0845A",
+      "to": "0846D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0845",
+      "source": "s262 c0845 read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees. quod non notum, minores sancti, et majores plain. No foot note."
+    },
+    {
+      "from": "0847A",
+      "to": "0848D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0847",
+      "source": "s262 c0847 read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees. cur subinfertur, vox ejus, egentes plain. No foot note."
+    },
+    {
+      "from": "0849A",
+      "to": "0850D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0849",
+      "source": "s262 c0849 read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees; 0850B a lone E at the line end (Et, already patched). No foot note."
+    },
+    {
+      "from": "0851A",
+      "to": "0852D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0851",
+      "source": "s262 c0851 read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees. mirabilia, malignos spiritus homines, conantur without infinitive, adimadver-/tendum plain. No foot note."
+    },
+    {
+      "from": "0853A",
+      "to": "0854D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0853",
+      "source": "s262 c0853 read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees; stop after mille anni 0854D plain. No foot note."
+    },
+    {
+      "from": "0855A",
+      "to": "0856D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0855",
+      "source": "s262 c0855 read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees. Non enim has, vel illas plain. No foot note."
+    },
+    {
+      "from": "0857A",
+      "to": "0858D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0857",
+      "source": "s262 c0857 read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees. ordinatum, moralem plain; Book VII head full width mid-page. No foot note."
+    },
+    {
+      "from": "0859A",
+      "to": "0859B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0859 (left column, to Chapter I)",
+      "source": "s262 c0859 (left column, to Chapter I) read by eye at native size in views of a third of a column, corners read, against our file",
+      "found": "agrees. roborati plain. No foot note."
+    }
+  ]
+}

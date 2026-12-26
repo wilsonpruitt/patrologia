@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S85, C4 In Apocalypsim Joannis, chunks 0055-0060. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and script for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0828A",
+      "to": "0828D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0827 (right column, and the foot of the left from the head of Chapter VIII)",
+      "source": "s262 c0827.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "libertus, Dei omnipotentis plain; latosos, fidelinm filled letters. Our file agrees. No foot note."
+    },
+    {
+      "from": "0829A",
+      "to": "0830D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0829",
+      "source": "s262 c0829.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "'alii convertentur ad deteriora' plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0831A",
+      "to": "0832D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0831",
+      "source": "s262 c0831.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "impli, raproborum worn letters; Babyloniae plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0833A",
+      "to": "0834D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0833",
+      "source": "s262 c0833.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "'cum eo' plain; left edge read in a separate strip. Our file agrees. No foot note."
+    },
+    {
+      "from": "0835A",
+      "to": "0836D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0835",
+      "source": "s262 c0835.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "'septem cornuum', 'et bestiam' plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0837A",
+      "to": "0838D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0837",
+      "source": "s262 c0837.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "'qu s' with a letter lost (838C), enlarged: the gap is as wide as an o; pending patch quis > quos. Else our file agrees. No foot note."
+    },
+    {
+      "from": "0839A",
+      "to": "0840D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0839",
+      "source": "s262 c0839.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "'affectum' plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0841A",
+      "to": "0842D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0841",
+      "source": "s262 c0841.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "'designantur' plain; last word of 0842 'una', filled, enlarged: pending patch. Else our file agrees. No foot note."
+    },
+    {
+      "from": "0843A",
+      "to": "0844B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0843 (right column to the head of Chapter II)",
+      "source": "s262 c0843.png read by eye in half-page views (both columns, about 0.84 of native size), corners read, against our file",
+      "found": "'naturae', 'terrae negotiatores', 'superatio' plain. Our file agrees. No foot note."
+    }
+  ]
+}
