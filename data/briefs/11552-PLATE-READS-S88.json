@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S88, C4 In Apocalypsim Joannis, chunks 0074-0078, to the end of the work. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0875B",
+      "to": "0876D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0875 (left column from CAPUT VII; right column)",
+      "source": "s262 c0875.png read by eye at native size in half-column views, corners and foot read, against our file",
+      "found": "0875C 'resistendo'; 0876C 'a suo, perfectione sui'; 0876D 'in illo'. Our file agrees. No foot note; no line missing at either foot."
+    },
+    {
+      "from": "0877A",
+      "to": "0878D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0877",
+      "source": "s262 c0877.png read by eye at native size in half-column views, corners and foot read, against our file",
+      "found": "0877C 'auctoritate triplici auctoritate, videlicet'. Our file agrees. No foot note; no line missing at either foot."
+    },
+    {
+      "from": "0879A",
+      "to": "0880D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0879",
+      "source": "s262 c0879.png read by eye at native size in half-column views, corners and foot read, against our file",
+      "found": "0880A 'minus obscure'; 0880B 'non designando'; 0880C 'illa tam' split in mid-line, 'pro/priam' over the line end without hyphen (patch). Else our file agrees. No foot note; no line missing at either foot."
+    },
+    {
+      "from": "0881A",
+      "to": "0882D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0881",
+      "source": "s262 c0881.png read by eye at native size in half-column views, corners and foot read, against our file",
+      "found": "0881A 'quia ei potestas', enlarged 4x: our file has 'et' (patch). 0881C 'volueris'; 0881D 'omnes fere'; 0882D 'sponsus'. Else our file agrees. No foot note; no line missing at either foot."
+    },
+    {
+      "from": "0883A",
+      "to": "0884D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0883",
+      "source": "s262 c0883.png read by eye at native size in half-column views, corners and foot read, against our file",
+      "found": "0884A no closing guillemet; 0884C 'ut sit particeps', 'Si multi'; 0884D 'lumen'. Our file agrees. No foot note; no line missing at either foot."
+    },
+    {
+      "from": "0885A",
+      "to": "0886D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0885",
+      "source": "s262 c0885.png read by eye at native size in half-column views, corners and foot read, against our file",
+      "found": "0886A 'Tbyatirae'; 0886B 'descendit: primum'; 0886C 'quia ab ipsis'. Our file agrees save Thyatirae, kept. No foot note; no line missing at either foot."
+    },
+    {
+      "from": "0887A",
+      "to": "0888B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0887 (both columns to the rule; the title of the next work below it is not ours)",
+      "source": "s262 c0887.png read by eye at native size in half-column views, corners and foot read, against our file",
+      "found": "Our file agrees. The work ends 0888B. No foot note; no line missing at either foot."
+    }
+  ]
+}

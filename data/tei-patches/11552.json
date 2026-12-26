@@ -315,6 +315,20 @@
    "find": "daemones, quis\neadem",
    "replace": "daemones, quos\neadem",
    "why": "S85 s262: 'qu s', the letter lost, the gap the width of an o; the sentence needs quos"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0880C",
+   "find": "adhuc ad pro\npriam eorum",
+   "replace": "adhuc ad propriam\neorum",
+   "why": "S88 s262: one word broken at the line end, the hyphen not printed"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0881A",
+   "find": "quia et\npotestas, et ipsi",
+   "replace": "quia ei\npotestas, et ipsi",
+   "why": "S88 s262 enlarged: ei; u0196 ei"
   }
  ]
 }

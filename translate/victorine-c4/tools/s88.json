@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0880C",
+  "chunk": "0075",
+  "tei_find": "adhuc ad pro\npriam eorum",
+  "tei_replace": "adhuc ad propriam\neorum",
+  "chunk_find": "ad pro priam eorum",
+  "chunk_replace": "ad propriam eorum",
+  "why": "s262: one word broken at the line end, the hyphen not printed"
+ },
+ {
+  "col": "0881A",
+  "chunk": "0076",
+  "tei_find": "quia et\npotestas, et ipsi",
+  "tei_replace": "quia ei\npotestas, et ipsi",
+  "chunk_find": "quia et potestas, et ipsi",
+  "chunk_replace": "quia ei potestas, et ipsi",
+  "why": "s262 enlarged: ei; u0196 ei"
+ }
+]
