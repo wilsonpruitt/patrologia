@@ -129,3 +129,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S109 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S109.md` bind** S110, S111 (the words of marriage; simony; who speaks in ch. VI: the sinner's prayer 492A-493A). *sancire* sanction beside *ratum* ratified · *sociare* join in fellowship · *conscientia aliena* the knowledge of others. Markers CONFIRMED (491C the least sure). Wrong locators more: 481C (I Cor. I), 481C (Gen. II), 487D (I Cor. XI).
+
+## After S110 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S110.md` bind** (Paul's privilege: *dimittere* put away, *discedere* depart, *relinquere* leave, *deserere* forsake, *derelinquere* abandon). "An injury done to the Creator dissolves the right of matrimony." Markers CONFIRMED (508D *se infideli*, 504B the least sure). 503A, 499A crux only.
+- 508D: Migne's own brackets, "[by the believer]": check on the built page.

@@ -1603,6 +1603,13 @@
    "find": "ad nuptia\nintroibit",
    "replace": "ad nuptias\nintroibit",
    "why": "S107 b54 line end lost, as above (coordinator)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0502B",
+   "find": "et permissione. Ecclesiam",
+   "replace": "et permissione, Ecclesiam",
+   "why": "S110 b54 enlarged: tail; 1879 comma (S110)"
   }
  ]
 }
