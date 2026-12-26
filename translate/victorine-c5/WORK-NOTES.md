@@ -133,3 +133,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S110 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S110.md` bind** (Paul's privilege: *dimittere* put away, *discedere* depart, *relinquere* leave, *deserere* forsake, *derelinquere* abandon). "An injury done to the Creator dissolves the right of matrimony." Markers CONFIRMED (508D *se infideli*, 504B the least sure). 503A, 499A crux only.
 - 508D: Migne's own brackets, "[by the believer]": check on the built page.
+
+## After S111 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S111.md` bind** S112 (vows): *votum* vow · *commutatio* exchange · *recompensatio* compensation · *reddere* render · *spondere* pledge · *propositum* purpose · the degrees of kindred, the names of the side line in Latin. Markers CONFIRMED (520D the least sure). 510D, 511C, 512A, 515A crux only.

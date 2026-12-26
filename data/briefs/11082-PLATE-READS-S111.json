@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S111, Victorine C5, De sacramentis, chunks 0128-0133. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0509B",
+      "to": "0510D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0509",
+      "source": "b54 c0509.png read by eye in half-columns, both columns, corners and last lines",
+      "found": "0509B-0510D letter for letter; 509D fugiunt plain. No foot note."
+    },
+    {
+      "from": "0511A",
+      "to": "0512D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0511",
+      "source": "b54 c0511.png read by eye in half-columns, both columns, corners and last lines; u176 lower right half beside it",
+      "found": "Letter for letter. 512C siquiden plain. No foot note."
+    },
+    {
+      "from": "0513A",
+      "to": "0514D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0513",
+      "source": "b54 c0513.png read by eye in half-columns, both columns, corners and last lines; u176 whole page beside it",
+      "found": "513D 'ae ara-|dibus', no stop after diversa; 514A comma after sororisque, as ours. Greek letters agree, accents not settled. No difference. No foot note."
+    },
+    {
+      "from": "0515A",
+      "to": "0516D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0515",
+      "source": "b54 c0515.png read by eye in half-columns, both columns, corners and last lines; u176 whole page beside it",
+      "found": "One difference: 'misceantur, sicut' with a comma and a small letter (1879 the same), pending. (Cap. 37. unclosed. No foot note."
+    },
+    {
+      "from": "0517A",
+      "to": "0518D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0517",
+      "source": "b54 c0517.png read by eye in half-columns, both columns, corners and last lines; u176 whole page beside it",
+      "found": "517A a speck after alterius, not a stop. 518B jud c mus: two vowels have not printed, the second gap has the width of an a; pending. 518C filium worn. mucltetur plain. No foot note."
+    },
+    {
+      "from": "0519A",
+      "to": "0520D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0519",
+      "source": "b54 c0519.png read by eye in half-columns, both columns, corners and last lines; u176 whole page beside it",
+      "found": "Letter for letter. No foot note."
+    },
+    {
+      "from": "0521A",
+      "to": "0522D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0521",
+      "source": "b54 c0521.png read by eye in half-columns, both columns, corners and last lines; u176 whole page beside it",
+      "found": "Letter for letter; head of ch. V 'aa-|mittat'. No foot note."
+    },
+    {
+      "from": "0523A",
+      "to": "0523B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0523",
+      "source": "b54 c0523.png read by eye in half-columns, both columns, corners and last lines",
+      "found": "Down to CAP. VI: letter for letter. zabolo plain; no stop after recompensatio. No foot note."
+    }
+  ]
+}

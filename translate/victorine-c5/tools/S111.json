@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0515A",
+  "chunk": "0130",
+  "tei_find": "misceantur. Sicut experimento",
+  "tei_replace": "misceantur, sicut experimento",
+  "chunk_find": "misceantur. Sicut experimento",
+  "chunk_replace": "misceantur, sicut experimento",
+  "why": "b54, 1879: comma, small s (S111)"
+ },
+ {
+  "col": "0518B",
+  "chunk": "0131",
+  "tei_find": "separandos eos esse judicimus",
+  "tei_replace": "separandos eos esse judicamus",
+  "chunk_find": "separandos eos esse judicimus",
+  "chunk_replace": "separandos eos esse judicamus",
+  "why": "b54: two vowels not printed, the second gap wide as an a; 1879 judicamus (S111)"
+ }
+]
