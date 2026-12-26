@@ -1,0 +1,4 @@
+// Preview server for the redesign draft: sketch/next over site/. Usage: node scripts/preview-next.mjs [port]
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const R = path.join(import.meta.dirname, '..'), T = { html: 'text/html; charset=utf-8', css: 'text/css', js: 'text/javascript', json: 'application/json', png: 'image/png', svg: 'image/svg+xml' };
+http.createServer((q, s) => { let p = path.normalize(decodeURIComponent(q.url.split('?')[0])); if (p.endsWith('/')) p += 'index.html'; for (const d of ['sketch/next', 'site']) { const f = path.join(R, d, p); if (f.startsWith(path.join(R, d)) && fs.existsSync(f) && fs.statSync(f).isFile()) { s.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream' }); return fs.createReadStream(f).pipe(s); } } s.writeHead(404); s.end('404'); }).listen(+(process.argv[2] || 8938), '127.0.0.1');

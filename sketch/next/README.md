@@ -1,0 +1,6 @@
+# Schools redesign, first version (2026-12-26). NOT live
+Asked for by Wilson 2026-12-26: a page for the Victorines that maps people and texts and clears up the disputed ones; the landing without the stream of recent works (he likes the hero); a way in by figure or school.
+- Build: `node scripts/build-schools-draft.mjs` (writes only here). Look: `node scripts/preview-next.mjs` -> http://127.0.0.1:8938/
+- Text and attributions: `data/schools.draft.json`. Every authorship claim needs a line in `translate/victorine-*/ATTRIBUTION.md` or `translate/victorine-d/PLAN.md`.
+- **Idea:** every school is drawn from an image in its own books. Victorines: Hugh's ark (11073; the nests, 11072 at 628A, hold the disputed texts). Maximus: five divisions (Ambigua). Boethius: the ladder on Philosophy's robe. Eriugena: going out and return. Dionysius: three threes. Gloss: its page. Song: the enclosed garden. Palestine: Moschus's Meadow.
+- **Not done:** English titles outside the Victorines and Maximus; groupings and lead text for five schools; full map pages for the other seven; a page for each single figure (names in A-Z still go to /authors/); social-preview images; Boethius's doubtful works sorted (`translate/BOETHIUS-ATTRIBUTION.md`); the lead lines are drafts for Wilson to read; dark mode; preflight and build-site wiring.
