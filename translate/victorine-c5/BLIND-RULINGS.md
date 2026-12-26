@@ -14,3 +14,14 @@ YES = apply the replacement of the report as it stands (keep every `[column]` ma
 - **0159 583C *etsi / et si*:** English "and, if no other way is given", no marker (a word division; crux).
 - **NO, crux only:** 0135 527C *effectus* · 0147 556A · 0166 602D · 0169 609B · no `[ed:]` at 0162 (*Si viventis* is Gregory: crux; the About warns the reader).
 - **H, ten hard sentences: YES, all,** checked again against the Latin.
+
+## A (`data/briefs/VICC5-BLIND-READ-A.md`)
+- **English, all YES:** 0030 258A (a) and (b) · 0006 192D "the corporeal / the spiritual" · 0014 213A · 0010 203A · 0012 205C · 0041 286B "likewise" · 0028 249D (gloss).
+- **0021 234A *ad se*:** YES to the reciprocal sense, both places, as the report has it ("in regard to one another", "each of the other"); no marker; the crux says why.
+- **New markers, YES:** 0014 212A *et qui non scit* · 0014 213D *quod sunt* · 0019 228B *aliud* · 0023 239D *sive his* (gloss "nor have") · 0027 249B *conciperet* · 0009 198B *rursum* · 0036 273C *surgit* (the marker of S95 put back: an independent reader came to it alone).
+- **Bare letters: English changed, NO marker, crux:** 0006 190C "as I judge" · 0009 198B "judges" · 0030 257C "the rational will" · 0022 236A "because this was done" · 0025 244B "that this good should be" · 0026 245C "These things we have said".
+- **NO, crux only:** 0004, 0005 187C, 0012 207C, 0017 221C, 0029 254B.
+- **F, ten hard sentences: YES, all,** checked again against the Latin.
+
+## How the fixes are applied (all four)
+One agent, exact replacements, in the order of the chunks. Before each: the Latin sentence. After each: columns, notes, italics, paragraphs unchanged. A `[cj:]`: its printed words stand unbroken in the Latin chunk; its gloss can stand in the place of the English words before it. Then, over the whole work: "afterward" > "afterwards"; heads: *modis* "manners" in I.5.XXVIII and II.2.VIII, *supradictorum* "the things said above" in I.10.VIII and II.5.III (chunk heads and tables; `tools/tables.py` must end "0 to look at"); `verify-english.mjs 11082`.
