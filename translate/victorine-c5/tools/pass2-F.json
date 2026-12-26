@@ -61,5 +61,14 @@
   "chunk_find": "Haec apostolica resurrectionem",
   "chunk_replace": "Haec verba apostolica resurrectionem",
   "why": "b54 sheet 599, col 600D (right column, last line, enlarged x3): \"Hæc verba apostolica resurrec-\" and the next column opens \"tionem mortuorum futuram\": the word VERBA stands between Haec and apostolica on the plate; ours lost it."
+ },
+ {
+  "col": "0603C",
+  "chunk": "0167",
+  "tei_find": "utrum\ncapili ad capillos",
+  "tei_replace": "utrum\ncapilli ad capillos",
+  "chunk_find": "capili ad capillos",
+  "chunk_replace": "capilli ad capillos",
+  "why": "b54 sheet 603, col 603C (left column, bottom third, enlarged x3.5): \"utrum / capilli ad capillos redeant, an ungues ad ungues\": two l after the i (c-a-p-i-l-l-i), as in capillos beside it; ours lost one l (\"capili\", a non-word)."
  }
 ]
