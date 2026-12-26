@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S68, C3 Adnotationes mysticae in Psalmos, chunks 0003-0007. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c3/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c3/u0196, g104, cur (OCR of single words; c0285 g104 in part by eye)",
+  "page_map": "translate/victorine-c3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0277A",
+      "to": "0278D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0277",
+      "source": "s262 c0277.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+      "found": "No difference. 0277C non tam amant quam tolerant plain; 0278A-D refrain with and without ego as in our file. Our file agrees with s262. No foot note."
+    },
+    {
+      "from": "0279A",
+      "to": "0280D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0279",
+      "source": "s262 c0279.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+      "found": "quantum plain three times (0279D), 1880 the same; no stop after de misericordia tua; Placuit, inquam, mihi (0280B) plain; non introivi (0280D) plain. FLAGS F084-F089 noise. Our file agrees with s262. No foot note."
+    },
+    {
+      "from": "0281A",
+      "to": "0282D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0281",
+      "source": "s262 c0281.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+      "found": "quam pium tam bonum est (0281B) plain; cum consilio vanitatis (0281D, 0282B) plain; quasi quemdam plain; no stop after recipio (0282C). FLAGS F091-F099 noise. Our file agrees with s262. No foot note."
+    },
+    {
+      "from": "0283A",
+      "to": "0284D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0283",
+      "source": "s262 c0283.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+      "found": "interne quietis (0283A), inter portam (0283C), Quonam (0284A; 1880 Quoniam), non jam cum facile (0284B, c plain), redarguet (0284C), Figunt (0284D), audivi ecclesiam (0284D) plain; malignantium with a comma before Sed (0284B, enlarged); no stop after sedebo (0284D, enlarged). FLAGS F101-F105 noise or 1880. Our file agrees with s262. No foot note."
+    },
+    {
+      "from": "0285A",
+      "to": "0286D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0285",
+      "source": "s262 c0285.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+      "found": "ab effectu meo (0285B) plain, enlarged; circo (0286B) plain, enlarged, 1880 cito (g104 seen); haedum anteactum and agnum agniculum immaculatum (0286C-D) plain, 1880 the same. FLAGS F110, F112 noise. Our file agrees with s262. No foot note."
+    },
+    {
+      "from": "0287A",
+      "to": "0288D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0287",
+      "source": "s262 c0287.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+      "found": "unamaliquam one word (0288D), 1880 two; colon after non studeant (0288B). FLAGS F115-F118 noise. Our file agrees with s262. No foot note."
+    },
+    {
+      "from": "0289A",
+      "to": "0290D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0289",
+      "source": "s262 c0289.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+      "found": "quamtum-|libet (0289B), tornitruo (0289C), in communem (0290C) plain; no comma between Deus and aliquando (0289D). FLAGS F122-F127 noise. Our file agrees with s262. No foot note."
+    },
+    {
+      "from": "0291A",
+      "to": "0291C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0291",
+      "source": "s262 c0291.png read whole by eye in enlarged halves, left column, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+      "found": "Left column only (0291A-D); the sheet is over-inked but legible throughout; no difference. Our file agrees with s262. No foot note."
+    }
+  ]
+}

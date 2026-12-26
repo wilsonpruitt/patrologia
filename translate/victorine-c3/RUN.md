@@ -6,12 +6,13 @@ Method, briefs and rules as C1 (same author, same volume): `translate/victorine-
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.53 + A | S67 .32 | | | |
+| 0.65 | S67 .32 S68 .34 | | | |
 
 - **SETUP, first pass DONE** (Sonnet, 0.22M; `SETUP.md`): 49 chunks, nine stints S67-S75, no notes or figures, 26 patches, 508 of 789 flags viewed; ⚠ only ONE sheet compared line by line. Order and numerals are the plate's; the head XXX stands over Ps. 4. RULINGs YES. **Second pass (two Sonnet agents, A cols 265-334, B cols 335-404): RUNNING.**
 - Plan: S67 alone; then S68 (settles Ps. 28), S71, S72; then S69, S70, S73; then S74, S75.
-- **S67 DONE** (0.32M; 0000-0002; 5 `[sic:]`, 1 `[cj:]`, 1 `[var:]`; 1 patch, 0273B *aestuanti*, also in pass2-A). Coordinator read 0002 against the Latin and 0001 in English: right, the voice good, no negative lost. Markers CONFIRMED. Terms YES (*fremere* roar, *formosus* fair, *fastidire* feel distaste, *saturari* be filled, *ebrietas* drunkenness, *hostis* enemy); "laugh to scorn" stays. 0274A the stray bracket: note only. **S68 RUNNING** (S71, S72 as the setup agents finish).
+- **S67 DONE** (0.32M; 0000-0002; 5 `[sic:]`, 1 `[cj:]`, 1 `[var:]`; 1 patch, 0273B *aestuanti*, also in pass2-A). Coordinator read 0002 against the Latin and 0001 in English: right, the voice good, no negative lost. Markers CONFIRMED. Terms YES (*fremere* roar, *formosus* fair, *fastidire* feel distaste, *saturari* be filled, *ebrietas* drunkenness, *hostis* enemy); "laugh to scorn" stays. 0274A the stray bracket: note only.
 - **SETUP pass 2, agent B DONE** (0.31M; cols 335-404, all 35 sheets; `SETUP2-B.md`): 4 patches applied (`tools/apply_rows.py`), 6 faults of the plate (`FLAGS2-B.tsv`), no notes. Coordinator saw 0344D, 0345B, 0349C: right. 0345B the plate prints *delicti sui faciem* (for *dilecti*): to S72.
 - **S72 RUNNING.**
 - **SETUP pass 2, agent A DONE** (cols 265-334, all 35 sheets; `SETUP2-A.md`): 4 patches applied (0296C *fortitudinem*, 0311D *inundasse*, 0329D *die*, 0273B), 11 faults of the plate (`FLAGS2-A.tsv`), no notes. Every column has now been compared with s262 line by line.
 - **S71 RUNNING.**
+- **S68 DONE** (0.34M; 0003-0007; 4 `[sic:]`, 9 `[cj:]`, 2 `[var:]`; no patch). Coordinator read 0005 whole and half of 0007: right, no negative lost. Markers CONFIRMED (0281B by the sense). *cervus* stag, 28:10 "makes one dwell in the flood", *cum consilio vanitatis* "counsel": YES. **S69 RUNNING.**

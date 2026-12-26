@@ -38,3 +38,8 @@ S67 title, Ps. 2 (kings, thoughts, laughing to scorn), Ps. 4 (sleep, peace) · S
 - **The three tables at the head of `src/english/11526/cruces-S67.md` bind** (title, heads, how a verse is set; terms; how the balanced members and rhymes are handled). Read chunks 0001 and 0002 in English for the voice: that is the sound I want.
 - RULED: *fremere* roar · *formosus, formositas* fair, fair form · *fastidire* feel distaste · *saturari, saturitas* be filled, fullness; *satietas* satiety · *ebrietas* drunkenness · *hostis* enemy · *irridere* laugh to scorn, *subsannare* grimace at · *exspectatio* waiting.
 - No rhyme is made and no word added for sound; order, number and opening words of the members are kept.
+
+## After S68 (coordinator, 2026-12-25)
+- **Psalm 28: the two tables at the head of `cruces-S68.md` bind S69 and S70** (verses 28:1-11, and the words he works with). *cervus* "stag" (not "hind"). A verse without a verb takes "is" only where the table says so.
+- General for S69-S75: *complacere* be well pleasing · *infirmari* grow infirm · *malignantes* the malignant · *aequus / iniquus* equitable / iniquitous · *acedia* sloth · *coenodoxia* vainglory · *quaeso* "I pray".
+- 15 markers in 5 chunks: *effectu / affectu*, *audivi / odivi*, *figunt / fingunt*, *quantum / quoniam*: one letter each. Read every clause for what he must mean before you write it.
