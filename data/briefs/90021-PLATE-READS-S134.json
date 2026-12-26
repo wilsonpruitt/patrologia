@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S134, 90021, chunks 0022-0027. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in half-sheet crops at about 0.75 of the 300 dpi render, against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (by eye only in strips of cols 705, 709-710, 713; else its OCR in FLAGS2-B.tsv)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0698B",
+   "to": "0698D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0697",
+   "source": "g135 c0697.png",
+   "found": "0698B-D only is this stint's. congugium 0698C, furroris 0698D (print). impetui in both."
+  },
+  {
+   "from": "0699A",
+   "to": "0700D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0699",
+   "source": "g135 c0699.png",
+   "found": "0699A tranquillitate; 0699B nudiusterius in both; 0699C no 'cum' before auctore suo diabolo; 0699D stop after (Sap. II); 0700A ignorantia error, vigilque in both; 0700C comma after Sion, coepit in both."
+  },
+  {
+   "from": "0701A",
+   "to": "0702D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0701",
+   "source": "g135 c0701.png",
+   "found": "0701B despicere; 0702C 'Deus enim est, qui' italic. separavit, regnum, meliorum in both."
+  },
+  {
+   "from": "0703A",
+   "to": "0704D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0703",
+   "source": "g135 c0703.png",
+   "found": "0703A no bracket before GREGORIUS; 0704B obseurat in both. similibus, a custodia, tria millia parabolarum composuit in both."
+  },
+  {
+   "from": "0705A",
+   "to": "0706D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0705",
+   "source": "g135 c0705.png",
+   "found": "0705C latami; 0706A et (for est) sacra Scriptura; 0706D habeat, jxxta. recta, quia ... collocaretur in both."
+  },
+  {
+   "from": "0707A",
+   "to": "0708D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0707",
+   "source": "g135 c0707.png",
+   "found": "0707A Hanc id est; 0707B salatia, comma after potest; 0707C octemperat; 0707D rex et nobilis; 0708A idolatriam, dometam, Basaa; 0708B Quicumque; 0708D sicatus, gaestavit. Non revertetur, Segoth, fide in both."
+  },
+  {
+   "from": "0709A",
+   "to": "0710D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0709",
+   "source": "g135 c0709.png",
+   "found": "0709D super ligna (ours subter); 0710C mauu, Jesabel. rapiuntur, venturum praevidens judicium clamabat, offendebat in both."
+  },
+  {
+   "from": "0711A",
+   "to": "0712D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0711",
+   "source": "g135 c0711.png",
+   "found": "0712A sujectae; 0712B comedit bibit (no et), amonitionem. malus fit, sub verbis in both."
+  },
+  {
+   "from": "0713A",
+   "to": "0713B",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0713",
+   "source": "g135 c0713.png",
+   "found": "0713A-B only is this stint's. incircumscriptae, one word (ours in circumscriptae)."
+  }
+ ]
+}

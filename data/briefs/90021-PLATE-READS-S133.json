@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S133, 90021, chunks 0016-0021. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in half-columns at about 0.95 of the 300 dpi render, word by word against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (by eye at 0682C, 0683B, 0688D, 0691A-B, 0694A; else its OCR in FLAGS2-A.tsv)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0682A",
+   "to": "0682D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0681",
+   "source": "g135 c0681.png",
+   "found": "Right column only (0681 is S132's). 0682B Phennenna; sol licite; habentur; 'in ea senti'. 0682C print lacks concepit after postulavit (g37 too). Stray stop possessio.Dei. Else as ours."
+  },
+  {
+   "from": "0683A",
+   "to": "0684D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0683",
+   "source": "g135 c0683.png",
+   "found": "0683B Barrabbam; ori parens as ours. 0683C obscuratum (ours obduratum). 0683D 'cum Deo, Philisthiim'. 0684C qui est (ours qui et). 0684D fines jeus; 'nolentibus.' stop."
+  },
+  {
+   "from": "0685A",
+   "to": "0686D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0685",
+   "source": "g135 c0685.png",
+   "found": "0685C redigantur (ours religantur). 0686B promeret (ours premeret), legibus (ours regibus). Seor, Sareth, 'filii vir Jemini' as ours. 0686C Qui Samuel as ours."
+  },
+  {
+   "from": "0687A",
+   "to": "0688D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0687",
+   "source": "g135 c0687.png",
+   "found": "0687A humere. 0687B 'millibus. Naas' as ours. 0687D allii. 0688A exilium. 0688C Philistinorum. 0688D quia (ours qui; g37 too)."
+  },
+  {
+   "from": "0689A",
+   "to": "0690D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0689",
+   "source": "g135 c0689.png",
+   "found": "0690B praeciditur (ours praecipitur). 0690C exproprio; gloriosor. 0689B-C as ours: despiceretur, potentia. 0690D vilior as ours; the words of Exod. IV in round brackets, italic."
+  },
+  {
+   "from": "0691A",
+   "to": "0692D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0691",
+   "source": "g135 c0691.png",
+   "found": "0691A 'Scidit domus' as ours (g37 too); head ends in a comma. 0691B qui primus as ours. 0692A figura as ours. 0692C savientem; novi small. Book head as ours."
+  },
+  {
+   "from": "0693A",
+   "to": "0694D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0693",
+   "source": "g135 c0693.png",
+   "found": "0693B Philistiim in the head. 0693D Venite as ours. 0694A 'cum judicabat', letters c-u-m seen enlarged in g135 and g37, as ours. 0694B 'XXI), Achis'. 0694D aleeno."
+  },
+  {
+   "from": "0695A",
+   "to": "0696D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0695",
+   "source": "g135 c0695.png",
+   "found": "0695A 'tractaverunt, quando' as ours now. 0695C 'ut non extrema', 'innoxie, ei', foedant, all as ours. 0695D 'ait ;'. 0696D 'Invenit puerum' without David; lampentem. Sheet faint, every word legible."
+  },
+  {
+   "from": "0697A",
+   "to": "0698A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0697",
+   "source": "g135 c0697.png",
+   "found": "0697A 'a mundo gloria' as ours. 0697C inuncti, benedicitur as ours. 0697D (Rom. xi) (ours IX). 0698A Pl.ilisthaei. Stopped at the head of Cap. XVI (S134)."
+  }
+ ]
+}
