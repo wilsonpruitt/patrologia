@@ -1,1 +1,3 @@
 1651 aligned runs of 8+ words, 28249 of our 183421 words stand in runs; spelling-only differences left out: 26; listed: 2136 {'both-construe': 1973, 'one-does-not-construe: ours has a non-word': 64, 'both-odd': 26, 'one-does-not-construe: his has a non-word': 73}
+sorted (werner_sort.py): [('A', 58), ('B0', 30), ('B', 588), ('D', 218), ('E', 178), ('F', 428), ('K', 38), ('G', 67), ('H', 26), ('I', 293), ('J', 212)]
+A ours-non-word, B0 sense with a negative, B sense, D form, E particles, F order, K chapter heads, G his non-word, H both odd, I his omission, J his addition

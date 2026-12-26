@@ -8,6 +8,8 @@ T=tei_tokens('11082')                       # uses sweep-data/patched.xml
 for i,t in enumerate(T): t['k']=fold(t['t']); t['i']=i
 T=[t for t in T if t['k']]
 pages=sorted(set(t['page'] for t in T)); copies=['b54','u176']
+if os.environ.get('PAGES'): pages=[int(x) for x in os.environ['PAGES'].split(',')]
+OUT=os.environ.get('OUT','flags.tsv')
 rows=[]; skipped=[]
 for pg in pages:
     A=[t for t in T if t['page']==pg]; n=len(A)
@@ -37,6 +39,8 @@ for pg in pages:
         elif ka in NEG and (b[0]!='eq' or u[0]!='eq') and (b[0]=='rep' or u[0]=='rep' or b[0]=='del' and u[0]=='del'): typ='negative'
         elif u[0]=='rep' and real(u[2]) and b[0]=='eq' and ka in SMALL|{'et'}: typ=None
         elif u[0]=='rep' and b[0]=='eq' and real(u[2]) and not real(ka): typ='u176-only(nonword in TEI)'
+        if typ is None and tnon and b[0]=='eq' and not re.fullmatch(r'[ivxlcdm\d]+',ka): typ='nonword(plate OCR agrees)'
+        if typ is None and u[0]=='rep' and b[0]=='eq' and real(u[2]) and ka not in SMALL and VOC.get(ka,0)>=2 and u[2]!=ka: typ='u176-differs(ours a word)'
         if typ is None and b[0]=='del' and u[0]=='del' and len(ka)>=3 and not re.fullmatch(r'[ivxlcdm\d]+',ka):
             read=per['b54'][0]
             if i>0 and i+1<n and read[i-1] and read[i+1] and read[i-1][0]=='eq' and read[i+1][0]=='eq': typ='tei-extra-word(absent in both)'
@@ -53,6 +57,6 @@ for pg in pages:
                     k=' '.join(x['k'] for x in ins[pos]); agg[c]=(k,' '.join(x['t'] for x in ins[pos]))
             if len(agg)==2 and agg['b54'][0]==agg['u176'][0] and all(VOC.get(x,0)>=2 for x in agg['b54'][0].split()) and len(agg['b54'][0].split())<=4:
                 rows.append([A[pos-1]['col'],pg,A[pos-1]['i'],A[pos-1]['t'],'+'+agg['b54'][1],'+'+agg['u176'][1],'plate-has-words-TEI-lacks',' '.join(x['t'] for x in A[max(0,pos-4):pos+4])])
-with open(SD+'flags.tsv','w') as o:
+with open(S+OUT,'w') as o:
     w=csv.writer(o,delimiter='\t'); w.writerow(['col','page','tokidx','tei','b54','u176','type','ctx']); w.writerows(rows)
 print(len(T),len(rows),collections.Counter(r[6] for r in rows),'skipped pages',skipped)
