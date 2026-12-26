@@ -59,7 +59,7 @@ Nearly everything is settled, and holds: Wilson's ruling (love / dilection / cha
 | My own reading, fixes, build | | 0.9M |
 | **Total** | at C4's measured rate per word | **about 18.4M** |
 
-C1-C4 cost 88-100K tokens per 1,000 words, which gives 16-18.4M. **Expected 17-19M. Stop line 21M:** if spending nears it with work open, finish the work in hand, stop, report.
+C1-C4 cost 88-100K tokens per 1,000 words, which gives 16-18.4M. **Expected 17-19M (projection after 19 stints: about 21M). Stop line 25M (Wilson 2026-12-26; was 21M):** if spending nears it with work open, finish the work in hand, stop, report.
 
 **After Book I** (about 8M): a short written report to Wilson with the cost so far. It does not wait for an answer, unless the projected total passes 21M.
 
