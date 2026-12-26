@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S87, C4 In Apocalypsim Joannis, chunks 0067-0073. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and script for single words only. The repeated sheets c0863r and c0865r were not opened: the first copies are legible throughout.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0859C",
+      "to": "0860D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0859 (left column from CAPUT PRIMUM; right column)",
+      "source": "s262 c0859.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "falsa 0859D a true f; 0860A 'innovationem. innovabitur', stop and small letter; 'velut mundo'. Our file agrees. No foot note."
+    },
+    {
+      "from": "0861A",
+      "to": "0862D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0861",
+      "source": "s262 c0861.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "benedicitur 0861C one word, enlarged. Our file agrees. No foot note."
+    },
+    {
+      "from": "0863A",
+      "to": "0864D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0863 (first copy)",
+      "source": "s262 c0863.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "0864C 'visurus est', 'fueram primus'. Our file agrees. No foot note."
+    },
+    {
+      "from": "0865A",
+      "to": "0866D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0865 (first copy)",
+      "source": "s262 c0865.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "0866B 'Ange-/lus namque', 'externario' fused, enlarged. Quire signature 28 and PATROL. CXCVI. at the foot. Our file agrees. No foot note."
+    },
+    {
+      "from": "0867A",
+      "to": "0868D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0867",
+      "source": "s262 c0867.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "0867B 'Et quid'; 0867D 'dilatione'; 0868A 'perfectae'. Our file agrees. No foot note."
+    },
+    {
+      "from": "0869A",
+      "to": "0870D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0869",
+      "source": "s262 c0869.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "0869C lemma quadraginta with a worn d; 0870C 'virum', and a worn comma after 'celat' that our file lacks; 0870D 'pulchritudine'. No foot note."
+    },
+    {
+      "from": "0871A",
+      "to": "0872D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0871",
+      "source": "s262 c0871.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "0871A 'palleus', a true u, enlarged; worn c in 'loco' 0871B. Our file agrees. No foot note."
+    },
+    {
+      "from": "0873A",
+      "to": "0874D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0873",
+      "source": "s262 c0873.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "0873A 'luce claritatis'; 0874B 'dicens;' a semicolon, our file a colon. No foot note."
+    },
+    {
+      "from": "0875A",
+      "to": "0875A",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0875 (left column to CAPUT VII)",
+      "source": "s262 c0875.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "'Nisiqui' plate spacing. Our file agrees. No foot note."
+    }
+  ]
+}

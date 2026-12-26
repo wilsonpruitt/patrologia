@@ -294,6 +294,13 @@
    "find": "eligit.",
    "replace": "eligit, et ad regnum perducit.",
    "why": "S84 s262: the last line of the column, 'et ad regnum perducit.', is missing from the TEI (seen by the coordinator); 1880 has it"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0870C",
+   "find": "nullas in se sordes\ncelat et sancta",
+   "replace": "nullas in se sordes\ncelat, et sancta",
+   "why": "S87 s262 enlarged: a worn comma"
   }
  ]
 }
