@@ -3,3 +3,7 @@ chunk	col	what	reading	reprint_reading
 0063	0850B	s262 prints a lone E at the line end where Et belongs (t dropped; "nuntiavit. E / exercitus qui sunt in coelo")	TEI patched Fit -> Et (pass2-C.json)	not checked
 0064	0852C	s262 prints "et eos suis machinis conantur." with no infinitive (conantur [opprimere/superare]?) and "adimadvertendum" (reprints animadvertendum); both clear on the plate	TEI as printed	not checked
 0067	0860A	s262 prints a full stop and then lower-case "innovationem. innovabitur itaque mundus" (round dot, no tail, at 5x); sense: Innovabitur starts a sentence or the stop is a comma set wrong	TEI patched to the plate stop, lower case kept (pass2-C.json)	not checked
+0070	0866B	s262 prints "externario" with no space (constat etenim externario et quaternario ... quorum ternarius); sense: ex ternario	TEI as printed; translator to read ex ternario	not checked
+0070	0867B	s262 prints "Et quid loquebatur mecum habebat mensuram" in the verse block (Clementine Apoc. XXI.15: Et qui loquebatur); the commentary two lines below has "Et qui loquebatur"; "quid" clear at 4.5x	TEI quid kept as printed	not checked
+0072	0870C	s262 prints "et aurum et virum mundum" (sense and the lemma two lines up: vitrum); virum clear at 2.4x	TEI virum kept as printed	not checked
+0078	0886A	s262 prints "Tbyatirae" (h with closed bowl, reads b; open-legged h two lines below in Philadelphiae, 5x); Thyatirae intended	TEI Thyatirae kept	not checked

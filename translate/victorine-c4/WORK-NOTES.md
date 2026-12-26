@@ -40,3 +40,6 @@ S76 title, prologues, Book I cap. 1-2 (four kinds of vision, greeting) · S77 I.
 
 ## After S77 (coordinator, 2026-12-25)
 - **The tables at the head of `cruces-S77.md` bind** (1:7-20; the seven visions in summary, whose phrases come back at the head of each Book; images and what they stand for). RULED: *stagnum ignis* pool of fire · *candidus, candor* shining white, shining whiteness; *albus, albedo* white, whiteness (3:4-5, 7:9, 19:14 too) · *vivens* living · *claritas* brightness · *fiducia* trust, *confidentia* confidence · *correptio* reproof · *iracundia* wrath, *furor* fury · *canere* (trumpets) sound · *omnipotens* **omnipotent** (Glossary; not "almighty"), in John's title too: "the Lord God omnipotent".
+
+## After S78 (coordinator, 2026-12-25)
+- **The tables at the head of `cruces-S78.md` bind** (the shared phrases of the seven letters; 2:1-28; images). *comminatio* threat · *increpatio* upbraiding · *poenitentiam agere* do penitence · *sin autem* but if not, *si quominus* if otherwise · *vincere* conquer · *idolothyta* idol-offerings · *fornicari / moechari* fornicate / commit adultery · *romphaea, gladius* sword · *perversus* perverse, *pravus* depraved.

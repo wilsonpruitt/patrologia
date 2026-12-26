@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0725B",
+  "chunk": "0014",
+  "chunk_find": "cum habere pedes",
+  "chunk_replace": "eum habere pedes",
+  "why": "s262 enlarged: eum; 1880 eum",
+  "tei_find": "cum habere pedes",
+  "tei_replace": "eum habere pedes"
+ },
+ {
+  "col": "0728C",
+  "chunk": "0015",
+  "chunk_find": "comminatus est malos, Ubi",
+  "chunk_replace": "comminatus est malos. Ubi",
+  "why": "s262: full stop",
+  "tei_find": "comminatus est malos,\nUbi",
+  "tei_replace": "comminatus est malos.\nUbi"
+ }
+]

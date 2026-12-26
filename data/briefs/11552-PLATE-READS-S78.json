@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S78, C4 In Apocalypsim Joannis, chunks 0010-0015. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and script for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0712C",
+      "to": "0712D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0711 (right column, from the head of Chapter V)",
+      "source": "s262 c0711.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "Chapter V from its first line. Our file agrees. No foot note."
+    },
+    {
+      "from": "0713A",
+      "to": "0714D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0713",
+      "source": "s262 c0713.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "dicentis (0713B) plain. stat (0714A) has lost its t at the line end. Our file agrees. No foot note."
+    },
+    {
+      "from": "0715A",
+      "to": "0716D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0715",
+      "source": "s262 c0715.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "sed minus laudabile (0715A), nec subjungit (0716B), minus secure (0716C) plain; [non} with a brace. Our file agrees. No foot note."
+    },
+    {
+      "from": "0717A",
+      "to": "0718D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0717",
+      "source": "s262 c0717.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "veroadjicit in one word (0718C). Our file agrees. No foot note."
+    },
+    {
+      "from": "0719A",
+      "to": "0720D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0719",
+      "source": "s262 c0719.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "inter corporis bona, eo investigante plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0721A",
+      "to": "0722D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0721",
+      "source": "s262 c0721.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "laedatur in the lemma, laedetur in the gloss; paupertatem suam, quia vicerit (0721B) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0723A",
+      "to": "0724D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0723",
+      "source": "s262 c0723.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "deprehendo (0723B) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0725A",
+      "to": "0726D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0725",
+      "source": "s262 c0725.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "0725B eum habere, our file cum: pending patch. 0725C charitate, cum diligit, a true c. debitos (0726A) plain. No foot note."
+    },
+    {
+      "from": "0727A",
+      "to": "0728C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0727 (to the end of Chapter VIII)",
+      "source": "s262 c0727.png read by eye in enlarged sixths, both columns, corners read, against our file",
+      "found": "0728C malos. Ubi, our file a comma: pending patch. verba mea in the lemma, mitto eum (0728C) plain. No foot note."
+    }
+  ]
+}

@@ -43,5 +43,14 @@
   "chunk_find": "inditam innovationem, innovabitur itaque",
   "chunk_replace": "inditam innovationem. innovabitur itaque",
   "why": "PLATE s262 sheet 859 right col, first line of 860A, enlarged 5x: 'innovationem. innovabitur' a round full stop followed by a lower-case i (a comma would show a tail). Patched to the plate's stop, lower case kept as printed; the lower-case after a stop is a fault of the plate (FLAGS2-C), the sentence reads on."
+ },
+ {
+  "col": "0879C",
+  "chunk": "0075",
+  "tei_find": "scribere, id est,\nnoli ea absque",
+  "tei_replace": "scribere, id est\nnoli ea absque",
+  "chunk_find": "scribere, id est, noli ea absque",
+  "chunk_replace": "scribere, id est noli ea absque",
+  "why": "plate prints no comma after \"id est\" (line end, clear at 6x; room for a comma at the margin); next line begins noli"
  }
 ]

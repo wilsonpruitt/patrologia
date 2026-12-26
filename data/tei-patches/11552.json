@@ -189,6 +189,20 @@
    "find": "et cum pro viribus communiter imitantur",
    "replace": "et eum pro viribus communiter imitantur",
    "why": "S77 s262 enlarged: eum; 1880 eum"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0725B",
+   "find": "cum habere pedes",
+   "replace": "eum habere pedes",
+   "why": "S78 s262 enlarged: eum; 1880 eum"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0728C",
+   "find": "comminatus est malos,\nUbi",
+   "replace": "comminatus est malos.\nUbi",
+   "why": "S78 s262: full stop"
   }
  ]
 }
