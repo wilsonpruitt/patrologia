@@ -46,9 +46,9 @@
    "series": "pl",
    "volume": 196,
    "tier": 3,
-   "coverage": "spot",
+   "coverage": "full",
    "notes_recovered": 0,
-   "columns": "0265D-0404D: the foot strip (lower 27%, both columns) of all 70 plate sheets (s262, cols 265-403 odd) viewed as contact sheets; full sheets of 267, 269, 271, 275 and the head and start sheets (265, 273, 277, 285, 321-345, 363-387, 401) at 300 dpi, 2026-12-25",
+   "columns": "Every sheet read whole against s262 by the second setup pass (no foot notes, marginal notes or al.), 2026-12-25. First pass: 0265D-0404D: the foot strip (lower 27%, both columns) of all 70 plate sheets (s262, cols 265-403 odd) viewed as contact sheets; full sheets of 267, 269, 271, 275 and the head and start sheets (265, 273, 277, 285, 321-345, 363-387, 401) at 300 dpi, 2026-12-25",
    "method": "2026-12-25 Victorine bundle C3 setup (translate/victorine-c3/SETUP.md, FOOT-INVENTORY.tsv): corner numbers read first (PAGE-MAP.tsv). No numbered notes, no asterisk or letter keys, no al. variants, no tables or figures on any foot strip; OCR of s262 shows no line at a sheet foot opening with a numeral in parentheses or an asterisk. Marginalia are band letters and the signatures PATROL. CXCVI. 10, 11, 12, 13 (at 291/292, 321/322, 353/354, 385/386). All 271 TEI <note> tags (the chunker's count) are inline Scripture locators printed in the running text. Foot strips of every sheet, but only the sheets listed above were read whole: a spot check wide enough to license shipping without [cn:], not a claim that a mid-page note is impossible.",
    "verified": "2026-12-25"
   },
@@ -2437,9 +2437,9 @@
    "series": "pl",
    "volume": 196,
    "tier": 3,
-   "coverage": "spot",
+   "coverage": "full",
    "notes_recovered": 0,
-   "columns": "0683B-0888B: lower strip of every plate sheet (s262, cols 683-887 odd) viewed (cols 683-711 whole sheets, line by line; 713-887 foot strips as contact sheets); whole sheets of the seven Book-head sheets (685, 743, 775, 797, 817, 837, 857) and of the last sheet (887), where a division falls mid-page; all 80 head crops. 2026-12-25",
+   "columns": "Every sheet read whole against s262 by the second setup pass (no foot notes, marginal notes or al.), 2026-12-25. First pass: 0683B-0888B: lower strip of every plate sheet (s262, cols 683-887 odd) viewed (cols 683-711 whole sheets, line by line; 713-887 foot strips as contact sheets); whole sheets of the seven Book-head sheets (685, 743, 775, 797, 817, 837, 857) and of the last sheet (887), where a division falls mid-page; all 80 head crops. 2026-12-25",
    "method": "2026-12-25 Victorine bundle C4 setup (translate/victorine-c4/SETUP.md, FOOT-INVENTORY.tsv): corner numbers read first (PAGE-MAP.tsv; s262 map shifts at repeated sheets). No numbered notes, no asterisk or letter keys, no al. variants, no tables or figures on any sheet viewed. Marginalia are band letters and the signatures PATROL. CXCVI. 23, 24, 25, 26, 27, 28 (at 705, 737, 769, 801, 833, 865). All 149 TEI <note> tags are inline Scripture locators printed in the running text. Cols 713-887 were read at the foot strip only, not whole: a spot check wide enough to license shipping without [cn:], not a claim that a mid-page note is impossible.",
    "verified": "2026-12-25"
   }
