@@ -70,5 +70,77 @@
   "chunk_find": "capili ad capillos",
   "chunk_replace": "capilli ad capillos",
   "why": "b54 sheet 603, col 603C (left column, bottom third, enlarged x3.5): \"utrum / capilli ad capillos redeant, an ungues ad ungues\": two l after the i (c-a-p-i-l-l-i), as in capillos beside it; ours lost one l (\"capili\", a non-word)."
+ },
+ {
+  "col": "0604C",
+  "chunk": "0167",
+  "tei_find": "corruptionem <hi>possidebis <note>",
+  "tei_replace": "corruptionem <hi>possidebit <note>",
+  "chunk_find": "corruptionem *possidebis [n:",
+  "chunk_replace": "corruptionem *possidebit [n:",
+  "why": "b54 sheet 603, col 604C (right column, middle, enlarged x3.5 and x8): italic \"possidebit\" (1 Cor. XV: \"neque corruptio incorruptelam possidebit\"): after the dotted i the last glyph is a heavy stem with a bar at the top (t), no lower curve of an s; the earlier word of the same quotation at 604B is \"possidebunt\". The type is clotted here, so the letter is read from stem and bar plus the grammar; the reprint OCR and the b54 OCR both read possidebit; ours \"possidebis\"."
+ },
+ {
+  "col": "0606B",
+  "chunk": "0168",
+  "tei_find": "aerem coelum, Non potest",
+  "tei_replace": "aerem coelum. Non potest",
+  "chunk_find": "aerem coelum, Non potest",
+  "chunk_replace": "aerem coelum. Non potest",
+  "why": "b54 sheet 605, col 606B (right column, enlarged x3.5): after \"aerem coelum\" the mark is a round full stop on the baseline (no tail), followed by capital N of Non; ours has a comma before the capital."
+ },
+ {
+  "col": "0608A",
+  "chunk": "0168",
+  "tei_find": "insultet. Inspius",
+  "tei_replace": "insultet. Impius",
+  "chunk_find": "insultet. Inspius",
+  "chunk_replace": "insultet. Impius",
+  "why": "b54 sheet 607, col 608A (right column, top third, enlarged x4): \"insultet. I?pius\": after the capital I the second letter is a clotted black mass, as wide as an m and with no s curve or tail; no s can be made out. Weak read (type clotted): I give m from the width and because \"Inspius\" is a non-word and the antithesis is \"pius languoribus tabescat\". Coordinator may prefer to hold as PLATE."
+ },
+ {
+  "col": "0611D",
+  "chunk": "0169",
+  "tei_find": "aluid quod in fine",
+  "tei_replace": "aliud quod in fine",
+  "chunk_find": "aluid quod in fine",
+  "chunk_replace": "aliud quod in fine",
+  "why": "b54 sheet 611, col 611D (left column, bottom third, enlarged x4): \"aliud est quod nunc patitur, aliud quod in fine patietur\": the second aliud reads a-l-i-u-d, same as the first, with i before u; ours \"aluid\" is a non-word."
+ },
+ {
+  "col": "0617A",
+  "chunk": "0171",
+  "tei_find": "dedit, etque seipsum",
+  "tei_replace": "dedit, eique seipsum",
+  "chunk_find": "dedit, etque seipsum",
+  "chunk_replace": "dedit, eique seipsum",
+  "why": "b54 sheet 617, col 617A line 1 (left column, enlarged x4): \"qui virtutem dedit, eique seipsum quo melius\": the word has no crossbar letter t, it is e/c-i-q-u-e with a short i-stem before q; ours \"etque\". Weak on the first letter (c or e, either way eique/cique not etque); b54 OCR reads eique."
+ },
+ {
+  "col": "0617B",
+  "chunk": "0171",
+  "tei_find": "pacatissimo vinculo corcordiae",
+  "tei_replace": "pacatissimo vinculo concordiae",
+  "chunk_find": "pacatissimo vinculo corcordiae",
+  "chunk_replace": "pacatissimo vinculo concordiae",
+  "why": "b54 sheet 617, col 617B (left column, enlarged x4): \"vinculo concordiae ei qui\": the fourth letter is n (two stems joined at the top, same as in \"vinculo\" above it), not r; ours \"corcordiae\" is a non-word."
+ },
+ {
+  "col": "0618B",
+  "chunk": "0172",
+  "tei_find": "inhaerent. <note>(Aliter quippe",
+  "tei_replace": "inhaerent. (Aliter quippe",
+  "chunk_find": "inhaerent. [n: (Aliter quippe",
+  "chunk_replace": "inhaerent. (Aliter quippe",
+  "why": "b54 sheet 617, col 618B lines 2-4 (right column, top): \"(Aliter quippe sciuntur omnia vitia per sapientiae doctrinam; aliter per insipientis pessimam vitam.)\" is set in the running text in ordinary round brackets, in the same type and measure, not as a marginal or foot note and not smaller; ours marks it as a note. Part 1 of 2 (opening)."
+ },
+ {
+  "col": "0618B",
+  "chunk": "0172",
+  "tei_find": "vitam.)</note> Ita et obliviones",
+  "tei_replace": "vitam.) Ita et obliviones",
+  "chunk_find": "vitam.)] Ita et obliviones",
+  "chunk_replace": "vitam.) Ita et obliviones",
+  "why": "Part 2 of 2 of the preceding row (closing of the same parenthesis, 618B line 4). Apply both or neither."
  }
 ]

@@ -1330,6 +1330,125 @@
    "find": "<head>CAP III. <hi>Utrum mortale",
    "replace": "<head>CAP. III. <hi>Utrum mortale",
    "why": "S108 b54, 1879: CAP. with its stop"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0551B",
+   "find": "inter se, dicentes. <hi>Quis est hic",
+   "replace": "inter se, dicentes, <hi>Quis est hic",
+   "why": "PASS2-F b54 sheet 551, col 551B (left column, 3rd crop of the middle, enlarged x3): \"murmuraverunt inter se, dicentes, Quis est hic qui etiam\": the mark after dicentes has a tail, a comma, like the comma after \"inter se,\" on the same line; ours has a stop."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0563A",
+   "find": "quam dileetio. Sic",
+   "replace": "quam dilectio. Sic",
+   "why": "PASS2-F b54 sheet 563, col 563A (left column, first third, enlarged x3.2): \"videtur prior esse remissio quam dilectio. Sic\": the letter after \"dile\" is a worn c (thin arc open to the right, hairline broken, no crossbar of an e), then t i o; the 1879 reprint prints dilectio; ours has \"dileetio\", a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0592D",
+   "find": "<hi>VIRG. Aeneid. lib. VI, v. 740 et seq.</hi>",
+   "replace": "VIRG. Aeneid. lib. VI, v. 740 et seq.",
+   "why": "PASS2-F b54 sheet 591, col 592D (right column, last third, enlarged x3): the source line \"VIRG. Aeneid. lib. VI, v. 740 et seq.\" under the three verse lines is upright roman (VIRG. in small capitals, \"Aeneid. lib. vi, v. 740 et seq.\" upright, not slanted); only the three verse lines are italic. Ours wraps the source line in italics."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0594C",
+   "find": "<hi>VIRG. Aeneid. lib. VI, V. 664.</hi>",
+   "replace": "VIRG. Aeneid. lib. VI, v. 664.",
+   "why": "PASS2-F b54 sheet 593, col 594C (right column, middle third): under the italic verse \"Quique sui memores alios fecere merendo,\" the source line \"VIRG. Aeneid. lib. vi, v. 664.\" is upright roman (VIRG. in small capitals, Aeneid upright), and the letter before 664 is a lower-case v, as in \"v. 740\" at 592D; ours has the line in italics and a capital V."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0595A",
+   "find": "omnibus farere,",
+   "replace": "omnibus facere,",
+   "why": "PASS2-F b54 sheet 595, col 595A (left column, enlarged x3 and x4): the line ends \"regeneratis omnibus fa-\" and the next line opens \"cere, ut nullus\": the second part is c-e-r-e with a round c, not r-e-r-e; ours has \"farere\", a non-word (OCR r for c); reprint reads facere."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0598B",
+   "find": "spiritu cris sui",
+   "replace": "spiritu oris sui",
+   "why": "PASS2-F b54 sheet 597, col 598B (right column, middle, enlarged x4): \"quem Dominus Jesus interficiet spiritu oris sui (II Thess. II)\": round o (closed bowl) before ris, not c; ours \"cris\" is a non-word, and the same quotation at 597B reads oris."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0600D",
+   "find": "Haec apostolica resurrectionem",
+   "replace": "Haec verba apostolica resurrectionem",
+   "why": "PASS2-F b54 sheet 599, col 600D (right column, last line, enlarged x3): \"Hæc verba apostolica resurrec-\" and the next column opens \"tionem mortuorum futuram\": the word VERBA stands between Haec and apostolica on the plate; ours lost it."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0603C",
+   "find": "utrum\ncapili ad capillos",
+   "replace": "utrum\ncapilli ad capillos",
+   "why": "PASS2-F b54 sheet 603, col 603C (left column, bottom third, enlarged x3.5): \"utrum / capilli ad capillos redeant, an ungues ad ungues\": two l after the i (c-a-p-i-l-l-i), as in capillos beside it; ours lost one l (\"capili\", a non-word)."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0604C",
+   "find": "corruptionem <hi>possidebis <note>",
+   "replace": "corruptionem <hi>possidebit <note>",
+   "why": "PASS2-F b54 sheet 603, col 604C (right column, middle, enlarged x3.5 and x8): italic \"possidebit\" (1 Cor. XV: \"neque corruptio incorruptelam possidebit\"): after the dotted i the last glyph is a heavy stem with a bar at the top (t), no lower curve of an s; the earlier word of the same quotation at 604B is \"possidebunt\". The type is clotted here, so the letter is read from stem and bar plus the grammar; the reprint OCR and the b54 OCR both read possidebit; ours \"possidebis\"."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0606B",
+   "find": "aerem coelum, Non potest",
+   "replace": "aerem coelum. Non potest",
+   "why": "PASS2-F b54 sheet 605, col 606B (right column, enlarged x3.5): after \"aerem coelum\" the mark is a round full stop on the baseline (no tail), followed by capital N of Non; ours has a comma before the capital."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0608A",
+   "find": "insultet. Inspius",
+   "replace": "insultet. Impius",
+   "why": "PASS2-F b54 sheet 607, col 608A (right column, top third, enlarged x4): \"insultet. I?pius\": after the capital I the second letter is a clotted black mass, as wide as an m and with no s curve or tail; no s can be made out. Weak read (type clotted): I give m from the width and because \"Inspius\" is a non-word and the antithesis is \"pius languoribus tabescat\". Coordinator may prefer to hold as PLATE."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0611D",
+   "find": "aluid quod in fine",
+   "replace": "aliud quod in fine",
+   "why": "PASS2-F b54 sheet 611, col 611D (left column, bottom third, enlarged x4): \"aliud est quod nunc patitur, aliud quod in fine patietur\": the second aliud reads a-l-i-u-d, same as the first, with i before u; ours \"aluid\" is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0617A",
+   "find": "dedit, etque seipsum",
+   "replace": "dedit, eique seipsum",
+   "why": "PASS2-F b54 sheet 617, col 617A line 1 (left column, enlarged x4): \"qui virtutem dedit, eique seipsum quo melius\": the word has no crossbar letter t, it is e/c-i-q-u-e with a short i-stem before q; ours \"etque\". Weak on the first letter (c or e, either way eique/cique not etque); b54 OCR reads eique."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0617B",
+   "find": "pacatissimo vinculo corcordiae",
+   "replace": "pacatissimo vinculo concordiae",
+   "why": "PASS2-F b54 sheet 617, col 617B (left column, enlarged x4): \"vinculo concordiae ei qui\": the fourth letter is n (two stems joined at the top, same as in \"vinculo\" above it), not r; ours \"corcordiae\" is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0618B",
+   "find": "inhaerent. <note>(Aliter quippe",
+   "replace": "inhaerent. (Aliter quippe",
+   "why": "PASS2-F b54 sheet 617, col 618B lines 2-4 (right column, top): \"(Aliter quippe sciuntur omnia vitia per sapientiae doctrinam; aliter per insipientis pessimam vitam.)\" is set in the running text in ordinary round brackets, in the same type and measure, not as a marginal or foot note and not smaller; ours marks it as a note. Part 1 of 2 (opening)."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0618B",
+   "find": "vitam.)</note> Ita et obliviones",
+   "replace": "vitam.) Ita et obliviones",
+   "why": "PASS2-F Part 2 of 2 of the preceding row (closing of the same parenthesis, 618B line 4). Apply both or neither."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0547C",
+   "find": "asserere negantes\nconantur",
+   "replace": "asserere negante\nconantur",
+   "why": "COORD3 b54 at the line end: negante, with de Petro (reader F, coordinator)"
   }
  ]
 }

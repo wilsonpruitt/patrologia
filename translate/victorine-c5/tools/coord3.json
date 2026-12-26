@@ -1,0 +1,11 @@
+[
+ {
+  "col": "0547C",
+  "chunk": "0144",
+  "tei_find": "asserere negantes\nconantur",
+  "tei_replace": "asserere negante\nconantur",
+  "chunk_find": "asserere negantes conantur",
+  "chunk_replace": "asserere negante conantur",
+  "why": "b54 at the line end: negante, with de Petro (reader F, coordinator)"
+ }
+]

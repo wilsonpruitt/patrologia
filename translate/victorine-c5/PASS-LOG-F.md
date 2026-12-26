@@ -1,0 +1,83 @@
+# PASS-LOG-F (11082, cols 541-618 to the end of the work, reader F, 2026-12-26). Sheet = b54 c<odd>.png, two columns; each sheet read in 3 crops per column at native size, doubtful places enlarged x2 to x10; flag rows checked against the same lines. Patched TEI (153 patches) and src/latin/11082 used as the text.
+
+- c0541: (541/542) read; no patch
+- c0543: (543/544) read; no patch
+- c0545: (545/546) read; no patch
+- c0547: (547/548) read; no patch
+- c0549: (549/550) read incl. full-width head PARS QUARTA DECIMA / DE CONFESSIONE... (agrees); no patch
+- c0551: (551/552) read; 1 patch (551B dicentes, stop -> comma)
+- c0553: (553/554) read; no patch. Plate carries reader's pencil underlining and a bracket on 554B (Opponis adhuc ... Ideo lacrymae lavant delictum); not print
+- c0555: (555/556) read; no patch
+- c0557: (557/558) read; no patch. Plate: pencil underline of Hieronymus at 557C
+- c0559: (559/560) read; no patch
+- c0561: (561/562) read; no patch
+- c0563: (563/564) read; 1 patch (563A dileetio -> dilectio). Pencil underlining at 564D 'quidam' and 'hominem'
+- c0565: (565/566) read; no patch
+- c0567: (567/568) read; no patch
+- c0569: (569/570) read; no patch
+- c0571: (571/572) read; no patch
+- c0573: (573/574) read; no patch
+- c0575: (575/576) read; no patch
+- c0577: (577/578) read incl. PARS QUINTA DECIMA head, CAP. I-III, key (5) and foot note (5) (both agree with data/plate-notes); no patch
+- c0579: (579/580) read incl. PARS SEXTA DECIMA head and CAP. I-II; no patch
+- c0581: (581/582) read; no patch (pencil underlining 581A/B)
+- c0583: (583/584) read incl. CAP. III head; no patch
+- c0585: (585/586) read incl. CAP. IV head; no patch (pencil underlining 585A, 586B)
+- c0587: (587/588) read incl. CAP. V head; no patch
+- c0589: (589/590) read incl. four italic sub-heads (589B, 589D, 590A, 590B-C); no patch
+- c0591: (591/592) read; 1 patch (592D source line VIRG. upright). Note the same pattern (VIRG. ... V. 664) at a later column, see below if reached
+- c0593: (593/594) read incl. CAP. VI, CAP. VII heads; 1 patch (594C source line VIRG. upright, v lower case)
+- c0595: (595/596) read incl. CAP. VIII-XI heads, key (6) at 596A and foot note (6) (agree with data/plate-notes); 1 patch (595A farere -> facere); PARS SEPTIMA DECIMA head is NOT on this sheet (it opens c0597)
+- c0597: (597/598) read incl. PARS SEPTIMA DECIMA head (full width at top, agrees), CAP. I-VII heads, Greek chronous; 1 patch (598B cris -> oris)
+- c0599: (599/600) read incl. CAP. VIII-XI heads; no patch
+- c0601: (601/602) read incl. CAP. XII-XIV heads; plus 1 patch at 600D (verba lost), found when the line was joined across sheets 599/601
+- c0603: (603/604) read incl. CAP. XV-XVIII heads; 2 patches (603C capili -> capilli; 604C possidebis -> possidebit)
+- c0605: (605/606) read incl. CAP. XIX-XXI heads; 1 patch (606B coelum, Non -> coelum. Non)
+- c0607: (607/608) read incl. CAP. XXII-XXVII heads; 1 patch (608A Inspius -> Impius, weak read, clotted)
+- c0609: (609/610) read incl. CAP. XXVIII head, PARS OCTAVA DECIMA head (full width in the right half, agrees), CAP. I-VIII heads; no patch
+- c0611: (611/612) both columns read incl. CAP. IX-XV heads; 1 patch (611D aluid -> aliud)
+- c0613: (613/614) read incl. CAP. XVI-XVII heads; no patch
+- c0615: (615/616) read incl. CAP. XVIII-XX heads; no patch
+- c0617: (617/618) read (crop.py failed on this sheet, manual crops); end of work at 618B 'Ecce quid erit in fine sine fine.' agrees; below it the plate begins DE ARCA NOE MORALI LIBRI IV PROLOGUS (another work, not ours); 3 patch finds (617A etque, 617B corcordiae, 618B in-text parenthesis is not a note)
+
+## Plate faults seen (PLATE in verdict, not patched)
+
+- 0542B excidunt: line prints "excidun:" (final t worn/lost, colon-like marks); ours excidunt with no stop, kept
+- 0543A essse: plate prints essse (three s, x2.2); ours essse kept as plate
+- 0543B interum: plate prints "interum" (Dicis interum) for iterum; ours kept
+- 0543C pecuniam: after "non pecuniam" the plate prints a full stop (round dot, same as the stop after lucrum) and lower-case "amicum"; ours comma kept
+- 0543B diligit.: "semper diligit, Verum est hoc quia" the plate mark is comma-like (tail) before capital V; ours stop kept
+- 0544D ponere: plate prints "pouere" (second letter u-shaped beside the n of numero, x2.5); ours ponere kept
+- 0547C negantes: plate prints 'negante' (no final s; the line runs to the right edge; reprint OCR also negante); ours has negantes, kept - coordinator decides whether to follow the plate letter
+- 0549B seivit: italic 'seivit Dominus' (II Tim.): second letter has the e-eye with bar (x7), not c; ours seivit = plate
+- 0549C inveniat:  plate prints 'inveuiat' look (n worn to u-like, x3); ours inveniat kept (grammar and n of finis beside)
+- 0550C sic: a horizontal ink bar runs through 'sic' in 'quoniam sic est ordinatus'; ours sic
+- 0549D confiteamur: stray S-shaped speck before 'confiteamur' ('ut Sconfiteamur'); ours kept
+- 0552D esse: ink blot over h of 'in hoc' (552D last line); last word printed worn, looks esso, ours esse kept
+- 0561D merendi: 'occasio me rendi' - a narrow gap (less than a word space) between me and rendi (x3); ours has the space, kept
+- 0562A ipseo: 'ipseo opere' printed so; ours same
+- 0562D aqualis: second 'aqualis utrinque' (first is aequalis) and 'habeatnr'; ours same as plate
+- 0569D consilii: 'dispensatione consilii. a patre mater' - round full stop then lower-case a (x3.2); ours has a comma, kept
+- 0570B postquam: head CAP. IX prints 'postauam'; ours same
+- 0572C imputari: ink smudge over 'imputari' and the following space (line 'imputari reum esse per culpam'); letters legible as ours
+- 0574B es: 'judex justus non es Tantum diligere' - no stop printed after es, only a gap (x3.5); ours has a stop, kept
+- 0578C potest: 'esse potest· nec tamen' a small raised dot after potest, level with the x-height (x3.5); not a baseline stop, ours has no mark, kept (speck or misplaced stop)
+- 0579D Quid: 'Quid est, in libro scribentur' - last letter of Quid prints without ascender (reads Quia, x4); parallel 'Quid est, oculi tui viderunt' fixes it; ours Quid kept
+- 0580B iterum: ink blot on r of 'iterum' (last line of 580B); ours iterum
+- 0593B ignis: ink blot over 'ignis' at end of 593B line (Vindicta carnis impii vermis et ignis) and over 'Cur' at 593B/ line start; letters legible as ours
+- 0594C fecere: worn c in 'fecere merendo' (fe:ere), ours fecere kept
+- 0599A Joan.: locator '(Joan. :iv.)' with a damaged sort before iv (as already in SCRIPTURE-PLATE.tsv, true numeral xiv); ours IV kept
+- 0601A quo: 'puncto quo. cum resurgentibus' a baseline stop printed after quo (x3.5), not in ours; no grammar for it, plate's own, ours kept without the stop
+- 0603A vel: 'partus ve. amplius' the l of vel is worn away to a raised dot (x3.5); ours vel
+- 0603D consilio: 'in consil o Creatoris' a gap where the i should be: plate prints 'consil' space 'o' (x3.5); ours has the same gap 'consil o' (kept as plate)
+- 0604C inimicos: 'patiemur inimicos' - no stop at the end of the sentence (ours none)
+- 0606A corpora: head CAP. XXI prints 'terrena corvora' (p worn to v, x3.5); ours corpora
+- 0605C eo: ink blot on e of 'in eo corporis modo'; ours eo
+- 0607B incorruptibilem: letters blotted in 'incorrupt?ionem'; ours incorruptibilem
+- 0609C secunda: head CAP. III prints 'zecunda' (s worn to z shape); ours secunda
+- 0610B aqualiter: head CAP. V prints 'aqualiter' (for aequaliter); ours the same
+- 0613A respondeo: 'responoeo' (d worn) at 613A line 5, ours respondeo
+- 0573A quemadmodum: 'quema.dmodum' tiny gap inside the word at 573A line, ours quemadmodum
+- 0573B homicidium: speck before 'homicidium' (his ;homicidium), ours no mark
+- 0617B cogitare: 'cogitare,-quanto' a speck beside the comma; ours cogitare, quanto
+- 0618A non erunt me mores: 'non erunt me mores sancti' printed so on the plate (sense wants nos?/memores), ours same, kept

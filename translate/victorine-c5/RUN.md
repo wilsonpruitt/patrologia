@@ -5,7 +5,7 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 | S98 .47 S99 .36 S89 .45 S108 .50 | | | |
+| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 | | | |
 
 - **2026-12-26 SETUP, first pass: RUNNING** (Sonnet; `SETUP-BRIEF.md`). Then the line-by-line pass (six agents, two rounds of three), then the pilot (S89 and the stint with I.9 / II.8).
 - **SETUP, first pass: HALF DONE** (Sonnet, 0.13M; `SETUP.md`): scans, page map, tables restored in plate order, Werner aligned. Coordinator took out 12 bad patches (4 paragraph splits, 3 in mid-sentence; 8 moved anchors), added forced breaks (`data/chunk-breaks.json`), re-chunked: **173 chunks, 31 stints S89-S119** (`STINTS.tsv`). **Second half RUNNING:** agent P (plate, flags), agent Q (census); `SETUP-B-BRIEF.md`.
@@ -17,5 +17,6 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 - **Reader D DONE** (363-372, 399-466: every sheet; 13 patches applied). 
 - **S99 DONE** (0.36M; 0059-0063; 6 `[cj:]`; 1 patch applied). Coordinator read 0060 and 0063: right, no negative lost, the opponents' view (335D-336C) plain. *cognitio* cognition (my note was wrong). 
 - **S89 DONE** (0.45M; 0003-0008; 6 `[sic:]`, 2 `[cj:]`; 5 patches applied). Coordinator read 0003 and 0007: right, the opening reads well, no negative lost. 
-- **S108, PILOT TWO DONE** (0.50M; 0112-0117; 5 `[cj:]`, 8 `[sic:]`; 2 patches applied + a head). Coordinator read 0113 whole: right, the argument exact, no negative lost; two markers withdrawn. **S90, S91 RUNNING; reader F RUNNING.**
+- **S108, PILOT TWO DONE** (0.50M; 0112-0117; 5 `[cj:]`, 8 `[sic:]`; 2 patches applied + a head). Coordinator read 0113 whole: right, the argument exact, no negative lost; two markers withdrawn. **S90, S91 RUNNING.** **S92 RUNNING.**
 - **LIVE WORKS, faults found (list for Wilson, nothing changed):** 11064 0011 s22 "only" misplaced; 11081 0032B a comma for a new sentence.
+- **Reader F DONE: THE LINE-BY-LINE PASS IS COMPLETE** (173-618, every sheet; F 0.31M; 16 patches + 547C *negante* of the coordinator). Setup in all 2.14M (plan 2.5M). Werner and shared tables to be rerun once more.
