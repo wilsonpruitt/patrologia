@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S76, C4 In Apocalypsim Joannis, chunks 0000-0004. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and script for single words, u0196 0698A by eye.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR; 0698A by eye)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0683B",
+      "to": "0684D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0683 (below the double rule)",
+      "source": "s262 c0683.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "Title in two lines of capitals, short rule, PRIMUS PROLOGUS IN SEPTEM LIBROS without a stop; PROLOGUS ALTER with its italic line, partly struck through by a reader's pen (vitam brevi). Loadiciam plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0685A",
+      "to": "0686D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0685",
+      "source": "s262 c0685.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "LIBER PRIMUS mid-page, columns below it as our file has them. incendit (0685C, over a line end) plain. Full stop after castitatem (0686C). Our file agrees. No foot note."
+    },
+    {
+      "from": "0687A",
+      "to": "0688D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0687",
+      "source": "s262 c0687.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "praeter radiatas, quando possibile (0687A), nube with specks about it, consuevit, infirmarum (0688B-C), ut animum (0688D) plain. Patmos: worn crossbar, as patched. Our file agrees. No foot note."
+    },
+    {
+      "from": "0689A",
+      "to": "0690D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0689",
+      "source": "s262 c0689.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "No closing guillemet after tradiderunt (0689A). figurat, justo et non probante, Etenim, significetur, gulae plain. Full stop after corde (0690D). Our file agrees. No foot note."
+    },
+    {
+      "from": "0691A",
+      "to": "0692D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0691",
+      "source": "s262 c0691.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "manus eorum, superbiam (0691B), consiliis (0692B), Si omne (0692D) plain. utro:que (0692C): worn s, as settled. Our file agrees. No foot note."
+    },
+    {
+      "from": "0693A",
+      "to": "0694D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0693",
+      "source": "s262 c0693.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "Qui roman before italic audit dicat (0693C). Verbo with capital 0694D, verbo small 0694C. Our file agrees. No foot note."
+    },
+    {
+      "from": "0695A",
+      "to": "0696D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0695",
+      "source": "s262 c0695.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "No comma between audientium and servantium (0695A); full stop after possit (0695C); completur (0696D) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0697A",
+      "to": "0698D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0697",
+      "source": "s262 c0697.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "leguntur et, Christum omnium, babent, fervent, principio plain. 0698A our cum: the letter has the same worn form as the e of egenum one line above; u0196 (seen) a plain eum: pending patch. Otherwise our file agrees. No foot note."
+    }
+  ]
+}

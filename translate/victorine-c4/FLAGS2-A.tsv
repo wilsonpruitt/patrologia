@@ -1,0 +1,7 @@
+chunk	col	what	reading	reprint_reading
+0011	0716C	broken bracket in s262: "[non}omnino" (closing bracket set as a brace, no space after)	TEI "[non] omnino" kept (not patched)	not checked
+0012	0721B	s262 prints "paupertatem suam" in the commentary (lemma 718D/Apoc 2:9 reads tuam); reprint F182 reads tuam	TEI "suam" kept as printed (checked enlarged 2.2x)	F182 tuam
+0028	0759A	s262 prints "divinornm" (rn for ru, a broken sort); TEI carries the same	TEI "divinornm" kept as printed	reprint F340 reads divinorum
+0028	0759D	s262 prints "andivi" in both "Omnes andivi dicentes, ipsos" and "Omnes andivi dicentes, sedenti": the second letter has the n form (turned or worn u); our TEI has audivi at the first and andivi at the second for the same plate shape	TEI second "andivi" kept; first "audivi" left as is (inconsistent, editor to settle)	reprint F344 reads audivi
+0029	0763A	s262 prints "Apto igitur sicut primum animal" (o clear at 3x; sense needs Apte, cf. "Apte ergo", "Apte dicitur" on 764AB)	TEI "Apto" kept as printed	no reprint row
+0031	0765D	s262 prints "bordei" twice ("bilibres bordei denario. In medio" and "tres bilibres bordei denario, quasi diceret"), the first letter b-shaped on both (h elsewhere on the page, e.g. 766A hordei); our TEI has hordei at the first and bordei at the second	TEI left as is, second "bordei" kept; first "hordei" left (inconsistent, editor to settle)	reprint F367 reads hordei

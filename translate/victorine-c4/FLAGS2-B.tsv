@@ -1,0 +1,13 @@
+chunk	col	what	reading	reprints_reading
+0034	0775A	cobibitio (b for h, ink-filled arch; enlarged 6x; the same word 786A prints h normally)	cobibitio	cohibitio (TEI keeps cohibitio)
+0037	0783A	moribus (sense wants minoribus: "in sublimioribus quam in minoribus hypocritarum personis"); letters clear, enlarged x2.5	moribus	not consulted; TEI = plate
+0039	0788D	in cum vera fide (c for e; clear c in BOTH impressions 787 and 787r, enlarged x10; next line: non solum eum hominem)	cum	u0196, g104 OCR: eum; cur: cum (TEI keeps cum as printed)
+0040	0790B	"et hic dicitur": the c of hic is broken to two specks (hi:) in BOTH impressions 789 and 789r, enlarged x4; hic stands (grammar)	hi:	u0196/g104 reprint OCR hi (FLAGS F480); TEI hic kept
+0041	0793A	cruxifixus (x for c in the italic lemma, Apoc 11:8; clear x, enlarged x4; the commentary at 793C prints crucifixus)	cruxifixus	not looked at (reprint OCR garbled: erizifixus / eruxifizus); TEI = plate
+0042	0797A	'qui corrumpunt terram. tertium vae' : the plate prints a full stop before lowercase tertium (sense wants a comma; enlarged x3)	terram.	u0196 OCR: terram, (comma); TEI has the comma, so TEI differs from the plate here; not patched (plate misprint)
+0043	0797C	'et par justitiam ad gloriam' (par for per; clear a, enlarged x3)	par	u0196, g104, cur OCR all par; TEI par
+0048	0811A	no stop printed after ecclesiasticorum before Dicat (gap, no point; enlarged x3); TEI also has none	(no stop)	not consulted
+0048	0811B	virgines enlm sunt (l for i; enlarged x3); TEI keeps enlm as printed	enlm	u0196/g104/cur OCR: enim
+0049	0812A	par duas bestias (par for per; clear a, enlarged x3); TEI keeps par	par	u0196 OCR: per
+0049	0812B	principallum virtutum (extra l, enlarged x3; the next occurrence, 812B line 10, prints principalium); TEI has principalium, so TEI differs from the plate; not patched (plate misprint)	principallum	not consulted
+0049	0814B	majorem dolo-/lorem habeat: dololorem (syllable repeated across the line break; read at native size; sense: dolorem); TEI keeps dololorem	dolo-lorem	not consulted

@@ -1,0 +1,56 @@
+[
+ {
+  "col": "0777C",
+  "chunk": "0035",
+  "tei_find": "et terrae motus magnus.</hi>",
+  "tei_replace": "et terraemotus magnus.</hi>",
+  "chunk_find": "et terrae motus magnus.*",
+  "chunk_replace": "et terraemotus magnus.*",
+  "why": "PLATE s262 777 left col lower half, enlarged x3: the lemma prints terræmotus as one word (the commentary below prints terraemotus, as TEI has it); TEI lemma has terrae motus as two words, the only such split in the file."
+ },
+ {
+  "col": "0782B",
+  "chunk": "0037",
+  "tei_find": "ut dici non luceret",
+  "tei_replace": "ut diei non luceret",
+  "chunk_find": "ut dici non luceret",
+  "chunk_replace": "ut diei non luceret",
+  "why": "PLATE s262 781 right col lower half (782B), enlarged x3: prints 'ut diei non luceret' (clear i after e; matches the lemma 'tertia pars diei non luceret'). TEI 'dici' is not a word here. Reprints also read diei."
+ },
+ {
+  "col": "0799C",
+  "chunk": "0043",
+  "tei_find": "trahebat tertiam parem stellarum",
+  "tei_replace": "trahebat tertiam partem stellarum",
+  "chunk_find": "trahebat tertiam parem stellarum",
+  "chunk_replace": "trahebat tertiam partem stellarum",
+  "why": "PLATE s262 799 left col lower half (799C lemma, Apoc 12:4), enlarged x3: prints 'tertiam partem stellarum' clearly; TEI 'parem' is a typo (flag F522); the commentary at 799D also has 'tertiam partem stellarum'."
+ },
+ {
+  "col": "0800C",
+  "chunk": "0044",
+  "tei_find": "angeli ejus praelibantur cum dracone",
+  "tei_replace": "angeli ejus praeliabantur cum dracone",
+  "chunk_find": "angeli ejus praelibantur cum dracone",
+  "chunk_replace": "angeli ejus praeliabantur cum dracone",
+  "why": "PLATE s262 799 right col lower half (800C lemma, Apoc 12:7), enlarged x3: prints 'angeli ejus praeliabantur cum dracone' (as the commentary below, 800D, also has it). TEI 'praelibantur' (a real word, wrong verb) is a typo; flag F527."
+ },
+ {
+  "col": "0801C",
+  "chunk": "0044",
+  "tei_find": "supernae pietatis dono, ut bonorum angelorum;",
+  "tei_replace": "supernae pietatis dono, et bonorum angelorum;",
+  "chunk_find": "supernae pietatis dono, ut bonorum angelorum;",
+  "chunk_replace": "supernae pietatis dono, et bonorum angelorum;",
+  "why": "PLATE s262 801 left col lower half, enlarged x3: prints 'dono, et bonorum angelorum;' (clear e,t). TEI 'ut' is wrong (flag F533: reprints et)."
+ },
+ {
+  "col": "0810C",
+  "chunk": "0048",
+  "tei_find": "sicut citharaeodorum citharizantium",
+  "tei_replace": "sicut citharaedorum citharizantium",
+  "chunk_find": "sicut citharaeodorum citharizantium",
+  "chunk_replace": "sicut citharaedorum citharizantium",
+  "why": "809R2 enlarged x3: plate prints citharaedorum (ae ligature, d), no o; lemma 810B is citharaedorum"
+ }
+]

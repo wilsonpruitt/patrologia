@@ -14,7 +14,7 @@ Same author as *Benjamin major*, *minor* and the *Annotations on the Psalms*: **
 | *electi · reprobi · mali · perversi* | the elect · the reprobate · the evil · the perverse | |
 | *tribulatio · persecutio · tentatio · pressura* | tribulation · persecution · temptation · affliction | |
 | *significare · designare · exprimere · figurare · intelligi, accipi per* | signify · designate · express · figure · be understood, taken by | one word each |
-| *figura · signum · species · similitudo · imago · symbolum · anagoge* | figure · sign · appearance · likeness · image · symbol · anagoge | Book I, cap. 1: the four kinds of vision; S76 settles, all follow |
+| *figura · signum · species · similitudo · imago · symbolum · anagoge* | figure · sign · appearance · likeness · image · symbol · anagogy | Book I, cap. 1: the four kinds of vision; S76 settles, all follow |
 | *videlicet, scilicet, id est* | namely, that is | vary as he does; do not drop |
 | *quasi diceret, ac si diceret* | as if he said | |
 
@@ -31,3 +31,8 @@ Same author as *Benjamin major*, *minor* and the *Annotations on the Psalms*: **
 
 ## Who owns what
 S76 title, prologues, Book I cap. 1-2 (four kinds of vision, greeting) · S77 I.3-4 (the Son of man) · S78, S79 I.5-11 (seven Churches) · S80 II.1-3 (throne, living creatures, book) · S81 II.4-10, III.1 (seals) · S82 III.2-7 (trumpets) · S83 III.8, IV.1-6 (woman, dragon, beasts, Lamb) · S84 IV.7-V.7 (harvest, bowls) · S85 V.8-VI.1 (bowls end, Babylon) · S86 VI.2-VII prologue (Babylon's fall, judgment) · S87 VII.1-6 (the new Jerusalem) · S88 VII.7-10 (the stones, river, end).
+
+## After S76 (coordinator, 2026-12-25): binds S77-S88
+- **The three tables at the head of `src/english/11552/cruces-S76.md` bind** (heads; verses; terms). Read chunks 0001 and 0003 in English for the voice.
+- RULED: *anagoge* anagogy · *animus* and *mens* both "mind" in this work (over § R14), *spiritus* spirit · *testis, testimonium, testificari* witness, everywhere (11:7, 12:17, 19:10, 20:4 too) · *saecularis* worldly business, secular princes · *sequitur* "There follows:" · *conspectus* sight · *candelabrum* lampstand, *lucerna* lamp · *ira* wrath · *imperium* dominion.
+- A running phrase of John that Richard repeats without italics has the same English as in the verse.

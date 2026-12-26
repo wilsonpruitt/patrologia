@@ -1,0 +1,65 @@
+[
+ {
+  "col": "0716C",
+  "chunk": "0011",
+  "tei_find": "quod to\nsive in dilectione Dei",
+  "tei_replace": "quod te\nsive in dilectione Dei",
+  "chunk_find": "quod to sive in dilectione Dei",
+  "chunk_replace": "quod te sive in dilectione Dei",
+  "why": "PLATE s262 sheet 715 right col lines 6-7 of 716C, enlarged 2.2x: \"id est, quod te / sive in dilectione\"; \"to\" is no sense (te minorasti). Reprints not consulted (s262 clear)."
+ },
+ {
+  "col": "0716D",
+  "chunk": "0011",
+  "tei_find": "imperfectum, cum admonet ut",
+  "tei_replace": "imperfectum, eum admonet ut",
+  "chunk_find": "imperfectum, cum admonet ut poenitendo",
+  "chunk_replace": "imperfectum, eum admonet ut poenitendo",
+  "why": "PLATE s262 sheet 715 right col 716D line 2, enlarged 2.2x: \"vident imperfectum, eum admonet ut poenitendo\" (initial e, not c; compare cujus above). eum = the bishop; sense holds (Dominus ... eum admonet ut ... recuperet). Reprints not consulted; if reprints print cum, s262 still decides. Judgement of a sort: both construe, plate reads eum."
+ },
+ {
+  "col": "0720C",
+  "chunk": "0012",
+  "tei_find": "vel succendere\ndicitur, eum non hoc",
+  "tei_replace": "vel succendere\ndicitur, cum non hoc",
+  "chunk_find": "succendere dicitur, eum non hoc",
+  "chunk_replace": "succendere dicitur, cum non hoc",
+  "why": "PLATE s262 sheet 719 right col, 720C line 2, enlarged 2.2x: \"cendere dicitur, cum non hoc vel illud ipse, sed, ipso praecipiente\"; cum (temporal) is required by the construction. s262 OCR and a reprint also read cum (flag F176)."
+ },
+ {
+  "col": "0739B",
+  "chunk": "0020",
+  "tei_find": "perfecta satus minime",
+  "tei_replace": "perfecta salus minime",
+  "chunk_find": "perfecta satus minime consistit",
+  "chunk_replace": "perfecta salus minime consistit",
+  "why": "PLATE s262 sheet 739 left col (739B), line \"bus perfecta salus minime consistit apud se extolle-\", read at native size and enlarged 2.2x: \"salus\" (l, not t). \"satus\" is no word here; the reprint reads salus (F251), s262 OCR safus."
+ },
+ {
+  "col": "0739C",
+  "chunk": "0020",
+  "tei_find": "quia et si quis charitate caret",
+  "tei_replace": "quia et, si quis charitate caret",
+  "chunk_find": "quia et si quis charitate caret",
+  "chunk_replace": "quia et, si quis charitate caret",
+  "why": "PLATE s262 sheet 739 left col (739C), enlarged 2.4x: \"quia et, si quis charitate caret, pauper est,\" a small comma stands after \"et\" (thin, lower than baseline, like the others on the line). TEI has none. Low-confidence-by-size, but the mark is a comma, not a speck."
+ },
+ {
+  "col": "0757C",
+  "chunk": "0027",
+  "tei_find": "coram Agno humittando se",
+  "tei_replace": "coram Agno humiliando se",
+  "chunk_find": "coram Agno humittando se",
+  "chunk_replace": "coram Agno humiliando se",
+  "why": "Plate (enlarged 3x): humiliando, ten letters h-u-m-i-l-i-a-n-d-o, the l and second i worn but the stroke count fits; humittando is a non-word and the sense (humiliando se, illum exaltando) needs humiliando. Flag F337 (alt humiliando). Worn sorts, moderate-high confidence."
+ },
+ {
+  "col": "0765A",
+  "chunk": "0031",
+  "tei_find": "id est, cum cum secundum processum",
+  "tei_replace": "id est, cum secundum processum",
+  "chunk_find": "id est, cum cum secundum processum",
+  "chunk_replace": "id est, cum secundum processum",
+  "why": "Plate line 1 of col 765A reads \"ruisset sigillum, id est, cum secundum processum\": one cum. TEI has it doubled (dittography). Clear at native size."
+ }
+]

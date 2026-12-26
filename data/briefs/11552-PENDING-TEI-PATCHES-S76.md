@@ -1,0 +1,4 @@
+# 11552 *In Apocalypsim Joannis*: pending TEI patches, stint S76 (2026-12-25), cols 0683B-0698D
+1. **0698A** (chunk 0004) *a diripientibus cum minime pensant* -> *a diripientibus eum minime pensant*. s262: the letter has lost its bar, exactly as the *e* of *egenum* one line above; u0196 a plain *eum* (g104, cur the same by OCR); Ps 34:10 *a diripientibus eum*. The English has it.
+
+**Migne's own type, not to be patched:** 0684D *Loadiciam* · 0685C *incendit* · 0687A *praeter radiatas*, *quando* · 0688B *nube* · 0688C *infirmarum* · 0688D *ut animum* · 0689A *speciem ipsam seipsum*, *figurat* · 0689B *justo et non probante* · 0689D *Etenim*, *caracterizantem* · 0690A *significetur* · 0690D *gulae* · 0691B *eorum provocant*, *superbiam* · 0692B *consiliis* · 0692D *Si* · 0696D *completur* · 0697A *posita* · 0697B *et Veteri* · 0697C *Christum* · 0697D *babent*, *fervent* · 0698A *quaedam*, *principio*.
