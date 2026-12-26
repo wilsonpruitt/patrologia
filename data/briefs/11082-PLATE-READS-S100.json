@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S100, Victorine C5, De sacramentis, chunks 0064-0068. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0339D",
+      "to": "0340D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0339",
+      "source": "b54 c0339.png read by eye in third-column crops at native size, corners and last lines; u176 c0339.png in strips at the doubtful places only",
+      "found": "From CAP. VII in the left column to the foot of the right. Letter for letter with our file. No foot note."
+    },
+    {
+      "from": "0341A",
+      "to": "0342D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0341",
+      "source": "b54 c0341.png read by eye in third-column crops at native size, corners and last lines; u176 c0341.png in strips at the doubtful places only",
+      "found": "Letter for letter. vinceret.r at 0341B under a blot, 1879 vinceretur. Hebr. ii as our file."
+    },
+    {
+      "from": "0343A",
+      "to": "0344D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0343",
+      "source": "b54 c0343.png read by eye in third-column crops at native size, corners and last lines; u176 c0343.png in strips at the doubtful places only",
+      "found": "Letter for letter. Gen. xviii and ibid. at 0344C as our file; roboretur et vivat in both printings."
+    },
+    {
+      "from": "0345A",
+      "to": "0346D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0345",
+      "source": "b54 c0345.png read by eye in third-column crops at native size, corners and last lines; u176 c0345.png in strips at the doubtful places only",
+      "found": "Letter for letter, except the head of CAP. VI: b54 per secunaa. habet perfectum, de lege sumptum, praecipitur, perfecte eatur plain in both printings."
+    },
+    {
+      "from": "0347A",
+      "to": "0348C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0347",
+      "source": "b54 c0347.png read by eye in third-column crops at native size, corners and last lines; u176 c0347.png in strips at the doubtful places only",
+      "found": "Letter for letter. fieri. alii with a full stop (1879 a comma); ut ubi per sententiam alius in both; dispersa. et (1879 a comma)."
+    },
+    {
+      "from": "0349A",
+      "to": "0350D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0349",
+      "source": "b54 c0349.png read by eye in third-column crops at native size, corners and last lines; u176 c0349.png in strips at the doubtful places only",
+      "found": "Letter for letter. in carue (1879 carne); erant Propterea without a stop in both; de uno scriptum in both."
+    },
+    {
+      "from": "0351A",
+      "to": "0351B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0351",
+      "source": "b54 c0351.png read by eye in third-column crops at native size, corners and last lines; u176 c0351.png in strips at the doubtful places only",
+      "found": "Left column to the end of CAP. III. Letter for letter. The rest is S101's."
+    }
+  ]
+}

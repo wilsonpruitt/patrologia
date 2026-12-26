@@ -98,3 +98,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S97 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S97.md` bind** (original sin; the lawsuit of man, God and the devil): *causa* **cause** · *patronus* patron · *vindicare* claim · *satisfacere* make satisfaction · *recompensare, retributio* give in compensation, recompense · *vegetare* enliven beside *vivificare* quicken · *purgatorium* purgatorial fire · *lavacrum* washing. 11093 (*Miscellanea*, Latin) has the lawsuit: a second witness.
 - A misprint INSIDE a quotation is `[cj:]`; `[var:]` only where Hugh's own Bible differs.
+
+## After S100 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S100.md` bind** (the sacrament of faith; vows, tithes, circumcision; commandments). *votum* vow of a promise to God, wish of a will (S98) · *sacramenta militaria* military sacraments · *signaculum* seal · *Non occides* **Thou shalt not kill** (live 11089, 11091), *homicidium* homicide. Markers CONFIRMED (348B the least sure).
