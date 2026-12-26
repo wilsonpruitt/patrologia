@@ -66,13 +66,6 @@
   },
   {
    "work": "90031",
-   "col": "0514B",
-   "find": "Reficieris, ne\ndeficias. Nec",
-   "replace": "Reficieris, ne\ndelicias. Nec",
-   "why": "F0270: ours deficias, print 'delicias. Nec exspectab-' (both prints; first letter l has no crossbar); Migne's text, may be his slip for deficias: translator to see"
-  },
-  {
-   "work": "90031",
    "col": "0528B",
    "find": "ista\nest querel a illorum",
    "replace": "ista\nest querela illorum",

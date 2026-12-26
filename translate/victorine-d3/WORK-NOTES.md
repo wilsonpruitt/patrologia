@@ -7,7 +7,7 @@
 6. **Foot notes 48, 48*, 49-53** stand as `[fn: n | …]`; each needs `[nt: …]` at the same place in the English. 48 is signed by Migne's own editor and names Ignatius of Loyola.
 7. **Numbers of titles as printed:** TIT. CCXVI at 0585D (for CXCVI) and CAP. XVII at 0613A (for XLVII) stand; crux, no marker in a head.
 8. **Copies.** The 1854 print (`a54`) lacks 555-558 and 611-618: there `g79` (1879) alone; ours stands where it construes. Elsewhere a54 rules.
-9. 0514B *delicias*: the print's letters; the sense wants *deficias* ("lest thou faint"): `[cj:]` or `[sic:]` as the stint sees it on the page. 0566B *juste*: as printed.
+9. 0514B: **withdrawn.** The print has *deficias* with a worn *fi*; seen by the coordinator. A worn *fi* looks like *li* in a54: beware. 0566B *juste*: as printed.
 10. **TIT. LXXXIII and its neighbours (theophany):** *theophania* "theophany", *imago* image, *similitudo* likeness. Every word on seeing God "in itself" or "in an image" exact; no smoothing. A crux says what is close to Dionysius or Eriugena only if you have opened the place.
 11. Werner of St Blasien (10602) copies about 4,900 words: a witness for a place that does not construe, never a patch.
 12. **Attribution:** no note of ours names an author inside the text.
@@ -26,3 +26,6 @@ I read half of 0005, the end of TIT. XLI and every `[cj:]`: right, no negative l
 
 ## After S145, coordinator's rulings
 I read TIT. LXXIV and LXXV whole (0509A-0511A) and every marker: right, no negative lost; the letter to a troubled friend reads as a letter. Its four tables bind. All three `[cj:]` stay. *animus* "mind" in TIT. LXX, *anima* "she" in TIT. LII: YES, there only. The misplaced points at 0503C, 0505C, 0510D read by the sense, listed: YES. 0508C, 0513C: crux only.
+
+## After S146, coordinator's rulings
+I read TIT. LXXXIII whole, TIT. LXXXI in part, 0520 and 0523 against the Latin: right. Its tables bind (theophany, image, likeness). Markers 0517A, 0523B, 0525A stay. 0520C *in ipso* of God: YES. 0517C, 0518A, 0518C, 0522B: crux only. The three sentences on theophany go to the introduction as they stand: LXXXIII calls every creature a theophany and never asks whether God is seen only in likenesses.

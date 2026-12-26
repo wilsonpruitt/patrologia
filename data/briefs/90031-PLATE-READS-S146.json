@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S146, 90031, chunks 0016-0021. a54 (1854) is the control; pages read by eye in half-columns, word by word against our Latin, corners checked. g79 not read through: opened in parts only.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d3/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d3/g79 (1879): 0514A-C, 0515A-D, 0518A-D, 0520B-D, 0521A, 0522A-C, 0523A-C, 0525A-C, 0527A (top), 0529A",
+ "page_map": "translate/victorine-d3/SETUP.md",
+ "reads": [
+  {
+   "from": "0513D",
+   "to": "0514D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0513",
+   "source": "a54 c0513.png; g79 at the doubtful places",
+   "found": "0514B deficias: worn fi ligature in both prints, not delicias (patch to withdraw). 0513D au quando."
+  },
+  {
+   "from": "0515A",
+   "to": "0516D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0515",
+   "source": "a54 c0515.png; g79 at the doubtful places",
+   "found": "0515B Lassessentem, both. 0516B aescendentem, a worn d."
+  },
+  {
+   "from": "0517A",
+   "to": "0518D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0517",
+   "source": "a54 c0517.png; g79 at the doubtful places",
+   "found": "No difference. TIT. LXXXIII: ad materiam twice, both prints."
+  },
+  {
+   "from": "0519A",
+   "to": "0520D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0519",
+   "source": "a54 c0519.png; g79 at the doubtful places",
+   "found": "Foot: note 51, as ours. Head of LXXXIX: a point after Dei (worn comma). 0520C facta est. In ipso, both."
+  },
+  {
+   "from": "0521A",
+   "to": "0522D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0521",
+   "source": "a54 c0521.png; g79 at the doubtful places",
+   "found": "0521A poeniientia, 0522C emim (g79 right in both). 0522B doctrinam nostram, both. Foot: signature only."
+  },
+  {
+   "from": "0523A",
+   "to": "0524D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0523",
+   "source": "a54 c0523.png; g79 at the doubtful places",
+   "found": "0523B honorificatus, both; Creator is."
+  },
+  {
+   "from": "0525A",
+   "to": "0526D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0525",
+   "source": "a54 c0525.png; g79 at the doubtful places",
+   "found": "0525A negans eum, cognovit, both."
+  },
+  {
+   "from": "0527A",
+   "to": "0528D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0527",
+   "source": "a54 c0527.png; g79 at the doubtful places",
+   "found": "0528A delexit (g79 dilexit). 0528D plusquam, one word."
+  },
+  {
+   "from": "0529A",
+   "to": "0529A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0529",
+   "source": "a54 c0529.png; g79 at the doubtful places",
+   "found": "To the end of TIT. XCVIII. familior, effectum, diligebat: both."
+  }
+ ]
+}
