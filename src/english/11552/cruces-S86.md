@@ -175,3 +175,6 @@ Latin / English by script, markers left out (*sine* is not counted in the Latin,
 ## HARMONISE R15 (H2, 2026-12-25)
 What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
 *there is added*, *adds* for *subdere* (0844D, 0846D, 0848A, 0849B-C, 0854A, 0854C, 0855D, 0857B) · *fatherland* (0847D) · *wicked deeds* (0854A) · *wages of damnation* (0857D) · *abiding places* (0858D). Rulings *cast*, *sulfur* were this stint's own. No marker taken out.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0849B** *aliis* are men, *sanctis* goes with the spirits (over the line above).

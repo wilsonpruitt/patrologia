@@ -189,3 +189,6 @@ What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chun
 *preach the good tidings to* for *evangelizare* (14:6, 0812A, 0812C) · *fatherland* (0812C) · *most grievous* persecution, *gravely*, *grievous* (0812A, 0814C-D, 0821D, 0822A, 0825B, 0826C, 0827C: "heavy") · *there is understood* (0813D, 0814B, 0820B, 0820D) · *attendants* (0814B: "minions") · *wages* (0815D) · *does not reproach*, Jas 1:5 (0818D) · *seem* for *videntur* (0819A, 0826B, 0827A) · *lead to* for *perducere* (0812D, 0820D) · *bridling* (0822A) · *abiding* (0824A) · *wicked deed* (0825A) · *the turning into blood* (0824D, 0826A: "the becoming blood") · "then" for *ergo* · closing lists without a verb (0823C keeps "is": *est*).
 - **0824B** *Judaeorum*: the English now has its full stop.
 No marker taken out.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0818B-C** his own summary changes chapters II and III about; kept.

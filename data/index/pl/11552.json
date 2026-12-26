@@ -1,0 +1,1607 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6504,
+  "textIdno": 11552,
+  "title": "In Apocalypsim Joannis",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "683b",
+  "colLast": "888b",
+  "counts": {
+    "scripture": 154,
+    "fontes": 0,
+    "heads": 81,
+    "headnotes": 21,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "688c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.21",
+      "refDisplay": "Psal. XXI",
+      "column": "689a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.45",
+      "refDisplay": "Psal. XLV",
+      "column": "690a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Wis.1",
+      "refDisplay": "Sap. I",
+      "column": "691a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.79",
+      "refDisplay": "Psal. LXXIX",
+      "column": "691a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.16",
+      "refDisplay": "Gen. XVI",
+      "column": "691b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Neh.2",
+      "refDisplay": "II Esdr. II",
+      "column": "691c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.44",
+      "refDisplay": "Psal. XLIV",
+      "column": "691d",
+      "chunk": 2
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "692a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "Psal. LXVII",
+      "column": "692a",
+      "chunk": 2
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "I Cor. XII",
+      "column": "692a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.132",
+      "refDisplay": "Psal. CXXXII",
+      "column": "692a",
+      "chunk": 2
+    },
+    {
+      "refKey": "John.20",
+      "refDisplay": "Joan. XX",
+      "column": "692b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Rev.22",
+      "refDisplay": "Apoc. XXII",
+      "column": "693c",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "694d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "696a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Acts.1",
+      "refDisplay": "Act. I",
+      "column": "699b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Isa.26",
+      "refDisplay": "Isai. XXVI",
+      "column": "699c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Rev.1",
+      "refDisplay": "Apoc. I",
+      "column": "702c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Matt.18",
+      "refDisplay": "Matth. XVIII",
+      "column": "705d",
+      "chunk": 8
+    },
+    {
+      "refKey": "1Cor.11.3",
+      "refDisplay": "I Cor. XII",
+      "refKeyPrinted": "1Cor.12",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Cor. XII); the locus is 1Cor.11.3 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "706d",
+      "chunk": 8
+    },
+    {
+      "refKey": "John.15",
+      "refDisplay": "Joan. XV",
+      "column": "707d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.18.5",
+      "refDisplay": "Psal. XIX",
+      "refKeyPrinted": "Ps.19",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XIX); the locus is Ps.18.5 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "708a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Heb.4",
+      "refDisplay": "Hebr. IV",
+      "column": "708d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Wis.31",
+      "refDisplay": "Sap. XXXI; Matth. XIII",
+      "column": "709d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Sap. XXXI; Matth. XIII",
+      "column": "709d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Esth.5",
+      "refDisplay": "Esther. V",
+      "column": "710a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Rev.2",
+      "refDisplay": "Apoc. II",
+      "column": "712d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Mark.13",
+      "refDisplay": "Marc. XIII",
+      "column": "713a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Job.1",
+      "refDisplay": "Job I",
+      "column": "714b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Gal.2",
+      "refDisplay": "Galat. II",
+      "column": "714d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Matt.12",
+      "refDisplay": "Matth. XII; Luc. VIII",
+      "column": "714d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Luke.8",
+      "refDisplay": "Matth. XII; Luc. VIII",
+      "column": "714d",
+      "chunk": 10
+    },
+    {
+      "refKey": "2Cor.6",
+      "refDisplay": "II Cor. VI",
+      "column": "717b",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.33.9",
+      "refDisplay": "Psal. XXXIV",
+      "refKeyPrinted": "Ps.34",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. XXXIV); the locus is Ps.33.9 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "718b",
+      "chunk": 11
+    },
+    {
+      "refKey": "Rev.2",
+      "refDisplay": "Apoc. II",
+      "column": "718d",
+      "chunk": 12
+    },
+    {
+      "refKey": "2Tim.3.12",
+      "refDisplay": "II. Tim. II",
+      "refKeyPrinted": null,
+      "corrected": true,
+      "correctionNote": "Migne prints (II. Tim. II); the locus is 2Tim.3.12 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "720d",
+      "chunk": 12
+    },
+    {
+      "refKey": "Rev.2",
+      "refDisplay": "Apoc. II",
+      "column": "721c",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "724a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.30",
+      "refDisplay": "Psal. XXX",
+      "column": "724b",
+      "chunk": 13
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "724b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Rev.2",
+      "refDisplay": "Apoc. II",
+      "column": "724d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Luke.13",
+      "refDisplay": "Luc. XIII",
+      "column": "726c",
+      "chunk": 14
+    },
+    {
+      "refKey": "Jer.17.10",
+      "refDisplay": "Jer. VII",
+      "refKeyPrinted": "Jer.7",
+      "corrected": true,
+      "correctionNote": "Migne prints (Jer. VII); the locus is Jer.17.10 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "727a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Ps.2",
+      "refDisplay": "Psal. II",
+      "column": "728a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Matt.19",
+      "refDisplay": "Matth. XIX",
+      "column": "728a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "728b",
+      "chunk": 15
+    },
+    {
+      "refKey": "Rev.3",
+      "refDisplay": "Apoc. III",
+      "column": "728d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Ps.68",
+      "refDisplay": "Psal. LXVIII",
+      "column": "731d",
+      "chunk": 17
+    },
+    {
+      "refKey": "Matt.10",
+      "refDisplay": "Matth. X",
+      "column": "732b",
+      "chunk": 17
+    },
+    {
+      "refKey": "Matt.25.34",
+      "refDisplay": "Matth. XV",
+      "refKeyPrinted": "Matt.15",
+      "corrected": true,
+      "correctionNote": "Migne prints (Matth. XV); the locus is Matt.25.34 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "732b",
+      "chunk": 17
+    },
+    {
+      "refKey": "Rev.3",
+      "refDisplay": "Apoc. III",
+      "column": "732d",
+      "chunk": 18
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV",
+      "column": "733c",
+      "chunk": 18
+    },
+    {
+      "refKey": "Acts.6.10",
+      "refDisplay": "Act. IV",
+      "refKeyPrinted": "Acts.4",
+      "corrected": true,
+      "correctionNote": "Migne prints (Act. IV); the locus is Acts.6.10 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "734a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Acts.5",
+      "refDisplay": "Act. V",
+      "column": "735d",
+      "chunk": 18
+    },
+    {
+      "refKey": "Ps.81",
+      "refDisplay": "Psal. LXXXI",
+      "column": "736d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Rev.3",
+      "refDisplay": "Apoc. III",
+      "column": "737c",
+      "chunk": 20
+    },
+    {
+      "refKey": "Rev.4",
+      "refDisplay": "Apoc. IV",
+      "column": "743c",
+      "chunk": 22
+    },
+    {
+      "refKey": "Rev.4",
+      "refDisplay": "Apoc. IV",
+      "column": "744a",
+      "chunk": 23
+    },
+    {
+      "refKey": "Wis.18",
+      "refDisplay": "Sap. XVIII",
+      "column": "744c",
+      "chunk": 23
+    },
+    {
+      "refKey": "Rom.12",
+      "refDisplay": "Rom. XII",
+      "column": "748c",
+      "chunk": 24
+    },
+    {
+      "refKey": "Rev.4",
+      "refDisplay": "Apoc. IV",
+      "column": "749c",
+      "chunk": 25
+    },
+    {
+      "refKey": "Mark.1.3",
+      "refDisplay": "Luc. I",
+      "refKeyPrinted": "Luke.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (Luc. I); the locus is Mark.1.3 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "750a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth. I",
+      "column": "750d",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Cor.3.3-1Cor.3.4",
+      "refDisplay": "I Cor. XIII.",
+      "refKeyPrinted": "1Cor.13",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Cor. XIII.); the locus is 1Cor.3.3-1Cor.3.4 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "751a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "751a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Jer.17",
+      "refDisplay": "Jer. XVII",
+      "column": "751b",
+      "chunk": 25
+    },
+    {
+      "refKey": "Eccl.12",
+      "refDisplay": "Eccle. XII",
+      "column": "751b",
+      "chunk": 25
+    },
+    {
+      "refKey": "Rev.5",
+      "refDisplay": "Apoc. V",
+      "column": "755a",
+      "chunk": 27
+    },
+    {
+      "refKey": "Deut.33",
+      "refDisplay": "Deut. XXXIII",
+      "column": "755a",
+      "chunk": 27
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X",
+      "column": "755d",
+      "chunk": 27
+    },
+    {
+      "refKey": "Isa.53",
+      "refDisplay": "Isa. LIII.",
+      "column": "756a",
+      "chunk": 27
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "756a",
+      "chunk": 27
+    },
+    {
+      "refKey": "Matt.2",
+      "refDisplay": "Matth. II",
+      "column": "756c",
+      "chunk": 27
+    },
+    {
+      "refKey": "Rev.6",
+      "refDisplay": "Apoc. VI",
+      "column": "760c",
+      "chunk": 29
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "762a",
+      "chunk": 29
+    },
+    {
+      "refKey": "Rev.6",
+      "refDisplay": "Apoc. VI",
+      "column": "762c",
+      "chunk": 30
+    },
+    {
+      "refKey": "Rev.6",
+      "refDisplay": "Apoc. VI",
+      "column": "764c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Rev.6",
+      "refDisplay": "Apoc. VI",
+      "column": "766d",
+      "chunk": 32
+    },
+    {
+      "refKey": "Rev.6",
+      "refDisplay": "Apoc. VI",
+      "column": "768b",
+      "chunk": 32
+    },
+    {
+      "refKey": "Rev.6",
+      "refDisplay": "Apoc. VI",
+      "column": "769b",
+      "chunk": 33
+    },
+    {
+      "refKey": "Luke.21",
+      "refDisplay": "Luc. XXI; Matth. XXIV",
+      "column": "769d",
+      "chunk": 33
+    },
+    {
+      "refKey": "Matt.24",
+      "refDisplay": "Luc. XXI; Matth. XXIV",
+      "column": "769d",
+      "chunk": 33
+    },
+    {
+      "refKey": "Rev.7",
+      "refDisplay": "Apoc. VII",
+      "column": "770c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Rev.8",
+      "refDisplay": "Apoc. VIII",
+      "column": "775b",
+      "chunk": 35
+    },
+    {
+      "refKey": "Rev.8",
+      "refDisplay": "Apoc. VIII",
+      "column": "776c",
+      "chunk": 35
+    },
+    {
+      "refKey": "Exod.20.24",
+      "refDisplay": "Exod. XVII",
+      "refKeyPrinted": "Exod.17",
+      "corrected": true,
+      "correctionNote": "Migne prints (Exod. XVII); the locus is Exod.20.24 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "776d",
+      "chunk": 35
+    },
+    {
+      "refKey": "Rev.8",
+      "refDisplay": "Apoc. VIII",
+      "column": "778c",
+      "chunk": 36
+    },
+    {
+      "refKey": "Rev.8",
+      "refDisplay": "Apoc. VIII",
+      "column": "779d",
+      "chunk": 36
+    },
+    {
+      "refKey": "Rev.8",
+      "refDisplay": "Apoc. VIII",
+      "column": "780c",
+      "chunk": 37
+    },
+    {
+      "refKey": "Rev.8",
+      "refDisplay": "Apoc. VIII",
+      "column": "782a",
+      "chunk": 37
+    },
+    {
+      "refKey": "Rev.9.1",
+      "refDisplay": "Apoc. VIII",
+      "refKeyPrinted": "Rev.8",
+      "corrected": true,
+      "correctionNote": "Migne prints (Apoc. VIII); the locus is Rev.9.1 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "783b",
+      "chunk": 38
+    },
+    {
+      "refKey": "Rev.9",
+      "refDisplay": "Apoc. IX",
+      "column": "786b",
+      "chunk": 39
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "788a",
+      "chunk": 39
+    },
+    {
+      "refKey": "Ps.38",
+      "refDisplay": "Psal. XXXVIII",
+      "column": "790b",
+      "chunk": 40
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccle. I",
+      "column": "790b",
+      "chunk": 40
+    },
+    {
+      "refKey": "Isa.30",
+      "refDisplay": "Isa. XXX",
+      "column": "790d",
+      "chunk": 40
+    },
+    {
+      "refKey": "Rev.10",
+      "refDisplay": "Apoc. X",
+      "column": "791b",
+      "chunk": 40
+    },
+    {
+      "refKey": "Rev.11",
+      "refDisplay": "Apoc. XI",
+      "column": "791c",
+      "chunk": 40
+    },
+    {
+      "refKey": "Rev.11",
+      "refDisplay": "Apoc. XI",
+      "column": "794c",
+      "chunk": 42
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "795b",
+      "chunk": 42
+    },
+    {
+      "refKey": "John.3",
+      "refDisplay": "Joan. III",
+      "column": "795b",
+      "chunk": 42
+    },
+    {
+      "refKey": "1John.2",
+      "refDisplay": "I Joan. II",
+      "column": "795c",
+      "chunk": 42
+    },
+    {
+      "refKey": "Rev.11",
+      "refDisplay": "Apoc. XI",
+      "column": "797d",
+      "chunk": 43
+    },
+    {
+      "refKey": "Rev.12",
+      "refDisplay": "Apoc. XII",
+      "column": "798d",
+      "chunk": 43
+    },
+    {
+      "refKey": "Rev.12",
+      "refDisplay": "Apoc. XII",
+      "column": "800c",
+      "chunk": 44
+    },
+    {
+      "refKey": "Rev.12",
+      "refDisplay": "Apoc. XII",
+      "column": "802d",
+      "chunk": 45
+    },
+    {
+      "refKey": "Rev.13",
+      "refDisplay": "Apoc. XIII",
+      "column": "804a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Rev.13",
+      "refDisplay": "Apoc. XIII",
+      "column": "806c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Rev.14",
+      "refDisplay": "Apoc. XIV",
+      "column": "809c",
+      "chunk": 48
+    },
+    {
+      "refKey": "Gal.6.4",
+      "refDisplay": "Galat. II",
+      "refKeyPrinted": "Gal.2",
+      "corrected": true,
+      "correctionNote": "Migne prints (Galat. II); the locus is Gal.6.4 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "810c",
+      "chunk": 48
+    },
+    {
+      "refKey": "Rev.14",
+      "refDisplay": "Apoc. XIV",
+      "column": "812a",
+      "chunk": 49
+    },
+    {
+      "refKey": "Rev.14",
+      "refDisplay": "Apoc., XIV",
+      "column": "815b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.8",
+      "refDisplay": "Psal. VIII",
+      "column": "816d",
+      "chunk": 50
+    },
+    {
+      "refKey": "Rev.15",
+      "refDisplay": "Apoc. XV",
+      "column": "819c",
+      "chunk": 51
+    },
+    {
+      "refKey": "Rev.15",
+      "refDisplay": "Apoc. XV",
+      "column": "821b",
+      "chunk": 52
+    },
+    {
+      "refKey": "Rev.16",
+      "refDisplay": "Apoc. XVI",
+      "column": "823b",
+      "chunk": 52
+    },
+    {
+      "refKey": "Rev.16",
+      "refDisplay": "Apoc. XVI",
+      "column": "823d",
+      "chunk": 53
+    },
+    {
+      "refKey": "Rev.16",
+      "refDisplay": "Apoc. XVI",
+      "column": "824c",
+      "chunk": 53
+    },
+    {
+      "refKey": "Rev.16",
+      "refDisplay": "Apoc. XVI",
+      "column": "825a",
+      "chunk": 53
+    },
+    {
+      "refKey": "Rev.16",
+      "refDisplay": "Apoc. XVI",
+      "column": "826b",
+      "chunk": 53
+    },
+    {
+      "refKey": "Rev.16",
+      "refDisplay": "Apoc. XVI",
+      "column": "827a",
+      "chunk": 54
+    },
+    {
+      "refKey": "Rev.16",
+      "refDisplay": "Apoc. XVI",
+      "column": "827d",
+      "chunk": 55
+    },
+    {
+      "refKey": "Rev.16",
+      "refDisplay": "Apoc. XVI",
+      "column": "830a",
+      "chunk": 56
+    },
+    {
+      "refKey": "Rev.17",
+      "refDisplay": "Apoc. XVII",
+      "column": "832a",
+      "chunk": 56
+    },
+    {
+      "refKey": "Matt.7",
+      "refDisplay": "Matth. VII",
+      "column": "833c",
+      "chunk": 56
+    },
+    {
+      "refKey": "Rev.18",
+      "refDisplay": "Apoc. XVIII",
+      "column": "839c",
+      "chunk": 59
+    },
+    {
+      "refKey": "Prov.6",
+      "refDisplay": "Prov. VI",
+      "column": "841c",
+      "chunk": 59
+    },
+    {
+      "refKey": "Wis.6",
+      "refDisplay": "Sap. VI",
+      "column": "843c",
+      "chunk": 60
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X",
+      "column": "844a",
+      "chunk": 60
+    },
+    {
+      "refKey": "Rev.18",
+      "refDisplay": "Apoc. XVIII",
+      "column": "844b",
+      "chunk": 61
+    },
+    {
+      "refKey": "Matt.23",
+      "refDisplay": "Matth. XXIII; Luc XIV",
+      "column": "844c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Luke.14",
+      "refDisplay": "Matth. XXIII; Luc XIV",
+      "column": "844c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Rev.19",
+      "refDisplay": "Apoc. XIX",
+      "column": "845c",
+      "chunk": 62
+    },
+    {
+      "refKey": "Matt.19",
+      "refDisplay": "Matth. XIX",
+      "column": "846d",
+      "chunk": 62
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "Matth. XX",
+      "column": "848d",
+      "chunk": 63
+    },
+    {
+      "refKey": "Rev.19",
+      "refDisplay": "Apoc. XIX",
+      "column": "849d",
+      "chunk": 63
+    },
+    {
+      "refKey": "Rev.19",
+      "refDisplay": "Apoc. XIX",
+      "column": "851b",
+      "chunk": 64
+    },
+    {
+      "refKey": "Rev.19",
+      "refDisplay": "Apoc. XIX",
+      "column": "852b",
+      "chunk": 64
+    },
+    {
+      "refKey": "Rev.20",
+      "refDisplay": "Apoc. XX",
+      "column": "853b",
+      "chunk": 65
+    },
+    {
+      "refKey": "Rev.20",
+      "refDisplay": "Apoc. XX",
+      "column": "856d",
+      "chunk": 66
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI",
+      "column": "859b",
+      "chunk": 67
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI",
+      "column": "860b",
+      "chunk": 68
+    },
+    {
+      "refKey": "Isa.64",
+      "refDisplay": "Isa. LXIV; I Cor. II",
+      "column": "862d",
+      "chunk": 68
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "Isa. LXIV; I Cor. II",
+      "column": "862d",
+      "chunk": 68
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI",
+      "column": "864a",
+      "chunk": 69
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI",
+      "column": "865d",
+      "chunk": 70
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc., XXI",
+      "column": "867b",
+      "chunk": 71
+    },
+    {
+      "refKey": "1Cor.9.24",
+      "refDisplay": "I Cor. VI",
+      "refKeyPrinted": "1Cor.6",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Cor. VI); the locus is 1Cor.9.24 (Vulgate numbering). Victorine C4, 2026-12-26.",
+      "column": "868c",
+      "chunk": 71
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI",
+      "column": "870a",
+      "chunk": 72
+    },
+    {
+      "refKey": "Rev.22",
+      "refDisplay": "Apoc. XXII",
+      "column": "875b",
+      "chunk": 74
+    },
+    {
+      "refKey": "Rev.22",
+      "refDisplay": "Apoc. XXII",
+      "column": "877c",
+      "chunk": 75
+    },
+    {
+      "refKey": "Rev.22",
+      "refDisplay": "Apoc. XXII",
+      "column": "884a",
+      "chunk": 77
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "885c",
+      "chunk": 78
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "IN APOCALYPSIM JOANNIS LIBRI SEPTEM.",
+      "column": "683b",
+      "chunk": 0,
+      "en": "SEVEN BOOKS ON THE APOCALYPSE OF JOHN."
+    },
+    {
+      "la": "PRIMUS PROLOGUS IN SEPTEM LIBROS",
+      "column": "683b",
+      "chunk": 0,
+      "en": "FIRST PROLOGUE TO THE SEVEN BOOKS"
+    },
+    {
+      "la": "PROLOGUS ALTER Joannis evangelistae vitam brevi stringens sermone, necnon et causam suscepti operis.",
+      "column": "684c",
+      "chunk": 0,
+      "en": "SECOND PROLOGUE Touching in a short discourse on the life of John the evangelist, and also on the cause of the work he undertook."
+    },
+    {
+      "la": "LIBER PRIMUS. DE VISIONE PRIMA.",
+      "column": "686a",
+      "chunk": 0,
+      "en": "BOOK ONE. ON THE FIRST VISION."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "686a",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De titulo, et de quatuor generibus visionum.",
+      "column": "685d",
+      "chunk": 1,
+      "en": "CHAPTER I. On the title, and on the four kinds of visions."
+    },
+    {
+      "la": "CAPUT II. De salutatione.",
+      "column": "695c",
+      "chunk": 4,
+      "en": "CHAPTER II. On the salutation."
+    },
+    {
+      "la": "CAPUT III. Generalis sententia de septem visionibus sacris.",
+      "column": "700d",
+      "chunk": 6,
+      "en": "CHAPTER III. A general statement about the seven sacred visions."
+    },
+    {
+      "la": "CAPUT IV. De visione prima.",
+      "column": "702b",
+      "chunk": 7,
+      "en": "CHAPTER IV. On the first vision."
+    },
+    {
+      "la": "CAPUT V. De episcopo Ephesi.",
+      "column": "712c",
+      "chunk": 10,
+      "en": "CHAPTER V. On the bishop of Ephesus."
+    },
+    {
+      "la": "CAPUT VI. De episcopo Smyrnae.",
+      "column": "718d",
+      "chunk": 12,
+      "en": "CHAPTER VI. On the bishop of Smyrna."
+    },
+    {
+      "la": "CAPUT VII. De angelo Pergami.",
+      "column": "721b",
+      "chunk": 13,
+      "en": "CHAPTER VII. On the angel of Pergamum."
+    },
+    {
+      "la": "CAPUT VIII. De episcopo Thyatirae.",
+      "column": "724d",
+      "chunk": 14,
+      "en": "CHAPTER VIII. On the bishop of Thyatira."
+    },
+    {
+      "la": "CAPUT IX. De episcopo Sardis.",
+      "column": "728c",
+      "chunk": 16,
+      "en": "CHAPTER IX. On the bishop of Sardis."
+    },
+    {
+      "la": "CAPUT X. De episcopo Philadelphiae.",
+      "column": "732d",
+      "chunk": 18,
+      "en": "CHAPTER X. On the bishop of Philadelphia."
+    },
+    {
+      "la": "CAPUT XI. De episcopo Laodiceae.",
+      "column": "737b",
+      "chunk": 20,
+      "en": "CHAPTER XI. On the bishop of Laodicea."
+    },
+    {
+      "la": "LIBER SECUNDUS. DE VISIONE SECUNDA.",
+      "column": "742d",
+      "chunk": 22,
+      "en": "BOOK TWO. ON THE SECOND VISION."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "742d",
+      "chunk": 22,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De sedente in throno, et ornatu ejus, quantum ad textum capitulum IV.",
+      "column": "743d",
+      "chunk": 23,
+      "en": "CHAPTER I. On the one who sits on the throne, and his adornment, as regards the text, chapter IV."
+    },
+    {
+      "la": "CAPUT II De quatuor animalibus.",
+      "column": "749b",
+      "chunk": 25,
+      "en": "CHAPTER II On the four living creatures."
+    },
+    {
+      "la": "CAPUT III. De libro septem sigillis signato, et agno aperiente librum.",
+      "column": "754d",
+      "chunk": 27,
+      "en": "CHAPTER III. On the book sealed with seven seals, and the Lamb who opens the book."
+    },
+    {
+      "la": "CAPUT IV. De primo sigillo, et apertione ejus.",
+      "column": "760c",
+      "chunk": 29,
+      "en": "CHAPTER IV. On the first seal, and its opening."
+    },
+    {
+      "la": "CAPUT V. De secundo sigillo, et apertione ejus.",
+      "column": "762c",
+      "chunk": 30,
+      "en": "CHAPTER V. On the second seal, and its opening."
+    },
+    {
+      "la": "CAPUT VI. De tertio sigillo, et apertione ejus.",
+      "column": "764b",
+      "chunk": 31,
+      "en": "CHAPTER VI. On the third seal, and its opening."
+    },
+    {
+      "la": "CAPUT VII. De quarto sigillo, et apertione ejus.",
+      "column": "766d",
+      "chunk": 32,
+      "en": "CHAPTER VII. On the fourth seal, and its opening."
+    },
+    {
+      "la": "CAPUT VIII. De quinto sigillo, et apertione ejus.",
+      "column": "768a",
+      "chunk": 32,
+      "en": "CHAPTER VIII. On the fifth seal, and its opening."
+    },
+    {
+      "la": "CAPUT IX. De sexto sigillo, et apertione ejus.",
+      "column": "769a",
+      "chunk": 33,
+      "en": "CHAPTER IX. On the sixth seal, and its opening."
+    },
+    {
+      "la": "CAPUT X. De septimo sigillo, et apertione ejus.",
+      "column": "775a",
+      "chunk": 35,
+      "en": "CHAPTER X. On the seventh seal, and its opening."
+    },
+    {
+      "la": "LIBER TERTIUS. DE VISIONE TERTIA.",
+      "column": "776b",
+      "chunk": 35,
+      "en": "BOOK THREE. ON THE THIRD VISION."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "776b",
+      "chunk": 35,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De septem angelis canentibus tuba, et de alio angelo stante ante altare.",
+      "column": "775d",
+      "chunk": 35,
+      "en": "CHAPTER I. On the seven angels sounding the trumpet, and on another angel standing before the altar."
+    },
+    {
+      "la": "CAPUT II. De primo angelo, et tuba ejus.",
+      "column": "778b",
+      "chunk": 36,
+      "en": "CHAPTER II. On the first angel, and his trumpet."
+    },
+    {
+      "la": "CAPUT III. De secundo angelo, et tuba ejus.",
+      "column": "779d",
+      "chunk": 36,
+      "en": "CHAPTER III. On the second angel, and his trumpet."
+    },
+    {
+      "la": "CAPUT IV. De tertio angelo, et tuba ejus.",
+      "column": "780c",
+      "chunk": 37,
+      "en": "CHAPTER IV. On the third angel, and his trumpet."
+    },
+    {
+      "la": "CAPUT V. De quarto angelo, et tuba ejus.",
+      "column": "782a",
+      "chunk": 37,
+      "en": "CHAPTER V. On the fourth angel, and his trumpet."
+    },
+    {
+      "la": "CAPUT VI. De quinto angelo, et tuba ejus.",
+      "column": "783a",
+      "chunk": 38,
+      "en": "CHAPTER VI. On the fifth angel, and his trumpet."
+    },
+    {
+      "la": "CAPUT VII. De sexto angelo, et tuba ejus.",
+      "column": "786b",
+      "chunk": 39,
+      "en": "CHAPTER VII. On the sixth angel, and his trumpet."
+    },
+    {
+      "la": "CAPUT VIII. De septimo angelo, et tuba ejus.",
+      "column": "794c",
+      "chunk": 42,
+      "en": "CHAPTER VIII. On the seventh angel, and his trumpet."
+    },
+    {
+      "la": "LIBER QUARTUS. DE VISIONE QUARTA.",
+      "column": "798a",
+      "chunk": 43,
+      "en": "BOOK FOUR. ON THE FOURTH VISION."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "798a",
+      "chunk": 43,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De templo aperto, et arca visa, et muliere pariente.",
+      "column": "797d",
+      "chunk": 43,
+      "en": "CHAPTER I. On the temple opened, and the ark seen, and the woman bringing forth."
+    },
+    {
+      "la": "CAPUT II. De Michaele, et dracone, et praelia eorum.",
+      "column": "800c",
+      "chunk": 44,
+      "en": "CHAPTER II. On Michael, and the dragon, and their battles."
+    },
+    {
+      "la": "CAPUT III De persecutione draconis, et fuga mulieris.",
+      "column": "802c",
+      "chunk": 45,
+      "en": "CHAPTER III On the persecution by the dragon, and the flight of the woman."
+    },
+    {
+      "la": "CAPUT IV. De bestia ascendente de mari.",
+      "column": "804a",
+      "chunk": 46,
+      "en": "CHAPTER IV. On the beast coming up from the sea."
+    },
+    {
+      "la": "CAPUT V. De bestia ascendente de terra.",
+      "column": "806b",
+      "chunk": 47,
+      "en": "CHAPTER V. On the beast coming up from the earth."
+    },
+    {
+      "la": "CAPUT VI. De Agno, et centum quadraginta quatuor millibus.",
+      "column": "809b",
+      "chunk": 48,
+      "en": "CHAPTER VI. On the Lamb, and the hundred and forty-four thousand."
+    },
+    {
+      "la": "CAPUT VII. De tribubus angelis succedenter praedicantibus.",
+      "column": "811d",
+      "chunk": 49,
+      "en": "CHAPTER VII. On the three angels preaching in succession."
+    },
+    {
+      "la": "CAPUT VIII. De angelo Christum signante et de judicio.",
+      "column": "815b",
+      "chunk": 50,
+      "en": "CHAPTER VIII. On the angel signifying Christ and on the judgment."
+    },
+    {
+      "la": "LIBER QUINTUS. DE VISIONE QUINTA.",
+      "column": "818d",
+      "chunk": 51,
+      "en": "BOOK FIVE. ON THE FIFTH VISION."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "818d",
+      "chunk": 51,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De septem angelis, et septem plagis novissimis.",
+      "column": "819b",
+      "chunk": 51,
+      "en": "CHAPTER I. On the seven angels, and the seven last plagues."
+    },
+    {
+      "la": "CAPUT II. De septem angelis, et septem phialis eis datis.",
+      "column": "821b",
+      "chunk": 52,
+      "en": "CHAPTER II. On the seven angels, and the seven bowls given to them."
+    },
+    {
+      "la": "CAPUT III. De primo angelo et phiala ejus.",
+      "column": "823c",
+      "chunk": 53,
+      "en": "CHAPTER III. On the first angel and his bowl."
+    },
+    {
+      "la": "CAPUT IV. De secundo angelo, et phiala ejus.",
+      "column": "824b",
+      "chunk": 53,
+      "en": "CHAPTER IV. On the second angel, and his bowl."
+    },
+    {
+      "la": "CAPUT V. De tertio angelo et phiala ejus.",
+      "column": "824d",
+      "chunk": 53,
+      "en": "CHAPTER V. On the third angel and his bowl."
+    },
+    {
+      "la": "CAPUT VI. De quarto angelo et phiala ejus.",
+      "column": "826a",
+      "chunk": 53,
+      "en": "CHAPTER VI. On the fourth angel and his bowl."
+    },
+    {
+      "la": "CAPUT VII. De quinto angelo, et phiala ejus.",
+      "column": "826d",
+      "chunk": 54,
+      "en": "CHAPTER VII. On the fifth angel, and his bowl."
+    },
+    {
+      "la": "CAPUT VIII. De sexto angelo, et phiala ejus.",
+      "column": "827d",
+      "chunk": 55,
+      "en": "CHAPTER VIII. On the sixth angel, and his bowl."
+    },
+    {
+      "la": "CAPUT IX. De septimo angelo, et phiala ejus.",
+      "column": "830a",
+      "chunk": 56,
+      "en": "CHAPTER IX. On the seventh angel, and his bowl."
+    },
+    {
+      "la": "LIBER SEXTUS. DE VISIONE SEXTA.",
+      "column": "838d",
+      "chunk": 58,
+      "en": "BOOK SIX. ON THE SIXTH VISION."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "838d",
+      "chunk": 58,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De ruina Babylonis et luctu amatorum ejus.",
+      "column": "839b",
+      "chunk": 59,
+      "en": "CHAPTER I. On the ruin of Babylon and the mourning of her lovers."
+    },
+    {
+      "la": "CAPUT II. De exemplo submersionis ejus.",
+      "column": "844b",
+      "chunk": 61,
+      "en": "CHAPTER II. On the example of her submersion."
+    },
+    {
+      "la": "CAPUT III. De gratiarum actione Deo exhibenda de ruina ejus.",
+      "column": "845b",
+      "chunk": 62,
+      "en": "CHAPTER III. On the giving of thanks to be rendered to God over her ruin."
+    },
+    {
+      "la": "CAPUT IV. De Christo eam judicante, et potestate ejus.",
+      "column": "849c",
+      "chunk": 63,
+      "en": "CHAPTER IV. On Christ judging her, and on his power."
+    },
+    {
+      "la": "CAPUT V. De angelo daemones invitante ad comestionem regum Babylonis, et tribunorum ejus.",
+      "column": "851a",
+      "chunk": 64,
+      "en": "CHAPTER V. On the angel inviting the demons to the eating of the kings of Babylon, and of her tribunes."
+    },
+    {
+      "la": "CAPUT VI. De damnatione Antichristi, et pseudoprophetae ejus.",
+      "column": "852a",
+      "chunk": 64,
+      "en": "CHAPTER VI. On the damnation of Antichrist, and of his false prophet."
+    },
+    {
+      "la": "CAPUT VII. De Satana ligando, et iterum solvendo, et saevitia et damnatione ejus.",
+      "column": "853a",
+      "chunk": 65,
+      "en": "CHAPTER VII. On Satan who is to be bound, and again to be loosed, and on his savagery and damnation."
+    },
+    {
+      "la": "CAPUT VIII. De die judicii, et qualitate ejus.",
+      "column": "856c",
+      "chunk": 66,
+      "en": "CHAPTER VIII. On the day of judgment, and on its quality."
+    },
+    {
+      "la": "LIBER SEPTIMUS. DE VISIONE SEPTIMA.",
+      "column": "858c",
+      "chunk": 66,
+      "en": "BOOK SEVEN. ON THE SEVENTH VISION."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "858c",
+      "chunk": 66,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De innovatione elementorum.",
+      "column": "859b",
+      "chunk": 67,
+      "en": "CHAPTER I. On the renewal of the elements."
+    },
+    {
+      "la": "CAPUT II. De civitate sancta Jerusalem coelesti.",
+      "column": "860a",
+      "chunk": 68,
+      "en": "CHAPTER II. On the holy city, the heavenly Jerusalem."
+    },
+    {
+      "la": "CAPUT III. De ostensione Agni sancto theologo per angelum facta.",
+      "column": "863d",
+      "chunk": 69,
+      "en": "CHAPTER III. On the showing of the Lamb, made to the holy theologian by an angel."
+    },
+    {
+      "la": "CAPUT IV. De muro Hierusalem, et portis, et angulis, et fundamentis ejus.",
+      "column": "865c",
+      "chunk": 70,
+      "en": "CHAPTER IV. On the wall of Jerusalem, and its gates, and corners, and foundations."
+    },
+    {
+      "la": "CAPUT V. De mensura ejus.",
+      "column": "867b",
+      "chunk": 71,
+      "en": "CHAPTER V. On its measure."
+    },
+    {
+      "la": "CAPUT VI. De qualitate muri, et fundamentorum, et portarum ejus.",
+      "column": "870a",
+      "chunk": 72,
+      "en": "CHAPTER VI. On the quality of the wall, and of its foundations, and gates."
+    },
+    {
+      "la": "CAPUT VII. De fluvio aquae vivae, et ligno vitae, et fructu ejus.",
+      "column": "875a",
+      "chunk": 74,
+      "en": "CHAPTER VII. On the river of living water, and the tree of life, and its fruit."
+    },
+    {
+      "la": "CAPUT VIII. De triplici commendatione libri hujus.",
+      "column": "877c",
+      "chunk": 75,
+      "en": "CHAPTER VIII. On the threefold commendation of this book."
+    },
+    {
+      "la": "CAPUT IX. Contestatio sancti Joannis ad audientem verba prophetiae hujus.",
+      "column": "883d",
+      "chunk": 77,
+      "en": "CHAPTER IX. The solemn witness of Saint John to him who hears the words of this prophecy."
+    },
+    {
+      "la": "CAPUT X. Generalis recapitulatio septem visionum.",
+      "column": "885a",
+      "chunk": 78,
+      "en": "CHAPTER X. General recapitulation of the seven visions."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…bus spiritualiter erigitur ad coelestium contemplationem. De istis duobus modis visionum qui non corporaliter, sed spiritualiter fiunt, sic intulit B. Dionysius Areopagita in libro Hierarchiae, dicens",
+      "en": "…ion of heavenly things. About these two manners of visions, which are made not bodily, but spiritually, blessed Dionysius the Areopagite in the book of the *Hierarchy* brought in the following, saying",
+      "column": "687a",
+      "chunk": 1
+    },
+    {
+      "la": "…nim nostrae infirmitati quae summa nonnisi per ima, spiritualia nonnisi per corporalia valet capere, non ignota per ignotiora, sed ignota per cognita noscere. Unde B. Dionysius in libro praedicto, ait",
+      "en": "…owest, nor spiritual things except through bodily, to come to know not unknown things through things more unknown, but unknown things through known. Whence blessed Dionysius in the aforesaid book says",
+      "column": "688a",
+      "chunk": 1
+    },
+    {
+      "la": "…et valde bona erant [n: (Gen. I)]*. Possunt etiam quaelibet infima et minima, et quae respectu aliorum videntur deformia non inconvenienter invisibilia figurare, et de his praedictus theologus sic ait",
+      "en": "…en. I)]*, even any of the lowest and least things, and those which in respect of others seem misshapen, can, not unfittingly, figure invisible things, and of these the aforesaid theologian speaks thus",
+      "column": "688d",
+      "chunk": 1
+    },
+    {
+      "la": "…comprehendisse coelestium spirituum numerum insinuat, sed maximos numeros ponendo innumerabiles esse designat. Et de hujusmodi angelorum numeris, qui in sacro eloquio ponuntur beatus Dionysius sic ait",
+      "en": "…er of the heavenly spirits, but, by setting the greatest numbers, designates that they are innumerable. And of such numbers of angels, which are set in the sacred oracle, blessed Dionysius speaks thus",
+      "column": "759a",
+      "chunk": 28
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "839b",
+      "chunk": 59
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "844b",
+      "chunk": 61
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "845b",
+      "chunk": 62
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "849d",
+      "chunk": 63
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "851b",
+      "chunk": 64
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "852a",
+      "chunk": 64
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "853b",
+      "chunk": 65
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "856c",
+      "chunk": 66
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "859b",
+      "chunk": 67
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "860b",
+      "chunk": 68
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "864a",
+      "chunk": 69
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "865d",
+      "chunk": 70
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "867b",
+      "chunk": 71
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "870a",
+      "chunk": 72
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "875b",
+      "chunk": 74
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "877c",
+      "chunk": 75
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "883d",
+      "chunk": 77
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

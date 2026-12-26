@@ -194,3 +194,6 @@ What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chun
 *power* and *authority*, 17:13 and its gloss (0835C, 0836A) · *I will not see mourning*, 18:7 (0840C, 0841B) · *wicked deeds*, *wickedly* (0832B-C, 0840B) · *there is understood* (0835D, 0841C, 0842B) · *grievously*, *bitterly* for *graviter* (0830A, 0838C, 0841D, 0842C) · *seem* (0837A, 0843C) · closing lists without a verb.
 - **0831B** *velut insula aquis marinis, ita amaritudinibus persecutionum quatiuntur*: reordered, "are now shaken by the bitternesses of persecutions, as an island by the waters of the sea".
 - **Marker out: 0833C** *cum eo* (*ea*): a bare wrong ending. The English has "with her".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0837A** *respectu eorum*: "in comparison with them".

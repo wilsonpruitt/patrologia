@@ -145,3 +145,6 @@ What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chun
 - **0886D** *transitoria*: "transitory", as 0819B. **0887A** *ab exordio Ecclesiae nascentis*: "from the first rise of the Church at her birth", as 0823D. **0887B-0888A** Jerusalem "her", as in the prologue of Book VII and at 0702B.
 - **0881D** *fere* left as printed: ruled a crux only.
 No marker taken out.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0883B** now a `[cj:]` *utrumque* / *utcunque*: no two things are in view.

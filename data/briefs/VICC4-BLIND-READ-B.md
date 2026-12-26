@@ -79,6 +79,7 @@ A marker is wanted only if the rule is to mark every one (*par*, *enlm*, *palleu
 - 0047 p3 s5 (0808D) `secundum Graecos ... apud quod omnes litterae`: for *quos*. English "among whom".
 - 0055 p1 s6 (0828B) `via regibus praeparabitur, qui ab apostatis Christianis`: for *quia*. English "because".
 - 0056 p6 s9 (0833C) `si cum eo fornicetur`: for *ea*. English "with her".
+- 0069 p2 s9 (0864C) `quia de eodem statu ipsorum visurus est mira`: for *es*. English "thou art about to see".
 - 0071 p1 s1 (0867B) `Et quid loquebatur mecum`: for *qui* (so printed in s5). English "he who".
 - 0071 p1 s16 (0868A) `immobilis stabilitas perfectae describitur`: for *perfecte*. English "perfectly".
 - 0043 p4 s15 (0800A) `quia, sancta Ecclesia adjuvante, gratia ad spiritualem`: commas misplaced, for *sancta Ecclesia, adjuvante gratia,*. English right.
@@ -98,7 +99,7 @@ Needed, direction right, exact words open (5):
 - 0064 p3 s6 `eos suis machinis conantur`: a verb is lost; *opprimere* is one of several (*expugnare*, *subvertere*).
 - 0068 p1 s4 `cognoscit` a Deo: right (p6 s15 `quia a Deo gratiam ... habere recognoscit`).
 - 0075 p4 s7 minus/nimis: right; *minus aperte* would do as well.
-None is unneeded or wrong. The 15 `[var:]`: each differs from the Vulgate as said.
+None is unneeded or wrong. The 15 `[var:]`: each differs from the Vulgate as said (judged from memory of the Vulgate text, not re-checked on disk).
 
 ## D. Chunks read and found clean
 
@@ -122,10 +123,29 @@ None is unneeded or wrong. The 15 `[var:]`: each differs from the Vulgate as sai
 - 0074 p2 s4 `a suo, perfectione sui minuitur`: heavy, but the English carries what is printed.
 - 0076 p2 s3 `omnes fere foris`: "almost all" is printed; *fere* for *vere* or *fore* possible, no ground to choose.
 
+## F. Was it logged? (cruces-S83 to S88 searched for each passage only after A-E and G were written)
+
+| finding | logged? |
+|---|---|
+| 1 *immundus in mundo* (0874D) | NEW |
+| 2 *cunctis futuri judicii* (0796B) | Logged by S83, "perhaps *signis* is lost"; no marker. I would mark it: the English contradicts itself without. |
+| 3 *post fidem, praedicatam* (0810B) | The comma logged by S83; *praedictam* is NEW. |
+| 4 *utramque virtutem* (0811C) | Half. S83 sees that the pair is now mind and body; the reader is not told, and *virginitatem* is NEW. |
+| 5 *lapsi cautelam* (0801B) | Logged by S83 (*ad* is wanted); no marker by choice. |
+| 6 *attentius* (0804B) | NEW |
+| 7 *respectu eorum* (0837A) | NEW |
+| 8 *lapidi jaspidis* (0865B-C) | The lost stop logged by S87; the English "As to" is NEW as a fault. |
+| 9 *tantam quantam ille* (0865B) | NEW |
+| 10 *aliis sanctis* (0849B) | Logged by S86 as a choice, the other way. |
+| 11 *utrumque cooperante* (0883B) | Logged by S88 (*utcunque* or *utrinque* possible); no marker. |
+| B *apud quod* · *qui ab apostatis* · *cum eo* · *visurus est* · *quid loquebatur* · *perfectae* | *apud quod* logged S83, the others S85 to S87; three or more are markers taken out on purpose at the harmonise. No action. |
+| B, the two misplaced commas (0800A, 0813B) | Logged, S83 and S84. |
+| B, 0818B-C order of chapters | NEW |
+
 ## G. My own reading of the named places
 
 - **0789D-0791A, time will be no more.** Christ (the angel) swears; the witness is the Father's and his own. "Time" is changeableness. It ends for the just and for the elements, not for the damned, whose time goes on for ages between cold and heat. Three vanities: in man mortality, in what man makes curiosity, in what is made for man changeableness; take man away and the third goes. The scope of `non de impiis damnandis, sed de justis` is kept; `nostri causa` is kept. English agrees throughout.
-- **0798-0800, the woman and the dragon.** Temple = the mystery of redemption, heaven = Scripture, ark = the humanity assumed, woman = Church, sun = Christ, moon = the world. The Church is mother of Christ by faith, will and work; the dragon would take Christ from HER by spoiling the work. The child taken up is then the historical Christ. She flees to the spiritual life with grace helping. All subjects right, and `cum pariet, filium ejus vult devorare` rightly gives the will to the dragon.
+- **0798-0800, the woman and the dragon.** Temple = the mystery of redemption, heaven = Scripture, ark = the humanity assumed, woman = Church, sun = Christ, moon = the world. The Church is mother of Christ by faith, will and work; the dragon would take Christ from HER by spoiling the work. The child taken up is then the historical Christ. She flees to the spiritual life with grace helping. All subjects right, and `Et cum parit, filium ejus vult devorare` rightly gives the will to the dragon.
 - **0804-0809, two beasts and the number.** The dragon stands on the sand (`stetit`), not John: English "he", right. First beast = princes of the gentiles, its slain head = Antichrist, who feigns death; second beast = false Christians and their teachers, two horns = two Testaments known, not lived. In 0807D-0808C the spirit given to the image is an evil one, and the image is first the follower, then (*Aliter*) a real statue. The number is a man's, not God's; the sum is right; least, middling, greatest = 6, 60, 600. My only quarrel is finding 6.
 - **0832-0836, the harlot and the horns.** Woman = all the wicked; beast that carries her = the devil (here, not Antichrist), who was before Christ, is not since, will rise in Antichrist's days. Heads = mountains = kings = seven states; five gone, the sixth is now, the seventh under Antichrist. The eighth is the devil. `hunc persequendi, illum sequendi`: Christ persecuted, Antichrist followed; "the one ... the other" follows the order Christ, Antichrist and is right. The horns and the beast hate the harlot because they lead her to punishment. English agrees.
 - **0840-0843, Babylon.** `sicut vindictam meam exercuit in vobis`: she carried out God's vengeance on the elect for their cleansing, they avenge God's injury on her. `longe stantes`: far by will, not by release. English right in both.

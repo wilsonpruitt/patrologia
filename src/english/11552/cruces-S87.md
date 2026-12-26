@@ -202,3 +202,6 @@ What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chun
 - **0861C-D** *mors non erit* and the rest: "there will be no death" ("death will not exist").
 - **0868C** the question mark now stands before the locator.
 - **Markers out, 3: 0864C** *visurus est* (*es*) · **0867B** *Et quid loquebatur* (*qui*; right at 0867C) · **0868A** *perfectae* (*perfecte*). Bare wrong endings; the English has the true word. *quam fueram primus* (0864C) keeps its marker.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0865B-C** the dative of *simile*: "As a stone". *tantam*: the brightness. **0874D** `[cj:]` *in mundo* / *cum mundo*: three pairs of opposites.

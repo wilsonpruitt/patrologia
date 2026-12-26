@@ -194,3 +194,6 @@ What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chun
 - **0802A** *quia projectus est, id est, refrenatus est accusator fratrum nostrorum, id est, hominum*: set in the order "the accuser of our brothers, that is, of the men ..., has been cast down, that is, bridled".
 - **0803D** *et callida scilicet tentatione cessans*: *scilicet* "namely". **0807A** the blasphemies "recorded after the beasts".
 No marker taken out.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0796B** now a `[cj:]`: *signis* lost. **0801B** now a `[cj:]`: *ad* lost. **0804B** *attentius* goes with *persequeretur*. **0810A** `[cj:]` *praedicatam* / *praedictam*. **0811C** `[cj:]` *virtutem* / *virginitatem*: the second opinion must differ from the first, and the next sentence gives its ground.
