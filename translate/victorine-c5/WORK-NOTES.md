@@ -71,3 +71,9 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S90 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S90.md` bind** (the primordial causes; before and after). *propter* "for the sake of" in the argument of I.2.I · *causaliter* "as cause" · *prior, posterior* earlier, later · *discretio* of the three "distinction" · *immensitas, pulchritudo, utilitas* immensity, beauty, usefulness · *mansio* abiding place.
 - RULED: ***potentia* and *potestas* are both "power"** where they name one member of power, wisdom, goodness (I.2-3; over the row above); "authority" only for *potestas* over persons, and where both stand in one list as two things. Markers CONFIRMED (199D the least sure).
+
+## After S91 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S91.md` bind** (Trinity, foreknowledge and predestination, place and time of spirits; who speaks 222C-223A). Second witnesses, Latin: Hildebert 10943, *De spiritu et anima* 7376, Hugh's own 11079.
+- Clashes RULED: *Deitas* **Godhead** (S108) · *conscientia* conscience of the sinner before God, consciousness of a mind knowing itself · *singulariter* singularly · *foris* outwardly; "outside" of place · *futura* things to come; "future" as adjective in the argument on foreknowledge · *sensus* sense, of the body and of words; understanding, of the mind. *consummatio* consummation, *consummatus* complete.
+- Markers CONFIRMED (217C, 221A the least sure).
+- Live works, for Wilson's list: 11062 0004 two phrases that rest on a worse print ("credulous of men"; "whatever is foreseen, it is established to be").

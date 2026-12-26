@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S91, Victorine C5, De sacramentis, chunks 0014-0018. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0211B",
+      "to": "0212D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0211",
+      "source": "b54 c0211.png read by eye in half-column crops at native size, corners and last lines; u176 at the marker sites and doubtful places, by eye in strips",
+      "found": "From CAP. XIII. Letter for letter with our file. No stop after non fuisset (212C-D). At 212A both printings have Scientia quippe de nullo est. No foot note."
+    },
+    {
+      "from": "0213A",
+      "to": "0214D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0213",
+      "source": "b54 c0213.png read by eye in half-column crops at native size, corners and last lines; u176 at the marker sites and doubtful places, by eye in strips",
+      "found": "Letter for letter. omnem quod, quaedam qui facturus, praedestinatio habere videtur quam praescientia (213A), Sec hoc, quiquid (214D) are on the plate; 1879 mends only quiquid. No foot note."
+    },
+    {
+      "from": "0215A",
+      "to": "0216D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0215",
+      "source": "b54 c0215.png read by eye in half-column crops at native size, corners and last lines; u176 at the marker sites and doubtful places, by eye in strips",
+      "found": "Letter for letter. potet (216C) in both printings. A smear over utrum (216D). No foot note."
+    },
+    {
+      "from": "0217A",
+      "to": "0218D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0217",
+      "source": "b54 c0217.png read by eye in half-column crops at native size, corners and last lines; u176 at the marker sites and doubtful places, by eye in strips",
+      "found": "Letter for letter. judicatus (217C) both printings; conspisciuntur (218A) mended in 1879. No foot note."
+    },
+    {
+      "from": "0219A",
+      "to": "0220D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0219",
+      "source": "b54 c0219.png read by eye in half-column crops at native size, corners and last lines; u176 at the marker sites and doubtful places, by eye in strips",
+      "found": "Letter for letter. visibila (219B), quood (220C) mended in 1879; respondent qui foris (219D) both. No foot note."
+    },
+    {
+      "from": "0221A",
+      "to": "0222D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0221",
+      "source": "b54 c0221.png read by eye in half-column crops at native size, corners and last lines; u176 at the marker sites and doubtful places, by eye in strips",
+      "found": "Letter for letter. exit ratione (221A), intra ipsam corpus (222D) both printings. No foot note."
+    },
+    {
+      "from": "0223A",
+      "to": "0224D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0223",
+      "source": "b54 c0223.png read by eye in half-column crops at native size, corners and last lines; u176 at the marker sites and doubtful places, by eye in strips",
+      "found": "Letter for letter. Creato rem in two words, at a line end without a hyphen (223A); 1879 Creatorem. A light stop after nominatur (224C), as our file now has it. No foot note."
+    },
+    {
+      "from": "0225A",
+      "to": "0226A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0225",
+      "source": "b54 c0225.png read by eye in half-column crops at native size, corners and last lines; u176 at the marker sites and doubtful places, by eye in strips",
+      "found": "Left column whole, right column to CAP. XXIII. Letter for letter. No foot note."
+    }
+  ]
+}
