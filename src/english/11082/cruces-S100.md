@@ -118,3 +118,12 @@ Read again whole, Latin beside English. The tables above stand.
 - **340D, 341C** *mereri* before an infinitive "deserve". **341B** *non esses unius totus* "thou wouldst not belong whole to one". **348B** *sigillatim* is of the evil things: "in each of them singly".
 - **342A, 342C** "we will see" outside the verse.
 - **Reordered:** 340C, 341D, 342A, 344A, 344C.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0064, head I.10.VIII** (coordinator): *supradictorum*: "the things said above"; table in 0002 with it. "*Recapitulation of what has been said above.*" > "*Recapitulation of the things said above.*"
+- **0067, 346B** (reader B): the comma stood one place too late in the print; pair of *signum est bonitatis et virtutis*. ""defect"] and flaw, and signifies corruption, which" > ""defect"], and signifies flaw and corruption, which"
+- **0068, 349B (hard sentence 2)** (reader B): order only. "but by faith working through dilection, as also earlier ... saved without circumcision." > "but those who were just were saved without circumcision, by ... had been instituted."
+- **0068, 349C-D (hard sentence 3)** (reader B): order only; *magis ... quam*. "to have been done, in the one case indeed because of haste ... but in the other because of" > "to have been done rather because of haste and trembling in ... and in the other because of"
+- **0068, 350B** (reader B): `[cj:]` the knife is Christ, of whom it is written. ", of one it has been written:" > ", of one [cj: *de uno*; read *de quo*, "of whom"] it has been written:"
+- **0068, 351B** (reader B): *qui* is Job. "of the stock of Esau, who nevertheless is not read" > "of the stock of Esau, and yet he is not read"

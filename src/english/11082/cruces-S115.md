@@ -153,3 +153,9 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - 571A-B *scire, audire volunt*: "wish"; but *verum esse volunt hoc quod ipsi volunt* and *vel sicut volunt* keep "will", because there the will is weighed.
 - 566B *mirabilia* **wonderful things**, twice, over the row above. 575D *neque mereris ut*: "deserve", before a clause of what is said to him.
 - 573B *his* for *bis* is a true word, but cannot be construed beside *homicidium*: out.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0153, 569A (hard sentence 7)** (reader D): the infinitive hangs on *scire debemus*. "Yet that a man is made a cooperator for this reason, ... more suitably completed." > "Yet we ought to know that a man is made a cooperator for ... is more suitably completed."
+- **0153, 570B** (reader D): `[cj:]` long s and f; here only, the same print stands twice in 571B-C. "it is not to be put forward, but to be feared." > "it is not to be put forward [cj: *afferendum*; read ... but to be feared."
+- **0157, 579A (hard sentence 8)** (reader D): as the report has it. "Each works as each works on both sides and each cooperates ... and each has one effect." > "Each works in such a way that each works on both sides, and ... the two have one effect."

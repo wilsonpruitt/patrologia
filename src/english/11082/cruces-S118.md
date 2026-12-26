@@ -127,3 +127,10 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - 614A *cum* for *eum*, 615A *auditu* for *audit*, 618B *me mores*: out.
 - 611A, 615C: the markers moved to their own words, the glosses fitted to the sentence.
 - First person "will", in the last sentence too: "There we will call [cj] and we will see; we will see and we will love; we will love and we will praise. Behold what will be in the end without end." "Shall" stays in Scripture (1 John 3:2).
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0169, 609D** (reader D): `[cj:]` City of God; first death against second. "First, death drives" > "First, death [cj: *Primo mors*; read *Prima mors*, "The first death"] drives"
+- **0169, 609B** (reader D), NOT CHANGED, crux only: *ut dixit* (City and Julian *ut dixi*): small, no marker.
+- **0171, 615B (hard sentence 9)** (reader D): *Quod ... non sic ostendero*. "What therefore I have not so shown that it is held" > "If therefore I have not shown a thing in such a way that it is held" · "which must be either true indeed or false," > "which must be either true or false,"
+- **0171, 616A (hard sentence 10)** (reader D): relatives undone. "with the body, which neither canst thou, nor with the mind, ... mine, which thou canst not." > "with the body, and neither canst thou; nor with the mind, ... mine, and thou canst not."

@@ -131,3 +131,13 @@ Read again whole, Latin beside English. The tables above stand, but for what is 
 - **Markers out, § R16 E 1:** 374D *duerum*, 377A *tamem*: non-words. Kept: 378A, 379D, 383A.
 - *sociari* **be joined in fellowship** (382C; *sociare* S109, § R16) · "mayest" (378D, twice).
 - **Reordered or reworded:** 374B-C "since the working would not be demonstrated to be the same, by the very fact that the relation would be proved not to have been made to the same one on both sides" (*in eo ipso ... quod*) · 377D "in the way that three men are one nature" · 380D "and **this** the only-begotten" · 382A "Now **as to how** Levi ... was tithed, and Christ ... was not tithed, they think that no other cause can be found" · 387B "showed to human cognition, through certain advances of revelation, more and more as it behooved, that he had what he himself had full and perfect from the beginning".
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0078, 374C** (reader B): *in uno* answers *uni*, the Son. "was done in one thing. Three were" > "was done in one. Three were"
+- **0079, 378D** (reader B): *quem assumpsit*: the Son; "it" said what the sentence denies. No marker; 7424 has *quem non tota Trinitas assumpsit*. "the man whom it assumed," > "the man whom he assumed,"
+- **0079, 379B (hard sentence 4)** (reader B): order only. "The Son has by being born, not only to be" > "By being born the Son has it, not only to be"
+- **0080, 381B** (reader B), NOT CHANGED, crux only: *nihil gratiae aequale* (guess *gratia*): Werner has *gratiae* too; no marker.
+- **0081, 383A** (reader B): *tunc ... cum*: "when" carries the printed text and the gloss. "have that fault there, since that very nature" > "have that fault there, when that very nature"
+- **0082, 383B-C (hard sentence 5)** (reader B): order only. "but could have turned aside [0383C] to the doing of evil by ... whatever or infirmity." > "but by no necessity whatever or infirmity could have turned ... to the doing of evil."
+- **0082, 386D (hard sentence 6)** (reader B): *accepi*. "For from the time when I, man, received to be the Son of ... to be able to do the whole" > "For from the time when it was given to me, man, to be the ... to be able to do the whole"

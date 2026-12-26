@@ -47,7 +47,7 @@ I On confession and its precept · II On penitence and the fruit of penitence ·
 
 ## 4. Scripture and sayings that return
 - *Lacrymae lavant delictum, quod ore pudor est confiteri*: "Tears wash away the offense which it is a shame to confess with the mouth" (seven times; live 11091, 147A, has "a tear", "the voice", as its Latin).
-- *Prius flendum est, postea (post) confitendum*: "First one must weep, afterward one must confess".
+- *Prius flendum est, postea (post) confitendum*: "First one must weep, afterwards one must confess".
 - Jas 5:16 "Confess your sins one to another" (11540); *alterutrum* shown once, 552B.
 - John 20:22-23 "Whose sins you shall remit, they are remitted to them; and whose you shall retain, they shall be retained" (*retenta erunt*; S115 has it twice).
 - Heb 6:4-6 as in the live 11531 and 11086, with "penitence". Heb 10:26 "there is now no victim left for sins".
@@ -156,3 +156,14 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - *remunerari* **recompensed**, thirteen places in 561D-562A, over table 3. *mereri* is "deserve" only at 555D-556A (a bad priest, or none).
 - 563A: the marker moved to its own words (*ei Deo*, "by God").
 - 564B *Mala voluit Deus hic judicari*: "Evil works God willed to be judged"; "The evil God willed" could be misheard.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0145** (coordinator): "afterward" > "afterwards", 1.
+- **0146** (coordinator): "afterward" > "afterwards", 5.
+- **0147, 556A** (reader D), NOT CHANGED, crux only: *cessare tamen potuisses* (guess *non potuisses*): no *non* in Werner; no marker.
+- **0148, 559C-D (hard sentence 5)** (reader D): main clause first; *Qui sic dixerit ... ego illum* only takes up the opening again. "As for me, him who says that there is no place" > "As for me, I think that he has found an easier way out, and ... says that there is no place" · "he does evil: him who says in this way that there is no ... question without a scruple." > "he does evil."
+- **0148** (coordinator): "afterward" > "afterwards", 3.
+- **0149, 561A (hard sentence 6)** (reader D): order only. "Yet when he wills is said to be in man himself for this ... of man cannot be hindered." > "Yet it is said to be in man himself when he wills, for this ... be hindered from outside."
+- **0150, 562C** (reader D): *facultates*, plural: her property; the singular stays "ability". "She brought lesser abilities," > "She brought lesser means,"
+- **0150** (coordinator): "afterward" > "afterwards", 2.

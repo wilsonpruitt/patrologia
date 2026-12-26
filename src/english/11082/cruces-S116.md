@@ -127,3 +127,16 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - **587A *idem Paulus tenebras appellasse ostenditur*: "the same Paul" was wrong. *idem* is the object: "that same thing Paul is shown to have called darknesses".**
 - 588C, 589C: two glosses reworded so that they can stand in the sentence; at 589C the marker moved to *in percipiendo*.
 - 581A *ut remuneretur* recompensed; 586D *praedestinati* predestined.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0158** (coordinator): "afterward" > "afterwards", 1.
+- **0159, 581B** (reader D): `[cj:]` Werner; the second *in* repeats the first. "the sap in it is in its life." > "the sap in it is in its life [cj: *in vita ejus*; read *vita ejus*, "is its life"]."
+- **0159, 583C** (reader D): *etsi* read as *et si*, "and, if"; a word division, no marker. "even if no other way is given" > "if no other way is given"
+- **0159** (coordinator): "afterward" > "afterwards", 1.
+- **0160** (coordinator): "afterward" > "afterwards", 1.
+- **0162, 588B** (reader D): `[cj:]` Werner; *illa* wants its relative. "only of that punishment, because now, before" > "only of that punishment, because now [cj: *quia nunc in ... "by which now"], before"
+- **0162, 588B** (reader D): *in eo ... tormento* is one phrase. "so also, in that it is sharper and more vehemently ... thought to be a torment." > "so also is not unreasonably thought to be in that torment ... than all the rest."
+- **0162, 589D** (reader D): *eo ipso ... quo*. "by that very thing by which it sees," > "by the very fact that it sees it,"
+- **0162, 589C, paragraph *Si viventis*** (reader D), NOT CHANGED, crux only: under the head "Augustine" but by its manner Gregory (*Dialogi* IV.29): no `[ed:]`; the About warns the reader.
+- **0162** (coordinator): "afterward" > "afterwards", 1.

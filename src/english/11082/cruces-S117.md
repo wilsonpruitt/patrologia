@@ -138,3 +138,13 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - 594B *ipsis* and 596A *coelo* are true words, but neither has a place in its clause: out.
 - 597A: the gloss reworded and the marker moved to its own words. *existimo, existimemus* **suppose** (594D, 597A, 602D).
 - Kept though doubted: 598B, 602C, 606A, 606D (coordinator, after S117).
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0166, 602B** (reader D): `[cj:]` the resurrection is to come (*resurrecturam*, *resurrecturos* beside it). "that those have risen again which" > "that those have risen again [cj: *resurrectos*; read *resurrecturos*, "will rise again"] which"
+- **0166, 602D** (reader D), NOT CHANGED, crux only: *aut non potius* (*Enchiridion* *ac non potius*): small, no marker.
+- **0167, 603D** (reader D): each man's own look, not the Creator's. "that in his own semblance the property of each one ... likeness be kept;" > "that the property of each one whatsoever, and a likeness by ... kept in his own semblance;"
+- **0167, 604B** (reader D): `[cj:]` Enchiridion and Julian; ease is what makes a body spiritual. "so great a happiness, on account" > "so great a happiness [cj: *tanta felicitas erit*; read ... as happiness"], on account"
+- **0167** (coordinator): "afterward" > "afterwards", 2.
+- **0168, 607A** (reader D): `[cj:]` City of God; fire above, earth (*haec*) below. "and those hold the highest place" > "and those hold [cj: *obtineant illi*; read *obtineat ille*, ... holds"] the highest place"
+- **0168, 608B** (reader D): `[cj:]` City of God. "which time, already near, is called" > "which time, already near [cj: *jam prope*; read *jam ... proper sense"], is called"

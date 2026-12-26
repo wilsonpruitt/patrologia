@@ -135,3 +135,16 @@ Read again whole, Latin beside English. The tables above stand, but for what is 
 - 396C *determinare voluit*: "did he **wish** to determine" (the evangelist).
 - 389D *Primus homo ... talis esse debuit*: "it was right that the first man ... should be such" (a past that was done) · 393B *de quo etiam solo*: "from this alone".
 - **Reordered or reworded:** 388C-D "as if he would not have been worthy, even without having worked" · 398A "because man who was God, and God who was man, was one" · 399A "the Father" · 399C "and other things are brought forward" · **400C** *Dereliquit illis*: "To them it forsook" could not be read; now "As regards them it forsook it, but the humanity itself it did not forsake. As regards them it forsook it, but as regards itself it did not forsake it."
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0083** (coordinator): "afterward" > "afterwards", 3.
+- **0084, 389C (hard sentence 7)** (reader B): order only. "that flesh which in those who were to be saved had for its ... punishment might be freed." > "that flesh might be freed which, in those who were to be ... beholden to punishment."
+- **0084** (coordinator): "afterward" > "afterwards", 1.
+- **0085, 393A** (reader B): *a sola muliere ... concipitur* against *simul a viro et muliere seminatur*. "Therefore the seed of human offspring, which is to be ... at once by man and woman." > "Therefore the seed of human offspring is conceived by the ... at once by man and woman."
+- **0086, 394C** (reader B): *non omnino*: no part of him is two persons; *ipse unus et idem* follows (397A, where the denial is partial, stands). "Yet they are not altogether two:" > "Yet they are not two at all:"
+- **0086, 395D (hard sentence 9)** (reader B): the denial is of the inference; "from this, that" for the report's "because", which could be taken with "did not die". "neither is it the case that God did not die, when Christ ... according to the divinity." > "neither, when Christ hung on the cross, does it follow that ... according to the divinity."
+- **0086, 396A** (reader B): `[cj:]` *ex te ... pro te*; the comma out, "that whence" is the object. "He received from thee, that whence he might die through thee." > "He received from thee that whence he might die through thee ... read *pro te*, "for thee"]."
+- **0086, 397A-B (hard sentence 8)** (reader B): order only. "For something does not so cease to be, that it is nothing, ... be, [0397B] it now is not." > "For a thing does not so cease to be something, that it is ... that which it ceases to be."
+- **0086, 398B** (reader B): `[cj:]` first of two premisses, "God is man"; *quia* taken in so that the printed words stand once in the chunk. "because God and man, from that which" > "because God and man [cj: *quia Deus et homo ex eo*; read ... God"], from that which"
+- **0087, 400C** (reader B): *illis*: the enemies to whose power it was exposed. "As regards them it forsook it, but the humanity itself it ... it did not forsake it." > "It left it to them, but the humanity itself it did not ... it did not forsake it."

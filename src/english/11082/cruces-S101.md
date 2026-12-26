@@ -137,3 +137,10 @@ Read again whole, Latin beside English. The tables above stand, but for **mayest
 - **352B, 353A** *perfectum facit* "makes a man perfect". **353D** *ut dicatur nemo, nisi ille videlicet qui non est hoc quod ille*: "that *no one* is said, namely, only of him who is not that which he is".
 - **357D** *credere contemnit* "disdains to believe". **359D** *hoc ... hoc vero* "the one ... but the other"; *inhiat* "yearns after".
 - **Reordered:** 353C, 354B, 357B-C, 358A-B, 359A, 359D, 361B.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0070, 352D** (reader B): `[cj:]` 11089 *gratia praevenientis*; its partners are present passives. "by which thou wilt have arrived;" > "by which thou wilt have arrived [cj: *perveneris*; read ... "thou art forestalled"];"
+- **0071** (coordinator): "afterward" > "afterwards", 3.
+- **0072** (coordinator): "afterward" > "afterwards", 1.
+- **0073, 362C** (reader B): `[cj:]` *ad cultum divinum* at the head of the chapter; *divinum cultum adornat* 321D. "for adorning the divine element." > "for adorning the divine element [cj: *elementum divinum*; ... "divine worship"]."

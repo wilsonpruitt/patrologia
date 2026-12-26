@@ -106,3 +106,9 @@ Read again whole, Latin beside English. The tables above stand. **All 6 markers 
 - **330B** the question mark of the print stands before *nisi quia*, which belongs to the question: moved to its end, after "as to come".
 - **330C** *signare voluerit* "wishes to mark out". 336B "we would not now belong".
 - **Reordered:** 329B, 331C, 332D, 338B (*Quanti hodieque*), 339A, 339C.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0061, 332B** (reader B): `[cj:]` *spem suam excitaret* in the sentence before. "it itself falls, and its faith ceases." > "it itself falls, and its faith [cj: *fides ejus*; read *spes ejus*, "its hope"] ceases."
+- **0062** (coordinator): "afterward" > "afterwards", 1.
+- **0063, 336D** (reader B): `[cj:]` the Bernard text has *sententiam*. "except that according to this knowledge it is" > "except that according to this knowledge [cj: *scientiam*; read *sententiam*, "opinion"] it is"

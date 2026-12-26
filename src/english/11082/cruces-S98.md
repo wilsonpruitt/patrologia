@@ -158,3 +158,15 @@ Read again whole, Latin beside English. The tables above stand; the definition i
 - **"Wish":** 317D, 324D, 325B *Vis scire* "Dost thou wish to know". 324C *Quid tibi videtur* "What then dost thou think".
 - **311D** "we profess" repeated, on which *quod iste ... fuit* hangs. **312B** *debuisset* "was to prove". **315A-B** *inclinaretur, persuaderetur* "was to be". **317A** "ought not to be exercised from that time from which".
 - **Reordered:** 310D, 311A ("is just because he does it"), 312A (the devil), 312C, 314B, 316B, 316C, 318A, 318C, 319B, 320A, 321B, 322A, 323C, 324B, 327A.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0051, 312A-B (hard sentence 1)** (reader B): order only. "with which, from the expectation of the sanctification to ... he might seal him, so that" > "with which he might seal him from the expectation of the ... to come, [0312B] so that"
+- **0051** (coordinator): "afterward" > "afterwards", 1.
+- **0052** (coordinator): "afterward" > "afterwards", 1.
+- **0053, 316B** (reader B), NOT CHANGED, crux only: *totum quod regeretur* (guess *alterum*): possible only.
+- **0053** (coordinator): "afterward" > "afterwards", 3.
+- **0055** (coordinator): "afterward" > "afterwards", 1.
+- **0056, 322C** (reader B): *cujus* is God, not the minister. "For he himself works together with the one who ministers, ... is sanctified, so that" > "For he by whose power, through the ministry of the one who ... one who ministers, so that"
+- **0056, 322D** (reader B): read at sight as "in this man". "since in this man more truly does what God does through him." > "since in this, that God does it through him, man does it the more truly."
+- **0056** (coordinator): "afterward" > "afterwards", 2.

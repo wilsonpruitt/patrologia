@@ -139,3 +139,10 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - 502C: *Si quis autem ... intelligat* and *Si quis igitur ... existimet* are one protasis, begun twice (table 4): the stop between them is a semicolon in English. 506B: the stop before *Qui hoc scilicet putant* likewise.
 - 508C *debitum suum perdidit*: now says what is lost, "what was due to himself", as the crux above explains it.
 - 503A *quae manifeste falsa sunt*: left as printed, crux only.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0123, 496B** (reader C): "even" was not in the Latin. "is taken even in this way" > "is taken in this way"
+- **0123, 496B** (reader C), NOT CHANGED, crux only: *Sive igitur hoc modo* (guess *hoc sive illo modo*): no marker; "even" is out of the English.
+- **0124, 498A (hard sentence 7)** (reader C): order only. "they can prove that, because it pertains to the power of ... time could be dissolved." > "they can prove that what could at some time be dissolved ... both as long as each lives."
+- **0124, 498B-C (hard sentence 8)** (reader C): *haec ... illa* named; future and *ideo*, which the report drops, kept. "that these things pertain to those, and yet at times will ... those are without these;" > "that these effects pertain to those sacraments, and yet at ... are without them;"

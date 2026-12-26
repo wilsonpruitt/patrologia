@@ -157,3 +157,9 @@ Read again whole, Latin beside English. The tables above stand, but for what is 
 - 446A *jussit* **bade**, *praecepit* commanded, both times · "mayest" (436A, 436B) · *sociantur* "are joined in fellowship" (437B) · 432A *volunt* "wish".
 - 443B *ipsum est Verbum Dei*: "word", small, as six times in the same argument.
 - **Reordered or reworded:** 436D "and, as one of those who are about to go in to the holy place, let him voluntarily take up the bulwark of chastity for covering the private parts" · 439A "and so are the things which are considered about the orders".
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0099, 431D** (reader C), NOT CHANGED, crux only: *in sacrificio et sacrificiis* (guess *in sacrario*): Isidore reads otherwise; possible only.
+- **0103, 442B** (reader C): both clauses hang on *quoniam*, against each other. "since a work of man can be without the divine help, it cannot be fruitful." > "since a work of man without the divine help can be, but fruitful it cannot be."
+- **0103, head II.5.III** (coordinator): *supradictorum*: "the things said above"; table in 0075 with it. "*What the mystery of the aforesaid things is.*" > "*What the mystery of the things said above is.*"

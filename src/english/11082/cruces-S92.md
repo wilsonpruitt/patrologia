@@ -122,3 +122,14 @@ Tables 2 and 3.
 Read again whole, Latin beside English. The tables above stand, but for these: *complacitum* **pleasure** (236C), beside *beneplacitum* good pleasure; "faith wished to distinguish" (226C).
 - **Marker out:** 227B *ad esse* for *adesse*, as the mirror of 187C and 190B. Kept: all nine `[cj:]`; 228A and 236D the least sure.
 - **Reordered:** 226B "he from whom there was one who, with him, was the same that he himself was" · 226C "Which is eternal to him who is given in time and is received, lest ..." · 234D "it is from that which is just in it that whatever is just from it is just" · 235A "because the first cause, to which it belongs of itself to be what it is, has no cause" · 236D "but, hidden as it is, it is shown from that" · 238A "but these, that is, precept and prohibition, signify only those things which regard the very persons" · 238B "as it is good and well-pleasing that that should be which, before it is, is future".
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0019, 226C (hard sentence 3)** (reader A): order only. "Which is eternal to him who is given in time and is received, lest" > "And this, to him who in time is given and received, is eternal, lest"
+- **0019, 228B** (reader A): `[cj:]` in person the begetter IS another (*alter ab altero*); in substance not another thing. "the begetter is not another from the begotten, because" > "the begetter is not another from the begotten [cj: *non ... the begotten"], because"
+- **0020** (coordinator): "afterward" > "afterwards", 1.
+- **0021, 234A** (reader A): *ad se* is reciprocal here, "toward each other": only so does *ideo ad invicem dici non possunt* follow. "In regard to themselves" is his formula for what is said absolutely. No marker: every letter stands. "are said according to relation are said in regard to themselves;" > "are said according to relation are said in regard to one another;" · "they have been said in regard to themselves, and therefore cannot be said of one another." > "they have been said in regard to one another, and therefore cannot be said each of the other."
+- **0022, 236A** (reader A): *ut esset hic bonum*: *hoc*; no place is in question; bare letter, no marker. "that there should be good here, and" > "that this good should be, and"
+- **0022, 237B (hard sentence 4)** (reader A): link only. "he always wills to be done; what he wills, which is not always, is at some time." > "he always wills to be done; and what he wills, though it is not always, is at some time."
+- **0022** (coordinator): "afterward" > "afterwards", 1.
+- **0023, 239D** (reader A): `[cj:]` one letter; the three members stand a few lines above (*cum eo quod ab ipso est, et cum eo quod simile sibi est*). "without those things which are from him" > "without [cj: *sine his*; read *sive his*, "nor have"] those things which are from him"

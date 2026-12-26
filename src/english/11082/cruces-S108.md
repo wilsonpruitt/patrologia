@@ -185,3 +185,12 @@ Read again whole, Latin beside English. The tables above stand, but for what is 
 - **Markers out, § R16 E 1:** 463D *eamdam*, 466A *mortus*, 468A-B *in et substantiam*, 470A *Quod sit*, 471A *ea*, 471B *etiam ut si solet* (two words changed about, the sense the same), 472A *aut*, 473B *illaesiones*. **467B** *edulii speciem illam velavit* (was `[cj:]`): a bare ending, and Werner shares it (§ R16 E 1 and 3); the English now has the true sense, "it veiled that flesh with the appearance of the accustomed and principal food". Kept: 464B, 469A, 476A, 476B.
 - *mirabilia* **wonderful things** (469C) · *existimetur* **be supposed** (463A) · *hoc vel hoc* **this or that** (463A) · *fovere* **foster** (467C twice; S102: "cherish" is *diligere*) · John 6:64 "it is the **Spirit that quickens**" (467D) · 477B *mereretur* "might merit" · 463B "we would deny".
 - 472D "who faithfully in every work of his": joined to the sentence before, on which it hangs.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0112, 463B-C (hard sentence 4)** (reader C): order only; the column mark goes with *recepit*. "not by necessity, the property of that mortality, according ... took up when he willed," > "not by necessity, he at times laid down in part, when he ... took it up when he willed,"
+- **0112, 464D** (reader C): `[cj:]` Werner *habet*; he tells where a standing custom comes from. "let custom hold that" > "let custom hold [cj: *consuetudo habeat*; read *consuetudo habet*, "custom has it"] that"
+- **0112, 464A-B** (reader C), NOT CHANGED, crux only: *Quomodo? Mortalis non dabatur* (stop only): Werner has *immortalis*; marker stays.
+- **0113, 468B-C (hard sentence 5)** (reader C): the pronouns named from the Latin (*ea, ipsa* = *substantia*); the report's "the body ... the bread" says less than *panis et vini*. "and that very thing which it began to be did not receive ... being of that thing when" > "and that very thing which the substance began to be did not ... being of that thing when"
+- **0114, 471C** (reader C): *prius ... quam*. "where he also was before, through his sacrament, he began to be bodily with thee," > "where he was also before he began, through his sacrament, to be bodily with thee,"
+- **0117, 475D-476A** (reader C): commas: the *Sanctus* is what is sung. "before the consecration after the hymn *Holy" > "before the consecration, after the hymn, *Holy"

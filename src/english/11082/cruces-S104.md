@@ -134,3 +134,18 @@ Read again whole, Latin beside English. The tables above stand, but for what is 
 - *moderabatur* **guided** (404D) · 1 Cor 2:15 "and **he himself** is judged by no one" (405D) · *sociari* **be joined in fellowship** (409B, 410B, 412C).
 - **414A** *Pater noster qui est in coelis*: "Our Father who **art** in heaven": *est* for *es*, a bare ending beside *qui es ubique* in the same sentence.
 - **Reordered or reworded:** 403D "But when man is called man, and the person is called man, it is said on account of the whole man" · 410B "yet most truly it is this alone which, when it is joined to that in fellowship, works well or ill, and this alone which, when it is separated from that, is recompensed" · 411A "and it is that very same person which it was before" · 412C "so that through that which, taken from what is ours, he had made one with himself he might unite us to himself".
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0088, 401C-D (hard sentence 10)** (reader B): order only. "Because, then, the soul and the flesh received in him to be ... the Word, a person; always" > "Because, then, it was by beginning to be united to the ... be a person in him; always"
+- **0088, 404B** (reader B): order only. "but because that which ought to be so in man, is the whole of it this." > "but because the whole of that which ought to be so in man is this."
+- **0088** (coordinator): "afterward" > "afterwards", 1.
+- **0089, 406D** (reader C): the infinitive hung on nothing. "Lastly, they think, all the things" > "Lastly they think all the things"
+- **0089, 407A** (reader C): *ut ... recipiat* lies under *nec puniri nec remunerari*; the man receives nothing while he is not. "nor his justice recompensed, the soul only being in ... punishment or glory, until" > "nor his justice recompensed, so that the man should receive ... only is in judgment), until"
+- **0089, 409B, 410D-411A** (reader C): *habere esse personam*: "has it that it is a person" (three places here, one in 0090); "has to be" is "must be". "has from itself and by itself to be a person" > "has it from itself and by itself that it is a person" · "the soul has from itself to be a person" > "the soul has it from itself that it is a person" · "properly has [0411A] to be a person" > "properly has it [0411A] that it is a person"
+- **0089** (coordinator): "afterward" > "afterwards", 1.
+- **0090, 411C** (reader C): *persona esse habet*, as in 0089. "has to be a person, yet not" > "has it that it is a person, yet not"
+- **0090** (coordinator): "afterward" > "afterwards", 3.
+- **0091, 414B** (reader C): the one *non* governs the whole list. "to another part; but equal parts to equal; but to a less a less and to a greater a greater." > "to another part; equal parts to equal, or to a less a less and to a greater a greater."
+- **0091, 414C-D (hard sentence 1)** (reader C): the long condition made into sentences; "variously" (*varie*), which the report drops, kept. "as this light through the entrances and windows of houses, ... take in whole, and among" > "as this light does through the entrances and windows of ... take it in whole, and among" · "so much the more than another, as he is of keener hearing, ... more excellently is God," > "so much the more than another as he is of keener hearing, ... more excellently is God,"
+- **0091, 415A** (reader C), NOT CHANGED, crux only: *regnum claritatis* (guess *charitatis*): possible only.

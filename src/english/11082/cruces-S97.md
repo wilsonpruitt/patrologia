@@ -153,3 +153,13 @@ Read again whole, Latin beside English. The tables above stand.
 - **306D-307A** *debuit* "was to be, was to have": no reproach. **309B** *dominari non debuit* "ought not to be lord".
 - **310B** *dictare habuit, habet; proferre habet*: "it was his to dictate; it does not belong to; it belongs to it to pronounce", for "had it to", which could not be read.
 - **Reordered:** 296C-D (the subject changes), 296D, 301B, 302C, 302D, 304A, 304B, 305B, 305C. 301A *solvendis* "resolve".
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0045** (coordinator): "afterward" > "afterwards", 1.
+- **0046, 300D** (reader B): *de paterno semine sunt*: read *satis*, partner of *formatis*; no marker. "new bodies which are from the father's seed, and which in ... formed in the womb, for" > "new bodies sown from the father's seed, and in turn formed in the womb, for"
+- **0046** (coordinator): "afterward" > "afterwards", 4.
+- **0047, 303D** (reader B): *non debuit* forbids. "God was not bound to change his purpose" > "God ought not to change his purpose"
+- **0047** (coordinator): "afterward" > "afterwards", 2.
+- **0049** (coordinator): "afterward" > "afterwards", 3.
+- **0050** (coordinator): "afterward" > "afterwards", 2.

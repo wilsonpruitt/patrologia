@@ -149,3 +149,11 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - 486D *super eam feminam potestatem habere*: "power" (§ R16 A), over the row of the cruces above.
 - 493A the full stop before *Cum idcirco* made a semicolon: the *cum* clause has no other main verb.
 - 486B *futurum esse debuit*: "was to be", of a thing arranged (§ R16).
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0118, 479C** (reader C): `[cj:]` stands between two questions that ask for the giver; the gloss stands for "hast thou these from that". "hast thou these from that?" > "hast thou these from that [cj: *inde haec habes*; read ... "whence hast thou these"]?"
+- **0120, 484C** (reader C): gloss recast so that it can be put in. "which [cj: *quod*; read *quod si*, "which, if"] would be ... of the Church, the marriage" > "which would be manifest to the judgment of the Church [cj: ... the Church"], the marriage"
+- **0122, 489A** (reader C): `[cj:]` *propter* with the gerundive is his way; 492D *Ecclesiae tuae auctoritatem conservare*. "the marriage that ought to be preserved, which" > "the marriage that ought to be preserved [cj: *auctoritatem ... the marriage"], which"
+- **0122, 490B (hard sentence 6)** (reader C): new sentence. "to another wedlock; even if afterwards it happens, that the ... of the deed, confesses" > "to another wedlock. Even if it happens afterwards that the ... of the deed, confesses"
+- **0122, 489A** (reader C), NOT CHANGED, crux only: *aliud magnum est* (guess *magnum malum*): possible only.

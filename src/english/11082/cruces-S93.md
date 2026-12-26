@@ -138,3 +138,15 @@ Tables 2-4. ⚑ where a later stint may clash: *virtus* "strength" of the angels
 Read again whole, Latin beside English. The tables above stand, but for these: *complacitum* **pleasure** (244C-D, 251C-D); *moderamen* **guiding** (251A); *motus* **movement** (250C); "wish" for *voluerit* before a verb of saying (244D, 251B).
 - **Markers out:** 240B *honum*, 248A *habueruut*: letters turned. Kept: the five `[cj:]`; 249D the least sure.
 - **Reordered:** 244A "and what was evil for someone, of which he could not be the author, was not good".
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0024, 240D (hard sentence 5)** (reader A): order only. "And the evil will itself is the fault, by which they will ... able to do another thing." > "And the fault is the evil will itself, by which they will ... do no other thing, is just."
+- **0024, 242B (hard sentence 6)** (reader A): order only; *idcirco ... quoniam*. "Nor do evil things on that account bestow, since from them there is good; but" > "Nor, because there is good from evil things, is it they that bestow it; but"
+- **0025, 244B** (reader A): *quia factum est hic*: *hoc*; bare letter, no marker. "because it was done here, and" > "because this was done, and"
+- **0026, 245A (hard sentence 7)** (reader A): the words of the next sentence ("he wills the very thing which is"). "how God indeed in one case wills this which the thing ... this, that it itself is." > "how God in one case wills the very thing which is, but in another only this, that it is."
+- **0026, 245C** (reader A): *Hic ... diximus*: *Haec*; bare letter, no marker. "Here we have spoken of the will of God," > "These things we have said of the will of God,"
+- **0027, 249B** (reader A): `[cj:]` matter receives order; over against the angel's form which it *acceptura erat*. "and should grant order and arrangement;" > "and should grant [cj: *concederet*; read *conciperet*, ... on"] order and arrangement;"
+- **0028, 249D** (reader A): gloss mended: *cujus* hangs on *ipsa*, the spiritual nature. "read *neque similis ipsa*, "nor is it like that"]" > "read *neque similis ipsa*, "nor is it itself like"]"
+- **0028, 250C (hard sentence 8)** (reader A): stops only; "by whatever other name" kept (*quolibet alio nomine significandum sit*), the report's "of" leaves "is to be signified" without its "by". "those rational essences which were spirits; and simple in ... or by whatever other name" > "those rational essences, which were spirits, simple in ... or by whatever other name"
+- **0028, 251B (hard sentence 9)** (reader A): *qui ex ratione occurrat*. "there is no one who can meet him out of reason." > "there is no one who can bring a reason against him."

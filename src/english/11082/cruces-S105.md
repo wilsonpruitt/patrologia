@@ -129,3 +129,12 @@ Read again whole, Latin beside English. The tables above stand, but for what is 
 - Stops put in: 419A after "precepts", 431B after "treasurer".
 
 **Coordinator, 2026-12-26:** 420C *quando* / *quin* now `[cj:]`: *nunquam ita ... elongari posse* wants its *quin*, and the English could not be followed without it.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0093, 420A** (reader C): `[cj:]` two main verbs without a link; the gloss stands for "they indeed are the givers of the gift, and". "and can grant in it only" > "and [cj: *ii quidem largitores*; read *ii qui largitores*, ... gift"] can grant in it only"
+- **0093, 420B** (reader C): *judicia saecularia* is a second object of *exercere*. "yet it cannot exercise the power of exercising justice ... or secular judgments;" > "yet it cannot through ecclesiastical persons exercise the ... or secular judgments;"
+- **0094, head II.2.VIII** (coordinator): *Quot modis*: "manners"; table in 0075 with it. "*In how many ways justice" > "*In how many manners justice"
+- **0095, 423D** (reader C): *quos* is *gradus*, not the grace. "all of which the Lord" > "and all these degrees the Lord"
+- **0095, 424C** (reader C), NOT CHANGED, crux only: *Considerant* (guess *Considerent*): Ivo has *Attendat*; no marker.
+- **0096, 425A** (reader C), NOT CHANGED, crux only: *aut sacris* (guess *haud*): withdrawn, the longer reading of the marker is Isidore word for word; marker stays.

@@ -172,3 +172,11 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - Reordered or reworded, so that it can be followed; the sense is the same: 509C, 509C, 509D, 515B.
 - 515B *Sed quod adhuc*: the *quod* clause has no main verb; "But this was because".
 - 522A-B *si auctoritatem vis, si ... proferre voluero, vis scire*: "wish".
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0128, 510A-B (hard sentence 9)** (reader C): two sentences; a question mark more than the Latin. "This also can be asked, if, when the one who came first to ... unbelief, were ill joined." > "This also can be asked: the one who came first to the faith ... have received the faith?"
+- **0130, 515C-D (hard sentence 10)** (reader C): order only. "From men asserting it from the parts of Germany I have learned, that Pope" > "I have learned from men of the parts of Germany who assert it, that Pope" · "in the fourth generation, and this indeed, that it is not ... written, let us not doubt." > "in the fourth generation; and although we by no means find ... to be invited to the faith."
+- **0130, 515A** (reader C), NOT CHANGED, crux only: *sive frater et soror* (guess genitives): withdrawn, Bede and the *Decretum* have the nominatives; text stays.
+- **0131, 517A** (reader C), NOT CHANGED, crux only: *Non potest* as a question: withdrawn, Ivo reads *Nam potest*; marker stays.
+- **0133, 523B (hard sentence 1)** (reader D): subject named: *ipsam pecuniam sic datam* in the next sentence. "For the soul, with the soul, it is loved, for the soul without the soul it is not accepted." > "Given for the soul, with the soul, the money is loved; ... soul, it is not accepted."

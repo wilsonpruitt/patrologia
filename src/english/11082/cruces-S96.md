@@ -156,3 +156,12 @@ Read again whole, Latin beside English. The tables above stand, but for *media* 
 - **292D** *Nec imo illud voluit, quia istud velle desiit*: "Nor indeed was it because he ceased to will this that he willed that". It stood "Nor indeed did he will that, because ...", which could be heard as a denial that he willed it: the reverse of the sentence before.
 - **"Wish" (§ R16 B):** 283C, 288D, 291B. 283C "we will be able". 284C *poenam sensisse* "felt any pain".
 - **Reordered, or the noun repeated:** 280D, 283A, 285B, 285D (twice), 286A (twice), 289A, 290C, 292B, 292C, 293A-B ("as much as he ought; when he ought"), 293D, 294B (the will), 294C (that appetite), 295C (God tempered).
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0039** (coordinator): "afterward" > "afterwards", 1.
+- **0040** (coordinator): "afterward" > "afterwards", 4.
+- **0041, 286B** (reader A): *simul*: not of time; atoms never do. "do not at once gather" > "likewise do not gather"
+- **0041** (coordinator): "afterward" > "afterwards", 3.
+- **0042** (coordinator): "afterward" > "afterwards", 9.
+- **0043** (coordinator): "afterward" > "afterwards", 2.

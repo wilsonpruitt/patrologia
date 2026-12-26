@@ -151,3 +151,11 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - 549B *Usque adeo prorsus omnia*: the verb *cooperantur*, which Augustine lets be understood from the verse, is given: "do all things whatsoever so work".
 - 550B *erat* for *erant*: a bare ending, three plurals beside it: out.
 - *praedestinati* **predestined**, eight places; 547D the verse of Rom. 5:5 and 546C that of Exod. 20:17 as § R16 D.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0140, 538B** (reader D): `[cj:]` *quod* wants its *hoc*, which the English already had ("the same"). "that this man might long" > "that this man [cj: *hic homo*; read *hoc homo*, "man"] might long"
+- **0141, 540D** (reader D): *convenire* with the accusative: take to task. "Let them come to terms with their conscience," > "Let them call their conscience to account,"
+- **0141, 541A** (reader D): *non habere debet*: it would not be just. "this life is not bound to have this," > "this life ought not to have this,"
+- **0142, 544D (hard sentence 4)** (reader D): new sentence; the marker moved to "supposest", where its gloss can be put in. "will not suffice for thee, not for this reason, that thou ... dost not suppose"], that he" > "will not suffice for thee. And this not because thou ... be so understood, that he"
+- **0144, 547A** (reader D): *et in illis sive cum illis*: 547B denies the one and affirms the other. "Does he not remain both in those and with those whom, when they fall," > "Does he not remain also in those, or with those, whom, when they fall,"

@@ -159,3 +159,15 @@ Read again whole, Latin beside English. The tables above stand, but for what is 
 - **450B-C** *sine periculo salutis non contemnebatur*, three times: "was **not held in contempt without danger** to salvation": the old order ("was not without danger ... held in contempt") could be heard as "was in no danger".
 - **458C** *persona* ablative: "whether it is from a Catholic, or from a heretic, ... from a person of whatever condition, age, or sex, that he has received it".
 - **Reordered or reworded:** 451B "that he could have heard and known it, and ought to have" · 451D "because there it was the sacrament alone" · 456C "who, it is established, through another's sin have been alienated from God".
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0106, 450B (hard sentence 2)** (reader C): *quod ... hoc*. "what baptism was along with circumcision, from its own ... along with baptism after" > "what baptism was beside circumcision from its own beginning ... was beside baptism after"
+- **0106** (coordinator): "afterward" > "afterwards", 3.
+- **0107, 451B (hard sentence 3)** (reader C): *hoc ... quod et*. "it seems to me that this is to be thought of them; which is to be thought also of those who," > "it seems to me that the same is to be thought of them as of those who,"
+- **0107** (coordinator): "afterward" > "afterwards", 2.
+- **0108, 452B** (reader C): `[cj:]` the same persons cannot show it and do not dare to deny it. "And although he cannot show" > "And although he [cj: *ostendere non possit*; read *ostendere non possint*, "they"] cannot show"
+- **0108, 454B** (reader C): `[cj:]` his conclusion from *fidem et cordis conversionem*, three times above. "that true faith and confession of heart can" > "that true faith and confession [cj: *confessionem*; read ... "conversion"] of heart can"
+- **0108** (coordinator): "afterward" > "afterwards", 2.
+- **0109** (coordinator): "afterward" > "afterwards", 5.
+- **0111, 462A** (reader C): *mundi* is of those who receive. "that they may receive the gift of the Holy Spirit clean." > "that, being clean, they may receive the gift of the Holy Spirit."

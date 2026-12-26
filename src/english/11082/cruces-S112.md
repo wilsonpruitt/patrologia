@@ -124,3 +124,17 @@ Read again whole, Latin beside English. The tables above stand but for what is n
 - First person "will", not "shall": 528D.
 - 530B: the English now runs "and that dowries ... are empty", so that the gloss can stand for the words before it.
 - 527A *remuneratur* recompensed; 527B *meretur* merits (what is earned is mercy).
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0134** (coordinator): "afterward" > "afterwards", 1.
+- **0135, 526B** (reader D): `[cj:]` Werner *vero*. "true pride in its swelling" > "true pride [cj: *superbia vera*; read *superbia vero*, "but pride"] in its swelling"
+- **0135, 527C** (reader D), NOT CHANGED, crux only: *effectus mentis* (guess *affectus*): Werner has *effectus* too; no marker.
+- **0137, 530A (hard sentence 2)** (reader D): order only. "because it is nothing other than God, that is both ... the other that it may be." > "because what is cherished in the one because it is, and in ... is nothing other than God."
+- **0137, 530D** (reader D): `[cj:]` Werner *Qui*. The marker set after "Because" and the gloss widened: the report's place left "Who ... by us? Because" as a question. "Because from that good, for the sake" > "Because [cj: *Quid idcirco a nobis amplius diligendi non ... that good, for the sake"
+- **0137, 531A** (reader D): `[cj:]` Werner; *optamus* gets its object, *cum* stands. "and wish for him, since" > "and wish for him [cj: *in eis Deum diligimus et optamus*; ... wish good for them"], since"
+- **0138, 532A** (reader D): *in eo ... in quo*, the respect in which. "if he cherishes in it that in which" > "if he cherishes it in that in which"
+- **0139, 534C** (reader D): `[cj:]` pair of *pro eo*. Set after "in that", where the gloss can stand, not after "thyself" as in the report. "something in that which thou lovest. Otherwise" > "something in that [cj: *in eo ipse*; read *in eo ipso*, "in ... thou lovest. Otherwise"
+- **0139, 535D (hard sentence 3)** (reader D): order only. "his highest, in which thou shouldst stand fast for this reason, as though" > "his highest, that thou shouldst for this reason stand fast in it, as though"
+- **0139, 536A** (reader D): *diligatur*. "why is the whole not cherished?" > "why should the whole not be cherished?"
+- **0139** (coordinator): "afterward" > "afterwards", 2.

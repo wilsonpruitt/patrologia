@@ -147,3 +147,13 @@ Read again whole, Latin beside English. The tables above stand, but for these: *
 - **Markers out:** 254D *ex stitisse*, 263B *dixtinximus*. Kept: 257A `[d:]`, 261B `[var:]`, 264B `[cj:]`.
 - **Reordered:** 260A *ad hoc vel ad hoc* "toward this or toward that", as *hoc vel hoc* at 239B · 261C "because the race of men does not subsist all at once, but in the succession of times ...": the print's semicolon parts the two halves of the reason and is dropped · 263B "distinguished as things to be pursued" · 265B "that it might quicken through sense, and rule through reason, the body itself joined to it".
 - 263C: the live 11084 has "quicken" for the same *vegetare*. A difference by § R16.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0029, 255A-B (hard sentence 10)** (reader A): *de hoc in illud quod praecessit voluntas*: "passing" from *motum habet, et de hoc in illud* just before. "and there is there a this and a that; and it is from this ... willing was, when as yet" > "and there is in it a this and a that, and a passing from ... willing was, when as yet"
+- **0029, 254B** (reader A), NOT CHANGED, crux only: *ceperunt* (guess *coeperunt*): possible only.
+- **0030, 257C** (reader A): *rationis voluntatis*: *rationalis*, as the chapter opens; bare letters, no marker. "in the movement of the will of reason stood" > "in the movement of the rational will stood"
+- **0030, 258A (a)** (reader A): the negation tied to its infinitive: sin is a not-being. "And there the evil for it was not to be moved according to ... it was not moved, because" > "And there its not being moved according to measure was the ... it was not moved, because"
+- **0030, 258A (b)** (reader A): as (a); the English could be read as the opposite. "And yet the evil for it was not to be moved toward that ... in which it was not moved." > "And yet its being moved toward that toward which it was ... in which it was not moved."
+- **0031, head I.5.XXVIII** (coordinator): *modis* in a head: "manners"; table in 0002 with it. "*That in four ways God curbs" > "*That in four manners God curbs"
+- **0033** (coordinator): "afterward" > "afterwards", 5.

@@ -67,3 +67,12 @@ Read again whole, Latin beside English, preface, prologue of Book II, lists and 
 - Crux 9, *digno sanctis*: the English on disk has "worthy of holy things", not "worthy of the saints" as the crux says. It stays: the sentence sets the "higher sacraments of faith" against the "lesser instruments", things against things.
 - The three markers (13-15) stay: each printed word is a true word and turns the sense about.
 - II.12.V *Quod votum* "What vow" and I.7.XIII *Quod justitiae sit mensura* stand as printed and rendered.
+
+## BLIND READ, 2026-12-26
+The coordinator's rulings (`translate/victorine-c5/BLIND-RULINGS.md`) on the independent readers A-D, over what stands above.
+- **0002, table, I.5.XXVIII** (coordinator): with the head in 0031. "That in four ways God curbs" > "That in four manners God curbs"
+- **0002, table, I.10.VIII** (coordinator): with the head in 0064. "Recapitulation of what has been said above." > "Recapitulation of the things said above."
+- **0075, 367B, table, II.7.V** (reader D): `[cj:]` the chapter's own head (0111) has *a jejunis*. "to be celebrated after fasts." > "to be celebrated after fasts [cj: *a jejuniis*; read *a jejunis*, "by those who are fasting"]."
+- **0075, table, II.2.VIII** (coordinator): with the head in 0094. "In how many ways justice" > "In how many manners justice"
+- **0075, table, II.5.III** (coordinator): with the head in 0103. "What the mystery of the aforesaid things is." > "What the mystery of the things said above is."
+- **0076, 370B, table, II.17.V** (reader D): `[cj:]` the chapter's own head (0165) has *Quanto tempore*. "At what time the last tribulation" > "At what time [cj: *Quando tempore*; read *Quanto tempore*, ... time"] the last tribulation"

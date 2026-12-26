@@ -1,4 +1,4 @@
-applied 233 TEI patch(es) from data/tei-patches/11082.json
+applied 247 TEI patch(es) from data/tei-patches/11082.json
 173 chunks → /Users/wilsonpruitt/patrologia/src/latin/11082
   0000    421w  0173–0175A  DE SACRAMENTIS CHRISTIANAE FIDEI. … TABULA PROLOGI. *In distinctione prologi capitula sunt haec.*
   0001   1554w  0175B–0179B  TABULA PRIORIS LIBRI.
@@ -150,7 +150,7 @@ applied 233 TEI patch(es) from data/tei-patches/11082.json
   0147    468w  0555D–0556C  CAP. III. *De iis qui in hac vita poenitentiam non complent.*
   0148   1419w  0556D–0559D  CAP. IV. *Utrum iterari possit poenitentia.*
   0149    854w  0560A–0561C  CAP. V. *De iis qui in extremis poenitent.* … CAP. VI. *Quod sola bona voluntas sufficit, si facultas operandi non datur.*
-  0150   1150w  0561D–0564A  CAP. VI. *Quod sola bona voluntas sufficit, si facultas operandi non datur.* (cont.)
+  0150   1149w  0561D–0564A  CAP. VI. *Quod sola bona voluntas sufficit, si facultas operandi non datur.* (cont.)
   0151    176w  0564B–0564C  CAP. VII. *Quod homo opus judicat; Deus voluntatem pensat.*
   0152   1527w  0564D–0568A  CAP. VIII. *De remissione peccatorum; et an sacerdotes qui homines sunt, possunt dimittere peccata.*
   0153    973w  0568B–0570B  CAP. VIII. *De remissione peccatorum; et an sacerdotes qui homines sunt, possunt dimittere peccata.* (cont.)
@@ -166,7 +166,7 @@ applied 233 TEI patch(es) from data/tei-patches/11082.json
   0163   1378w  0590D–0593C  CAP. V. *De qualitate tormentorum gehennalium.* (cont.)
   0164   1229w  0593D–0596D  CAP. VI. *De cura pro mortuis agenda ex Augustino in Enchiridio.* … CAP. XI. *Utrum animae sciunt quae in hoc saeculo geruntur.*
   0165   1301w  0597A–0600A  PARS SEPTIMA DECIMA. DE FINE SAECULI. … CAP. VII. *De qualitate personae judicis. Augustinus de Trinitate.*
-  0166   1318w  0600B–0603B  CAP. VIII. *De celeritate judicii, Augustinus ad Consentium.* … CAP. XIV. *De abortivis et monstris utrum resurgent et qualia.*
+  0166   1317w  0600B–0603B  CAP. VIII. *De celeritate judicii, Augustinus ad Consentium.* … CAP. XIV. *De abortivis et monstris utrum resurgent et qualia.*
   0167   1205w  0603C–0606A  CAP. XV. *De modo resurrectionis.* … CAP. XX. *Utrum reprobi cum vitiis surgent.*
   0168   1312w  0606B–0610A  CAP. XXI. *Quomodo terrena corpora in coelo manebunt.* … CAP. XXVIII. *Ubi erunt corporaliter sancti quando mundus ardebit.*
   0169   1420w  0609B–0613A  PARS OCTAVA DECIMA. DE STATU FUTURI SAECULI. … CAP. XV. *Quomodo justi tunc non compatientur malis.*
@@ -174,7 +174,7 @@ applied 233 TEI patch(es) from data/tei-patches/11082.json
   0171   1309w  0614D–0617B  CAP. XVII. *Quid distet inter videre et credere.* … CAP. XXI. *In tribus constare beatitudinem veram.*
   0172    217w  0618A–0618B  CAP. XXII. *Quod sanctis in futuro non ad dolorem, sed ad gaudium proficiet praeteritorum memoria.*
 
-validation OK: 1763 column marks, 604 notes, 185429 words conserved
+validation OK: 1763 column marks, 604 notes, 185427 words conserved
 11082: 4 plate notes — 4 injected, 0 skipped
   · note 4 (col 0432B): excerpt began at the marker — placed after *De*
 ⚠ unrecognized tags stripped (text kept, tags logged): foreign
