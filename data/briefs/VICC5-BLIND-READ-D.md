@@ -29,3 +29,27 @@ Classes: 1 negation/scope, 2 grammar or who-does-what, 3 argument, 4 words left 
 - Replace: `or we cherish God in them, and wish, since they can be what they are not, good [cj: *cum quod non sunt boni esse possint*; read *ut quod non sunt boni esse possint*, "that they may be able to be what they are not, good"].`
 - Why: *optamus* wants its object; "for him" is supplied. The enemy is cherished *ut bonitatem habeant et boni sint* (0530A).
 
+**0138 ch. VII (0532A). Class 2. Certain, small.**
+- Latin: `ita tamen si bene diligat, id est si in eo diligat in quo diligendum est.`
+- English: `that is, if he cherishes in it that in which it is to be cherished.`
+- Replace: `that is, if he cherishes it in that in which it is to be cherished.`
+- Why: *in eo ... in quo* is the respect in which, as at 0538C `ut in eo in quo se diligit, illum diligat`, rightly rendered there. The object is the body, not something in it.
+
+**0139 ch. VIII (0534C). Class 5, misprint. Probable, strong.**
+- Latin: `Nunc autem non aliud quaeris pro eo quod amas, et tamen aliquid quaeris et desideras in eo ipse quod amas.`
+- English: `and yet thou dost thyself seek and desire something in that which thou lovest.`
+- Replace: `and yet thou dost thyself [cj: *in eo ipse*; read *in eo ipso*, "in that very thing"] seek and desire something in that which thou lovest.`
+- Why: *pro eo* and *in eo ipso* are the pair he builds on in the next sentence but one (`aliud est pro ipso, aliud in ipso`); an emphatic "thyself" has no part in it.
+
+**0139 ch. IX (0536A). Class 2, mood. Certain, small.**
+- Latin: `Si totum recte probatur, cur non totum diligatur?`
+- English: `why is the whole not cherished?`
+- Replace: `why should the whole not be cherished?`
+- Why: subjunctive among exhortations; the English asks why a thing does not happen.
+
+**0140 ch. X (0538B). Class 5, misprint. Probable, strong.**
+- Latin: `ut hic homo proximo suo cuperet diligendo illum, quod sibi diligendo Deum.`
+- English: `that this man might long for the same for his neighbor by cherishing him, as for himself by cherishing God.`
+- Replace: `that this man [cj: *hic homo*; read *hoc homo*, "man"] might long for the same for his neighbor by cherishing him, as for himself by cherishing God.`
+- Why: *quod* wants its *hoc*; the English has already supplied it ("the same") and kept "this man" too, whom nobody has mentioned.
+
