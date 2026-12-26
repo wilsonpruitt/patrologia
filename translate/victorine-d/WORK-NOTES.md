@@ -30,3 +30,8 @@ I read 0000, 0001 and 0003 against the Latin: right, plain, no negative lost. Th
 4. *Azarias* for Ahaziah: "Azariah", crux only.
 5. Biblical names in their usual form even where the Latin form is another person's in English: *Maria* the sister of Aaron is **Miriam**, *Ur* beside her **Hur** (0210C). *Tobias* the book and man, Tobias. A `[cj:]` whose better reading is only the same name again needs no gloss.
 6. *foedus* between states: treaty.
+
+## After S123, coordinator's rulings
+1. 0248A *Photinum, Gratianum*: both are other well-known men, so `[cj:]` *Pothinum*, *Gatianum* (the harmoniser writes them). 0243D *molestus*, 0252C *a Ganno*: crux only.
+2. *mirabilis* of something terrible: "astonishing", not "wonderful". *virtus* in war: valor.
+3. A deadly scene is told as he tells it (the famine at Jerusalem): plain verbs, no softening.
