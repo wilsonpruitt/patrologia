@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S131, 90021, chunks 0005-0009. The scans are the 1879 reprint; our file follows another printing. Pages read by eye at 0.77 of the 300 dpi render, two half-sheets a page, against our Latin; corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (its OCR in FLAGS2-A.tsv only; not opened by eye)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0651A",
+   "to": "0652D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0651",
+   "source": "g135 c0651.png",
+   "found": "0651A print ille virgas (ours illae). 0652B enitent, both. 0652D est animam (ours anima). 0651B differentiae sententiarum varius ; fetus, both. Else word for word as ours; 0652C sepulchrum."
+  },
+  {
+   "from": "0653A",
+   "to": "0654D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0653",
+   "source": "g135 c0653.png",
+   "found": "As ours, word for word. 0654D ends Pharaoni, with a comma (ours a full stop). Book head III as ours."
+  },
+  {
+   "from": "0655A",
+   "to": "0656D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0655",
+   "source": "g135 c0655.png",
+   "found": "0656A print vita saecularitis (ours saecularis). 0655C principum. Else as ours."
+  },
+  {
+   "from": "0657A",
+   "to": "0658D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0657",
+   "source": "g135 c0657.png",
+   "found": "0657A propius (ours proprius); 0657B quam ego dabo (ours quem), Sphaerula quae et ipsae (ours Sphaerulae); 0657C inveniatur (ours inveniuntur); 0657D mundatur (ours mundamur); 0658B sud Decalogo, as ours. Locators 0657A, 0657B as ours."
+  },
+  {
+   "from": "0659A",
+   "to": "0660D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0659",
+   "source": "g135 c0659.png",
+   "found": "0659A Octavini in the bracket (ours Octaviani); 0659B qui, quamvis (ours quia); 0659C Quid res (ours Qui); 0659D qua ipse (ours quia); 0660A amirabile; 0660B nometipsos. 0660D the clause on the second tablet lacking, as in ours."
+  },
+  {
+   "from": "0661A",
+   "to": "0662D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0661",
+   "source": "g135 c0661.png",
+   "found": "As ours; points only. 0661D non convenienter and 0662D vitium saeculi seen enlarged at 300 dpi: both as ours."
+  },
+  {
+   "from": "0663A",
+   "to": "0664D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0663",
+   "source": "g135 c0663.png",
+   "found": "As ours; propositionts at 0664A. 0664A cum delicta, as ours."
+  },
+  {
+   "from": "0665A",
+   "to": "0665B",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0665",
+   "source": "g135 c0665.png",
+   "found": "0665A gratia nata est, as ours; Dnae tabulae; the comma in duabus, tabulis gratia. Left column to the end of chapter XIV."
+  }
+ ]
+}

@@ -966,3 +966,41 @@ By this rule H1 took out 27 of 62. **H2 has 32 `[sic:]`, H3 43, H4 46: most fall
 | *mala* as object before *Deus* | evil works, evil things | 564B; "the evil God" could be misheard |
 | *existimare* | suppose | 594D, 597A, 602D done |
 | *digno sanctis* (364A) | worthy of holy things | crux |
+
+## R17. Settled by harmonise of D0, 2026-12-26 (11101 Richard, *Liber exceptionum*, part one). New or changed rows only; § R17 over § R16
+Counted in all 32 chunks. Names, one form each: the last table of `src/english/11101/cruces.md`. It binds part two and every later work that tells history.
+
+**A. History**
+
+| Latin | English | limits |
+|---|---|---|
+| *imperare, regnare* · *imperium* · *regnum* | reign · empire; "rule" with *anno* and *sui* · kingdom, reign | "rule" for *imperare in partibus*, of a part |
+| *imperium adeptus, assecutus* · *consecutus* · *potitus* · *sortitus* · *assumptus, sumptus* | having obtained · gained · got possession of · received by lot the empire · taken to it | |
+| *interficere* · *occidere* · *interimere, perimere* · *necare* · *exstinguere* | kill · **slay** · **make away with** · put to death · destroy; "perish" of a sickness | also in Bible history (0219C, 0221C); *sese interimere* kill himself; *mersus necatusque* drowned |
+| *quo defuncto, quo mortuo* · *obiit, defunctus est* · *decedere* · *interire* · *deficere* | when he was dead · died · depart · perish · fail | never "being deceased" |
+| *debellare* · *expugnare* · *superare* | **subdue** · take by assault, of a city or land; **overcome**, of a people or a man | "war down" is out |
+| *dirigere* of men, fleets, letters | **send** | "direct his way" stays |
+| *dolus* · *fraus* · *insidiae* · *virtus* in war · *foedus* of states | wile · treachery · snares, ambush · valor · treaty | "guile" is out |
+| *mirabilis* of something terrible | astonishing | a famine, 0246A |
+| *damnare* of God's sentence on men | condemn | never "damn" (0218B) |
+| *velle* in narrative | wish | "will" of God and where the will is the point |
+| *summus pontifex* · *summus sacerdos* | supreme pontiff, the pope; high pontiff, a Jewish one · high priest | |
+| *dux* | leader; duke, of the Lombards, the Franks and after | |
+| historical present beside a past tense | past | kept for the notice of a year ("Rome is founded") and the birth of Christ |
+| *Magnus, Pius, Calvus* after a name | the Great, the Pious, the Bald, with a capital | also where the print has a small letter |
+
+**B. The arts and the teaching**
+
+| Latin | English | limits |
+|---|---|---|
+| *Aliter dividitur* | In another way it is divided | "otherwise" is heard as "or else" |
+| *A dicimus B*, defining | By A we mean B | 195C |
+| *theorica, practica, mechanica* · *logica* | the theoretical, the practical, the mechanical · logic | |
+| *situs terrarum* · *summa historiarum* · *mysteria rerum gestarum* | the position of the lands · the sum of the histories · the mysteries of the things done | |
+| *tria bona primordialia* | three primordial goods | |
+
+**C. Bible names.** The usual English name of the person meant, though the Latin form is another person's in English: *Maria* the sister of Aaron **Miriam**, *Ur* beside her **Hur**; *Gemini* (Jdc 3:15) Jemini.
+
+**D. Editors' notes** (`[fn: n | …]`, Garzoni 5-53): all translated in `[nt: …]` before the stop, without the key; "book IV", "chapter 4" in full, never "chap." or "c."; titles in italics.
+
+**E. Markers on names.** A spelling of the same name, however odd: none. A corrupt form he never sets right: crux. The name of another known person or place: `[cj:]`. A fact of his that is wrong (a father, a year, a number): crux, never a marker.
