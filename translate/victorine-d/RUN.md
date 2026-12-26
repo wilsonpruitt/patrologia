@@ -26,3 +26,4 @@
 - **S130, PILOT OF PART TWO, DONE** (.47M; 90021 0000-0004; 1 `[cj:]`; five tables). Coordinator read half of 0000 and 0002: right, no negative lost. **S131, S132 RUNNING**, with the harmonising of part one.
 - Spending: 3.47 + S124 .40 + S125 .37 + S130 .47 = **4.71M.**
 - **PART ONE HARMONISED** (.50M; `../victorine-d0/reports/HARMONISE.md`, `ABOUT-RAW.md`, GLOSSARY § R17, `src/english/11101/cruces.md`): about 160 replacements, a dozen mended in sense, none said the reverse; 30 markers stand. Coordinator RULES: *Festus* / *Hephaestus* stays, 0229B out: YES. A patch of mine at 0255A had hit the wrong word (*ostenderei*): mended, the other ten checked. **BLIND READ of part one RUNNING.** Spending 5.2M.
+- **S131 DONE** (.38M; 0005-0009; 6 `[cj:]`, 1 patch waits). Coordinator read the markers and a third of 0006: right, no negative lost. **S132, S133 and the blind read of part one RUNNING.**

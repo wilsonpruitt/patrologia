@@ -51,3 +51,6 @@ I read half of 0000 and 0002 against the Latin: right, plain, no negative lost. 
 5. A name interpreted: always the same English meaning, in all stints. A new one goes into the table at the head of YOUR cruces; before you fix it, `grep` the name in the cruces of the other stints.
 6. The editor's notes (51)-(53) have an `[nt: …]`.
 7. The same words again in another chapter get the same English: he repeats himself often. Quoted Scripture: follow the live Victorine wording where the verse is there.
+
+## After S131, coordinator's rulings
+I read a third of 0006 and every marker: right. 0657A: the marker opens on our *proprius*, as it does: YES. 0660D, 0661D, 0662D, 0664A, 0665A: stay. 0652B *enitent*, 0661A-B, 0658B: crux only. 0659A Asahel: YES. Commas supplied in a closing list that cannot be read without them: YES, listed once in the cruces, not each time. *luxuria* lust. *Hebraea* "passing over".
