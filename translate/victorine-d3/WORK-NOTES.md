@@ -19,3 +19,7 @@ I read 0000 and 0003 against the Latin: right, exact, alive; no negative lost. T
 3. Markers 0469D, 0475C, 0477A stay.
 4. *jejuni, pleni, mali* and such, of persons: "those who fast", "the full", "the evil": never a form that is heard as a thing or an action ("the fasting").
 5. A "this" or "it" whose thing stands two sentences back: name the thing once.
+
+## After S144, coordinator's rulings
+I read half of 0005, the end of TIT. XLI and every `[cj:]`: right, no negative lost. Its four tables bind. 0483A, 0483B, 0488A stay; **0483C marker OUT** (crux only: a conjecture needs a sentence that is false or impossible as printed, not one that would be neater). 0494C as printed, crux: YES. *exemplum* "copy" only against *exemplar*: YES. *conditio* "creation", or "condition" of a state.
+**S150:** Titles XXV and XXVI come back at 0584D-0585A: same English as 0491; there the print has *non clarescunt*, here no *non*: look at both prints, translate each as it stands, one crux.

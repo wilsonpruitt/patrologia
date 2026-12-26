@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S144, 90031, chunks 0005-0009. a54 (1854) is the control; pages read by eye in halves, word by word against our Latin, corners checked. g79 not read through: enlarged at the doubtful places only.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d3/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d3/g79 (1879): crops at 0482B, 0482C, 0483B, 0486D, 0488A, 0494B, 0494C, 0494D, 0495C; 0483A and 0483C on the reduced page",
+ "page_map": "translate/victorine-d3/SETUP.md",
+ "reads": [
+  {
+   "from": "0482A",
+   "to": "0482D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0481",
+   "source": "a54 c0481.png; g79 at the doubtful places",
+   "found": "Right column from the head of TIT. VI. 0482C quae animae est (both prints), ours animam: patch. 0482B 'pacatus sit totus, ut homo' (both)."
+  },
+  {
+   "from": "0483A",
+   "to": "0484D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0483",
+   "source": "a54 c0483.png; g79 at the doubtful places",
+   "found": "No difference. 0483A illi, 0483B simul fieri possunt, 0483C ad invisibilem actum: both prints. 0484C no stop after glorificentur (g79 has it)."
+  },
+  {
+   "from": "0485A",
+   "to": "0486D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0485",
+   "source": "a54 c0485.png; g79 at the doubtful places",
+   "found": "0486D 'vel peractum' one word, both prints."
+  },
+  {
+   "from": "0487A",
+   "to": "0488D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0487",
+   "source": "a54 c0487.png; g79 at the doubtful places",
+   "found": "0488A-B effectum twice, both prints."
+  },
+  {
+   "from": "0489A",
+   "to": "0490D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0489",
+   "source": "a54 c0489.png; g79 at the doubtful places",
+   "found": "No difference. Foot: printer's signature only."
+  },
+  {
+   "from": "0491A",
+   "to": "0492D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0491",
+   "source": "a54 c0491.png; g79 at the doubtful places",
+   "found": "No difference."
+  },
+  {
+   "from": "0493A",
+   "to": "0494D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0493",
+   "source": "a54 c0493.png; g79 at the doubtful places",
+   "found": "0493A 'excipiens. corda' (g79 comma). 0494B restitistis, both; dixistis (g79 dexistis twice). 0494C poenam habet charitas major, both."
+  },
+  {
+   "from": "0495A",
+   "to": "0496D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0495",
+   "source": "a54 c0495.png; g79 at the doubtful places",
+   "found": "No difference. Head of TIT. XLVI: no stop visible after homini in a54, g79 has it."
+  },
+  {
+   "from": "0497A",
+   "to": "0497D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0497",
+   "source": "a54 c0497.png; g79 at the doubtful places",
+   "found": "No difference to the end of TIT. XLVIII. Foot: note 48, as ours."
+  }
+ ]
+}
