@@ -142,3 +142,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S113 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S113.md` bind** (charity lost or kept; the cases of David, Peter, the reprobate). *electio, eligere* choice, choose, of friends and neighbors; election, elect, of God and of free choice (S94). Markers CONFIRMED (550B, 538D the least sure). One more wrong locator: 541D (Rom. VIII), words not in Scripture.
+
+## After S114 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S114.md` bind** S115 (sin, confession, penitence; *voluntas, facultas, opus* will, ability, work; the man who will not confess). *vultis scire* "do you wish to know". 562A Migne's brackets "man [the work]": check on the built page, as 508D. Markers CONFIRMED (563A the least sure). Wrong locators more: Matth. XIX (551B, IX), Hebr. X the first (VI).

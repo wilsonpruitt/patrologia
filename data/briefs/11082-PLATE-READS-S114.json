@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S114, Victorine C5, De sacramentis, chunks 0145-0151. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0549D",
+      "to": "0550D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0549",
+      "source": "b54 c0549.png read by eye in half-columns, corners and last lines; u176 left lower half beside it",
+      "found": "Part 14 only. 549D prints 'ut Sconfiteamur' (ours confiteamur), so also u176; 'Mu.ta', worn l. No other difference. No foot note."
+    },
+    {
+      "from": "0551A",
+      "to": "0552D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0551",
+      "source": "b54 c0551.png read by eye in half-columns, corners and last lines",
+      "found": "Letter for letter; comma after dicentes (551B) as ours. 552D ink blot on the h of hoc, esse worn. No foot note."
+    },
+    {
+      "from": "0553A",
+      "to": "0554D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0553",
+      "source": "b54 c0553.png read by eye in half-columns, corners and last lines; u176 right column, middle beside it",
+      "found": "Letter for letter. 554A the mark after 'coram Deo' is worn, small q follows; ours has a comma. Pencil lines at 554B. 554C confessionem plain."
+    },
+    {
+      "from": "0555A",
+      "to": "0556D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0555",
+      "source": "b54 c0555.png read by eye in half-columns, corners and last lines; u176 upper half, both columns beside it",
+      "found": "Letter for letter. 555A parvi, 556B tribuant plain. No foot note."
+    },
+    {
+      "from": "0557A",
+      "to": "0558D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0557",
+      "source": "b54 c0557.png read by eye in half-columns, corners and last lines",
+      "found": "Letter for letter. 558A etsi plain. No foot note."
+    },
+    {
+      "from": "0559A",
+      "to": "0560D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0559",
+      "source": "b54 c0559.png read by eye in half-columns, corners and last lines; u176 right column, middle beside it",
+      "found": "Letter for letter. 560B conside with an s, enlarged x3. No foot note."
+    },
+    {
+      "from": "0561A",
+      "to": "0562D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0561",
+      "source": "b54 c0561.png read by eye in half-columns, corners and last lines; u176 right column, upper third beside it",
+      "found": "561A impedire; 561D 'me rendi' with a gap smaller than a word space; 562A ipseo; 562D aqualis, habeatnr; [opus] twice. No foot note."
+    },
+    {
+      "from": "0563A",
+      "to": "0564C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0563",
+      "source": "b54 c0563.png read by eye in half-columns, corners and last lines; u176 left column upper part, right column middle beside it",
+      "found": "563A 'ei Deo' plain; 564B-C 'cum ve-|nerit' (ours 'eum venerit'): patch. No foot note."
+    }
+  ]
+}

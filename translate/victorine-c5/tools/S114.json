@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0564B",
+  "chunk": "0151",
+  "tei_find": "in fine eum venerit",
+  "tei_replace": "in fine cum venerit",
+  "chunk_find": "in fine eum venerit",
+  "chunk_replace": "in fine cum venerit",
+  "why": "b54 enlarged: round c; 1879 cum (S114)"
+ },
+ {
+  "col": "0561D",
+  "chunk": "0150",
+  "tei_find": "occasio me rendi",
+  "tei_replace": "occasio merendi",
+  "chunk_find": "occasio me rendi",
+  "chunk_replace": "occasio merendi",
+  "why": "b54 one word loosely set; 1879 merendi (S114)"
+ }
+]

@@ -1638,6 +1638,20 @@
    "find": "quibus diligentibus.",
    "replace": "quibus diligentibus",
    "why": "S113 b54, 1879: no stop (S113)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0564B",
+   "find": "in fine eum venerit",
+   "replace": "in fine cum venerit",
+   "why": "S114 b54 enlarged: round c; 1879 cum (S114)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0561D",
+   "find": "occasio me rendi",
+   "replace": "occasio merendi",
+   "why": "S114 b54 one word loosely set; 1879 merendi (S114)"
   }
  ]
 }
