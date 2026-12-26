@@ -26,3 +26,5 @@ Foot strips of 265-285 empty (only "Digitized by Google"); no asterisks, margina
 325: first copy of s262 (pdf 194) legible; compared line by line, both columns (cols 325-326; two heads 'PSALMUM LXXX' as printed): no difference.
 327: compared line by line, both columns (cols 327-328; head Ps LXXXIV mid-sheet): no difference.
 329: compared line by line, both columns (cols 329-330; head Ps XCVIII mid-sheet). One patch (0329D 'tota dic' -> 'tota die', enlarged x5).
+331: compared line by line, both columns (cols 331-332): no difference.
+333: compared line by line, both columns (cols 333-334; head Ps CIV mid-sheet, right col): no difference.

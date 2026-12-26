@@ -210,6 +210,34 @@
    "find": "dejicere, et nunc vere",
    "replace": "dejicere; et nunc vere",
    "why": "PASS2B s262 enlarged 5x: semicolon after dejicere, not comma"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0273B",
+   "find": "ea quae nondum habet\nustuanti desiderio",
+   "replace": "ea quae nondum habet\naestuanti desiderio",
+   "why": "PASS2A PLATE s262 p273 left col, enlarged x3: the word begins with a blotted ae ligature (a blob before \"stuanti\"); \"ustuanti\" is no word, context \"desiderio aestuanti\". Reprints not consulted."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0296C",
+   "find": "geminam fora\ntitudinem quasi",
+   "replace": "geminam fortitudinem quasi",
+   "why": "PASS2A PLATE s262 p295/296 right column, enlarged x4: line ends \"geminam fo?-\" at the squeezed right margin (hyphen), next line begins \"titudinem\": the word is for-|titudinem = fortitudinem. TEI \"fora titudinem\" is two non-words (fora + titudinem). Not examined in the reprints."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0311D",
+   "find": "tunc innudasse non",
+   "replace": "tunc inundasse non",
+   "why": "PASS2A PLATE s262 p311 left col, enlarged x5: \"inundasse\" (i-n-u-n-d-a-s-s-e) is printed; TEI \"innudasse\" is a transposition and no word."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0329D",
+   "find": "tota dic circa hoc intentum",
+   "replace": "tota die circa hoc intentum",
+   "why": "PASS2A PLATE s262 p329 left col bottom, enlarged x5: \"tota die circa hoc intentum\"; TEI \"dic\" is no word (OCR e/c)."
   }
  ]
 }
