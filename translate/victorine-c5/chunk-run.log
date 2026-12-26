@@ -1,4 +1,4 @@
-applied 180 TEI patch(es) from data/tei-patches/11082.json
+applied 190 TEI patch(es) from data/tei-patches/11082.json
 173 chunks → /Users/wilsonpruitt/patrologia/src/latin/11082
   0000    421w  0173–0175A  DE SACRAMENTIS CHRISTIANAE FIDEI. … TABULA PROLOGI. *In distinctione prologi capitula sunt haec.*
   0001   1554w  0175B–0179B  TABULA PRIORIS LIBRI.
@@ -116,7 +116,7 @@ applied 180 TEI patch(es) from data/tei-patches/11082.json
   0113   1318w  0465D–0468C  CAP. VI. *Quod sacramentum altaris et figura est quantum ad panis et vini speciem, et res est quantum ad corporis Christi veritatem.* … CAP. IX. *Qualis intelligenda est mutatio panis et vini in corpus Christi.*
   0114   1303w  0468D–0471C  CAP. X. *Quid significant tres portiones illae quae de corpore Christi in sacramento altaris fiunt.* … CAP. XIII. *Quid fiat de corpore Christi et corporali praesentia ejus post sumptionem sacramenti*
   0115    248w  0472A–0472C  CAP. XIV. *Quod celebratio consecrationis corporis Christi missa vocatur, et quando missa, et a quo primum instituta est et unde missa dicitur.*
-  0116   1205w  0471D–0475B  PARS NONA. DE MINORIBUS SACRAMENTIS ET SACRIS. … CAP. VIII. *De aliis sacramentis quae in factis constant.*
+  0116   1204w  0471D–0475B  PARS NONA. DE MINORIBUS SACRAMENTIS ET SACRIS. … CAP. VIII. *De aliis sacramentis quae in factis constant.*
   0117   1024w  0475C–0478B  CAP. IX. *De his sacramentis quae verbis constant.* … CAP. X. *De sacris et non sacramentis.*
   0118   1022w  0477C–0480D  PARS DECIMA. DE SIMONIA. … CAP. V. *De eo quod sola corporalia venduntur.*
   0119    939w  0481A–0482D  PARS UNDECIMA. DE SACRAMENTO CONJUGII. … CAP. III. *De duplici institutione conjugii, et de causa institutionis duplici.*
@@ -174,7 +174,7 @@ applied 180 TEI patch(es) from data/tei-patches/11082.json
   0171   1309w  0614D–0617B  CAP. XVII. *Quid distet inter videre et credere.* … CAP. XXI. *In tribus constare beatitudinem veram.*
   0172    218w  0618A–0618B  CAP. XXII. *Quod sanctis in futuro non ad dolorem, sed ad gaudium proficiet praeteritorum memoria.*
 
-validation OK: 1763 column marks, 605 notes, 185430 words conserved
+validation OK: 1763 column marks, 605 notes, 185429 words conserved
 11082: 4 plate notes — 4 injected, 0 skipped
   · note 4 (col 0432B): excerpt began at the marker — placed after *De*
 ⚠ unrecognized tags stripped (text kept, tags logged): foreign

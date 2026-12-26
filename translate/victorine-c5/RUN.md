@@ -5,7 +5,7 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 | S98 .47 S99 .36 S89 .45 | | | |
+| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 | S98 .47 S99 .36 S89 .45 S108 .50 | | | |
 
 - **2026-12-26 SETUP, first pass: RUNNING** (Sonnet; `SETUP-BRIEF.md`). Then the line-by-line pass (six agents, two rounds of three), then the pilot (S89 and the stint with I.9 / II.8).
 - **SETUP, first pass: HALF DONE** (Sonnet, 0.13M; `SETUP.md`): scans, page map, tables restored in plate order, Werner aligned. Coordinator took out 12 bad patches (4 paragraph splits, 3 in mid-sentence; 8 moved anchors), added forced breaks (`data/chunk-breaks.json`), re-chunked: **173 chunks, 31 stints S89-S119** (`STINTS.tsv`). **Second half RUNNING:** agent P (plate, flags), agent Q (census); `SETUP-B-BRIEF.md`.
@@ -14,6 +14,8 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 - **Line-by-line round one DONE** (Sonnet, A 0.26, B 0.26, C 0.36M; cols 187-398): 54 patches + 2 of the coordinator, applied (147 in all), re-chunked. Worst: a printed line missing at 0252C, *sive non faciat* at 0288A, 0371D *mitti non habet* (our file *mittin habet*). Coordinator saw 0252C, 0288A, 0313A, 0320A, 0371D, 0192D, 0211A, 0246A on the plate. Agent P had dismissed the lost lines the check reported, and missed 0371D: **its front matter (173-186, 363-372) is read again** by E and D. `LOST-LINES.txt`: only page heads left. **Round two RUNNING: D 363-372 + 399-466, E 173-186 + 467-540; pilot S98 RUNNING.** Then F, S108.
 - **S98, PILOT ONE DONE** (Opus, 0.47M; 0051-0058; 14 `[sic:]`, 10 `[cj:]`, 1 `[d:]`; 6 patches applied). Coordinator read all eight chunks against the Latin: right, no negative lost; rulings in WORK-NOTES "After S98". 323A a wrong locator more (Ps 135:4). Standing order for the rest: `STINT-PROMPT.md`. 
 - **Reader E DONE** (0.16M; 173-186, 467-540: every sheet; 14 patches applied; front matter clean: agent P had read it rightly). Coordinator saw ten on the plate. **F (541-618) RUNNING.**
-- **Reader D DONE** (363-372, 399-466: every sheet; 13 patches applied). **S108 (PILOT TWO: the Eucharist) RUNNING.**
+- **Reader D DONE** (363-372, 399-466: every sheet; 13 patches applied). 
 - **S99 DONE** (0.36M; 0059-0063; 6 `[cj:]`; 1 patch applied). Coordinator read 0060 and 0063: right, no negative lost, the opponents' view (335D-336C) plain. *cognitio* cognition (my note was wrong). 
-- **S89 DONE** (0.45M; 0003-0008; 6 `[sic:]`, 2 `[cj:]`; 5 patches applied). Coordinator read 0003 and 0007: right, the opening reads well, no negative lost. **S90 RUNNING.**
+- **S89 DONE** (0.45M; 0003-0008; 6 `[sic:]`, 2 `[cj:]`; 5 patches applied). Coordinator read 0003 and 0007: right, the opening reads well, no negative lost. 
+- **S108, PILOT TWO DONE** (0.50M; 0112-0117; 5 `[cj:]`, 8 `[sic:]`; 2 patches applied + a head). Coordinator read 0113 whole: right, the argument exact, no negative lost; two markers withdrawn. **S90, S91 RUNNING; reader F RUNNING.**
+- **LIVE WORKS, faults found (list for Wilson, nothing changed):** 11064 0011 s22 "only" misplaced; 11081 0032B a comma for a new sentence.

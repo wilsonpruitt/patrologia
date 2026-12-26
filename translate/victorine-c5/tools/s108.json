@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0472D",
+  "chunk": "0116",
+  "tei_find": "quae cunque facitis",
+  "tei_replace": "quaecunque facitis",
+  "chunk_find": "quae cunque facitis",
+  "chunk_replace": "quaecunque facitis",
+  "why": "b54, 1879: one word (S108)"
+ },
+ {
+  "col": "0475A",
+  "chunk": "0116",
+  "tei_find": "ut\ncum quem nunc per solam fidem",
+  "tei_replace": "ut\neum quem nunc per solam fidem",
+  "chunk_find": "ut cum quem nunc per solam fidem",
+  "chunk_replace": "ut eum quem nunc per solam fidem",
+  "why": "b54 enlarged: e, with its bar (S108)"
+ }
+]

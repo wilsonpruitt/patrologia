@@ -60,3 +60,10 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S89 (coordinator, 2026-12-26)
 - **Tables 1-5 at the head of `src/english/11082/cruces-S89.md` bind** (the two works, word for word; the three senses; Genesis 1; matter and form; *simul* "at once" and nothing else so). *principium* **beginning** in this work (187A-B, a play on Gen 1:1), also where 11054 has "principle". *illustrare* enlighten, of the soul; light up, of bodies. Read 0003 and 0007 for the voice.
 - Markers CONFIRMED (196A *per materiam* / *munditiam* kept, the least sure). 186A: a third Hebrew slip of the print, *הדבים*, patched into the Latin and marked. 190D, 192D crux only. More wrong locators: 190A (Eccle. for Eccli.), 197A (Joan. for I Joan.).
+
+## After S108, the second pilot (coordinator, 2026-12-26): binds all of Book II, and Book I where the words return
+- **Tables 1-5 at the head of `src/english/11082/cruces-S108.md` bind** (the Eucharist; blessed things; question and answer; who speaks). I read 0113 whole and every `[cj:]`: right, no negative lost.
+- RULED: *species* appearance · *veritas* truth, never "reality" · *res* thing · *figura, imago, similitudo, exemplum, signum* figure, image, likeness, example, sign, never exchanged · *transitio* passing over · *participatio* participation · *sumere, percipere, suscipere* receive · *assumptio* taking · *signaculum crucis* seal of the cross · *signum* (bell) bell · *divinitas* divinity, *Deitas* Godhead · *constare in* stand in (what a sacrament or salvation rests on); consist in (what faith is made of).
+- **A marker needs a sense that fails, not a better sense.** 465A and 473C came out for that reason. A liturgical text takes no `[var:]`.
+- Innocent III, *Mysteria* (`sources/pl/tei/11831.xml`, Latin), retells the chapters on the mass: a second witness.
+- For Wilson's list of faults in live works: 11064 chunk 0011 (s22) "Nor is only the body and blood signified" (should be "Nor are the body and blood only signified"); 11081 at 0032B a comma.

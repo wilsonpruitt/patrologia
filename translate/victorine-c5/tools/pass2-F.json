@@ -52,5 +52,14 @@
   "chunk_find": "spiritu cris sui",
   "chunk_replace": "spiritu oris sui",
   "why": "b54 sheet 597, col 598B (right column, middle, enlarged x4): \"quem Dominus Jesus interficiet spiritu oris sui (II Thess. II)\": round o (closed bowl) before ris, not c; ours \"cris\" is a non-word, and the same quotation at 597B reads oris."
+ },
+ {
+  "col": "0600D",
+  "chunk": "0166",
+  "tei_find": "Haec apostolica resurrectionem",
+  "tei_replace": "Haec verba apostolica resurrectionem",
+  "chunk_find": "Haec apostolica resurrectionem",
+  "chunk_replace": "Haec verba apostolica resurrectionem",
+  "why": "b54 sheet 599, col 600D (right column, last line, enlarged x3): \"Hæc verba apostolica resurrec-\" and the next column opens \"tionem mortuorum futuram\": the word VERBA stands between Haec and apostolica on the plate; ours lost it."
  }
 ]

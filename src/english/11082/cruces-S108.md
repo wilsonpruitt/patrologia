@@ -96,7 +96,8 @@ The reader is *tu*, "thou". No quotation marks; in Innocent's letter Migne's own
 | 472B *Vel missa dicta est sicut quidam putant* | others | |
 | 476B-C « ... » | Innocent I to Decentius | |
 
-# MARKERS (15: 6 `[cj:]`, 8 `[sic:]`, 1 `[var:]`)
+# MARKERS (13: 5 `[cj:]`, 8 `[sic:]`)
+**Coordinator, 2026-12-26: 465A *exterminator Deus* and the `[var:]` at 473C taken out: crux only.** God is the destroyer of Egypt in Exodus, so the print makes sense (Werner: *diabolus*); a rite is not Scripture.
 Each read on b54 and on 1879; the two printings agree at all of them.
 - **463D** `[sic: eamdam]` for *eamdem* (so Werner).
 - **464B** `[cj:]` *Quomodo mortalis non dabatur*: as printed he says that Christ was given mortal, against the sentence before (*in eo quod dabatur immortalis fuit*) and against his reason (*invisibiliter*, *incorruptibiliter*). Werner: *Quomodo enim immortalis non dabat*.

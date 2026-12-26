@@ -1309,6 +1309,27 @@
    "find": "lucere sol justitiae,\nquia sic",
    "replace": "lucere sol justitiae;\nquia sic",
    "why": "S89 b54: semicolon (S89)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0472D",
+   "find": "quae cunque facitis",
+   "replace": "quaecunque facitis",
+   "why": "S108 b54, 1879: one word (S108)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0475A",
+   "find": "ut\ncum quem nunc per solam fidem",
+   "replace": "ut\neum quem nunc per solam fidem",
+   "why": "S108 b54 enlarged: e, with its bar (S108)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0462D",
+   "find": "<head>CAP III. <hi>Utrum mortale",
+   "replace": "<head>CAP. III. <hi>Utrum mortale",
+   "why": "S108 b54, 1879: CAP. with its stop"
   }
  ]
 }
