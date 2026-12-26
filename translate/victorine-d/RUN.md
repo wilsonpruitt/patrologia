@@ -14,4 +14,4 @@
 - **The prologue fixes the extent of the work** (PLAN § 3): four books on the New Testament, so 90021 is cut rightly; book ten of part two, the sermons, is not in it.
 - Listed, not changed: live 11065 0002 "disordered love" for *dilectionem* (before the ruling).
 - **S120, PILOT, RUNNING** (Opus; 11101 0000-0004, cols 191-210A, already read by eye). `../victorine-d0/STINT-PROMPT.md`, `WORK-NOTES.md`. One patch waits there: 0201B *per annum* > *per anum*.
-- **Schools redesign built into `site/`** (Wilson: "I like these"); deploy and push wait for a plain yes.
+- **Schools redesign built into `site/`** (Wilson: "I like these"); ✅ LIVE 2026-12-26 (dpl_Gx12DjTQwCnvki7i6a3YhRKG98Zb) with 11068; pushed.
