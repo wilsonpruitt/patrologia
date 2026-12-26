@@ -1,0 +1,83 @@
+[
+ {
+  "col": "0295D",
+  "chunk": "0009",
+  "tei_find": "quasi de Libano\nurgunt",
+  "tei_replace": "quasi de Libano\nsurgunt",
+  "chunk_find": "quasi de Libano urgunt",
+  "chunk_replace": "quasi de Libano surgunt",
+  "why": "s262: broken s before urgunt; so 0292D"
+ },
+ {
+  "col": "0314B",
+  "chunk": "0014",
+  "tei_find": "Longe tamen cum singularis",
+  "tei_replace": "Longe tamen eum singularis",
+  "chunk_find": "Longe tamen cum singularis",
+  "chunk_replace": "Longe tamen eum singularis",
+  "why": "s262 enlarged: eum; 1880 eum"
+ },
+ {
+  "col": "0314C",
+  "chunk": "0014",
+  "tei_find": "fiducialiter psallo",
+  "tei_replace": "fiducialiter psalle",
+  "chunk_find": "fiducialiter psallo",
+  "chunk_replace": "fiducialiter psalle",
+  "why": "s262 enlarged (coordinator too): psalle; 1880 psalle"
+ },
+ {
+  "col": "0312D",
+  "chunk": "0014",
+  "tei_find": "populo suo dabit. Dominus",
+  "tei_replace": "populo suo dabit, Dominus",
+  "chunk_find": "populo suo dabit. Dominus",
+  "chunk_replace": "populo suo dabit, Dominus",
+  "why": "s262: comma"
+ },
+ {
+  "col": "0323C",
+  "chunk": "0018",
+  "tei_find": "simul\ncum prius",
+  "tei_replace": "simul\neum prius",
+  "chunk_find": "simul cum prius",
+  "chunk_replace": "simul eum prius",
+  "why": "s262: clogged e; 1880 eum"
+ },
+ {
+  "col": "0351D",
+  "chunk": "0029",
+  "tei_find": "utiquc",
+  "tei_replace": "utique",
+  "chunk_find": "utiquc",
+  "chunk_replace": "utique",
+  "why": "s262: e with lost bar; 1880 utique"
+ },
+ {
+  "col": "0370B",
+  "chunk": "0035",
+  "tei_find": "perfiant",
+  "tei_replace": "perflant",
+  "chunk_find": "perfiant",
+  "chunk_replace": "perflant",
+  "why": "s262: fl ligature; 1880 perflant"
+ },
+ {
+  "col": "0375B",
+  "chunk": "0038",
+  "tei_find": "in Domino exultamus",
+  "tei_replace": "in Domino exsultamus",
+  "chunk_find": "in Domino exultamus",
+  "chunk_replace": "in Domino exsultamus",
+  "why": "s262: exs-"
+ },
+ {
+  "col": "0380B",
+  "chunk": "0039",
+  "tei_find": "in excelso locuti sunt; hoc pertinet",
+  "tei_replace": "in excelso locuti sunt, hoc pertinet",
+  "chunk_find": "in excelso locuti sunt; hoc pertinet",
+  "chunk_replace": "in excelso locuti sunt, hoc pertinet",
+  "why": "s262: comma"
+ }
+]

@@ -238,6 +238,69 @@
    "find": "tota dic circa hoc intentum",
    "replace": "tota die circa hoc intentum",
    "why": "PASS2A PLATE s262 p329 left col bottom, enlarged x5: \"tota die circa hoc intentum\"; TEI \"dic\" is no word (OCR e/c)."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0295D",
+   "find": "quasi de Libano\nurgunt",
+   "replace": "quasi de Libano\nsurgunt",
+   "why": "STINTS s262: broken s before urgunt; so 0292D"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0314B",
+   "find": "Longe tamen cum singularis",
+   "replace": "Longe tamen eum singularis",
+   "why": "STINTS s262 enlarged: eum; 1880 eum"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0314C",
+   "find": "fiducialiter psallo",
+   "replace": "fiducialiter psalle",
+   "why": "STINTS s262 enlarged (coordinator too): psalle; 1880 psalle"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0312D",
+   "find": "populo suo dabit. Dominus",
+   "replace": "populo suo dabit, Dominus",
+   "why": "STINTS s262: comma"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0323C",
+   "find": "simul\ncum prius",
+   "replace": "simul\neum prius",
+   "why": "STINTS s262: clogged e; 1880 eum"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0351D",
+   "find": "utiquc",
+   "replace": "utique",
+   "why": "STINTS s262: e with lost bar; 1880 utique"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0370B",
+   "find": "perfiant",
+   "replace": "perflant",
+   "why": "STINTS s262: fl ligature; 1880 perflant"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0375B",
+   "find": "in Domino exultamus",
+   "replace": "in Domino exsultamus",
+   "why": "STINTS s262: exs-"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0380B",
+   "find": "in excelso locuti sunt; hoc pertinet",
+   "replace": "in excelso locuti sunt, hoc pertinet",
+   "why": "STINTS s262: comma"
   }
  ]
 }
