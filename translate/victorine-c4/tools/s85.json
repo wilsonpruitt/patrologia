@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0842D",
+  "chunk": "0060",
+  "chunk_find": "quoniam uno",
+  "chunk_replace": "quoniam una",
+  "why": "s262 enlarged: a filled with ink; 1880 una; the Clementine una hora",
+  "tei_find": "quoniam uno",
+  "tei_replace": "quoniam una"
+ },
+ {
+  "col": "0838C",
+  "chunk": "0058",
+  "chunk_find": "daemones, quis eadem",
+  "chunk_replace": "daemones, quos eadem",
+  "why": "s262: 'qu s', the letter lost, the gap the width of an o; the sentence needs quos",
+  "tei_find": "daemones, quis\neadem",
+  "tei_replace": "daemones, quos\neadem"
+ }
+]

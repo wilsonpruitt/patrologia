@@ -301,6 +301,20 @@
    "find": "nullas in se sordes\ncelat et sancta",
    "replace": "nullas in se sordes\ncelat, et sancta",
    "why": "S87 s262 enlarged: a worn comma"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0842D",
+   "find": "quoniam uno",
+   "replace": "quoniam una",
+   "why": "S85 s262 enlarged: a filled with ink; 1880 una; the Clementine una hora"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0838C",
+   "find": "daemones, quis\neadem",
+   "replace": "daemones, quos\neadem",
+   "why": "S85 s262: 'qu s', the letter lost, the gap the width of an o; the sentence needs quos"
   }
  ]
 }
