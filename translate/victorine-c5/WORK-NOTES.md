@@ -126,3 +126,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S107 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S107.md` bind** (baptism: scrutiny, exorcism, sponsors; confirmation; who speaks in ch. VII). *consignare* seal · *condonare* grant (here) · *articulus necessitatis* strait of necessity. Markers CONFIRMED (454A, 462A the least sure). Second witness for II.6.VIII-XI, XV: Ivo, *Sermo* I (10744, 505C-512B), Latin.
 - **A letter lost at the end of a line in b54 is worn type, not a misprint:** restore it by a patch, no `[sic:]`.
+
+## After S109 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S109.md` bind** S110, S111 (the words of marriage; simony; who speaks in ch. VI: the sinner's prayer 492A-493A). *sancire* sanction beside *ratum* ratified · *sociare* join in fellowship · *conscientia aliena* the knowledge of others. Markers CONFIRMED (491C the least sure). Wrong locators more: 481C (I Cor. I), 481C (Gen. II), 487D (I Cor. XI).

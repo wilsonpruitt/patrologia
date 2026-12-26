@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S109, Victorine C5, De sacramentis, chunks 0118-0122. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0477C",
+      "to": "0478D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0477",
+      "source": "b54 c0477.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Lower half (Part 10 begins), letter for letter. venaunt, Num. 22 plain. No difference. No foot note."
+    },
+    {
+      "from": "0479A",
+      "to": "0480D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0479",
+      "source": "b54 c0479.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter; the library stamp over the lower left covers no reading. largitor, bonus and inde haec plain. No difference. No foot note."
+    },
+    {
+      "from": "0481A",
+      "to": "0482D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0481",
+      "source": "b54 c0481.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. aut idem, uqa plain (enlarged x2). No difference. No foot note."
+    },
+    {
+      "from": "0483A",
+      "to": "0484D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0483",
+      "source": "b54 c0483.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. Ilas, constans est coeperit, irreprehensibiliter non fiat, quod Ecclesiae judicio plain. No difference. No foot note."
+    },
+    {
+      "from": "0485A",
+      "to": "0486D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0485",
+      "source": "b54 c0485.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. nec de imo, mutua societatis, et postquam plain; tem|pus blotted. No difference. No foot note."
+    },
+    {
+      "from": "0487A",
+      "to": "0488D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0487",
+      "source": "b54 c0487.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. No difference. No foot note."
+    },
+    {
+      "from": "0489A",
+      "to": "0490D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0489",
+      "source": "b54 c0489.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. conservandum, judici, est. etiamsi, potest. sed plain. No difference. No foot note (signature line only)."
+    },
+    {
+      "from": "0491A",
+      "to": "0492D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0491",
+      "source": "b54 c0491.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. nunquam homo, uxores ejus plain. No difference. No foot note."
+    },
+    {
+      "from": "0493A",
+      "to": "0494A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0493",
+      "source": "b54 c0493.png read by eye in two overlapping halves, both columns, corners and last lines, and our whole Latin compared with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Left column and the right column to the end of ch. VI, letter for letter. No difference. No foot note."
+    }
+  ]
+}
