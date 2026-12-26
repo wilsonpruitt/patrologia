@@ -743,3 +743,44 @@ Shared Scripture: Matt 25:34 "Come, you blessed of my Father, receive the kingdo
 **Markers.** As C3: every non-word and every slip that makes another word keeps its marker; a bare wrong ending or a wrong pronoun in a lemma printed right a page before goes to the crux. Same fault, same treatment in H2 (*magum* 0804C, 0827B; *par* 0797C, 0812A).
 
 *Added by H2:*
+
+**Written by H2 (chunks 0042-0078).** Every line marked **H2** above is carried out. One entry falls out: at 0807C *subdit* is "subjects".
+
+| Latin | English | limits |
+|---|---|---|
+| closing list of a chapter | as H1's row: no verb; done in 21 chapters where S83-S85, S87 had "is", "are" | "is" stays where the Latin has *est*: 0800B, 0823C, 0869D, 0877A |
+| *subaudi, subaudis* | there is understood | as *subauditur*: 0841C, 0842B, 0876D, 0883B |
+| *subdit, subdens, subdicitur* | adds, adding, there is added | *subjungit* subjoins |
+| *exhibere laudem, gratias, honorem* | render | 0794C, 0796A, 0797A had "offered" |
+| *gravis, graviter* | grievous, grievously, of affliction and pain · grave, gravely, of fault, reproof, punishment, chastisement | not "heavy" (S84, S85); *gravissima persecutio* most grievous persecution (0809C, 0812A, 0814C-D) |
+| *interficere* | kill | 2 Thess 2:8 too: 0795A, 0806B |
+| *plenitudo* | fullness | not "plenitude" (S87) |
+| *conjunctio* | union | the Lamb and the Church, creature and Creator (0865A), Word and man (0870B) |
+| *congrue, congruum* | fittingly, fitting | not "congruously" (S87, S88) |
+| *immutabiliter · mutabilitas* | immutably · mutability | |
+| *improperare* | reproach | Jas 1:5: 0818D, as 0791C, 0859A, 0888B; *increpare* upbraid |
+| *crimen* | crime | also 0881C-0882A, where S88 had "sin" |
+| *videri* (with infinitive) | seem | not "are seen to" |
+| *perducere* | lead to, bring to | not "lead through to" |
+| *factus sanguis* (closing lists) | the turning into blood | the verse: it became blood |
+| *gentium principatus* · *factum est vulnus* · *custodia* · *impetus* (18:21) | princedom of the nations · there came a wound · ward · onrush | the stints' words, kept |
+| Rom 8:28 | all things work together for good, for those who according to the purpose have been called saints | 0795D, 0801A |
+| *in saecula* | for ages | 0696C, 0888B: the close answers the opening (also 0685B, 0888B "neither contained by place, nor changed by time, immense and eternal") |
+| 21:5 *quia haec verba* | because these words are most faithful and true | lemma and gloss |
+
+**Images of the second half** (the full tables stand at the heads of `cruces-S83.md` to `-S88.md`)
+
+| image | stands for | where |
+|---|---|---|
+| woman clothed with the sun · moon · twelve stars · her son | the Church · the world · the apostles · Christ, whom she brings forth in good work | 0798D-0800C |
+| dragon · beast from the sea · beast from the earth · 666 | the devil · princes of the nations, one head Antichrist · false Christian rulers · perfection in evil | 0799C, 0804C, 0806D, 0808D-0809A |
+| Lamb on Mount Sion · 144,000 | Christ above the faithful · virgin martyrs | 0809C-0811D |
+| cloud · sickle · harvest · vineyard · vat | humanity taken up · judicial sentence · the lesser evil · the perfectly evil · hell | 0815C, 0817A-C |
+| seven bowls: earth, sea, rivers, sun, seat of the beast, Euphrates, air | vengeance on Judea, gentiles, heretics, Antichrist, the unbaptized, the baptized who fall away, demons | 0838B-C |
+| Babylon | the whole body of the evil | 0831A, 0837C |
+| white horse, rider · birds · thousand years | the man taken up by the Word, the Son · demons · Christ to Antichrist; perfection | 0850A, 0851C, 0853D |
+| Jerusalem: wall, gates, corners, foundations, reed | the just: Christ, apostles, the lesser, patriarchs, sacred Scripture | 0865D-0867C |
+| twelve stones | twelve virtues, from faith to royal dignity | 0870D-0872A |
+| river · tree · fruits · leaves | grace · Christ · teaching of the apostles, justice here and glory beyond · precepts | 0875C-0876B |
+
+**One image, more than one meaning, in the second half: his.** Temple: the active (0791D), the sacrament of redemption (0798B), holy Church (0821C, 0823C) · heaven: holy Church (0794D, 0800D), the sacred oracle (0798B), angels (0843D) · throne: angelic powers (0846C), dignity of the judge (0856D), the holy Fathers (0860C) · seven heads: vices (0799D), princes (0804C), states of the age (0835A) · ten horns: attack on the Decalogue (0799D, 0804C), ten kings (0835D) · beast: the princes, Antichrist (0813D), the devil (0834B) · white horse: the elect (0761D), the man taken up (0850A); horses: depraved men (0817D), bodies or subjects (0851D) · sun: Christ (0798D), Antichrist (0826C), the heat of persecution (0851C) · earth: the obstinate (0802B), Judea (0823D), and at 0803C either earthly men or the perfect; sea: the inconstant (0802B), the nations (0824C), sea of glass baptism (0820B) · jasper: eternity (0746C), Christ (0865B), faith (0871A) · gates: apostles (0866A), preaching and entry (0874B), the faith of the saints (0881C) · a hundred: blessedness (0771D), expectation of the fatherland (0809D), perfection (0869C) · thousand six hundred: four times four hundred, and six, a hundred, a thousand (0817D-0818A).

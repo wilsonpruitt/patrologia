@@ -34,7 +34,8 @@ def cols(W):
             else: L.append([c,[w]])
         out.append([(c,' '.join(w[4] for w in sorted(ws))) for c,ws in L])
     return out
-found=tot=hits=0; random.seed(5); pages=sorted([x for x in glob.glob(sd+'/c*.png') if re.fullmatch(r'c\d+\.png',os.path.basename(x))])
+ALL=norm(' '.join(C.values())); NOTES=norm(' '.join(open(x).read() for i in idno.split(',') for x in glob.glob(R+f'data/plate-notes/{i}.tsv')))
+moved=0; found=tot=hits=0; random.seed(5); pages=sorted([x for x in glob.glob(sd+'/c*.png') if re.fullmatch(r'c\d+\.png',os.path.basename(x))])
 for f in pages:
     n=int(os.path.basename(f)[1:-4]); W=words(f)
     if len(W)<60: continue
@@ -58,8 +59,11 @@ for f in pages:
         if re.search('richard|uictoris|exeget|apocalyps|libr?i? ?septem|patrol|hugonis|dogmat|opusc|summasent|tractat',q) and pos[i][1]<330: continue
         ok=cutout and difflib.SequenceMatcher(None,q,cutout,autojunk=False).find_longest_match(0,len(q),0,len(cutout)).size>=6
         if ok: found+=1; cutout=None; continue
+        g=[q[z:z+7] for z in range(0,len(q)-6,3)]; el=sum(x in ALL for x in g)/max(1,len(g))   # is the stretch in our file after all, in another place (heads, lists, notes)?
+        nt=sum(x in NOTES for x in g)/max(1,len(g))
+        if max(el,nt)>=0.4: moved+=1; continue
         hits+=1; s=[]; 
         for p in pos[i:j]:
             if not s or s[-1]!=p: s.append(p)
         print(f'c{n:04d}','LR'[pos[i][0]],'y',int(pos[i][1]),'+%d'%d,q[:70],' || ',s[len(s)//2][2][:80])
-print('reported',hits,('| test: %d of %d removed stretches found'%(found,tot)) if N else '')
+print('reported',hits,'| in our file elsewhere on the page or in the notes',moved,('| test: %d of %d removed stretches found'%(found,tot)) if N else '')

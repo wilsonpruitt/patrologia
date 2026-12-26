@@ -5,7 +5,7 @@ Method, briefs and rules as C3 (same author, same volume): `translate/victorine-
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| .30 + A .29 + B .28 + C .24 | S76 .34 S77 .37 S78 .39 S79 .37 S80 .35 S81 .34 S82 .37 S83 .39 S84 .39 S85 .40 S86 .36 S87 .40 S88 .35 | | | |
+| .30 + A .29 + B .28 + C .24 | S76 .34 S77 .37 S78 .39 S79 .37 S80 .35 S81 .34 S82 .37 S83 .39 S84 .39 S85 .40 S86 .36 S87 .40 S88 .35 · H1 .60 | | | |
 
 - **SETUP, first pass DONE** (Sonnet, 0.30M; `SETUP.md`): 79 chunks (target 1200), thirteen stints S76-S88, no notes or figures, 8 structural patches (title; stray column marks). Column marks step back at Book heads as on the plate: YES. Coordinator saw 692C on s262: two specks where the *s* of *utrosque* stood, and *descendit in* wants the accusative: our file right, NOT patched. 687C *Patmos* patched. Title one plain head: YES.
 - **SETUP pass 2** (`SETUP2-BRIEF.md`; A cols 713-770, B 771-829, C 830-888; Sonnet): **A DONE** (0.29M; 29 sheets; 7 patches applied, 7 faults of the plate; coordinator saw 0716D *eum*, 0739C, and settled 0759D *audivi*, 0765D *hordei* as worn sorts: patched). **B DONE** (0.28M; 30 sheets; 6 patches applied: 0782B *diei*, 0800C *praeliabantur*, 0801C *et*; 21 rows in `FLAGS2-B.tsv`, for the stints). **C DONE** (0.24M; 30 sheets; 6 patches applied, 0850B *Et* for our *Fit*; 8 faults in `FLAGS2-C.tsv`; the work ends at 888B). Every column has now been compared with s262 line by line. S76, S77 (cols 683-712) rest on the first pass.

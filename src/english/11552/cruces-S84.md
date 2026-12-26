@@ -23,7 +23,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | *ordo praedicatorum quartus · quinta praedicatorum successio* | the fourth order of preachers · the fifth succession of preachers |
 | *ultio divina · ira, iracundia Dei · vindicta* | divine vengeance · the wrath of God · vengeance |
 | *praedicatio (comminatio, exhibitio, illatio) ultionis divinae* | the preaching (threat, showing forth, bringing on) of divine vengeance |
-| *factus est sanguis · factus sanguis* | it became blood · the becoming blood |
+| *factus est sanguis · factus sanguis* | it became blood · the turning into blood |
 | *factum est vulnus · factum est regnum ejus tenebrosum* | there came a wound · its kingdom became dark |
 | *neque egerunt (non egerunt) poenitentiam* | nor did they do (did not do) penitence; *ex operibus suis* from their works |
 | *plagae (septem) novissimae · consummata est, consummarentur* | the (seven) last plagues · has been brought to its end, were brought to their end |
@@ -36,7 +36,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 
 | Verse | Latin as printed | English |
 |---|---|---|
-| 14:6-7 | *Et vidi alterum angelum volantem per medium coeli* (gloss *coelum*), *habentem Evangelium aeternum, ut evangelizaret sedentibus super terram, et super omnem gentem, et tribum, et linguam, et populum, dicentem voce magna: Timete Deum et date illi honorem, quia venit dies judicii* (gloss *judicii ejus*; Vulg. *hora judicii ejus*), *et adorate eum qui fecit coelum, et terram, et mare, et omnia quae in eis sunt, et fontes aquarum* | *And I saw another angel flying through the midst of heaven, having the eternal Gospel, that he might evangelize those who sit upon the earth, and upon every nation, and tribe, and tongue, and people, saying with a great voice: Fear God and give him honor, because the day of judgment* (of his judgment) *has come, and adore him who made heaven, and earth, and sea, and all things that are in them, and the fountains of waters* |
+| 14:6-7 | *Et vidi alterum angelum volantem per medium coeli* (gloss *coelum*), *habentem Evangelium aeternum, ut evangelizaret sedentibus super terram, et super omnem gentem, et tribum, et linguam, et populum, dicentem voce magna: Timete Deum et date illi honorem, quia venit dies judicii* (gloss *judicii ejus*; Vulg. *hora judicii ejus*), *et adorate eum qui fecit coelum, et terram, et mare, et omnia quae in eis sunt, et fontes aquarum* | *And I saw another angel flying through the midst of heaven, having the eternal Gospel, that he might preach the good tidings to those who sit upon the earth, and upon every nation, and tribe, and tongue, and people, saying with a great voice: Fear God and give him honor, because the day of judgment* (of his judgment) *has come, and adore him who made heaven, and earth, and sea, and all things that are in them, and the fountains of waters* |
 | 14:8 | *Et alius angelus secutus est, dicens: Cecidit, cecidit Babylon illa magna civitas* (not Vulg.), *quae a vino fornicationis suae* (gloss *in vino irae fornicationis suae*; Vulg. *a vino irae*) *potavit omnes gentes* | *And another angel followed, saying: Babylon has fallen, has fallen, that great city, who gave all the nations to drink of the wine of her fornication* (in the wine of the wrath of her fornication). He argues from the past tense ⚑ 18:2 |
 | 14:9-10a | *Et angelus tertius secutus est eos, dicens voce magna: Si quis adoraverit bestiam, et ejus imaginem, et acceperit characterem in fronte sua, aut in manu sua, hic bibet de vino irae Dei qui mistus* (gloss, Vulg. *quod mistum*) *est mero in calice irae ipsius* | *And a third angel followed them, saying with a great voice: If anyone adores the beast, and its image, and receives the mark on his forehead, or on his hand, he will drink of the wine of the wrath of God which is mixed with pure wine in the cup of his wrath* |
 | 14:10b-11 | *Et cruciabitur igne et sulphure in conspectu angelorum sanctorum, et ante conspectum Agni. Et fumus tormentorum ejus* (gloss, Vulg. *eorum*) *in saecula saeculorum ascendet* (gloss *ascendent*). *Nec habent requiem die ac nocte qui adoraverunt bestiam, et imaginem ejus, et si quis acceperit characterem nominis ejus* | *And he will be tormented with fire and sulfur in the sight of the holy angels, and before the sight of the Lamb. And the smoke of his* (their) *torments will ascend for ages of ages. Nor have they rest day and night who have adored the beast, and its image, and if anyone receives the mark of its name* |
@@ -138,7 +138,7 @@ Each printed form was seen in s262; "1880 too" where the OCR of a reprint has it
 - **0822C** *celatur a majestate Dei, et de virtutibus ejus*: "by", since the verb is passive; the verse has "from".
 - **0823B** *quicunque hoc, vel etiam illo modo istud officium contigerit accidere*: *cuicunque*. *praecipiatur*: "should be commanded", after *debet*.
 - **0824A** *reprobatio destructio atque dispersio*: a comma after the first.
-- **0824B** *Judaeorum*: no stop in s262; none in English.
+- **0824B** *Judaeorum*: no stop in s262; one supplied in the English.
 - **0824C** *quod nigrescit damnatis*: the torment, which grows black like the blood.
 - **0824D** *quae aeternam ... mortis sive mortui praetendit*: *ultionem* understood; the genitives answer *tanquam mortui*.
 - **0825C** *in destructionem*: "for". *quia haec judicasti*: lemma *qui*.
@@ -183,3 +183,9 @@ Love words, § A: *amor* 0813A, 0817A, *amare* 0821A ("love"); *diligere* 0814C,
 
 ## NEGATIVES
 Latin / English by script (*sine*, *absque*, "without", and "unfaithful" are not counted alike): 0049 17/20 · 0050 7/8 · 0051 11/11 · 0052 19/22 · 0053 10/10 · 0054 8/11. Each read again against the Latin: none lost, none added. One is false in the print and marked: 0823A *non*.
+
+## HARMONISE R15 (H2, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+*preach the good tidings to* for *evangelizare* (14:6, 0812A, 0812C) · *fatherland* (0812C) · *most grievous* persecution, *gravely*, *grievous* (0812A, 0814C-D, 0821D, 0822A, 0825B, 0826C, 0827C: "heavy") · *there is understood* (0813D, 0814B, 0820B, 0820D) · *attendants* (0814B: "minions") · *wages* (0815D) · *does not reproach*, Jas 1:5 (0818D) · *seem* for *videntur* (0819A, 0826B, 0827A) · *lead to* for *perducere* (0812D, 0820D) · *bridling* (0822A) · *abiding* (0824A) · *wicked deed* (0825A) · *the turning into blood* (0824D, 0826A: "the becoming blood") · "then" for *ergo* · closing lists without a verb (0823C keeps "is": *est*).
+- **0824B** *Judaeorum*: the English now has its full stop.
+No marker taken out.

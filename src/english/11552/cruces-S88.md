@@ -137,3 +137,11 @@ Love words, § A: *dilectio, diligere, charitas* throughout; *amor* once, 0876D;
 
 ## NEGATIVES
 Counted by script on both sides, then each read against the Latin: 0074 31/32, 0075 31/34, 0076 20/21, 0077 11/11, 0078 15/15 (*absque, minime, nequaquam* counted). None lost. One place where a lost *non* makes the print deny his argument: 0884C, marked.
+
+## HARMONISE R15 (H2, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+*there is added*, *adds* for *subdere* (0876B, 0878A, 0878D, 0880A-B, 0881B, 0882C-D, 0883A-B) · *fittingly* (0875C) · *as if he said* (0880D, 0882C) · *crime* for *crimen* (0881C-0882A: "sin"), *wicked deeds* for *scelera* (0881D) · *there is understood* (0876D, 0883B) · *grave*, *gravest* (0881B, 0886D, 0888A: "heavy").
+- **0878D** *apte subditur. Et postquam*: a colon, as 0801D.
+- **0886D** *transitoria*: "transitory", as 0819B. **0887A** *ab exordio Ecclesiae nascentis*: "from the first rise of the Church at her birth", as 0823D. **0887B-0888A** Jerusalem "her", as in the prologue of Book VII and at 0702B.
+- **0881D** *fere* left as printed: ruled a crux only.
+No marker taken out.

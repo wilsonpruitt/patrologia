@@ -166,8 +166,12 @@ All right: Apoc XVIII, XIX, XX; Matth XXIII and Luc XIV; Matth XIX; Matth XX (20
 | *inexplicabilis, explicari* | cannot be unfolded | |
 | *homo assumptus · humanitas assumpta* | the man taken up · the humanity taken up | S77 |
 | *universitas* | whole body | S83 |
-| *stipendia* | pay | S83 |
+| *stipendia* | wages | § R15 |
 | *theologus, theologia* | theologian, theology | John; Scripture |
 
 ## NEGATIVES
 Latin / English by script, markers left out (*sine* is not counted in the Latin, "without" is in the English): 0061 10/10 · 0062 21/24 · 0063 25/28 · 0064 10/10 · 0065 23/24 · 0066 17/18. Each read again against the Latin: none lost, none added. False in the print and marked: 0845D *non* (one too many), 0856A (*tantum* lost), 0857D (*in-* lost).
+
+## HARMONISE R15 (H2, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+*there is added*, *adds* for *subdere* (0844D, 0846D, 0848A, 0849B-C, 0854A, 0854C, 0855D, 0857B) · *fatherland* (0847D) · *wicked deeds* (0854A) · *wages of damnation* (0857D) · *abiding places* (0858D). Rulings *cast*, *sulfur* were this stint's own. No marker taken out.

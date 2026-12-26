@@ -31,7 +31,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | 12:6 | *et mulier fugit in solitudinem ubi habet* (Vulg. *habebat*) *locum paratum a Deo, ut ibi pascat illam* (Vulg. *pascant eam*) *diebus mille ducentis sexaginta* | *and the woman fled into the wilderness where she has a place prepared by God, that he may feed her there for a thousand two hundred and sixty days* |
 | 12:7-8 | *Et factum est praelium magnum in coelo, Michael et angeli ejus praeliabantur cum dracone, et draco pugnabat et angeli ejus, et non valuerunt neque inventus est locus eorum amplius in coelo* | *And there came a great battle in heaven, Michael and his angels were battling with the dragon, and the dragon was fighting and his angels, and they did not prevail, nor was their place found any more in heaven* |
 | 12:9 | *Et projectus est draco ille magnus, serpens antiquus, qui vocatur diabolus et Satanas, qui seducit universum orbem, projectus est in terram; et angeli ejus cum illo missi sunt* | *And that great dragon was cast down, the ancient serpent, who is called the devil and Satan, who seduces the whole world, he was cast down to the earth; and his angels were sent with him* |
-| 12:10 | Audivi vocem magnam. (Vulg. *in caelo dicentem:*) Nunc facta est salus, et virtus, et regnum Dei nostri, et potestas Christi ejus, quia projectus est accusator fratrum nostrorum qui accusabat illos ante conspectum Dei nostri nocte ac die (gloss, Vulg. *die ac nocte*) | I heard a great voice. Now has come salvation, and strength, and the kingdom of our God, and the power of his Christ, because the accuser of our brothers has been cast down, who was accusing them before the sight of our God night and day (day and night) |
+| 12:10 | Audivi vocem magnam. (Vulg. *in caelo dicentem:*) Nunc facta est salus, et virtus, et regnum Dei nostri, et potestas Christi ejus, quia projectus est accusator fratrum nostrorum qui accusabat illos ante conspectum Dei nostri nocte ac die (gloss, Vulg. *die ac nocte*) | I heard a great voice. Now has come salvation, and power, and the kingdom of our God, and the authority of his Christ, because the accuser of our brothers has been cast down, who was accusing them before the sight of our God night and day (day and night) |
 | 12:11 | et ipsi vicerunt illum per (Vulg. *propter*) sanguinem Agni, et per verbum testimonii sui, et non dilexerunt animas suas usque ad mortem | and they conquered him through the blood of the Lamb, and through the word of their witness, and they did not cherish their souls even unto death |
 | 12:12 | Propterea laetamini coeli, et qui habitatis in eis. *Vae terrae et mari, quia descendit diabolus ad vos habens iram magnam, sciens quod modicum habet tempus* | Therefore be glad, you heavens, and you who dwell in them. *Woe to the earth and the sea, because the devil has come down to you having great wrath, knowing that he has little time* |
 | 12:13 | *Et postquam vidit draco, quia projectus est in terram, persecutus est mulierem quae peperit masculum* | *And after the dragon saw that he was cast down to the earth, he persecuted the woman who brought forth the male child* |
@@ -40,7 +40,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | 12:17 | *Et iratus est draco in mulierem, et abiit facere praelium cum reliquis de semine ejus, qui custodiunt mandata Dei, et habent testimonium Jesu* (Vulg. *Jesu Christi*) | *And the dragon was filled with wrath against the woman, and went away to make battle with the rest of her seed, who guard the commandments of God, and have the witness of Jesus* |
 | 12:18 | *Et stetit super arenam maris* | *And he stood upon the sand of the sea* |
 | 13:1 | *Et vidi bestiam ascendentem de mari habentem capita septem, et cornua decem, et super cornua ejus decem diademata, et super capita ejus nomina blasphemiae* | *And I saw a beast coming up from the sea having seven heads, and ten horns, and upon its horns ten diadems, and upon its heads names of blasphemy* |
-| 13:2 | *Et bestia quam vidi similis erat pardo, et pedes ejus sicut ursi, et os ejus sicut os leonis* · *Et dedit illi draco virtutem suam et potestatem suam* (Vulg. *magnam*) | *And the beast which I saw was like a leopard, and its feet as a bear's, and its mouth as the mouth of a lion* · *And the dragon gave it his strength and his power* |
+| 13:2 | *Et bestia quam vidi similis erat pardo, et pedes ejus sicut ursi, et os ejus sicut os leonis* · *Et dedit illi draco virtutem suam et potestatem suam* (Vulg. *magnam*) | *And the beast which I saw was like a leopard, and its feet as a bear's, and its mouth as the mouth of a lion* · *And the dragon gave it his power and his authority* |
 | 13:3 | *Et vidi unum de capitibus suis tanquam occisum in mortem, et plaga mortis ejus curata est, et admirata est universa terra post bestiam* | *And I saw one of its heads as slain unto death, and the stroke of its death was cured, and the whole earth wondered after the beast* |
 | 13:4 | *et adoraverunt draconem qui dedit potestatem bestiae, et adoraverunt bestiam, dicentes: Quis similis bestiae, et quis poterit pugnare cum ea?* | *and they adored the dragon who gave power to the beast, and they adored the beast, saying: Who is like the beast, and who will be able to fight with it?* |
 | 13:5 | *Et datum est illi os loquens magna et blasphemias. Et data est illi potestas facere menses quadraginta duos* | *And there was given to it a mouth speaking great things and blasphemies. And there was given to it power to act for forty-two months* |
@@ -159,7 +159,7 @@ As printed. Wrong: **0810C** *(Galat. II)* for Gal 6:4. Without locator: 2 Tim 2
 | *occidere, occisio* | slay, slaying | one word through 5:6, 13:3-15; S78 "killed" 2:13 ⚑ |
 | *projicere, projectio* | cast down, casting down | ⚑ 20:10 *missus in stagnum* "cast into" |
 | *iratus est, irasci · ira* | be filled with wrath · wrath | one root |
-| *virtus · potestas* | strength · power, where the two meet (12:10, 13:2); *virtus* else power (11:17, 0808D) or virtue | ⚑ S80 has "power" for both (0758C, 5:12-13) and "strength" for *fortitudo*; here the gloss sets the two apart |
+| *virtus · potestas* | power · authority, where the two meet (12:10, 13:2; § R15); each alone power (11:17, 0808D), *virtus* also virtue | ⚑ S80 has "power" for both (0758C, 5:12-13) and "strength" for *fortitudo*; here the gloss sets the two apart |
 | *exterminare, exterminatio* | exterminate, extermination | glossed *condemnare* |
 | *vae* | woe | ⚑ S82 |
 | *tuba cecinit* | sounded the trumpet | ⚑ S82 |
@@ -170,12 +170,12 @@ As printed. Wrong: **0810C** *(Galat. II)* for Gal 6:4. Without locator: 2 Tim 2
 | *saevitia, saevire, desaevire, saevus · crudelitas* | savagery, rage, savage · cruelty | |
 | *impugnare, impugnatio · impetere, impetus · expugnare* | attack · assail, assault · storm | |
 | *suffragium · auxilium · praesidium · documentum* | support · help · protection · teaching | |
-| *refrenare, refrenatio · coercere* | curb, curbing · curb | |
+| *refrenare, refrenatio · coercere* | bridle, bridling · curb (§ R15) | |
 | *elatio · jactantia* | elation · boasting | as R; *elata impugnatio* "lofty attack" |
 | *gentilitas · gentiles · gentes · pagani* | the gentile world · the gentiles · the nations · the pagans | |
 | *principatus* | princedom | ⚑ |
 | *universitas* | the whole body (of persons) · the whole mass (of vices) | |
-| *exhibere, exhibitio* | offer (praises) · show forth, showing forth | against *significatio*, 0806A, 0807A. ⚑ S80 "perform, performance", of a promise |
+| *exhibere, exhibitio* | render (praises) · show forth, showing forth | against *significatio*, 0806A, 0807A. ⚑ S80 "perform, performance", of a promise |
 | *sacrum eloquium · pagina sacrae locutionis · sacra pagina* | sacred oracle · page of the sacred discourse · sacred page | |
 | *exordium, primordium* | first rise | |
 | *secretum, latibula* (of the spiritual life) | seclusion, hiding places | |
@@ -185,3 +185,12 @@ As printed. Wrong: **0810C** *(Galat. II)* for Gal 6:4. Without locator: 2 Tim 2
 | *minimus · mediocris · maximus, summus* | least · middling · greatest, highest | |
 
 Love words, § A: *dilectio*, *diligere* throughout; *amor* once, 0799A ("for love of him").
+
+## HARMONISE R15 (H2, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+*power* and *authority* in 12:10 and 13:2 with their glosses (0801D-0802A, 0804D) · *bridle* for *refrenare* (0801C, 0802A, 0802C) · *render* praises (0794C, 0796A, 0797A) · *abiding places* (0794D) · *kill* for *interficere* (0795A, 0806B) · *wages* (0800A) · *fatherland* (0802C, 0809D) · *there is understood* (0796C-D, 0809D) · *there is added* for *subditur* (0801D, 0808B) · Rom 8:28 (0795D, 0801A) · *immutably*, *mutability* · closing lists without a verb (0800B keeps "is": *est*).
+- **0798D** *distinguitur, et succedit*: now one subject after another before the two verbs, "are distinguished, and follow on".
+- **0800B, 0803A** *tribus annis et dimidio facta*: "given for three years and a half" ("done").
+- **0802A** *quia projectus est, id est, refrenatus est accusator fratrum nostrorum, id est, hominum*: set in the order "the accuser of our brothers, that is, of the men ..., has been cast down, that is, bridled".
+- **0803D** *et callida scilicet tentatione cessans*: *scilicet* "namely". **0807A** the blasphemies "recorded after the beasts".
+No marker taken out.
