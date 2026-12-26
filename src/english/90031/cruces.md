@@ -16,18 +16,18 @@ Every page was read in a54, with g79 at the doubtful places. **Our copy of a54 l
 
 The same Latin twice has the same English: TITLES LX and LXII; XXV-XXVI and CXCI-CXCII (0584D-0585A); CXLIV and CXCVIII (0587A). In TITLE XXV the lights that return to God "shine clear with him"; in CXCI both prints have a *non*, and the English a denial. Each stands as printed; the sense is with the first.
 
-## The marks in the text, 0469C-0556B: 22
-**The printed sentence is false, reversed or impossible** (`[cj:]`, 13): 0475C *verbo* for *vero* · 0477A *sive virtute* for *sine virtute* · 0483A *illi* for *ille* · 0483B a lost *non* · 0488A *effectum* for *affectum* · 0504A *in adversitate* for *in prosperitate* · 0505D *quodammodo* for *quomodo* (so De sacr. 339C) · 0508D *alitur* for *aliter* · 0523B *honorificatus* for *homo factus* · 0541D *Providenter* for *Providete* (else no main verb) · 0544D *illuminare* for *illuminatae* · 0547A *extrinsecus* for *intrinsecus* · 0547B *infusionem* for *effusionem*.
+## The marks in the text, 0469C-0556B: 34
+**The printed sentence is false, reversed or impossible** (`[cj:]`, 26): 0475C *verbo* for *vero* · 0477A *sive virtute* for *sine virtute* · 0483A *illi* for *ille* · 0483B a lost *non* · 0488A *effectum* for *affectum* · 0504A *in adversitate* for *in prosperitate* · 0505D *quodammodo* for *quomodo* (so De sacr. 339C) · 0508D *alitur* for *aliter* · 0523B *honorificatus* for *homo factus* · 0541D *Providenter* for *Providete* (else no main verb) · 0544D *illuminare* for *illuminatae* · 0547A *extrinsecus* for *intrinsecus* · 0547B *infusionem* for *effusionem*. Found by the last reader: 0481A *possibile* for *passibile* · 0483C *invisibilem* for *visibilem*, *Verum* for *Rerum* · 0495D *benedixit* for *bene vixit* · 0503A *quae* for *qua* · 0511D *extrinsecus* for *intrinsecus* · 0515C *levitate* for *lenitate*, *Hinc et* for *Hic est* · 0518A *ministrantibus* for *initiantibus* · 0525A *cognovit* for *cognovi* · 0537D *coactas* for *coctas* · 0549B *Si* for *Sic* · 0553A *pugnaturus* for *pugnaturos*.
 
-**A verse worded otherwise than in the Vulgate, where the sense or his argument turns on it** (`[var:]`, 9): 0469D *invenit* · 0491D *terra, coelum* · 0494A the dance · 0494D *nihil vetat benefacere* · 0517A *diem de die* · 0525A *cognovit* · 0540A *adoratur* · 0542C *criminabatur* · 0543A *labia mea*.
+**A verse worded otherwise than in the Vulgate, where the sense or his argument turns on it** (`[var:]`, 8): 0469D *invenit* · 0491D *terra, coelum* · 0494A the dance · 0494D *nihil vetat benefacere* · 0517A *diem de die* · 0540A *adoratur* · 0542C *criminabatur* · 0543A *labia mea*.
 
-The least sure: 0544D, where the printed words can be construed; 0469D and 0525A, which may be slips of the type; 0543A, where he does not argue from the pronoun.
+The least sure: 0544D, where the printed words can be construed; 0469D, which may be a slip of the type; 0543A, where he does not argue from the pronoun.
 
 ## Notes by column
 
 ### TITLES I-V: God, the true and the good; Emmanuel; 0469C-0482A
 - **0469C** *Spiritus, ipse spiritus*: the Holy Spirit, with a capital. *Ipsa una est*: the anointing, and then wisdom: "it".
-- **0470C** *per hoc lumen vides*: after the bodily light, in which the whole is not seen, "this light" must be the good itself; he gives no sign of the turn. As printed.
+- **0470C** *per hoc lumen vides*: after the bodily light, in which the whole is not seen, "this light" must be the good itself; he gives no sign of the turn. "Light" with a capital, for the reader.
 - **0471B** *Ratio contrariorum contraria non est*: "the reason", the pattern by which contraries are known.
 - **0473B** *Quid est Pharaonem?* The accusative hangs on *habet*. **0473C** the locator I John 2: the words are nearest to 2 John 7.
 - **0474A-C** *bonum ad*: "good toward", because he defines it (*prodesse ad illud*, against *prodesse illi*). What is good "toward" God leads to him; it does not add to his good.
@@ -38,11 +38,11 @@ The least sure: 0544D, where the printed words can be construed; 0469D and 0525A
 - **0477B** *quando ad non verum bonum*: *quando* "since".
 - **0478D** *iste sine illo*: the butter, the bitterness. **0479A** *animam nostram tollis*: "take away our soul"; the sense is "hold in suspense". **0479B** *exivit de manibus eorum* is John 10:39. **0479D** John 19 is run together with Matt. 27:34.
 - **0480A** *divinitatis humanitas*: "the humanity of the divinity". A bold phrase; as printed. **0480C** *nescire virtutis erat*: "a matter of power".
-- **0481A** *id quod inferius possibile erat*: perhaps *passibile*, "capable of suffering". As printed.
+- **0481A** *id quod inferius possibile erat*: *passibile*, "able to suffer": he is explaining *passus est*: `[cj:]`.
 
 ### TITLES VI-XXVI: peace, faith, will, light; 0482A-0491B
 - **0482B** *reformabit pacatus sit totus, ut homo*: the *ut* has slipped behind; "so that the man may be wholly at peace".
-- **0483C** *ad invisibilem actum*: one looks for *visibilem*, since this element is matter and is set against the one that leads to invisible truth. But the hidden powers of things may be meant. As printed, no mark.
+- **0483C** *ad invisibilem actum*: *visibilem*, since this element is the matter of bodies and is set against the one that leads to invisible truth: `[cj:]` (two readers, each alone, came to it). *Verum universitas*: a title cannot open with "But"; the later Books have *universitas rerum*: `[cj:]` *Rerum*.
 - **0483D** *Secundum exemplar est exemplum*: "The second is an exemplar that is a copy", between "exemplar only" and "copy only". The second is the rational creature. *exemplum* is "copy" only here.
 - **0484B** John 18:8 and 12 run together. **0485B-C** *ista ... illa*: the bodies, and the images of them.
 - **0486B** *illud judicii fuit, hoc exempli*: he gives no sign which is which.
@@ -57,7 +57,7 @@ The least sure: 0544D, where the printed words can be construed; 0469D and 0525A
 - **0493C** *unit per conditionem ad charitatem*: dark. *conditio* may be "creation", body and soul as they were made.
 - **0493D** *Artificialis operatio*: "the working of art". The head of TITLE XL has "threefold", the text gives two.
 - **0494A** the pairs: what they are called and what they are. In the second and third pair the print turns the order; the sense is followed.
-- **0494C** *poenam habet charitas major*: as printed. One expects a denial, or fear (1 John 4:18; so TITLE CXCIII). What is meant is not certain, so no mark.
+- **0494C** *quod durum est; et poenam habet charitas major*: the stop stands a clause too early. Read *quod durum est et poenam habet; charitas major*: it is the hard thing that "has punishment" (1 John 4:18, and TITLE CXCIII), and charity is the greater. No letter is changed, so no mark. **0494D** *cum de eodem sunt*: "when they are about the same thing": the proof is about the object. **0495D** *utrumque benedixit*: *bene vixit*, "both lived well": `[cj:]`.
 - **0497A** *primogenitus ... genitus*: the angel was made, not born. **0497C** *nequam*: the wicked man, tormented "in his conscience".
 
 ### TITLES XLIX-LXXVIII: prelates, consolation, faith, the states of man, the six works; 0497D-0513C
@@ -65,22 +65,22 @@ The least sure: 0544D, where the printed words can be construed; 0469D and 0525A
 - **0499B** *utinam solum non pascerent, si non etiam depascerentur*: "would that not feeding them were all, and they did not also feed upon them". III-VII (0819) has the piece again.
 - **0499D** *Oculi qui non vident*: III-VII *Vah, oculi*. **0500A** the widow's oil is 4 Kings 4.
 - **0502A** *Prima una ... Secunda una*: *una* perhaps *via*. *de veritate ad beatitudinem*: one expects *de virtute*.
-- **0502D-0503B** as De sacr. 310D-311B. *justitia quae facit*: there *qua*. As printed.
+- **0502D-0503B** as De sacr. 310D-311B. *justitia quae facit*: there *qua*, and the answering member has *justitia quam accipit*: `[cj:]`.
 - **0503C** *Inde portatur ab ore ad aurem lectulus, mens contemplativa*: a stop before *lectulus*, as in TITLE LXII; as printed it is the bed that is carried.
 - **0504B** note 49 stands in the print before the first word of the text, in ours in the head.
 - **0505C** the comma after *fidei* dropped; De sacr. 332D has the sentence plainly. **0505D** *secundi cognitionis, tertii rationis assertionem*: *assertionem* taken with both.
 - **0506B** *fides est etiam de fide*: both. A word may be wrong (*de Deo*?).
 - **0508C** *Ego rogabo Patrem de vobis*: at John 16:26 Christ says *non dico vobis quia ego rogabo*; outright he says it at 14:16.
 - **0510D** the comma belongs before *anteriora*: the front posts are fitted to the knees. *parvulis; et qui*: one run.
-- **0511D** *extrinsecus fovet*: Werner *intrinsecus*, which suits better. As printed.
+- **0511D** *extrinsecus fovet*: Werner *intrinsecus*, and the next clause seeks nothing outside: `[cj:]`.
 - **0512C** *creaturae [Creatori]*: the bracket is the print's. De sacr. (285B) gives the sixth work to God alone; here he means the undoing of justice, and *creaturae* is right.
 - **0513A** *cum substantia ... convertuntur*: "when the substance". **0513C** *aliquando ... aliquando ... nunquam vult, et nunquam potest*: it contradicts itself unless three conditions of angel and man are meant. As printed.
 
 ### TITLES LXXIX-XC: bread, the ages, theophany, Christ; 0513C-0521A
 - **0514B** the word is *deficias*, "lest thou faint"; the ligature is worn in both copies and looks like *delicias*. *venturam iram*: "the anger to come", as 0539B.
-- **0515C** *levitate verborum*: III-VII (0712-0713) has *lenitate*, "gentleness". **0515D** *praemio recompensatione dilectionis*: the second ablative explains the first.
+- **0515C** *levitate verborum*: III-VII (0712-0713) has *lenitate*, "smoothness": `[cj:]`; and there *Hic est triticeus* for *Hinc et triticum*, as the other two kinds are closed: `[cj:]` *Hic est triticum*. **0515D** *praemio recompensatione dilectionis*: the second ablative explains the first.
 - **0516C** *imitatione secundum carnem jam non cognovimus*: "we have now known him no longer". **0516D** twelve is ten, of works, and two, of charity.
-- **0517C** *sanctificatur*: the *Posteriores excerptiones* (11052) have *significatur*, which suits an allegory better. **0518A** *ministrantibus*: there *incipientibus*, "those who begin".
+- **0517C** *sanctificatur*: the *Posteriores excerptiones* (11052) have *significatur*, which suits an allegory better. **0518A** *ministrantibus*: there *incipientibus*, Werner *initiantibus*, "those who begin": `[cj:]`.
 - **0518B-C, theophany.** Every creature may be called a theophany; the chief are the spiritual natures, which are one and simple. The title does not ask whether God is seen in himself or only in likenesses, and denies neither. *On the Celestial Hierarchy* (11064, 0954D-0955C) has the same definition, and there Hugh attacks those who say God is seen only in such likenesses. **Eriugena** is close, in thought and nearly in words: *Periphyseon* III (PL 122, 681A) *omnis visibilis et invisibilis creatura theophania, id est, divina apparitio potest appellari*; on John (PL 122, 302A-B) *Theophaniae autem sunt omnes creaturae visibiles et invisibiles*. No run of eight words is shared. The three members (greatness, beauty, usefulness) are Hugh's own, *Didascalicon* VII; the *Questions on the Epistles of Paul* (11066, PL 175, 516B) has them with the same word. Werner copies the title whole. *ad materiam*: Werner *ad naturam*. As printed.
 - **0518D** *spiritus medius*: the human spirit of Christ, small as printed.
 - **0519C** *qua venit ... qua praecessit*: "by the way he came"; he means incorruption and virginity.
@@ -92,7 +92,7 @@ The least sure: 0544D, where the printed words can be construed; 0469D and 0525A
 - **0521C** *cyperi [Cypri]*: the bracket is the print's.
 - **0522A** *dilectio patientis*: "the dilection of him who suffers"; it may be the love for him. **0522B** *ad doctrinam nostram*: one expects *vestram*. As printed.
 - **0524A** Phil. 1, not 2. *statuam contra faciem tuam*: "thee against thy face", because the soul "will feel itself".
-- **0525A** *negans eum scilicet et Dominum*: 0473B *id est Deum*. **0525B** *In deserto est pugna sine victoria*: the words just used of Egypt; the second member sets it right. *evadimus, mala ut*: the comma belongs after *mala*.
+- **0525A** *Dominum non cognovit*: 0473B has the same verse with *cognovi*: `[cj:]`. *negans eum scilicet et Dominum*: 0473B *id est Deum*. **0525B** *In deserto est pugna sine victoria*: the words just used of Egypt; the second member sets it right. *evadimus, mala ut*: the comma belongs after *mala*.
 - **0525D** Rom. 11:25, not 12; the sentence is Gregory's (Hom. in Evang. 22). **0526A** *usque ad circa finem saeculi*: she refuses to believe until then.
 - **0527A** *timidum lectorem*: perhaps *tepidum*. *negligentem ... diligam*: the play is lost.
 - **0528A** *delexit* (a54): *dilexit*. **0528D** *solummodo*: with *familior*. **0529A** *effectum charitatis*: perhaps *affectum*; *diligebat*: one expects *diligebatur*.
@@ -102,8 +102,8 @@ The least sure: 0544D, where the printed words can be construed; 0469D and 0525A
 - **0530C** *non posse proficere*, of evil men against the good: "have no power to avail against them".
 - **0531A-0532B** returns, shortened, among the works of Bernard (*In verba Michaeae*, 11271, PL 184, 1133D-1136A).
 - **0533B** *diligentes ... negligentes*: "diligent" is heard too; the shepherds *oves diligunt*. **0533D** *facta sunt a quo*: *ab eo a quo*.
-- **0535A** 1 Pet. 1:25, not Ps. 118. **0536A** *persequere iniquitatem*: "pursue" it with punishment.
-- **0537A** *ne habeat homo*: *abeat*, as Ps. 1. John 8, not 3. **0537C** Ecclus. 31:12 in other words. **0537D** *carnes in se coactas*: one thinks of *coctas*. *assus* "roasted", because he argues from *assari*; at 0481A "broiled".
+- **0535A** 1 Pet. 1:25, not Ps. 118. **0536A** *persequere iniquitatem*: to hunt it down.
+- **0537A** *ne habeat homo*: *abeat*, as Ps. 1. John 8, not 3. **0537C** Ecclus. 31:12 in other words. **0537D** *carnes in se coactas*: *coctas*, "cooked in it": the whole passage is on boiled and roasted: `[cj:]`. *assus* "roasted", because he argues from *assari*; at 0481A "broiled".
 - **0538A-0539A** III-VII (0710C-0711A) works the piece over. *afflata spiritu*: there *Spiritu sancto*; hence the capital.
 - **0541A** *ad corruptionem ... ad correptionem*: "corruption", "correction". **0541D** *dignatus*: *est* is wanting.
 - **0543D** *Logicalis [localis]*: the bracket is the print's; "the man of places" argues that God is in a place. **0544A** Wisd. 11:25, not 10.
@@ -111,11 +111,11 @@ The least sure: 0544D, where the printed words can be construed; 0469D and 0525A
 ### TITLES CXIX-CLVII: the flesh, the Word as food, going away and coming back, punishment without fault; 0544C-0556B
 - **0546A** *Et quia illi pietas facit se non indignum*: no main clause; "And this because".
 - **0547B** *verbum. Dei est*: no stop. **0548A** in John 18:38 Pilate goes out to the Jews, not into the praetorium. His.
-- **0549A** as De sacr. 548D, the members in another order. **0549B** *Si spiritus hominis*: perhaps *Sic*. Matt. 10:20, not 14.
+- **0549A** as De sacr. 548D, the members in another order. **0549B** *Si spiritus hominis*: *Sic*, else no main clause: `[cj:]`. Matt. 10:20, not 14.
 - **0551A** *laborarent*: perhaps *non laborarent*. As printed the creatures would labor for man in any case. Both make sense.
 - **0551B** *quia vult hic esse*: the other seven members have *qua*.
 - **0552A-B** *in carne visibilium specie*: Werner *in carne a specie visibilium*. *ab eo quod est, animo ducitur*: Werner *quod in alio est ducitur*.
-- **0553A** *Primum pugnaturus*: God; one expects *pugnaturos*, the men. The last two of the seven come in changed order.
+- **0553A** *Primum pugnaturus*: Werner *pugnaturos*, the men whom God takes up: `[cj:]`. The last two of the seven come in changed order.
 - **0554C** *non meruit ut sustineat, sed sustinet ut mereatur*: "deserved", then "merit".
 - **0554D** *non illa sola putetur esse poena ... nisi etiam*: someone will not count exclusion alone as the punishment. He answers that he does not know of another.
 - **0555B** *penetratur, quando simul omnia*: a full stop before *quando*. **0555C** *post peccatum*: after sin had come in. *si a te non est*: "if it is not by thee".
