@@ -101,3 +101,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S100 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S100.md` bind** (the sacrament of faith; vows, tithes, circumcision; commandments). *votum* vow of a promise to God, wish of a will (S98) · *sacramenta militaria* military sacraments · *signaculum* seal · *Non occides* **Thou shalt not kill** (live 11089, 11091), *homicidium* homicide. Markers CONFIRMED (348B the least sure).
+
+## After S101 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S101.md` bind** (commandments, vows, the sacraments of the law): *falsum testimonium* false witness (S100 to follow) · *delictum* offense beside *peccatum* sin · *mobilis, immobilis* movable, immovable · *lex* words as live 11089. "mayst". Markers CONFIRMED (356D the least sure).

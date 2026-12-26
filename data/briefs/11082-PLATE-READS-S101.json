@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S101, Victorine C5, De sacramentis, chunks 0069-0073. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0351C",
+      "to": "0352D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0351",
+      "source": "b54 c0351.png read by eye in third-column crops at native size, both columns, corners and last lines; whole page also compared by OCR with our Latin; u176 c0351.png in strips at the doubtful places and by OCR",
+      "found": "Left column from CAP. IV to the foot, right column whole. Letter for letter. perveneris 352D plain in both printings. The rest of the page is S100's."
+    },
+    {
+      "from": "0353A",
+      "to": "0354D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0353",
+      "source": "b54 c0353.png read by eye in third-column crops at native size, both columns, corners and last lines; whole page also compared by OCR with our Latin; u176 c0353.png in strips at the doubtful places and by OCR",
+      "found": "Letter for letter. ad ipsum 353B and visibiter 354D plain on b54, as our file."
+    },
+    {
+      "from": "0355A",
+      "to": "0356D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0355",
+      "source": "b54 c0355.png read by eye in third-column crops at native size, both columns, corners and last lines; whole page also compared by OCR with our Latin; u176 c0355.png in strips at the doubtful places and by OCR",
+      "found": "Letter for letter. sit multis (not fit) 356B and alte-ruis 356B plain in both printings. The three (ibid.) as our file."
+    },
+    {
+      "from": "0357A",
+      "to": "0358D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0357",
+      "source": "b54 c0357.png read by eye in third-column crops at native size, both columns, corners and last lines; whole page also compared by OCR with our Latin; u176 c0357.png in strips at the doubtful places and by OCR",
+      "found": "Letter for letter. jura-ratur 357D plain in both printings; ettamen 357B set without a space in a very tight line, 1879 et tamen."
+    },
+    {
+      "from": "0359A",
+      "to": "0360D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0359",
+      "source": "b54 c0359.png read by eye in third-column crops at native size, both columns, corners and last lines; whole page also compared by OCR with our Latin; u176 c0359.png in strips at the doubtful places and by OCR",
+      "found": "Letter for letter. ad nisu 359B and haec est 360C plain in both printings."
+    },
+    {
+      "from": "0361A",
+      "to": "0362D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0361",
+      "source": "b54 c0361.png read by eye in third-column crops at native size, both columns, corners and last lines; whole page also compared by OCR with our Latin; u176 c0361.png in strips at the doubtful places and by OCR",
+      "found": "One difference: eorum 361A, our file corum. pro inde 362A at a line end without hyphen, 1879 pro inde inside the line. elementum divinum 362C plain in both."
+    },
+    {
+      "from": "0363A",
+      "to": "0364A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0363",
+      "source": "b54 c0363.png read by eye in third-column crops at native size, both columns, corners and last lines; whole page also compared by OCR with our Latin; u176 c0363.png in strips at the doubtful places and by OCR",
+      "found": "The upper block, both columns, to Explicit liber primus. Letter for letter. significans tantum, et 364A plain in both printings. The rest of the page is not this stint's."
+    }
+  ]
+}

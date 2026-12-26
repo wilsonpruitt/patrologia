@@ -5,7 +5,7 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 S90 .41 S91 .43 S92 .45 S93 .47 S94 .47 S95 .42 S96 .45 S97 .46 S100 .35 | | | |
+| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 S90 .41 S91 .43 S92 .45 S93 .47 S94 .47 S95 .42 S96 .45 S97 .46 S100 .35 S101 .46 | | | |
 
 - **2026-12-26 SETUP, first pass: RUNNING** (Sonnet; `SETUP-BRIEF.md`). Then the line-by-line pass (six agents, two rounds of three), then the pilot (S89 and the stint with I.9 / II.8).
 - **SETUP, first pass: HALF DONE** (Sonnet, 0.13M; `SETUP.md`): scans, page map, tables restored in plate order, Werner aligned. Coordinator took out 12 bad patches (4 paragraph splits, 3 in mid-sentence; 8 moved anchors), added forced breaks (`data/chunk-breaks.json`), re-chunked: **173 chunks, 31 stints S89-S119** (`STINTS.tsv`). **Second half RUNNING:** agent P (plate, flags), agent Q (census); `SETUP-B-BRIEF.md`.
@@ -29,3 +29,4 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 - **S96 DONE** (.45M; 0039-0044; 4 `[cj:]`, 5 `[sic:]`; no patch). Coordinator read every `[cj:]` and the end of 0043: right, the argument on willing exact, no negative lost; *media, custodia, fomentum* made one with S95.
 - **S97 DONE** (.46M; 0045-0050; 2 `[cj:]`, 5 `[sic:]`, 1 `[var:]`; 2 patches). Coordinator read every marker and the opening of 0050: right, the lawsuit clear, no negative lost; 300B made `[cj:]`.
 - **S100 DONE** (.35M; 0064-0068; 4 `[cj:]`, 2 `[sic:]`; no patch). Coordinator read every `[cj:]` and the opening of 0065: right, no negative lost.
+- **S101 DONE** (.46M; 0069-0073; 2 `[cj:]`, 6 `[sic:]`, 2 `[var:]`; 1 patch; BOOK I COMPLETE). Coordinator read every `[cj:]` and the end of Book I: right, no negative lost.
