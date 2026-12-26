@@ -498,10 +498,9 @@ tidying the plate; the reader can see both senses because the ambiguity is Migne
   laboriosus* argument mildly favour the other binding — "**all the labours** of this life" —
   and declined to churn a moderate-confidence ambiguity. **Both readings recorded; the English
   stands as written.**
-- **0730A · *Cantus pullorum*** rendered "The singing of the young birds", not "cock-crow".
-  *Pullus* is the young of any bird and Migne's word for a cock is not on this page; the
-  phrase is the head of an abridged Bede sentence (*usque ad* follows immediately), so the
-  context that would license "cock" is precisely what the abridgment removed.
+- **0730A · *Cantus pullorum*** is "Cockcrow". The gloss stands under Tobit 8:11, *Et factum est
+  circa pullorum cantum*, the hour when Raguel calls his servants to dig the grave. (Until
+  2026-12-26 it was "The singing of the young birds", a rendering made from this page alone.)
 
 ### 5.10 `[cj:]` candidates considered and DECLINED, with reasons
 
@@ -727,5 +726,3 @@ The Latin is corrected in `data/tei-patches/8970.json` and each marker is remove
 
 Full ledger for all 23 works swept: `data/plate-sweep/2026-08-29-sic-sweep.tsv`.
 
-## CORRECTION, 2026-12-26 (found while 90021 was translated)
-- **0730A** *Cantus pullorum*: cockcrow, the hour when Raguel rises to dig the grave (Tob. 8:11, *circa pullorum cantum*). It was "the singing of the young birds".
