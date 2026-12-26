@@ -97,5 +97,23 @@
   "chunk_find": "pacem domni imprecatur",
   "chunk_replace": "pacem domui imprecatur",
   "why": "b54 sheet 441, col 441B (\"Pontifex ecclesiam ingrediens pacem domui imprecatur\"), enlarged x8: d-o-m then a u-shaped letter and an i (the fourth letter is open at the top like the u of imprecatur and of Christus nearby, not a closed arch n), so domui; the same phrase is the quotation Pax huic domui two columns back. Ours domni is a non-word."
+ },
+ {
+  "col": "0452C",
+  "chunk": "0108",
+  "tei_find": "etiam aquam,\nfundunt, et in ipsa",
+  "tei_replace": "etiam aquam\nfundunt, et in ipsa",
+  "chunk_find": "etiam aquam, fundunt, et in ipsa",
+  "chunk_replace": "etiam aquam fundunt, et in ipsa",
+  "why": "b54 sheet 451, col 452C, line \"quia cum sanguine etiam aquam\", enlarged x7: the line ends with \"aquam\" and no comma follows it; the next line begins \"fundunt, et in ipsa aqua\". Ours has a comma after aquam that the print does not set (the comma after fundunt is printed)."
+ },
+ {
+  "col": "0454D",
+  "chunk": "0109",
+  "tei_find": "In quo tantem divinitate",
+  "tei_replace": "In quo tamen divinitate",
+  "chunk_find": "In quo tantem divinitate",
+  "chunk_replace": "In quo tamen divinitate",
+  "why": "b54 sheet 453, col 454D last line (\"In quo tamen divini-\"), enlarged x14: the glyphs are t, a, a worn m (two stems and a broken third, shown as a speck), e, n; five letters, no second t. The m is compared with the m of Verbum in the line above. The line ends with the hyphen of divini-."
  }
 ]

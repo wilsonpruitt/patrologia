@@ -1,0 +1,40 @@
+# PASS-LOG-E (11082, cols 173-186 and 467-540, reader E, 2026-12-26). Sheet = b54 c<odd>.png, two columns; each sheet read in 3 crops at native size, doubtful places enlarged x2 to x10; flag rows checked against the same lines. Patched TEI (147 patches) and src/latin/11082 used as the text.
+
+- c0173-c0185 (cols 173-186, preface, contents, Table of Book I, Prologue): read as if unread, 7 sheets, both columns whole. No patch. PLATE faults: 0173/0174 TABULA PROLOGI CAP. III prints narrranda (three r); 0173 contents prints aeducit (ours deducit).
+- c0467 (cols 467/468): read. 1 patch: 467D "in tertio vero" (IN lost in ours).
+- c0469 (cols 469/470): read. No patch.
+- c0471 (cols 471/472): read. No patch. PLATE: 471D 'constet. tamen' (stop, lower case) printed so.
+- c0473 (cols 473/474): read. No patch.
+- c0475 (cols 475/476): read. No patch.
+- c0477 (cols 477/478): read. No patch.
+- c0479 (cols 479/480): read. No patch. PLATE: library stamp BIBLIOTHEK ZU GRATZ lower left over 479D/480A.
+- c0481 (cols 481/482): read. 1 patch: 481C '(I Cor. I). ubi' stop -> comma. PLATE: 481C/D 'uqa' for qua.
+- c0483 (cols 483/484): read. No patch. PLATE: 483B 'Ilas'.
+- c0485 (cols 485/486): read. 1 patch: 485A 'cu-|jus' wrongly joined with a hyphen.
+- c0487 (cols 487/488): read. No patch (flag rows 487A praecedit, 488C etiam si agree with plate).
+- c0489 (cols 489/490): read. No patch. PLATE: 490A 'est. etiamsi', 490C 'potest. sed' (stop, lower case).
+- c0491 (cols 491/492): read. No patch.
+- c0493 (cols 493/494): read. No patch.
+- c0495 (cols 495/496): read. No patch.
+- c0497 (cols 497/498): read. No patch. PLATE: 496D head CAP. X prints habueru.
+- c0499 (cols 499/500): read. No patch.
+- c0501 (cols 501/502): read. 1 patch: 502D 'sicut superius, diximus' comma not on plate (x4). PLATE: 500D blot between Tenemur and necessitate.
+- c0503 (cols 503/504): read. No patch. PLATE: 504C ink speck after Sic.
+- c0505 (cols 505/506): read. No patch.
+- c0507 (cols 507/508): read. No patch.
+- c0509 (cols 509/510): read. 1 patch: 509D 'fugium' -> fugiunt (x3). (Text is in the left column of sheet 509.)
+- c0511 (cols 511/512): read. No patch. PLATE: 512C siquiden.
+- c0513 (cols 513/514): read. No patch. PLATE: 513D head prints 'ae ara-|dibus'; 514C 'abavi frater et filia'; 514D 'occulata'.
+- c0515 (cols 515/516): read. 1 patch: 515C 'ad religionem. Christianitatis' stop not on plate (x3). 1 patch: 516A italic ends at 'Augustinum.', '(Cap. 37.' is roman (x3). PLATE: 516A '(Cap. 37.' no closing paren.
+- c0517 (cols 517/518): read. No patch. PLATE: 517A small speck after alterius (not read as a stop).
+- c0519 (cols 519/520): read. No patch. PLATE: 518B 'judicimus' (vowels ink-filled), 'mucl-|tetur'.
+- c0521 (cols 521/522): read. No patch. PLATE: 522A head CAP. V prints 'aa-|mittat'.
+- c0523 (cols 523/524): read. No patch. PLATE: 523A 'zabolo'.
+- c0525 (cols 525/526): read. No patch. PLATE: 524D 'ei vide'; 525B 'quantun' (x4).
+- c0527 (cols 527/528): read. 2 patches: 527B 'liguratur' -> figuratur (worn f, x10); 528C 'perfactio' -> perfectio (worn, x6). PLATE: 526A 'concuicatur', 526B 'blandem' (earlier sheet 525).
+- c0529 (cols 529/530): read. No patch. PLATE: 529B 'Quemadmo lum' gap; 530B 'et dotes'; 530D 'Quid idcirco a nobis'.
+- c0531 (cols 531/532): read. No patch.
+- c0533 (cols 533/534): read. No patch.
+- c0535 (cols 535/536): read. No patch.
+- c0537 (cols 537/538): read. No patch. PLATE: 538D 'huod' for quod.
+- c0539 (cols 539/540): read, last sheet of the package (ends 540D 'acqui-'). No patch. PLATE: 540A underline stroke under 'habita, deinceps nunquam amplius amittatur'; 540D 'amlttant' blot.

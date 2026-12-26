@@ -1,4 +1,4 @@
-applied 147 TEI patch(es) from data/tei-patches/11082.json
+applied 167 TEI patch(es) from data/tei-patches/11082.json
 173 chunks → /Users/wilsonpruitt/patrologia/src/latin/11082
   0000    421w  0173–0175A  DE SACRAMENTIS CHRISTIANAE FIDEI. … TABULA PROLOGI. *In distinctione prologi capitula sunt haec.*
   0001   1554w  0175B–0179B  TABULA PRIORIS LIBRI.
@@ -113,14 +113,14 @@ applied 147 TEI patch(es) from data/tei-patches/11082.json
   0110   1217w  0457B–0460C  CAP. XI. *De his quae post exorcizationem sequuntur in baptismo.* … CAP. XV. *De forma baptismatis.*
   0111    688w  0459D–0462C  PARS SEPTIMA. DE CONFIRMATIONE. … CAP. VI. *Quanto tempore debeant esse sub disciplina chrismatis qui manus impositionem acceperunt.*
   0112   1347w  0461D–0465C  PARS OCTAVA. DE SACRAMENTO CORPORIS ET SANGUINIS CHRISTI. … CAP. V. *Quod agnus paschalis figura corporis Christi fuit.*
-  0113   1316w  0465D–0468C  CAP. VI. *Quod sacramentum altaris et figura est quantum ad panis et vini speciem, et res est quantum ad corporis Christi veritatem.* … CAP. IX. *Qualis intelligenda est mutatio panis et vini in corpus Christi.*
+  0113   1318w  0465D–0468C  CAP. VI. *Quod sacramentum altaris et figura est quantum ad panis et vini speciem, et res est quantum ad corporis Christi veritatem.* … CAP. IX. *Qualis intelligenda est mutatio panis et vini in corpus Christi.*
   0114   1303w  0468D–0471C  CAP. X. *Quid significant tres portiones illae quae de corpore Christi in sacramento altaris fiunt.* … CAP. XIII. *Quid fiat de corpore Christi et corporali praesentia ejus post sumptionem sacramenti*
   0115    248w  0472A–0472C  CAP. XIV. *Quod celebratio consecrationis corporis Christi missa vocatur, et quando missa, et a quo primum instituta est et unde missa dicitur.*
   0116   1205w  0471D–0475B  PARS NONA. DE MINORIBUS SACRAMENTIS ET SACRIS. … CAP. VIII. *De aliis sacramentis quae in factis constant.*
   0117   1024w  0475C–0478B  CAP. IX. *De his sacramentis quae verbis constant.* … CAP. X. *De sacris et non sacramentis.*
-  0118   1022w  0477C–0480D  PARS DECIMA. DE SIMONIA. … CAP. V. *De eo quod sota corporalia venduntur.*
+  0118   1022w  0477C–0480D  PARS DECIMA. DE SIMONIA. … CAP. V. *De eo quod sola corporalia venduntur.*
   0119    939w  0481A–0482D  PARS UNDECIMA. DE SACRAMENTO CONJUGII. … CAP. III. *De duplici institutione conjugii, et de causa institutionis duplici.*
-  0120   1195w  0483A–0485D  CAP. IV. *Quid sit conjugium et qui illud legitime contrahere possint, et quis consensus sit legitimus.*
+  0120   1196w  0483A–0485D  CAP. IV. *Quid sit conjugium et qui illud legitime contrahere possint, et quis consensus sit legitimus.*
   0121   1205w  0486A–0488C  CAP. V. *Quando conjugium esse incipiat.*
   0122   2498w  0488D–0494A  CAP. VI. *De iis qui occulte nubunt, vel postquam nupserint contra conjugium aliqua verenda faciunt.*
   0123   1138w  0494B–0496D  CAP. VII. *Quod tria sunt bona quae conjugium comitantur, scilicet fides, spes prolis, sacramentum.* … CAP. IX. *De iis qui in conjugio incontinenter vivunt, et plus explendae libidini, quam generandae proli inserviunt.*
@@ -174,7 +174,7 @@ applied 147 TEI patch(es) from data/tei-patches/11082.json
   0171   1309w  0614D–0617B  CAP. XVII. *Quid distet inter videre et credere.* … CAP. XXI. *In tribus constare beatitudinem veram.*
   0172    218w  0618A–0618B  CAP. XXII. *Quod sanctis in futuro non ad dolorem, sed ad gaudium proficiet praeteritorum memoria.*
 
-validation OK: 1763 column marks, 605 notes, 185428 words conserved
+validation OK: 1763 column marks, 605 notes, 185431 words conserved
 11082: 4 plate notes — 4 injected, 0 skipped
   · note 4 (col 0432B): excerpt began at the marker — placed after *De*
 ⚠ unrecognized tags stripped (text kept, tags logged): foreign

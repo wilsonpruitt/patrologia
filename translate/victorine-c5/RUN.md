@@ -5,7 +5,7 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| A .13 Q .26 P .24 · A .26 B .26 C .36 | S98 .47 | | | |
+| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 | S98 .47 | | | |
 
 - **2026-12-26 SETUP, first pass: RUNNING** (Sonnet; `SETUP-BRIEF.md`). Then the line-by-line pass (six agents, two rounds of three), then the pilot (S89 and the stint with I.9 / II.8).
 - **SETUP, first pass: HALF DONE** (Sonnet, 0.13M; `SETUP.md`): scans, page map, tables restored in plate order, Werner aligned. Coordinator took out 12 bad patches (4 paragraph splits, 3 in mid-sentence; 8 moved anchors), added forced breaks (`data/chunk-breaks.json`), re-chunked: **173 chunks, 31 stints S89-S119** (`STINTS.tsv`). **Second half RUNNING:** agent P (plate, flags), agent Q (census); `SETUP-B-BRIEF.md`.
@@ -13,3 +13,4 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 - **Agent P (plate) DONE** (Sonnet, 0.24M; `SETUP-P.md`): Hebrew of 186A-C restored (6 patches; coordinator saw *ונקרא* and *קלורת* on the plate: Migne's own faults), four foot notes (3)-(6) recovered (no (1), (2) on any sheet), 15 stray column marks out (now 91 patches), all 39 doubtful locators as printed, no printed line missing (test 51 of 52). 173 chunks. Packages evened by the coordinator (about 29K words each). **Line-by-line pass, round one RUNNING:** A 187-248, B 249-320, C 321-398 (`SETUP2-BRIEF.md`). Then D, E with the pilot.
 - **Line-by-line round one DONE** (Sonnet, A 0.26, B 0.26, C 0.36M; cols 187-398): 54 patches + 2 of the coordinator, applied (147 in all), re-chunked. Worst: a printed line missing at 0252C, *sive non faciat* at 0288A, 0371D *mitti non habet* (our file *mittin habet*). Coordinator saw 0252C, 0288A, 0313A, 0320A, 0371D, 0192D, 0211A, 0246A on the plate. Agent P had dismissed the lost lines the check reported, and missed 0371D: **its front matter (173-186, 363-372) is read again** by E and D. `LOST-LINES.txt`: only page heads left. **Round two RUNNING: D 363-372 + 399-466, E 173-186 + 467-540; pilot S98 RUNNING.** Then F, S108.
 - **S98, PILOT ONE DONE** (Opus, 0.47M; 0051-0058; 14 `[sic:]`, 10 `[cj:]`, 1 `[d:]`; 6 patches applied). Coordinator read all eight chunks against the Latin: right, no negative lost; rulings in WORK-NOTES "After S98". 323A a wrong locator more (Ps 135:4). Standing order for the rest: `STINT-PROMPT.md`. **S99 RUNNING.**
+- **Reader E DONE** (0.16M; 173-186, 467-540: every sheet; 14 patches applied; front matter clean: agent P had read it rightly). Coordinator saw ten on the plate. **F (541-618) RUNNING.**

@@ -30,3 +30,8 @@
 - c0441 (441/442): read, with the PARS SEXTA block. 1 patch: 441B 'pacem domni imprecatur' -> domui (x8: m, a u-shaped letter, i; moderate). Plate bottom: a pencil underline under 'Medio' (442D) is a mark in the scan, not print.
 - c0443 (443/444): read. No patch. PLATE: 443C/D 'in quo baptizari ubemur' (jubemur, j not printed; x5: u-b-e-m-u-r); 443A 'Item quaudo homines' (u for n, as printed at x1; not enlarged).
 - c0445 (445/446): read. No patch.
+- c0447 (447/448): read. No patch.
+- c0449 (449/450): read. No patch. 450A a hand underline under 'medium' (tempus quoddam) is in the scan, not print.
+- c0451 (451/452): read. 1 patch: 452C 'etiam aquam, fundunt' -> no comma after aquam (x7). PLATE: 451D 'percipitur Joannes enim' - no stop printed after percipitur (x9); ours has a full stop there.
+- c0453 (453/454): read, with the pencil underlines (Augustinus, contrarietas) in the scan. 1 patch: 454D 'In quo tantem' -> 'In quo tamen' (x14: t, a, worn m with broken third stem, e, n; moderate). Italic check at 453B: 'Qui credit' and 'in me mortem...' italic, 'inquit,' roman (matches ours).
+- c0455 (455/456): read. No patch. (455A first line 'tate inviolabili' = the end of divini-|tate from 454D; ours joins them as 'divinitate'.) Pencil underline 'regula fidei Christianae' in the scan.
