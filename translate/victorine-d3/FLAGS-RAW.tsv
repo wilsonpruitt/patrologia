@@ -1,0 +1,1051 @@
+id	column	sheet	our_word	a54_ocr	g79_ocr	type	context	a54xy	g79xy
+F0001	0469C	469	PRIMUS.	(absent)	(absent)	tei-extra-word(absent in both)	LIBER PRIMUS. ELUCIDATIONES VARIAE IN SCRIPTURAM	884,1966,184,45	973,2005,207,57
+F0002	0469C	469	Quae	=	Qua	g79-differs(ours a word)	VARIAE IN SCRIPTURAM MORALITER. Quae miscellanea dicuntur, quod mistim	304,2116,67,35	352,2134,84,36
+F0003	0469C	469	confuse	=	conf	g79-differs(ours a word)	dicuntur, quod mistim et confuse procedunt; alii enim ista	941,2117,108,35	1139,2136,79,40
+F0004	0469C	469	ipso	pro	(absent)	a54-differs	alii enim ista ab ipso Hugone collecta censent, ut	1059,2125,47,25	1139,2136,79,40
+F0005	0469C	469	censent,	(absent)	=	nonword	ab ipso Hugone collecta censent, ut ea, ubi commodum	1059,2125,47,25	540,2177,142,34
+F0006	0469C	469	non	(absent)	(absent)	negative	institutum suum applicet; alii non ab Hugone, sed ex	1002,2160,77,19	1121,2175,97,31
+F0007	0469C	469	ab	a	(absent)	a54-differs	suum applicet; alii non ab Hugone, sed ex operibus	1092,2161,15,18	1121,2175,97,31
+F0008	0469C	469	quae	q	(absent)	a54-differs	ejus scriptis inserta deprehenderunt: quae si impressa invenero, titulum	1093,2195,14,27	926,2255,292,42
+F0009	0469C	469	signavero.	(absent)	signacero.	nonword	titulum duntaxat et locum signavero. TITULUS I. De eo	972,2221,88,28	553,2294,182,42
+F0010	0470C	469	totum	totam	=	a54-differs	in ipso vides; et totum quod in ipso vides,	1846,2788,85,24	1970,2829,96,29
+F0011	0470D	469	suum;	suus;	=	a54-differs	est. Quaerunt oculi gaudium suum; venit bonum hoc, et	1231,3070,94,27	1325,3105,99,28
+F0012	0471A	471	Ego	=	Egro	g79-differs(ours a word)	et respondet suavitas: Sum. Ego totum sum; et totum	325,735,57,38	377,871,67,38
+F0013	0471C	471	quae	qui	qua	a54-differs	videt mundum et ea quae in mundo sunt. Qui	407,1852,60,28	471,1945,68,28
+F0014	0471C	471	quae	qua	quse	a54-differs	contemplationis, videt et ea quae videntur oculo rationis et	986,1905,62,27	1101,1977,60,51
+F0015	0471C	471	quae	qu:	qus	a54-differs	oculo rationis, ea quidem quae videntur oculo carnis videt;	991,2042,61,28	1095,2124,67,28
+F0016	0471C	471	quae	qua	=	a54-differs	oculo contemplationis, nec ea quae videntur oculo rationis. Propterea	687,2223,58,28	772,2301,68,28
+F0017	0471D	471	Duo	=	Due	g79-differs(ours a word)	experientiam judicat omnem bonitatem. Duo sunt verum et bonum,	399,2769,57,28	467,2868,64,31
+F0018	0471D	471	duo	=	due	g79-differs(ours a word)	Sicut lumen istud corporeum duo in se habet, splendorem	313,2860,55,29	379,2954,58,46
+F0019	0471D	471	se	=	so	g79-differs(ours a word)	istud corporeum duo in se habet, splendorem et ardorem,	440,2870,31,20	504,2965,39,24
+F0020	0472A	471	putaro,	putare,	putare,	a54-differs+g79-same	odire? Improbare et malum putaro, hoc est judicium falsum,	1845,1048,107,29	1994,1183,113,34
+F0021	0472B	471	Ideo	Meo	=	a54-differs	disputationi eorum (Eccle. III) Ideo litigant homines contendentes judicio,	1890,1375,61,28	2039,1493,70,28
+F0022	0472B	471	neque	=	teque	negative	judicare de bono, quia neque bonum in veritate, neque	1612,1473,86,29	1736,1588,96,30
+F0023	0472D	471	quae	qu:	quee	a54-differs	qua et per quam quae recta sunt omnia et	1883,2544,61,28	2033,2613,68,28
+F0024	0472D	471	nec	(absent)	neo	negative	bonum nec vere summum nec vere bonum; et ideo	1733,3003,134,22	2043,3056,57,21
+F0025	0472D	471	quae	qua	=	a54-differs	bonum; et ideo omnia quae ad ipsum bona	1620,3055,59,31	1745,3099,68,30
+F0026	0473A	473	non	=	n	negative	sunt, non vera bona sunt. Omnia	372,396,54,20	360,543,21,20
+F0027	0473A	473	tantum	tum	tanià	a54-differs	sunt. Omnia tamen bona, tantum bona sunt, quantum ad	282,439,57,23	996,537,69,27
+F0028	0473A	473	non	nun	=	a54-differs	vere summum bonum est, non universaliter, sed in suo	426,579,53,20	389,722,60,20
+F0029	0473B	473	nobis?	bis?	(absent)	a54-differs	est (ibid.) Quid est nobis? Tendentibus ad summum bonum.	282,1127,57,28	951,1207,47,26
+F0030	0473B	473	alia	=	allia	g79-differs(ours a word)	bonum pervenire non datur, alia quaedam summa bona sunt	882,1266,52,29	849,1383,68,28
+F0031	0473C	473	cognovi,	=	novi,	g79-differs(ours a word)	Deum. Dominum, inquit, non cognovi, et Israel non dimittam	282,1728,118,36	360,1836,75,33
+F0032	0473C	473	contrarius	=	rarius	g79-differs(ours a word)	Joan. II) hoc est contrarius Christo. Si ergo qui	920,1914,158,29	359,2059,98,27
+F0033	0473C	473	Pharaones	=	res	nonword(g79 reads a word)	Ecce ergo constituamus tres Pharaones contra tres deos. Moysi	922,2192,157,29	360,2334,43,20
+F0034	0473D	473	facta	faeta	faeta	a54-differs+g79-same	et omnia corporalia quae facta sunt propter ipsum facta	538,2883,71,28	547,2948,76,28
+F0035	0473D	473	sunt.	=	»ut	g79-differs(ours a word)	sunt propter ipsum facta sunt. Sicut ergo spiritualia bona	1004,2887,74,25	360,2993,42,29
+F0036	0473D	473	inter	=	i&ter	g79-differs(ours a word)	illud referuntur bonum quod inter corporalia omnia supremum collocatum	457,3068,69,29	441,3125,78,33
+F0037	0474A	473	summum	summam	=	a54-differs	hominem referuntur quasi ad summum suum; spiritualia bona quae	1420,544,136,20	1517,680,147,21
+F0038	0474A	473	non	mon	=	a54-differs	est, sed ipsi bonum non est, qui solus ipse	1250,953,54,21	1387,1081,59,19
+F0039	0474C	473	bona	=	bone	g79-differs(ours a word)	illud. Quaecunque autem corporaliter bona dicuntur, secundum quod bona	1635,2140,70,28	1807,2234,86,32
+F0040	0474C	473	Quaecunque	Quicunque	Quzcunque	a54-differs	sunt homini, bona dicuntur. Quaecunque autem corporaliter bona sunt	1129,2236,173,34	1283,2324,191,37
+F0041	0474C	473	sunt	=	eunt	g79-differs(ours a word)	Quaecunque autem corporaliter bona sunt homini, secundum quinque sensuum	1718,2236,63,24	1887,2323,70,28
+F0042	0474D	473	quae	quas	=	a54-differs	bona dicuntur, sicut illa quae cruciant, mala. Similiter in	1856,2564,67,30	1115,2690,67,27
+F0043	0475A	475	animae	anima	=	a54-differs	quanta putanda est excellentia animae rationalis, quae inaestimabili dignitate	563,437,100,29	692,579,106,28
+F0044	0475A	475	mala,	sala,	=	a54-differs	vera bona et vera mala, non vera bona et	321,576,85,35	445,711,85,35
+F0045	0475A	475	non	nen	nou	negative	in civitate quod Dominus non fecerit (Amos III) Quod	320,766,55,21	444,898,56,20
+F0046	0475B	475	nullum	=	lum	negative	homo non facit, ita nullum malum est foris ad	322,1121,104,30	443,1247,60,28
+F0047	0475B	475	bonum	nonum	=	a54-differs	Sunt ergo quatuor, verum bonum et verum malum: et	731,1406,100,21	1010,1517,110,27
+F0048	0475B	475	non	nou	=	negative	se est bonum et non ad aliquid. Est item	630,1635,54,20	850,1747,58,20
+F0049	0475D	475	elatio;	datio;	=	a54-differs	justitia Pharisaei orta est elatio; ex injustitia publicani, humiliatio.	334,2541,100,35	424,2628,110,35
+F0050	0475D	475	vere	vero	vero	a54-differs+g79-same	verum malum; hic ex vere malo verum bonum. Item	855,2598,66,21	985,2682,72,20
+F0051	0475D	475	nascitur,	pascitur,	=	a54-differs	bono non verum bonum nascitur, sicut quando ex fomento	334,2681,136,34	434,2760,142,33
+F0052	0475D	475	non	mon	=	a54-differs	ex non vero bono non verum malum nascitur, sicut	335,2781,60,23	432,2855,59,21
+F0053	0475D	475	immoderatam	=	immoderata	g79-differs(ours a word)	cibi faucibus irritatis per immoderatam edacitatem stomachus oneratur. Ex	815,2822,208,29	946,2896,220,28
+F0054	0476A	475	etiam	=	eliam	g79-differs(ours a word)	per abstinentiam macerata, ipsa etiam boni operis exsecutione affligitur.	1246,664,82,28	1415,803,87,26
+F0055	0476A	475	malum	malam	=	a54-differs	verum bonum et verum malum nascitur, sicut quando animus	1744,893,99,28	1954,1022,108,28
+F0056	0476B	475	sic	=	sie	g79-differs(ours a word)	ad iniquitatem inclinatur. Cum sic igitur et ex bono	1851,1122,40,28	2123,1245,44,27
+F0057	0476B	475	operatur.	operator.	=	a54-differs	boni et mali natura operatur. Quod autem ex bono	1809,1264,143,31	2016,1381,148,33
+F0058	0476D	475	etiam,	=	eliam,	g79-differs(ours a word)	dimittas propter malum, quia etiam, facto bono, in tua	1867,2589,96,31	1319,2718,97,35
+F0059	0476D	475	fiat.	=	flat.	g79-differs(ours a word)	potestate est ne malum fiat. Et hoc quidem de	1175,2683,57,29	1442,2762,59,28
+F0060	0477A	477	neque	=	aeque	negative	vita carnis, nec mors, neque ea quae in vita	397,766,88,28	360,916,89,28
+F0061	0477A	477	vel	=	e]	g79-differs(ours a word)	morte sunt, vera bona vel mala sunt, ita his	387,805,41,28	360,952,23,28
+F0062	0477B	477	VII)	=	vir).	g79-differs(ours a word)	et eligere bonum (Isa. VII) Butyrum est, ut omnes	589,1591,60,33	572,1707,57,35
+F0063	0477C	477	affectu	feci	(absent)	a54-differs	comedere est cor in affectu pietatis, et foris per	294,2052,97,32	1048,2106,31,28
+F0064	0477D	477	non	=	on	negative	refectionem butyro et melle non eguit in quo a	392,2753,54,21	360,2829,39,21
+F0065	0477D	477	plenitudo	p'enitudo	=	a54-differs	esse coepit, omnium semper plenitudo virtutum fuit. Comedit tamen	952,2789,139,36	921,2865,150,36
+F0066	0478A	477	charitate	claritate	=	a54-differs	aspiciens, et possessa perfectissima charitate utens. Non ergo ad	1682,488,134,27	1712,641,141,28
+F0067	0478A	477	Et	£t	(absent)	a54-differs	praedictum fuerat per Psalmistam: Et erit tanquam lignum quod	1833,671,31,28	1612,819,189,28
+F0068	0478A	477	suo.	sue.	=	a54-differs	suum dabit in tempore suo. Et folium ejus non	1865,769,61,22	1917,915,53,20
+F0069	0478D	477	habeo	habes	=	a54-differs	accedere ait: Ego cibum habeo quem vos nescitis (ibid.)	1848,2649,83,28	1869,2729,96,28
+F0070	0478D	477	cum	(absent)	(absent)	tei-extra-word(absent in both)	habens. Alio quodam tempore cum doceret turbas Judaeorum, ait:	1722,3028,122,31	1742,3080,135,39
+F0071	0479B	479	quae	=	qui	g79-differs(ours a word)	et non creditis. Opera quae ego facio in nomine	428,1141,59,27	534,1259,62,28
+F0072	0479B	479	buytrum.	=	butyrum.	nonword(g79 reads a word)	meo (ibid.) hic est buytrum. Sequitur amaritudo: Propter quod	424,1592,137,36	540,1695,147,36
+F0073	0479B	479	me	=	ue	g79-differs(ours a word)	amaritudo: Propter quod opus me lapidatis (ibid.) Et alibi	396,1646,42,20	507,1749,45,19
+F0074	0479B	479	Sed	Bed	=	a54-differs	eum apprehendere (Joan. VII) Sed ipse, malum reprobans, exivit	312,1729,55,29	420,1829,58,29
+F0075	0479B	479	eorum.	=	corum	g79-differs(ours a word)	reprobans, exivit de manibus eorum. Et quid singula narramus?	1002,1739,99,20	1154,1838,99,19
+F0076	0479C	479	(Luc.	(Lac.	(absent)	a54-differs	quia nesciunt quid faciunt (Luc. XXIII) Ecce butyrum optimum,	313,2231,78,38	1138,2274,113,28
+F0077	0480A	479	Verus	rus	rus	a54-differs+g79-same	erat, esse cibum divinitatis. Verus ergo homo Emmanuel qui	1159,1089,47,20	1314,1216,52,20
+F0078	0480C	479	erat,	=	orat,	g79-differs(ours a word)	et hoc nescire virtutis erat, et discere dignationis, quia	1278,2052,70,29	1439,2142,71,32
+F0079	0480D	479	laetitiae	letitia	kwtitie	a54-differs	Deus, Deus tuus oleo laetitiae prae consortibus tuis (Psal.	1155,2877,101,29	1312,2938,115,29
+F0080	0480D	479	his	=	lis	g79-differs(ours a word)	Filius Dei, didicit ex his quae passus est obedientiam,	1668,2972,41,26	1854,3025,49,27
+F0081	0480D	479	quae	qua	qua»	a54-differs+g79-same	Dei, didicit ex his quae passus est obedientiam, et	1726,2980,59,27	1917,3033,63,28
+F0082	0481C	481	natum	natu	(absent)	a54-differs	inter quas simia deformem natum trahens, risu omnium castigari	305,1756,91,22	918,1795,164,29
+F0083	0481C	481	risu	visu	=	a54-differs	simia deformem natum trahens, risu omnium castigari non potuit	567,1751,55,27	508,1842,63,27
+F0084	0481C	481	summae	summa»	=	a54-differs	animus perversus in conspectu summae veritatis tortuosum et pravum,	913,1942,114,20	882,2027,125,19
+F0085	0481C	481	personaliter	=	aliter	g79-differs(ours a word)	mutatur (Eccli. XXVII) Stultus personaliter unus est, sed instabilitate	308,2219,175,34	358,2292,86,30
+F0086	0481D	481	muttas	muilas	multas	a54-differs	alio ad aliud transiens, muttas ostendit formas in uno	402,2500,98,23	517,2559,108,27
+F0087	0481D	481	non	nou.	=	negative	bestiis comparetur, tamen facere non potuit ut in quo	417,2869,52,21	452,2929,59,22
+F0088	0481D	481	praevalent	valeat	preevalent	a54-differs	lynces. Si odoratum interrogas, praevalent canes. Et quaecunque in	315,3043,89,28	416,3099,167,40
+F0089	0482A	481	neque	=	nequein	negative	alibi quaeras bonum tuum neque in illo considas ubi	1490,419,88,27	1696,521,132,36
+F0090	0482B	481	quae	quas	=	a54-differs	offerimus, ut, hac praemissa quae inter nos constat pace,	1603,1701,61,28	1823,1771,69,29
+F0091	0482C	481	quae	qui.	=	a54-differs	nos constat pace, illam quae ad Deum est obtinere	1335,1746,60,28	1538,1816,67,28
+F0092	0482C	481	tenere	=	tenero	g79-differs(ours a word)	conversationis pacem vel concordiam tenere amplius aut exhibere non	1717,1973,93,24	1937,2033,41,26
+F0093	0482C	481	quae	qui	=	a54-differs	et spiritum, per illam quae est inter spiritum et	1146,2339,60,27	1421,2393,67,29
+F0094	0482C	481	quaedam	quasdam	=	a54-differs	et Deum. Nam est quaedam pax inter animam et	1815,2338,124,35	1305,2430,137,37
+F0095	0482D	481	Non	=	Von	negative	testatur de sapientia, dicens: Non invenitur in terra suaviter	1418,2888,62,28	1734,2921,69,29
+F0096	0482D	481	creaturae.	creatura.	=	a54-differs	dignitate et libertate rationalis creaturae. Sola rationalis creatura ita	1868,2989,75,22	1477,3057,159,28
+F0097	0483A	483	non	mon	=	a54-differs	bonum suum non esset, sed illi a	516,381,53,20	674,470,60,20
+F0098	0483A	483	Primae	Primas	=	a54-differs	aliae ad inflammationem iniquitatis. Primae aedificantes, secundae sustentantes, tertiae	436,1024,99,30	714,1092,106,27
+F0099	0483B	483	distinxit,	=	tinxit,	g79-differs(ours a word)	divisit tempora, et loca distinxit, aedificantibus et sustentantibus exercitationibus,	789,1162,136,34	431,1270,97,34
+F0100	0483B	483	conservantur,	=	conversantur,	g79-differs(ours a word)	loca conceduntur, pauca aedificantibus conservantur, exceptis his qui se	888,1490,206,28	503,1583,225,33
+F0101	0483C	483	duae	dux:	=	a54-differs	ad activos. Hae sunt duae vitae, et duo populi,	619,1712,59,27	1202,1758,67,28
+F0102	0483C	483	incoporalia	incorporalia	incorporalia	a54-differs+g79-same	cognitionis a corporalibus ad incoporalia transeuntibus. Illic elementum est	530,2126,180,35	610,2178,195,36
+F0103	0483D	483	duae	dux	=	a54-differs	superbia, avaritia et gula; duae inobedientiae, naturae et disciplinae.	709,3034,60,31	860,3069,67,29
+F0104	0484A	483	non	mon	=	a54-differs	Quo ego vado vos non potestis venire. Quaeretis me,	1140,958,53,20	1554,1001,58,20
+F0105	0484C	483	non	nou	=	negative	ad hujus vitae usum non appetunt, verius intus ad	1148,1781,54,20	2004,1802,60,20
+F0106	0484D	483	aeternae.	eterna.	=	a54-differs	deinde spiritualibus spirituales et aeternae. Postremo exercitatis sufficit ad	1823,2895,119,24	2026,2946,131,28
+F0107	0485A	485	et	e&	el	a54-differs	virtutis. Primo studio historia et allegoria proponitur, secundo tropologia	683,414,28,25	724,525,27,26
+F0108	0485A	485	TIT.	Tis.	Tir.	a54-differs	auditorum desideria virtutis accendit. TIT. XIV. Quod Deus cum	310,640,64,31	351,747,62,26
+F0109	0485A	485	vitae.	vita.	=	a54-differs	non sunt per meritum vitae. Cum quibusdam est Deus	686,1010,71,28	740,1099,77,27
+F0110	0485B	485	vitae.	viue.	=	a54-differs	Deo sunt per meritum vitae. Cum quibusdam Deus non	455,1103,72,28	503,1189,78,27
+F0111	0485B	485	gratiae,	gratis,	graliw,	a54-differs	est per favorem manifestum gratiae, et ipsi cum Deo	646,1150,105,36	702,1232,119,37
+F0112	0485C	485	promissam	promissum	promissum	a54-differs+g79-same	et mendacium accusatur, et promissam exigitur. Votum autem aliud	771,2205,161,37	851,2256,180,36
+F0113	0485C	485	haec	hac	hwc	a54-differs	in Tyro et Sidone haec facta fuissent, etc. (Matth.	634,2487,57,27	793,2524,64,27
+F0114	0486A	485	praedicationis	proedicatio»	preedicalionis	a54-differs	praescivit, et quibusdam aliis praedicationis verbum non impendit, quos	1770,509,174,34	1244,655,220,41
+F0115	0486A	485	docentem	docens	=	a54-differs	impendit, quos credituros si docentem audissent, agnovit. Quorumdam enim	1840,555,104,30	1364,700,154,27
+F0116	0486A	485	operatus	ope)	opera'us	a54-differs	operatus non est, quae operatus est in Capharnaum et	1872,1020,67,30	1474,1145,139,33
+F0117	0486C	485	apperentium	apparentium	apparentium	a54-differs+g79-same	rerum sperandarum, argumentum non apperentium (Hebr. XI) Cum enim	1742,2351,183,34	1871,2393,204,35
+F0118	0486D	485	quae	qui	=	a54-differs	per experientiam, quando ea quae in nobis sunt sentiuntur	1478,2631,61,29	1581,2663,67,28
+F0119	0487B	487	non	mon	=	a54-differs	sine omni cognitione esse non potest. Multi tamen credunt	310,1060,56,21	428,1149,60,21
+F0120	0487B	487	asinae	=	asini	g79-differs(ours a word)	est: Boves arabant, et asinae pascebantur juxta eos (Job	908,1323,83,27	1064,1410,92,27
+F0121	0487B	487	juxta	justa.	=	a54-differs	arabant, et asinae pascebantur juxta eos (Job I) Hi	423,1373,81,36	551,1453,89,37
+F0122	0487B	487	quae	qua	qus	a54-differs	tria sunt genera hominum quae sequuntur. Est enim quoddam	864,1698,62,28	1003,1773,67,29
+F0123	0487C	487	Ecclesia	Ec«lesia	elesia	a54-differs	genus hominum in sancta Ecclesia quibus credere est solum	1059,1714,47,61	428,1857,93,29
+F0124	0487C	487	non	nou.	=	negative	vivunt ut nati sunt, non amando vel approbando in	858,1837,54,20	996,1908,59,20
+F0125	0487C	487	humanae,	humana,	humans,	a54-differs	attentius considerantium statum vitae humanae, et dubium, et ex	1062,2012,52,28	1205,2079,58,28
+F0126	0487D	487	Haec	Hac	=	a54-differs	salvatorem et remuneratorem exspectare. Haec cognitio fidei simplicibus ante	750,2794,63,30	870,2835,72,28
+F0127	0488A	487	coepit,	capit,	=	a54-differs	persona Redemptoris manifeste agi coepit, et Salvator per legem	1794,446,94,36	2006,567,102,36
+F0128	0489C	489	laedit:	lit	=	a54-differs	strepitum facit, et pondere laedit: quia multi torpent a	912,2039,71,28	863,2097,81,28
+F0129	0489C	489	TIT.	Tiv.	Tir.	a54-differs	torpentes sunt, non nocentes. TIT. XXII. De tribus motibus	402,2186,62,28	422,2232,63,28
+F0130	0489D	489	Sic	=	Sie	g79-differs(ours a word)	quae sequuntur liberum arbitrium. Sic enim prima fuit dispositio	963,2464,46,28	1049,2500,50,28
+F0131	0490A	489	Nec	=	Neo	negative	est imperantis, debitum obedientis. Nec culpatur qui ducitur, quia	1653,752,55,29	1778,846,64,28
+F0132	0490C	489	homionis,	hominis,	hominis,	a54-differs+g79-same	TIT. XXIV. De sensu homionis, carnali et spirituali. Duo	1494,2162,124,32	1594,2204,140,36
+F0133	0490C	489	spirituali.	=	spiritualis	g79-differs(ours a word)	sensu homionis, carnali et spirituali. Duo sensus in homine	1785,2163,146,35	1914,2206,170,38
+F0134	0490D	489	sua	=	sue	g79-differs(ours a word)	interioris quidem sensus bona sua agnoscere. Nam spernit exteriora,	1794,2809,50,21	1925,2851,58,22
+F0135	0491A	491	TIT.	Tiv.	Tir.	a54-differs	et remanent in se. TIT. XXVI. De conceptu et	412,1023,64,29	461,1126,63,28
+F0136	0491A	491	Sapientiae.	Sapientia.	Sapientiee.	a54-differs	De conceptu et partu Sapientiae. Nondum erant abyssi, et	910,1019,154,37	1026,1126,175,37
+F0137	0491B	491	natura	=	nature	g79-differs(ours a word)	a natura. Quae a natura sunt, praecedentem habent causam	617,1347,96,24	685,1440,104,26
+F0138	0491B	491	veniunt	=	venient	g79-differs(ours a word)	a diabolo mala. Aliquando veniunt quae bona videntur et	680,1478,112,28	779,1571,121,27
+F0139	0491C	491	non	=	nou	negative	esse potest. In Babylone non requirit unus alterum; sed	564,1912,53,19	663,1981,57,20
+F0140	0491C	491	non	=	noz	negative	etiam confusionem mundanam inordinatam non relinquit Sapientia divina. Respondent	467,2096,52,21	548,2158,58,21
+F0141	0491D	491	coeli	=	coli	g79-differs(ours a word)	De mysterio in forma coeli et terrae. Qualis terra	888,2864,57,29	1012,2907,69,29
+F0142	0491D	491	terrae.	terra.	terrs.	a54-differs	in forma coeli et terrae. Qualis terra tales et	992,2869,87,23	1140,2912,102,26
+F0143	0492A	491	justitiae.	justitia.	justitio.	a54-differs	De fructu et desiderio justitiae. Beati qui esuriunt et	1787,987,122,37	1960,1126,142,37
+F0144	0492B	491	nostri	=	nostris	g79-differs(ours a word)	esset. Sed misericordia Dei nostri sanctis desideriis indubitatum spopondit	1755,1263,85,28	1902,1394,113,27
+F0145	0492D	491	animae,	anima,	animse,	a54-differs	humani. Quanta est dignitas animae, si corporis gloria tanta	1546,2452,110,34	1693,2506,117,36
+F0146	0492D	491	sine	siue	=	a54-differs	suscipiet, et tunc quoque sine miseria subjectum spiritui sociabitur	1896,2824,61,27	2072,2862,71,29
+F0147	0492D	491	cui	=	eui	g79-differs(ours a word)	spiritui sociabitur ad gloriam, cui nunc in miseria est	1165,2914,43,28	1302,2951,48,28
+F0148	0492D	491	cum	cui	=	a54-differs	non potuit populus loqui cum	1892,3047,63,21	2072,3094,70,23
+F0149	0493A	493	(Eccles.	=	(Eccle.	g79-differs(ours a word)	ceciderit non habet sublevantem (Eccles. IV) Duo sunt, qui	308,1021,113,35	422,1116,114,37
+F0150	0493B	493	solum.	solui.	=	a54-differs	simul esse quam unum solum. TIT. XXXVIII. De divisione	573,1293,99,28	648,1382,109,28
+F0151	0493B	493	unitas	unita	unita	a54-differs+g79-same	ipsum hominem. Iniquitas bene unitas male divisit. Charitas male	310,1615,76,27	356,1697,83,27
+F0152	0493C	493	philosophiae.	=	philosophia.	g79-differs(ours a word)	XXXIX. De triplici operatione philosophiae. Naturalis operatio philosophiae per	901,2130,181,36	991,2186,207,38
+F0153	0493C	493	sensuum	=	sensum	g79-differs(ours a word)	ad singularia sine experimento sensuum infirma: quibus quasi baculo	446,2275,128,21	500,2329,125,21
+F0154	0493C	493	philosophiae	philosophis	=	a54-differs	non valens. Rationalis operatio philosophiae extra sensus est agens	631,2360,176,36	698,2410,200,37
+F0155	0494A	493	exsultatio,	=	exultatio,	g79-differs(ours a word)	similem pariter speculatio et exsultatio, quoniam ab animi qualitate	1773,701,159,36	1926,804,152,35
+F0156	0494A	493	formatur;	formas	=	a54-differs	animi qualitate motus corporis formatur; et constat in alio	1828,746,101,29	1969,848,111,28
+F0157	0494B	493	pusillanime	pusillanimes:	pusillanimes	a54-differs+g79-same	TIT. XLI. Quod prius pusillanime fovendi sunt per consolationem	1491,1297,182,36	1589,1381,210,38
+F0158	0494B	493	coelorum,	=	co:lorum,,	g79-differs(ours a word)	Scriba doctus in regno coelorum, qui profert de thesauro	1555,1413,135,36	1686,1515,155,36
+F0159	0494B	493	vetere	vetera	vetera	a54-differs+g79-same	XIII) Nova sunt consolationes, vetere increpationes. Vetus enim lex	1371,1510,91,23	1496,1607,101,28
+F0160	0494C	493	nova.	novo.	=	a54-differs	severitas loquitur, vetera et nova. Vel ideo sequuntur vetera,	1692,1935,79,21	1846,2018,86,20
+F0161	0494D	493	intelligentiae,	intelligenti,	intelligentize,	a54-differs	Est in sapientia spiritus intelligentiae, certus, suavis, amans bonum,	1560,2481,191,37	1676,2538,222,38
+F0162	0494D	493	VII)	(absent)	(absent)	tei-extra-word(absent in both)	nihil vetat benefacere (Sap. VII) etc. Virtus et veritas	1155,2576,78,37	1253,2627,82,37
+F0163	0495A	495	TIT.	Tiv.	Tir.	a54-differs	vere diligit in cognitione. TIT. XLIV. De duplici amore	349,554,63,29	408,674,63,33
+F0164	0495B	495	affectu	affecti	=	a54-differs	destruitur; sed tamen ex affectu eorum quae pariter amantur,	316,1056,105,30	408,1162,110,30
+F0165	0495B	495	quae	qua	=	a54-differs	tamen ex affectu eorum quae pariter amantur, quia quaedam	544,1063,61,29	650,1171,68,28
+F0166	0495B	495	pravae	prava	=	a54-differs	feno, sine opere peccatum pravae delectationis; in stipula, illicitae	751,1200,89,28	862,1303,101,29
+F0167	0495B	495	illicitae	illicit	illieite	a54-differs	pravae delectationis; in stipula, illicitae culpa cogitationis. Sunt alii	451,1240,99,29	558,1341,111,28
+F0168	0495C	495	quae	«qua	quee	a54-differs	primum erudiri in iis quae manifesta sunt, et exerceri	323,1973,62,29	413,2055,68,30
+F0169	0495D	495	duo,	Quo,	=	a54-differs	et post haec sequuntur duo, gaudium et dolor. De	321,2415,68,31	422,2485,68,35
+F0170	0496B	495	per	uer	=	a54-differs	modici sine difficultate transeamus per arctum; exemplum patientiae, ne	1902,1477,49,20	2081,1585,57,29
+F0171	0496B	495	patientiae,	patienti,	patientiee,	a54-differs	transeamus per arctum; exemplum patientiae, ne deficiamus in longum;	1471,1515,147,36	1630,1622,159,36
+F0172	0496B	495	(Matth.	=	(Matt.	g79-differs(ours a word)	habet ubi caput reclinet (Matth. VIII) exemplum humilitatis dedit	1742,1651,109,36	1953,1755,99,37
+F0173	0496D	495	multa	inulta	=	a54-differs	et gloriam sprevit: et multa alia ad haec pertinentia	1863,2387,83,28	2048,2477,93,28
+F0174	0497B	497	ipsa	=	ipse	g79-differs(ours a word)	Propter hoc etiam in ipsa rerum conditione, primum materiam	440,1192,56,35	519,1277,65,35
+F0175	0497D	497	suum	suam	=	a54-differs	Christi patientia vicerunt, regem suum paupertatis amore et humilitatis	588,2626,78,20	651,2663,88,20
+F0176	0498A	497	nec	=	nsc	negative	homo factus est, qui nec falleretur judicando, nec falleret	1740,827,51,21	1920,930,57,22
+F0177	0498A	497	falleretur	=	fallere.	nonword(g79 reads a word)	factus est, qui nec falleretur judicando, nec falleret miserando.	1811,820,106,29	1991,923,114,30
+F0178	0498B	497	naturae	natura	naturse	a54-differs	sicut particeps factus fuerat naturae nostrae, ita participes vos	1683,1103,104,23	1840,1190,116,29
+F0179	0498B	497	dictum	dictam	diotum	a54-differs	positi estis. Audite quod dictum est: Dominus judicabit fines	1349,1375,102,27	1498,1455,112,28
+F0180	0498B	497	terrae	terra	=	a54-differs	est: Dominus judicabit fines terrae (I Reg. II) Propter	1142,1426,76,23	1263,1503,92,25
+F0181	0498C	497	quae	qua	=	a54-differs	fovent: Prima ad purganda quae putrida sunt; secunda autem	1151,2033,61,28	1261,2086,67,29
+F0182	0498C	497	sunt;	=	eunt;	g79-differs(ours a word)	ad purganda quae putrida sunt; secunda autem ad viva	1355,2027,77,29	1475,2079,84,33
+F0183	0498C	497	sunt	=	eunt	g79-differs(ours a word)	quo exemplum formatur. Hi sunt etiam duo gladii, quos	1876,2161,66,26	2030,2210,71,30
+F0184	0498D	497	qui	qué	=	a54-differs	dicere potuit: Plures sunt qui nobiscum sunt quam qui	1907,2863,51,36	2049,2908,52,42
+F0185	0499A	499	(Matth.	(Math.	=	a54-differs	meis fecistis, mihi fecistis (Matth. XXV) Ergo in Christiano	532,772,110,36	629,869,121,35
+F0186	0499B	499	non	nom	=	a54-differs	lupo, quia de ovibus non curatis. Saltem si lac	695,1198,54,21	800,1280,60,20
+F0187	0499B	499	pretium	prelium	=	a54-differs	non solum mercenarii pastores pretium pro custodia quaeritis, sed	646,1421,118,35	753,1497,128,36
+F0188	0499C	499	gloriatio	=	gloria'	g79-differs(ours a word)	VI.) In cruce Christi gloriatio est; in cruce dextri	990,2210,125,36	1132,2263,113,37
+F0189	0499D	499	poenam	=	po»nam	g79-differs(ours a word)	latro, culpam humiliter agnosceres, poenam patienter sustineres, veniam devote	677,2904,109,28	1010,2938,118,29
+F0190	0500B	499	malum	malui	=	a54-differs	pateretur. Nunc autem primum malum ejus factum est, ut	1399,1281,98,27	1547,1360,91,47
+F0191	0500B	499	illud	iud	=	a54-differs	egestatem illius patiatur, ut illud non habeat; deinde secundum	1592,1326,63,29	1754,1411,71,29
+F0192	0500D	499	fine	(Ine	flne	a54-differs	aperietur deorsum, ut sine fine cadat et ad finem	1625,2937,53,28	1796,2975,58,29
+F0193	0501B	501	angustiae.	angusti.	angustis.	a54-differs	nec recedit in tempore angustiae. Et si durum videatur	946,1171,139,34	1059,1258,159,36
+F0194	0501B	501	mel	=	uel	g79-differs(ours a word)	et haereditas mea super mel et favum (Eccli. XXIV)	1000,1450,49,28	453,1569,61,28
+F0195	0501C	501	veniae	veni:	veni:	a54-differs+g79-same	quarta, quae ex fiducia veniae ad gratiarum actionem mentem	406,1938,85,28	502,2019,95,28
+F0196	0502A	501	viae	vix	=	a54-differs	autem redeuntibus ad vitam viae demonstrantur, pro una multae,	1475,380,50,28	1624,503,57,28
+F0197	0502A	501	Sic	Sit	=	a54-differs	longae, pro levi laboriosae. Sic enim dignum fuit ut	1879,423,47,29	2061,548,51,29
+F0198	0502B	501	viae,	vis,	=	a54-differs	in Evangelio. Duae sunt viae, una lata ad perditionem,	1344,1630,61,33	1486,1703,68,34
+F0199	0502C	501	quae	qua	=	a54-differs	In omni enim genere quae pretiosa sunt, rara sunt,	1445,1774,60,28	1589,1845,67,28
+F0200	0502C	501	quae	qui	=	a54-differs	pretiosa sunt, rara sunt, quae vilia sunt, numero abundant.	1135,1822,61,27	1275,1891,68,29
+F0201	0502C	501	Duae	Du:	Duse	a54-differs	stringere ad regulam aequitatis. Duae ergo viae sunt, una	1434,1951,62,27	1597,2016,71,27
+F0202	0502D	501	secundum	eundum	=	a54-differs	facientis, est potestatis. Justitia secundum meritum patientis, est aequitatis.	1133,2825,117,28	2060,2820,53,21
+F0203	0503A	503	peccatorem,	peccato-	torem,	a54-differs	Cum ergo Deus punit peccatorem, juste facit, quia ejus	996,368,124,30	375,542,107,34
+F0204	0503A	503	justitia	=	justitie	g79-differs(ours a word)	vero justificatur, justus est justitia quam accipit; sed non	622,824,106,35	846,938,118,37
+F0205	0503B	503	solam	=	solem	g79-differs(ours a word)	sine justitia sua per solam gratiam justitiam accipit. TIT.	901,1058,87,28	449,1206,96,30
+F0206	0503B	503	quae	qua	=	a54-differs	et dici exercitia virtutum, quae vitam operantis aedificant. TIT.	733,1572,60,28	970,1656,68,29
+F0207	0503C	503	quae	qua»	quie	a54-differs	sternitur propter filias Jerusalem, quae teneris et infirmis proposita	593,2222,61,28	682,2285,69,29
+F0208	0503D	503	congrue	=	congruo	g79-differs(ours a word)	currus per terram trahitur, congrue per currum cor terrenis	606,2754,119,31	681,2817,134,30
+F0209	0504B	503	Salomonis	+(49)	+(49)	plate-has-words-TEI-lacks	ferculo et lectulo Salomonis Ferculum Salomonis est cor		
+F0210	0504C	503	quae	qua	qute	a54-differs	sternitur propter filias Jerusalem, quae teneris et infirmis proposita	1719,1755,60,28	1286,1888,67,29
+F0211	0504C	503	TIT.	Tiv.	(absent)	a54-differs	ad ferculum Salomonis pertineas. TIT. LXIII. De quatuor modis	1170,1981,62,28	1684,2010,164,37
+F0212	0504C	503	totum	=	totam	g79-differs(ours a word)	gratia: ne, si natura totum posset, gratia non quaereretur;	1502,2385,86,23	1643,2457,93,27
+F0213	0504D	503	Creatoris	Crea-	Crea-	a54-differs+g79-same	tres in creatura divinitatem Creatoris	1877,2974,86,29	2045,3029,87,27
+F0214	0505B	505	humilia	=	milia	g79-differs(ours a word)	in altero autem, quam humilia de nobis sentire debeamus.	400,1711,109,28	360,1806,87,29
+F0215	0505C	505	sensum,	sensui,	(absent)	a54-differs	secunda de littera ad sensum, tertia in sensu. TIT.	306,1947,118,25	959,1986,97,27
+F0216	0505C	505	TIT.	Tis.	(absent)	a54-differs	sensum, tertia in sensu. TIT. LXVI. De tribus gradibus	422,1984,62,30	569,2038,103,20
+F0217	0505C	505	quae	qui	(absent)	a54-differs	solam eligere; secundus, ea quae electa sunt per rationem	308,2132,58,27	1021,2181,34,20
+F0218	0505C	505	quae	qu»	(absent)	a54-differs	per rationem approbare; tertius, quae approbata sunt per puritatem	307,2179,59,27	939,2218,114,34
+F0219	0505C	505	electionem	electio.	electiount.	a54-differs	autem primum per pietatem electionem faciunt. Postea ex ratione	979,2353,109,28	934,2440,119,29
+F0220	0505D	505	Sic	=	Sie	g79-differs(ours a word)	cognitionis, tertii rationis assertionem. Sic per tempora crevit fides.	741,2718,46,29	673,2794,48,28
+F0221	0505D	505	eadem	=	eandem	g79-differs(ours a word)	quem vero et quodammodo eadem salus implenda ac perficienda	523,2861,93,27	446,2926,104,29
+F0222	0506C	505	quae	qua	=	a54-differs	est, non novit ea quae intus aguntur. Foris canes	1771,2312,61,28	1788,2492,67,29
+F0223	0507A	507	charitate,	claritate,	=	a54-differs	pergens ad stabilimentum. Sursum charitate, deorsum humilitate. Ad consilium	397,924,143,33	840,1114,152,35
+F0224	0507C	507	sic	=	sie	g79-differs(ours a word)	sic gloriari potest? quis sic humiliari? Usque ad infimum	1063,2305,41,29	1111,2456,44,27
+F0225	0507D	507	animae	anima	animswe	a54-differs	cognoscendae veritatis intantum naturale animae est, ut, quantumlibet sit	428,2767,98,27	558,2919,107,29
+F0226	0507D	507	etiam	eam	=	a54-differs	quaeritur. Nemo falli vult, etiam si quisque fallere velit:	892,2952,80,28	888,3097,93,35
+F0227	0508A	507	non	mon	=	a54-differs	et non bonum. Propterea non inveniunt verum bonum. Alius	1150,515,54,21	1995,676,60,20
+F0228	0508A	507	sic	=	sie	g79-differs(ours a word)	et verum est quod sic laedi potest. Sed verum	1696,695,40,28	1602,889,45,27
+F0229	0508B	507	hi	li	=	a54-differs	quia verum est. Et hi recte quidem diriguntur quia	1404,1380,28,28	2133,1467,23,27
+F0230	0508D	507	charitate,	claritate,	=	a54-differs	inclinat ad precem. Magna charitate, magna necessitate, magna utilitate.	1289,2717,155,33	1898,2769,154,34
+F0231	0508D	507	Magnan	=	Magna	nonword(g79 reads a word)	qua tantum diligitur impius. Magnan ecessitate, qua alitur, non	1281,2808,114,37	1772,2859,108,37
+F0232	0508D	507	ecessitate,	=	necessitate,	nonword(g79 reads a word)	tantum diligitur impius. Magnan ecessitate, qua alitur, non salvatur	1409,2808,221,34	1904,2858,191,34
+F0233	0508D	507	respiratione,	(absent)	(absent)	nonword	LXXIV. De magna peccatoris respiratione, et dubiorum circa conscientiam	1251,3049,114,29	1429,3091,129,29
+F0234	0508D	507	dubiorum	(absent)	(absent)	nonword	magna peccatoris respiratione, et dubiorum circa conscientiam decisione.	1251,3049,114,29	1429,3091,129,29
+F0235	0509A	509	equidem,	=	quidem,	g79-differs(ours a word)	tua non habes. Recte equidem, charissime, moveris, imperfectum tuum	421,610,123,37	361,747,132,37
+F0236	0509A	509	moveris,	=	noveris	nonword(g79 reads a word)	habes. Recte equidem, charissime, moveris, imperfectum tuum considerans. Justus	810,610,138,32	725,748,120,28
+F0237	0509B	509	quidem	=	idem	g79-differs(ours a word)	doles, reminisci. Et haec quidem tanto magis tibi fiunt	391,1612,107,35	360,1731,79,29
+F0238	0509C	509	patiatur.	=	patietur.	g79-differs(ours a word)	ut non intelligat quid patiatur. Et tamen post haec	780,2073,127,33	654,2181,136,36
+F0239	0509C	509	haec	hic	(absent)	a54-differs	patiatur. Et tamen post haec omnia adhuc vivit misericordia	385,2115,56,27	990,2182,68,35
+F0240	0509C	509	aeterna,	"""terna"	swterna,	a54-differs	omnia adhuc vivit misericordia aeterna, cui ille clamavit: Ab	952,2123,127,31	869,2227,124,34
+F0241	0509D	509	scientiam.	scientia.	(absent)	a54-differs	culpam, nec illuminatus per scientiam. Ipsi enim confiteor culpam	374,2480,151,28	1006,2544,53,29
+F0242	0509D	509	pietatis	=	etatis	g79-differs(ours a word)	misericordiam implorans, ut manu pietatis suae tergat maculas ignorantiae	396,2664,109,33	358,2757,86,28
+F0243	0509D	509	suae	su:	suce	a54-differs	implorans, ut manu pietatis suae tergat maculas ignorantiae meae;	519,2672,54,20	459,2766,63,19
+F0244	0510B	509	LXXVI)	=	xxvi).	g79-differs(ours a word)	non sum locutus (Psal. LXXVI) Non est mirum si	1803,1384,109,36	1843,1484,111,36
+F0245	0510B	509	sit	ait	=	a54-differs	LXXV. Quod sacra Scriptura sit cathedra Cathedra doctoris sacra	1694,1754,35,27	1725,1858,42,28
+F0246	0510C	509	quae	qua	=	a54-differs	pars cathedrae contemplatio est, quae latet in abscondito; anterior	1849,1944,61,28	1884,2055,67,28
+F0247	0510C	509	quae	qua	=	a54-differs	Postea ex his duobus quae in occulto contemplationis sunt,	1850,2354,62,29	1825,2456,67,28
+F0248	0510D	509	quae	qui	quse	a54-differs	anteproponatur. Unde et ea quae retrorsum consistunt, pistillia in	1183,2762,60,28	1172,2854,67,29
+F0249	0511A	511	Attingit	=	Attingi!	g79-differs(ours a word)	malitiam. Sapientia vincit malitiam. Attingit ergo a fine usque	779,925,110,35	925,1044,133,37
+F0250	0511C	511	pejus.	prjus.	=	a54-differs	deficiens atque decrescens in pejus. Qui sunt gaudium vanitatis,	854,1751,85,36	1015,1847,98,36
+F0251	0511D	511	quae	qui	quie	a54-differs	animam intro redire compellit; quae tamen ex ipso quod	614,2402,60,28	745,2479,67,28
+F0252	0512A	511	ligat,	=	liget,	g79-differs(ours a word)	consolationis componit, dolor exercitationis ligat, gaudium felicitatis sanat. Fit	1360,651,75,36	1563,780,86,36
+F0253	0512A	511	LXXVIII.	=	LXXVII.	g79-differs(ours a word)	in dolorem confusionis. TIT. LXXVIII. De sex modis operandi.	1324,971,136,29	1495,1088,163,31
+F0254	0512B	511	Primum	Primus	=	a54-differs	Sextum tantummodo malum est. Primum et secundum, et tertium	1772,1614,118,29	1987,1712,131,29
+F0255	0512C	511	non	nou	=	negative	hi hoc vere incrementum non esse, in quo neque	1364,2169,52,20	1552,2255,59,20
+F0256	0512C	511	videatur,	=	videntur,	g79-differs(ours a word)	fuerunt, sed forte impossibile videatur, ut de una simplici	1485,2300,139,30	1691,2380,145,34
+F0257	0512D	511	nec	=	ncc	negative	quia quod simplex est, nec minus esse quam est,	1522,2399,51,20	1731,2478,54,19
+F0258	0513A	513	Neque	=	Noque	negative	et vini substantia fuit? Neque haec corpori Christi extrinsecus	769,752,92,36	750,868,103,36
+F0259	0513B	513	Haec	Hac	Heec	a54-differs	veraciter fieri nullatenus dubitandum. Haec itaque opera tria ad	1010,1122,63,29	1010,1221,73,30
+F0260	0513C	513	creatura	=	iura	g79-differs(ours a word)	se non potest, in creatura non vult. Angelus et	807,1723,126,26	360,1841,66,34
+F0261	0513C	513	non	=	von	negative	vult, aliquando potest et non vult, nunquam vult, et	942,1819,53,21	535,1943,59,20
+F0262	0513C	513	Sic	=	Sie	g79-differs(ours a word)	sed quantum ad justitiam. Sic in Genesi Deus sex	450,1952,46,28	864,2023,50,29
+F0263	0513C	513	LXXIX.	=	CXIX.	g79-differs(ours a word)	per tria dilatatur. TIT. LXXIX. De fuga a vitiis	378,2322,117,30	360,2406,100,30
+F0264	0514A	513	prospera	=	prospere	g79-differs(ours a word)	et exardescat quod calet; prospera et adversa fugimus, quando	1838,390,64,28	1905,568,72,28
+F0265	0514A	513	nec	=	neo	negative	per cupiditatem timentes dissolvi, nec in ea quae cruciant	1118,525,50,21	1137,698,55,21
+F0266	0514A	513	quae	=	eaque	g79-differs(ours a word)	dissolvi, nec in ea quae cruciant jactamur praesumptione frangi	1298,525,60,28	1241,698,109,29
+F0267	0514B	513	illic	=	illuc	g79-differs(ours a word)	non poteris. Sequentur enim illic retributione quae hic delectatione	1716,1259,55,29	1759,1400,72,28
+F0268	0514B	513	quae	qua	quie	a54-differs	Sequentur enim illic retributione quae hic delectatione committuntur. Propterea	1210,1313,60,28	1232,1452,68,28
+F0269	0514B	513	consolationem.	=	consolatione:	g79-differs(ours a word)	deficias in via, audi consolationem. Panes tibi offerentur. Reficieris,	1123,1400,221,29	1138,1533,246,30
+F0270	0514B	513	deficias.	delicias.	delicias.	a54-differs+g79-same	tibi offerentur. Reficieris, ne deficias. Nec exspectabis in fine	1124,1447,118,28	1137,1578,133,30
+F0271	0514B	513	fine	=	line	g79-differs(ours a word)	deficias. Nec exspectabis in fine viae sed occurrent tibi	1556,1445,53,28	1610,1578,58,28
+F0272	0514B	513	deficias	delicias	difleias	a54-differs	sed occurrent tibi ne deficias in via. Habitantes terram	1250,1491,110,29	1276,1621,115,31
+F0273	0514C	513	non	=	gon	negative	cor hominis confirmat, quia non in solo pane vivit	1498,1917,51,20	1528,2030,57,22
+F0274	0514C	513	litterae,	=	littera,	g79-differs(ours a word)	vilitatem praetendunt in specie litterae, sed dulcedinem servant in	1672,2365,107,62	1723,2470,117,36
+F0275	0514D	513	intelligentiae,	intelligentis,	=	a54-differs	servant in profunditate spiritualis intelligentiae, hic est panis sub	1818,2414,101,29	1874,2516,108,29
+F0276	0514D	513	luce	=	lucet	g79-differs(ours a word)	sed parum videt in luce contemplationis. Rachel quae interpretatur	1335,2993,59,28	1357,3050,79,30
+F0277	0515A	515	vitis	=	vilis	g79-differs(ours a word)	contemplatione. In his duabus vitis quasi quaedam contentio est	417,476,61,28	531,594,69,27
+F0278	0515A	515	animae	anima	=	a54-differs	quasi quaedam contentio est animae sanctae alternatim nitentis ad	1018,468,98,28	1171,595,107,28
+F0279	0515A	515	sapientiae.	sapientiam.	sapientis	a54-differs	et actio pro amplexu sapientiae. Qui in contemplatione est	966,651,148,36	1125,773,155,36
+F0280	0515B	515	cinis,	(absent)	(absent)	tei-extra-word(absent in both)	omnia quid fuerunt nisi cinis, indicia corruptionis, signa mortalitatis?	1069,1450,53,28	1216,1530,60,27
+F0281	0515D	515	aeternae	terni	=	a54-differs	qui in suavitate dulcedinis aeternae requiescunt. De pauperibus dictum	959,2575,107,23	1077,2608,120,26
+F0282	0515D	515	filii	lilii	=	a54-differs	multo magis servi, et filii qui pro merito boni	585,2758,46,28	690,2786,52,28
+F0283	0515D	515	Filiis	=	Filii	g79-differs(ours a word)	reficiat per formam fidei. Filiis proponitur panis triticeus, ut	343,2985,78,29	430,3009,66,30
+F0284	0515D	515	consolationem,	consolatio[	consolatio-	a54-differs+g79-same	incitamentum dilectionis, pauperes ad consolationem, servos ad corroborationem, filios	969,3033,164,30	1083,3061,182,29
+F0285	0516A	515	quae	qua	qua	a54-differs+g79-same	et exemplum. De Jerusalem quae descendit de coelo; de	1377,811,58,27	1546,931,65,29
+F0286	0516B	515	oblatum	oblatam	=	a54-differs	Remedium in eo quod oblatum est ad redemptionem; exemplum,	1733,1118,117,28	1914,1217,132,28
+F0287	0516B	515	factum	=	faetum	g79-differs(ours a word)	remedium in eo quod factum est. exemplum in eo	1782,1207,100,29	2063,1306,100,28
+F0288	0516B	515	coelo	=	collo	g79-differs(ours a word)	Jerusalem novam, descendentem de coelo (Apoc. XXI) De coelo	1330,1391,64,28	1522,1486,73,28
+F0289	0516B	515	(Rom.	=	(Hom.	g79-differs(ours a word)	Induimini Dominum Jesum Christum (Rom. XIII) formam igitur, id	1320,1573,86,36	1498,1666,94,35
+F0290	0516D	515	quia	qu'a	=	a54-differs	annorum in Jerusalem ascendit, quia post perfectionem operis et	1329,3035,63,35	1472,3102,70,37
+F0291	0517A	517	contemplationis	=	contemplationi	g79-differs(ours a word)	virtutem charitatis, ad pacem contemplationis proficit. Parentes Jesu ab	863,373,253,37	830,528,239,36
+F0292	0517A	517	redeunt,	=	eunt,	g79-differs(ours a word)	Jerusalem itinere unius diei redeunt, quia sensus carnis, qui	380,469,125,33	361,621,80,33
+F0293	0517A	517	operis	=	eris	g79-differs(ours a word)	qui per exercitium boni operis internam veritatem nutrivit, per	386,515,90,35	361,665,62,27
+F0294	0517A	517	ille	je	(absent)	a54-differs	potuit promereri. Hic est ille unus dies, in quo	301,744,53,29	1028,841,46,26
+F0295	0517A	517	peccati	peccaüi	(absent)	a54-differs	in ea nunquam sine peccati macula consistit. Non enim	299,928,112,35	1008,1016,66,27
+F0296	0517B	517	triduum	=	iduum	g79-differs(ours a word)	a contemplatione aeternorum. Post triduum Jesus in templo invenitur,	1039,1163,49,24	360,1328,99,29
+F0297	0517C	517	hydriae	hydria	=	a54-differs	animae ad Deum. Sex hydriae sex sunt aetates in	712,1788,101,36	795,1906,112,36
+F0298	0517C	517	infantia,	infamia,	=	a54-differs	senectus. Prima, id est infantia, quasi quodam diluvio lubricae	351,2202,124,34	360,2308,127,35
+F0299	0517D	517	dividitur	dividi-	(absent)	a54-differs	erigitur, et per concupiscentiam dividitur et dispergitur. Tertia, id	982,2391,97,28	763,2485,270,35
+F0300	0517D	517	subjicitur	=	itur	g79-differs(ours a word)	servire jam cogitur, et subjicitur regimini, ut per timorem	851,2575,144,36	360,2711,58,28
+F0301	0517D	517	est	idest	=	a54-differs	divinum discat. Quinta, id est virilis aetas, post timorem	292,2665,81,28	621,2755,46,26
+F0302	0517D	517	obrutum	=	obruit.	g79-differs(ours a word)	humanum genus primo diluvio obrutum est. Secundo, in aedificatione	684,2805,126,28	999,2886,93,28
+F0303	0517D	517	divisione	=	die	g79-differs(ours a word)	aedificatione elatum et in divisione linguarum dispersum. Tertio, in	660,2850,132,28	1045,2930,48,29
+F0304	0518A	517	Quae	Quas	Quse	a54-differs	deficiunt, divinae consolationes succedunt. Quae quidem ministrantibus minus saporis	1384,921,66,34	1227,1104,72,34
+F0305	0518D	517	virtus	tus	virius	a54-differs	natura erat, voluntas spiritus virtus erat. Ideo voluntas Patris	1125,3038,43,24	1916,3067,63,29
+F0306	0519A	519	carnis	=	carni	g79-differs(ours a word)	carnis dirigebatur, voluntas spiritus coronabatur.	353,380,92,29	512,513,83,28
+F0307	0519C	519	qua	=	que	g79-differs(ours a word)	possumus qua venit, sequamur qua praecessit, ut adipisci mereamur	479,1961,54,27	606,2050,53,29
+F0308	0519D	519	coelis	=	collis	g79-differs(ours a word)	noster, qui es in coelis (Matth. VI) TIT. LXXXVII.	676,2614,74,27	720,2684,85,29
+F0309	0520C	519	nos,	uos,	=	a54-differs	tunc ipsum poenitet super nos, ne ad bonum, ad	1215,1812,61,27	1399,1952,67,27
+F0310	0520C	519	fuit.	luit.	=	a54-differs	et bene incedentis amor fuit. Sunt enim tria quaedam	1881,2321,61,27	2100,2438,65,28
+F0311	0520C	519	quaedam	quadam	=	a54-differs	fuit. Sunt enim tria quaedam genera rerum, unum a	1429,2361,121,35	1609,2481,136,36
+F0312	0520D	519	quae	qui	qu&	a54-differs	conditionem provectorum. Prima amantur quae facta sunt, sed quasi	1307,2505,61,28	1485,2622,67,28
+F0313	0520D	519	non	mon	=	a54-differs	sunt, sed quasi corde non amantur, quia postea mala	1889,2513,54,19	2105,2625,60,20
+F0314	0520D	519	tantum	=	tantam	g79-differs(ours a word)	Creatoris fuit, quoniam in tantum homo ab ipso dilectus	1519,2875,103,24	1804,2977,114,27
+F0315	0521A	521	quae	=	qua	g79-differs(ours a word)	incautus fuit, ut faceret quae facienda non erant, ut	348,484,60,28	511,612,67,27
+F0316	0521A	521	poeniientia	peeniieutia	poenitentia	a54-differs	sciendum est quod sicut poeniientia Dei non est mutata	866,567,157,35	1095,690,91,36
+F0317	0521B	521	loquimur,	loquitur,	=	a54-differs	scientibus enim legem Dei loquimur, sermo noster ad vos	361,1116,154,35	426,1224,159,36
+F0318	0521C	521	quae	qu:	qua	a54-differs	illa et dilecta illa quae dilectum noverat, et experta	716,2228,59,28	784,2301,66,28
+F0319	0521C	521	myrrhae	=	myrrha	g79-differs(ours a word)	et experta dicebat: Fasciculus myrrhae dilectus meus mihi (Cant.	741,2267,112,36	838,2338,133,36
+F0320	0521D	521	non	mon	=	a54-differs	secundum carnem cognovistis jam non cognoscitis, quia transitorium est	377,3016,53,20	452,3060,61,21
+F0321	0522C	521	emim	=	enim	nonword(g79 reads a word)	proximus et amicus. Erat emim tunc in Ur Chaldaeorum,	1565,1945,82,27	1637,2025,81,28
+F0322	0522D	521	quae	qui	quee	a54-differs	terra exire est, ea quae foris possidentur, terrena bona	1207,2415,61,28	1306,2478,67,28
+F0323	0522D	521	orta	=	orto	g79-differs(ours a word)	in nobis et nobiscum orta sunt, vitiis abrenuntiare. De	1278,2503,60,24	1341,2561,65,27
+F0324	0522D	521	gratiae.	gratis.	=	a54-differs	irae, Deus in filiis gratiae. Quando ergo in Ur	1392,2912,107,36	1363,2960,114,38
+F0325	0522D	521	in	án	NN	a54-differs	Beor, quod dicitur habitantis in	1909,3040,31,28	1886,3147,46,32
+F0326	0523A	523	quae	=	qua	g79-differs(ours a word)	requiescit, quia sapiunt ea quae sunt carnis, et ambulant	538,480,59,28	773,607,63,28
+F0327	0523A	523	relinquere.	=	quere.	g79-differs(ours a word)	et desideria ejus mala relinquere. Hoc est enim de	938,606,162,35	428,783,103,30
+F0328	0523B	523	corporis	=	corpus	g79-differs(ours a word)	videretur, sed quod sensu corporis perciperetur, non esset; et	983,1346,123,36	1037,1445,109,28
+F0329	0523B	523	absentiae	absenti»	absentize	a54-differs	sensu carnis perpetuum opprobrium absentiae Creatoris, et esset in	765,1441,129,27	783,1527,144,27
+F0330	0523B	523	Ne	(absent)	(absent)	negative	attingens ad Creatorem suum. Ne igitur sensus carnis in	771,1530,130,30	884,1623,97,20
+F0331	0523B	523	Creator	=	Creatoris	g79-differs(ours a word)	VII) si nunquam ad Creator is sui contemplationem admitteretur,	780,1669,114,28	1068,1748,149,29
+F0332	0523C	523	quae	qua	quce	a54-differs	admitteretur, assumpsit Creator carnem; quae a sensu carnis in	315,1770,183,29	626,1847,66,27
+F0333	0523C	523	inveniret	=	veniret	g79-differs(ours a word)	et ingrederetur, et pascua inveniret (Joan X) Pascua foris	980,1899,126,27	425,2015,118,28
+F0334	0523C	523	foris	furis	=	a54-differs	inveniret (Joan X) Pascua foris in carne Salvatoris, pascua	594,1946,68,29	859,2015,74,28
+F0335	0523C	523	animae.	anima.	animo.	a54-differs	XCII. De duplici vita animae. Duplex est vita animae:	857,2147,105,27	998,2219,115,28
+F0336	0523C	523	animae:	anima:	animse	a54-differs	animae. Duplex est vita animae: alia, qua vivit in	613,2206,118,28	721,2282,106,28
+F0337	0523C	523	nisi	uisi	=	negative	doloris. Nec dolor est, nisi ubi gaudium fuit et	911,2345,50,27	1058,2416,59,27
+F0338	0523D	523	Cum	Cui	=	a54-differs	sensum doloris non habent. Cum autem mortuus fuerit sensus	928,2805,67,28	1071,2859,74,29
+F0339	0524A	523	contra	=	contre	g79-differs(ours a word)	Arguam te, et statuam contra faciem tuam (Psal. XLIX)	1237,429,89,21	1406,553,104,26
+F0340	0524A	523	meditatio;	latio;	=	a54-differs	(Judic. I) Ad conscientiam meditatio; ad famam praedicatio. Ad	1153,884,82,34	2065,965,86,28
+F0341	0524B	523	cognoscendae	cognoscenda	cognoscenda	a54-differs+g79-same	tempore otii primum lectio cognoscendae veritatis et exercendae virtutis	1157,1166,194,35	1318,1277,219,37
+F0342	0524B	523	coepit	cupit	ccpit	a54-differs	sicut scriptum est: Quae coepit Jesus facere et docere	1308,1351,76,34	1478,1455,87,37
+F0343	0524C	523	Sic	=	Sie	g79-differs(ours a word)	jam prorsus non sit. Sic prius studio nostro, cooperante	1158,1959,45,28	1313,2050,50,28
+F0344	0524C	523	TIT.	Tiv.	Tiv.	a54-differs+g79-same	et ipsa destruatur mortalitas. TIT. XCV. De tribus locis	1194,2152,62,29	1313,2236,62,28
+F0345	0524D	523	non	nou	=	negative	caedimur. In deserto esurimus; non tamen flagellamur. In terra	1656,2482,53,19	1839,2556,59,19
+F0346	0524D	523	conversatione	conversa-	conversa-	a54-differs+g79-same	saeculari confusio est, in conversatione	1807,3033,144,23	1990,3088,163,24
+F0347	0525A	525	requietio.	=	requie-	nonword(g79 reads a word)	est, in vita coelesti requietio. In carne peccatum, in	1015,374,107,36	1061,493,115,37
+F0348	0525A	525	non	nox.	=	a54-differs	Dominum, qui dixit: Dominum non cognovit et Israel non	563,841,52,19	813,944,58,21
+F0349	0525B	525	bonae	bon:	(absent)	a54-differs	In deserto sunt delectationes bonae et paucae, non tamen	608,1666,78,27	1025,1737,167,28
+F0350	0525B	525	paucae,	pauci,	boneeetpaucee,	a54-differs	sunt delectationes bonae et paucae, non tamen nullae. In	736,1674,102,28	417,1783,241,35
+F0351	0525C	525	multae,	multi,	(absent)	a54-differs	delectationes, et bonae, et multae, et solae. TIT. XCVI.	323,1754,102,34	1068,1829,30,26
+F0352	0525C	525	solae.	sola.	soles.	a54-differs	bonae, et multae, et solae. TIT. XCVI. De duobus	476,1757,75,28	1105,1827,84,28
+F0353	0525D	525	(Rom.	=	(Hom.	g79-differs(ours a word)	cum plenitudo gentium intraverit (Rom. XII) tunc et Judaea	1012,2917,88,37	458,2984,94,36
+F0354	0526A	525	intrat,	=	intret,	g79-differs(ours a word)	renuit. Petrus autem prius intrat, postea linteamina conspicit, quia	1584,466,95,34	1964,584,103,36
+F0355	0526A	525	Haec,	Hac,	Hsec	a54-differs	ad intelligentiam prophetarum pervenit. Haec, frater, breviter explanata ad	1208,647,77,34	1276,761,73,27
+F0356	0526A	525	nisi	uisi	=	negative	praesens tibi sufficere crederem, nisi aliud aliquid adhuc quod	1475,695,51,27	1578,803,60,28
+F0357	0526B	525	suae	su:&	suse	a54-differs	perpeti per considerationem infirmitatis suae quodammodo tardatur, ut non	1355,1622,56,20	1439,1700,65,20
+F0358	0527A	527	vis,	sis,	=	a54-differs	negligentem scriptorem habere non vis, aequum tibi videtur ut	307,509,54,34	389,631,58,36
+F0359	0527B	527	significari	=	signi-	g79-differs(ours a word)	est Petrum, consilium mentis significari asserui; et tamen causam,	883,1057,147,36	1127,1158,98,36
+F0360	0527D	527	non	nou	=	negative	quia in praesenti tractatione non agitur qualis Petrus in	923,2623,53,20	503,2721,59,20
+F0361	0527D	527	mecum	cum	cum	a54-differs+g79-same	tuae, qui nemine lacessente mecum litigo, et quasi qui	1146,373,61,20	1285,492,67,21
+F0362	0528A	527	delexit,	=	dilexit,	nonword(g79 reads a word)	Petrus, qui amplius Christum delexit, minus a Christo dilectus	1885,593,50,28	1998,707,117,36
+F0363	0528A	527	manare	mare	=	a54-differs	unde fons hujus quaestionis manare videtur, inspicerem, non inveni	1147,786,67,21	1999,847,119,21
+F0364	0528A	527	his	=	lis	g79-differs(ours a word)	Joannis, diligis me plus his (Joan. XXI) non affirmando,	1786,965,41,27	1282,1105,49,27
+F0365	0528B	527	tu	iu	=	a54-differs	fuit, cum interrogaretur: Domine, tu scis quia amo te	1529,1103,27,23	1817,1195,29,25
+F0366	0528B	527	querel	querela	querela	a54-differs+g79-same	meruit? Nonne ista est querel a illorum qui in	1204,1696,113,35	1348,1771,121,36
+F0367	0528C	527	paterfamilias	=	familias	g79-differs(ours a word)	(Matth. XX.) Sed quid paterfamilias uni illorum, et in	1149,1877,194,37	1386,1950,126,27
+F0368	0528C	527	Non	(absent)	Nou	negative	facere sicut et tibi. Non licet mihi facere quod	1152,2063,57,28	1371,2128,67,28
+F0369	0528C	527	non	mon	=	a54-differs	minus me diligis. Nunquid non recte Dominus ista dicenti	1298,2346,53,20	1459,2403,59,19
+F0370	0528D	527	quam	plusquam	=	a54-differs	Volo huic facere plus quam tibi. Nunquid non licet	1594,2522,150,36	1874,2581,88,28
+F0371	0528D	527	Nunquid	=	Numquid	g79-differs(ours a word)	facere plus quam tibi. Nunquid non licet mihi facere,	1849,2523,79,28	2049,2570,88,31
+F0372	0528D	527	tuam	(iam	=	a54-differs	suscipe, ut scias mentem tuam in nullam affirmationem praecipitem	1676,2805,74,22	1891,2842,79,25
+F0373	0529A	529	tenerius,	tene	(absent)	a54-differs	Joanne castitas laudabatur. Joannes tenerius, et Petrus constantius diligebat.	326,736,63,24	968,799,132,28
+F0374	0529A	529	justitiam	justi	cognosjustitiam	a54-differs	usque Galgalam, ut cognosceres justitiam Domini (Mich. VI) Balac	1038,961,80,35	971,1082,124,27
+F0375	0529B	529	tamen	=	famen	g79-differs(ours a word)	cui benedixerat Deus, cum tamen prophetae maledictio in benedictionem	1029,1240,89,24	447,1383,95,26
+F0376	0529B	529	vocati	=	vocali	g79-differs(ours a word)	his qui secundum propositum vocati sunt sancti (Rom. VIII)	332,1510,86,26	535,1604,94,27
+F0377	0529B	529	(Rom.	(Hom.	([tom.	a54-differs	propositum vocati sunt sancti (Rom. VIII) Propheta ergo iniquus	602,1510,92,36	839,1605,95,35
+F0378	0529B	529	Dei	De:	(absent)	a54-differs	iniquus maledicere volens populo Dei ad benedicendum licet invitus	335,1600,46,28	980,1650,108,36
+F0379	0529C	529	ei	«i	'ia	a54-differs	Dominus, et priora beneficia ei ad memoriam revocat, dicens:	482,1785,25,28	360,1870,34,28
+F0380	0529C	529	quae	qua	=	a54-differs	Christiane, ne unquam eorum quae tibi impensa sunt bonorum	756,2436,61,28	559,2501,67,27
+F0381	0529D	529	suis	=	iis	g79-differs(ours a word)	etiam metuens ne forte suis viribus ad subversionem tui	611,2752,57,27	360,2802,38,29
+F0382	0530A	529	Non	Nou.	Nou	negative	Satana (I Cor. II) Non enim ignoramus cogitationes ejus.	1418,640,59,28	1579,761,66,28
+F0383	0530B	529	quos	=	quod	g79-differs(ours a word)	eis tantummodo requiem invenit quos concupiscentiae carnalis affectus a	1517,1197,69,27	1625,1292,79,40
+F0384	0530B	529	quam	=	per,quam	g79-differs(ours a word)	desudat, voluptas vero per quam acquisitis immoderate atque illicite	1774,1749,80,28	1813,1826,164,36
+F0385	0530C	529	cognoceres	=	cognosceres	nonword(g79 reads a word)	enim quod sequitur, ut cognoceres justitiam sive misericordiam Domini.	1916,2254,45,20	1254,2367,198,28
+F0386	0530D	529	nisi	uisi	=	negative	quid tibi jam restat, nisi ut gratias agas et	1670,2475,51,27	1851,2537,60,28
+F0387	0530D	529	dedero	de-	(absent)	a54-differs	Sed fortasse satisfaciam, si dedero	1917,3069,51,31	2050,3243,14,27
+F0388	0531B	531	neque	=	utnequein	negative	Sic tamen offer, ut neque in discretione munerum unitatem	543,1142,88,27	1053,1237,169,37
+F0389	0531B	531	neque	=	meque	negative	munerum unitatem trinitatis dividas, neque in participatione donorum, trinitatem	676,1187,88,29	394,1332,97,30
+F0390	0531C	531	hoc	hec	hoec	a54-differs+g79-same	te et proximum tuum hoc modo judicare debes. Vide	588,2243,52,28	1066,2308,57,28
+F0391	0532B	531	interiora	=	inferiora	g79-differs(ours a word)	fregit Jesus panem, ut interiora ejus patescerent, et ibi	1328,1541,128,27	1459,1638,141,28
+F0392	0532C	531	viae	=	vise	g79-differs(ours a word)	corde concipiunt, in fine viae claritatem ejus videbunt. Sunt	1467,1999,50,27	1705,2083,57,27
+F0393	0532C	531	igneae	ignes	=	a54-differs	videbunt. Sunt itaque linguae igneae quae veniunt ad nos,	1470,2045,85,34	1730,2127,98,37
+F0394	0532C	531	quae	qua	=	a54-differs	Sunt itaque linguae igneae quae veniunt ad nos, et	1573,2052,62,28	1852,2133,67,29
+F0395	0532D	531	non	mon	=	a54-differs	sociavit, quia eum nobis non natura, sed gratia in	1135,2426,69,22	1403,2493,58,19
+F0396	0532D	531	quando	quanto	=	a54-differs	tamen subesse dedignantur. Qui quando in praecepto obedientiae murmurant,	1834,2827,111,35	2007,2877,119,37
+F0397	0533B	533	Nisi	=	Nisiego	negative	eo quod scriptum est: Nisi ego abiero Paracletus non	892,1220,61,28	848,1305,131,37
+F0398	0533B	533	haec	ha:c	=	a54-differs	id est consolator, et haec consolatio quasi lac erat	1052,1488,58,27	1026,1571,66,28
+F0399	0533B	533	consolatio	=	latio	g79-differs(ours a word)	est consolator, et haec consolatio quasi lac erat de	322,1531,152,28	354,1615,67,28
+F0400	0533C	533	Spiritus	=	ritus	g79-differs(ours a word)	quem consummata sunt omnia. Spiritus Domini replevit orbem terrarum	356,2265,114,35	354,2327,76,27
+F0401	0533D	533	dici,	=	diei,	g79-differs(ours a word)	corda hominum non potuit dici, consummatum est. Propter hoc	520,2540,67,33	453,2593,69,35
+F0402	0533D	533	facta	faeta	=	a54-differs	Propter hoc enim omnia facta sunt a quo facta	525,2587,69,27	468,2637,75,28
+F0403	0533D	533	vasa	=	vaga	g79-differs(ours a word)	divinitatis, et voluit ut vasa cordium praepararentur ut, dum	905,3054,62,20	875,3088,72,24
+F0404	0534B	533	spiritus	=	spritus	g79-differs(ours a word)	operatur gaudium iniquitatis, et spiritus mundi operatur gaudium vanitatis.	1402,1213,113,34	1416,1305,113,36
+F0405	0534B	533	percepto	percepte	=	a54-differs	quo de praemio justitiae percepto exsultatur; gaudium veritatis contra	1821,1628,132,32	1847,1704,139,35
+F0406	0534B	533	vanitatis.	vani»	tatis.	a54-differs	gaudium felicitatis contra gaudium vanitatis. Et expellunt bona gaudia	1873,1717,78,29	1149,1839,78,28
+F0407	0534C	533	aeterna,	?terna,	eelerna,	a54-differs	gaudia advenerunt plena et aeterna, sicut Salvator promisit, ut	1160,2046,112,25	1149,2107,121,34
+F0408	0534D	533	est	(absent)	(absent)	tei-extra-word(absent in both)	enim amor Dei, et est amor mundi, et amor	1323,2550,25,21	1327,2595,29,26
+F0409	0535A	535	solus,	solas,	=	a54-differs	ubi non est vel solus, sicut in iis qui	814,565,84,31	946,667,96,35
+F0410	0535A	535	iis	lis	=	a54-differs	vel solus, sicut in iis qui solum Deum amant,	1045,564,35,29	1181,667,38,28
+F0411	0535B	535	igneae	=	ignes	g79-differs(ours a word)	Creatorem suum. Propterea linguae igneae apostolis datae sunt, ut	412,1479,86,35	505,1553,98,38
+F0412	0535C	535	nisi	=	nisiin	negative	Haec vero dona non nisi in unum congregatis, et	890,1796,51,28	1021,1867,96,29
+F0413	0535C	535	unum	=	usum	g79-differs(ours a word)	dona non nisi in unum congregatis, et ad superiora	1005,1803,84,21	1128,1875,94,21
+F0414	0535C	535	per	r	(absent)	a54-differs	per dilectionem proximi sublevatis per dilectionem Dei. Et nos	459,1992,9,19	1034,2000,128,38
+F0415	0535C	535	TIT.	Tiv.	(absent)	a54-differs	simus. Quod etc. Amen. TIT. CIV. De sacramento et	302,2075,63,29	1116,2091,105,27
+F0416	0535C	535	poenitentiae.	penitentia.	ponitentio	a54-differs	sacramento et re sacramenti poenitentiae. Sacramentum poenitentiae est exterior	921,2072,168,36	1035,2134,189,37
+F0417	0535D	535	aeterna	ceterna	eterpa	a54-differs	Mala aeterna aufert, bona aeterna confert Talis ac tantus	591,2999,100,22	723,3024,110,29
+F0418	0535D	535	tantus	tan:tis	=	a54-differs	aeterna confert Talis ac tantus est fructus poenitentiae. Hunc	954,2997,90,21	1135,3026,100,29
+F0419	0536A	535	quae	=	quo)	g79-differs(ours a word)	TIT. CVI. De tribus quae sunt in poenitentia. Tria	1509,892,59,27	1664,986,66,29
+F0420	0536B	535	ne	=	nequid	negative	V) Et iterum: Vide ne quid tibi deterius contingat	1897,1534,33,20	1998,1594,113,37
+F0421	0536C	535	sapientia;	=	patientia;	g79-differs(ours a word)	agendum bonum necessaria est sapientia; ad tolerandum malum necessaria	1330,1927,147,35	1484,2001,153,37
+F0422	0536C	535	fiat.	=	flat.	g79-differs(ours a word)	ne malum patiens malus fiat. Qui enim bonum facit	1620,2017,56,28	1782,2088,59,27
+F0423	0536D	535	poena	poma	=	a54-differs	sic malum quod est poena patiendum est. Poena autem	1286,2488,79,29	1436,2543,87,28
+F0424	0537A	537	iniquitatem,	iniqui-	iniqui-	a54-differs+g79-same	Post primam, tertio per iniquitatem, qua anteacta peccata et	991,394,134,36	973,534,111,37
+F0425	0537A	537	vidi	vi.i	=	a54-differs	respexerat qui dicebat: Si vidi solem cum fulgeret, et	498,717,53,26	454,846,61,27
+F0426	0537B	537	nec	=	1ec	negative	patientiam, ut non cedat nec recedat. Operetur bonum pro	391,1137,50,21	360,1252,47,21
+F0427	0537B	537	proficeret	proficere:	(absent)	a54-differs	sic factus est ut proficeret de bono innocentiae, per	1027,1370,62,28	972,1472,31,25
+F0428	0537B	537	innocentiam	=	innocentia	g79-differs(ours a word)	Sed mutans locum et innocentiam deserens, deficere coepit, et	905,1453,183,28	890,1559,199,28
+F0429	0537C	537	volatum	latum	(absent)	a54-differs	mens sublevata fuerat per volatum contemplationis. Has carnes in	306,2269,83,29	988,2327,53,28
+F0430	0537D	537	resurrectionem	=	resurrectio.	g79-differs(ours a word)	(Exod. XII) et post resurrectionem a Christo piscis assus	916,2504,179,27	902,2586,196,28
+F0431	0537D	537	quae	qua	quie	a54-differs	Mollis enim caro est quae dicit, ferre non possum,	522,2739,60,27	496,2814,66,28
+F0432	0537D	537	TIT.	Tiv.	Tir.	a54-differs	est enim similia praeparare. TIT. CIX. De fuga Eliae	1220,418,61,30	1226,553,63,28
+F0433	0538C	537	pertransibit	=	pertransiit	g79-differs(ours a word)	nequaquam diu retinetur. Ecce pertransibit Dominus. Spiritus grandis et	1761,1949,170,37	1780,2042,204,39
+F0434	0538C	537	non	=	nou	negative	Dominus. Post spiritum commotio; non in commotione Dominus. Post	1469,2098,51,18	1504,2190,57,19
+F0435	0538C	537	duritiae	duri	duri	a54-differs+g79-same	superbiae dejicit, et petras duritiae dissolvit. Sed hic nequaquam	1858,2364,62,27	1919,2438,66,45
+F0436	0538D	537	quae	=	qua	g79-differs(ours a word)	mens ejus dulcedinem percipit, quae post laborem poenitentiae et	1149,3066,60,28	1158,3126,68,31
+F0437	0539A	539	timeremus;	=	timere'	nonword(g79 reads a word)	amorem. Servus nuntiavit quod timeremus; Filius revelavit quod amaremus.	999,707,108,26	1146,850,115,27
+F0438	0539A	539	Filius	Fili.s	=	a54-differs	Servus nuntiavit quod timeremus; Filius revelavit quod amaremus. Duo	421,742,85,28	523,894,94,27
+F0439	0539B	539	Quae	Qua	=	a54-differs	de pigmentario et aromatibus. Quae est ista quae ascendit	358,1659,67,34	464,1787,69,35
+F0440	0539B	539	quae	qua	=	a54-differs	aromatibus. Quae est ista quae ascendit per desertum sicut	562,1669,58,28	671,1798,63,28
+F0441	0540A	539	faciunt,	faciant,	=	a54-differs	quasi in pugna exhortationem faciunt, quia hominem in ratione	1158,751,111,32	2039,849,106,28
+F0442	0540A	539	vitiorum	=	vitio-	g79-differs(ours a word)	primam suggestionem susceptam, turba vitiorum sequens in deceptam mentem	1158,892,127,28	2067,983,80,27
+F0443	0540D	539	angelis	=	angeli	g79-differs(ours a word)	et terra, coram omnibus angelis Dei arguaris et damneris.	1514,2492,105,35	1696,2589,99,37
+F0444	0540D	539	virtutum,	virtus	=	a54-differs	et exhortatur ad imitationem virtutum, et admittit ad participationem	1867,2815,86,27	2062,2898,94,28
+F0445	0541A	541	roboramur;	robora-	(absent)	a54-differs	patientiam illorum ad tolerantiam roboramur; secunda, cum per tentationem	951,779,109,27	778,873,182,28
+F0446	0541D	541	et	€t	(absent)	a54-differs	per exempla sanctorum, ita et vos ipsum reficiatis per	284,2718,29,23	898,2707,181,32
+F0447	0541D	541	CXIV.	=	XXIV.	g79-differs(ours a word)	praestare dignetur, etc. TIT. CXIV. Quod finis legis Christus	366,2817,91,28	360,2836,89,28
+F0448	0541D	541	(Rom.	=	(Hom.	g79-differs(ours a word)	ad justitiam omni credenti (Rom. X) Qui autem ad	414,2945,89,35	398,2968,95,37
+F0449	0542A	541	tibi	tilii	=	a54-differs	sine fine. Nihil ergo tibi sufficiat ante finem; nihil	1847,503,49,29	1239,651,52,28
+F0450	0542A	541	deficias	delicias	=	a54-differs	habeas non requiescas; non deficias donec ad Christum pervenias.	1454,639,110,28	1707,742,121,28
+F0451	0542A	541	veritas	=	verita	g79-differs(ours a word)	ad Christum pervenias. Christus veritas est, et Christus sapientia	1416,686,101,27	1635,786,93,27
+F0452	0542B	541	nec	=	nee	negative	sua ignorare. Et propterea nec sapientia mundi, nec prudentia	1852,1159,52,21	1318,1281,54,20
+F0453	0542C	541	patientiae	patienti	patientis	a54-differs	Recordamini passionis ejus, recordamini patientiae ejus, recordamini mausuetudinis et	1118,2037,136,36	1825,2074,148,37
+F0454	0542C	541	mausuetudinis	mansuetudinis	mansuetudinis	a54-differs+g79-same	recordamini patientiae ejus, recordamini mausuetudinis et humilitatis ejus: Cum	1546,2032,216,29	1432,2122,236,28
+F0455	0542D	541	Has	Mas	=	a54-differs	regno meo (Luc. XXII) Has igitur, fratres, promissiones ante	1321,2592,54,28	1331,2658,63,28
+F0456	0543A	543	tranquillitatis	=	tranquillitati	g79-differs(ours a word)	intus apud se in tranquillitatis sinu quiescit. Inquietudo inquieta	1032,620,73,23	442,787,205,36
+F0457	0543B	543	filiae	=	fili	g79-differs(ours a word)	patre et matre. Egredimini, filiae Sion, et videte regem	540,1467,65,34	689,1613,69,28
+F0458	0544A	543	hoc	(absent)	(absent)	tei-extra-word(absent in both)	omnem creaturam suam (dicit hoc Scriptura: Nihil odisti eorum	1631,524,75,34	1329,756,82,32
+F0459	0544A	543	Nihil	=	Ni/iil	negative	suam (dicit hoc Scriptura: Nihil odisti eorum quae fecisti,	1162,572,75,28	1668,758,90,28
+F0460	0544A	543	et	e!	ej	a54-differs	inquiunt, amant fortia vina, et caetera hujusmodi. Multa sunt	1796,759,24,20	2137,937,27,32
+F0461	0544A	543	dici	diei	=	a54-differs	Multa sunt talia quae dici possent ad hunc modum.	1702,799,52,27	1972,979,58,29
+F0462	0544C	543	TIT.	Tiv.	(absent)	a54-differs	ad quod tu vis. TIT. CXIX. Quomodo debitores non	1155,2310,60,31	2032,2355,59,28
+F0463	0544C	543	non	=	uon	negative	etc. Fratres, debitores sumus non carni, ut secundum carnem	1582,2365,53,19	1788,2456,54,18
+F0464	0544D	543	quae	qua	=	a54-differs	subsistat, torpens ab iis quae debet. Hoc est ergo	1544,3012,60,26	1733,3076,67,29
+F0465	0544D	543	ergo	=	erga	g79-differs(ours a word)	quae debet. Hoc est ergo debitum spiritus ad Creatorem,	1875,3010,64,28	2084,3072,76,30
+F0466	0545A	545	infirmitatem	=	firmitatem	g79-differs(ours a word)	et pabulum ut ejus infirmitatem sustentet ne deficiat. In	371,666,186,38	360,763,163,28
+F0467	0545A	545	poena	poma	wna	a54-differs	cernit quod post culpam poena sequitur, sive in correctione,	393,996,80,28	360,1081,61,20
+F0468	0545B	545	in	n	(absent)	a54-differs	sive in opere, sive in delectatione. Timor ergo frenum,	271,1091,16,18	977,1117,65,27
+F0469	0545B	545	tantae	tanta	=	a54-differs	laborem operis, pro recompensatione tantae retributionis. Nam quod facimus	742,1403,82,24	725,1474,87,25
+F0470	0545B	545	Merces	=	arces	g79-differs(ours a word)	et finem non habet. Merces est vita sine morte,	373,1543,101,28	360,1614,81,20
+F0471	0545B	545	morte	more	(absent)	a54-differs	ergo haec vita quae morte finitur, tantum diligitur, ut	342,1643,85,19	989,1649,58,28
+F0472	0545C	545	quae	qu	qus	a54-differs	post ipsa secutura sunt quae plena consistent, et perfecta	469,2049,60,37	449,2104,66,28
+F0473	0545D	545	quae	qu:	(absent)	a54-differs	amore inflammatur. Miratur pietatem quae tantam majestatem ad nostram	257,2782,62,29	932,2790,137,34
+F0474	0545D	545	quae	qui	qua	a54-differs	compassionem inflectit; miratur majestatem, quae tantam pietatem nostri compassione	725,2826,58,27	730,2885,67,28
+F0475	0545D	545	non	=	noà	negative	bona ejus ad nos non descenderent. Congratulamur ergo bonitati	687,3054,52,21	693,3099,60,31
+F0476	0545D	545	Congratulamur	gratulamur	gratulamur	a54-differs+g79-same	ad nos non descenderent. Congratulamur ergo bonitati de tanta	1097,379,166,34	1100,496,185,37
+F0477	0546B	545	coepit	capit	ccpit	a54-differs	et ad miseriam reservatus, coepit in eodem cruciari et	1652,1692,82,34	1688,1776,90,35
+F0478	0546C	545	Bonum	=	Donum	g79-differs(ours a word)	utraque bonum suum habet. Bonum carnis est mundus cum	1675,2231,103,29	1728,2299,115,28
+F0479	0546C	545	animae	anima	=	a54-differs	abundantia jucunditatis suae. Bonum animae est Deus cum affluentia	1172,2323,96,27	1196,2387,106,28
+F0480	0546C	545	suae.	sui.	=	a54-differs	Deus cum affluentia dulcedinis suae. Si ergo bona carnis	1819,2333,64,20	1878,2381,76,35
+F0481	0546D	545	animae	animi	ania	a54-differs	sunt, et ad bonum animae pertingere nullatenus possunt. Quidquid	1280,2598,97,28	1312,2655,105,26
+F0482	0546D	545	lene	leve	=	a54-differs	plausibile ad auditum, quidquid lene ad tactum, quidquid pulchrum	1096,2733,59,28	1124,2788,66,27
+F0483	0546D	545	carni	carm	=	a54-differs	quidquid pulchrum ad visum, carni blanditur et jucundum est	1806,2747,75,20	1882,2787,83,29
+F0484	0546D	545	animae	animas	=	a54-differs	carnem, et non est animae bonum in his omnibus.	1094,2826,97,26	1127,2876,107,28
+F0485	0547B	547	assumptam;	assumptum;	=	a54-differs	creaturam; secundo, per carnem assumptam; tertio adhuc quotidie se	529,1552,185,29	650,1646,200,34
+F0486	0547C	547	tertio	tero	=	a54-differs	secundo ut praedestinati salventur, tertio ut eruditi informentur. TIT.	872,1917,82,27	1024,2003,85,28
+F0487	0547C	547	TIT.	Tiv.	Tir.	a54-differs	tertio ut eruditi informentur. TIT. CXXIII. Quod scientia et	320,2019,66,30	441,2092,64,29
+F0488	0547D	547	concupiscentiae	concupiscentia	concupiscentice	a54-differs	CXXIV. De duabus partibus concupiscentiae mundanae. Concupiscentia mundi duas	893,2519,217,35	1025,2582,247,36
+F0489	0548A	547	conversi	=	versi	g79-differs(ours a word)	transitorio fervore ad Deum conversi vera bona desiderare incipiunt;	1879,760,68,34	1337,936,81,27
+F0490	0548B	547	genere	gerere	=	a54-differs	dedignatur. Ex primo igitur genere superbiae in quo homo	1263,1506,99,28	1442,1607,109,29
+F0491	0548C	547	quisque	qui«que	=	a54-differs	ad se est qua quisque de semetipso parva existimat.	1832,1871,118,36	2037,1959,123,35
+F0492	0548D	547	quae	qui	quie	a54-differs	quae manifesta sunt, et quae occulta; aliorum autem manifesta	1289,2428,60,27	1459,2501,67,27
+F0493	0548D	547	quae	qua.	quee	a54-differs	et occulta vident, quam quae in aliis, ubi manifesta	1753,2613,59,28	1946,2680,68,28
+F0494	0549A	549	homine	=	ie	g79-differs(ours a word)	ad malum quidquid in homine est, sive sit bonum	319,523,112,28	354,621,23,20
+F0495	0549A	549	quaedam	quadam	quidam	a54-differs	bonis post propositum bonum quaedam affectiones malorum sunt non	319,705,125,34	392,790,136,36
+F0496	0549A	549	quaedam	quidam.	(absent)	a54-differs	proposito malo sunt affectiones quaedam bonorum non ad meritum,	886,797,122,34	831,875,172,28
+F0497	0549A	549	quae	qui	=	a54-differs	bonorum non ad meritum, quae tamen saepe fiunt occasio	665,851,60,27	804,929,67,28
+F0498	0549B	549	dilectus	=	lectus	g79-differs(ours a word)	(Cant. I) Alter est dilectus animae et dilector animae;	380,1631,113,27	354,1681,91,26
+F0499	0549C	549	nisi	uisi	=	negative	est sapientia, quo perfrui nisi rationalis natura non potest.	909,1999,51,28	877,2032,59,28
+F0500	0549C	549	natura	matura	(absent)	a54-differs	quo perfrui nisi rationalis natura non potest. Sicut caro	324,2049,100,22	948,2031,151,28
+F0501	0549C	549	Venite	=	site	g79-differs(ours a word)	laboratis et onerati estis. Venite ad me, omnes qui	365,2320,92,28	354,2347,52,29
+F0502	0549D	549	resurgant.	=	surgant.	g79-differs(ours a word)	sumant David exemplum, ut resurgant. Qui timore peccant sumant	383,2964,154,30	354,2971,134,35
+F0503	0549D	549	resurrexit,	=	rexit	g79-differs(ours a word)	Uterque cecidit, et uterque resurrexit, quia Christus utrumque respexit,	329,3051,162,33	354,3059,93,38
+F0504	0549D	549	alterum	alte-	alte--	a54-differs+g79-same	quia Christus utrumque respexit, alterum per se, alterum per	1047,3052,67,41	1031,3055,77,31
+F0505	0550A	549	resurgunt.	resurgant.	=	a54-differs	resurgunt; alii cadunt et resurgunt. Qui nunquam surgunt vel	1313,871,153,31	1339,897,170,35
+F0506	0550B	549	bono	=	bone	g79-differs(ours a word)	sed etiam quod in bono perseveraverunt. Si enim perseverare	1291,1325,70,28	1609,1339,79,28
+F0507	0550D	549	non	nou	=	negative	poena culpae debetur, qui non peccaverunt,	1684,3053,61,36	1709,3057,60,22
+F0508	0551A	551	peccavit.	=	cavit.	g79-differs(ours a word)	hominis justa est, quia peccavit. Caetera quare puniuntur, quae	319,410,133,35	431,529,87,28
+F0509	0551A	551	quae	qua	quz	a54-differs	peccavit. Caetera quare puniuntur, quae non peccaverunt? Sed quae	868,417,61,27	956,534,67,28
+F0510	0551A	551	quae	qua	quee	a54-differs	quae non peccaverunt? Sed quae propter hominem facta sunt,	505,464,60,27	601,579,65,28
+F0511	0551A	551	facta	facti	=	a54-differs	Sed quae propter hominem facta sunt, propter hominem puniuntur.	834,455,70,29	968,570,76,27
+F0512	0551A	551	et	+a	+a	plate-has-words-TEI-lacks	homo a Deo et se recessit et quomodo		
+F0513	0551B	551	revertitur	=	vertitur	g79-differs(ours a word)	XXXI) Nunc per humilitatem revertitur ad Deum, per munditiam	963,1040,143,28	431,1192,124,28
+F0514	0551B	551	male	=	uale	g79-differs(ours a word)	homo se et sua male diligit. Est quidam amor	870,1271,67,27	1028,1368,75,28
+F0515	0551B	551	quae	=	qua	g79-differs(ours a word)	suam, qua diligit ea quae in mundo sunt. Ad	433,1553,60,27	592,1644,67,28
+F0516	0551D	551	nequitiae,	nequitia,	nequitiw,	a54-differs	cogitatione. Malitiae, carens sinceritate; nequitiae, carens veritate. Et amat	731,2462,137,34	1122,2529,149,35
+F0517	0551D	551	ne	ue	=	negative	disciplinam et bonitatem odiens, ne contristet membra sua; laxat	984,2608,33,19	573,2714,36,19
+F0518	0551D	551	contemptum.	contemptui.	=	a54-differs	per negligentiam, postea per contemptum. TIT. CXLII. De itinere	376,2878,192,32	782,2930,208,34
+F0519	0552A	551	animae	anima	animce	a54-differs	quidam accessus et recessus animae ad Deum sive a	1333,362,97,28	1508,482,151,28
+F0520	0552A	551	Deum	=	Deam	g79-differs(ours a word)	et recessus animae ad Deum sive a Deo. Accessus	1493,363,81,27	1670,482,93,29
+F0521	0552A	551	Secundae	=	Secunda	g79-differs(ours a word)	superbiam, qua Deum deserit. Secundae noctis iter est per	1629,545,132,29	1833,660,146,28
+F0522	0552B	551	Maledictus	dictus	dictus	a54-differs+g79-same	in transitoriis consolari. Primo, Maledictus homo qui confidit in	1155,1185,87,27	1324,1279,98,27
+F0523	0552B	551	Secundae	Secundi	Secundee	a54-differs	id quod ipsa est. Secundae diei iter est quando	1223,1456,130,29	1397,1546,144,28
+F0524	0552B	551	dici	diei	diei	a54-differs+g79-same	quod esse debet. Tertiae dici iter est quando a	1887,1511,53,28	2105,1592,52,27
+F0525	0552D	551	Quae	=	Quo»	g79-differs(ours a word)	gustandum effundit. TIT. CXLV. Quae Dei sunt incomparabilia esse	1380,2595,66,33	1564,2653,72,32
+F0526	0553B	553	suscipit	=	suscepit	g79-differs(ours a word)	alios post bonam operationem suscipit per remunerationem, ut glorificentur;	504,1130,115,35	472,1226,134,35
+F0527	0553B	553	CXLVIII.	=	XLVIII.	g79-differs(ours a word)	refocillentur et consolentur. TIT. CXLVIII. De exercitationibus et profectibus	386,1309,137,30	360,1399,130,31
+F0528	0553C	553	Primus	=	ius	g79-differs(ours a word)	De triplici fructu lectionis. Primus fructus lectionis est ut	336,1894,105,30	360,1978,46,21
+F0529	0553C	553	fructus	=	fructu	g79-differs(ours a word)	occupatio; secundus, exercitatio. Primus fructus orationis est petitionis impetratio;	445,2354,104,29	405,2416,98,30
+F0530	0553D	553	CLI.	=	ALI.	g79-differs(ours a word)	secundus, devotionis exercitatio. TIT. CLI. Quare damnentur qui non	385,2444,65,30	360,2504,62,30
+F0531	0553D	553	poenam.	=	ponam	g79-differs(ours a word)	non fecit, et sustinet poenam. Non ergo potuisti dicere:	955,2687,119,28	958,2746,118,27
+F0532	0553D	553	non	=	nonhabet.	negative	ergo potuisti dicere: Culpam non habet. Habet enim culpam,	812,2731,54,21	805,2781,164,29
+F0533	0553D	553	nec	=	neo	negative	anima, inquis, ipsa, quae nec per conditionem, quia munda	678,3050,49,21	648,3095,56,23
+F0534	0554A	553	instas	iustas	inst	a54-differs	reatu condemnatur? Sic igitur instas ut probes poenam esse	1265,551,85,30	1266,680,63,29
+F0535	0554A	553	quae	=	qua&	g79-differs(ours a word)	poenam justam non esse quae sine culpa infertur. Hoc	1803,617,62,28	1853,747,68,28
+F0536	0554A	553	Dic	Die	=	a54-differs	pro culpa illata fuerit. Dic ergo: Bruta animalia quare	1896,702,50,31	1945,829,54,29
+F0537	0554B	553	quae	quas	(absent)	a54-differs	est ut ista puniat quae non peccaverunt. Sed debet	1609,1118,60,27	1520,1217,174,38
+F0538	0554B	553	suae	sum	sud	a54-differs	utitur Deus labore creaturae suae ad servitium hominis, ut	1875,1490,58,22	1931,1578,65,43
+F0539	0554B	553	ipse	ipso	(absent)	a54-differs	hominis, ut ex eo ipse intelligat homo quantum sibi	1625,1524,59,35	1632,1626,36,21
+F0540	0554B	553	aliud	=	alius	g79-differs(ours a word)	solus ipse laboret. Sed aliud est, inquis, de poena	1274,1657,72,29	1302,1746,79,28
+F0541	0555C	555	VII)	(absent)	(absent)	tei-extra-word(absent in both)	non tangere (I Cor. VII) quod quidem peccatum non	1028,1890,68,29	1028,1890,68,29
+F0542	0555D	555	Scripturae	Scripturas	Scripturas	a54-differs+g79-same	et virtutem. Quaedam sunt Scripturae quae bonos mores ostendunt;	681,3101,179,40	681,3101,179,40
+F0543	0556B	555	Sic	Sis	Sis	a54-differs+g79-same	(Luc. XXII) tenero autem: Sic eum volo manere, donec	1565,1248,53,28	1565,1248,53,28
+F0544	0557A	557	quae	qua&	qua&	a54-differs+g79-same	domus agens, circa ea quae carnis sunt stringitur. Sapientia	429,609,67,29	429,609,67,29
+F0545	0557A	557	suae	sus	sus	a54-differs+g79-same	non regitur, desideriis carnis suae quasi quibusdam amatoribus per	379,1097,66,20	379,1097,66,20
+F0546	0558A	557	quam	qua,	qua,	a54-differs+g79-same	profecto est iniquitas viri quam benefaciens mulier, quia si	1743,524,84,28	1743,524,84,28
+F0547	0558A	557	Filii	Fili	Fili	a54-differs+g79-same	retributione. TIT. CLIX. De Filii Dei generatione aeterna. Quando	1581,648,62,28	1581,648,62,28
+F0548	0558B	557	Praecepta	recepta	recepta	a54-differs+g79-same	elementa fuerunt sermonis Dei. Praecepta Decalogi exordium fuerunt sermonis	1803,1268,152,36	1803,1268,152,36
+F0549	0558D	557	non	(absent)	(absent)	negative	et masticatur; alii, quibus non masticatur, sed frangitur; alii,	1272,2744,112,36	1272,2744,112,36
+F0550	0558D	557	masticatur,	(absent)	(absent)	nonword	masticatur; alii, quibus non masticatur, sed frangitur; alii, quibus	1272,2744,112,36	1272,2744,112,36
+F0551	0559A	559	exercitatus	=	exercitatos	g79-differs(ours a word)	masticatur nec frangitur, qui exercitatus habent sensus, ut possint	981,994,163,29	415,1113,181,28
+F0552	0559A	559	animae,	=	anima,	g79-differs(ours a word)	CLXII. De duplici sensu animae, de intelligentia et sapientia.	808,1089,108,32	935,1157,121,34
+F0553	0559B	559	intelligentiae	intelligenti	intelligenti	a54-differs+g79-same	sapientiae, ad virtutem. Sensus intelligentiae foris exercetur per lectionem,	621,1306,184,37	658,1378,203,38
+F0554	0559B	559	sapientiae	=	sapienti;	g79-differs(ours a word)	est bonum cognoscere, sensus sapientiae est bonum amare. Quidam	463,1494,138,35	639,1556,153,35
+F0555	0559B	559	intelligentiae	intelligenti:	intelligentiee	a54-differs	vivificati sunt. Alii nec intelligentiae nec sapientiae sensum percipiunt.	498,1677,184,37	814,1734,202,36
+F0556	0559C	559	intelligentiae	intelligenti:	intelligentise	a54-differs	vivunt. Sensus sapientiae et intelligentiae in quibusdam usu exercitatus	750,1770,182,36	1049,1824,202,37
+F0557	0559C	559	flammae	flammis	=	a54-differs	splendescit, et cacabus assidua flammae lambentis adustione offuscatur. Sed	1031,2227,116,28	768,2313,125,28
+F0558	0559D	559	nec	=	neo	negative	malorum Deus pravas voluntates nec inspirando creat, nec aspirando	531,3077,50,21	718,3115,57,23
+F0559	0560A	559	suae	sus	suse	a54-differs	semetipsis interius corruptas secundum suae voluntatis arbitrium ad dispensationis	1524,777,57,20	2078,856,62,20
+F0560	0560A	559	praebet	=	probet	g79-differs(ours a word)	operatur. Igitur utrisque non praebet originem, ut sint; sed	1523,999,102,35	1306,1113,113,36
+F0561	0560B	559	etiam	euam	=	a54-differs	perfici possint: et idcirco etiam si voluntas mala est,	1193,1089,82,28	1782,1157,88,29
+F0562	0560B	559	non	nou	=	negative	est, potestas mala esse non potest, quia, cum a	1928,1101,52,19	1717,1209,60,20
+F0563	0560C	559	Tunc	=	Tune	g79-differs(ours a word)	et servitutem et libertatem, Tunc quasi libera est charitas,	1304,2192,77,29	1423,2267,83,28
+F0564	0560D	559	mundo	=	mando	g79-differs(ours a word)	crucifixus est, et ego mundo (Gal. VI) Alii sunt	1880,2698,98,27	2036,2747,107,29
+F0565	0560D	559	ipsi	=	ípse	g79-differs(ours a word)	quibus mundus crucifixus est. ipsi vero non sunt mundo	1191,2790,52,36	1307,2830,66,43
+F0566	0560D	559	nec	=	tec	negative	qui despecti habentur mundo, nec sequitur eos mundus. Illi	1648,2986,51,22	1783,3018,55,25
+F0567	0561A	561	Apostolus	=	olus	g79-differs(ours a word)	Apostolus autem prorsus abjecerat mundum,	302,362,147,32	360,521,85,28
+F0568	0561A	561	naturae.	=	natura.	g79-differs(ours a word)	CLXVIII. De triplici acceptione naturae. Tribus modis accipitur natura	921,925,111,22	950,1057,124,25
+F0569	0561B	561	sumus	mus	(absent)	a54-differs	nascimur. Unde Apostolus: Natura sumus filii irae (Ephes. II)	295,1613,61,20	942,1676,115,28
+F0570	0561C	561	non	mon	=	a54-differs	de se dicit: Ego non judico quemquam (Joan. VIII)	1032,1841,52,20	1057,1951,57,20
+F0571	0561C	561	non	=	nou	negative	divina ita intelligere, ut non discrepent testimonia veritatis. Quapropter	680,1931,54,20	685,2039,59,20
+F0572	0561C	561	nisi	=	judinisi	negative	Quid est enim judicium nisi discretio? Quos igitur prius	394,2339,51,28	1024,2386,83,36
+F0573	0561D	561	quemquam,	=	quam,	g79-differs(ours a word)	dicitur: Pater non judicat quemquam, sed omne judicium dedit	291,2622,169,29	360,2702,90,31
+F0574	0561D	561	judicium	judicum	(absent)	a54-differs	alterum vero, id est judicium secundum retributionem, postmodum exhibebit	285,3029,134,36	1057,3053,47,26
+F0575	0562B	561	saepe	spe	sspe	a54-differs	bono consummari videmus; et saepe qui bona multa in	1677,1152,72,28	1752,1284,82,28
+F0576	0562B	561	(Matth.	(Math.	=	a54-differs	dabo claves regni coelorum (Matth. XVI) et: Quodcunque ligaveris	1544,1555,107,37	1632,1675,120,35
+F0577	0562D	561	vicarios	vicarius	rios	a54-differs	in praesenti quando per vicarios suos causas aequitatis peragit,	1848,2389,74,27	1165,2520,62,27
+F0578	0562D	561	susceptae	suscepto	=	a54-differs	alio loco secundum formam susceptae humanitatis loquens ait: Ego	1520,2855,134,31	1568,2921,150,34
+F0579	0563B	563	quoniam	quonam	=	a54-differs	futuro autem hominem judicabit, quoniam unicuique secundum opera sua	335,1252,128,35	412,1342,140,35
+F0580	0563C	563	sic	=	sie	g79-differs(ours a word)	constringunt. Sunt namque qui sic dimittunt ut vindictam quidem	397,2205,40,27	471,2284,46,27
+F0581	0564B	563	quae	qui	qua	a54-differs	diluvium est: quia omnia quae in hoc mundo sunt	1806,1478,59,28	1967,1575,68,29
+F0582	0564C	563	per	pet	=	a54-differs	securus pertransit. Et quia per desiderium fidei navem non	1917,2120,50,29	2082,2200,54,28
+F0583	0564D	563	quae	qui	=	a54-differs	quae in eis continentur, quae sex diebus facta sunt;	1445,2859,60,28	1583,2910,67,29
+F0584	0564D	563	Quae	Qua	Qua	a54-differs+g79-same	ipsam confirmandam secutura sunt. Quae omnia sex aetatibus	1570,3035,66,36	1716,3080,72,34
+F0585	0565A	565	spiritali	ali	ali	a54-differs+g79-same	Deus, ut in arca spiritali prima sit mansio opera	385,612,35,28	360,713,39,28
+F0586	0565B	565	quae	qui»	=	a54-differs	dico non solum interiora, quae ad iniquitatem et culpam	539,1267,60,27	615,1343,67,28
+F0587	0565C	565	Mens	Meus	(absent)	a54-differs	occulte suffodiendo nititur supplantare. Mens etenim hominis citius in	389,1761,76,28	955,1779,143,36
+F0588	0565D	565	non	nom	=	a54-differs	quanto manifestius bonum suum non a se, sed a	1008,2502,54,20	1000,2544,60,20
+F0589	0565D	565	caeteri	=	veteri	g79-differs(ours a word)	quia non sum sicut caeteri hominum, raptores, injusti, adulteri,	398,2634,88,27	360,2668,93,28
+F0590	0565D	565	mens	meus	=	a54-differs	laudatum fuerat, sed dum mens ex eo incaute extollitur,	806,2873,77,20	891,2899,84,20
+F0591	0566A	565	sui	=	suis	g79-differs(ours a word)	virtutum intumescit. Dumque in sui admiratione occupata defigitur, paulatim	1323,523,41,29	1500,623,65,28
+F0592	0566A	565	hostis	hostia	=	a54-differs	reducere non dignatur. Tunc hostis postquam intus cor tumidum	1845,665,88,29	1164,800,98,28
+F0593	0566B	565	justo	juste	juste	a54-differs+g79-same	ille, sed in illo justo judicio suo ad nostri	1860,1391,73,36	1907,1468,83,36
+F0594	0566D	565	haec	hae	heec	a54-differs	accipit; cui tamen post haec eunti	1793,3047,58,28	1826,3068,65,33
+F0595	0567B	567	quae	qua	qus	a54-differs	quae fit per remotionem; quae nec nascitur, nec pascitur,	546,1451,60,27	613,1524,67,28
+F0596	0567C	567	quae	qua	=	a54-differs	est. Quarta species est quae tantum depascitur, non nascitur,	388,2002,61,29	449,2058,67,29
+F0597	0567C	567	possunt;	=	sunt;	g79-differs(ours a word)	nec sordes ei appropinquare possunt; quas non sibi incorporando,	1060,2094,61,29	389,2185,87,35
+F0598	0567D	567	eommune	=	commune	nonword(g79 reads a word)	aliunde non oriuntur; habent eommune non pasci, quia per	903,2416,145,21	980,2459,154,20
+F0599	0567D	567	quae	qua	=	a54-differs	Quinta species ignis est quae nascitur et pascitur, non	483,2780,61,29	533,2810,67,29
+F0600	0568A	567	reliquae	reliqua	=	a54-differs	corporis. Deinde sequuntur quatuor reliquae ex tribus proprietatibus singulae	1712,708,108,35	1831,806,124,36
+F0601	0568A	567	singulae	=	singula	g79-differs(ours a word)	reliquae ex tribus proprietatibus singulae constantes. Octava est quae	1402,754,111,36	1530,849,131,37
+F0602	0568B	567	igne	=	ignes	g79-differs(ours a word)	qui sciat de visibili igne excutere ignem sapientiae. Ignis	1585,1490,61,35	1705,1561,87,36
+F0603	0568B	567	quae	qua	qus	a54-differs	significat aeternam charitatem Dei, quae in ipso naturaliter existens,	1169,1633,60,28	1279,1701,68,29
+F0604	0568C	567	mens	meus	=	a54-differs	corde exeunt; sed quia mens ratione obviante eas per	1608,2369,77,20	1731,2413,85,20
+F0605	0569A	569	solis	lis	(absent)	a54-differs	tantum depascitur sicut ignis solis extrinsecus, significare potest virtutem	329,425,34,29	960,507,80,36
+F0606	0569A	569	naturae,	matura,	(absent)	a54-differs	significare potest virtutem divinae naturae, cui corruptio nulla appropinquare	328,477,118,28	985,551,109,28
+F0607	0569A	569	quae	qua	(absent)	a54-differs	corruptio nulla appropinquare potest, quae omnem creaturam innovat, et	326,524,62,29	985,597,107,34
+F0608	0569A	569	quae	(absent)	(absent)	tei-extra-word(absent in both)	potest charitatem in perfectis, quae a Spiritu sancto oritur	1025,838,90,36	990,953,100,35
+F0609	0569B	569	nam	nom	=	a54-differs	non consumit, sed illuminat; nam sicut solis radius lucens	828,1120,63,20	787,1229,68,19
+F0610	0569B	569	non	=	renon	negative	ideo malignus spiritus requiem non invenit (Luc. II) quia	432,1254,52,20	1041,1316,46,21
+F0611	0569B	569	species	=	scies	g79-differs(ours a word)	dormit (Job. XL) Illa species ignis quae nascitur et	381,1338,104,35	360,1441,77,28
+F0612	0569B	569	quae	qui»	=	a54-differs	XL) Illa species ignis quae nascitur et depascitur tantum,	579,1348,59,27	534,1450,68,28
+F0613	0569B	569	pascitur,	=	Scitur,	g79-differs(ours a word)	et depascitur tantum, non pascitur, sicut fulgur, significare potest	391,1384,129,34	360,1486,107,35
+F0614	0569B	569	transitoriam	=	trans|	g79-differs(ours a word)	sicut fulgur, significare potest transitoriam compunctionem peccatricis animae, quae	1025,1392,89,24	986,1488,99,27
+F0615	0569B	569	quae	qua	quee	a54-differs	transitoriam compunctionem peccatricis animae, quae vel ex recordatione peccatorum,	996,1441,60,28	960,1540,68,28
+F0616	0569B	569	mox,	mos,	=	a54-differs	delectationem depascitur, sed quia mox, ut orta fuerit, pertransit,	557,1622,74,26	497,1720,79,27
+F0617	0569C	569	depascitur,	=	itur,	nonword(g79 reads a word)	ignis quae pascitur, et depascitur, non nascitur, qualis est	321,1939,164,34	360,2025,64,34
+F0618	0569C	569	vitia	=	vitalia,	g79-differs(ours a word)	sunt quaedam. Septem sunt vitia capitalia, vel principalia, a	1070,2312,40,26	1036,2383,42,27
+F0619	0569D	569	quaedam	quadam	Quosedam	a54-differs	luxuria, sive fornicatio. Quorum quaedam aliunde habent nascendi originem	391,2493,123,36	991,2516,81,33
+F0620	0569D	569	igitur	=	itur	g79-differs(ours a word)	concipitur, extrinsecus excitatur. Haec igitur diversis modis foris et	397,2721,82,37	360,2780,56,29
+F0621	0569D	569	sua,	=	sus,	g79-differs(ours a word)	semper sunt in occasione sua, cum semper ea necesse	479,2869,61,26	411,2922,64,25
+F0622	0569D	569	tamen	men	men	a54-differs+g79-same	occasionem concupiscendi praehentis. Aliquando tamen et in origine simul	1172,387,60,21	1150,515,67,20
+F0623	0570A	569	quae	=	qua	g79-differs(ours a word)	et depascitur, significat superbiam, quae intrinsecus nascitur, immoderata delectatione	1714,711,61,27	1721,827,67,28
+F0624	0570A	569	quae	qua	due	a54-differs	pascitur, significat vanam gloriam, quae intus animum depascitur, foris	1167,1034,60,28	1143,1140,68,28
+F0625	0570B	569	quae	qua	=	a54-differs	depascitur. Talis est luxuria, quae foris ex carnis specie	1658,1356,59,27	1644,1362,68,28
+F0626	0571A	571	foris	furis	=	a54-differs	ita ut acies mentis foris tacta per imaginem, intro	785,454,67,28	1039,594,73,28
+F0627	0571A	571	VI)	=	vr).	g79-differs(ours a word)	radix vitiorum (I Tim. VI) Ignem bonum Dominus Jesus	299,862,51,34	444,990,52,35
+F0628	0571B	571	nos	uos	(absent)	a54-differs	Sciendum itaque quod aliter nos accendit Spiritus sanctus, atque	590,1283,48,20	647,1394,85,27
+F0629	0571C	571	invinsibiliter	invisibiliter	invisibiliter	a54-differs+g79-same	occulto divinitatis suae prodiens, invinsibiliter visitat cor hominis et	820,2056,172,29	968,2156,188,27
+F0630	0571D	571	missas	missus	missus	a54-differs+g79-same	Illuc ergo Spiritus sanctus missas est, unde spiritus malignus	846,2422,99,28	1000,2512,113,27
+F0631	0571D	571	spirantes	=	spirantis	nonword(g79 reads a word)	fabrorum flatus de contrario spirantes aspicimus, quatuor inde opera	790,2655,134,34	923,2733,141,35
+F0632	0571D	571	flammae	flamma.	flammes	a54-differs	urit, et ad similitudinem flammae foris lambendo quodammodo nigram	652,2840,114,28	785,2910,125,27
+F0633	0572A	571	quae	quas	=	a54-differs	per desiderium currere incipiat, quae prius frigida existens male	1871,598,62,29	2100,741,65,28
+F0634	0572A	571	monetam	moaetam	=	a54-differs	liquefacta per fistulam in monetam funditur et formam accipit,	1544,688,136,22	1760,822,146,27
+F0635	0572B	571	utraeque	=	utrique	g79-differs(ours a word)	et una inferior: quae utraeque in Isaia commemorantur. Vade,	1815,1052,123,30	2031,1179,130,33
+F0636	0572B	571	inferior	inferiori	inferiori	a54-differs+g79-same	fullonis (Isa. VII) De inferior piscina postea sic ait:	1513,1230,121,28	1712,1353,133,28
+F0637	0572B	571	animae	anima	=	a54-differs	est anima, duae naturae animae sunt duae piscinae: Superior	1838,1459,99,28	2053,1575,108,27
+F0638	0572C	571	per	ner	=	a54-differs	calcat, quia electos suos per tribulationem emundat, ut eos	1229,1741,48,30	1409,1850,52,28
+F0639	0572C	571	non	=	nou	negative	erant sicut nix, qualia non potest fullo facere super	1514,2109,51,19	1705,2207,56,19
+F0640	0573A	573	vinae	vinz	vive	a54-differs	fonte, aquae vinae spiritualium donorum descendant per	517,375,69,21	432,510,77,28
+F0641	0573A	573	quaedam	quadam	(absent)	a54-differs	mundi influunt, quasi aquae quaedam ad replendum appetitum nostrae	321,642,124,35	981,741,85,28
+F0642	0573A	573	nostrae	nostra	=	a54-differs	quaedam ad replendum appetitum nostrae carnalitatis. Mundus enim fons	856,653,100,23	785,779,111,26
+F0643	0573B	573	piscinam	=	iam	g79-differs(ours a word)	post motionem aquae in piscinam descenderit, sanus fit a	364,1193,131,36	356,1319,58,21
+F0644	0573B	573	praeventus	proventus	=	a54-differs	infirmitate, quia divina gratia praeventus peccator, si vere se	962,1251,152,31	888,1358,171,34
+F0645	0573B	573	quae	qui	=	a54-differs	Sed jam ipsa verba quae de hac piscina supra	694,1480,61,28	620,1588,66,28
+F0646	0573B	573	vitium	=	vilium	g79-differs(ours a word)	inferioris piscinae bibere, sed vitium est congregare, quia licet	777,1611,95,28	696,1714,103,28
+F0647	0573C	573	non	=	Jenon	negative	animas dicimus, domus Jerusalem non incongrue corpora appellamus. Domus	482,1935,54,20	1009,1982,45,27
+F0648	0573C	573	quae	qua	(absent)	a54-differs	Quasi diceret: Temporalia bona quae transeunt et veterascunt, avare	320,2253,62,26	974,2293,78,28
+F0649	0573D	573	interiorem	=	irem	g79-differs(ours a word)	anima et exteriorem et interiorem murum. Murus exterior est	372,2522,157,30	356,2609,68,21
+F0650	0573D	573	animae,	anima,	=	a54-differs	data est haec virtus animae, ut per eam contra	955,2712,108,34	867,2782,123,33
+F0651	0573D	573	quae	qua	quee	a54-differs	muro munita, anima omnia quae carnis sunt, si possibile	852,2857,59,28	777,2922,67,28
+F0652	0574A	573	non	mon	=	a54-differs	lacum facere, quia culpa non est temporalibus bonis in	1472,574,53,21	1436,697,58,19
+F0653	0574B	573	esse	=	essoet	g79-differs(ours a word)	potest ejusdem culpae socius esse et vindex. Indignum est	1728,1333,59,21	1719,1451,70,20
+F0654	0574C	573	praeeminent	pr:eminent	prieeminent	a54-differs	qui potestate qua caeteris praeeminent libere subjectorum culpas arguere	1360,2063,177,36	1316,2160,191,36
+F0655	0574D	573	TIT.	Tiv.	Tir.	a54-differs	quod merito possit culpare. TIT. CLXXVII. Mystica descriptio naturae	1190,2894,61,28	1104,2959,63,28
+F0656	0575A	575	non	nou	=	negative	plagae violentia ut currere non queat, debilitata ac retardata	482,422,52,20	607,556,58,20
+F0657	0575A	575	Tunc	=	Tune	g79-differs(ours a word)	secum sagittam infixam portat. Tunc circuit gemens et dolens,	1016,549,76,27	1180,682,84,27
+F0658	0575A	575	quae	qua	=	a54-differs	dolens, nec inveniens manum quae mortiferum telum de corpore	305,652,61,28	425,778,67,28
+F0659	0575C	575	TIT.	Tis.	Tir.	a54-differs	statim istam sponte derelinquit. TIT. CLXXVIII. De quadruptici sanorum	287,2010,63,30	423,2084,62,28
+F0660	0575C	575	quadruptici	quadruptci	quadruplici	a54-differs	derelinquit. TIT. CLXXVIII. De quadruptici sanorum et aegretorum differentia.	594,2013,167,34	763,2085,187,36
+F0661	0576B	575	motus	uos	=	a54-differs	per consensum non inclinant, motus ipse, qui ex vitio	1829,1611,89,20	2054,1703,97,26
+F0662	0576B	575	peccato	peccata	=	a54-differs	vitio corruptionis oritur, pro peccato sentientibus nec consentientibus non	1806,1654,112,30	2031,1747,120,35
+F0663	0576C	575	veniam	venis	=	a54-differs	merentur; si peccaverint, citius veniam consequuntur. Qui autem fortioris	1220,2151,105,28	1421,2236,117,27
+F0664	0576C	575	De	Ze	=	a54-differs	rei habentur. TIT. CLXXIX. De eo quod scriptum est:	1355,2348,39,28	1599,2421,43,27
+F0665	0577A	577	affectus	=	effectus	g79-differs(ours a word)	ex vitio est, quando affectus aliquo reprehensibili dolore tangitur,	1018,700,114,29	977,818,124,29
+F0666	0577A	577	justitiam	=	justi-	g79-differs(ours a word)	compatimur, cum scilicet vel justitiam premi, vel innocentiam affligi	1053,1026,79,35	1014,1129,86,36
+F0667	0577B	577	videmus.	=	videamus.	g79-differs(ours a word)	premi, vel innocentiam affligi videmus. Compassio ex vitio est	907,1071,130,28	851,1174,146,28
+F0668	0577B	577	autem	=	mem	g79-differs(ours a word)	tangi potest compassione. Ubi autem utrumque veraciter impassibile erit,	419,1438,91,23	360,1530,87,26
+F0669	0577C	577	culpae	culpa	eulpe	a54-differs	nostri generis similitudine sicut culpae non corrigendae irascimur, ita	425,2170,86,35	370,2241,97,35
+F0670	0577C	577	non	(absent)	(absent)	negative	corrigendae irascimur, ita naturae non exstinguendae miseremur. Nunc autem	1026,2173,104,25	999,2243,113,27
+F0671	0577C	577	translata	=	lata	g79-differs(ours a word)	sed postea ad incorruptionem translata deponet. Nunc interim in	1042,2314,89,24	360,2417,59,29
+F0672	0577D	577	carnis	«aruis	=	a54-differs	ut et per immortalitatem carnis contra passionem carnis, per	341,2492,90,27	428,2553,100,28
+F0673	0577D	577	Infirmatus	=	Infirmas(	g79-differs(ours a word)	utroque nos aegrotantes sanaret. Infirmatus est passione in poena	969,2813,159,29	976,2865,139,28
+F0674	0577D	577	passionem;	passio-	passio-	a54-differs+g79-same	carnem suam tradidit ad passionem; propter misericordiam animam suam	1020,3048,105,35	993,3087,122,40
+F0675	0578B	577	contrarius	=	arius	g79-differs(ours a word)	debuit. Neque ideo sibi contrarius fuit, si secundum pietatem	1325,1393,152,26	1400,1485,82,28
+F0676	0578B	577	debitem	=	debitum	nonword(g79 reads a word)	quod secundum justitiam Divinitati debitem noluit, quia et hoc	1335,1483,121,27	1325,1573,129,28
+F0677	0578B	577	utrumque	utrimque.	=	a54-differs	velle et illud nolle, utrumque voluit, Scriptum est enim:	1295,1534,143,29	1268,1620,157,34
+F0678	0578C	577	turbabatur	=	turbatur	g79-differs(ours a word)	turbatio. Bona turbatio. Bene turbabatur qui pietate movebatur. Turbavit	1568,1757,162,27	1609,1841,192,37
+F0679	0578C	577	Sic	=	Sie	g79-differs(ours a word)	tibi fecisti malum hoc. Sic turbavit Jesus semetipsum, quando	1468,2123,48,30	1464,2196,50,28
+F0680	0578D	577	nec	=	neo	negative	sed propter illos qui nec in malo corrigendi, neque	1177,3056,51,21	1170,3083,57,52
+F0681	0578D	577	malo	male	=	a54-differs	malo corrigendi, neque a malo erant liberandi.	1708,3045,71,30	1735,3088,76,32
+F0682	0579A	579	non	=	uon	negative	autem jam secundum carnem non novimus (II Cor. V)	756,526,51,20	934,640,56,19
+F0683	0579A	579	(II	(I1	(absent)	a54-differs	secundum carnem non novimus (II Cor. V) postquam resurgens	965,517,43,37	1009,633,135,27
+F0684	0579A	579	Deo	=	Dvo	g79-differs(ours a word)	quod enim vivit, vivit Deo (Rom. VI) TIT. CLXXXI.	295,656,56,30	546,765,62,27
+F0685	0579A	579	non	mon	=	a54-differs	VII) Plerique Latini codices non habent manu sua, sed	294,904,54,21	577,1021,59,19
+F0686	0579A	579	nisi	=	msi	negative	sua et lingua sua, nisi intelligatur quod manu aquam	563,1032,50,29	733,1146,58,27
+F0687	0579B	579	manu	sana	=	a54-differs	itaque numerus eorum qui, manu in os projiciente, aquam	288,1408,83,22	448,1512,87,20
+F0688	0579B	579	fieret.	feret.	=	a54-differs	facilius et minore labore fieret. Pauci vero quia non	287,1673,90,45	447,1772,94,29
+F0689	0579C	579	quorum	forum	=	a54-differs	aquam in os jactam, quorum numerus, quia trecenti erant,	280,1763,125,63	447,1870,125,29
+F0690	0579C	579	etiam	=	eliam	g79-differs(ours a word)	Thau graecam. Quo numero etiam gentes magis in crucifixum	377,1863,83,29	543,1950,88,28
+F0691	0579D	579	Salvatoricum	Salvatorcum	Salvator	a54-differs	in infirmitate, quam curvam Salvatoricum invenisset, erexit atque a	503,2729,198,29	672,2797,134,28
+F0692	0580A	579	liberavit	=	libera-	g79-differs(ours a word)	cum post victoriam qua liberavit Hebraeos ex auro spoliorum	1824,708,101,29	2072,799,90,28
+F0693	0580B	579	unde	un.'e	=	a54-differs	loco dicere voluit et unde erat aurum et quid	1849,1310,72,25	2095,1376,66,29
+F0694	0580C	579	non	nou	=	negative	me; si victurus sum, non moriar. Quid medicus faciet?	1548,2007,52,20	1784,2055,59,20
+F0695	0580C	579	medicus	=	medi-	g79-differs(ours a word)	sum, non moriar. Quid medicus faciet? quod futurum est,	1828,2001,87,27	2084,2047,81,28
+F0696	0580C	579	nos.	uos.	=	a54-differs	si vult Deus, justificabit nos. Et nemo dicit: Nolite	1127,2234,60,21	1334,2279,67,20
+F0697	0580D	579	sit	ait	siL	a54-differs	et hominis, et quod sit duplex, superior et inferior.	1327,2677,35,27	1511,2722,41,23
+F0698	0580D	579	Nec	=	Neo	negative	et in corde requiescit. Nec discedit unde exit, et	1638,2769,55,29	1966,2816,64,29
+F0699	0580D	579	non	nou	=	negative	exit, et accedit ubi non fuit. Estque velanda atque	1434,2823,53,21	1751,2869,59,20
+F0700	0581A	581	sic	=	sie	g79-differs(ours a word)	indumentum carnis assumpsit, et sic visibilis apparuit. Tertio sacro	675,518,40,28	621,637,44,28
+F0701	0581A	581	velanime	=	velamine	nonword(g79 reads a word)	visibilis apparuit. Tertio sacro velanime verborum induta eadem sapientia	427,562,134,29	357,682,146,28
+F0702	0581A	581	egreditur	=	itur	g79-differs(ours a word)	quoque nostra sapientia semper egreditur velata; habet enim legem	335,748,141,35	351,859,59,27
+F0703	0581A	581	formosae	=	formosa»	g79-differs(ours a word)	velata; habet enim legem formosae mulieris, quae, si in	861,747,123,29	838,859,140,27
+F0704	0581A	581	si	$i	(absent)	a54-differs	pretiosa incedat, pulchrior apparet; si vero in veste vili,	334,841,24,28	850,903,244,35
+F0705	0581A	581	ager,	=	per,	g79-differs(ours a word)	(Prov. XV) Cor est ager, sensus radix, cogitatio palmes,	335,1029,75,30	350,1132,54,29
+F0706	0581B	581	aurem,	aurei,	arem,	a54-differs	sapientia quae intrat per aurem, quae, sicut torcular, separat	393,1258,106,26	350,1355,89,27
+F0707	0581B	581	quae,	qua,	quse	a54-differs	quae intrat per aurem, quae, sicut torcular, separat significationem	510,1259,71,28	452,1355,67,28
+F0708	0581C	581	CLXXXV.	=	LXX	g79-differs(ours a word)	et caetera talia. TIT. CLXXXV. De obedientia, quibus sit	402,2218,154,29	372,2276,66,46
+F0709	0581C	581	Quaedam	Quadam	edam	a54-differs	obedientia, quibus sit praestanda. Quaedam sunt ita mala ut	359,2265,127,34	350,2325,93,29
+F0710	0581C	581	quaedam	=	quidam	g79-differs(ours a word)	nunquam licite fieri possint; quaedam ita bona ut nunquam	457,2312,124,36	417,2370,135,36
+F0711	0581D	581	quaedam	quidam	quzedam	a54-differs	non fiant. Sunt autem quaedam media, quae, pro tempore,	430,2449,123,34	378,2503,136,36
+F0712	0581D	581	fiunt.	fiant.	=	a54-differs	vero mala, quia male fiunt. In his ergo praeceptum	583,2539,80,28	546,2592,81,28
+F0713	0581D	581	non	nou	=	negative	potest ut fiant vel non fiant. Ex his autem	671,2639,52,20	642,2689,59,19
+F0714	0581D	581	quae,	qui,	(absent)	a54-differs	fieri. Secundum rationem praecipiuntur quae, etsi causam manifestam non	318,2869,71,27	892,2861,213,36
+F0715	0582A	581	quae	=	qua	g79-differs(ours a word)	exstat cur fieri debeant; quae tamen si fiant, nec	1180,386,61,28	1151,510,67,29
+F0716	0582A	581	nec	=	ncc	negative	fiant, nec ratio laeditur, nec justitia violatur. Praeceptum ex	1793,386,51,22	1802,513,54,20
+F0717	0582A	581	quae	qui	quz	a54-differs	hujusmodi. In his ergo quae ex ratione praecipiuntur obedire	1353,935,61,29	1325,1042,67,27
+F0718	0582A	581	quae	qua	quee	a54-differs	poenalis culpa. In his quae secundum rationem praecipiuntur, obedire	1903,984,61,28	1915,1090,68,28
+F0719	0582B	581	praeter	prae	preeter	a54-differs	quae secundum rationem et praeter ratione praecipiuntur, non obedire	1891,1258,71,29	1910,1357,73,28
+F0720	0582B	581	ratione	rationem	rationem	a54-differs+g79-same	secundum rationem et praeter ratione praecipiuntur, non obedire obedientiam	1226,1294,133,28	1207,1389,143,28
+F0721	0582B	581	non	=	noa	negative	in illo vero primo non obedienti poena debetur. TIT.	1757,1396,54,21	1763,1489,57,20
+F0722	0582B	581	TIT.	Tiv.	Tir.	a54-differs	non obedienti poena debetur. TIT. CLXXXVI. De bono summo	1171,1488,61,29	1152,1567,62,28
+F0723	0582B	581	non	=	uon	negative	De bono summo et non summo, et de multiplici	1736,1498,53,22	1751,1579,56,19
+F0724	0582D	581	adinvicem	=	invicem	g79-differs(ours a word)	incorporea natura; quae sicut adinvicem ipsae diversae sunt, sic	1798,2453,153,28	1865,2507,127,29
+F0725	0582D	581	naturae	natura	ture	a54-differs	quasi pulchritudo quaedam spiritualis naturae ipsa cognitio veritatis, et	1897,2963,51,23	1163,3040,75,27
+F0726	0583A	583	Ista	[sta	lsta	a54-differs	malum sed etiam peccatum. Ista igitur culpa est, et	662,783,51,28	793,904,58,27
+F0727	0583C	583	metus,	motus,	motus,	a54-differs+g79-same	crescit ille pravus aversionis metus, et exundat in pejus,	420,2259,99,28	542,2334,109,34
+F0728	0583D	583	motus	notus	=	a54-differs	motus mentis peccatum est; motus vero corporis, explicatio peccati:	659,2996,90,24	781,3045,98,27
+F0729	0583D	583	suo	auo	=	a54-differs	eo quod mens motu suo a Deo avertitur culpam	955,3046,50,22	1092,3095,57,24
+F0730	0584B	583	percutit	=	perculit	g79-differs(ours a word)	crimina, et corporali gladio percutit ad puniendum: Novum Testamentum	1353,1050,115,34	1643,1174,126,35
+F0731	0584B	583	malum	mulum	=	a54-differs	CLXXXVIII. De eo qui malum vel bonum male facit,	1600,1278,100,28	1847,1394,107,29
+F0732	0584B	583	CLXXXIX.	=	XXIX.	g79-differs(ours a word)	nominat opus bonum. TIT. CLXXXIX. De naturae hominis comprobatione.	1241,1629,164,31	1485,1746,101,46
+F0733	0584C	583	non	nou	=	negative	illis confert natura quibus non est providentia. Homo sic	1555,1735,53,20	1809,1847,59,20
+F0734	0584C	583	Sapientiae.	Sapientia,	=	a54-differs	De egressu et regressu Sapientiae. Exivi a Patre et	1738,1876,157,36	1949,1973,177,37
+F0735	0584C	583	pullulat,	=	pullulet,	g79-differs(ours a word)	corde radicat, in ore pullulat, in aure torculatur, et	1404,2240,122,36	1684,2329,132,37
+F0736	0584C	583	sapientiae,	sapienti,	sapientis,	a54-differs	recipitur. Vox vestimentum est sapientiae, sicut scriptum est: Lingua	1221,2331,149,35	1525,2419,165,36
+F0737	0585A	585	nobis	uobis	=	a54-differs	ad nos descendunt, in nobis non deficiunt; et quando	1009,512,78,27	931,640,89,29
+F0738	0585A	585	non	mon	(absent)	a54-differs	nos descendunt, in nobis non deficiunt; et quando a	296,567,57,20	931,640,89,29
+F0739	0585A	585	minorationem	=	minora;	g79-differs(ours a word)	quando a nobis recedunt minorationem pro nobis non recipiunt.	969,557,118,28	891,685,129,28
+F0740	0585B	585	dissimulat,	=	simulat,	g79-differs(ours a word)	evitanda imminenti poena bonum dissimulat, retenta voluntate boni; servilis	432,1206,163,32	361,1294,130,36
+F0741	0585C	585	dictum	=	itum	g79-differs(ours a word)	in pace, de quibus dictum est: Qui posuit fines	423,1965,101,28	360,2029,65,26
+F0742	0585D	585	his	Vis	(absent)	a54-differs	carnis desideria terrena. Ex his tribus duo tertio conjuraverunt	315,2590,43,28	983,2609,46,28
+F0743	0585D	585	nos:	mos	=	a54-differs	diabolo auxilium ferunt contra nos: unus est vicinus, alter	556,2688,50,20	427,2750,57,21
+F0744	0585D	585	vicinus,	=	vicimus,	g79-differs(ours a word)	contra nos: unus est vicinus, alter domesticus. Mundus enim	811,2680,124,31	670,2743,138,36
+F0745	0586A	585	muscae.	musca.	muscs&.	a54-differs	est, delectatio sagimen, cogitationes muscae. Propterea ubi desideria abundant,	1139,517,110,20	1079,666,123,20
+F0746	0586A	585	non	nou	=	negative	habuit, per quam Deum non potuit cognoscere positum in	1876,1023,53,19	1858,1149,60,20
+F0747	0586B	585	quae	qui	=	a54-differs	fidem; prudentia autem mundi quae carnis tantum commoda quaerere	1763,1388,61,29	1727,1502,68,28
+F0748	0586B	585	prudentiam,	prudentium,	=	a54-differs	Deus: sapientiam, per stultitiam; prudentiam, per insaniam. Quasi enim	1593,1654,184,35	1561,1761,196,36
+F0749	0586D	585	quae	qua	=	a54-differs	I) Stulta enim videbantur quae dicebantur, sed tamen per	1883,2767,63,28	1860,2840,68,29
+F0750	0586D	585	Quae	Qua	=	a54-differs	quae probabantur et amabantur. Quae probabantur ratione stulta, et	1882,2851,66,34	1855,2920,73,34
+F0751	0587A	587	animae.	anima.	=	a54-differs	CXCVIII. De trina refectione animae. Trina refectione Deus animam	936,461,106,26	1075,618,115,29
+F0752	0587A	587	per	aper	(absent)	a54-differs	Deus animam fidelem pascit: per verbum, per sacramentum, per	323,561,60,29	1138,690,97,36
+F0753	0587B	587	fletum	=	flet	g79-differs(ours a word)	tribuet illi desiderium et fletum et planctum et humiliationem	496,1334,93,29	599,1561,50,28
+F0754	0587B	587	diei	dici	=	a54-differs	(Psal. L) Et ut diei exitus sui memor sit,	1068,1514,53,28	1202,1739,60,29
+F0755	0587B	587	suae:	su:	su:	a54-differs+g79-same	describat in conspectu mentis suae: necnon et meritos honores	555,1661,56,21	665,1882,81,20
+F0756	0587B	587	non	nou	=	negative	in timore Domini; et non titubaverit ad locum suum,	911,1752,52,20	1048,1971,59,19
+F0757	0588A	587	spinae	spina	Sieutspinz	a54-differs	oculis est monachi. Sicut spinae et tribuli in agro	1875,464,87,35	1970,628,186,37
+F0758	0588A	587	orat	=	oret	g79-differs(ours a word)	victum, quid prodest quod orat et vigilat sicut mercenarius	1583,878,61,22	1748,1029,64,26
+F0759	0588D	587	Eliae,	=	Elige;	g79-differs(ours a word)	qui discipulum te dicis Eliae, fac quod ipse Elias	1821,2616,80,33	2009,2721,86,37
+F0760	0588D	587	ADNOTATIONES	(absent)	(absent)	nonword	tom. II. LIBER SECUNDUS. ADNOTATIONES ELUCIDATORIAE IN QUOSDAM PSALMOS	1673,2936,64,23	1876,3082,69,29
+F0761	0588D	587	ELUCIDATORIAE	(absent)	(absent)	nonword	II. LIBER SECUNDUS. ADNOTATIONES ELUCIDATORIAE IN QUOSDAM PSALMOS DAVID.	1673,2936,64,23	1876,3082,69,29
+F0762	0589A	589	via	tia	(absent)	a54-differs	consilio impiorum: et in via peccatorum non stetit, et	298,1169,44,28	1026,1205,31,28
+F0763	0589A	589	peccatorum	=	Horum	g79-differs(ours a word)	impiorum: et in via peccatorum non stetit, et in	358,1172,165,31	360,1254,105,25
+F0764	0589A	589	contemplationem	=	contemplatio»	g79-differs(ours a word)	I) Quandiu anima per contemplationem Deo adhaeret, manet in	885,1210,206,36	842,1294,220,35
+F0765	0589B	589	pravae	pravi	(absent)	a54-differs	quo quisque explet propositum pravae voluntatis. Modus fabricandi talis	307,1680,88,27	874,1693,185,37
+F0766	0589B	589	sunt	=	ant	g79-differs(ours a word)	de longe olfacit: qualia sunt latrocinium et furtum. Neque	417,2094,63,23	360,2142,46,27
+F0767	0589C	589	quaedam	quadam	=	a54-differs	operantur in omni peccato; quaedam tamen sunt peccata, ubi	779,2274,123,34	729,2318,135,36
+F0768	0589C	589	pravo	=	prava	g79-differs(ours a word)	obsequio, quasi palpanda, in pravo consensu confirmat. Adaptata materia,	620,2744,86,28	544,2773,91,28
+F0769	0590B	589	tu:	=	estu:	g79-differs(ours a word)	me: Filius meus es tu: ego hodie genui te	1745,1825,29,22	1707,1862,85,25
+F0770	0591A	591	CAP.	=	Car.	g79-differs(ours a word)	faciem tuam (Psal. XLIX) CAP. VIII. De causa litis	319,713,67,28	403,806,71,28
+F0771	0591B	591	ut	At	=	a54-differs	quia diabolus nunquam meruit ut hominem sibi subjectum premeret,	314,1350,35,24	406,1427,32,26
+F0772	0591B	591	enim	*uim	=	a54-differs	ab eo premeretur. Licet enim ignoraret falsum esse quod	313,1438,77,28	407,1514,79,28
+F0773	0591C	591	placare	=	placere	g79-differs(ours a word)	iniret. Sed Deum rationabiliter placare non poterat, nisi et	921,2122,107,36	1047,2180,202,37
+F0774	0591C	591	nec	=	nee	negative	sublata minus esset. Sed nec hominem, pro homine reddere	940,2357,51,20	1082,2412,57,21
+F0775	0592B	591	solum,	solui,	=	a54-differs	pro homine, qui non solum, ut dictum est par,	1484,1158,99,33	1655,1248,108,35
+F0776	0592B	591	non	mon	=	a54-differs	nisi ut poenam, quam non debebat, sponte et obedienter	1405,1532,54,20	1570,1612,60,20
+F0777	0592C	591	poenae	poena	=	a54-differs	poenam susciperet qui nil poenae debuisset. Sed talis nullus	1857,1856,88,26	2046,1922,98,28
+F0778	0592D	591	quae	quas	quse	a54-differs	portas mortis frangens, captivitatem quae ibidem tenebatur liberam eduxit.	1354,2451,61,28	1520,2500,67,29
+F0779	0592D	591	interrogant	interroganti	=	a54-differs	pauperem respiciunt; palpebrae ejus interrogant filios hominum (Psal. IX)	1157,2626,160,36	1308,2672,191,36
+F0780	0592D	591	bonos	bonas	=	a54-differs	quando in praescientia sua bonos ad salutem disponit. Isti	1858,2813,86,28	2049,2847,100,29
+F0781	0592D	591	quae	qua	=	a54-differs	Isti oculi palpebras habent, quae aliquando aperiuntur. Quando in	1157,2907,61,28	1309,2946,68,29
+F0782	0593A	593	clandit	claudit	claudit	a54-differs+g79-same	evenire permittit, quasi palpebras clandit quia, dum merita singulorum	684,424,102,29	751,571,109,28
+F0783	0593A	593	Ocuti	=	Oculi	nonword(g79 reads a word)	alter ut custodiat. Item: Ocuti ejus in pauperem respiciunt;	396,837,78,28	451,975,84,27
+F0784	0593B	593	LXXVI)	=	.xxvi).	g79-differs(ours a word)	Defecit spiritus meus (Psal. LXXVI) CAP. X. Quod locutio	615,1623,105,36	759,1729,113,35
+F0785	0593B	593	CAP.	=	Car.	g79-differs(ours a word)	spiritus meus (Psal. LXXVI) CAP. X. Quod locutio sit	302,1680,65,28	351,1784,72,28
+F0786	0593C	593	CAP.	=	Car.	g79-differs(ours a word)	ad petenda transitoria cohortatur. CAP. XI. Qui sint timorem	302,2319,64,30	356,2408,72,29
+F0787	0593D	593	noluerint,	=	noluerunt,	g79-differs(ours a word)	Dei ante oculos habere noluerint, viam pacis agnoscere non	534,2527,146,34	596,2622,166,34
+F0788	0593D	593	uit,	inquit,	inquit	a54-differs+g79-same	loquens: Si crederetis in uit, Moysi, crederetis forsitan et	303,2713,99,34	364,2802,110,36
+F0789	0593D	593	nisi	=	inlegenisi	negative	et quid in lege nisi timorem Dei intelligere debemus?	1036,2757,53,28	1028,2840,169,38
+F0790	0593D	593	VII)	(absent)	(absent)	tei-extra-word(absent in both)	Deum, nihil negligit (Eccle. VII) Et sicut in Psalmo	700,3033,99,38	828,3109,114,35
+F0791	0594B	593	qui	quia	=	a54-differs	Deum cognoscere non potest, qui a me illuminatus non	1140,1130,76,36	1241,1237,50,36
+F0792	0594B	593	cognescendum	cogaoscendum	cognoscendum	a54-differs	idcirco vos ad me cognescendum non illumino, quia vestram	1419,1220,218,37	1529,1329,245,35
+F0793	0594D	593	Psalmistae,	Psalmista	=	a54-differs	veritatis. Sed adhuc testimonium Psalmistae, quod supra positum est,	1550,2511,150,29	1696,2611,177,35
+F0794	0594D	593	quae	qua	quss	a54-differs	ad Deum currit. Animam quae mundum hunc diligit	1549,3032,61,29	1680,3094,64,51
+F0795	0594D	593	diligit	diligis	(absent)	a54-differs	Animam quae mundum hunc diligit	1850,3017,94,51	1680,3094,64,51
+F0796	0595A	595	priusquam	=	prius	g79-differs(ours a word)	porrigis, ut accipias. Sed priusquam accipis, visum dirigis ut	706,841,157,35	836,964,85,36
+F0797	0595B	595	visus	=	visu	g79-differs(ours a word)	gustandi. Non solum igitur visus in concupiscentia praecedit sensus	974,1390,74,27	1149,1501,69,27
+F0798	0595B	595	ipsos;	=	ipso;	g79-differs(ours a word)	concupiscentia videndi praecedunt semet ipsos; et totum quodammodo in	493,1527,94,35	645,1632,82,37
+F0799	0595D	595	quae	qui	=	a54-differs	Duo quippe ista sunt, quae praecipue inchoantium propositum labefactare	744,2649,61,28	880,2715,67,28
+F0800	0596A	595	mundo	mando	=	a54-differs	homo factus invenerit in mundo quod suum esset; et	1832,850,99,28	2071,984,79,19
+F0801	0596B	595	venit	venis	=	a54-differs	mundum visitans in propria venit (Joan. I) et homo	1859,1161,72,27	2057,1278,90,29
+F0802	0596B	595	non	nou	=	negative	longam negligentiam sua possessione non privandum. Deus dixit aliena	1612,1723,53,20	1893,1822,60,20
+F0803	0596C	595	misereri	=	miseri	g79-differs(ours a word)	Deus dixit se velle misereri per benignitatem propriam; diabolus	1611,2127,123,27	1813,2216,101,28
+F0804	0596D	595	non	nou	=	negative	aliena ad gehennam manum non mittere, si sua redderentur;	1878,2548,53,19	2085,2623,62,21
+F0805	0597A	597	se	ee	=	a54-differs	Deus dixit se privilegio dominationis utriusque potestatem	446,398,30,20	543,527,34,21
+F0806	0597A	597	lata,	fata,	=	a54-differs	ruribus, et montibus altis, lata, et aspectu patentia, magna	280,891,69,34	362,1008,68,35
+F0807	0597B	597	Tunc	=	Tune	g79-differs(ours a word)	tuus videt, tibi dabo. Tunc diabolus, qui omne sublime	283,1118,79,30	364,1231,84,27
+F0808	0597B	597	patentia,	=	patientia,	g79-differs(ours a word)	in rupibus ac deserta patentia, et quasi totum sibi	373,1258,132,33	449,1364,149,35
+F0809	0597C	597	animas	animus	animus	a54-differs+g79-same	quando diuturna exspectatione fatigatus animas spem coeptam deserit, quasi	445,1992,106,27	518,2076,116,28
+F0810	0597D	597	primae	prima	=	a54-differs	fluens, quia de illa primae conditionis suae gloria per	408,2772,95,35	471,2833,103,35
+F0811	0597D	597	Domine,	=	Domino,	g79-differs(ours a word)	Jeremias plangit, dicens: Vide, Domine, afflictionem meam, quoniam erectus	533,3046,120,36	590,3100,133,37
+F0812	0598A	597	contra	=	contre	g79-differs(ours a word)	dexteram maxillam praebemus, si contra exteriora damna, animae virtutes	1114,628,94,23	1259,742,101,27
+F0813	0598A	597	quae	qua	=	a54-differs	et si quaedam sunt quae laetificant, multa sunt quae	1198,998,59,28	1340,1104,68,28
+F0814	0598A	597	CAP.	=	Car.	g79-differs(ours a word)	multa sunt quae contristant. CAP. XVI. Dextera et sinistra	1117,1035,64,29	1256,1140,70,28
+F0815	0598A	597	quae	qua	=	a54-differs	Dextera et sinistra Dei quae sint, et ubi delectatio	1659,1045,59,28	1835,1150,64,28
+F0816	0598B	597	quaedam	quadam	quadam	a54-differs+g79-same	temporalibus autem bonis delectationes quaedam sunt; sed usque in	1119,1256,122,35	1493,1364,136,36
+F0817	0598D	597	etiam,	=	eliam,	g79-differs(ours a word)	autem orantes vana cogitamus, etiam, si veritatem loquimur, cogitando	1135,2462,93,32	1253,2523,98,36
+F0818	0598D	597	CAP.	=	Car.	g79-differs(ours a word)	eis per deliberationem delectatur. CAP. XVIII. De examine bonorum	1139,2782,64,29	1249,2835,69,29
+F0819	0599A	599	constantiae	constanti	constantis	a54-differs	sunt, quia per gravitatem constantiae et perseverantiam virtutis ad	903,472,161,28	1003,601,175,29
+F0820	0599A	599	custodivi	custodiri	egocustodivi	a54-differs	verba labiorum tuorum, ego custodivi vias duras (Psal. XVI)	923,785,126,28	944,915,208,36
+F0821	0599B	599	Sed	Se	(absent)	a54-differs	gradientes duras vias habemus. Sed has duras vias illi	1065,1058,54,29	1006,1182,218,29
+F0822	0599D	599	non	mon	=	a54-differs	charitatem deserere cogitur qui non didicit adhuc diligere, nisi	350,2551,55,22	385,2628,61,21
+F0823	0599D	599	tuae	tuo	=	a54-differs	justus. A resistentibus dexterae tuae custodi me ut pupillam	746,2720,52,22	836,2801,56,25
+F0824	0600B	599	Quae	Qua	Qua	a54-differs+g79-same	gaudia aeterna. CAP. XXII. Quae sint alae Dei, sub	1425,1320,66,34	1556,1421,70,34
+F0825	0600C	599	CAP.	=	Car.	g79-differs(ours a word)	prava delectatio non retardat. CAP. XXIV. Praevenire, et supplantare	1216,2095,66,29	1297,2195,71,30
+F0826	0600D	599	Sed	Bed	=	a54-differs	intus luctabatur ut sustineret. Sed diabolus supplantatus est, quia	1194,2937,54,28	1272,3017,60,29
+F0827	0601A	601	quaedam	quidam	=	a54-differs	electos suos redemit, quasi quaedam membra praecidit a corpore	880,599,122,35	812,745,136,36
+F0828	0601A	601	membra	mem|	(absent)	a54-differs	suos redemit, quasi quaedam membra praecidit a corpore diaboli.	1023,606,86,20	812,745,136,36
+F0829	0601B	601	meae,	=	meo,	g79-differs(ours a word)	meus, et cornu salutis meae, et susceptor meus (Psal.	839,1270,74,23	756,1439,85,26
+F0830	0601B	601	dilectionis	lectionis	(absent)	a54-differs	Diligam te, Domine. Causas dilectionis subjungit, quia fortitudo mea,	310,1447,125,28	904,1560,102,47
+F0831	0601B	601	firmamentum,	mentum,	firma,	a54-differs	quia fortitudo mea, quia firmamentum, quia refugium meum, quia	309,1498,128,27	959,1610,97,27
+F0832	0601C	601	Liberator	Libera-	(absent)	a54-differs	fortitudo pugnanti ut vincat. Liberator per baptismum, refugium per	985,1768,109,29	947,1924,107,27
+F0833	0601C	601	CAP.	(absent)	(absent)	tei-extra-word(absent in both)	salutis est fiducia bona. CAP. XXVII. Dolores, et laquei	687,2365,81,28	961,2502,88,28
+F0834	0601D	601	Dolores	=	dores	g79-differs(ours a word)	laquei mortis (Psal. XVII) Dolores mortis, passibilitas, et mortalitas.	301,2630,110,28	352,2757,80,30
+F0835	0601D	601	qui	quia	quia	a54-differs+g79-same	potuit. Torrentes iniquitatis conturbaverunt, qui hujus mundi vanitas ad	821,2864,62,35	871,2981,69,36
+F0836	0602A	601	suae	su:	sus	a54-differs	Tunc ergo Deus salutis suae protectionem nobis tribuit, quando	1526,799,55,21	1656,973,63,24
+F0837	0602C	601	virtutum	=	virtutem	g79-differs(ours a word)	lapsi sunt ad consummationem virtutum perducit. O bona, o	1733,1815,129,27	1735,1911,137,30
+F0838	0603A	603	pravae	prava	=	a54-differs	inobedienter excipere, et constanter pravae delectationi contraire, et patienter	527,936,89,28	626,1048,99,27
+F0839	0603C	603	Mens	Meus	=	a54-differs	est, supra nos est. Mens ergo justi supra se	772,2220,76,28	906,2311,85,29
+F0840	0603D	603	suae	sui	sus;	a54-differs	ambulat; ipsa eam quodammodo suae occupationis molestia coangustat; et	1057,2457,56,21	1198,2548,65,21
+F0841	0604A	603	CAP.	=	Car.	g79-differs(ours a word)	constituto, vestigia non infirmantur. CAP. XXXII. Quid sint inimici	1134,682,66,29	1326,828,70,28
+F0842	0604A	603	inimicos	inimicus	=	a54-differs	(Psal. XVII) Quosdam spirituales inimicos habemus, qui nobis insidiantur,	1392,852,125,28	1593,993,137,29
+F0843	0604A	603	quanto	quarto	=	a54-differs	qui nobis insidiantur, qui quanto magis occulti sunt, tanto	1339,902,102,32	1531,1039,109,33
+F0844	0604A	603	Hi	li	=	a54-differs	tanto amplius nocere possunt. Hi sunt motus carnales, qui	1491,944,32,27	1697,1083,36,27
+F0845	0604C	603	tumeus,	=	tumens,	nonword(g79 reads a word)	statim per impatientiae vitium tumeus, totum, quod contra voluntatem	1617,1774,105,23	1821,1892,127,32
+F0846	0604C	603	nos	uos	=	a54-differs	Oportet ergo ut, dum nos vel loquentes, vel consulentes	1663,2098,50,21	1851,2213,55,20
+F0847	0604D	603	ad	Da	=	a54-differs	superbiam, et occursum ejus ad quem tendit, id est	1127,2407,70,43	1322,2518,36,27
+F0848	0604D	603	sic	=	sie	g79-differs(ours a word)	enim vitia investigando persequimur, sic comprehendimus inveniendo; et donec	1298,2650,39,27	1462,2741,45,27
+F0849	0604D	603	CAP.	=	Car.	g79-differs(ours a word)	subjugationem vitiorum non relaxamur. CAP. XXXIII. De timore servili	1168,2789,64,28	1315,2873,70,29
+F0850	0605A	605	nobis	nolis	is	a54-differs	lex nobis proponitur qua in via	353,398,79,28	359,502,27,29
+F0851	0605A	605	animae	anima	animz	a54-differs	animae jucunditatem, in futuro animae pariter et corporis beatitudinem:	817,486,97,27	704,593,106,27
+F0852	0605A	605	et	e£	(absent)	a54-differs	hoc est de praesenti, et semen ejus haereditabit terram	394,632,24,22	917,681,152,36
+F0853	0605A	605	tenim	enim	enim	a54-differs+g79-same	in bonis demorabitur. Quidquid tenim carnaliter dulce est suae	619,763,82,28	591,858,79,28
+F0854	0605D	605	tua.	=	tuas.	g79-differs(ours a word)	(ibid.) Quae est paupertas tua. Tribulationes cordis mei multiplicatae	926,2694,56,21	989,2779,77,26
+F0855	0605D	605	multiplicatae	multiplicat	multiplicatee	a54-differs	tua. Tribulationes cordis mei multiplicatae sunt. Non est periculosa	604,2734,179,34	640,2820,203,37
+F0856	0605D	605	me	se	=	a54-differs	De necessitatibus meis erue me (ibid.) Multae sunt necessitates	656,2927,42,19	580,3006,46,19
+F0857	0605D	605	Multae	=	Multi	g79-differs(ours a word)	meis erue me (ibid.) Multae sunt necessitates bonorum in	826,2919,88,28	771,2998,100,28
+F0858	0606C	605	superbiae	superbi:	superbis	a54-differs	pertulisse cognoverunt, statim typo superbiae eriguntur, eoque minus misericordiam	1230,2184,135,35	1211,2286,151,36
+F0859	0606D	605	Quoniam	Quo,»	(absent)	a54-differs	falsitate male mihi complacebam? Quoniam	1857,3051,75,35	1505,3132,84,28
+F0860	0607A	607	CAP.	=	Car.	g79-differs(ours a word)	complacui in veritate tua. CAP. XXXV. De agnitione, et	330,467,64,26	434,607,70,29
+F0861	0607B	607	es	=	os	g79-differs(ours a word)	mea, et refugium meum es tu (Psal. XXX) Contraria	1023,1290,28,20	1191,1403,33,20
+F0862	0607B	607	tu	=	lu	g79-differs(ours a word)	et refugium meum es tu (Psal. XXX) Contraria loqui	1064,1287,30,23	1236,1397,30,25
+F0863	0607B	607	proptiam	propriam	propriam	a54-differs+g79-same	provocat inimicum. Cum vero proptiam infirmitatem ad memoriam revocat,	869,1553,138,35	1061,1661,147,36
+F0864	0607C	607	eamdem	eumdem	=	a54-differs	studio et diligentia custodiunt, eamdem a corruptione servare non	308,2078,124,26	635,2164,133,27
+F0865	0607D	607	servari,	=	reservari,	g79-differs(ours a word)	inimicos in judicium re servari, manifestos in hac vita	1170,405,110,42	1358,540,168,33
+F0866	0607D	607	hac	huc	=	a54-differs	re servari, manifestos in hac vita etiam aliquando puniri.	1506,404,49,28	1803,540,56,28
+F0867	0608A	607	etiam	=	eliam	g79-differs(ours a word)	est in hac vita etiam puniri postulat ut eorum	1482,714,82,27	1321,887,88,27
+F0868	0608B	607	sapientiae	=	sapientia	g79-differs(ours a word)	CAP. XLI. De armis sapientiae et scuto patientiae. Apprehende	1482,1136,135,34	1678,1285,156,40
+F0869	0608B	607	patientiae.	patienti.	patientis.	a54-differs	armis sapientiae et scuto patientiae. Apprehende arma, et scutum;	1748,1136,147,35	1986,1286,161,37
+F0870	0608C	607	pauperem	=	pauperum	g79-differs(ours a word)	fortiorum ejus; egenum et pauperem a diripientibus eum (Psal.	1182,1808,140,29	1434,1921,162,28
+F0871	0608C	607	perfectionem	=	perfectione.	g79-differs(ours a word)	sed tamen adhuc ad perfectionem virtutis non pervenit? Inopem	1153,2357,193,37	1593,2446,212,35
+F0872	0608D	607	aliqua	=	aliquo	g79-differs(ours a word)	his vero, qui jam aliqua spiritualis lucri bona colligere	1153,2590,89,35	1770,2667,98,36
+F0873	0609A	609	damnum?	=	domnum	g79-differs(ours a word)	dominium, et isti caveant damnum? CAP. XLIII. Quod temporalis	428,443,128,27	390,590,142,29
+F0874	0609A	609	interrogabant	=	interroga.	g79-differs(ours a word)	testes iniqui quae ignorabam interrogabant me (Psal. XXXIV) Omnes	947,583,147,34	933,732,167,37
+F0875	0609A	609	me	=	ne	g79-differs(ours a word)	iniqui quae ignorabam interrogabant me (Psal. XXXIV) Omnes iniqui	376,635,40,19	357,784,30,20
+F0876	0609A	609	XXXIV)	=	xxxi).	g79-differs(ours a word)	ignorabam interrogabant me (Psal. XXXIV) Omnes iniqui qui temporalia	531,628,104,35	505,777,115,33
+F0877	0609A	609	praeferunt,	proferunt,	preeferunt,	a54-differs	qui temporalia bona aeternis praeferunt, cum in hac vita	504,673,156,35	485,820,171,36
+F0878	0609A	609	quae	=	qua	g79-differs(ours a word)	convincere student. Unde recte, quae ignorabam, inquit, interrogabant me.	953,911,59,27	949,1051,63,28
+F0879	0609B	609	Quod	Quot	=	a54-differs	non cognoscunt. CAP. XLIV. Quod occulta est interim bonorum	490,1232,77,33	461,1360,82,33
+F0880	0609B	609	educet	=	ducet	g79-differs(ours a word)	judicanda de praemio. Et educet quasi lumen justitiam tuam;	378,1316,89,27	359,1449,90,28
+F0881	0609B	609	opera	=	»pera	g79-differs(ours a word)	quia qui modo bona opera sua ab humana laude	481,1645,82,28	360,1768,85,30
+F0882	0609C	609	tunc	=	tune	g79-differs(ours a word)	postquam sederitis (ibid.) quia tunc fructuosa ibi erit vestra	884,1871,64,24	861,1985,69,26
+F0883	0609C	609	XXXIV)	=	xxxi).	g79-differs(ours a word)	tuum tanquam meridiem (Psal. XXXIV) Justitia bonorum est opus	990,2006,105,35	974,2119,113,35
+F0884	0609D	609	Subditus	=	litus	g79-differs(ours a word)	et ipsius recta exspectatione. Subditus esto Domino, et ora	344,2558,126,27	362,2640,70,29
+F0885	0609D	609	Perfecta	Perlecta	(absent)	a54-differs	ora eum (Psal. XXXVI) Perfecta hic nobis forma vivendi	307,2603,123,28	968,2642,115,36
+F0886	0609D	609	renuit	=	rei	g79-differs(ours a word)	quoque Deo subjectus esse renuit qui aliquid de sua	1055,2836,43,20	1039,2917,46,21
+F0887	0610A	609	Exspectans	spectans.	xspectaus	a54-differs	sicut in psalmo legitur: Exspectans exspectavi Dominum, et intendit	1143,681,119,30	1880,775,104,37
+F0888	0610B	609	miseriae	=	miseris	g79-differs(ours a word)	eduxit me de lacu miseriae et de luto faecis	1744,1139,114,27	1849,1263,133,28
+F0889	0610B	609	subditus	subitus	=	a54-differs	ora eum, ut et subditus Deo sis, de te	1628,1368,123,27	1665,1481,174,30
+F0890	0610B	609	non	nou	=	negative	Deo sis, de te non praesumendo; et ores, ejus	1194,1423,53,20	1241,1530,59,20
+F0891	0610C	609	oras,	=	ores,	g79-differs(ours a word)	loquente, cognoscit. Cum ergo oras, quem petas potius quam	1147,1746,74,25	1321,1842,79,29
+F0892	0610C	609	quidquid	=	quid	g79-differs(ours a word)	et ipse quem petis, quidquid tibi petendum fuerat providebit.	1684,1782,130,35	1144,1922,71,37
+F0893	0610C	609	laqueo	=	queo	g79-differs(ours a word)	quoniam ipse evellet de laqueo pedes meos (Psal. XXIV)	1663,1917,94,37	1144,2063,73,29
+F0894	0610C	609	corruptae	=	corrupto	g79-differs(ours a word)	praeteritorum memoria Putruerunt, et corruptae sunt cicatrices meae, a	1420,2178,130,30	1440,2240,147,33
+F0895	0610D	609	sine	sie	=	a54-differs	sic necesse fuit, et sine manu valida erudiri non	1148,2506,59,19	1180,2545,65,28
+F0896	0610D	609	corruptae	=	corrupto	g79-differs(ours a word)	dolore dicam: Putruerunt et corruptae sunt cicatrices meae a	1660,2779,130,28	1694,2820,149,33
+F0897	0610D	609	non	nou	=	negative	tamen multi felicius eam non noverunt, propter eorum instructionem,	1534,2918,51,19	1560,2957,60,21
+F0898	0611B	611	etsi	si	si	a54-differs+g79-same	Hos sequuntur ii qui, etsi vitam sine peccato ducere	867,1394,26,28	867,1394,26,28
+F0899	0611C	611	meae.	mem,	mem,	a54-differs+g79-same	adjungitur, corruptae sunt cicatrices meae. Prius enim prava desideria	837,2070,82,25	837,2070,82,25
+F0900	0611D	611	non	(absent)	(absent)	negative	quod veritatis expers est, non absurde insipiens dici potest.	545,2510,57,31	545,2510,57,31
+F0901	0612A	611	Propterea	Propter-	Propter-	a54-differs+g79-same	quietis minus fortassis amabamus. Propterea in quodam loco Scriptura	2015,640,137,36	2015,640,137,36
+F0902	0612B	611	tentatione,	tentatio	tentatio	a54-differs+g79-same	si quando pulsata fuerit tentatione, iterare non pertimescit; et	2026,1573,117,28	2026,1573,117,28
+F0903	0612C	611	memoriae	memoris	memoris	a54-differs+g79-same	recordatur. Nam si bene memoriae saperet dolor ipse, qui	1809,1883,150,29	1809,1883,150,29
+F0904	0612D	611	Domini,	Domine,	Domine,	a54-differs+g79-same	cum dicitur, a facie Domini, vel a facie inimici	1835,2730,135,35	1835,2730,135,35
+F0905	0613A	613	non	(absent)	(absent)	negative	est ergo quod cicatrices non solum ab insipientia, sed	858,547,155,28	858,547,155,28
+F0906	0613A	613	putruisse	(absent)	(absent)	nonword	sed a facie insipientiae putruisse et corruptae esse dicuntur,	838,592,179,35	838,592,179,35
+F0907	0613A	613	et	t	t	a54-differs+g79-same	a facie insipientiae putruisse et corruptae esse dicuntur, nisi	360,639,16,26	360,639,16,26
+F0908	0613A	613	diu	iu	iu	a54-differs+g79-same	Deo in nobis habitanti diu importuna fuisset? Qui cum	363,770,30,28	363,770,30,28
+F0909	0613B	613	sentimus.	(absent)	(absent)	tei-extra-word(absent in both)	quam in nobis invisibiliter sentimus. Ista exteriora vana sunt,	836,1142,189,28	836,1142,189,28
+F0910	0613B	613	Notum	(absent)	(absent)	tei-extra-word(absent in both)	est, quid dicendum Deo. Notum fac mihi, Domine, finem	814,1543,71,29	814,1543,71,29
+F0911	0613B	613	XXXVIII)	(absent)	(absent)	tei-extra-word(absent in both)	Domine, finem meum (Psal. XXXVIII) Vita ista praesens brevis	937,1597,97,36	937,1597,97,36
+F0912	0613C	613	Deo:	leo	leo	a54-differs+g79-same	Quia mala est, dic Deo: Substantia mea tanquam nihilum	360,1824,41,24	360,1824,41,24
+F0913	0613C	613	mea	(absent)	(absent)	tei-extra-word(absent in both)	est, dic Deo: Substantia mea tanquam nihilum ante te	456,1819,176,29	456,1819,176,29
+F0914	0613C	613	non	(absent)	(absent)	negative	ergo mirabilia Deus quasi non sua fecit, quorum admiratio	853,2855,42,27	853,2855,42,27
+F0915	0613C	613	non	(absent)	(absent)	negative	ad hujus mundi vanitatem non respicit, ubi fructuosa esse	853,2855,42,27	853,2855,42,27
+F0916	0613D	613	ne	(absent)	(absent)	negative	opera restaurationis nostrae; quae ne in eis fastidium metuas,	853,2855,42,27	853,2855,42,27
+F0917	0613D	613	ne	(absent)	(absent)	negative	multa sunt numero; et ne facilitatem contemnas, profunda in	853,2855,42,27	853,2855,42,27
+F0918	0613D	613	non	(absent)	(absent)	negative	adjunxit, et cogitationibus tuis non est qui similis sit	853,2855,42,27	853,2855,42,27
+F0919	0613D	613	multitudo	(absent)	(absent)	tei-extra-word(absent in both)	sit tibi, ut et multitudo mirabilium varietate delectationem afferat,	1031,2856,29,27	1031,2856,29,27
+F0920	0614A	613	suspicionem	suspicione;	suspicione;	a54-differs+g79-same	quisquis animum suum ad suspicionem facile inclinat. Neque enim	1803,550,103,35	1803,550,103,35
+F0921	0614B	613	non	(absent)	(absent)	negative	fuissent. Sed quia hoc non correctionis, sed laesionis affectu	1860,1439,57,28	1860,1439,57,28
+F0922	0614C	613	non	(absent)	(absent)	negative	ii quasi aquas, et non fontem desiderant. Summum autem	1219,2106,29,26	1219,2106,29,26
+F0923	0614C	613	quia	quin	quin	a54-differs+g79-same	Ideo sicut cervus desiderat, quia vetustatis defectum reparare exoptat.	1269,2327,68,37	1269,2327,68,37
+F0924	0614D	613	meae	me	me	a54-differs+g79-same	interim? Fuerunt mihi lacrymae meae panes die ac nocte.	1335,2649,75,28	1335,2649,75,28
+F0925	0614D	613	die	div	div	a54-differs+g79-same	mihi lacrymae meae panes die ac nocte. Pascar doloribus,	1609,2641,49,28	1609,2641,49,28
+F0926	0615A	615	non	(absent)	(absent)	negative	praesentis vitae conditio recordatus non sum. Nunc autem recordatus	665,847,174,27	665,847,174,27
+F0927	0615C	615	quae	qua	qua	a54-differs+g79-same	se effunditur, statim animalitas, quae exteriorem delectationem amat, contristatur:	426,1969,68,28	426,1969,68,28
+F0928	0615C	615	potes	potest	potest	a54-differs+g79-same	te perdere quod non potes retinere? Quare conturbas me?	884,2092,98,34	884,2092,98,34
+F0929	0615D	615	Non	(absent)	(absent)	negative	et est Deus meus. Non est dubitandum quin mortalibus	427,2549,94,20	427,2549,94,20
+F0930	0616A	615	si	etsi	etsi	a54-differs+g79-same	in meipso, quia et si foris conturbationem non inveniat	1897,491,61,28	1897,491,61,28
+F0931	0616B	615	nos	non	non	a54-differs+g79-same	tanto fiducialius, quanto apertius nos ipsius sacramento signatos esse	2105,1298,59,20	2105,1298,59,20
+F0932	0617A	617	cujus	queiS	queiS	a54-differs+g79-same	misericordiam poenitendo quaerere, in cujus judicio testis alienus non	899,681,84,29	899,681,84,29
+F0933	0617A	617	terra	tur.	tur.	a54-differs+g79-same	doctrinae stillantibus, cordis humani terra infunditur. In voce ergo	361,985,56,27	361,985,56,27
+F0934	0617A	617	In	[n	[n	a54-differs+g79-same	cordis humani terra infunditur. In voce ergo cataractarum audivimus	427,984,30,27	427,984,30,27
+F0935	0617B	617	non	(absent)	(absent)	negative	quod antiqua comminatio cassa non fuerit? Omnes jam experimento	799,1160,187,28	799,1160,187,28
+F0936	0617B	617	verum	erum	erum	a54-differs+g79-same	experimento didicimus, quam nimis verum fuerit, quod peccanti homini	360,1257,75,20	360,1257,75,20
+F0937	0617B	617	comminatus	(absent)	(absent)	tei-extra-word(absent in both)	quod peccanti homini olim comminatus est Deus. Quomodo didicimus?	919,1248,70,29	919,1248,70,29
+F0938	0617B	617	et	t	t	a54-differs+g79-same	didicimus? Omnia excelsa tua et fluctus tui super me	362,1340,11,26	362,1340,11,26
+F0939	0617B	617	pertranseunt	(absent)	(absent)	tei-extra-word(absent in both)	naufragium alia post alia pertranseunt et obruunt, donec conquassatum	932,1381,58,28	932,1381,58,28
+F0940	0617B	617	poenalitates;	poenali;a,	poenali;a,	a54-differs+g79-same	sunt communes et quotidianae poenalitates; excelsa, excrescentes et singulares	869,1647,123,36	869,1647,123,36
+F0941	0617B	617	nec	(absent)	(absent)	negative	et singulares adversitates; quae nec eaedem omnibus nec ejusdem	833,1692,160,28	833,1692,160,28
+F0942	0617C	617	misericordiam	(absent)	(absent)	tei-extra-word(absent in both)	in die mandavit Dominus misericordiam suam. Misericordia Dei est,	852,2002,142,28	852,2002,142,28
+F0943	0617C	617	liberatione	(absent)	(absent)	tei-extra-word(absent in both)	mortalitatis utilitatem agnoscens, pro liberatione sui futura, libenter istas	939,2232,53,28	939,2232,53,28
+F0944	0617C	617	Hanc	ane	ane	a54-differs+g79-same	libenter istas poenalitates suscipiat. Hanc autem misericordiam ideo in	360,2319,51,20	360,2319,51,20
+F0945	0617D	617	In	/n	/n	a54-differs+g79-same	sicut alia Translatio habet: In die mandavit Dominus misericordiam	885,2931,34,29	885,2931,34,29
+F0946	0617D	617	Dominus	minus	minus	a54-differs+g79-same	habet: In die mandavit Dominus misericordiam suam, et nocte	360,2982,108,21	360,2982,108,21
+F0947	0618A	617	aeternae	sterne	sterne	a54-differs+g79-same	est cum claritas vitae aeternae pulsis tenebris mortalitatis illucesceret.	1255,541,119,28	1255,541,119,28
+F0948	0618A	617	futuro	future	future	a54-differs+g79-same	suam, ut si in futuro die ejus misericordiam percipere	1090,673,99,28	1090,673,99,28
+F0949	0618A	617	meae	mem	mem	a54-differs+g79-same	pro iniquitate, Deo vitae meae in corruptione, dicam Deo:	1448,1078,73,21	1448,1078,73,21
+F0950	0618D	617	nostrae.	nostra.	nostra.	a54-differs+g79-same	et de laetificatione juventae nostrae. Judica me, Deus, et	1138,2651,123,26	1138,2651,123,26
+F0951	0618D	617	Ideo	[deo	[deo	a54-differs+g79-same	tu es fortitudo mea. Ideo per te ab eis	1395,3065,68,29	1395,3065,68,29
+F0952	0618D	617	portem,	(absent)	(absent)	nonword	cum eorum malitiam graviter portem, non	1538,3108,132,39	1538,3108,132,39
+F0953	0618D	617	non	(absent)	(absent)	negative	eorum malitiam graviter portem, non	1538,3108,132,39	1538,3108,132,39
+F0954	0619B	619	renovatis	=	vatis	g79-differs(ours a word)	per gratiam Dei virtutibus renovatis desideria vetusta deponit. Deus	872,1350,137,29	428,1522,78,27
+F0955	0619B	619	non	mon	=	a54-differs	vetusta deponit. Deus ergo non vetustatem nostram, sed juventutem	892,1403,53,20	1136,1529,59,20
+F0956	0619B	619	laudabo	=	dabo	g79-differs(ours a word)	ego carnem affligam, et laudabo te in maceratione carnis.	970,1669,113,27	425,1832,77,28
+F0957	0619C	619	castigat,	=	casti.	g79-differs(ours a word)	murmurat, ipse eam increpando castigat, dicens: Quare tristis es,	935,1762,126,36	1166,1877,93,27
+F0958	0619C	619	illas	illos	=	a54-differs	removisti, quia amplius per illas non currimus, postquam in	415,2224,60,28	498,2319,67,27
+F0959	0620A	619	conjunctam	conjunctum.	=	a54-differs	per pacem, et amorem conjunctam adjuvet, et quando? Deus	1611,599,167,34	1662,769,185,36
+F0960	0620A	619	quae	qua	qua	a54-differs+g79-same	(Psal. XLV) Beata civitas, quae regem habet Deum, quia	1184,780,60,27	1328,908,68,29
+F0961	0620A	619	non	nou.	=	negative	patitur, pax ejus intus non conturbatur. Felix ille, qui	1530,824,52,20	1656,953,59,20
+F0962	0620A	619	cor	cur	=	a54-differs	qui pacis amator est, cor turbatum inhabitare non potest:	1921,1007,48,20	1887,1129,53,20
+F0963	0620B	619	inhabitare	=	habitare	g79-differs(ours a word)	amator est, cor turbatum inhabitare non potest: sed quia	1333,1047,151,27	1327,1166,133,28
+F0964	0620B	619	quae	qua	quo	a54-differs	et videte opera Domini, quae posuit prodigia super terram	1685,1501,58,27	1884,1626,64,29
+F0965	0620B	619	non	mon	=	a54-differs	ibi opera Domini videre non potestis. Venite igitur ad	1183,1682,53,20	1399,1805,59,20
+F0966	0620C	619	quae	qua	=	a54-differs	et videte per lucem; quae lux fecit in luce:	1305,1727,60,29	1484,1849,82,28
+F0967	0620C	619	quae	qui	=	a54-differs	et terram? Non, sed quae desuper coelum posita sunt	1328,1820,61,27	1465,1938,67,28
+F0968	0620C	619	alicunde	(absent)	=	nonword	nec ut ista videantur alicunde alio homines invitantur. Sunt	1573,1995,272,27	2008,2105,140,28
+F0969	0620C	619	super	=	desuper	g79-differs(ours a word)	terra produxit, sed de super coelum secum afferens super	1626,2094,81,28	1849,2195,131,27
+F0970	0620C	619	nec	=	nee	negative	dejiciens ea, sed inclinans; nec terram per ea premens,	1350,2185,49,20	1553,2278,43,46
+F0971	0620C	619	Quae	Qui	=	a54-differs	ea premens, sed relevans. Quae sunt ista opera Domini?	1181,2225,66,33	1412,2328,72,34
+F0972	0620C	619	ista	is:a	=	a54-differs	sed relevans. Quae sunt ista opera Domini? Domine, audivi	1339,2225,49,27	1576,2327,56,28
+F0973	0620D	619	animae	animi	anims	a54-differs	ac terram carnis dominio animae usquequaque subjiciens. Arcum conteret,	1458,2864,97,28	1588,2948,106,28
+F0974	0621A	621	patruelis,	patr	(absent)	a54-differs	patruelis, et pace plena reddita,	312,378,63,32	
+F0975	0621A	621	ubique	=	ie	g79-differs(ours a word)	nec declinari potest, quia ubique est. Videte ergo nullum	395,982,98,34	359,1096,21,21
+F0976	0621C	621	tuo	=	iuo	g79-differs(ours a word)	blandiens dicere consueveram, puero tuo non saltem servo tuo,	745,2268,46,23	663,2287,50,26
+F0977	0621C	621	tuo,	(absent)	(absent)	tei-extra-word(absent in both)	tuo non saltem servo tuo, aut filio ancillae tuae,	1011,2271,78,21	930,2294,89,22
+F0978	0621D	621	haec	hac	=	a54-differs	reatum accusarent. Taceo igitur haec omnia, sileo, dissimulo, abscondo,	654,2492,56,27	530,2507,65,28
+F0979	0621D	621	magi	=	magis	g79-differs(ours a word)	iratum redderem, et me magi reum demonstrarem. Volo interim	860,2584,67,34	774,2597,98,37
+F0980	0621D	621	separatus,	=	ratus,	g79-differs(ours a word)	leprosus, quasi ejectus, quasi separatus, quasi immundus, quasi alienus	405,3046,151,30	362,3044,88,36
+F0981	0622D	621	liberat,	=	liberet,	g79-differs(ours a word)	consilium suum, quia non liberat, nec in prosperitate gaudium,	1808,2857,108,33	1714,2856,117,36
+F0982	0623A	623	non	mon	=	a54-differs	opponuntur ut misericordiam ira non contineat; sed beneficia propitii,	360,924,53,20	1212,975,60,19
+F0983	0623B	623	his	lis	=	a54-differs	sed postmodum etiam in his quae supra nostra sunt,	1107,1237,43,28	1139,1321,49,28
+F0984	0623B	623	quae	qua	=	a54-differs	contemplationis. Sed ea pax quae est in tranquillitate mentis	356,1692,61,29	435,1763,68,29
+F0985	0624A	623	viae	via	=	a54-differs	inquit, scriptum sit: Universae viae Domini, misericordia et veritas	1943,418,48,27	2112,539,53,27
+F0986	0624A	623	universae	universa	=	a54-differs	sed misericordia et veritas, universae viae Domini. Quare ergo	1477,742,127,27	1620,847,152,27
+F0987	0624A	623	viae	via	=	a54-differs	misericordia et veritas, universae viae Domini. Quare ergo quae	1620,743,48,26	1780,847,60,39
+F0988	0624A	623	quae	qua	quz	a54-differs	viae Domini. Quare ergo quae prima esse debui, nunc	1201,797,61,28	1328,896,67,28
+F0989	0624A	623	E	=	Et	g79-differs(ours a word)	tuum non vocata accedo? E contrario veritas respondit in	1345,880,22,28	1476,977,36,28
+F0990	0624B	623	non	nou	=	negative	quia cum ipso egressa non sit. Dixit etiam ipsam	1333,1116,53,21	1469,1207,59,20
+F0991	0624B	623	quae	qui	=	a54-differs	utilitati Domini sui consulere, quae non perdere studeat et	1711,1436,61,28	1855,1519,67,29
+F0992	0624B	623	quae	qua	=	a54-differs	notandam potius, et accusandam, quae famulos, et ministros Domini	1925,1529,62,28	2091,1608,65,29
+F0993	0624C	623	non	nou	=	negative	Dominum sine ministris esse non debere. Veritas affirmavit, nequam	1869,1807,54,19	2031,1876,60,20
+F0994	0624D	623	et	ve»	=	a54-differs	ait: Scriptum est: Misericordiam et veritatem diligit Deus (Psal.	1940,2546,42,19	2057,2581,30,25
+F0995	0624D	623	In	/n	/n	a54-differs+g79-same	rursus dicitur de Deo: In pace factu est locus	1325,2674,34,28	1455,2710,34,28
+F0996	0624D	623	factu	=	factus	nonword(g79 reads a word)	de Deo: In pace factu est locus ejus (Psal.	1450,2674,86,36	1584,2709,97,29
+F0997	0624D	623	quae	=	qua	g79-differs(ours a word)	vero ut totum condonetur; quae simul fieri non possunt.	1653,2868,61,28	1797,2896,67,29
+F0998	0625A	625	Tunc	=	Tune	g79-differs(ours a word)	totum gratuita pietate solvatur. Tunc Deus interrogavit utrum vellent	695,491,77,28	639,625,82,28
+F0999	0625A	625	adjecit	=	jecit	g79-differs(ours a word)	ergo ambabus consentientibus, veritas adjecit dicens justum esse ut,	395,909,101,35	360,1020,73,37
+F1000	0625A	625	coelo	=	colo	g79-differs(ours a word)	fuit et ipsa in coelo permansit, ita nunc ipsa	922,953,68,29	876,1068,75,28
+F1001	0625B	625	maneat,	=	manent,	g79-differs(ours a word)	est ut nunc misericordia maneat, et veritas praecedat. Tum	617,1234,124,27	563,1338,125,34
+F1002	0625C	625	fecerat.	=	erat.	g79-differs(ours a word)	puniendum qui prius malum fecerat. Misericordia dixit postea justificandum,	402,2010,108,27	360,2089,77,26
+F1003	0625C	625	justitiam	justi-	justietens,	a54-differs	a Deo ad hominem justitiam amplectens, et osculans. Tunc	988,2421,80,35	928,2485,111,44
+F1004	0625D	625	Tunc	=	Tune	g79-differs(ours a word)	justitiam amplectens, et osculans. Tunc ait justitia ad pacem:	764,2467,76,28	685,2530,83,28
+F1005	0625D	625	bono	=	bona	g79-differs(ours a word)	dimittere, nisi etiam studeat bono conferre? Laxavit peccata per	579,2559,71,28	489,2617,78,28
+F1006	0626B	625	non	nou	=	negative	dans veniam, et poenitentibus non indicens poenam. Imperfectis conformabatur	1377,1096,51,19	1359,1212,59,20
+F1007	0626B	625	poenam.	=	ponam.	g79-differs(ours a word)	et poenitentibus non indicens poenam. Imperfectis conformabatur spiritalia seminans,	1594,1096,119,28	1590,1213,127,27
+F1008	0626C	625	CAP.	=	Car.	g79-differs(ours a word)	et non derelinquamus suavem. CAP. LXV. De spirituali cithara.	1267,2101,64,28	1225,2175,71,30
+F1009	0626C	625	percussae	percussa	=	a54-differs	autem clavos chordae digitis percussae resonavit. Duo ligna duae	1772,2427,136,28	1748,2490,154,29
+F1010	0626D	625	bona	Dona	=	a54-differs	moveatur, iste ut ad bona sensificetur. Plectrum	1477,3073,68,21	1435,3100,80,42
+F1011	0627A	627	quae	qua:	quee	a54-differs	est gratia, quae affectum cordis apprehendens ad	495,387,59,27	595,518,68,29
+F1012	0627B	627	aeterna	alterna	ceterna	a54-differs	est operatio. In memoria aeterna erit justus, ab auditione	465,1074,100,24	581,1167,115,25
+F1013	0627B	627	Duae	Dux	Duse	a54-differs	exquirunt eum (Psal. CXVIII) Duae sunt scholae, et duo	854,1402,63,28	981,1472,72,27
+F1014	0627C	627	sine	siue	=	a54-differs	vanitate eam quaerunt, veritatem sine virtute habere volunt, sed,	575,1770,58,27	693,1826,66,28
+F1015	0627C	627	Boni	Doni	=	a54-differs	in veritate. Alii dicunt: Boni esse volumus, sed sapientes	617,1859,65,28	729,1914,75,28
+F1016	0627D	627	reversus.	versus.	versus.	a54-differs+g79-same	aversus. Secundo qui est reversus. Ille, quia non est	320,3015,106,21	424,3018,119,21
+F1017	0628A	627	mandata,	mandato,	=	a54-differs	significantur: Via, lex, testimonia, mandata, justificationes, judicia, sermones, eloquia,	1497,506,139,32	1669,616,127,47
+F1018	0628B	627	meae!	mem!	mea!	a54-differs	viis. Utinam dirigantur viae meae! etc. (Psal. CXVIII.) Tres	1555,1388,82,28	1744,1473,93,28
+F1019	0628B	627	viae:	vix	=	a54-differs	(Psal. CXVIII.) Tres sunt viae: Via Dei, via hominis,	1321,1434,48,27	1485,1517,76,28
+F1020	0628C	627	meae!	mea	mec!	a54-differs	ait: Utinam dirigantur viae meae! etc. CAP. LXX. Qui	1750,1936,82,28	1977,1999,87,47
+F1021	0628D	627	quae	qui»	=	a54-differs	nobis voluntas Dei demonstratur: quae videlicet voluntas nostrae voluntatis	1597,2657,60,27	1759,2673,67,28
+F1022	0628D	627	viae	vi:	vice	a54-differs	regula est. Ideo prius viae hominis, id est opera	1760,2694,50,27	1936,2709,57,27
+F1023	0628D	627	exquirendus.	(absent)	(absent)	nonword	exquirere et quomodo sit exquirendus. Et quomodo quis repellatur	1163,3056,200,46	1399,3058,225,37
+F1024	0629A	629	non	=	nion	negative	Pagani et infideles Deum non exquirunt, qui divinum honorem	397,661,53,19	356,724,58,22
+F1025	0629A	629	Ne	=	Ve	negative	hunc solum invenire concupiscit. Ne repellas me a mandatis	1044,882,40,28	1039,937,48,29
+F1026	0629A	629	Saepe	S:pe	=	a54-differs	me a mandatis tuis. Saepe homo accedens ad Deum	754,929,77,35	739,983,86,35
+F1027	0629B	629	hoc	(absent)	(absent)	tei-extra-word(absent in both)	propriam repellitur, quia in hoc aliquando grave fit illi	305,1159,26,26	1015,1158,69,37
+F1028	0629B	629	importunitate	=	unitate	g79-differs(ours a word)	repellitur, quando suggestionum illius importunitate sine cessatione vexatur. A	307,1522,206,35	352,1557,111,27
+F1029	0629B	629	exercitatio,	=	latio,	g79-differs(ours a word)	ira non est, sed exercitatio, quoniam idcirco homo ad	306,1704,170,33	352,1735,76,34
+F1030	0629C	629	Ne	=	Ve	negative	exerceatur. Unde dictum est: Ne declines in ira a	779,1796,42,27	740,1824,48,28
+F1031	0629C	629	descendunt.	=	de'nt.	g79-differs(ours a word)	Jacob. Ascendunt angeli et descendunt. Quidam ascendere sciunt, descendere	1047,1886,47,28	1020,1914,47,28
+F1032	0629D	629	tibi	bibi	(absent)	a54-differs	tua ut non peccem tibi (Psal. CXVIII) In corde	307,3087,49,28	946,3022,120,28
+F1033	0630A	629	nunquam	=	sinunquam	negative	tegeretur, non foveretur, si nunquam manifestaretur, non multiplicaretur. Cor	1378,538,133,27	1386,584,183,36
+F1034	0630A	629	(Rom.	(Tom.	(absent)	a54-differs	apud Deum, sed factores (Rom. II) Igitur per bonum	1437,983,88,35	1320,1085,234,37
+F1035	0630B	629	pronuntiavi.	pronuntiavit.	=	a54-differs	Opus: In labiis meis pronuntiavi. Verbum. Duo sunt quae	1748,1576,176,35	1761,1635,206,36
+F1036	0630C	629	tuas.	tuus.	=	a54-differs	malam, doce me justificationes tuas. Pronuntiavi, fiduciam loquendi significat.	1856,1810,70,23	1890,1858,75,25
+F1037	0630C	629	quae	quas	quee	a54-differs	veritatem negarem; judicia cordis, quae sunt abscondita; judicia oris,	1866,2040,62,28	1898,2086,68,28
+F1038	0630C	629	Quae	Qua	Quee	a54-differs	ubi sententia est prolata. Quae ergo manifesta sunt, pronuntiantur;	1774,2217,65,34	1802,2252,72,34
+F1039	0630C	629	poenam	=	ponam	g79-differs(ours a word)	ad bonum, ut Saulo poenam pro culpa ad correctionem.	1541,2452,108,27	1558,2480,117,28
+F1040	0631A	631	LXXVIII.	=	VIII.	g79-differs(ours a word)	tempus visitationis suae. CAP. LXXVIII. Quomodo dulcia dicat eloquia	425,972,139,29	582,1047,76,28
+F1041	0631B	631	vivit	vicit	=	a54-differs	Scriptura, in solo pane vivit homo, sed in omni	1067,1423,60,27	1178,1492,75,27
+F1042	0631C	631	certam	ceram	=	a54-differs	quia ibi appetitus edendi certam mensuram habet et delectatio	651,2255,101,22	761,2290,109,26
+F1043	0631C	631	quae	qui	=	a54-differs	non percipit sine massa quae gravat, ne id quod	893,2348,60,28	1007,2385,67,28
+F1044	0632B	631	nostrae	nostra	nostra	a54-differs+g79-same	gravatur, quasi quidam sensualitatis nostrae stomachus, dum cibum boni	1598,1143,97,24	1748,1226,112,26
+F1045	0632B	631	meo,	=	mea,	g79-differs(ours a word)	faucibus meis. Non stomacho meo, sed ori meo. Ac	1404,1466,70,24	1555,1541,77,28
+F1046	0632B	631	charus	clarus	=	a54-differs	quod dilectus ille et charus Joannes qui verbum Dei	1178,1737,98,28	1310,1799,109,28
+F1047	0633A	633	sunt,	=	uní,	g79-differs(ours a word)	bona sunt, sed jucunda non sunt;	396,405,73,27	364,538,61,33
+F1048	0633A	633	se	=	je	g79-differs(ours a word)	cohaereant; secunda, ut ab se invicem non recedant. Ex	1004,687,31,21	362,854,25,20
+F1049	0633A	633	secunda	=	unda	g79-differs(ours a word)	Ex prima vivunt; ex secunda unum sunt. CAP. LXXXII.	979,725,119,28	362,891,78,28
+F1050	0634A	633	terrae.	=	terra».	g79-differs(ours a word)	servavit. Dominus judicabit fines terrae. Dominus judicium suum in	1542,508,88,22	1574,630,102,25

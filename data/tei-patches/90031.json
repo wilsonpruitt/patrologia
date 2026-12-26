@@ -1,0 +1,173 @@
+{
+ "note": "D3 setup 2026-12-26 (Sonnet): letters seen enlarged on the 1854 print (a54) and the 1879 reprint (g79); applied to the slice. See translate/victorine-d3/SETUP.md.",
+ "patches": [
+  {
+   "work": "90031 Hugo de S. Victore (?), Miscellanea I-II",
+   "col": "0469C",
+   "find": "<div1>\n        <head>LIBER PRIMUS. ELUCIDATIONES",
+   "replace": "<div1>\n<head type=\"book-title\">MISCELLANEA.</head>\n        <head>LIBER PRIMUS. ELUCIDATIONES",
+   "why": "The print sets the title MISCELLANEA. in large capitals across the foot of the 469/470 sheet above LIBER PRIMUS (a54 p.244 enlarged); our TEI lacks it. Added as a book-title line, as in 90021 patch 1; the page builder drops text before the first head."
+  },
+  {
+   "work": "90031",
+   "col": "0475D",
+   "find": "hic ex vere malo verum\nbonum",
+   "replace": "hic ex vero malo verum\nbonum",
+   "why": "flag F0050: ours vere, print 'vero malo' (print reads it on a54 (1854) and g79 (1879), enlarged at 300 dpi)"
+  },
+  {
+   "work": "90031",
+   "col": "0483C",
+   "find": "corporalibus\nad incoporalia transeuntibus",
+   "replace": "corporalibus\nad incorporalia transeuntibus",
+   "why": "F0102: ours incoporalia (no r), print 'incorporalia' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0485C",
+   "find": "accusatur, et promissam exigitur",
+   "replace": "accusatur, et promissum exigitur",
+   "why": "F0112: ours promissam, print 'promissum exigitur' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0486C",
+   "find": "argumentum non apperentium",
+   "replace": "argumentum non apparentium",
+   "why": "F0117: ours apperentium, print 'apparentium' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0490C",
+   "find": "De sensu homionis, carnali",
+   "replace": "De sensu hominis, carnali",
+   "why": "F0132: ours homionis, print 'hominis, carnali' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0493B",
+   "find": "Iniquitas bene\nunitas male divisit",
+   "replace": "Iniquitas bene\nunita male divisit",
+   "why": "F0151: ours unitas, print 'unita male divisit' (both prints, enlarged); Migne's feminine participle"
+  },
+  {
+   "work": "90031",
+   "col": "0494B",
+   "find": "Quod prius pusillanime fovendi",
+   "replace": "Quod prius pusillanimes fovendi",
+   "why": "F0157: ours pusillanime, print 'pusillanimes' in the head TIT. XLI (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0494B",
+   "find": "consolationes, vetere increpationes",
+   "replace": "consolationes, vetera increpationes",
+   "why": "F0159: ours vetere, print 'vetera increpationes' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0514B",
+   "find": "Reficieris, ne\ndeficias. Nec",
+   "replace": "Reficieris, ne\ndelicias. Nec",
+   "why": "F0270: ours deficias, print 'delicias. Nec exspectab-' (both prints; first letter l has no crossbar); Migne's text, may be his slip for deficias: translator to see"
+  },
+  {
+   "work": "90031",
+   "col": "0528B",
+   "find": "ista\nest querel a illorum",
+   "replace": "ista\nest querela illorum",
+   "why": "F0366: ours 'querel a' (a detached), print 'querela illorum' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0542C",
+   "find": "recordamini mausuetudinis et humilitatis",
+   "replace": "recordamini mansuetudinis et humilitatis",
+   "why": "F0454: ours mausuetudinis, print 'mansuetudinis et humi-' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0552B",
+   "find": "Tertiae dici\niter est",
+   "replace": "Tertiae diei\niter est",
+   "why": "F0524: ours dici, print 'diei iter' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0566B",
+   "find": "sed in illo justo\njudicio suo",
+   "replace": "sed in illo juste\njudicio suo",
+   "why": "F0593: ours justo, print 'juste' (both prints; construes either way; Latin carries what Migne printed)"
+  },
+  {
+   "work": "90031",
+   "col": "0571C",
+   "find": "prodiens, invinsibiliter visitat",
+   "replace": "prodiens, invisibiliter visitat",
+   "why": "F0629: ours invinsibiliter, print 'invisibiliter visitat' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0571D",
+   "find": "sanctus missas est, unde",
+   "replace": "sanctus missus est, unde",
+   "why": "F0630: ours missas, print 'missus est' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0572B",
+   "find": "De inferior piscina postea",
+   "replace": "De inferiori piscina postea",
+   "why": "F0636: ours inferior, print 'inferiori piscina' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0582B",
+   "find": "praeter\nratione praecipiuntur",
+   "replace": "praeter\nrationem praecipiuntur",
+   "why": "F0720: ours ratione, print 'rationem praecipiuntur' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0583C",
+   "find": "aversionis\nmetus, et exundat",
+   "replace": "aversionis\nmotus, et exundat",
+   "why": "F0727: ours metus, print 'motus, et exundat' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0597C",
+   "find": "fatigatus animas spem",
+   "replace": "fatigatus animus spem",
+   "why": "F0809: ours animas, print 'animus spem coeptam' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0605A",
+   "find": "Quidquid tenim carnaliter",
+   "replace": "Quidquid enim carnaliter",
+   "why": "F0853: ours tenim (t), print 'enim' with a stray ink mark before the e, no letter (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0607B",
+   "find": "Cum vero proptiam infirmitatem",
+   "replace": "Cum vero propriam infirmitatem",
+   "why": "F0863: ours proptiam, print 'propriam infir-' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0593D",
+   "find": "Si crederetis</hi> \nin uit, <hi>Moysi",
+   "replace": "Si crederetis</hi> \ninquit, <hi>Moysi",
+   "why": "F0788: ours 'in uit,' (q lost), print 'inquit, Moysi' beginning a line (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0601D",
+   "find": "conturbaverunt,</hi> qui hujus mundi",
+   "replace": "conturbaverunt,</hi> quia hujus mundi",
+   "why": "F0835: ours qui, print 'quia hujus mundi' (both prints, enlarged)"
+  }
+ ]
+}
