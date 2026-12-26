@@ -1,4 +1,4 @@
-applied 167 TEI patch(es) from data/tei-patches/11082.json
+applied 180 TEI patch(es) from data/tei-patches/11082.json
 173 chunks → /Users/wilsonpruitt/patrologia/src/latin/11082
   0000    421w  0173–0175A  DE SACRAMENTIS CHRISTIANAE FIDEI. … TABULA PROLOGI. *In distinctione prologi capitula sunt haec.*
   0001   1554w  0175B–0179B  TABULA PRIORIS LIBRI.
@@ -87,7 +87,7 @@ applied 167 TEI patch(es) from data/tei-patches/11082.json
   0084   1024w  0389C–0391D  CAP. VII. *De carne quam Verbum assumpsit, qualis fuit secundum passibilitatem; et sensum et affectum.*
   0085    894w  0392A–0393D  CAP. VIII. *Quomodo intelligendum sit quod scriptum est: « Conceptus est de Spiritu sancto. »*
   0086   2672w  0394A–0399B  CAP. IX. *De unione verbi, animae, et carnis.*
-  0087    769w  0399C–0401A  CAP. X. *De separatione animae et carnis in Christo.*
+  0087    768w  0399C–0401A  CAP. X. *De separatione animae et carnis in Christo.*
   0088   1556w  0401B–0404B  CAP. XI. *Quod Christus separata anima a carne et persona fuit et Deus et homo.*
   0089   3178w  0404C–0411B  CAP. XI. *Quod Christus separata anima a carne et persona fuit et Deus et homo.* (cont.)
   0090    818w  0411C–0412D  CAP. XI. *Quod Christus separata anima a carne et persona fuit et Deus et homo.* (cont.) … CAP. XII. *Quod per hominem Verbo unitum Deo uniuntur omnes qui membra sunt illius.*
@@ -174,7 +174,7 @@ applied 167 TEI patch(es) from data/tei-patches/11082.json
   0171   1309w  0614D–0617B  CAP. XVII. *Quid distet inter videre et credere.* … CAP. XXI. *In tribus constare beatitudinem veram.*
   0172    218w  0618A–0618B  CAP. XXII. *Quod sanctis in futuro non ad dolorem, sed ad gaudium proficiet praeteritorum memoria.*
 
-validation OK: 1763 column marks, 605 notes, 185431 words conserved
+validation OK: 1763 column marks, 605 notes, 185430 words conserved
 11082: 4 plate notes — 4 injected, 0 skipped
   · note 4 (col 0432B): excerpt began at the marker — placed after *De*
 ⚠ unrecognized tags stripped (text kept, tags logged): foreign

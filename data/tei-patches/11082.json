@@ -1169,6 +1169,97 @@
    "find": "Necdum tamen perfactio\n",
    "replace": "Necdum tamen perfectio\n",
    "why": "PASS2-E b54 528C (sheet 527 right col, \"per-|f?ctio est\", x6): second letter of the line-start syllable is ink-worn to two specks (reads as a broken e, not a closed a); reprint perfectio; ours perfactio is a nonsense form. Plate worn."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0363A",
+   "find": "peccalo erant:",
+   "replace": "peccato erant:",
+   "why": "PASS2-D b54 sheet 363, col 363A line 6 (enlarged x3): \"peccato erant : alia pro delicto\": t, same sort as the t of erant beside it; ours peccalo is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0366C",
+   "find": "vel tlara.",
+   "replace": "vel tiara.",
+   "why": "PASS2-D b54 sheet 365, col 366C head CAP. VIII (enlarged x4): \"vel tiara.\" t-i-a-r-a (i with its dot, joined to the t); ours tlara is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0366C",
+   "find": "De bacuio episcopi",
+   "replace": "De baculo episcopi",
+   "why": "PASS2-D b54 sheet 365, col 366C head CAP. XV (enlarged x4): \"De bacuıo\": the fifth letter is a short stroke at x-height WITHOUT a dot (the i of episcopi beside it has its dot), a worn or short-set l; sixth letter o. Reprint u176 OCR reads baculo. Moderate confidence: letter remains fit l, not i."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0399C",
+   "find": "<hi>Deus, Deus meus, ut quid dereliquisti me?",
+   "replace": "<hi>Deus, Deus meus, utquid dereliquisti me?",
+   "why": "PASS2-D b54 sheet 399, col 399C (enlarged x2.2): italic \"Deus, Deus meus, utquid dereliquisti me?\" set as ONE word, no space, as the three later occurrences in 399D (which ours has as utquid); ours has ut quid in two words."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0412A",
+   "find": "mediatore egnit homo",
+   "replace": "mediatore eguit homo",
+   "why": "PASS2-D b54 sheet 411, col 412A (enlarged x10): \"In hoc ergo mediatore eguit homo ad Deum\": the fifth letter is an open-topped u, not n; ours egnit is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0422C",
+   "find": "Novo Testamento Nazaraos",
+   "replace": "Novo Testamento Nazaraeos",
+   "why": "PASS2-D b54 sheet 421, col 422C (enlarged x6): \"Nazaræos\": after the r the plate has a worn two-piece sign (a dot and a short stroke), the remains of the ae ligature, not a plain a; the same word is set Nazaraeis / Nazaraei with ae earlier in the passage (ours), and the 1879 reprint OCR reads Nazarcos (its c = ae ligature as in its Nazarcis for Nazaraeis). Ours Nazaraos is a non-word. Moderate confidence (worn)."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0430B",
+   "find": "praedicta officio et ordines",
+   "replace": "praedicta officia et ordines",
+   "why": "PASS2-D b54 sheet 429, col 430B (line 7 from B start, \"Ipse praedicta officia et ordines ecclesiasticos\"), enlarged x4: after the f-f-i-c-i the last letter is an a with its closed bowl and straight right stem, same a as in praedicta beside it; not an o. The word closes with -ia, not -io."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0432B",
+   "find": "<hi>Quo aetate ordinandi",
+   "replace": "<hi>Qua aetate ordinandi",
+   "why": "PASS2-D b54 sheet 431, col 432B, head CAP. XXI (italic), enlarged x12: Q-u-a, the third letter has a closed bowl and right stem like the a of aetate, not an o. (Chunk front-matter heads: list and manifest.json repeat Quo; regenerate with the chunker.)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0434D",
+   "find": "incedere, ut intratum",
+   "replace": "incedere, ut intraturi",
+   "why": "PASS2-D b54 sheet 433, col 434D last line, enlarged x10: \"ut intraturi\": after t-u there is r and then an i with its dot above (the right-hand dot over the last letter), the last letter slightly smudged; not m. The u-m of ours has no r and no dot. The next col 435A begins \"ad sancta\" so the sense runs on."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0440B",
+   "find": "meum intende, Domine,\nad adjuvandum",
+   "replace": "meum intende. Domine,\nad adjuvandum",
+   "why": "PASS2-D b54 sheet 439, col 440B (italic quotation, Psal. LXIX), enlarged x10: after \"intende\" a full stop (round dot at the baseline) and then a capital D of \"Domine,\" with a comma after it; not a comma after intende. Set so in the print."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0441B",
+   "find": "pacem domni imprecatur",
+   "replace": "pacem domui imprecatur",
+   "why": "PASS2-D b54 sheet 441, col 441B (\"Pontifex ecclesiam ingrediens pacem domui imprecatur\"), enlarged x8: d-o-m then a u-shaped letter and an i (the fourth letter is open at the top like the u of imprecatur and of Christus nearby, not a closed arch n), so domui; the same phrase is the quotation Pax huic domui two columns back. Ours domni is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0452C",
+   "find": "etiam aquam,\nfundunt, et in ipsa",
+   "replace": "etiam aquam\nfundunt, et in ipsa",
+   "why": "PASS2-D b54 sheet 451, col 452C, line \"quia cum sanguine etiam aquam\", enlarged x7: the line ends with \"aquam\" and no comma follows it; the next line begins \"fundunt, et in ipsa aqua\". Ours has a comma after aquam that the print does not set (the comma after fundunt is printed)."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0454D",
+   "find": "In quo tantem divinitate",
+   "replace": "In quo tamen divinitate",
+   "why": "PASS2-D b54 sheet 453, col 454D last line (\"In quo tamen divini-\"), enlarged x14: the glyphs are t, a, a worn m (two stems and a broken third, shown as a speck), e, n; five letters, no second t. The m is compared with the m of Verbum in the line above. The line ends with the hyphen of divini-."
   }
  ]
 }
