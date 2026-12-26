@@ -50,3 +50,6 @@ S76 title, prologues, Book I cap. 1-2 (four kinds of vision, greeting) · S77 I.
 
 ## After S83 (coordinator, 2026-12-25)
 - **The tables at the head of `cruces-S83.md` bind** (11:15-14:5; images): *draco* and Antichrist "he", *bestia* and *imago* "it" · *character* mark · *plaga* of the beast stroke (of the angels: plague) · *occidere* slay · *diadema* diadem · *solitudo* (12:6, 12:14) wilderness · *principatus* princedom · *exhibitio* performance of a promise, else showing forth.
+
+## After S79 (coordinator, 2026-12-25)
+- The tables at the head of `cruces-S79.md` bind (3:1-21; names of the cities): *delere* blot out · *credulitas* belief · *tepor* lukewarmness · *dives* rich, *locuples* wealthy · *pontifex* pontiff, *praesul* bishop · *hostia* victim · *coenare* sup.
