@@ -2416,6 +2416,23 @@
    "columns": "0041B-0174A (sheets 41/42-173/174)",
    "method": "2026-12-25 Victorine bundle C2 setup (translate/victorine-c2/SETUP.md, PASS-LOG.md, FOOT-INVENTORY.tsv). b54 (1854, p=(col+1)/2) is the control; corner numbers read first. FOOT-OF-PAGE LAYER read on EVERY sheet 41-173: sheets 41-80 whole page, line by line against the TEI; sheets 81-173 the lower 30% of each sheet plus every tractatus start and end whole at setup, and then (second pass, 2026-12-25, translate/victorine-c2/SETUP2.md) EVERY sheet 81/82-173/174 whole, three strips per sheet, line by line, foot notes included. TWO foot notes found, both numbered-key, recovered to data/plate-notes/11091.tsv and injected: (1*) at 73/74 (key at 0073A, 'Hic loquitur secundum communem sui temporis opinionem...') and (2) at 141/142 (key in 0141, 'De consec. dist. 2, c. Non hoc corpus.'). Our TEI had neither key nor note. No Forte, no asterisk or letter keys beyond these, no al. variants as foot notes, no Greek/Hebrew, no tables of kindred or figures seen. The second pass found no further foot note, asterisk, letter key or al. note on sheets 81-173 (the two numbered notes stand), and made 14 text patches. Reader's pencil/ink marks in this b54 copy (underlining, brackets, a manuscript attribution on 153/154) are not Migne's.",
    "verified": "2026-12-25"
+  },
+  {
+   "idno": "11082",
+   "series": "pl",
+   "volume": 176,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 4,
+   "notes_placed": 4,
+   "columns": "0173A-0618B, all 223 b54 sheets (PDF p87-p309), the foot of every sheet viewed at 0.85x in contact sheets of 10 plus a row-profile gap scan (footscan.py) for mid-sheet notes plus an OCR scan for lines opening '(n)', 2026-12-26",
+   "method": "2026-12-26 Victorine C5 agent P (translate/victorine-c5/SETUP-P.md, FOOT-INVENTORY.tsv): every sheet's foot read against the 1854 plate (b54). Four foot notes, all Migne's own, each one full-width line: (3) at 261 (Deut. xxxii source), (4) at 431/432 (Council of Trent, sess. 23), (5) at 577 (Trent on extreme unction), (6) at 595/596 (on the communion of the cup). The keys are ABSENT from the TEI and are re-inserted by anchor. No (1) or (2) printed anywhere on 173-618: the sequence begins at (3). Nothing at the foot of the other 219 sheets. No marginal notes, no foot figures.",
+   "data": "data/plate-notes/11082.tsv",
+   "verified": "2026-12-26",
+   "sequence_gaps_documented": [
+    1,
+    2
+   ]
   }
  ],
  "fields": {

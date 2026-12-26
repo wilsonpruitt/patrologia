@@ -1,0 +1,13 @@
+candidates from sweep: 8603
+by type: {'b54-differs': 3926, 'negative': 536, 'u176-differs(ours a word)': 1186, 'nonword(plate OCR agrees)': 2512, 'nonword': 56, 'b54-differs+u176-same': 316, 'tei-extra-word(absent in both)': 28, 'plate-has-words-TEI-lacks': 3, 'nonword(u176 reads a word)': 40}
+rules (rows dropped):
+   1134  R9 ours is a non-word of the vocabulary list but an inflection of a stem the list holds; both OCRs agree
+    978  R2 plate OCR token is a non-word and the reprint gives no real alternative
+    936  R1 head / chapter numeral (CAP., PARS, roman numerals): OCR garbles them systematically
+    856  R5 plate OCR token is a prefix or suffix fragment of ours (line break), reprint agrees
+    173  R4 plate OCR token of one or two letters (a fragment), reprint agrees
+    149  R8 reprint token is a short fragment of ours
+     75  R7 reprint token is a non-word (reprint OCR noise), plate OCR agrees
+dropped total 4301
+WERNER "ours is a non-word" rows: 58, added as new rows: 21, already in flags: 37
+FLAGS.tsv rows: 4323

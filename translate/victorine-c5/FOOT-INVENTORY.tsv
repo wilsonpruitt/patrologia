@@ -1,0 +1,11 @@
+sheet	col_key	kind	what_the_plate_prints	in_our_file	action
+261/262	0261B	foot note (3)	(3) Sumptum ex cantico Moysi, Deut. xxxii ubi sic habetur: Constituit terminos populorum juxta numerum filiorum Israel.	no (key and note both absent)	data/plate-notes/11082.tsv, injected [cn: 3]
+431/432	0432B	foot note (4)	(4) Vide concilium Tridentinum, sess. 23 in decreto de reformatione, capp. 12, 13 et 14.	no	tsv, injected [cn: 4]; key sits before 'De aetate' (injector places it after 'De')
+577/578	0577D	foot note (5)	(5) Unctionis extremae sacramentum a Christo institutum docet sacrosancta synodus Tridentina.	no	tsv, injected [cn: 5]
+595/596	0596A	foot note (6)	(6) Loquitur de communione calicis secundum morem illius temporis.	no	tsv, injected [cn: 6]
+173-618 (other 219 sheets)		none	foot of sheet is body text, running foot 'PATROL. CLXXVI' + folio, or a printer's ornament (215, 363, 437)	n/a	none
+173-618		sequence	notes numbered (3),(4),(5),(6); no (1) or (2) printed on any sheet 173-618 (looked for by eye at every foot and by OCR for '(n)' openers)	n/a	coverage.json sequence_gaps_documented [1,2]; the two missing numbers are probably in the columns before 173, not found here
+173-618		marginal notes	none seen; the only marginal marks are the band letters A-D in the gutter and the Hebrew/Greek words inline	n/a	none
+173-618		figures	none; printer's ornaments (rules) at the end of the table sheets 215, 363, 437 only	n/a	none
+509-520		table of kindred (II.11)	NO table: the degrees of kindred are set as running prose (509-512 'Filius et filia...', 513-514 Gregory's letter); checked on whole sheets 509, 511, 513, 519	n/a	none
+431/432, 577/578, 595/596		anchors	the call numbers (3)-(6) are printed in the text; our TEI drops them		re-inserted by the injector

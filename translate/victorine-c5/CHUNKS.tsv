@@ -3,7 +3,7 @@ chunk	words	colFirst	colLast	first_head	last_head
 0001	1554	0175B	0179B	TABULA PRIORIS LIBRI.	TABULA PRIORIS LIBRI.
 0002	1317	0179C	0182D	TABULA PRIORIS LIBRI. (cont.)	TABULA PRIORIS LIBRI. (cont.)
 0003	988	0183	0185D	LIBRI PRIORIS DE SACRAMENTIS PROLOGUS Quare lectionem mutaverit.	CAP. VI. *Quomodo omnes artes subserviunt divinae sapientiae.*
-0004	418	0186A	0187A	CAP. VII. *De numero librorum sacri eloquii.*	CAP. VII. *De numero librorum sacri eloquii.*
+0004	427	0186A	0187A	CAP. VII. *De numero librorum sacri eloquii.*	CAP. VII. *De numero librorum sacri eloquii.*
 0005	1222	0187B	0190A	PARS PRIMA. HEXAMERON IN OPERA CONDITIONIS.	CAP. V. *Simul creata fuisse omnia, id est visibilia et invisibilia.*
 0006	1231	0190B	0192D	CAP. VI. *De prima informitate rerum omnium qualis fuit, et quandiu mundus in illa permansit.*	CAP. VI. *De prima informitate rerum omnium qualis fuit, et quandiu mundus in illa permansit.*
 0007	1172	0193A	0195C	CAP. VII. *De distinctione formationis.*	CAP. XI. *Quod tres dies lux illuminavit, et quare ante solem facta est.*
@@ -26,7 +26,7 @@ chunk	words	colFirst	colLast	first_head	last_head
 0024	1055	0240B	0242B	CAP. XIV. *Quod semper impletur voluntas Dei.*	CAP. XIX. *De tribus generibus boni.*
 0025	1257	0242C	0244D	CAP. XX. *Majus bonum esse illud quo majus bonum est.*	CAP. XXIV. *Quod operatio et permissio Dei signa sunt quid esse bonum sit, etiam si illud bonum non sit; praeceptio et prohibitio signa sunt quid bonum sit, etiam si illud esse bonum non sit.*
 0026	721	0245A	0246C	CAP. XXV. *Beneplacitum Dei esse aliquando ad rem; aliquando ad actum rei.*	CAP. XXVI. *De rerum ordine in primis et secundis et tertiis.*
-0027	1314	0245C	0249C	PARS QUINTA. DE CREATIONE ANGELORUM ET NATURA, ET CONFIRMATIONE ET LAPSU, ET CAETERIS QUAE AD IPSOS PERTINENT.	CAP. VI. *Quales fuerunt angeli quando primo facti sunt.*
+0027	1314	0247A	0249C	PARS QUINTA. DE CREATIONE ANGELORUM ET NATURA, ET CONFIRMATIONE ET LAPSU, ET CAETERIS QUAE AD IPSOS PERTINENT.	CAP. VI. *Quales fuerunt angeli quando primo facti sunt.*
 0028	1351	0249D	0253A	CAP. VII. *Quod non sunt facti de materia praejacente sicut corporea.*	CAP. XV. *Utrum perfecti facti sint angeli an imperfecti.*
 0029	1281	0253B	0255D	CAP. XVI. *Quod tribus modis perfectum dicitur: secundum tempus, secundum naturam, et universaliter.*	CAP. XXI. *Quid sit liberum arbitrium.*
 0030	1379	0256A	0259A	CAP. XXII. *Quod semper liberum arbitrium non ad praesens spectat, sed ad futurum: nec ad omne, sed ad contingens tantum.*	CAP. XXVII. *Quomodo Deus omnem voluntatem et potestatem angelorum ad suae voluntatis ordinem et dispositionem intorquet.*
@@ -67,7 +67,7 @@ chunk	words	colFirst	colLast	first_head	last_head
 0065	708	0341D	0344A	CAP. IX. *De sacramento fidei et virtute.*	CAP. IX. *De sacramento fidei et virtute.*
 0066	757	0343B	0345C	PARS UNDECIMA. DE NATURALI LEGE.	CAP. V. *Prima differentia, secunda differentia, tertia differentia.*
 0067	1120	0345D	0348C	CAP. VI. *Quare prima mutata sunt per secunda.*	CAP. VII. *De tribus generibus operum.*
-0068	1186	0347C	0351B	PARS DUODECIMA DE LEGE SCRIPTA	CAP. III. *De praeparatione legis.*
+0068	1186	0349A	0351B	PARS DUODECIMA DE LEGE SCRIPTA	CAP. III. *De praeparatione legis.*
 0069	468	0351C	0352C	CAP. IV. *De sacramentis legis scriptae.*	CAP. V. *De immobilibus praeceptis.*
 0070	1120	0352D	0355A	CAP. VI. *De tribus praeceptis primae tabulae.*	CAP. VI. *De tribus praeceptis primae tabulae.*
 0071	1542	0355B	0358C	CAP. VII. *De septem aliis praeceptis quae sunt secundae tabulae.*	CAP. VII. *De septem aliis praeceptis quae sunt secundae tabulae.*
@@ -94,31 +94,31 @@ chunk	words	colFirst	colLast	first_head	last_head
 0092	994	0415B	0417D	PARS SECUNDA. DE UNITATE ECCLESIAE.	CAP. III. *De duobus parietibus Ecclesiae, clericis et laicis.*
 0093	1133	0418A	0420C	CAP. IV. *Duas esse vitas, et secundum duas vitas duos populos: et in duobus populis duas potestates, et in utraque diversos gradus et ordines dignitatum; et unam inferiorem, alteram superiorem.*	CAP. VII. *Quomodo Ecclesia terrena possideat.*
 0094	338	0420D	0422B	CAP. VIII. *Quot modis in saeculari potestate determinanda est justitia.*	CAP. IX. *De ornamentis regiis.*
-0095	1165	0421B	0424D	PARS TERTIA. DE ECCLESIASTICIS ORDINIBUS.	CAP. VII. *De lectoribus.*
+0095	1165	0421C	0424D	PARS TERTIA. DE ECCLESIASTICIS ORDINIBUS.	CAP. VII. *De lectoribus.*
 0096	649	0425A	0426B	CAP. VIII. *De exorcistis:*	CAP. X. *De subdiaconis.*
 0097	690	0426C	0428A	CAP. XI. *De diaconis.*	CAP. XI. *De diaconis.*
 0098	1298	0428B	0431B	CAP. XII. *De presbyteris.*	CAP. XVII. *De archidiaconis.*
 0099	761	0431C	0434B	CAP. XVIII. *De primicerio.*	CAP. XXIV. *Qua ratione mutatio possit fieri ordinatorum.*
-0100	1345	0433B	0437A	PARS QUARTA. DE INDUMENTIS SACRIS.	CAP. IX. *De indumentis novi sacerdotii.*
+0100	1345	0433C	0437A	PARS QUARTA. DE INDUMENTIS SACRIS.	CAP. IX. *De indumentis novi sacerdotii.*
 0101	608	0437B	0438D	CAP. X. *De stola vel orario.*	CAP. XVII. *De vasis sacris*
 0102	736	0439A	0440D	PARS QUINTA. DE DEDICATIONE ECCLESIAE.	CAP. II. *De his quae visibiliter aguntur in ea.*
 0103	598	0441A	0442D	CAP. III. *Quod sit mysterium supradictorum.*	CAP. III. *Quod sit mysterium supradictorum.*
-0104	187	0441D	0443A	PARS SEXTA. DE SACRAMENTO BAPTISMI	PARS SEXTA. DE SACRAMENTO BAPTISMI
+0104	187	0443A	0443A	PARS SEXTA. DE SACRAMENTO BAPTISMI	PARS SEXTA. DE SACRAMENTO BAPTISMI
 0105	2185	0443B	0447D	CAP. II. *Quid sit baptismus, et de nomine Dei in quo fit baptismus, et de fide et verbo sanctificante.*	CAP. II. *Quid sit baptismus, et de nomine Dei in quo fit baptismus, et de fide et verbo sanctificante.*
 0106	1166	0448A	0450D	CAP. III. *Quare institutum sit sacramentum baptismi.*	CAP. IV. *Quando institutum sit sacramentum baptismi.*
 0107	464	0451A	0451D	CAP. V. *Quando homines obligari coeperunt praecepto percipiendi baptismi.*	CAP. VI. *Quid distet inter baptismum Joannis, et Christi; et de forma baptismi Joannis, et Christi.*
 0108	1200	0452A	0454C	CAP. VII. *Utrum post datum praeceptum baptismi aliquis salvari possit nisi actualiter percepto sacramento baptismi.*	CAP. VII. *Utrum post datum praeceptum baptismi aliquis salvari possit nisi actualiter percepto sacramento baptismi.*
 0109	1061	0454D	0457A	CAP. VIII. *De sacramentis neophytorum.*	CAP. X. *De exorcismo.*
 0110	1217	0457B	0460C	CAP. XI. *De his quae post exorcizationem sequuntur in baptismo.*	CAP. XV. *De forma baptismatis.*
-0111	688	0459C	0462C	PARS SEPTIMA. DE CONFIRMATIONE.	CAP. VI. *Quanto tempore debeant esse sub disciplina chrismatis qui manus impositionem acceperunt.*
-0112	1347	0461C	0465C	PARS OCTAVA. DE SACRAMENTO CORPORIS ET SANGUINIS CHRISTI.	CAP. V. *Quod agnus paschalis figura corporis Christi fuit.*
+0111	688	0459D	0462C	PARS SEPTIMA. DE CONFIRMATIONE.	CAP. VI. *Quanto tempore debeant esse sub disciplina chrismatis qui manus impositionem acceperunt.*
+0112	1347	0461D	0465C	PARS OCTAVA. DE SACRAMENTO CORPORIS ET SANGUINIS CHRISTI.	CAP. V. *Quod agnus paschalis figura corporis Christi fuit.*
 0113	1316	0465D	0468C	CAP. VI. *Quod sacramentum altaris et figura est quantum ad panis et vini speciem, et res est quantum ad corporis Christi veritatem.*	CAP. IX. *Qualis intelligenda est mutatio panis et vini in corpus Christi.*
 0114	1303	0468D	0471C	CAP. X. *Quid significant tres portiones illae quae de corpore Christi in sacramento altaris fiunt.*	CAP. XIII. *Quid fiat de corpore Christi et corporali praesentia ejus post sumptionem sacramenti*
 0115	248	0472A	0472C	CAP. XIV. *Quod celebratio consecrationis corporis Christi missa vocatur, et quando missa, et a quo primum instituta est et unde missa dicitur.*	CAP. XIV. *Quod celebratio consecrationis corporis Christi missa vocatur, et quando missa, et a quo primum instituta est et unde missa dicitur.*
 0116	1205	0471D	0475B	PARS NONA. DE MINORIBUS SACRAMENTIS ET SACRIS.	CAP. VIII. *De aliis sacramentis quae in factis constant.*
 0117	1024	0475C	0478B	CAP. IX. *De his sacramentis quae verbis constant.*	CAP. X. *De sacris et non sacramentis.*
 0118	1022	0477C	0480D	PARS DECIMA. DE SIMONIA.	CAP. V. *De eo quod sota corporalia venduntur.*
-0119	939	0479D	0482D	PARS UNDECIMA. DE SACRAMENTO CONJUGII.	CAP. III. *De duplici institutione conjugii, et de causa institutionis duplici.*
+0119	939	0481A	0482D	PARS UNDECIMA. DE SACRAMENTO CONJUGII.	CAP. III. *De duplici institutione conjugii, et de causa institutionis duplici.*
 0120	1195	0483A	0485D	CAP. IV. *Quid sit conjugium et qui illud legitime contrahere possint, et quis consensus sit legitimus.*	CAP. IV. *Quid sit conjugium et qui illud legitime contrahere possint, et quis consensus sit legitimus.*
 0121	1205	0486A	0488C	CAP. V. *Quando conjugium esse incipiat.*	CAP. V. *Quando conjugium esse incipiat.*
 0122	2498	0488D	0494A	CAP. VI. *De iis qui occulte nubunt, vel postquam nupserint contra conjugium aliqua verenda faciunt.*	CAP. VI. *De iis qui occulte nubunt, vel postquam nupserint contra conjugium aliqua verenda faciunt.*

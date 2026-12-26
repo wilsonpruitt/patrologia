@@ -490,6 +490,153 @@
    "find": "</div3>\n<div3>\n            <head>CAP. II. <hi>Quid proderit aeterna poena malorum bonis.</hi> </head>",
    "replace": "\n<div3>\n            <head>CAP. II. <hi>Quid proderit aeterna poena malorum bonis.</hi> </head>",
    "why": "closing </div3> of the first chapter dropped (see previous)."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0186A",
+   "find": "Hebraice autem ,\n<hi>bresith,",
+   "replace": "Hebraice autem בראשית, ואלה שמות, ונקרא, במדבר, אלה הדברים\n<hi>bresith,",
+   "why": "HEBREW restored as printed on b54 sheet 185 (186A), enlarged x4-x12, crops raw/scans/victorine-c5/hebrew-186A-five-books.png and hebrew-186A-wayyiqra-zoom.png: five words read right to left: bereshit; ve'elle shemot; (vayyiqra) printed ונקרא; bemidbar; elle hadevarim; unpointed. Doubtful: first letter of the third word (small, yod-like on the plate; u176 prints vav); second letter nun on both copies: the plate's own spelling (right word ויקרא), flagged, not mended."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0186B",
+   "find": "qui dicitur ,\n <hi>thareasra.</hi>",
+   "replace": "qui dicitur תרי עשר,\n <hi>thareasra.</hi>",
+   "why": "PLATE b54 sheet 185 (186A-C), enlarged x4-x12, crop raw/scans/victorine-c5/hebrew-186B-tre-asar.png: תרי עשר (tere asar), unpointed, comma after; no doubtful letter"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0186C",
+   "find": "Hebraice ,\n <hi>masloth,</hi>",
+   "replace": "Hebraice משלי,\n <hi>masloth,</hi>",
+   "why": "PLATE b54 sheet 185 (186A-C), enlarged x4-x12, crop raw/scans/victorine-c5/hebrew-186C-mishle.png: משלי (mishle); first letter mem (closed), no other doubt"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0186C",
+   "find": "Hebraice  , <hi>coeleth,</hi>",
+   "replace": "Hebraice קלורת, <hi>coeleth,</hi>",
+   "why": "HEBREW restored as printed on b54 sheet 185 (186C), enlarged x12, crop raw/scans/victorine-c5/hebrew-186C-qohelet.png: qof lamed vav resh tav = קלורת (u176 prints the same five letters). The plate's own spelling; the right word would be קהלת (qohelet): flagged, not mended. Doubtful: the resh (slanted leg; could be a he); vav clear."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0186C",
+   "find": "quintum  , <hi>syra syrim,</hi>",
+   "replace": "quintum שיר השירים, <hi>syra syrim,</hi>",
+   "why": "PLATE b54 sheet 185 (186A-C), enlarged x4-x12, crop raw/scans/victorine-c5/hebrew-186C-shir-hashirim.png: שיר השירים, clear, two words"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0186C",
+   "find": "Hebraice ,\n <hi>dabreniamin,</hi>",
+   "replace": "Hebraice דברי הימים,\n <hi>dabreniamin,</hi>",
+   "why": "PLATE b54 sheet 185 (186A-C), enlarged x4-x12, crop raw/scans/victorine-c5/hebrew-186C-divre-hayamim.png: דברי הימים, clear, two words"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0245C",
+   "find": " angelis sint inquirenda.</hi> </head>\n\n<pb n=\"0245C\"/>",
+   "replace": " angelis sint inquirenda.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 245 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0245C that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0246C",
+   "find": "nderentur primum; deinde quales effecti\n<pb n=\"0246C\"/>",
+   "replace": "nderentur primum; deinde quales effecti\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 245 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0246C that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0347C",
+   "find": "De unione populi fidelis.</hi> </head>\n\n<pb n=\"0347C\"/>",
+   "replace": "De unione populi fidelis.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 347 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0347C that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0348C",
+   "find": " ad quam ex dispersione sua qui vocandi\n<pb n=\"0348C\"/>",
+   "replace": " ad quam ex dispersione sua qui vocandi\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 347 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0348C that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0421B",
+   "find": "pirituali et ejus corona.</hi> </head>\n\n<pb n=\"0421B\"/>",
+   "replace": "pirituali et ejus corona.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 421 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0421B that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0422B",
+   "find": "De tonsura Ecclesiastica.</hi> </head>\n\n<pb n=\"0422B\"/>",
+   "replace": "De tonsura Ecclesiastica.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 421 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0422B that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0433B",
+   "find": "uae sunt indumenta sacra.</hi> </head>\n\n<pb n=\"0433B\"/>",
+   "replace": "uae sunt indumenta sacra.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 433 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0433B that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0434B",
+   "find": " est: <hi>Byssinum sunt justificationes\n<pb n=\"0434B\"/>",
+   "replace": " est: <hi>Byssinum sunt justificationes\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 433 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0434B that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0441D",
+   "find": "et quae de eo inquirenda.</hi> </head>\n\n<pb n=\"0441D\"/>",
+   "replace": "et quae de eo inquirenda.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 441 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0441D that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0442D",
+   "find": "ae de sacramento baptismi principaliter\n<pb n=\"0442D\"/>",
+   "replace": "ae de sacramento baptismi principaliter\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 441 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0442D that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0459C",
+   "find": "De chrismate et ejus usu.</hi> </head>\n\n<pb n=\"0459C\"/>",
+   "replace": "De chrismate et ejus usu.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 459 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0459C that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0460C",
+   "find": "positio quae usitato nomine confirmatio\n<pb n=\"0460C\"/>",
+   "replace": "positio quae usitato nomine confirmatio\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 459 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0460C that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0461C",
+   "find": " <hi>De ejus excellentia.</hi> </head>\n\n<pb n=\"0461C\"/>",
+   "replace": " <hi>De ejus excellentia.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 461 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0461C that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0479D",
+   "find": " in eo consideranda sint.</hi> </head>\n\n<pb n=\"0479D\"/>",
+   "replace": " in eo consideranda sint.</hi> </head>\n\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 479 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0479D that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0480D",
+   "find": "nt exordium, solum conjugii sacramentum\n<pb n=\"0480D\"/>",
+   "replace": "nt exordium, solum conjugii sacramentum\n",
+   "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 479 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0480D that follows the head is removed. The lower-half text then follows the preceding anchor."
   }
  ]
 }

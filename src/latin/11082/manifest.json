@@ -9,9 +9,9 @@
   "volume": 176,
   "colFirst": "0173",
   "colLast": "0618B",
-  "sourceWords": 185417,
+  "sourceWords": 185426,
   "sourceNotes": 605,
-  "sourcePbMarks": 1778,
+  "sourcePbMarks": 1763,
   "chunkCount": 173,
   "chunks": [
     {
@@ -124,7 +124,7 @@
       "heads": [
         "CAP. VII. *De numero librorum sacri eloquii.*"
       ],
-      "words": 418,
+      "words": 427,
       "noteCount": 0,
       "incipit": "Postquam demonstravimus quae sit materia divinarum Scripturarum et"
     },
@@ -690,7 +690,7 @@
       "chunk": 27,
       "chunkCount": 173,
       "colContext": "0246C",
-      "colFirst": "0245C",
+      "colFirst": "0247A",
       "colLast": "0249C",
       "heads": [
         "PARS QUINTA. DE CREATIONE ANGELORUM ET NATURA, ET CONFIRMATIONE ET LAPSU, ET CAETERIS QUAE AD IPSOS PERTINENT.",
@@ -1657,7 +1657,7 @@
       "chunk": 68,
       "chunkCount": 173,
       "colContext": "0348C",
-      "colFirst": "0347C",
+      "colFirst": "0349A",
       "colLast": "0351B",
       "heads": [
         "PARS DUODECIMA DE LEGE SCRIPTA",
@@ -2238,7 +2238,7 @@
       "chunk": 95,
       "chunkCount": 173,
       "colContext": "0422B",
-      "colFirst": "0421B",
+      "colFirst": "0421C",
       "colLast": "0424D",
       "heads": [
         "PARS TERTIA. DE ECCLESIASTICIS ORDINIBUS.",
@@ -2362,7 +2362,7 @@
       "chunk": 100,
       "chunkCount": 173,
       "colContext": "0434B",
-      "colFirst": "0433B",
+      "colFirst": "0433C",
       "colLast": "0437A",
       "heads": [
         "PARS QUARTA. DE INDUMENTIS SACRIS.",
@@ -2462,7 +2462,7 @@
       "chunk": 104,
       "chunkCount": 173,
       "colContext": "0442D",
-      "colFirst": "0441D",
+      "colFirst": "0443A",
       "colLast": "0443A",
       "heads": [
         "PARS SEXTA. DE SACRAMENTO BAPTISMI"
@@ -2617,7 +2617,7 @@
       "chunk": 111,
       "chunkCount": 173,
       "colContext": "0460C",
-      "colFirst": "0459C",
+      "colFirst": "0459D",
       "colLast": "0462C",
       "heads": [
         "PARS SEPTIMA. DE CONFIRMATIONE.",
@@ -2643,7 +2643,7 @@
       "chunk": 112,
       "chunkCount": 173,
       "colContext": "0462C",
-      "colFirst": "0461C",
+      "colFirst": "0461D",
       "colLast": "0465C",
       "heads": [
         "PARS OCTAVA. DE SACRAMENTO CORPORIS ET SANGUINIS CHRISTI.",
@@ -2812,7 +2812,7 @@
       "chunk": 119,
       "chunkCount": 173,
       "colContext": "0480D",
-      "colFirst": "0479D",
+      "colFirst": "0481A",
       "colLast": "0482D",
       "heads": [
         "PARS UNDECIMA. DE SACRAMENTO CONJUGII.",
@@ -4001,5 +4001,14 @@
       "noteCount": 1,
       "incipit": "Erit ergo illius civitatis et una in omnibus"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/11082.tsv",
+    "rows": 4,
+    "injected": 4,
+    "trimmedAnchor": 0,
+    "headAnchored": 1,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }
