@@ -1,4 +1,4 @@
-"""lost_lines.py <idno> <scan dir> [--test N]: page by page, set the OCR of the printed columns (left, then right) letter by letter against our Latin
+"""lost_lines.py <idno[,idno...]> <scan dir> [--test N]: page by page, set the OCR of the printed columns (left, then right) letter by letter against our Latin
 for the same two columns, IN ORDER, and report every printed stretch of 11 letters or more that has nothing opposite it in our file.
 --test N: take N random printed lines out of our text first and say how many the check finds (do this once per run: a check that finds nothing proves nothing)."""
 import sys,re,glob,os,subprocess,difflib,random
@@ -6,8 +6,9 @@ idno,sd=sys.argv[1:3]; R='/Users/wilsonpruitt/patrologia/'; cd=sd+'/ocrlines'; o
 N=int(sys.argv[sys.argv.index('--test')+1]) if '--test' in sys.argv else 0
 def norm(s):
     s=s.lower().replace('æ','ae').replace('œ','oe').replace('j','i').replace('v','u'); return re.sub('[^a-z]','',s)
-C={}; cur=None
-for f in sorted(glob.glob(R+f'src/latin/{idno}/0*.md')):
+C={}; last=None
+for f in [g for i in idno.split(',') for g in sorted(glob.glob(R+f'src/latin/{i}/0*.md'))]:
+    if os.path.dirname(f)!=last: last=os.path.dirname(f); cur=None
     t=open(f).read(); fm=t[:t.index('\n---',4)]; t=t[t.index('\n---',4)+4:]
     if cur is None: m=re.search(r'colFirst: "?(\d+)',fm); cur=int(m[1]) if m else None
     for part in re.split(r'(\[\d{4}[A-D]\])',re.sub(r'⟦[^⟧]*⟧|\[n:|\*|#|\(cont\.\)','',t)):
@@ -33,9 +34,9 @@ def cols(W):
             else: L.append([c,[w]])
         out.append([(c,' '.join(w[4] for w in sorted(ws))) for c,ws in L])
     return out
-found=tot=hits=0; random.seed(5); pages=sorted(glob.glob(sd+'/c[0-9][0-9][0-9][0-9].png'))
+found=tot=hits=0; random.seed(5); pages=sorted([x for x in glob.glob(sd+'/c*.png') if re.fullmatch(r'c\d+\.png',os.path.basename(x))])
 for f in pages:
-    n=int(os.path.basename(f)[1:5]); W=words(f)
+    n=int(os.path.basename(f)[1:-4]); W=words(f)
     if len(W)<60: continue
     L=cols(W); O='';pos=[]
     for side in (0,1):
