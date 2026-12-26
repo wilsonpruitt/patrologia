@@ -1,0 +1,6 @@
+copy	file	rule (pdf page = (odd col + K)/2)	status
+b54 (1854 original printing, CONTROL)	raw/scans/pl176-1854/bim1854v176.pdf	K = 1 throughout 173-617 (pdf 87 = cols 173/174, pdf 309 = cols 617/618)	corners read on contact sheets at 173 and every ten columns to 617 (46 sheets) plus pdf 309; every reading equals 2*pdf-1; no shift, no repeated or missing sheet at that resolution. Every sheet is re-tested by OCR against the TEI column marks in the sweep (see SETUP.md)
+u176 (1879 reprint, the ONE reprint rendered whole)	raw/scans/pl176/patrologiaecursu176mign.pdf	K = 17 throughout (pdf 95 = 173/174; 317 = 617/618)	corners read at the same 46 columns, all agree
+u0176 (1879 reprint)	raw/scans/pl176/patrologiaecursu0176mign.pdf	K = 13 throughout	corners read at every ten columns 173-617, all agree; images only where a reading needs them
+g05 (1879 reprint, Google scan)	raw/scans/pl176/patrologiaecurs05migngoog.pdf	K = 19 for cols 183-617 (pdf 101 = 183); at 173 the printed number on pdf 96 is 177, so cols 173-181 fall on pdf 94-98 with a different order (K 15 at 173): not used for 173-181	checked at every ten columns 183-617; images only where a reading needs them
+NOTE	u0176, u176, g05 are one 1879 impression (a resetting in a lighter type): their votes are not independent and none is the plate		

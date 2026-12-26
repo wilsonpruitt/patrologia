@@ -114,7 +114,7 @@ function unwrapStructuralNotes(body) {
 // output is byte-for-byte what it was before verse mode existed: that is the regression test.
 //   verse.boldNumerals — an <emph> holding only digits is the reprinted edition's page numeral
 //   (LV10) and becomes **N** (bold), not *N*.
-export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600, verse = null }) {
+export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600, verse = null, breakBefore = null }) {
   const warnings = [];
   const bodyStart = xml.indexOf('<body>'), bodyEnd = xml.indexOf('</body>');
   if (bodyStart < 0 || bodyEnd < 0) return { errors: ['no <body> element'], warnings, chunks: [], manifest: null };
@@ -346,7 +346,9 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600,
   const groups = [];
   let cur = [], curW = 0;
   for (const u of units) {
-    if (curW > 0 && curW + u.words > target && !(curW < target / 2 && u.words < target / 2)) {
+    // breakBefore (data/chunk-breaks.json, opt-in per idno): a head that matches always opens a chunk, unless only a bare head stands before it
+    const forced = !!(breakBefore && u.head && !/\(cont\.\)/.test(u.head) && breakBefore.test(u.head));
+    if (curW > 0 && ((forced && curW >= 15) || (curW + u.words > target && !(curW < target / 2 && u.words < target / 2)))) {
       groups.push(cur); cur = []; curW = 0;
     }
     cur.push(u); curW += u.words;

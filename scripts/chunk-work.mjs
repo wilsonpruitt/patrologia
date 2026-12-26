@@ -76,7 +76,10 @@ if (fs.existsSync(ovPath)) {
   const ov = JSON.parse(fs.readFileSync(ovPath, 'utf8'))[String(work.workIdno)];
   if (ov) work = { ...work, attributions: (work.attributions ?? [{}]).map((a, i) => (i === 0 ? { ...a, author: ov } : a)) };
 }
-const { errors, warnings, chunks, manifest } = chunkWork({ xml, work, textRec, idno, target: TARGET, max: MAX, verse: plVerse(idno) });
+// Forced chunk boundaries, opt-in per idno: { "<idno>": "<regex on the head>" }
+const brkPath = path.join(ROOT, 'data/chunk-breaks.json');
+const brk = fs.existsSync(brkPath) ? JSON.parse(fs.readFileSync(brkPath, 'utf8'))[String(idno)] : null;
+const { errors, warnings, chunks, manifest } = chunkWork({ xml, work, textRec, idno, target: TARGET, max: MAX, verse: plVerse(idno), breakBefore: brk ? new RegExp(brk) : null });
 if (plVerse(idno)) console.log(`PL verse mode ON for ${idno} (data/pl-verse.json)`);
 
 if (!manifest) { console.error('FAILED:'); errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
