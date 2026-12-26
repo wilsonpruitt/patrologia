@@ -88,4 +88,7 @@ for (const idno of idnos) for (const s of PERWORK) run(s, [idno]);
 for (const key of pgWorks) for (const s of PERWORK_PG) run(s, [key]);
 run('build-cruces.mjs');
 for (const s of INDEXES) run(s);
+// The schools, the figure pages and the landing's frieze (2026-12-26). LAST: it reworks the landing that build-landing.mjs has
+// just written, and turns "Authors" into "Schools" in the nav of every page.
+run('build-schools.mjs', ['--live']);
 console.log('\nsite built. Now: node scripts/preflight.mjs   (must exit 0 before deploying)');

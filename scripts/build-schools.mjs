@@ -1,13 +1,13 @@
 #!/usr/bin/env node
-// DRAFT (2026-12-26): the schools redesign. Writes to sketch/next/. With --live (only after Wilson's OK) it writes to site/:
-// run it AFTER build-site.mjs, since it reworks the landing that build-landing.mjs has just written.
+// The schools and figures (design approved by Wilson 2026-12-26). Without a flag it writes a preview to sketch/next/;
+// with --live to site/, as the last step of build-site.mjs, since it reworks the landing that build-landing.mjs has just written.
 // Preview: node scripts/preview-next.mjs  ->  http://127.0.0.1:8938/
 import fs from 'node:fs'; import path from 'node:path';
 import { EN, BIBLE, LADDER, CIRCLE, RANKS, FENCE, MEADOW, MAXG, MARGINS } from './lib/school-data.mjs';
 import { header, footer, head as baseHead, esc } from './lib/chrome.mjs';
 const ROOT = path.join(import.meta.dirname, '..'), LIVE = process.argv.includes('--live'), OUT = path.join(ROOT, LIVE ? 'site' : 'sketch/next');
 const J = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
-const V = J('data/schools.draft.json').victorines, bios = J('data/author-bios.json'), W = J('data/works.json').works;
+const V = J('data/schools.json').victorines, bios = J('data/author-bios.json'), W = J('data/works.json').works;
 const live = [...J('site/resolver-data.json').works];
 // idno -> built page
 const byId = {}; for (const w of live) { const h = fs.readFileSync(path.join(ROOT, 'site', w.path, 'index.html'), 'utf8').slice(0, 12000); const m = h.match(/name="migne-idno" content="(\d+)"/); if (m) byId[m[1]] = w; }
@@ -50,7 +50,7 @@ const frieze = SCH.map(s => `<li><a href="/schools/${s.k}/">${FIG[s.fig]}<span c
 L = L.slice(0, a) + `<section class="frieze" aria-labelledby="fz"><div class="fz-head"><h2 id="fz">Or come in by a school</h2><p>Each one is drawn from an image in its own books.</p></div><ul>${frieze}</ul>
 <p class="fz-more"><a href="/schools/">All schools and figures</a><span class="latest">Newest in English: ${latest.join('; ')}. <a href="/browse/">All ${live.length} works</a></span></p></section>\n` + L.slice(b);
 L = NAVX(L.replace('</head>', `<link rel="stylesheet" href="/${LIVE ? 'schools' : 'next'}.css">\n</head>`)).replace('<body>', '<body class="nx">');
-write('index.html', L);
+if (a > 0 && b > a) write('index.html', L); else if (LIVE) console.log('landing already carries the schools: left as it is'); else throw new Error('site/index.html has no "recent" section: run build-landing.mjs first, or preview from a fresh build');
 
 // ---------- schools index ----------
 const names = {}; for (const w of live) (names[w.author] ??= []).push(w);

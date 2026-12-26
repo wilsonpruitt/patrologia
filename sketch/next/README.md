@@ -1,9 +1,8 @@
-# Schools redesign, first version (2026-12-26). NOT live
+# Schools redesign, first version (2026-12-26)
 Asked for by Wilson 2026-12-26: a page for the Victorines that maps people and texts and clears up the disputed ones; the landing without the stream of recent works (he likes the hero); a way in by figure or school.
-- Build: `node scripts/build-schools-draft.mjs` (writes only here). Look: `node scripts/preview-next.mjs` -> http://127.0.0.1:8938/
-- Text and attributions: `data/schools.draft.json`. Every authorship claim needs a line in `translate/victorine-*/ATTRIBUTION.md` or `translate/victorine-d/PLAN.md`.
+- Build: `node scripts/build-schools.mjs` (writes only here). Look: `node scripts/preview-next.mjs` -> http://127.0.0.1:8938/
+- Text and attributions: `data/schools.json`. Every authorship claim needs a line in `translate/victorine-*/ATTRIBUTION.md` or `translate/victorine-d/PLAN.md`.
 - **Idea:** every school is drawn from an image in its own books. Victorines: Hugh's ark (11073; the nests, 11072 at 628A, hold the disputed texts). Maximus: five divisions (Ambigua). Boethius: the ladder on Philosophy's robe. Eriugena: going out and return. Dionysius: three threes. Gloss: its page. Song: the enclosed garden. Palestine: Moschus's Meadow.
 - **Second version (same day, Wilson: "Great direction. Keep building"):** all eight schools have their own map (`scripts/lib/school-data.mjs` says what stands where), English titles for all but two works, 65 figure pages under `/figures/`, and the A-Z leads to them.
-- **To go live (after Wilson's OK):** `node scripts/build-site.mjs` -> restore volumes.json -> `node scripts/build-schools-draft.mjs --live` -> sitemap (`gen-sitemap.py`) -> preflight -> one deploy. Tried 2026-12-26 in `site/` and put back: 12 of 13 checks passed, the 13th (index freshness of /authors/) is handled in the script since. `--live` changes "Authors" to "Schools" in the nav of every page and sends /authors/ to /schools/#figures. A deploy also ships 11068.
-- **After every later ship** `--live` must run again after build-site: wire it in as the last step.
-- **Not done:** no biography for Haimo and the anonymous pages; the new lines are drafts for Wilson to read; dark mode not looked at; social-preview images for the maps.
+- **Design and wording approved by Wilson 2026-12-26 ("I like these").** Wired into `build-site.mjs` as its last step (`build-schools.mjs --live`); built in `site/`, dark mode mended, preflight 13/13. WAITS for his explicit yes to one deploy and the push. The sitemap is made with `python3 scripts/gen-sitemap.py site https://migne.app og.html,authors/index.html`.
+- **Not done:** no biography for Haimo and the anonymous pages; social-preview images for the maps.

@@ -1,8 +1,32 @@
 {
   "rewrites": [
-    { "source": "/pl/:vol(\\d{1,3})/:col(\\d{1,4}[a-dA-D]?)", "destination": "/resolve/" },
-    { "source": "/pg/:vol(\\d{1,3})/:col(\\d{1,4}[a-dA-D]?)", "destination": "/resolve/" },
-    { "source": "/q/img/:series/:vol/:slug/:ref.png", "destination": "/api/qimg?series=:series&vol=:vol&slug=:slug&ref=:ref" },
-    { "source": "/q/:series/:vol/:slug/:ref", "destination": "/api/q?series=:series&vol=:vol&slug=:slug&ref=:ref" }
+    {
+      "source": "/pl/:vol(\\d{1,3})/:col(\\d{1,4}[a-dA-D]?)",
+      "destination": "/resolve/"
+    },
+    {
+      "source": "/pg/:vol(\\d{1,3})/:col(\\d{1,4}[a-dA-D]?)",
+      "destination": "/resolve/"
+    },
+    {
+      "source": "/q/img/:series/:vol/:slug/:ref.png",
+      "destination": "/api/qimg?series=:series&vol=:vol&slug=:slug&ref=:ref"
+    },
+    {
+      "source": "/q/:series/:vol/:slug/:ref",
+      "destination": "/api/q?series=:series&vol=:vol&slug=:slug&ref=:ref"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/authors",
+      "destination": "/schools/#figures",
+      "permanent": false
+    },
+    {
+      "source": "/authors/",
+      "destination": "/schools/#figures",
+      "permanent": false
+    }
   ]
 }
