@@ -1470,6 +1470,34 @@
    "find": "dicitur\nnoc voluntas Dei",
    "replace": "dicitur\nhoc voluntas Dei",
    "why": "S92 b54 a worn h; 1879 hoc (S92)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0258D",
+   "find": "investigere",
+   "replace": "investigare",
+   "why": "S94 b54, 1879 (S94)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0261B",
+   "find": "ad numerum angelorum ascensuro; quot ibi",
+   "replace": "ad numerum angelorum ascensuros, quot ibi",
+   "why": "S94 b54: broken s, comma; 1879 clean (S94)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0261A",
+   "find": "Propbeta enim cum",
+   "replace": "Propheta enim cum",
+   "why": "S94 b54 a worn h closed at the foot; 1879 Propheta (S94)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0263D",
+   "find": "potentiam\nsuam et gratiam ostendit",
+   "replace": "potentiam\nsuam, et gratiam ostendit",
+   "why": "S94 b54, 1879: comma (S94)"
   }
  ]
 }

@@ -84,3 +84,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S93 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S93.md` bind** (good in itself, good for someone; the angels' powers). *virtus* of the angels' nature strength, of merit virtue · *moles* bulk beside *massa* mass · *perfici* be completed (237B), be perfected where *perfectus* is argued · *quoniam* "since" · *propter se, propter illum* for his own sake, for the sake of him · *pro quo* on whose behalf. Markers CONFIRMED (249D the least sure). 244B, 248B crux only.
+
+## After S94 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S94.md` bind** (free choice; turning away and turning to; the spirit joined to the body). *habilitas* aptness, also of free choice here · *motus* **movement**, of will and mind; motion, of bodies · *moderamen* guiding (S93's "governance" at 251A to follow) · *exordium* outset beside *principium*, else beginning · *mansio* **dwelling** (live 11084, R8; S90's "abiding place" to follow at harmonise) · *liberum arbitrium* free choice, *electio* election · *spiritus rationalis* small s.
+- 253D as rendered: YES. Markers CONFIRMED.

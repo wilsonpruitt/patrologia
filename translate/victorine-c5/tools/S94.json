@@ -1,0 +1,38 @@
+[
+ {
+  "col": "0258D",
+  "chunk": "0030",
+  "tei_find": "investigere",
+  "tei_replace": "investigare",
+  "chunk_find": "investigere",
+  "chunk_replace": "investigare",
+  "why": "b54, 1879 (S94)"
+ },
+ {
+  "col": "0261B",
+  "chunk": "0031",
+  "tei_find": "ad numerum angelorum ascensuro; quot ibi",
+  "tei_replace": "ad numerum angelorum ascensuros, quot ibi",
+  "chunk_find": "ad numerum angelorum ascensuro; quot ibi",
+  "chunk_replace": "ad numerum angelorum ascensuros, quot ibi",
+  "why": "b54: broken s, comma; 1879 clean (S94)"
+ },
+ {
+  "col": "0261A",
+  "chunk": "0031",
+  "tei_find": "Propbeta enim cum",
+  "tei_replace": "Propheta enim cum",
+  "chunk_find": "Propbeta enim cum",
+  "chunk_replace": "Propheta enim cum",
+  "why": "b54 a worn h closed at the foot; 1879 Propheta (S94)"
+ },
+ {
+  "col": "0263D",
+  "chunk": "0033",
+  "tei_find": "potentiam\nsuam et gratiam ostendit",
+  "tei_replace": "potentiam\nsuam, et gratiam ostendit",
+  "chunk_find": "potentiam suam et gratiam ostendit",
+  "chunk_replace": "potentiam suam, et gratiam ostendit",
+  "why": "b54, 1879: comma (S94)"
+ }
+]

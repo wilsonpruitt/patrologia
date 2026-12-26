@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S94, Victorine C5, De sacramentis, chunks 0029-0033. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0253A",
+      "to": "0254D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0253",
+      "source": "b54 c0253.png read by eye in third-column crops, corners and last lines, against our Latin; u176 c0253.png by its OCR (diffed by script with our Latin) and by eye at the doubtful places",
+      "found": "One lost s at the line end (evidentiu), misero, ex stitisse, affirmantur without a stop: as the plate. No difference from our file but worn sorts."
+    },
+    {
+      "from": "0255A",
+      "to": "0256D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0255",
+      "source": "b54 c0255.png read by eye in third-column crops, corners and last lines, against our Latin; u176 c0255.png by its OCR (diffed by script with our Latin) and by eye at the doubtful places",
+      "found": "Word for word as our file. Readers' underlines at 256D."
+    },
+    {
+      "from": "0257A",
+      "to": "0258D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0257",
+      "source": "b54 c0257.png read by eye in third-column crops, corners and last lines, against our Latin; u176 c0257.png by its OCR (diffed by script with our Latin) and by eye at the doubtful places",
+      "found": "258D investigare, ours investigere (pending). 257A doubled clause, 258B transgrediendi, 258D regis: the plate's own. 258A est. quia with the stop."
+    },
+    {
+      "from": "0259A",
+      "to": "0260D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0259",
+      "source": "b54 c0259.png read by eye in third-column crops, corners and last lines, against our Latin; u176 c0259.png by its OCR (diffed by script with our Latin) and by eye at the doubtful places",
+      "found": "Word for word as our file."
+    },
+    {
+      "from": "0261A",
+      "to": "0262D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0261",
+      "source": "b54 c0261.png read by eye in third-column crops, corners and last lines, against our Latin; u176 c0261.png by its OCR (diffed by script with our Latin) and by eye at the doubtful places",
+      "found": "261A Propheta with a closed h, 261B ascensuros, (pending both). Foot note (3) read across both columns: as [cn: 3], italic from Constituit. 262D raised point after nuntient."
+    },
+    {
+      "from": "0263A",
+      "to": "0264D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0263",
+      "source": "b54 c0263.png read by eye in third-column crops, corners and last lines, against our Latin; u176 c0263.png by its OCR (diffed by script with our Latin) and by eye at the doubtful places",
+      "found": "263D suam, with a comma (pending). dixtinximus, PECCATU, varia forte as our file."
+    },
+    {
+      "from": "0265A",
+      "to": "0266B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0265",
+      "source": "b54 c0265.png read by eye in third-column crops, corners and last lines, against our Latin; u176 c0265.png by its OCR (diffed by script with our Latin) and by eye at the doubtful places",
+      "found": "Word for word as our file, to the end of ch. IV. The rest of the page is S95's."
+    }
+  ]
+}
