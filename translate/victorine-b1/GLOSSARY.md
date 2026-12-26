@@ -926,6 +926,18 @@ By this rule H1 took out 27 of 62. **H2 has 32 `[sic:]`, H3 43, H4 46: most fall
 | *de quibus (scriptura facta est)* | about which | "of which" would be heard of the stuff it is made of |
 | *debuit, debuerunt* of what was done or arranged | it was right that; was to | 188C, 194B, 201B, 202C, 243D, 253A |
 
+**H2 (0039-0073)**
+
+| Latin | English | limits |
+|---|---|---|
+| *habere* with an infinitive, of an office | it belongs to him to, it is his to | 310A-B (*dictare habet, proferre habet*); "has it in it to" of a nature (318D, 326A) |
+| *perfectum facit* (faith and work) | makes a man perfect | 352B, 353A |
+| *hoc ... hoc vero* of two things | the one ... but the other | 359D |
+| *sigillatim* | one by one; singly, of the evils a man must learn to avoid | 300B, 323B; 348B |
+| *despicere, contemnere* with an infinitive | disdain to | 320A, 357D; else despise, hold in contempt |
+| *solvere (dubia)* | resolve | 301A |
+| *vivificare* in Gal. 3:21 | quicken | 336C |
+
 **H3 (0077-0117)**
 
 | Latin | English | limits |

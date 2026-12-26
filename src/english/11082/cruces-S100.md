@@ -110,3 +110,11 @@ Same Latin, same English in substance; changed where a later GLOSSARY section or
 
 ## TERMS
 Tables 2-4. ⚑ where S101 may clash: *votum* vow, *media* indifferent, *praeceptio* command, *Non occides* slay, *signaculum* and *signare* seal.
+
+# HARMONISE R16 (H2, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand.
+- **Markers out, by § R16 E (3):** 346D *eatur*, 349A *carue*; **348B** `[cj:]` *ubi / ibi*, the weakest: one letter, and the sense is the same; "that there through the judgment of another". ⚑ the coordinator had confirmed that one. Kept, 3 `[cj:]`: 346B three times.
+- **347A** *sola praecepit*: *sola* is the works, as in the member before (*Sola illa ... prohibuit*), not the law: "but **those alone it commanded** which can never licitly be omitted". It stood "it alone commanded".
+- **340D, 341C** *mereri* before an infinitive "deserve". **341B** *non esses unius totus* "thou wouldst not belong whole to one". **348B** *sigillatim* is of the evil things: "in each of them singly".
+- **342A, 342C** "we will see" outside the verse.
+- **Reordered:** 340C, 341D, 342A, 344A, 344C.

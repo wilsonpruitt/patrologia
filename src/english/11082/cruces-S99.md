@@ -99,3 +99,10 @@ Fathers: Augustine, *De nuptiis et concupiscentia* (7478, 0450), 336B-C, from *E
 
 ## TERMS
 Tables 2-4. ⚑ where S100 may clash: *cognitio* cognition, *notitia* acquaintance, *existimatio* supposition, *debitum naturae*.
+
+# HARMONISE R16 (H2, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand. **All 6 markers kept:** each changes the sense.
+- **338A** John 6:64 "The flesh profits nothing; it is the Spirit that quickens". 336C, in Augustine: *vivificare* "quicken" too (§ R16 A).
+- **330B** the question mark of the print stands before *nisi quia*, which belongs to the question: moved to its end, after "as to come".
+- **330C** *signare voluerit* "wishes to mark out". 336B "we would not now belong".
+- **Reordered:** 329B, 331C, 332D, 338B (*Quanti hodieque*), 339A, 339C.

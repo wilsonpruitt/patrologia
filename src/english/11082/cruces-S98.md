@@ -149,3 +149,12 @@ Stops of the print dropped or made commas: 314A *non debuerunt. Vel ut* (= *velu
 
 ## TERMS
 Tables 2-4 above. ⚑ where a later stint may clash: *indulgentia*, *creatio*, *clausula*, *medicamentum*, *pietas* of the bridegroom, *patiens* "allowing", *deficere* "fail".
+
+# HARMONISE R16 (H2, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand; the definition is untouched.
+- **Markers out, by § R16 E (15):** all 14 `[sic:]` (311C *merito*, 313A, 313D, 315B, 317D, 318B *contiueat*, 321D twice, 323C, 325B three, 326A, 327B), and **317B** `[cj:]` *potuerunt* / *poterunt*, a wrong ending and the weakest of the set: "will be able". ⚑ the coordinator had confirmed that one. Kept: 9 `[cj:]` (316B, 316C, 317C, 318B, 319C, 320A, 323D, 326A, 326B) and 324B `[d:]`. The glosses of 319C and 320A reworded so that they can stand in the sentence.
+- **Rendered by the true word (crux):** 326C *inveniuntur* "are found". 314B *exercetur*, beside *sanaretur*: "a virtue to be exercised". 313D *Quae quidem* is the sacraments (*alia ... alia*): "these".
+- **323B** a comma of ours stood between "keeps" and its object. **323A** *mirabilia magna* "great wonderful things". **323D** *hoc vel hoc* "this or that".
+- **"Wish":** 317D, 324D, 325B *Vis scire* "Dost thou wish to know". 324C *Quid tibi videtur* "What then dost thou think".
+- **311D** "we profess" repeated, on which *quod iste ... fuit* hangs. **312B** *debuisset* "was to prove". **315A-B** *inclinaretur, persuaderetur* "was to be". **317A** "ought not to be exercised from that time from which".
+- **Reordered:** 310D, 311A ("is just because he does it"), 312A (the devil), 312C, 314B, 316B, 316C, 318A, 318C, 319B, 320A, 321B, 322A, 323C, 324B, 327A.

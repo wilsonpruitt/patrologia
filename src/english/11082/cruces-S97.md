@@ -144,3 +144,12 @@ Their files were there when I finished. **No clash** in *appetitus, commodum, in
 Tables 2-4. ⚑ where a later stint may clash: *causa* "cause" (S98 does not have it) · *retributio* "recompense" · *vegetari* "be enlivened" · *lavacrum* "washing" · *materialiter* and its fellows · *debitum* "debt" where it is paid · *purgatorium* "purgatorial fire" (S116-S118).
 
 **Coordinator, 2026-12-26:** 300B is `[cj:]`, not `[var:]`: the next sentences (*Cum ergo in abortivo tantum formato anima pro anima reddi jubetur*) show what he quoted; the *non* is the print's. The verse is Old Latin.
+
+# HARMONISE R16 (H2, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand.
+- **Markers out, by § R16 E (5):** 298D *creato*, 300D *sunt*, 303A *videmur*, 303C *dilatatur*, 309A *super erat*: endings, and a parted word. *creato* has no noun and gives no other sense. Kept: 297D, 300B `[cj:]`, 299D `[var:]`. The gloss of 300B now takes in *reddat*, so that it can stand in the sentence.
+- ***quantum ad* "as regards":** 298B, 304B (four), 304C, 310B. 309D "we will be judged, we will know".
+- **298D** "the sin which he, from whom we come through birth, had not by being born but by acting": the relative was far from its noun. **299A** *in nobis* taken with *originale peccatum*: "what original sin in us is". **300A-B** "But we ought to believe that the body ...": *credere debemus* repeated, on which the infinitive hangs. 299B *putaverunt* was "thought" already.
+- **306D-307A** *debuit* "was to be, was to have": no reproach. **309B** *dominari non debuit* "ought not to be lord".
+- **310B** *dictare habuit, habet; proferre habet*: "it was his to dictate; it does not belong to; it belongs to it to pronounce", for "had it to", which could not be read.
+- **Reordered:** 296C-D (the subject changes), 296D, 301B, 302C, 302D, 304A, 304B, 305B, 305C. 301A *solvendis* "resolve".

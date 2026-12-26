@@ -181,7 +181,7 @@ Tables 2-4. ⚑ where a later stint may clash: *res* thing against the live "rea
 
 # HARMONISE R16 (H3, 2026-12-26): over what stands above
 Read again whole, Latin beside English. The tables above stand, but for what is said here.
-- **Head IX of Part 8** (0113): "**What kind of** change of bread and wine into the body of Christ is to be understood" (§ R16, *qualis* before a noun). The table (0075) still has "What manner of": H4.
+- **Head IX of Part 8** (0113): "**What kind of** change of bread and wine into the body of Christ is to be understood" (§ R16, *qualis* before a noun). The table (0075) agrees.
 - **Markers out, § R16 E 1:** 463D *eamdam*, 466A *mortus*, 468A-B *in et substantiam*, 470A *Quod sit*, 471A *ea*, 471B *etiam ut si solet* (two words changed about, the sense the same), 472A *aut*, 473B *illaesiones*. **467B** *edulii speciem illam velavit* (was `[cj:]`): a bare ending, and Werner shares it (§ R16 E 1 and 3); the English now has the true sense, "it veiled that flesh with the appearance of the accustomed and principal food". Kept: 464B, 469A, 476A, 476B.
 - *mirabilia* **wonderful things** (469C) · *existimetur* **be supposed** (463A) · *hoc vel hoc* **this or that** (463A) · *fovere* **foster** (467C twice; S102: "cherish" is *diligere*) · John 6:64 "it is the **Spirit that quickens**" (467D) · 477B *mereretur* "might merit" · 463B "we would deny".
 - 472D "who faithfully in every work of his": joined to the sentence before, on which it hangs.

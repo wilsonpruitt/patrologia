@@ -129,3 +129,11 @@ Wrong as printed: 356B and 356C *(ibid.)* point to Deut. VI; the commandments ar
 
 ## TERMS
 Tables 3-5. ⚑ where others may clash: *exordium* beginning, *sermo* discourse, *mobilis* movable, *delictum* offense, *incendere* burn, *licentia* leave, *falsum testimonium* false witness.
+
+# HARMONISE R16 (H2, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for **mayest**, not "mayst" (352C, 352D-353A four, 355C twice, 356A, 359D); Exod. 20:12 "and thou mayest be long-lived".
+- **Markers out, by § R16 E (6):** all the `[sic:]`: 354D *visibiter*, 356B *sit* and *alteruis*, 357D *juraratur*, 359B *ad nisu*, 360C *haec est*. Kept: 356D, 364A `[cj:]`; 354D, 358B `[var:]`. The gloss of 364A now has "sanctification", so that it can stand in the sentence.
+- ***quantum ad* "as regards":** 360C, 360D. *quantum spectat ad* (356A) stays "as far as regards".
+- **352B, 353A** *perfectum facit* "makes a man perfect". **353D** *ut dicatur nemo, nisi ille videlicet qui non est hoc quod ille*: "that *no one* is said, namely, only of him who is not that which he is".
+- **357D** *credere contemnit* "disdains to believe". **359D** *hoc ... hoc vero* "the one ... but the other"; *inhiat* "yearns after".
+- **Reordered:** 353C, 354B, 357B-C, 358A-B, 359A, 359D, 361B.

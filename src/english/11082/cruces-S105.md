@@ -127,3 +127,5 @@ Read again whole, Latin beside English. The tables above stand, but for what is 
 - **420C** *nunquam ita ... elongari posse, quando si ratio postulaverit*: the "when" could not be followed. *quando* is taken as giving the reason: "can never be so removed from the royal power, **since**, if reason and necessity have demanded it, both the power itself owes them patronage". *quin* remains likely. ⚑
 - **Reordered or reworded:** 418A "But in order that in each life justice may be kept" · 420A "and can grant in it only that which they possess" · 422C "This we read also in the New Testament, in the Acts of the apostles, that those Nazarites Priscilla and Aquila first did, and Paul the apostle also" · 423D "all of which the Lord Jesus Christ ... showed in himself".
 - Stops put in: 419A after "precepts", 431B after "treasurer".
+
+**Coordinator, 2026-12-26:** 420C *quando* / *quin* now `[cj:]`: *nunquam ita ... elongari posse* wants its *quin*, and the English could not be followed without it.

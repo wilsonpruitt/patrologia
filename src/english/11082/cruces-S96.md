@@ -148,3 +148,11 @@ Its files were there when I finished. Taken over: "transitory", "in the middle",
 
 ## TERMS
 Tables 1, 3-5. ⚑ where a later stint may clash: *appetere* "reach for" and *necessitas concupiscendi* "necessity of coveting" (S97) · *commodum* "advantage" alone, "the advantageous" in the pair (S97) · *media* and *praeceptio* (S101, 0067, which shares the same Latin with 11081) · *fomentum* · *incolumitas* "safety".
+
+# HARMONISE R16 (H2, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for *media* **indifferent** and *custodia* **guard** (coordinator).
+- **Markers out, by § R16 E (5):** 281D *praecepit*, 286B *aliquid*, 289A *per una*, 289B *in obedientiae*, 291D *effeetus*: wrong endings, a parted word, a letter. Kept, 4 `[cj:]`: 284C, 287D, 294D, 295A.
+- **Rendered by the true word (crux):** 290C *quidam* for *quidem*: "Some also ask". 291B *quid autem etiam sit* for *aut etiam fit*: "or also what that sin itself is". 291B *Duo hic erant* "Two there were here". 285B-C the *aliquid fit* that has fallen out is said, as in the two members before.
+- **292D** *Nec imo illud voluit, quia istud velle desiit*: "Nor indeed was it because he ceased to will this that he willed that". It stood "Nor indeed did he will that, because ...", which could be heard as a denial that he willed it: the reverse of the sentence before.
+- **"Wish" (§ R16 B):** 283C, 288D, 291B. 283C "we will be able". 284C *poenam sensisse* "felt any pain".
+- **Reordered, or the noun repeated:** 280D, 283A, 285B, 285D (twice), 286A (twice), 289A, 290C, 292B, 292C, 293A-B ("as much as he ought; when he ought"), 293D, 294B (the will), 294C (that appetite), 295C (God tempered).
