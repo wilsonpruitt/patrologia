@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0753A",
+  "chunk": "0026",
+  "chunk_find": "nota cum omnium",
+  "chunk_replace": "nota eum omnium",
+  "why": "s262: broken letter at the column edge; 1880 eum; nota eum twice above",
+  "tei_find": "nota\ncum omnium",
+  "tei_replace": "nota\neum omnium"
+ },
+ {
+  "col": "0759A",
+  "chunk": "0028",
+  "chunk_find": "divinornm",
+  "chunk_replace": "divinorum",
+  "why": "s262: a worn u, as in audivi 0759D",
+  "tei_find": "divinornm",
+  "tei_replace": "divinorum"
+ }
+]

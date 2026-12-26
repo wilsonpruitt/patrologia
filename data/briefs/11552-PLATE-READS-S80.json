@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S80, C4 In Apocalypsim Joannis, chunks 0022-0028. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR at the doubtful places only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, doubtful places)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0743A",
+      "to": "0744D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0743",
+      "source": "s262 c0743.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "majora et planiora (0743B), universam (0743C) plain. Our file agrees. Book head and both chapter columns as in our file. No foot note."
+    },
+    {
+      "from": "0745A",
+      "to": "0746D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0745",
+      "source": "s262 c0745.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "ipse (0745A), non quod jam non essent (0745B), suae naturam, lapidis et sardini, verbi sui charitatem plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0747A",
+      "to": "0748D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0747",
+      "source": "s262 c0747.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "visionis (0747A), sedere, sedentis, qui in ipsis Deus (0747C-D), quia angeli over the column end plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0749A",
+      "to": "0750D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0749",
+      "source": "s262 c0749.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "CAPUT II without stop; (Luc. I) (0750A), ipsam sacramentorum contemplationem (0750B) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0751A",
+      "to": "0752D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0751",
+      "source": "s262 c0751.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "(I Cor. XIII.) (0751A), aliud similem habens (0751D) plain; question mark after coelestia (0752A). Our file agrees. No foot note."
+    },
+    {
+      "from": "0753A",
+      "to": "0754D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0753",
+      "source": "s262 c0753.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "nota eum (0753A, line 5): first letter broken; our file has cum; patch filed. viginti, quatuor; probatam; scriptum intus, et foris signatum plain. No foot note."
+    },
+    {
+      "from": "0755A",
+      "to": "0756D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0755",
+      "source": "s262 c0755.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "de hoc libri (0755A), sub figura Patrum plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0757A",
+      "to": "0758D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0757",
+      "source": "s262 c0757.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "septem prophetarum plain; humiliando (0757C) worn, as patched; throni animalium (0758D), Intra quos plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0759A",
+      "to": "0760C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0759",
+      "source": "s262 c0759.png read whole by eye in native-size quarters, both columns, corners read, against our file",
+      "found": "divinorum (0759A) with a worn u; our file has divinornm; patch filed. secundum hos, commensurationi, Hinc autem plain; audivi twice with a worn u, as patched. No foot note."
+    }
+  ]
+}

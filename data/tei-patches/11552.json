@@ -245,6 +245,20 @@
    "find": "scribere, id est,\nnoli ea absque",
    "replace": "scribere, id est\nnoli ea absque",
    "why": "PASS2C plate prints no comma after \"id est\" (line end, clear at 6x; room for a comma at the margin); next line begins noli"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0753A",
+   "find": "nota\ncum omnium",
+   "replace": "nota\neum omnium",
+   "why": "S80 s262: broken letter at the column edge; 1880 eum; nota eum twice above"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0759A",
+   "find": "divinornm",
+   "replace": "divinorum",
+   "why": "S80 s262: a worn u, as in audivi 0759D"
   }
  ]
 }
