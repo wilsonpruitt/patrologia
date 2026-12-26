@@ -866,6 +866,9 @@ a { color: inherit; }
 .col-rules:has(.coltext.greek) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); } /* Greek runs wider than Latin: its own split */
 .col-rules:has(.coltext.greek)::before { left: calc((100% - 3rem) / 2.2 + 1.5rem); }
 @media (max-width: 760px) { .col-rules:has(.coltext.greek) { grid-template-columns: minmax(0, 1fr); } }
+/* a long word in a title (TESTAMENTUM) must not run off a phone */
+.work-id { min-width: 0; }
+@media (max-width: 600px) { .work-id h1 { font-size: clamp(1.35rem, 7vw, 2.6rem); letter-spacing: .02em; overflow-wrap: anywhere; } }
 .colpair { border-top: 0; padding-top: .4rem; }
 .columns .colpair:first-child { border-top: 2px solid var(--encre); padding-top: 1.4rem; }
 

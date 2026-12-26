@@ -365,7 +365,7 @@ function inlineHtml(s, { anchorIds, state }) {
     // [fn: 28 | …]: a NUMBERED editor's note at the foot of the page (Victorine tier A, 2026-12-14: notes Migne reprints
     // from his source editions, Martène / d'Achery). Not Floss's, and not Migne's own Forte conjectures ([cn:]).
     .replace(/\[fn: ([0-9]+\*?) \| ([^\]]*)\]/g, (_, n, note) =>
-      `<span class="${noteCls(note, 'floss')}" title="${esc(`Editor's note (${n}) at the foot of this page, reprinted from the source edition, not Migne's own`)}"><span class="floss-label">(${n}) Ed. note</span> ${ital(note)}</span>`)
+      `<span class="${noteCls(note, 'floss')}" title="${esc(`Editor's note (${n.replace('*', '\u2217')}) at the foot of this page, reprinted from the source edition, not Migne's own`)}"><span class="floss-label">(${n.replace('*', '\u2217')}) Ed. note</span> ${ital(note)}</span>`)
     // [cl: XVII:58 | …] (Latin) and its labelled English twin [ntcl: XVII:58 | …]: Clichtove's commentary (A7). A
     // block under the verse line it keys; see clLabel above. Not Migne's voice: the hover says whose.
     .replace(/\[(cl|ntcl): ([IVXL]+:[0-9a-z-]+) \| ([^\]]*)\]/g, (_, k, key, note) =>
@@ -1048,6 +1048,9 @@ css += `
 .col-rules:has(.coltext.greek) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); } /* Greek runs wider than Latin: its own split */
 .col-rules:has(.coltext.greek)::before { left: calc((100% - 3rem) / 2.2 + 1.5rem); }
 @media (max-width: 760px) { .col-rules:has(.coltext.greek) { grid-template-columns: minmax(0, 1fr); } }
+/* a long word in a title (TESTAMENTUM) must not run off a phone */
+.work-id { min-width: 0; }
+@media (max-width: 600px) { .work-id h1 { font-size: clamp(1.35rem, 7vw, 2.6rem); letter-spacing: .02em; overflow-wrap: anywhere; } }
 .colpair { border-top: 0; padding-top: .4rem; }
 .columns .colpair:first-child { border-top: 2px solid var(--encre); padding-top: 1.4rem; }
 

@@ -47919,7 +47919,7 @@
    "cpl": null,
    "translation": {
     "workStatus": "none",
-    "englishState": "untranslated",
+    "englishState": "ours",
     "note": "Excerptiones allegoricae (Auctor incertus, PL 177). Allegorical excerpts; no English translation found. Compilation of extracts from unidentified sources.",
     "confidence": "high",
     "triageBatch": "12"
@@ -47927,6 +47927,8 @@
    "texts": [
     {
      "idno": "11101",
+     "badgeNew": true,
+     "badgeNote": "Parts of the Liber exceptionum are recorded in English (Victorine Texts in Translation 3): never First.",
      "title": "Excerptiones allegoricae",
      "indexName": "Excerptiones allegoricae (Auctor incertus), J. P. Migne",
      "words": 32184,
@@ -222967,7 +222969,7 @@
      "authorStatusVerified": false
     }
    ],
-   "words": 73200,
+   "words": 77383,
    "volumes": [
     175
    ],
@@ -222976,14 +222978,14 @@
    "cpl": null,
    "translation": {
     "workStatus": null,
-    "englishState": null
+    "englishState": "ours"
    },
    "texts": [
     {
      "idno": "90021",
-     "title": "Allegoriae in Vetus et Novum Testamentum (Liber exceptionum, pars secunda)",
-     "indexName": "Allegoriae in Vetus et Novum Testamentum (Liber exceptionum, pars secunda) (piece of text 11052, cols 633-827C)",
-     "words": 73200,
+     "title": "Allegoriae in Vetus et Novum Testamentum",
+     "indexName": "Allegoriae in Vetus et Novum Testamentum (piece of text 11052, cols 633-827C)",
+     "words": 77383,
      "volume": 175,
      "colFirst": "633",
      "colLast": "827C",

@@ -1,0 +1,5742 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 90021,
+  "textIdno": 90021,
+  "title": "Allegoriae in Vetus et Novum Testamentum",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 175,
+  "colFirst": "633",
+  "colLast": "828b",
+  "counts": {
+    "scripture": 636,
+    "fontes": 5,
+    "heads": 292,
+    "headnotes": 3,
+    "unparsed": 4
+  },
+  "scripture": [
+    {
+      "refKey": "Ps.106",
+      "refDisplay": "Psal. CVI",
+      "column": "633",
+      "chunk": 0
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Genes. I",
+      "column": "636a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Dan.3",
+      "refDisplay": "Dan. III",
+      "column": "637d",
+      "chunk": 0
+    },
+    {
+      "refKey": "1Cor.5",
+      "refDisplay": "I Cor. V",
+      "column": "638a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "638a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philipp. III",
+      "column": "638b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philipp. II",
+      "column": "638c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Sir.15",
+      "refDisplay": "Eccli. XV",
+      "column": "638c",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "639a",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.6",
+      "refDisplay": "Joan. VI",
+      "column": "639a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Exod.4",
+      "refDisplay": "Exod. IV",
+      "column": "640b",
+      "chunk": 1
+    },
+    {
+      "refKey": "1Pet.2",
+      "refDisplay": "I Petr. II",
+      "column": "640b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Gen.6",
+      "refDisplay": "Gen. VI",
+      "column": "641b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.46",
+      "refDisplay": "Isa. XLVI",
+      "column": "642d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "643c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.5",
+      "refDisplay": "Isai. V",
+      "column": "643c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.27",
+      "refDisplay": "Matth. XXVII",
+      "column": "643d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Isa.43",
+      "refDisplay": "Isai. XLIII",
+      "column": "645a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.12",
+      "refDisplay": "Gen. XII",
+      "column": "645b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "645b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.15",
+      "refDisplay": "Gen. XV",
+      "column": "645d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.17",
+      "refDisplay": "Gen. XVII",
+      "column": "646b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.19",
+      "refDisplay": "Gen. XIX",
+      "column": "646d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "646d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Luke.9",
+      "refDisplay": "Luc. IX",
+      "column": "647a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.22",
+      "refDisplay": "Gen. XXII",
+      "column": "647b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.24",
+      "refDisplay": "Gen. XXIV.",
+      "column": "648a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.26",
+      "refDisplay": "Gen. XXVI",
+      "column": "648d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.27",
+      "refDisplay": "Gen. XXVII",
+      "column": "649a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.28",
+      "refDisplay": "Gen. XXVIII",
+      "column": "649d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Wis.9",
+      "refDisplay": "Sap. IX",
+      "column": "650a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gal.5",
+      "refDisplay": "Galat. V",
+      "column": "650a",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Cor.6",
+      "refDisplay": "I Cor. VI",
+      "column": "650a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.30",
+      "refDisplay": "Gen. XXX",
+      "column": "651a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.34",
+      "refDisplay": "Gen. XXXIV",
+      "column": "651b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.37",
+      "refDisplay": "Gen. XXXVII",
+      "column": "651c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ps.94",
+      "refDisplay": "Psal. XCIV",
+      "column": "651d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Rom.11",
+      "refDisplay": "Rom. XI",
+      "column": "652b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.38",
+      "refDisplay": "Gen. XXXVIII",
+      "column": "652d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.40",
+      "refDisplay": "Gen. XL",
+      "column": "653b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "654b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Exod.2",
+      "openEnded": true,
+      "refDisplay": "Exod. II seq.",
+      "column": "653d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Heb.13",
+      "refDisplay": "Hebr. XIII",
+      "column": "654d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Exod.12",
+      "refDisplay": "Exod. XII",
+      "column": "655b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Rom.10",
+      "refDisplay": "Rom. X",
+      "column": "655b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Eph.6",
+      "refDisplay": "Ephes. VI",
+      "column": "655d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philipp. II",
+      "column": "656c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Acts.14",
+      "refDisplay": "Act. XIV",
+      "column": "656d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Col.2",
+      "refDisplay": "Coloss. II",
+      "column": "656d",
+      "chunk": 7
+    },
+    {
+      "refKey": "1Cor.5",
+      "refDisplay": "I Cor. V",
+      "column": "657a",
+      "chunk": 7
+    },
+    {
+      "refKey": "John.6",
+      "refDisplay": "Joan. VI",
+      "column": "657b",
+      "chunk": 7
+    },
+    {
+      "refKey": "John.7",
+      "refDisplay": "Joan. VII",
+      "column": "657b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Exod.20",
+      "refDisplay": "Exod. XX",
+      "column": "657d",
+      "chunk": 7
+    },
+    {
+      "refKey": "John.3",
+      "refDisplay": "Joan. III",
+      "column": "658a",
+      "chunk": 7
+    },
+    {
+      "refKey": "Deut.6",
+      "refDisplay": "Deut. VI",
+      "column": "658d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "660a",
+      "chunk": 8
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "660a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.19",
+      "refDisplay": "Matth. XIX",
+      "column": "660b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Isa.66",
+      "refDisplay": "Isai. LXVI",
+      "column": "661b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Exod.20",
+      "refDisplay": "Exod. XX",
+      "column": "661b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Num.10",
+      "refDisplay": "Num. X",
+      "column": "664c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Lev.39",
+      "refDisplay": "Levit. XXXIX",
+      "column": "665d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Lev.21",
+      "refDisplay": "Levit. XXI",
+      "column": "666a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Lev.21",
+      "refDisplay": "Ibid.",
+      "antecedent": "Levit. XXI",
+      "antecedentColumn": "666a",
+      "ibidResolved": true,
+      "column": "666b",
+      "chunk": 10
+    },
+    {
+      "refKey": "2Kgs.2",
+      "refDisplay": "IV Reg. II",
+      "column": "666b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Heb.11",
+      "refDisplay": "Hebr. XI",
+      "column": "666c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Song.7",
+      "refDisplay": "Cant. VII",
+      "column": "666c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "667a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Luke.8",
+      "refDisplay": "Luc. VIII",
+      "column": "667a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Rev.3",
+      "refDisplay": "Apoc. III",
+      "column": "667b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "667c",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Cor.10",
+      "refDisplay": "I Cor. X",
+      "column": "667d",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Tim.6",
+      "refDisplay": "I Tim. VI",
+      "column": "668a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Lev.22",
+      "refDisplay": "Levit. XXII.",
+      "column": "668c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Deut.15",
+      "refDisplay": "Deut. XV",
+      "column": "669b",
+      "chunk": 11
+    },
+    {
+      "refKey": "Deut.21",
+      "refDisplay": "Deut. XXI",
+      "column": "669d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Deut.22",
+      "refDisplay": "Deut. XXII",
+      "column": "670b",
+      "chunk": 11
+    },
+    {
+      "refKey": "Deut.22",
+      "refDisplay": "Deut. XXII",
+      "column": "670c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Josh.1",
+      "refDisplay": "Josue I.",
+      "column": "671a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth. I",
+      "column": "671a",
+      "chunk": 12
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "I Cor. XII",
+      "column": "671b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Josh.6",
+      "refDisplay": "Josue, VI, VII",
+      "column": "672b",
+      "chunk": 12,
+      "inline": true
+    },
+    {
+      "refKey": "Josh.7",
+      "refDisplay": "Josue, VI, VII",
+      "column": "672b",
+      "chunk": 12,
+      "inline": true
+    },
+    {
+      "refKey": "Ps.18",
+      "refDisplay": "Psal. XVIII",
+      "column": "672d",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "673d",
+      "chunk": 12
+    },
+    {
+      "refKey": "Josh.8",
+      "refDisplay": "Jos. VIII",
+      "column": "674a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "674b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Josh.9",
+      "refDisplay": "Josue IX",
+      "column": "674c",
+      "chunk": 13
+    },
+    {
+      "refKey": "Josh.10",
+      "refDisplay": "Josue X",
+      "column": "675a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Eph.6",
+      "refDisplay": "Ephes. VI",
+      "column": "675a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "675a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Josh.13",
+      "refDisplay": "Josue XIII",
+      "column": "675a",
+      "chunk": 13
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "II Cor. XII",
+      "column": "675b",
+      "chunk": 13
+    },
+    {
+      "refKey": "1Cor.9",
+      "refDisplay": "I Cor. IX",
+      "column": "675c",
+      "chunk": 13
+    },
+    {
+      "refKey": "Num.35",
+      "refDisplay": "Num. XXXV",
+      "column": "675c",
+      "chunk": 13
+    },
+    {
+      "refKey": "Josh.16",
+      "refDisplay": "Josue XVI",
+      "column": "675d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Judg.3",
+      "refDisplay": "Judic. III",
+      "column": "676a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Judg.1",
+      "refDisplay": "Judic. I",
+      "column": "676b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Judg.5",
+      "refDisplay": "Judic. V.",
+      "column": "677a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Titus.1",
+      "refDisplay": "Tit. I",
+      "column": "677b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Mark.7",
+      "refDisplay": "Marc. VII; Isa. XXIX",
+      "column": "677b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Isa.29",
+      "refDisplay": "Marc. VII; Isa. XXIX",
+      "column": "677b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Judg.5",
+      "refDisplay": "Judic. V",
+      "column": "677d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Ps.49",
+      "refDisplay": "Psal. XLIX.",
+      "column": "678a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Judg.5",
+      "refDisplay": "Judic. V",
+      "column": "678a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Judg.5",
+      "refDisplay": "Ibid.",
+      "antecedent": "Judic. V",
+      "antecedentColumn": "678a",
+      "ibidResolved": true,
+      "column": "678a",
+      "chunk": 14
+    },
+    {
+      "refKey": "Judg.6",
+      "refDisplay": "Judic. VI",
+      "column": "678b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Judg.7",
+      "refDisplay": "Judic. VII",
+      "column": "678c",
+      "chunk": 14
+    },
+    {
+      "refKey": "Judg.8",
+      "refDisplay": "Judic. VIII",
+      "column": "679a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Judg.9",
+      "refDisplay": "Judic. IX",
+      "column": "679a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Judg.9",
+      "refDisplay": "ibid.",
+      "antecedent": "Judic. IX",
+      "antecedentColumn": "679a",
+      "ibidResolved": true,
+      "column": "679b",
+      "chunk": 15
+    },
+    {
+      "refKey": "2Cor.1",
+      "refDisplay": "II Cor. I",
+      "column": "679b",
+      "chunk": 15
+    },
+    {
+      "refKey": "John.15",
+      "refDisplay": "Joan. XV",
+      "column": "679c",
+      "chunk": 15
+    },
+    {
+      "refKey": "Wis.12",
+      "refDisplay": "Sap. XII.",
+      "column": "679c",
+      "chunk": 15
+    },
+    {
+      "refKey": "Sir.24",
+      "refDisplay": "Eccli. XXIV",
+      "column": "679c",
+      "chunk": 15
+    },
+    {
+      "refKey": "Matt.7",
+      "refDisplay": "Matth. VII",
+      "column": "679d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Judg.11",
+      "refDisplay": "Judic. XI",
+      "column": "680a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Judg.13",
+      "refDisplay": "Judic. XIII",
+      "column": "680b",
+      "chunk": 15
+    },
+    {
+      "refKey": "1Sam.1",
+      "refDisplay": "I Reg. I",
+      "column": "681a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Prov.8",
+      "refDisplay": "Prov. VIII",
+      "column": "681a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Matt.27",
+      "refDisplay": "Matth. XXVII",
+      "column": "681b",
+      "chunk": 15
+    },
+    {
+      "refKey": "Song.1",
+      "refDisplay": "Cant. I",
+      "column": "681b",
+      "chunk": 15
+    },
+    {
+      "refKey": "Ps.104",
+      "refDisplay": "Psal. CIV",
+      "column": "681c",
+      "chunk": 15
+    },
+    {
+      "refKey": "Rom.3",
+      "refDisplay": "Rom. III",
+      "column": "681c",
+      "chunk": 15
+    },
+    {
+      "refKey": "1Sam.1",
+      "refDisplay": "I Reg. I",
+      "column": "681c",
+      "chunk": 15
+    },
+    {
+      "refKey": "1Sam.1",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Reg. I",
+      "antecedentColumn": "681c",
+      "ibidResolved": true,
+      "column": "681c",
+      "chunk": 15
+    },
+    {
+      "refKey": "1Sam.1",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Reg. I",
+      "antecedentColumn": "681c",
+      "ibidResolved": true,
+      "column": "681d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Sir.27",
+      "refDisplay": "Eccli. XXVII",
+      "column": "682a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Ps.101",
+      "refDisplay": "Psal. CI",
+      "column": "682a",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Cor.9",
+      "refDisplay": "I Cor. IX",
+      "column": "682a",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.1",
+      "refDisplay": "I Reg. I",
+      "column": "682c",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.2",
+      "refDisplay": "I Reg. II",
+      "column": "683a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Eph.6",
+      "refDisplay": "Ephes. VI",
+      "column": "683b",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.2",
+      "refDisplay": "I Reg. II",
+      "column": "683b",
+      "chunk": 16
+    },
+    {
+      "refKey": "Rom.13",
+      "refDisplay": "Rom. XIII",
+      "column": "683c",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.4",
+      "refDisplay": "I Reg. IV",
+      "column": "683d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Ps.117",
+      "refDisplay": "Psal. CXVII",
+      "column": "683d",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.4",
+      "refDisplay": "I Reg. IV",
+      "column": "684a",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.4",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Reg. IV",
+      "antecedentColumn": "684a",
+      "ibidResolved": true,
+      "column": "684b",
+      "chunk": 16
+    },
+    {
+      "refKey": "Matt.21",
+      "refDisplay": "Matth. XXI",
+      "column": "684c",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.5",
+      "refDisplay": "I Reg. V",
+      "column": "684c",
+      "chunk": 16
+    },
+    {
+      "refKey": "Job.40",
+      "refDisplay": "Job XL",
+      "column": "684c",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.5",
+      "refDisplay": "I Reg. V",
+      "column": "684c",
+      "chunk": 16
+    },
+    {
+      "refKey": "1Sam.6",
+      "refDisplay": "I Reg. VI",
+      "column": "684d",
+      "chunk": 17
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philip. III",
+      "column": "684d",
+      "chunk": 17
+    },
+    {
+      "refKey": "Isa.60",
+      "refDisplay": "Isa. LX",
+      "column": "685a",
+      "chunk": 17
+    },
+    {
+      "refKey": "1Sam.6",
+      "refDisplay": "I Reg. VI",
+      "column": "685c",
+      "chunk": 17
+    },
+    {
+      "refKey": "1Sam.8",
+      "refDisplay": "I Reg. VIII",
+      "column": "686a",
+      "chunk": 17
+    },
+    {
+      "refKey": "1Sam.9",
+      "refDisplay": "I Reg. IX",
+      "column": "686a",
+      "chunk": 17
+    },
+    {
+      "refKey": "1Sam.10",
+      "refDisplay": "I Reg. X",
+      "column": "686a",
+      "chunk": 17
+    },
+    {
+      "refKey": "1Sam.11",
+      "refDisplay": "I Reg. XI",
+      "column": "686d",
+      "chunk": 17
+    },
+    {
+      "refKey": "1Sam.11",
+      "refDisplay": "I Reg. XI",
+      "column": "687c",
+      "chunk": 17
+    },
+    {
+      "refKey": "1Sam.15",
+      "refDisplay": "I Reg. XV",
+      "column": "687c",
+      "chunk": 18
+    },
+    {
+      "refKey": "1Sam.13",
+      "refDisplay": "I Reg. XIII",
+      "column": "688a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Wis.2",
+      "refDisplay": "Sap. II",
+      "column": "688b",
+      "chunk": 18
+    },
+    {
+      "refKey": "Heb.13",
+      "refDisplay": "Hebr. XIII",
+      "column": "688b",
+      "chunk": 18
+    },
+    {
+      "refKey": "1Sam.14",
+      "refDisplay": "I Reg. XIV",
+      "column": "688c",
+      "chunk": 18
+    },
+    {
+      "refKey": "1Sam.14",
+      "refDisplay": "I Reg. XIV",
+      "column": "688d",
+      "chunk": 18
+    },
+    {
+      "refKey": "Prov.5",
+      "refDisplay": "Prov. V.",
+      "column": "689a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Heb.6",
+      "refDisplay": "Hebr. VI",
+      "column": "689b",
+      "chunk": 18
+    },
+    {
+      "refKey": "1Sam.15",
+      "refDisplay": "I Reg. XV.",
+      "column": "689b",
+      "chunk": 18
+    },
+    {
+      "refKey": "2Sam.6",
+      "refDisplay": "II Reg. VI",
+      "column": "689c",
+      "chunk": 18
+    },
+    {
+      "refKey": "1Sam.15",
+      "refDisplay": "I Reg. XV.",
+      "column": "689d",
+      "chunk": 19
+    },
+    {
+      "refKey": "1Sam.15",
+      "refDisplay": "I Reg. XV",
+      "column": "690a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Prov.21",
+      "refDisplay": "Prov. XXI",
+      "column": "690b",
+      "chunk": 19
+    },
+    {
+      "refKey": "Exod.4",
+      "refDisplay": "Exod. IV",
+      "column": "690d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Acts.21",
+      "refDisplay": "Act. XXI",
+      "column": "690d",
+      "chunk": 19
+    },
+    {
+      "refKey": "1Sam.15",
+      "refDisplay": "I Reg. XV",
+      "column": "691a",
+      "chunk": 19
+    },
+    {
+      "refKey": "1Sam.15",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Reg. XV",
+      "antecedentColumn": "691a",
+      "ibidResolved": true,
+      "column": "691a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Ps.109",
+      "refDisplay": "Psal. CIX",
+      "column": "691b",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "691b",
+      "chunk": 19
+    },
+    {
+      "refKey": "1Sam.16",
+      "refDisplay": "I Reg. XVI",
+      "column": "691c",
+      "chunk": 19
+    },
+    {
+      "refKey": "1Sam.17",
+      "refDisplay": "I Reg. XVII",
+      "column": "692b",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.17",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Reg. XVII",
+      "antecedentColumn": "692b",
+      "ibidResolved": true,
+      "column": "692d",
+      "chunk": 20
+    },
+    {
+      "refKey": "Eph.4",
+      "refDisplay": "Ephes. IV",
+      "column": "693a",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.17",
+      "refDisplay": "I Reg. XVII",
+      "column": "693a",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.18",
+      "refDisplay": "I Reg. XVIII",
+      "column": "693c",
+      "chunk": 20
+    },
+    {
+      "refKey": "Matt.19",
+      "refDisplay": "Matth. XIX",
+      "column": "693c",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.20",
+      "refDisplay": "I Reg. XX",
+      "column": "693d",
+      "chunk": 20
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "694a",
+      "chunk": 20
+    },
+    {
+      "refKey": "Deut.15",
+      "refDisplay": "Deut. XV",
+      "column": "694a",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.21",
+      "refDisplay": "I Reg. XXI",
+      "column": "694b",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.21",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Reg. XXI",
+      "antecedentColumn": "694b",
+      "ibidResolved": true,
+      "column": "694c",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.21",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Reg. XXI",
+      "antecedentColumn": "694b",
+      "ibidResolved": true,
+      "column": "694c",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "I Cor. I",
+      "column": "694c",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "Ibid.",
+      "antecedent": "I Cor. I",
+      "antecedentColumn": "694c",
+      "ibidResolved": true,
+      "column": "694d",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.22",
+      "refDisplay": "I Reg. XXII",
+      "column": "694d",
+      "chunk": 20
+    },
+    {
+      "refKey": "Rom.6",
+      "refDisplay": "Rom. VI",
+      "column": "695a",
+      "chunk": 20
+    },
+    {
+      "refKey": "Acts.10",
+      "refDisplay": "Act. X",
+      "column": "695a",
+      "chunk": 20
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "695a",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.24",
+      "refDisplay": "I Reg. XXIV.",
+      "column": "695a",
+      "chunk": 20
+    },
+    {
+      "refKey": "1Sam.25",
+      "refDisplay": "I Reg. XXV",
+      "column": "695b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Exod.16",
+      "refDisplay": "Exod. XVI",
+      "column": "695d",
+      "chunk": 21
+    },
+    {
+      "refKey": "1Sam.25",
+      "refDisplay": "I Reg. XXV",
+      "column": "696a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ezek.18",
+      "refDisplay": "Ezech. XVIII",
+      "column": "696a",
+      "chunk": 21
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "696b",
+      "chunk": 21
+    },
+    {
+      "refKey": "1Sam.25",
+      "refDisplay": "I Reg. XXV",
+      "column": "696c",
+      "chunk": 21
+    },
+    {
+      "refKey": "1Sam.30",
+      "refDisplay": "I Reg. XXX",
+      "column": "696d",
+      "chunk": 21
+    },
+    {
+      "refKey": "2Sam.1",
+      "refDisplay": "II Reg. I",
+      "column": "697b",
+      "chunk": 21
+    },
+    {
+      "refKey": "2Sam.1",
+      "refDisplay": "Ibid.",
+      "antecedent": "II Reg. I",
+      "antecedentColumn": "697b",
+      "ibidResolved": true,
+      "column": "697c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Isa.10",
+      "refDisplay": "Isa. X",
+      "column": "697c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Rom.9",
+      "refDisplay": "Rom. IX",
+      "column": "697d",
+      "chunk": 21
+    },
+    {
+      "refKey": "2Sam.1",
+      "refDisplay": "II Reg. I",
+      "column": "697d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Eph.6",
+      "refDisplay": "Ephes. VI",
+      "column": "698a",
+      "chunk": 21
+    },
+    {
+      "refKey": "2Sam.2",
+      "refDisplay": "II Reg. II",
+      "column": "698b",
+      "chunk": 22
+    },
+    {
+      "refKey": "Rom.10",
+      "refDisplay": "Rom. X",
+      "column": "698b",
+      "chunk": 22
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "698c",
+      "chunk": 22
+    },
+    {
+      "refKey": "2Sam.2",
+      "refDisplay": "II Reg. II",
+      "column": "698c",
+      "chunk": 22
+    },
+    {
+      "refKey": "2Sam.3",
+      "refDisplay": "II Reg. III",
+      "column": "699a",
+      "chunk": 22
+    },
+    {
+      "refKey": "2Sam.3",
+      "refDisplay": "II Reg. III",
+      "column": "699b",
+      "chunk": 22
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "699c",
+      "chunk": 22
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I",
+      "column": "699c",
+      "chunk": 22
+    },
+    {
+      "refKey": "Wis.2",
+      "refDisplay": "Sap. II",
+      "column": "699d",
+      "chunk": 22
+    },
+    {
+      "refKey": "2Sam.4",
+      "refDisplay": "II Reg. IV",
+      "column": "699d",
+      "chunk": 22
+    },
+    {
+      "refKey": "2Sam.5",
+      "refDisplay": "II Reg. V",
+      "column": "700b",
+      "chunk": 22
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X",
+      "column": "700c",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.75",
+      "refDisplay": "Psal. LXXV",
+      "column": "700c",
+      "chunk": 22
+    },
+    {
+      "refKey": "2Sam.6",
+      "refDisplay": "II Reg. VI",
+      "column": "700d",
+      "chunk": 23
+    },
+    {
+      "refKey": "2Sam.10",
+      "refDisplay": "II Reg. X",
+      "column": "702a",
+      "chunk": 23
+    },
+    {
+      "refKey": "2Sam.12",
+      "refDisplay": "II Reg. XII",
+      "column": "702c",
+      "chunk": 23
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philipp. II",
+      "column": "702c",
+      "chunk": 23
+    },
+    {
+      "refKey": "Matt.8",
+      "refDisplay": "Matth. VIII",
+      "column": "702d",
+      "chunk": 23
+    },
+    {
+      "refKey": "2Sam.24",
+      "refDisplay": "II Reg. XXIV",
+      "column": "703a",
+      "chunk": 24
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "Joan. II",
+      "column": "703b",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Kgs.4",
+      "refDisplay": "III Reg. IV",
+      "column": "703d",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Kgs.4",
+      "refDisplay": "III Reg. IV",
+      "column": "705a",
+      "chunk": 24
+    },
+    {
+      "refKey": "Col.2",
+      "refDisplay": "Coloss. II",
+      "column": "705a",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Kgs.10",
+      "refDisplay": "III Reg. X",
+      "column": "705b",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Kgs.6",
+      "refDisplay": "III Reg. VI",
+      "column": "705b",
+      "chunk": 24
+    },
+    {
+      "refKey": "2Chr.3",
+      "refDisplay": "II Paral. III",
+      "column": "705c",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Kgs.5",
+      "refDisplay": "III Reg. V",
+      "column": "705c",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Kgs.9",
+      "refDisplay": "III Reg. IX",
+      "column": "706b",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.10",
+      "refDisplay": "III Reg. X",
+      "column": "706d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.113",
+      "refDisplay": "Psal. CXIII",
+      "column": "707b",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.12",
+      "refDisplay": "III Reg. XII",
+      "column": "707c",
+      "chunk": 25
+    },
+    {
+      "refKey": "Eccl.10",
+      "refDisplay": "Eccle. X",
+      "column": "707d",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.12",
+      "refDisplay": "III Reg. XII",
+      "column": "707d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Eph.4",
+      "refDisplay": "Ephes. IV",
+      "column": "708a",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.16",
+      "refDisplay": "III Reg. XVI",
+      "column": "708a",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.16",
+      "refDisplay": "III Reg. XVI",
+      "column": "708b",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.17",
+      "refDisplay": "III Reg. XVII",
+      "column": "708c",
+      "chunk": 25
+    },
+    {
+      "refKey": "Hab.3",
+      "refDisplay": "Habac. III",
+      "column": "708d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI",
+      "column": "708d",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.17",
+      "refDisplay": "III Reg. XVII",
+      "column": "709a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.13",
+      "refDisplay": "Psal. XIII",
+      "column": "709b",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.18",
+      "refDisplay": "III Reg. XVIII",
+      "column": "709c",
+      "chunk": 26
+    },
+    {
+      "refKey": "Prov.17",
+      "refDisplay": "Prov. XVII",
+      "column": "710a",
+      "chunk": 26
+    },
+    {
+      "refKey": "Ps.94",
+      "refDisplay": "Psal. XCIV",
+      "column": "710a",
+      "chunk": 26
+    },
+    {
+      "refKey": "1Kgs.18",
+      "refDisplay": "III Reg. XVIII",
+      "column": "710a",
+      "chunk": 26
+    },
+    {
+      "refKey": "Rev.20",
+      "refDisplay": "Apoc. XX",
+      "column": "710a",
+      "chunk": 26
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "III Reg. XIX",
+      "column": "710b",
+      "chunk": 27
+    },
+    {
+      "refKey": "Ps.90",
+      "refDisplay": "Psal. XC",
+      "column": "711d",
+      "chunk": 27
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "III Reg. XIX",
+      "column": "712d",
+      "chunk": 27
+    },
+    {
+      "refKey": "1Sam.19",
+      "refDisplay": "I Reg. XIX",
+      "column": "713c",
+      "chunk": 28
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "III Reg. XIX",
+      "column": "713d",
+      "chunk": 28
+    },
+    {
+      "refKey": "Gal.3",
+      "refDisplay": "Galat. III",
+      "column": "714a",
+      "chunk": 28
+    },
+    {
+      "refKey": "Luke.14",
+      "refDisplay": "Luc. XIV",
+      "column": "714a",
+      "chunk": 28
+    },
+    {
+      "refKey": "1Kgs.20",
+      "refDisplay": "III Reg. XX",
+      "column": "714b",
+      "chunk": 28
+    },
+    {
+      "refKey": "Job.41",
+      "refDisplay": "Job XLI",
+      "column": "714c",
+      "chunk": 28
+    },
+    {
+      "refKey": "1Kgs.20",
+      "refDisplay": "III Reg. XX",
+      "column": "714c",
+      "chunk": 28
+    },
+    {
+      "refKey": "2Kgs.2",
+      "refDisplay": "IV Reg. II",
+      "column": "715a",
+      "chunk": 28
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philipp. II",
+      "column": "715a",
+      "chunk": 28
+    },
+    {
+      "refKey": "2Kgs.2",
+      "refDisplay": "IV Reg. II",
+      "column": "715b",
+      "chunk": 28
+    },
+    {
+      "refKey": "2Kgs.3",
+      "refDisplay": "IV Reg. III",
+      "column": "715c",
+      "chunk": 28
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "715c",
+      "chunk": 28
+    },
+    {
+      "refKey": "1John.2",
+      "refDisplay": "I Joan. II",
+      "column": "715d",
+      "chunk": 28
+    },
+    {
+      "refKey": "Num.20",
+      "refDisplay": "Num. XX",
+      "column": "715d",
+      "chunk": 28
+    },
+    {
+      "refKey": "2Kgs.4",
+      "refDisplay": "IV Reg. IV",
+      "column": "716c",
+      "chunk": 29
+    },
+    {
+      "refKey": "2Kgs.4",
+      "refDisplay": "IV Reg. IV",
+      "column": "716d",
+      "chunk": 29
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philipp. III",
+      "column": "717c",
+      "chunk": 29
+    },
+    {
+      "refKey": "Jas.4",
+      "refDisplay": "Jac. IV",
+      "column": "717c",
+      "chunk": 29
+    },
+    {
+      "refKey": "2Kgs.4",
+      "refDisplay": "IV Reg. IV",
+      "column": "718c",
+      "chunk": 29
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philipp. II",
+      "column": "718c",
+      "chunk": 29
+    },
+    {
+      "refKey": "2Kgs.4",
+      "refDisplay": "IV Reg. IV",
+      "column": "718d",
+      "chunk": 29
+    },
+    {
+      "refKey": "2Cor.5",
+      "refDisplay": "II Cor. V",
+      "column": "719a",
+      "chunk": 29
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "719a",
+      "chunk": 29
+    },
+    {
+      "refKey": "2Kgs.4",
+      "refDisplay": "IV Reg. IV",
+      "column": "719b",
+      "chunk": 30
+    },
+    {
+      "refKey": "John.6",
+      "refDisplay": "Joan. VI",
+      "column": "719c",
+      "chunk": 30
+    },
+    {
+      "refKey": "Matt.8",
+      "refDisplay": "Matth. VIII",
+      "column": "719c",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Kgs.5",
+      "refDisplay": "IV Reg. V",
+      "column": "719c",
+      "chunk": 30
+    },
+    {
+      "refKey": "Acts.10",
+      "refDisplay": "Act. X",
+      "column": "719d",
+      "chunk": 30
+    },
+    {
+      "refKey": "Matt.26",
+      "refDisplay": "Matth. XXVI",
+      "column": "720a",
+      "chunk": 30
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "720a",
+      "chunk": 30
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "720b",
+      "chunk": 30
+    },
+    {
+      "refKey": "Acts.10",
+      "refDisplay": "Act. X",
+      "column": "720b",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Kgs.5",
+      "refDisplay": "IV Reg. V",
+      "column": "720c",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Kgs.6",
+      "refDisplay": "IV Reg. VI",
+      "column": "720d",
+      "chunk": 30
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "720d",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Kgs.7",
+      "refDisplay": "IV Reg. VII",
+      "column": "721a",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Kgs.6",
+      "refDisplay": "IV Reg. VI",
+      "column": "721c",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Kgs.12",
+      "refDisplay": "IV Reg. XII",
+      "column": "722a",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Kgs.12",
+      "refDisplay": "IV Reg. XII",
+      "column": "722b",
+      "chunk": 30
+    },
+    {
+      "refKey": "Eph.4",
+      "refDisplay": "Ephes. IV",
+      "column": "722c",
+      "chunk": 30
+    },
+    {
+      "refKey": "2Kgs.13",
+      "refDisplay": "IV Reg. XIII",
+      "column": "722c",
+      "chunk": 31
+    },
+    {
+      "refKey": "1Tim.6",
+      "refDisplay": "I Tim. VI",
+      "column": "722d",
+      "chunk": 31
+    },
+    {
+      "refKey": "Jas.2",
+      "refDisplay": "Jac. II",
+      "column": "723b",
+      "chunk": 31
+    },
+    {
+      "refKey": "2Kgs.17",
+      "refDisplay": "IV Reg. XVII",
+      "column": "723b",
+      "chunk": 31
+    },
+    {
+      "refKey": "2Kgs.17",
+      "refDisplay": "IV Reg. XVII",
+      "column": "723b",
+      "chunk": 31
+    },
+    {
+      "refKey": "2Kgs.23",
+      "refDisplay": "IV Reg. XXIII",
+      "column": "723d",
+      "chunk": 31
+    },
+    {
+      "refKey": "1Cor.5",
+      "refDisplay": "I Cor. V",
+      "column": "723d",
+      "chunk": 31
+    },
+    {
+      "refKey": "2Kgs.23",
+      "refDisplay": "IV Reg. XXIII",
+      "column": "724a",
+      "chunk": 31
+    },
+    {
+      "refKey": "2Kgs.24",
+      "refDisplay": "IV Reg. XXIV",
+      "column": "724b",
+      "chunk": 31
+    },
+    {
+      "refKey": "Prov.3",
+      "refDisplay": "Prov. III",
+      "column": "725a",
+      "chunk": 31
+    },
+    {
+      "refKey": "2Kgs.25",
+      "refDisplay": "IV Reg. XXV",
+      "column": "725d",
+      "chunk": 32
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "725d",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ps.124",
+      "refDisplay": "Psal. CXXIV",
+      "column": "726a",
+      "chunk": 32
+    },
+    {
+      "refKey": "Matt.7",
+      "refDisplay": "Matth. VII",
+      "column": "726a",
+      "chunk": 32
+    },
+    {
+      "refKey": "2Kgs.25",
+      "refDisplay": "IV Reg. XXV",
+      "column": "726c",
+      "chunk": 32
+    },
+    {
+      "refKey": "Isa.66",
+      "refDisplay": "Isai. LXVI",
+      "column": "727a",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ezra.1",
+      "refDisplay": "I Esdr. I",
+      "column": "727b",
+      "chunk": 32
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "727d",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ezra.1",
+      "refDisplay": "I Esdr. I",
+      "column": "728c",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ezra.2",
+      "refDisplay": "I Esdr. II",
+      "column": "728d",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ezra.2",
+      "refDisplay": "I Esdr. II",
+      "column": "729a",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ps.138",
+      "refDisplay": "Psal. CXXXVIII",
+      "column": "729b",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ps.35",
+      "refDisplay": "Psal. XXXV",
+      "column": "729b",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ezra.2",
+      "refDisplay": "I Esdr. II",
+      "column": "729b",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ezra.3",
+      "refDisplay": "I Esdr. III",
+      "column": "729c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ezra.4",
+      "refDisplay": "I Esdr. IV",
+      "column": "730a",
+      "chunk": 33
+    },
+    {
+      "refKey": "Acts.17",
+      "refDisplay": "Act. XVII",
+      "column": "730b",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ezra.6",
+      "refDisplay": "I Esdr. VI",
+      "column": "730c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Luke.11",
+      "refDisplay": "Luc. XI",
+      "column": "730d",
+      "chunk": 33
+    },
+    {
+      "refKey": "Neh.2",
+      "refDisplay": "II Esdr. II",
+      "column": "731d",
+      "chunk": 33
+    },
+    {
+      "refKey": "Neh.4",
+      "refDisplay": "II Esdr. IV",
+      "column": "732b",
+      "chunk": 34
+    },
+    {
+      "refKey": "Titus.1",
+      "refDisplay": "Tit. I",
+      "column": "732c",
+      "chunk": 34
+    },
+    {
+      "refKey": "Neh.4",
+      "refDisplay": "II Esdr. IV",
+      "column": "732c",
+      "chunk": 34
+    },
+    {
+      "refKey": "Phil.3",
+      "refDisplay": "Philip. III",
+      "column": "732c",
+      "chunk": 34
+    },
+    {
+      "refKey": "Eph.5",
+      "refDisplay": "Ephes. V",
+      "column": "732d",
+      "chunk": 34
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "732d",
+      "chunk": 34
+    },
+    {
+      "refKey": "Neh.4",
+      "refDisplay": "II Esdr. IV",
+      "column": "732d",
+      "chunk": 34
+    },
+    {
+      "refKey": "Neh.10",
+      "refDisplay": "II Esdr. X",
+      "column": "733b",
+      "chunk": 34
+    },
+    {
+      "refKey": "Ps.33",
+      "refDisplay": "Psal. XXXIII",
+      "column": "733b",
+      "chunk": 34
+    },
+    {
+      "refKey": "Ezra.12",
+      "refDisplay": "I Esdr. XII",
+      "column": "734a",
+      "chunk": 34
+    },
+    {
+      "refKey": "Esth.1",
+      "refDisplay": "Esther I",
+      "column": "733c",
+      "chunk": 35
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "733c",
+      "chunk": 35
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "733c",
+      "chunk": 35
+    },
+    {
+      "refKey": "John.17",
+      "refDisplay": "Joan. XVII",
+      "column": "733c",
+      "chunk": 35
+    },
+    {
+      "refKey": "Esth.1",
+      "refDisplay": "Esther I",
+      "column": "734c",
+      "chunk": 35
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "735b",
+      "chunk": 35
+    },
+    {
+      "refKey": "Acts.13",
+      "refDisplay": "Act. XIII",
+      "column": "735b",
+      "chunk": 35
+    },
+    {
+      "refKey": "Esth.2",
+      "refDisplay": "Esther II",
+      "column": "735c",
+      "chunk": 35
+    },
+    {
+      "refKey": "Eph.4",
+      "refDisplay": "Ephes. IV",
+      "column": "735d",
+      "chunk": 35
+    },
+    {
+      "refKey": "Hos.1",
+      "refDisplay": "Osee I",
+      "column": "735d",
+      "chunk": 35,
+      "inline": true
+    },
+    {
+      "refKey": "1Tim.2",
+      "refDisplay": "I Tim. II",
+      "column": "736a",
+      "chunk": 35
+    },
+    {
+      "refKey": "Song.1",
+      "refDisplay": "Cant. I",
+      "column": "736b",
+      "chunk": 35
+    },
+    {
+      "refKey": "Esth.3",
+      "refDisplay": "Esther III",
+      "column": "736c",
+      "chunk": 35
+    },
+    {
+      "refKey": "Esth.6",
+      "refDisplay": "Esther. VI",
+      "column": "736d",
+      "chunk": 35
+    },
+    {
+      "refKey": "Ps.120",
+      "refDisplay": "Psal. CXX",
+      "column": "737a",
+      "chunk": 35
+    },
+    {
+      "refKey": "2Cor.1",
+      "refDisplay": "II Cor. I",
+      "column": "737a",
+      "chunk": 35
+    },
+    {
+      "refKey": "Ps.111",
+      "refDisplay": "Psal. CXI",
+      "column": "737a",
+      "chunk": 35
+    },
+    {
+      "refKey": "Hab.3",
+      "refDisplay": "Habac. III",
+      "column": "737b",
+      "chunk": 35
+    },
+    {
+      "refKey": "Ps.76",
+      "refDisplay": "Psal. LXXVI",
+      "column": "737b",
+      "chunk": 35
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "737b",
+      "chunk": 35
+    },
+    {
+      "refKey": "Isa.29",
+      "refDisplay": "Isai. XXIX",
+      "column": "737c",
+      "chunk": 35
+    },
+    {
+      "refKey": "Luke.14",
+      "refDisplay": "Luc. XIV",
+      "column": "737c",
+      "chunk": 35
+    },
+    {
+      "refKey": "Esth.8",
+      "refDisplay": "Esther VIII",
+      "column": "737c",
+      "chunk": 35,
+      "inline": true
+    },
+    {
+      "refKey": "Tob.1",
+      "refDisplay": "Tob. I",
+      "column": "738a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Deut.18",
+      "refDisplay": "Deut. XVIII",
+      "column": "738a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Ps.13",
+      "refDisplay": "Psal. XIII",
+      "column": "738a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Ps.88",
+      "refDisplay": "Psal. LXXXVIII",
+      "column": "738b",
+      "chunk": 36
+    },
+    {
+      "refKey": "Exod.4",
+      "refDisplay": "Exod. IV",
+      "column": "738b",
+      "chunk": 36
+    },
+    {
+      "refKey": "Tob.2",
+      "refDisplay": "Tob. II",
+      "column": "738d",
+      "chunk": 36
+    },
+    {
+      "refKey": "Rom.11",
+      "refDisplay": "Rom. XI",
+      "column": "738d",
+      "chunk": 36
+    },
+    {
+      "refKey": "Eph.5",
+      "refDisplay": "Ephes. V",
+      "column": "739a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Tob.3",
+      "refDisplay": "Tob. III",
+      "column": "739a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Matt.9",
+      "refDisplay": "Matth. IX",
+      "column": "739c",
+      "chunk": 36
+    },
+    {
+      "refKey": "Isa.6",
+      "refDisplay": "Isai. VI",
+      "column": "739c",
+      "chunk": 36
+    },
+    {
+      "refKey": "Tob.5",
+      "refDisplay": "Tob. V",
+      "column": "739c",
+      "chunk": 36
+    },
+    {
+      "refKey": "Matt.3",
+      "refDisplay": "Matth. III",
+      "column": "739d",
+      "chunk": 36
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "739d",
+      "chunk": 36
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "740a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Rom.11",
+      "refDisplay": "Rom. XI",
+      "column": "740a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Ps.69",
+      "refDisplay": "Psal. LXIX",
+      "column": "740a",
+      "chunk": 36
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "740a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Tob.6",
+      "refDisplay": "Tob. VI",
+      "column": "740b",
+      "chunk": 36
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "740c",
+      "chunk": 36
+    },
+    {
+      "refKey": "Acts.10",
+      "refDisplay": "Act. X",
+      "column": "740c",
+      "chunk": 36
+    },
+    {
+      "refKey": "Tob.7",
+      "refDisplay": "Tob. VII",
+      "column": "741a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Tob.8",
+      "refDisplay": "Tob. VIII",
+      "column": "741b",
+      "chunk": 37
+    },
+    {
+      "refKey": "Ps.28",
+      "refDisplay": "Psal. XXVIII",
+      "column": "742a",
+      "chunk": 37
+    },
+    {
+      "refKey": "Ps.62",
+      "refDisplay": "Psal. LXII",
+      "column": "742a",
+      "chunk": 37
+    },
+    {
+      "refKey": "Tob.9",
+      "refDisplay": "Tob. IX",
+      "column": "742b",
+      "chunk": 37
+    },
+    {
+      "refKey": "Tob.10",
+      "refDisplay": "Tob. X",
+      "column": "742b",
+      "chunk": 37
+    },
+    {
+      "refKey": "Tob.11",
+      "refDisplay": "Tob. XI",
+      "column": "742c",
+      "chunk": 37
+    },
+    {
+      "refKey": "Rom.10",
+      "refDisplay": "Rom. X",
+      "column": "743a",
+      "chunk": 37
+    },
+    {
+      "refKey": "John.9",
+      "refDisplay": "Joan. IX",
+      "column": "743a",
+      "chunk": 37
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "743a",
+      "chunk": 37
+    },
+    {
+      "refKey": "Tob.12",
+      "refDisplay": "Tob. XII",
+      "column": "743b",
+      "chunk": 37
+    },
+    {
+      "refKey": "Tob.13",
+      "refDisplay": "Tob. XIII",
+      "column": "743c",
+      "chunk": 37
+    },
+    {
+      "refKey": "Tob.14",
+      "refDisplay": "Tob. XIV",
+      "column": "743d",
+      "chunk": 37
+    },
+    {
+      "refKey": "Isa.65",
+      "refDisplay": "Isa. LXV",
+      "column": "743d",
+      "chunk": 37
+    },
+    {
+      "refKey": "Jdt.1",
+      "refDisplay": "Judith I",
+      "column": "744a",
+      "chunk": 38
+    },
+    {
+      "refKey": "Job.40",
+      "refDisplay": "Job. XL",
+      "column": "744c",
+      "chunk": 38
+    },
+    {
+      "refKey": "Jdt.2",
+      "refDisplay": "Judith II",
+      "column": "744c",
+      "chunk": 38
+    },
+    {
+      "refKey": "Rev.13",
+      "refDisplay": "Apoc. XIII",
+      "column": "744d",
+      "chunk": 38
+    },
+    {
+      "refKey": "Jdt.3",
+      "refDisplay": "Judith. III",
+      "column": "745a",
+      "chunk": 38
+    },
+    {
+      "refKey": "Jas.4",
+      "refDisplay": "Jac. IV",
+      "column": "745b",
+      "chunk": 38
+    },
+    {
+      "refKey": "Job.24",
+      "refDisplay": "Job XXIV",
+      "column": "745b",
+      "chunk": 38,
+      "inline": true
+    },
+    {
+      "refKey": "Isa.66",
+      "refDisplay": "Isa. LXVI",
+      "column": "745b",
+      "chunk": 38
+    },
+    {
+      "refKey": "Jdt.4",
+      "refDisplay": "Judith IV",
+      "column": "745b",
+      "chunk": 38
+    },
+    {
+      "refKey": "Jdt.5",
+      "refDisplay": "Judith V.",
+      "column": "745d",
+      "chunk": 38
+    },
+    {
+      "refKey": "Jdt.6",
+      "refDisplay": "Judith VI.",
+      "column": "746a",
+      "chunk": 38
+    },
+    {
+      "refKey": "Jdt.7",
+      "refDisplay": "Judith VII",
+      "column": "746d",
+      "chunk": 38
+    },
+    {
+      "refKey": "Isa.29",
+      "refDisplay": "Isa. XXIX",
+      "column": "747a",
+      "chunk": 38
+    },
+    {
+      "refKey": "Jdt.8",
+      "refDisplay": "Judith VIII",
+      "column": "747b",
+      "chunk": 39
+    },
+    {
+      "refKey": "1Cor.11",
+      "refDisplay": "I Cor. XI",
+      "column": "747c",
+      "chunk": 39
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "747c",
+      "chunk": 39
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "Matth. VI",
+      "column": "747d",
+      "chunk": 39,
+      "inline": true
+    },
+    {
+      "refKey": "Jdt.9",
+      "refDisplay": "Judith IX",
+      "column": "748a",
+      "chunk": 39
+    },
+    {
+      "refKey": "Jdt.10",
+      "refDisplay": "Judith X",
+      "column": "748a",
+      "chunk": 39
+    },
+    {
+      "refKey": "Jdt.12",
+      "refDisplay": "Judith XII",
+      "column": "748b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Jdt.13",
+      "refDisplay": "Judith XIII",
+      "column": "748b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Jdt.16",
+      "refDisplay": "Judith XVI",
+      "column": "748c",
+      "chunk": 39
+    },
+    {
+      "refKey": "1Macc.1",
+      "refDisplay": "I Machab. I",
+      "column": "749b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Isa.4",
+      "refDisplay": "Isa. IV.",
+      "column": "749c",
+      "chunk": 39
+    },
+    {
+      "refKey": "Eph.6",
+      "refDisplay": "Ephes. VI",
+      "column": "750b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Luke.11",
+      "refDisplay": "Luc. XI",
+      "column": "750c",
+      "chunk": 39
+    },
+    {
+      "refKey": "Gal.4",
+      "refDisplay": "Galat. IV",
+      "column": "751",
+      "chunk": 40
+    },
+    {
+      "refKey": "Ezek.1",
+      "refDisplay": "Ezech. I",
+      "column": "751",
+      "chunk": 40
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth. I",
+      "column": "751",
+      "chunk": 40
+    },
+    {
+      "refKey": "Mark.1",
+      "refDisplay": "Marc. I",
+      "column": "751",
+      "chunk": 40
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isa. XL",
+      "column": "751",
+      "chunk": 40
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "751",
+      "chunk": 40
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "751",
+      "chunk": 40
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "Joan. II",
+      "column": "751a",
+      "chunk": 40
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth. I",
+      "column": "753a",
+      "chunk": 40
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "Joan. II",
+      "column": "753d",
+      "chunk": 41
+    },
+    {
+      "refKey": "Ps.35",
+      "refDisplay": "Psal. XXXV",
+      "column": "754b",
+      "chunk": 41
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "754b",
+      "chunk": 41
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "Joan. II",
+      "column": "754d",
+      "chunk": 41
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "Joan. IV",
+      "column": "755a",
+      "chunk": 42
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "Joan. IV",
+      "column": "756c",
+      "chunk": 42
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "Joan. IV",
+      "column": "757a",
+      "chunk": 42
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "757c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "757d",
+      "chunk": 43
+    },
+    {
+      "refKey": "John.6",
+      "refDisplay": "Joan. VI",
+      "column": "758c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Luke.24",
+      "refDisplay": "Luc. XXIV",
+      "column": "758d",
+      "chunk": 43
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "I Cor. I",
+      "column": "759b",
+      "chunk": 43
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII.",
+      "column": "759b",
+      "chunk": 43
+    },
+    {
+      "refKey": "John.9",
+      "refDisplay": "Joan. IX",
+      "column": "760b",
+      "chunk": 44
+    },
+    {
+      "refKey": "John.12",
+      "refDisplay": "Joan. XII",
+      "column": "760d",
+      "chunk": 44
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "761a",
+      "chunk": 44
+    },
+    {
+      "refKey": "Ps.140",
+      "refDisplay": "Psal. CXL",
+      "column": "761a",
+      "chunk": 44
+    },
+    {
+      "refKey": "Rev.7",
+      "refDisplay": "Apoc. VII",
+      "column": "761b",
+      "chunk": 44
+    },
+    {
+      "refKey": "Ps.75",
+      "refDisplay": "Psal. LXXV",
+      "column": "761c",
+      "chunk": 44
+    },
+    {
+      "refKey": "Ps.45",
+      "refDisplay": "Psal. XLV",
+      "column": "761c",
+      "chunk": 44
+    },
+    {
+      "refKey": "John.21",
+      "refDisplay": "Joan. XXI",
+      "column": "761c",
+      "chunk": 44
+    },
+    {
+      "refKey": "Isa.11",
+      "refDisplay": "Isa. XI",
+      "column": "762b",
+      "chunk": 44
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V.",
+      "column": "763b",
+      "chunk": 45
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isa. XL",
+      "column": "763b",
+      "chunk": 45
+    },
+    {
+      "refKey": "Isa.5",
+      "refDisplay": "Isa. V",
+      "column": "764b",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.125",
+      "refDisplay": "Psal. CXXV",
+      "column": "764d",
+      "chunk": 45
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI",
+      "column": "764d",
+      "chunk": 45
+    },
+    {
+      "refKey": "Luke.16",
+      "refDisplay": "Luc. XVI",
+      "column": "764d",
+      "chunk": 45
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "765a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Sir.1",
+      "refDisplay": "Eccli. I",
+      "column": "765a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "765a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Mark.4",
+      "refDisplay": "Marc. IV; Luc. VI",
+      "column": "765b",
+      "chunk": 45
+    },
+    {
+      "refKey": "Luke.6",
+      "refDisplay": "Marc. IV; Luc. VI",
+      "column": "765b",
+      "chunk": 45
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "765d",
+      "chunk": 45
+    },
+    {
+      "refKey": "2Tim.3",
+      "refDisplay": "II Tim. III",
+      "column": "766a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Wis.3",
+      "refDisplay": "Sap. III",
+      "column": "766a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Acts.5",
+      "refDisplay": "Act. V",
+      "column": "766c",
+      "chunk": 45
+    },
+    {
+      "refKey": "Prov.28",
+      "refDisplay": "Prov. XXVIII",
+      "column": "767a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "Matth. VI.",
+      "column": "767b",
+      "chunk": 46
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. VI.",
+      "antecedentColumn": "767b",
+      "ibidResolved": true,
+      "column": "767b",
+      "chunk": 46
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "767c",
+      "chunk": 46
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "767d",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.108",
+      "refDisplay": "Psal. CVIII",
+      "column": "767d",
+      "chunk": 46,
+      "inline": true
+    },
+    {
+      "refKey": "Ps.110",
+      "refDisplay": "Psal. CX",
+      "column": "768b",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.4.6",
+      "refDisplay": "Psal. IV, 6.",
+      "column": "768d",
+      "chunk": 46
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII; Matth. XXV",
+      "column": "769a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XIII; Matth. XXV",
+      "column": "769a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Jas.3",
+      "refDisplay": "Jac. III",
+      "column": "769b",
+      "chunk": 46
+    },
+    {
+      "refKey": "1Cor.4",
+      "refDisplay": "I Cor. IV",
+      "column": "770b",
+      "chunk": 47
+    },
+    {
+      "refKey": "Matt.24",
+      "refDisplay": "Matth. XXIV",
+      "column": "770b",
+      "chunk": 47
+    },
+    {
+      "refKey": "Eph.5",
+      "refDisplay": "Ephes. V",
+      "column": "770d",
+      "chunk": 47
+    },
+    {
+      "refKey": "1John.2",
+      "refDisplay": "I Joan II",
+      "column": "771a",
+      "chunk": 47
+    },
+    {
+      "refKey": "Isa.24",
+      "refDisplay": "Isa. XXIV",
+      "column": "771a",
+      "chunk": 47
+    },
+    {
+      "refKey": "Jer.2",
+      "refDisplay": "Jer. II.",
+      "column": "771a",
+      "chunk": 47
+    },
+    {
+      "refKey": "Jer.2",
+      "refDisplay": "ibid.",
+      "antecedent": "Jer. II.",
+      "antecedentColumn": "771a",
+      "ibidResolved": true,
+      "column": "771b",
+      "chunk": 47
+    },
+    {
+      "refKey": "Isa.56",
+      "refDisplay": "Isa. LVI",
+      "column": "771b",
+      "chunk": 47
+    },
+    {
+      "refKey": "Isa.56",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. LVI",
+      "antecedentColumn": "771b",
+      "ibidResolved": true,
+      "column": "771b",
+      "chunk": 47
+    },
+    {
+      "refKey": "Jer.8",
+      "refDisplay": "Jer. VIII",
+      "column": "771c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Isa.3",
+      "refDisplay": "Isa. III",
+      "column": "771c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Isa.9",
+      "refDisplay": "Isa. IX",
+      "column": "771c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Deut.38",
+      "refDisplay": "Deut. XXXVIII",
+      "column": "772a",
+      "chunk": 47
+    },
+    {
+      "refKey": "Sir.28",
+      "refDisplay": "Eccli. XXVIII",
+      "column": "772a",
+      "chunk": 47
+    },
+    {
+      "refKey": "Mark.18",
+      "refDisplay": "Marc. XVIII",
+      "column": "772b",
+      "chunk": 47
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I",
+      "column": "772b",
+      "chunk": 47
+    },
+    {
+      "refKey": "1John.3",
+      "refDisplay": "I Joan. III",
+      "column": "772c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I",
+      "column": "772d",
+      "chunk": 47
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I",
+      "column": "773a",
+      "chunk": 47
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Jac. I",
+      "antecedentColumn": "773a",
+      "ibidResolved": true,
+      "column": "773a",
+      "chunk": 47
+    },
+    {
+      "refKey": "Luke.21",
+      "refDisplay": "Luc. XXI",
+      "column": "773a",
+      "chunk": 47
+    },
+    {
+      "refKey": "1Cor.10",
+      "refDisplay": "I Cor. X",
+      "column": "773b",
+      "chunk": 47
+    },
+    {
+      "refKey": "Isa.29",
+      "refDisplay": "Isa. XXIX",
+      "column": "774a",
+      "chunk": 48
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "774b",
+      "chunk": 48
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "776d",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.68",
+      "refDisplay": "Psal. LXVIII",
+      "column": "777b",
+      "chunk": 49
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "778b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "778b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.21",
+      "refDisplay": "Psal. XXI",
+      "column": "778b",
+      "chunk": 49
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "778c",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.175",
+      "refDisplay": "Psal. CLXXV",
+      "column": "779b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "779b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.72",
+      "refDisplay": "Psal. LXXII",
+      "column": "779c",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.145",
+      "refDisplay": "Psal. CXLV",
+      "column": "779c",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.127",
+      "refDisplay": "Psal. CXXVII",
+      "column": "779d",
+      "chunk": 50
+    },
+    {
+      "refKey": "1Pet.5",
+      "refDisplay": "I Petr. V",
+      "column": "780b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.29",
+      "refDisplay": "Psal. XXIX",
+      "column": "780b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.47",
+      "refDisplay": "Psal. XLVII",
+      "column": "780b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.113",
+      "refDisplay": "Psal. CXIII",
+      "column": "780b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Luke.22",
+      "refDisplay": "Luc. XXII",
+      "column": "781b",
+      "chunk": 51
+    },
+    {
+      "refKey": "Rom.6",
+      "refDisplay": "Rom. VI",
+      "column": "781d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.103",
+      "refDisplay": "Psal. CIII",
+      "column": "782d",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.131",
+      "refDisplay": "Psal. CXXXI",
+      "column": "782d",
+      "chunk": 52
+    },
+    {
+      "refKey": "Rom.10",
+      "refDisplay": "Rom. X",
+      "column": "783a",
+      "chunk": 52
+    },
+    {
+      "refKey": "Matt.4",
+      "refDisplay": "Matth. IV",
+      "column": "783b",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "784c",
+      "chunk": 52
+    },
+    {
+      "refKey": "Heb.13",
+      "refDisplay": "Hebr. XIII",
+      "column": "784c",
+      "chunk": 52
+    },
+    {
+      "refKey": "Mark.11",
+      "refDisplay": "Marc. XI",
+      "column": "785c",
+      "chunk": 53
+    },
+    {
+      "refKey": "Matt.15",
+      "refDisplay": "Matth. XV",
+      "column": "786b",
+      "chunk": 53
+    },
+    {
+      "refKey": "Ps.35",
+      "refDisplay": "Psal. XXXV",
+      "column": "786b",
+      "chunk": 53
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII",
+      "column": "786c",
+      "chunk": 53
+    },
+    {
+      "refKey": "Matt.7",
+      "refDisplay": "Matth. VII",
+      "column": "789a",
+      "chunk": 54
+    },
+    {
+      "refKey": "Matt.8",
+      "refDisplay": "Matth. VIII.",
+      "column": "789d",
+      "chunk": 55
+    },
+    {
+      "refKey": "Matt.12",
+      "refDisplay": "Matth. XII",
+      "column": "791a",
+      "chunk": 55
+    },
+    {
+      "refKey": "Matt.12",
+      "refDisplay": "Matth. XII",
+      "column": "791c",
+      "chunk": 55
+    },
+    {
+      "refKey": "Matt.12",
+      "refDisplay": "Matth. XII",
+      "column": "792b",
+      "chunk": 55
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "792c",
+      "chunk": 55
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "792d",
+      "chunk": 56
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "793c",
+      "chunk": 56
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "794a",
+      "chunk": 56
+    },
+    {
+      "refKey": "1Cor.5",
+      "refDisplay": "I Cor. V",
+      "column": "794b",
+      "chunk": 56
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "794c",
+      "chunk": 56
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "794d",
+      "chunk": 56
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "795a",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.18",
+      "refDisplay": "Psal. XVIII",
+      "column": "795b",
+      "chunk": 57
+    },
+    {
+      "refKey": "Matt.15",
+      "refDisplay": "Matth. XV",
+      "column": "796a",
+      "chunk": 57
+    },
+    {
+      "refKey": "Matt.17",
+      "refDisplay": "Matth. XVII",
+      "column": "796c",
+      "chunk": 57
+    },
+    {
+      "refKey": "Mark.9",
+      "refDisplay": "Marc. IX",
+      "column": "796d",
+      "chunk": 57
+    },
+    {
+      "refKey": "Matt.18",
+      "refDisplay": "Matth. XVIII",
+      "column": "796d",
+      "chunk": 57
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "Matth. XX",
+      "column": "797c",
+      "chunk": 57
+    },
+    {
+      "refKey": "Matt.21",
+      "refDisplay": "Matth. XXI.",
+      "column": "797d",
+      "chunk": 58
+    },
+    {
+      "refKey": "Matt.22",
+      "refDisplay": "Matth. XXII",
+      "column": "798a",
+      "chunk": 58
+    },
+    {
+      "refKey": "Matt.24",
+      "refDisplay": "Matth. XXIV; Luc. XVII",
+      "column": "799a",
+      "chunk": 58
+    },
+    {
+      "refKey": "Luke.17",
+      "refDisplay": "Matth. XXIV; Luc. XVII",
+      "column": "799a",
+      "chunk": 58
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "799b",
+      "chunk": 58
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "799c",
+      "chunk": 58
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "800a",
+      "chunk": 59
+    },
+    {
+      "refKey": "Mark.3",
+      "refDisplay": "Marc. III",
+      "column": "801c",
+      "chunk": 59
+    },
+    {
+      "refKey": "Eph.4",
+      "refDisplay": "Ephes. IV",
+      "column": "801c",
+      "chunk": 59
+    },
+    {
+      "refKey": "Mark.5",
+      "refDisplay": "Marc V",
+      "column": "801d",
+      "chunk": 60
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "802c",
+      "chunk": 60
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "803a",
+      "chunk": 60
+    },
+    {
+      "refKey": "Luke.5",
+      "refDisplay": "Luc. V",
+      "column": "803d",
+      "chunk": 60
+    },
+    {
+      "refKey": "Gal.6",
+      "refDisplay": "Galat. VI",
+      "column": "804b",
+      "chunk": 60
+    },
+    {
+      "refKey": "Luke.11",
+      "refDisplay": "Luc. XI",
+      "column": "804c",
+      "chunk": 60
+    },
+    {
+      "refKey": "Rev.22",
+      "refDisplay": "Apoc. XXII",
+      "column": "804c",
+      "chunk": 60
+    },
+    {
+      "refKey": "Mark.6",
+      "refDisplay": "Marc. VI",
+      "column": "804c",
+      "chunk": 60
+    },
+    {
+      "refKey": "Mark.6",
+      "refDisplay": "Marc. VI",
+      "column": "805a",
+      "chunk": 60
+    },
+    {
+      "refKey": "Ps.42",
+      "refDisplay": "Psal. XLII.",
+      "column": "805b",
+      "chunk": 60
+    },
+    {
+      "refKey": "Isa.43",
+      "refDisplay": "Isa. XLIII",
+      "column": "805c",
+      "chunk": 60
+    },
+    {
+      "refKey": "Mark.7",
+      "refDisplay": "Marc. VII",
+      "column": "805c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Isa.28",
+      "refDisplay": "Isa. XXVIII",
+      "column": "806a",
+      "chunk": 61
+    },
+    {
+      "refKey": "Matt.15",
+      "refDisplay": "Marc. VIII et Matth. XV",
+      "column": "806c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Mark.8",
+      "refDisplay": "Marc. VIII",
+      "column": "807b",
+      "chunk": 61
+    },
+    {
+      "refKey": "Mark.9",
+      "refDisplay": "Marc. IX; Matth. XVIII",
+      "column": "807c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Matt.18",
+      "refDisplay": "Marc. IX; Matth. XVIII",
+      "column": "807c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Prov.9",
+      "refDisplay": "Prov. IX",
+      "column": "807c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II; Matth. II.",
+      "column": "808b",
+      "chunk": 61
+    },
+    {
+      "refKey": "Matt.2",
+      "refDisplay": "Luc. II; Matth. II.",
+      "column": "808b",
+      "chunk": 61
+    },
+    {
+      "refKey": "John.9",
+      "refDisplay": "Joan. IX",
+      "column": "808d",
+      "chunk": 61
+    },
+    {
+      "refKey": "John.9",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. IX",
+      "antecedentColumn": "808d",
+      "ibidResolved": true,
+      "column": "808d",
+      "chunk": 61
+    },
+    {
+      "refKey": "Luke.4",
+      "refDisplay": "Luc. IV",
+      "column": "809a",
+      "chunk": 61
+    },
+    {
+      "refKey": "Luke.5",
+      "refDisplay": "Luc. V",
+      "column": "809b",
+      "chunk": 62
+    },
+    {
+      "refKey": "2Pet.2",
+      "refDisplay": "II Petr. II",
+      "column": "809b",
+      "chunk": 62
+    },
+    {
+      "refKey": "Luke.6",
+      "refDisplay": "Luc. VI",
+      "column": "810a",
+      "chunk": 62
+    },
+    {
+      "refKey": "Luke.6",
+      "refDisplay": "Luc. VI",
+      "column": "810a",
+      "chunk": 62
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII",
+      "column": "810b",
+      "chunk": 62
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII",
+      "column": "810c",
+      "chunk": 62
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII",
+      "column": "811a",
+      "chunk": 62
+    },
+    {
+      "refKey": "Luke.8",
+      "refDisplay": "Luc. VIII",
+      "column": "811b",
+      "chunk": 62
+    },
+    {
+      "refKey": "Rom.11",
+      "refDisplay": "Rom. XI",
+      "column": "811c",
+      "chunk": 62
+    },
+    {
+      "refKey": "Matt.9",
+      "refDisplay": "Matth. IX",
+      "column": "812a",
+      "chunk": 62
+    },
+    {
+      "refKey": "Matt.22",
+      "refDisplay": "Matth. XXII",
+      "column": "812a",
+      "chunk": 62
+    },
+    {
+      "refKey": "Luke.8",
+      "refDisplay": "Luc. VIII",
+      "column": "812c",
+      "chunk": 63
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII",
+      "column": "812c",
+      "chunk": 63
+    },
+    {
+      "refKey": "John.11",
+      "refDisplay": "Joan. XI",
+      "column": "812c",
+      "chunk": 63
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X",
+      "column": "812d",
+      "chunk": 63
+    },
+    {
+      "refKey": "Rom.10",
+      "refDisplay": "Rom. X.",
+      "column": "813b",
+      "chunk": 63
+    },
+    {
+      "refKey": "Matt.10",
+      "refDisplay": "Matth. X",
+      "column": "813b",
+      "chunk": 63
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X",
+      "column": "814a",
+      "chunk": 64
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "814b",
+      "chunk": 64
+    },
+    {
+      "refKey": "Ps.50",
+      "refDisplay": "Psal. L",
+      "column": "814c",
+      "chunk": 64
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "Psal. IV",
+      "column": "815a",
+      "chunk": 64
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X",
+      "column": "816a",
+      "chunk": 64
+    },
+    {
+      "refKey": "Luke.12",
+      "refDisplay": "Luc. XII",
+      "column": "816d",
+      "chunk": 65
+    },
+    {
+      "refKey": "Luke.12",
+      "refDisplay": "Luc. XII",
+      "column": "817c",
+      "chunk": 65
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V; Luc. XII",
+      "column": "817d",
+      "chunk": 65
+    },
+    {
+      "refKey": "Luke.12",
+      "refDisplay": "Matth. V; Luc. XII",
+      "column": "817d",
+      "chunk": 65
+    },
+    {
+      "refKey": "Luke.13",
+      "refDisplay": "Luc. XIII",
+      "column": "817d",
+      "chunk": 65
+    },
+    {
+      "refKey": "Luke.13",
+      "refDisplay": "Luc. XIII",
+      "column": "818b",
+      "chunk": 65
+    },
+    {
+      "refKey": "Isa.1",
+      "refDisplay": "Isai. I",
+      "column": "818d",
+      "chunk": 65
+    },
+    {
+      "refKey": "Luke.14",
+      "refDisplay": "Luc. XIV",
+      "column": "818d",
+      "chunk": 65
+    },
+    {
+      "refKey": "Luke.14",
+      "refDisplay": "Luc. XIV",
+      "column": "819b",
+      "chunk": 65
+    },
+    {
+      "refKey": "Sir.3",
+      "refDisplay": "Eccli. III",
+      "column": "819b",
+      "chunk": 65
+    },
+    {
+      "refKey": "Jas.4",
+      "refDisplay": "Jac. IV",
+      "column": "819c",
+      "chunk": 65
+    },
+    {
+      "refKey": "Luke.14",
+      "refDisplay": "Luc. XIV",
+      "column": "819c",
+      "chunk": 65
+    },
+    {
+      "refKey": "Luke.15",
+      "refDisplay": "Luc. XV.",
+      "column": "820a",
+      "chunk": 66
+    },
+    {
+      "refKey": "Luke.15",
+      "refDisplay": "Luc. XV",
+      "column": "820c",
+      "chunk": 66
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "820c",
+      "chunk": 66
+    },
+    {
+      "refKey": "Rom.11",
+      "refDisplay": "Rom. XI",
+      "column": "821a",
+      "chunk": 66
+    },
+    {
+      "refKey": "Luke.16",
+      "refDisplay": "Luc. XVI",
+      "column": "821a",
+      "chunk": 66
+    },
+    {
+      "refKey": "Luke.16",
+      "refDisplay": "Luc. XVI",
+      "column": "822b",
+      "chunk": 67
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "822c",
+      "chunk": 67
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "823b",
+      "chunk": 67
+    },
+    {
+      "refKey": "Luke.17",
+      "refDisplay": "Luc. XVII",
+      "column": "823c",
+      "chunk": 67
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "Psal. XXXI",
+      "column": "823c",
+      "chunk": 67,
+      "inline": true
+    },
+    {
+      "refKey": "Luke.17",
+      "refDisplay": "Luc. XVII",
+      "column": "823d",
+      "chunk": 67
+    },
+    {
+      "refKey": "Luke.18",
+      "refDisplay": "Luc. XVIII",
+      "column": "824c",
+      "chunk": 67
+    },
+    {
+      "refKey": "Luke.18",
+      "refDisplay": "Luc. XVIII",
+      "column": "825a",
+      "chunk": 68
+    },
+    {
+      "refKey": "John.12",
+      "refDisplay": "Joan. XII",
+      "column": "825a",
+      "chunk": 68
+    },
+    {
+      "refKey": "Luke.19",
+      "refDisplay": "Luc. XIX",
+      "column": "825c",
+      "chunk": 68
+    },
+    {
+      "refKey": "Gal.6",
+      "refDisplay": "Galat. VI",
+      "column": "825d",
+      "chunk": 68
+    },
+    {
+      "refKey": "Luke.19",
+      "refDisplay": "Luc. XIX",
+      "column": "826a",
+      "chunk": 68
+    },
+    {
+      "refKey": "Prov.20",
+      "refDisplay": "Prov. XX",
+      "column": "826b",
+      "chunk": 68
+    },
+    {
+      "refKey": "Ps.145",
+      "refDisplay": "Psal. CXLV",
+      "column": "826b",
+      "chunk": 68
+    },
+    {
+      "refKey": "Luke.20",
+      "refDisplay": "Luc. XX",
+      "column": "826d",
+      "chunk": 68
+    },
+    {
+      "refKey": "Ps.105",
+      "refDisplay": "Psal. CV",
+      "column": "826d",
+      "chunk": 68
+    },
+    {
+      "refKey": "Deut.23",
+      "refDisplay": "Deut. XXIII",
+      "column": "826d",
+      "chunk": 68,
+      "inline": true
+    },
+    {
+      "refKey": "1Kgs.12",
+      "refDisplay": "III Reg. XII.",
+      "column": "827a",
+      "chunk": 68
+    },
+    {
+      "refKey": "Ps.79",
+      "refDisplay": "Psal. LXXIX",
+      "column": "827a",
+      "chunk": 68
+    },
+    {
+      "refKey": "Rom.10",
+      "refDisplay": "Rom. X",
+      "column": "827b",
+      "chunk": 68
+    },
+    {
+      "refKey": "Mark.12",
+      "refDisplay": "Marc. XII",
+      "column": "828a",
+      "chunk": 68
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "GREGORIUS 25. Moral.",
+      "column": "689d",
+      "chunk": 19
+    },
+    {
+      "raw": "GREGORIUS, 1, Moral.",
+      "column": "699d",
+      "chunk": 22
+    },
+    {
+      "raw": "GREGORIUS, 27, Moral.",
+      "column": "700d",
+      "chunk": 23
+    },
+    {
+      "raw": "GREGORIUS, 25, Moral.",
+      "column": "703a",
+      "chunk": 24
+    },
+    {
+      "raw": "HORAT., Satir. lib. I, satir. I, 106.",
+      "column": "763d",
+      "chunk": 45
+    }
+  ],
+  "heads": [
+    {
+      "la": "POSTERIORUM EXCERPTIONUM LIBRI TREDECIM CONTINENTES UTRIUSQUE TESTAMENTI ALLEGORIAS.",
+      "column": "633",
+      "chunk": 0,
+      "en": "THIRTEEN BOOKS OF THE LATER SELECTIONS CONTAINING ALLEGORIES OF BOTH TESTAMENTS."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "633",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "PROLOGUS ALTER.",
+      "column": "633",
+      "chunk": 0,
+      "en": "ANOTHER PROLOGUE."
+    },
+    {
+      "la": "ALLEGORIAE IN VETUS TESTAMENTUM",
+      "column": "635",
+      "chunk": 0,
+      "en": "ALLEGORIES ON THE OLD TESTAMENT"
+    },
+    {
+      "la": "LIBER PRIMUS. IN LIBRUM GENESEOS.--AB INITIO MUNDI USQUE AD ABRAHAM.",
+      "column": "635",
+      "chunk": 0,
+      "en": "BOOK ONE. ON THE BOOK OF GENESIS.--FROM THE BEGINNING OF THE WORLD EVEN TO ABRAHAM."
+    },
+    {
+      "la": "CAP. I.-- De significatione coeli et terrae.",
+      "column": "635",
+      "chunk": 0,
+      "en": "CHAP. I.-- On the signification of heaven and earth."
+    },
+    {
+      "la": "CAP. II.-- De coelo, terra, et operibus sex dierum.",
+      "column": "635b",
+      "chunk": 0,
+      "en": "CHAP. II.-- On heaven, earth, and the works of the six days."
+    },
+    {
+      "la": "CAP. III.-- De aquis superioribus et inferioribus.",
+      "column": "637d",
+      "chunk": 0,
+      "en": "CHAP. III.-- On the upper and the lower waters."
+    },
+    {
+      "la": "CAP. IV.-- De sole, luna et stellis.",
+      "column": "638a",
+      "chunk": 1,
+      "en": "CHAP. IV.-- On the sun, the moon and the stars."
+    },
+    {
+      "la": "CAP. V.-- De piscibus et avibus.",
+      "column": "638c",
+      "chunk": 1,
+      "en": "CHAP. V.-- On the fishes and the birds."
+    },
+    {
+      "la": "CAP. VI.-- De paradiso voluptatis.",
+      "column": "638c",
+      "chunk": 1,
+      "en": "CHAP. VI.-- On the paradise of pleasure."
+    },
+    {
+      "la": "CAP. VII.-- De formatione primi hominis.",
+      "column": "639b",
+      "chunk": 1,
+      "en": "CHAP. VII.-- On the forming of the first man."
+    },
+    {
+      "la": "CAP. VIII.-- De Adam, Eva et serpente.",
+      "column": "639c",
+      "chunk": 1,
+      "en": "CHAP. VIII.-- On Adam, Eve and the serpent."
+    },
+    {
+      "la": "CAP. IX. De sex diebus operationis divinae, et de septimo quietis.",
+      "column": "639d",
+      "chunk": 1,
+      "en": "CHAP. IX. On the six days of the divine operation, and on the seventh of rest."
+    },
+    {
+      "la": "CAP. X.-- De Adam, Eva et filiis eorum.",
+      "column": "640a",
+      "chunk": 1,
+      "en": "CHAP. X.-- On Adam, Eve and their sons."
+    },
+    {
+      "la": "CAP. XI.-- De Seth, Cain et filiis eorum.",
+      "column": "640c",
+      "chunk": 1,
+      "en": "CHAP. XI.-- On Seth, Cain and their sons."
+    },
+    {
+      "la": "CAP. XII.-- De Enos, Henoch, et Noe.",
+      "column": "641a",
+      "chunk": 1,
+      "en": "CHAP. XII.-- On Enos, Enoch, and Noah."
+    },
+    {
+      "la": "CAP. XIII.-- De arca et diluvio.",
+      "column": "641a",
+      "chunk": 2,
+      "en": "CHAP. XIII.-- On the ark and the flood."
+    },
+    {
+      "la": "CAP. XIV.-- Moralis sententia de arca.",
+      "column": "642d",
+      "chunk": 2,
+      "en": "CHAP. XIV.-- A moral meaning of the ark."
+    },
+    {
+      "la": "CAP. XV.-- De corvo, et columba.",
+      "column": "643a",
+      "chunk": 2,
+      "en": "CHAP. XV.-- On the raven, and the dove."
+    },
+    {
+      "la": "CAP. XVI.-- De Iridis coloribus.",
+      "column": "643b",
+      "chunk": 2,
+      "en": "CHAP. XVI.-- On the colors of the rainbow."
+    },
+    {
+      "la": "CAP. XVII.-- De vinea Noe, et ejus inebriatione.",
+      "column": "643b",
+      "chunk": 2,
+      "en": "CHAP. XVII.-- On the vineyard of Noah, and his drunkenness."
+    },
+    {
+      "la": "CAP. XVIII.-- Moralis sententia de eodem.",
+      "column": "644b",
+      "chunk": 3,
+      "en": "CHAP. XVIII.-- A moral meaning of the same."
+    },
+    {
+      "la": "LIBER SECUNDUS. DE RELIQUIS MYSTERIIS GENESEOS AB ABRAHAM USQUE AD MOYSEN.",
+      "column": "644d",
+      "chunk": 3,
+      "en": "BOOK TWO. ON THE REMAINING MYSTERIES OF GENESIS FROM ABRAHAM EVEN TO MOSES."
+    },
+    {
+      "la": "CAP. I.-- De exitu Abraham de terra sua.",
+      "column": "644d",
+      "chunk": 3,
+      "en": "CHAP. I.-- On the going out of Abraham from his land."
+    },
+    {
+      "la": "CAP. II.-- Moralis explicatio de eodem.",
+      "column": "645b",
+      "chunk": 3,
+      "en": "CHAP. II.-- A moral explanation of the same."
+    },
+    {
+      "la": "CAP. III.-- De sacrificio Abrahae.",
+      "column": "645d",
+      "chunk": 3,
+      "en": "CHAP. III.-- On the sacrifice of Abraham."
+    },
+    {
+      "la": "CAP. IV.-- Moralis expositio de eodem.",
+      "column": "646a",
+      "chunk": 3,
+      "en": "CHAP. IV.-- A moral exposition of the same."
+    },
+    {
+      "la": "CAP. V.-- De triplici circumcisione.",
+      "column": "646b",
+      "chunk": 3,
+      "en": "CHAP. V.-- On the threefold circumcision."
+    },
+    {
+      "la": "CAP. VI.-- De exitu Lot e Sodomis.",
+      "column": "646d",
+      "chunk": 3,
+      "en": "CHAP. VI.-- On the going out of Lot from Sodom."
+    },
+    {
+      "la": "CAP. VII.-- De hoc, quod tentavit Deus Abraham.",
+      "column": "647b",
+      "chunk": 3,
+      "en": "CHAP. VII.-- On this, that God tempted Abraham."
+    },
+    {
+      "la": "CAP. VIII.-- De Sara, et morte, ac sepultura ejus.",
+      "column": "647c",
+      "chunk": 4,
+      "en": "CHAP. VIII.-- On Sarah, and her death, and burial."
+    },
+    {
+      "la": "CAP. IX.-- Quomodo adducta est Rebecca ad Isaac.",
+      "column": "647d",
+      "chunk": 4,
+      "en": "CHAP. IX.-- How Rebekah was brought to Isaac."
+    },
+    {
+      "la": "CAP. X.-- De Abraham, Isaac, et pueris eorum, ac puteis.",
+      "column": "648c",
+      "chunk": 4,
+      "en": "CHAP. X.-- On Abraham, Isaac, and their servants, and the wells."
+    },
+    {
+      "la": "CAP. XI. De benedictione Jacob.",
+      "column": "649a",
+      "chunk": 4,
+      "en": "CHAP. XI. On the blessing of Jacob."
+    },
+    {
+      "la": "CAP. XII. Quomodo perrexit Jacob ad Laban.",
+      "column": "649c",
+      "chunk": 4,
+      "en": "CHAP. XII. How Jacob set out to Laban."
+    },
+    {
+      "la": "CAP. XIII. De virgis, quas decorticavit Jacob.",
+      "column": "651a",
+      "chunk": 5,
+      "en": "CHAP. XIII. On the rods which Jacob peeled."
+    },
+    {
+      "la": "CAP. XIV. De Dina filia Jacob.",
+      "column": "651b",
+      "chunk": 5,
+      "en": "CHAP. XIV. On Dinah the daughter of Jacob."
+    },
+    {
+      "la": "CAP. XV. Historia de Joseph.",
+      "column": "651c",
+      "chunk": 5,
+      "en": "CHAP. XV. The history of Joseph."
+    },
+    {
+      "la": "CAP. XVI. De Jacob, et filiis ejus.",
+      "column": "652c",
+      "chunk": 5,
+      "en": "CHAP. XVI. On Jacob, and his sons."
+    },
+    {
+      "la": "CAP. XVII. De Juda, ac filiis ejus, et Thamar.",
+      "column": "652c",
+      "chunk": 5,
+      "en": "CHAP. XVII. On Judah, and his sons, and Tamar."
+    },
+    {
+      "la": "CAP. XVIII. De duobus servis Pharaonis.",
+      "column": "653a",
+      "chunk": 5,
+      "en": "CHAP. XVIII. On the two servants of Pharaoh."
+    },
+    {
+      "la": "CAP. XIX. De aromatibus quibus conditus est Jacob.",
+      "column": "654b",
+      "chunk": 5,
+      "en": "CHAP. XIX. On the spices with which Jacob was embalmed."
+    },
+    {
+      "la": "LIBER TERTIUS. IN RELIQUOS PENTATEUCHI LIBROS ET PRIMO IN EXODUM.",
+      "column": "654c",
+      "chunk": 5,
+      "en": "BOOK THREE. ON THE REMAINING BOOKS OF THE PENTATEUCH AND FIRST ON EXODUS."
+    },
+    {
+      "la": "CAP. I. De nativitate Moysi, et exitu Israel de Aegypto.",
+      "column": "654c",
+      "chunk": 6,
+      "en": "CHAP. I. On the birth of Moses, and the going out of Israel from Egypt."
+    },
+    {
+      "la": "CAP. II. De iis quae spiritualiter Dominum vel Christum significant.",
+      "column": "656b",
+      "chunk": 7,
+      "en": "CHAP. II. On those things which spiritually signify the Lord or Christ."
+    },
+    {
+      "la": "CAP. III.-- De Aegypto, deserto et terra promissionis.",
+      "column": "658c",
+      "chunk": 7,
+      "en": "CHAP. III.-- On Egypt, the desert and the land of promise."
+    },
+    {
+      "la": "CAP. IV. De mandato dilectionis.",
+      "column": "658d",
+      "chunk": 8,
+      "en": "CHAP. IV. On the commandment of dilection."
+    },
+    {
+      "la": "CAP. V. De praeceptis legis naturalis et scriptae.",
+      "column": "660b",
+      "chunk": 8,
+      "en": "CHAP. V. On the precepts of the natural and of the written law."
+    },
+    {
+      "la": "CAP. VI. De duabus tabulis.",
+      "column": "660c",
+      "chunk": 8,
+      "en": "CHAP. VI. On the two tablets."
+    },
+    {
+      "la": "CAP. VII. De quatuor Sabbatis.",
+      "column": "661a",
+      "chunk": 8,
+      "en": "CHAP. VII. On the four Sabbaths."
+    },
+    {
+      "la": "CAP. VIII. De furto, mendacio et perjurio.",
+      "column": "661b",
+      "chunk": 8,
+      "en": "CHAP. VIII. On theft, lying and perjury."
+    },
+    {
+      "la": "CAP. IX. De constructione tabernaculi, et de offerendis in eo.",
+      "column": "661c",
+      "chunk": 9,
+      "en": "CHAP. IX. On the construction of the tabernacle, and on the things to be offered in it."
+    },
+    {
+      "la": "CAP. X. De sacrificiis.",
+      "column": "663b",
+      "chunk": 9,
+      "en": "CHAP. X. On the sacrifices."
+    },
+    {
+      "la": "CAP. XI. De mensa propositionis.",
+      "column": "664a",
+      "chunk": 9,
+      "en": "CHAP. XI. On the table of proposition."
+    },
+    {
+      "la": "CAP. XII. De via trium dierum",
+      "column": "664c",
+      "chunk": 9,
+      "en": "CHAP. XII. On the journey of three days"
+    },
+    {
+      "la": "CAP. XIII. De duobus Testamentis.",
+      "column": "664d",
+      "chunk": 9,
+      "en": "CHAP. XIII. On the two Testaments."
+    },
+    {
+      "la": "CAP. XIV. De duabus tabulis, duobus cherubim, et duabus tubis.",
+      "column": "665a",
+      "chunk": 9,
+      "en": "CHAP. XIV. On the two tablets, the two cherubim, and the two trumpets."
+    },
+    {
+      "la": "CAP. XV. De unctione et vestibus sacerdotis.",
+      "column": "665b",
+      "chunk": 10,
+      "en": "CHAP. XV. On the anointing and vestments of the priest."
+    },
+    {
+      "la": "CAP. XVI. De praeputiis arborum.",
+      "column": "665d",
+      "chunk": 10,
+      "en": "CHAP. XVI. On the foreskins of trees."
+    },
+    {
+      "la": "CAP. XVII. De sacerdotibus reprobandis ex libro Pastoralis Curae beati Gregorii.",
+      "column": "666a",
+      "chunk": 10,
+      "en": "CHAP. XVII. On the priests who are to be rejected, from the book of the Pastoral Care of blessed Gregory."
+    },
+    {
+      "la": "CAP. XVIII. De victimis ex libro Isidori.",
+      "column": "668b",
+      "chunk": 11,
+      "en": "CHAP. XVIII. On victims, from the book of Isidore."
+    },
+    {
+      "la": "CAP. XIX. De primogenito bovis, et ovis.",
+      "column": "669a",
+      "chunk": 11,
+      "en": "CHAP. XIX. On the firstborn of the ox, and of the sheep."
+    },
+    {
+      "la": "CAP. XX. De muliere capta in bello.",
+      "column": "669c",
+      "chunk": 11,
+      "en": "CHAP. XX. On the woman taken in war."
+    },
+    {
+      "la": "CAP. XXI. Non arandum in bove simul et asino.",
+      "column": "670b",
+      "chunk": 11,
+      "en": "CHAP. XXI. One is not to plow with an ox and an ass together."
+    },
+    {
+      "la": "CAP. XXII. De veste ex lana et lino contexta.",
+      "column": "670c",
+      "chunk": 11,
+      "en": "CHAP. XXII. On the garment woven of wool and flax."
+    },
+    {
+      "la": "LIBER QUARTUS. IN LIBROS JOSUE, JUDICUM ET RUTH.",
+      "column": "670d",
+      "chunk": 11,
+      "en": "BOOK FOUR. ON THE BOOKS OF JOSHUA, JUDGES AND RUTH."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "670d",
+      "chunk": 11,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAP. I. De Josue et transitu Jordanis.",
+      "column": "671a",
+      "chunk": 12,
+      "en": "CHAP. I. On Joshua and the crossing of the Jordan."
+    },
+    {
+      "la": "CAP. II. De filiis Ruben, et Gad, et de dimidia tribu Manasse.",
+      "column": "671d",
+      "chunk": 12,
+      "en": "CHAP. II. On the sons of Reuben, and Gad, and on the half tribe of Manasseh."
+    },
+    {
+      "la": "CAP. III. De subversione Jericho.",
+      "column": "672b",
+      "chunk": 12,
+      "en": "CHAP. III. On the overthrow of Jericho."
+    },
+    {
+      "la": "CAP. IV. De civitate Hai.",
+      "column": "673c",
+      "chunk": 12,
+      "en": "CHAP. IV. On the city of Ai."
+    },
+    {
+      "la": "CAP. V. De altari quod construxit Josue.",
+      "column": "674a",
+      "chunk": 13,
+      "en": "CHAP. V. On the altar which Joshua built."
+    },
+    {
+      "la": "CAP. VI. De dolo Gabaonitarum.",
+      "column": "674c",
+      "chunk": 13,
+      "en": "CHAP. VI. On the wile of the Gibeonites."
+    },
+    {
+      "la": "CAP. VII. De levitis.",
+      "column": "675b",
+      "chunk": 13,
+      "en": "CHAP. VII. On the Levites."
+    },
+    {
+      "la": "CAP. VIII. De Chananaeis tributariis.",
+      "column": "675c",
+      "chunk": 13,
+      "en": "CHAP. VIII. On the tributary Canaanites."
+    },
+    {
+      "la": "CAP. IX. De successoribus Josue.",
+      "column": "676a",
+      "chunk": 13,
+      "en": "CHAP. IX. On the successors of Joshua."
+    },
+    {
+      "la": "CAP. X. De Debora.",
+      "column": "676c",
+      "chunk": 14,
+      "en": "CHAP. X. On Deborah."
+    },
+    {
+      "la": "CAP. XI. Sensus allegoricus de Area.",
+      "column": "678b",
+      "chunk": 14,
+      "en": "CHAP. XI. The allegorical sense of the Threshing Floor."
+    },
+    {
+      "la": "CAP. XII. Sensus moralis de Area.",
+      "column": "678b",
+      "chunk": 14,
+      "en": "CHAP. XII. The moral sense of the Threshing Floor."
+    },
+    {
+      "la": "CAP. XIII. De Gedeone et bello Madianitarum.",
+      "column": "678c",
+      "chunk": 14,
+      "en": "CHAP. XIII. On Gideon and the war of the Midianites."
+    },
+    {
+      "la": "CAP. XIV. De Gedeone, et uxoribus ejus, et filiis.",
+      "column": "679a",
+      "chunk": 15,
+      "en": "CHAP. XIV. On Gideon, and his wives, and sons."
+    },
+    {
+      "la": "CAP. XV. De Jephte.",
+      "column": "680a",
+      "chunk": 15,
+      "en": "CHAP. XV. On Jephthah."
+    },
+    {
+      "la": "CAP. XVI. De Samsone.",
+      "column": "680b",
+      "chunk": 15,
+      "en": "CHAP. XVI. On Samson."
+    },
+    {
+      "la": "CAP. XVII. Moralitas de eodem.",
+      "column": "680c",
+      "chunk": 15,
+      "en": "CHAP. XVII. A moral reading of the same."
+    },
+    {
+      "la": "CAP. XVIII. De Ruth.",
+      "column": "680d",
+      "chunk": 15,
+      "en": "CHAP. XVIII. On Ruth."
+    },
+    {
+      "la": "LIBER QUINTUS. IN LIBRUM I REGUM.--AB HELCANA USQUE AD DAVID.",
+      "column": "680d",
+      "chunk": 15,
+      "en": "BOOK FIVE. ON THE FIRST BOOK OF KINGS.--FROM ELKANAH EVEN TO DAVID."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "680d",
+      "chunk": 15,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAP. I. De Helcana et uxoribus ejus.",
+      "column": "681a",
+      "chunk": 15,
+      "en": "CHAP. I. On Elkanah and his wives."
+    },
+    {
+      "la": "CAP. II. Moralitas de eodem.",
+      "column": "681d",
+      "chunk": 16,
+      "en": "CHAP. II. A moral reading of the same."
+    },
+    {
+      "la": "CAP. III. De Anna, et Samuele.",
+      "column": "682c",
+      "chunk": 16,
+      "en": "CHAP. III. On Hannah, and Samuel."
+    },
+    {
+      "la": "CAP. IV. De Ophni, et Phinees filiis Heli.",
+      "column": "683a",
+      "chunk": 16,
+      "en": "CHAP. IV. On Hophni, and Phinehas the sons of Eli."
+    },
+    {
+      "la": "CAP. V. De Heli et filiis ejus rursum.",
+      "column": "683b",
+      "chunk": 16,
+      "en": "CHAP. V. On Eli and his sons again."
+    },
+    {
+      "la": "CAP. VI. De castris Israel, et Philisthiim.",
+      "column": "683c",
+      "chunk": 16,
+      "en": "CHAP. VI. On the camp of Israel, and of the Philistines."
+    },
+    {
+      "la": "CAP. VII. De arca Dei, et filiis Heli mortuis.",
+      "column": "684a",
+      "chunk": 16,
+      "en": "CHAP. VII. On the ark of God, and the dead sons of Eli."
+    },
+    {
+      "la": "CAP. VIII. De arca Dei, et Dagon.",
+      "column": "684c",
+      "chunk": 16,
+      "en": "CHAP. VIII. On the ark of God, and Dagon."
+    },
+    {
+      "la": "CAP. IX. De aggravatione manus Domini super Azotios.",
+      "column": "684d",
+      "chunk": 17,
+      "en": "CHAP. IX. On the hand of the Lord made heavy upon the men of Ashdod."
+    },
+    {
+      "la": "CAP. X. De duabus vaccis quae reportaverunt arcam.",
+      "column": "685b",
+      "chunk": 17,
+      "en": "CHAP. X. On the two cows which brought back the ark."
+    },
+    {
+      "la": "CAP. XI. Quod filii Israel postulaverunt regem.",
+      "column": "685d",
+      "chunk": 17,
+      "en": "CHAP. XI. That the sons of Israel asked for a king."
+    },
+    {
+      "la": "CAP. XII. Item de Saul.",
+      "column": "686d",
+      "chunk": 17,
+      "en": "CHAP. XII. Again on Saul."
+    },
+    {
+      "la": "CAP. XIII De Naas rege Ammonitarum, et de Jabe Galaad.",
+      "column": "687a",
+      "chunk": 17,
+      "en": "CHAP. XIII On Nahash the king of the Ammonites, and on Jabesh-gilead."
+    },
+    {
+      "la": "CAP. XIV. De tribus millibus electis a Saule.",
+      "column": "687c",
+      "chunk": 18,
+      "en": "CHAP. XIV. On the three thousand chosen by Saul."
+    },
+    {
+      "la": "CAP. XV. De eo quod non inveniebatur faber ferrarius in terra Israel.",
+      "column": "688a",
+      "chunk": 18,
+      "en": "CHAP. XV. On this, that no smith was found in the land of Israel."
+    },
+    {
+      "la": "CAP. XVI. De Jonatha et armigero ejus",
+      "column": "688b",
+      "chunk": 18,
+      "en": "CHAP. XVI. On Jonathan and his armor-bearer"
+    },
+    {
+      "la": "CAP. XVII.-- De Jonatha et melle quod gustavit.",
+      "column": "688d",
+      "chunk": 18,
+      "en": "CHAP. XVII.-- On Jonathan and the honey which he tasted."
+    },
+    {
+      "la": "CAP. XVIII. De reprobatione Saulis.",
+      "column": "689b",
+      "chunk": 18,
+      "en": "CHAP. XVIII. On the reprobation of Saul."
+    },
+    {
+      "la": "CAP. XIX. De virtute obedientiae.",
+      "column": "689d",
+      "chunk": 19,
+      "en": "CHAP. XIX. On the virtue of obedience."
+    },
+    {
+      "la": "LIBER SEXTUS. IN I ET II REGUM.--A DAVID USQUE AD SALOMONEM.",
+      "column": "690d",
+      "chunk": 19,
+      "en": "BOOK SIX. ON I AND II KINGS.--FROM DAVID EVEN TO SOLOMON."
+    },
+    {
+      "la": "CAP. I. De scissione pallii Samuelis.",
+      "column": "690d",
+      "chunk": 19,
+      "en": "CHAP. I. On the tearing of Samuel's cloak."
+    },
+    {
+      "la": "CAP. II. De Saule, David et cithara ejus.",
+      "column": "691b",
+      "chunk": 19,
+      "en": "CHAP. II. On Saul, David and his harp."
+    },
+    {
+      "la": "CAP. III. De acie Israel et Philisthiim.",
+      "column": "692b",
+      "chunk": 20,
+      "en": "CHAP. III. On the line of battle of Israel and of the Philistines."
+    },
+    {
+      "la": "CAP. IV. De Philisthiim et de Golia iterum.",
+      "column": "693a",
+      "chunk": 20,
+      "en": "CHAP. IV. On the Philistines and on Goliath again."
+    },
+    {
+      "la": "CAP. V. De dilectione Jonathae et David.",
+      "column": "693c",
+      "chunk": 20,
+      "en": "CHAP. V. On the dilection of Jonathan and David."
+    },
+    {
+      "la": "CAP. VI. De Jonatha et David abscondito in agro.",
+      "column": "693d",
+      "chunk": 20,
+      "en": "CHAP. VI. On Jonathan and David hidden in the field."
+    },
+    {
+      "la": "CAP. VII. De eo quod David mutavit os suum coram Achis.",
+      "column": "694b",
+      "chunk": 20,
+      "en": "CHAP. VII. On this, that David changed his mouth before Achish."
+    },
+    {
+      "la": "CAP. VIII. De iis qui convenerant ad David.",
+      "column": "694d",
+      "chunk": 20,
+      "en": "CHAP. VIII. On those who had come together to David."
+    },
+    {
+      "la": "CAP. IX. De Zipheis.",
+      "column": "695a",
+      "chunk": 20,
+      "en": "CHAP. IX. On the Ziphites."
+    },
+    {
+      "la": "CAP. X. De eo quod David praecidit oram chlamydis Saul.",
+      "column": "695b",
+      "chunk": 21,
+      "en": "CHAP. X. On this, that David cut off the hem of Saul's mantle."
+    },
+    {
+      "la": "CAP. XI. De verbis Abigail ad David.",
+      "column": "695d",
+      "chunk": 21,
+      "en": "CHAP. XI. On the words of Abigail to David."
+    },
+    {
+      "la": "CAP. XII. De Abigail et Nabal.",
+      "column": "696b",
+      "chunk": 21,
+      "en": "CHAP. XII. On Abigail and Nabal."
+    },
+    {
+      "la": "CAP. XIII. De Amalecitis.",
+      "column": "696c",
+      "chunk": 21,
+      "en": "CHAP. XIII. On the Amalekites."
+    },
+    {
+      "la": "CAP. XIV. De montibus Gelboe.",
+      "column": "697b",
+      "chunk": 21,
+      "en": "CHAP. XIV. On the mountains of Gilboa."
+    },
+    {
+      "la": "CAP. XV. De eisdem.",
+      "column": "697d",
+      "chunk": 21,
+      "en": "CHAP. XV. On the same."
+    },
+    {
+      "la": "CAP. XVI. De Ascensione David in Hebron.",
+      "column": "698a",
+      "chunk": 22,
+      "en": "CHAP. XVI. On the Going Up of David into Hebron."
+    },
+    {
+      "la": "CAP. XVII. De Abner et Asael.",
+      "column": "698c",
+      "chunk": 22,
+      "en": "CHAP. XVII. On Abner and Asahel."
+    },
+    {
+      "la": "CAP. XVIII. De longa concertatione inter domum David et domum Saul.",
+      "column": "699a",
+      "chunk": 22,
+      "en": "CHAP. XVIII. On the long contest between the house of David and the house of Saul."
+    },
+    {
+      "la": "CAP. XIX. De sermone quem intulit Abner ad seniores Israel.",
+      "column": "699b",
+      "chunk": 22,
+      "en": "CHAP. XIX. On the speech which Abner brought to the elders of Israel."
+    },
+    {
+      "la": "CAP. XX. De filiis Remmon et morte Isboseth.",
+      "column": "699d",
+      "chunk": 22,
+      "en": "CHAP. XX. On the sons of Rimmon and the death of Ish-bosheth."
+    },
+    {
+      "la": "CAP. XXI. Quomodo David expugnavit Jerusalem.",
+      "column": "700b",
+      "chunk": 22,
+      "en": "CHAP. XXI. How David took Jerusalem by assault."
+    },
+    {
+      "la": "CAP. XXII. De superbia Michol et humilitate David.",
+      "column": "700d",
+      "chunk": 23,
+      "en": "CHAP. XXII. On the pride of Michal and the humility of David."
+    },
+    {
+      "la": "CAP. XXIII. De Hanon et servis David.",
+      "column": "701d",
+      "chunk": 23,
+      "en": "CHAP. XXIII. On Hanun and the servants of David."
+    },
+    {
+      "la": "CAP. XXIV. De Rabath et diademate regis ejus.",
+      "column": "702b",
+      "chunk": 23,
+      "en": "CHAP. XXIV. On Rabbah and the diadem of its king."
+    },
+    {
+      "la": "CAP. XXV. Quomodo David numeravit Israel.",
+      "column": "702d",
+      "chunk": 24,
+      "en": "CHAP. XXV. How David numbered Israel."
+    },
+    {
+      "la": "LIBER SEPTIMUS. IN III ET IV REGUM.--A SALOMONE USQUE AD TRANSMIGRATIONEM BABYLONIS.",
+      "column": "704c",
+      "chunk": 24,
+      "en": "BOOK SEVEN. ON III AND IV KINGS.--FROM SOLOMON EVEN TO THE TRANSMIGRATION OF BABYLON."
+    },
+    {
+      "la": "CAP. I. De Diversis ferculis et equis Salomonis.",
+      "column": "704c",
+      "chunk": 24,
+      "en": "CHAP. I. On the diverse dishes and horses of Solomon."
+    },
+    {
+      "la": "CAP. II. De sapientia, praefectis, subjectis, et uxoribus Salomonis.",
+      "column": "704d",
+      "chunk": 24,
+      "en": "CHAP. II. On the wisdom, prefects, subjects, and wives of Solomon."
+    },
+    {
+      "la": "CAP. III. De aedificatione templi.",
+      "column": "705b",
+      "chunk": 24,
+      "en": "CHAP. III. On the building of the temple."
+    },
+    {
+      "la": "CAP. IV. De libertate Israel et servitute alienigenarum.",
+      "column": "706b",
+      "chunk": 25,
+      "en": "CHAP. IV. On the liberty of Israel and the servitude of the foreigners."
+    },
+    {
+      "la": "CAP. V. De throno Salomonis.",
+      "column": "706d",
+      "chunk": 25,
+      "en": "CHAP. V. On the throne of Solomon."
+    },
+    {
+      "la": "CAP. VI. De Roboam.",
+      "column": "707b",
+      "chunk": 25,
+      "en": "CHAP. VI. On Rehoboam."
+    },
+    {
+      "la": "CAP. VII. De Jeroboam.",
+      "column": "707d",
+      "chunk": 25,
+      "en": "CHAP. VII. On Jeroboam."
+    },
+    {
+      "la": "CAP. VIII. De eo quod scriptum est: « Demetam posteriora Baasa. »",
+      "column": "708a",
+      "chunk": 25,
+      "en": "CHAP. VIII. On that which is written: « I will mow down what comes after Baasha. »"
+    },
+    {
+      "la": "CAP. IX. De reaedificatione Jericho.",
+      "column": "708b",
+      "chunk": 25,
+      "en": "CHAP. IX. On the rebuilding of Jericho."
+    },
+    {
+      "la": "CAP. X. De Elia et torrenti Carith.",
+      "column": "708c",
+      "chunk": 25,
+      "en": "CHAP. X. On Elijah and the torrent Cherith."
+    },
+    {
+      "la": "CAP. XI. De Elia et vidua Sareptana.",
+      "column": "708d",
+      "chunk": 25,
+      "en": "CHAP. XI. On Elijah and the widow of Zarephath."
+    },
+    {
+      "la": "CAP. XII. De Elia et prophetis Baal.",
+      "column": "709b",
+      "chunk": 26,
+      "en": "CHAP. XII. On Elijah and the prophets of Baal."
+    },
+    {
+      "la": "CAP. XIII. De interfectione prophetarum Baal.",
+      "column": "710a",
+      "chunk": 26,
+      "en": "CHAP. XIII. On the killing of the prophets of Baal."
+    },
+    {
+      "la": "CAP. XIV. De fuga Eliae coram Jezabel, et de junipero.",
+      "column": "710b",
+      "chunk": 27,
+      "en": "CHAP. XIV. On the flight of Elijah before Jezebel, and on the juniper."
+    },
+    {
+      "la": "CAP. XV. De visione Eliae in monte.",
+      "column": "712c",
+      "chunk": 27,
+      "en": "CHAP. XV. On the vision of Elijah on the mountain."
+    },
+    {
+      "la": "CAP. XVI. De custodia humilitatis.",
+      "column": "713b",
+      "chunk": 28,
+      "en": "CHAP. XVI. On the guarding of humility."
+    },
+    {
+      "la": "CAP. XVII. De eo quod Elias unxit Eliseum.",
+      "column": "713d",
+      "chunk": 28,
+      "en": "CHAP. XVII. On this, that Elijah anointed Elisha."
+    },
+    {
+      "la": "CAP. XVIII. De pugna Benadab contra Israel.",
+      "column": "714a",
+      "chunk": 28,
+      "en": "CHAP. XVIII. On the battle of Ben-hadad against Israel."
+    },
+    {
+      "la": "CAP. XIX. De eo quod dictum est a servis regis Syriae: « Dii montium, sunt dii Israel. »",
+      "column": "714c",
+      "chunk": 28,
+      "en": "CHAP. XIX. On this, that it was said by the servants of the king of Syria: « The gods of the mountains are the gods of Israel. »"
+    },
+    {
+      "la": "CAP. XX. De Eliseo, et pallio Eliae.",
+      "column": "714d",
+      "chunk": 28,
+      "en": "CHAP. XX. On Elisha, and the cloak of Elijah."
+    },
+    {
+      "la": "CAP. XXI. De eo quod vir Dei maledixit pueris in Bethel.",
+      "column": "715a",
+      "chunk": 28,
+      "en": "CHAP. XXI. On this, that the man of God cursed the boys in Bethel."
+    },
+    {
+      "la": "CAP. XXII. De aqua trium regum exercitibus a Domino data.",
+      "column": "715b",
+      "chunk": 28,
+      "en": "CHAP. XXII. On the water given by the Lord to the armies of the three kings."
+    },
+    {
+      "la": "CAP. XXIII. De muliere, quae clamavit ad Eliseum.",
+      "column": "716b",
+      "chunk": 29,
+      "en": "CHAP. XXIII. On the woman, who cried out to Elisha."
+    },
+    {
+      "la": "CAP. XXIV. De tabernaculo, quod aedificaverunt Sunamitis et vir ejus Eliseo.",
+      "column": "716d",
+      "chunk": 29,
+      "en": "CHAP. XXIV. On the tabernacle, which the Shunammite and her husband built for Elisha."
+    },
+    {
+      "la": "CAP. XXV. De resuscitatione filii mulieris Sunamitidis.",
+      "column": "718b",
+      "chunk": 29,
+      "en": "CHAP. XXV. On the raising of the son of the Shunammite woman."
+    },
+    {
+      "la": "CAP. XXVI. De eo quod scriptum est: « Mors in olla. »",
+      "column": "718d",
+      "chunk": 29,
+      "en": "CHAP. XXVI. On this, that it is written: « Death in the pot. »"
+    },
+    {
+      "la": "CAP. XXVII. De eo qui viro Dei panes primitiarum tulit.",
+      "column": "719a",
+      "chunk": 30,
+      "en": "CHAP. XXVII. On him who brought loaves of firstfruits to the man of God."
+    },
+    {
+      "la": "CAP. XXVIII. De captiva puella, et de Naaman Syro.",
+      "column": "719c",
+      "chunk": 30,
+      "en": "CHAP. XXVIII. On the captive girl, and on Naaman the Syrian."
+    },
+    {
+      "la": "CAP. XXIX. De lepra Naaman, quae adhaesit Giezi.",
+      "column": "720b",
+      "chunk": 30,
+      "en": "CHAP. XXIX. On the leprosy of Naaman, which cleaved to Gehazi."
+    },
+    {
+      "la": "CAP. XXX. De obsidione, et fame Samariae.",
+      "column": "720c",
+      "chunk": 30,
+      "en": "CHAP. XXX. On the siege, and the famine of Samaria."
+    },
+    {
+      "la": "CAP. XXXI. De Jehu.",
+      "column": "721c",
+      "chunk": 30,
+      "en": "CHAP. XXXI. On Jehu."
+    },
+    {
+      "la": "CAP. XXXII. Quomodo Joas instauravit sartatecta.",
+      "column": "721d",
+      "chunk": 30,
+      "en": "CHAP. XXXII. How Joash restored what was in need of repair."
+    },
+    {
+      "la": "CAP. XXXIII. De scriba, et pontifice, et pecunia, et operariis.",
+      "column": "722a",
+      "chunk": 30,
+      "en": "CHAP. XXXIII. On the scribe, and the pontiff, and the money, and the workmen."
+    },
+    {
+      "la": "CAP. XXXIV. De sagitta salutis.",
+      "column": "722c",
+      "chunk": 31,
+      "en": "CHAP. XXXIV. On the arrow of salvation."
+    },
+    {
+      "la": "CAP. XXXV. De projectione Israel.",
+      "column": "723b",
+      "chunk": 31,
+      "en": "CHAP. XXXV. On the casting out of Israel."
+    },
+    {
+      "la": "CAP. XXXVI. De Samaritanis.",
+      "column": "723b",
+      "chunk": 31,
+      "en": "CHAP. XXXVI. On the Samaritans."
+    },
+    {
+      "la": "CAP. XXXVII. De Josia, et phase quod celebravit.",
+      "column": "723c",
+      "chunk": 31,
+      "en": "CHAP. XXXVII. On Josiah, and the Passover which he celebrated."
+    },
+    {
+      "la": "CAP. XXXVIII. De censu, quem solvit populus Pharaoni sub Joachim.",
+      "column": "723d",
+      "chunk": 31,
+      "en": "CHAP. XXXVIII. On the tribute, which the people paid to Pharaoh under Jehoiakim."
+    },
+    {
+      "la": "CAP. XXXIX. De prima obsidione Hierusalem.",
+      "column": "724a",
+      "chunk": 31,
+      "en": "CHAP. XXXIX. On the first siege of Jerusalem."
+    },
+    {
+      "la": "CAP. XL. De secunda obsidione Hierusalem, et fame.",
+      "column": "725a",
+      "chunk": 31,
+      "en": "CHAP. XL. On the second siege of Jerusalem, and the famine."
+    },
+    {
+      "la": "CAP. XLI. De interruptione muri, et fuga Sedechiae.",
+      "column": "725c",
+      "chunk": 32,
+      "en": "CHAP. XLI. On the breaking of the wall, and the flight of Zedekiah."
+    },
+    {
+      "la": "CAP. XLII. De Nabuzardan.",
+      "column": "726c",
+      "chunk": 32,
+      "en": "CHAP. XLII. On Nebuzaradan."
+    },
+    {
+      "la": "CAP. XLIII. De translatione Juda.",
+      "column": "727a",
+      "chunk": 32,
+      "en": "CHAP. XLIII. On the carrying over of Judah."
+    },
+    {
+      "la": "LIBER OCTAVUS. IN DUOS PRIORES LIBROS ESDRAE.",
+      "column": "728a",
+      "chunk": 32,
+      "en": "BOOK EIGHT. ON THE TWO FORMER BOOKS OF EZRA."
+    },
+    {
+      "la": "CAP. I. De Cyro, et liberatione captivorum et restauratione templi. In primum Esdrae.",
+      "column": "728a",
+      "chunk": 32,
+      "en": "CHAP. I. On Cyrus, and the deliverance of the captives and the restoration of the temple. On the first of Ezra."
+    },
+    {
+      "la": "CAP. II. Quid notet, quod Judaei post septuaginta annos liberantur.",
+      "column": "727d",
+      "chunk": 32,
+      "en": "CHAP. II. What it marks, that the Jews are delivered after seventy years."
+    },
+    {
+      "la": "CAP. III. De numero vasorum, quae relata sunt de Babylone.",
+      "column": "728b",
+      "chunk": 32,
+      "en": "CHAP. III. On the number of the vessels which were brought back from Babylon."
+    },
+    {
+      "la": "CAP. IV. De numero revertentium de Babylone.",
+      "column": "728d",
+      "chunk": 32,
+      "en": "CHAP. IV. On the number of those returning from Babylon."
+    },
+    {
+      "la": "CAP. V. De numero animalium.",
+      "column": "729a",
+      "chunk": 32,
+      "en": "CHAP. V. On the number of the animals."
+    },
+    {
+      "la": "CAP. VI. De oblatione principum.",
+      "column": "729b",
+      "chunk": 33,
+      "en": "CHAP. VI. On the oblation of the princes."
+    },
+    {
+      "la": "CAP. VII. De fundatione templi.",
+      "column": "729c",
+      "chunk": 33,
+      "en": "CHAP. VII. On the founding of the temple."
+    },
+    {
+      "la": "CAP. VIII. De hostibus Judae et Benjamin.",
+      "column": "729d",
+      "chunk": 33,
+      "en": "CHAP. VIII. On the foes of Judah and Benjamin."
+    },
+    {
+      "la": "CAP. IX. De dedicatione domus Domini.",
+      "column": "730c",
+      "chunk": 33,
+      "en": "CHAP. IX. On the dedication of the house of the Lord."
+    },
+    {
+      "la": "CAP. X. Quomodo Esdras significat Christum.",
+      "column": "730d",
+      "chunk": 33,
+      "en": "CHAP. X. How Ezra signifies Christ."
+    },
+    {
+      "la": "CAP. XI. De circumspectione doctorum.",
+      "column": "731c",
+      "chunk": 33,
+      "en": "CHAP. XI. On the circumspection of teachers."
+    },
+    {
+      "la": "CAP. XII. Generalis sententia de toto aedificio.",
+      "column": "732a",
+      "chunk": 33,
+      "en": "CHAP. XII. A general meaning of the whole building."
+    },
+    {
+      "la": "CAP. XIII. De Sanaballat irato, et de Samaritanis.",
+      "column": "732b",
+      "chunk": 34,
+      "en": "CHAP. XIII. On Sanballat angered, and on the Samaritans."
+    },
+    {
+      "la": "CAP. XIV. De cautela aedificantium.",
+      "column": "732d",
+      "chunk": 34,
+      "en": "CHAP. XIV. On the caution of those who build."
+    },
+    {
+      "la": "CAP. XV. Quomodo Sabbatum observabant.",
+      "column": "733a",
+      "chunk": 34,
+      "en": "CHAP. XV. How they observed the Sabbath."
+    },
+    {
+      "la": "CAP. XVI. De bifaria dedicatione civitatis.",
+      "column": "734a",
+      "chunk": 34,
+      "en": "CHAP. XVI. On the twofold dedication of the city."
+    },
+    {
+      "la": "LIBER NONUS. IN LIBROS ESTHER, TOBIAE, JUDITH ET MACHABAEORUM.",
+      "column": "734b",
+      "chunk": 34,
+      "en": "BOOK NINE. ON THE BOOKS OF ESTHER, TOBIAS, JUDITH AND OF THE MACCABEES."
+    },
+    {
+      "la": "CAP. I. De mysteriis quae continentur in libro Esther.",
+      "column": "734b",
+      "chunk": 35,
+      "en": "CHAP. I. On the mysteries which are contained in the book of Esther."
+    },
+    {
+      "la": "CAP. II. De mysteriis quae continentur in libro Tobiae.",
+      "column": "737d",
+      "chunk": 36,
+      "en": "CHAP. II. On the mysteries which are contained in the book of Tobias."
+    },
+    {
+      "la": "CAP. III. De mysteriis quae continentur in libro Judith.",
+      "column": "744a",
+      "chunk": 38,
+      "en": "CHAP. III. On the mysteries which are contained in the book of Judith."
+    },
+    {
+      "la": "CAP. IV. De mysteriis quae continentur in libro Machabaeorum.",
+      "column": "748d",
+      "chunk": 39,
+      "en": "CHAP. IV. On the mysteries which are contained in the book of Maccabees."
+    },
+    {
+      "la": "ALLEGORIAE IN NOVUM TESTAMENTUM",
+      "column": "750c",
+      "chunk": 40,
+      "en": "ALLEGORIES ON THE NEW TESTAMENT"
+    },
+    {
+      "la": "LIBROS NOVEM COMPLECTENTES",
+      "column": "750c",
+      "chunk": 40,
+      "en": "COMPRISING NINE BOOKS"
+    },
+    {
+      "la": "ALLEGORIAE IN EVANGELIA.",
+      "column": "751",
+      "chunk": 40,
+      "en": "ALLEGORIES ON THE GOSPELS."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "751",
+      "chunk": 40,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "LIBER PRIMUS. DE MYSTERIIS EVANGELII SANCTI JOANNIS.",
+      "column": "751",
+      "chunk": 40,
+      "en": "BOOK ONE. ON THE MYSTERIES OF THE GOSPEL OF SAINT JOHN."
+    },
+    {
+      "la": "CAP. I. De aqua in vinum mutata.",
+      "column": "751",
+      "chunk": 40,
+      "en": "CHAP. I. On the water changed into wine."
+    },
+    {
+      "la": "CAP. II. De eodem mysterio.",
+      "column": "753c",
+      "chunk": 41,
+      "en": "CHAP. II. On the same mystery."
+    },
+    {
+      "la": "CAP. III. De ejectione ementium et vendentium e templo Domini.",
+      "column": "754c",
+      "chunk": 41,
+      "en": "CHAP. III. On the casting out of those who bought and sold from the temple of the Lord."
+    },
+    {
+      "la": "CAP. IV. De muliere Samaritana",
+      "column": "755a",
+      "chunk": 42,
+      "en": "CHAP. IV. On the Samaritan woman"
+    },
+    {
+      "la": "CAP. V. De filio reguli a Domino sanato.",
+      "column": "757a",
+      "chunk": 42,
+      "en": "CHAP. V. On the son of the ruler healed by the Lord."
+    },
+    {
+      "la": "CAP. VI. De probatica piscina.",
+      "column": "757c",
+      "chunk": 43,
+      "en": "CHAP. VI. On the probatic pool."
+    },
+    {
+      "la": "CAP. VII. De quinque panibus, et duobus piscibus.",
+      "column": "758c",
+      "chunk": 43,
+      "en": "CHAP. VII. On the five loaves, and the two fishes."
+    },
+    {
+      "la": "CAP. VIII. De muliere in adulterio deprehensa.",
+      "column": "759b",
+      "chunk": 43,
+      "en": "CHAP. VIII. On the woman taken in adultery."
+    },
+    {
+      "la": "CAP. IX. De caeco illuminato.",
+      "column": "760a",
+      "chunk": 44,
+      "en": "CHAP. IX. On the blind man illuminated."
+    },
+    {
+      "la": "CAP. X. De grano frumenti.",
+      "column": "760d",
+      "chunk": 44,
+      "en": "CHAP. X. On the grain of wheat."
+    },
+    {
+      "la": "CAP. XI. De emissione retis in mare.",
+      "column": "761c",
+      "chunk": 44,
+      "en": "CHAP. XI. On the casting of the net into the sea."
+    },
+    {
+      "la": "LIBER SECUNDUS. IN MATTHAEUM.",
+      "column": "764a",
+      "chunk": 44,
+      "en": "BOOK TWO. ON MATTHEW."
+    },
+    {
+      "la": "CAP. I. De sermone Domini in monte, et octo beatitudinibus secundum Matthaeum.",
+      "column": "764a",
+      "chunk": 45,
+      "en": "CHAP. I. On the sermon of the Lord on the mountain, and the eight beatitudes according to Matthew."
+    },
+    {
+      "la": "CAP. II. De Oratione Dominica secundum Matthaeum et de septem petitionibus in ea contentis.",
+      "column": "766d",
+      "chunk": 46,
+      "en": "CHAP. II. On the Lord's Prayer according to Matthew and on the seven petitions contained in it."
+    },
+    {
+      "la": "CAP. III. De septem peccatis mortalibus, contra quae valent Orationis Dominicae petitiones.",
+      "column": "774a",
+      "chunk": 48,
+      "en": "CHAP. III. On the seven mortal sins, against which the petitions of the Lord's Prayer avail."
+    },
+    {
+      "la": "CAP. IV. Quod haec tria peccata superbia, invidia et ira divinae bonitati potissimum repugnant.",
+      "column": "774d",
+      "chunk": 48,
+      "en": "CHAP. IV. That these three sins, pride, envy and anger, fight most of all against the divine goodness."
+    },
+    {
+      "la": "CAP. V. Quod reliqua quatuor vitia, acedia, avaritia, gula et luxuria, injuriae Deo a nobis illatae sunt ultricia.",
+      "column": "776a",
+      "chunk": 49,
+      "en": "CHAP. V. That the remaining four vices, sloth, avarice, gluttony and lust, are avengers of the wrong done to God by us."
+    },
+    {
+      "la": "CAP. VI. Quod superbia per luxuriam retunditur; et quod dictis septem peccatis totidem opponuntur petitiones in oratione Dominica.",
+      "column": "777a",
+      "chunk": 49,
+      "en": "CHAP. VI. That pride is beaten back through lust; and that to the said seven sins as many petitions are opposed in the Lord's Prayer."
+    },
+    {
+      "la": "CAP. VII. De captatione benevolentiae in principio orationis Dominicae.",
+      "column": "777d",
+      "chunk": 49,
+      "en": "CHAP. VII. On the winning of good will at the beginning of the Lord's Prayer."
+    },
+    {
+      "la": "CAP. VIII. De prima petitione orationis Dominicae contra superbiam.",
+      "column": "778d",
+      "chunk": 50,
+      "en": "CHAP. VIII. On the first petition of the Lord's Prayer, against pride."
+    },
+    {
+      "la": "CAP. IX. De secunda petitione contra invidiam.",
+      "column": "780c",
+      "chunk": 50,
+      "en": "CHAP. IX. On the second petition, against envy."
+    },
+    {
+      "la": "CAP. X. De tertia petitione contra iram.",
+      "column": "781a",
+      "chunk": 51,
+      "en": "CHAP. X. On the third petition, against anger."
+    },
+    {
+      "la": "CAP. XI. De quarta petitione contra acediam.",
+      "column": "782c",
+      "chunk": 52,
+      "en": "CHAP. XI. On the fourth petition, against sloth."
+    },
+    {
+      "la": "CAP. XII. De quinta petitione contra avaritiam.",
+      "column": "784d",
+      "chunk": 53,
+      "en": "CHAP. XII. On the fifth petition, against avarice."
+    },
+    {
+      "la": "CAP. XIII. De sexta petitione contra gulam.",
+      "column": "786c",
+      "chunk": 54,
+      "en": "CHAP. XIII. On the sixth petition, against gluttony."
+    },
+    {
+      "la": "CAP. XIV. De septima petitione contra luxuriam.",
+      "column": "788a",
+      "chunk": 54,
+      "en": "CHAP. XIV. On the seventh petition, against lust."
+    },
+    {
+      "la": "CAP. XV. De viro prudente, et audiente verbum Dei.",
+      "column": "789a",
+      "chunk": 54,
+      "en": "CHAP. XV. On the prudent man, and him who hears the word of God."
+    },
+    {
+      "la": "CAP. XVI. De leproso mundato.",
+      "column": "789d",
+      "chunk": 55,
+      "en": "CHAP. XVI. On the leper cleansed."
+    },
+    {
+      "la": "CAP. XVII. De transitu discipulorum per sata.",
+      "column": "791a",
+      "chunk": 55,
+      "en": "CHAP. XVII. On the passing of the disciples through the sown fields."
+    },
+    {
+      "la": "CAP. XVIII. De immundo spiritu exeunte ab homine.",
+      "column": "791c",
+      "chunk": 55,
+      "en": "CHAP. XVIII. On the unclean spirit going out of a man."
+    },
+    {
+      "la": "CAP. XIX. De forti et vasis ejus.",
+      "column": "792b",
+      "chunk": 55,
+      "en": "CHAP. XIX. On the strong man and his vessels."
+    },
+    {
+      "la": "CAP. XX. De seminatore et semine.",
+      "column": "792b",
+      "chunk": 55,
+      "en": "CHAP. XX. On the sower and the seed."
+    },
+    {
+      "la": "CAP. XXI. De inimico, qui superseminavit zizania.",
+      "column": "792d",
+      "chunk": 56,
+      "en": "CHAP. XXI. On the enemy, who sowed tares over the seed."
+    },
+    {
+      "la": "CAP. XXII. De grano sinapis.",
+      "column": "793c",
+      "chunk": 56,
+      "en": "CHAP. XXII. On the grain of mustard."
+    },
+    {
+      "la": "CAP. XXIII. De fermento abscondito in tribus satis farinae.",
+      "column": "794a",
+      "chunk": 56,
+      "en": "CHAP. XXIII. On the leaven hidden in three measures of flour."
+    },
+    {
+      "la": "CAP. XXIV. De thesauro abscondito in agro.",
+      "column": "794c",
+      "chunk": 56,
+      "en": "CHAP. XXIV. On the treasure hidden in the field."
+    },
+    {
+      "la": "CAP. XXV. De homine negotiatore quaerente bonas margaritas.",
+      "column": "794c",
+      "chunk": 56,
+      "en": "CHAP. XXV. On the merchant seeking good pearls."
+    },
+    {
+      "la": "CAP. XXVI. De sagena missa in mare.",
+      "column": "794d",
+      "chunk": 57,
+      "en": "CHAP. XXVI. On the dragnet cast into the sea."
+    },
+    {
+      "la": "CAP. XXVII. De Chananaea, et filia ejus sanata.",
+      "column": "796a",
+      "chunk": 57,
+      "en": "CHAP. XXVII. On the Canaanite woman, and her daughter healed."
+    },
+    {
+      "la": "CAP. XXVIII. De lunatico a daemone liberato.",
+      "column": "796c",
+      "chunk": 57,
+      "en": "CHAP. XXVIII. On the lunatic delivered from a demon."
+    },
+    {
+      "la": "CAP. XXIX. De rege, qui posuit rationem cum servis suis.",
+      "column": "796d",
+      "chunk": 57,
+      "en": "CHAP. XXIX. On the king, who settled an account with his servants."
+    },
+    {
+      "la": "CAP. XXX. De operariis in vinea.",
+      "column": "797c",
+      "chunk": 57,
+      "en": "CHAP. XXX. On the workers in the vineyard."
+    },
+    {
+      "la": "CAP. XXXI. De filio, qui vineam intrare recusavit.",
+      "column": "797d",
+      "chunk": 58,
+      "en": "CHAP. XXXI. On the son, who refused to enter the vineyard."
+    },
+    {
+      "la": "CAP. XXXII. De rege, qui fecit nuptias filio suo.",
+      "column": "798a",
+      "chunk": 58,
+      "en": "CHAP. XXXII. On the king, who made a wedding for his son."
+    },
+    {
+      "la": "CAP. XXXIII. De die judicii.",
+      "column": "799a",
+      "chunk": 58,
+      "en": "CHAP. XXXIII. On the day of judgment."
+    },
+    {
+      "la": "CAP. XXXIV. De decem virginibus.",
+      "column": "799b",
+      "chunk": 58,
+      "en": "CHAP. XXXIV. On the ten virgins."
+    },
+    {
+      "la": "CAP. XXXV. De homine, qui tradidit servis suis bona sua.",
+      "column": "800a",
+      "chunk": 59,
+      "en": "CHAP. XXXV. On the man, who delivered to his servants his goods."
+    },
+    {
+      "la": "LIBER TERTIUS. IN MARCUM.",
+      "column": "802b",
+      "chunk": 59,
+      "en": "BOOK THREE. ON MARK."
+    },
+    {
+      "la": "CAP. I. De homine habente manum aridam.",
+      "column": "802b",
+      "chunk": 59,
+      "en": "CHAP. I. On the man who had a withered hand."
+    },
+    {
+      "la": "CAP. II. De daemoniaco possesso a legione.",
+      "column": "801c",
+      "chunk": 60,
+      "en": "CHAP. II. On the demoniac possessed by a legion."
+    },
+    {
+      "la": "CAP. III. De discipulis requiescentibus in deserto.",
+      "column": "804c",
+      "chunk": 60,
+      "en": "CHAP. III. On the disciples resting in the desert."
+    },
+    {
+      "la": "CAP. IV. De navi in mari.",
+      "column": "805a",
+      "chunk": 60,
+      "en": "CHAP. IV. On the ship on the sea."
+    },
+    {
+      "la": "CAP. V. De surdo et muto sanato.",
+      "column": "805c",
+      "chunk": 61,
+      "en": "CHAP. V. On the deaf and mute man healed."
+    },
+    {
+      "la": "CAP. VI. De septem panibus et paucis pisciculis, et quatuor millibus hominum satiatis.",
+      "column": "806c",
+      "chunk": 61,
+      "en": "CHAP. VI. On the seven loaves and few little fishes, and the four thousand men who were sated."
+    },
+    {
+      "la": "CAP. VII. De fermento Pharisaeorum et Herodis.",
+      "column": "807b",
+      "chunk": 61,
+      "en": "CHAP. VII. On the leaven of the Pharisees and of Herod."
+    },
+    {
+      "la": "CAP. VIII. De manu, et pede scandalizante hominem.",
+      "column": "807b",
+      "chunk": 61,
+      "en": "CHAP. VIII. On the hand, and foot that scandalizes a man."
+    },
+    {
+      "la": "CAP. IX. De paralytico demisso per tegulas ante Jesum.",
+      "column": "808a",
+      "chunk": 61,
+      "en": "CHAP. IX. On the paralytic let down through the tiles before Jesus."
+    },
+    {
+      "la": "LIBER QUARTUS. IN LUCAM.",
+      "column": "808d",
+      "chunk": 61,
+      "en": "BOOK FOUR. ON LUKE."
+    },
+    {
+      "la": "CAP. I-II. De viro et muliere curatis.",
+      "column": "808d",
+      "chunk": 61,
+      "en": "CHAP. I-II. On the man and the woman who were cured."
+    },
+    {
+      "la": "CAP. III. De commissura, et vestimento novo, et de utribus et vino.",
+      "column": "809a",
+      "chunk": 62,
+      "en": "CHAP. III. On the patch, and the new garment, and on the wineskins and the wine."
+    },
+    {
+      "la": "CAP. IV. De electione duodecim apostolorum.",
+      "column": "810a",
+      "chunk": 62,
+      "en": "CHAP. IV. On the election of the twelve apostles."
+    },
+    {
+      "la": "CAP. V. De arbore et ejus fructu.",
+      "column": "810a",
+      "chunk": 62,
+      "en": "CHAP. V. On the tree and its fruit."
+    },
+    {
+      "la": "CAP. VI. De servo centurionis.",
+      "column": "810b",
+      "chunk": 62,
+      "en": "CHAP. VI. On the servant of the centurion."
+    },
+    {
+      "la": "CAP. VII. De muliere et Simone leproso.",
+      "column": "810c",
+      "chunk": 62,
+      "en": "CHAP. VII. On the woman and Simon the leper."
+    },
+    {
+      "la": "CAP. VIII. De duobus debitoribus.",
+      "column": "810d",
+      "chunk": 62,
+      "en": "CHAP. VIII. On the two debtors."
+    },
+    {
+      "la": "CAP. IX. De Jairo archisynagogo, et haemorroissa.",
+      "column": "811b",
+      "chunk": 62,
+      "en": "CHAP. IX. On Jairus the ruler of the synagogue, and the woman with the flow of blood."
+    },
+    {
+      "la": "CAP. X. De tribus mortuis quos suscitavit Dominus.",
+      "column": "812b",
+      "chunk": 63,
+      "en": "CHAP. X. On the three dead whom the Lord raised up."
+    },
+    {
+      "la": "CAP. XI. De septuaginta duobus discipulis.",
+      "column": "812d",
+      "chunk": 63,
+      "en": "CHAP. XI. On the seventy-two disciples."
+    },
+    {
+      "la": "CAP. XII. De homine qui incidit in latrones.",
+      "column": "814a",
+      "chunk": 64,
+      "en": "CHAP. XII. On the man who fell among robbers."
+    },
+    {
+      "la": "CAP. XIII. De Martha, et Maria sororibus Lazari.",
+      "column": "815d",
+      "chunk": 64,
+      "en": "CHAP. XIII. On Martha and Mary, the sisters of Lazarus."
+    },
+    {
+      "la": "CAP. XIV. De lumborum praecinctione.",
+      "column": "816d",
+      "chunk": 65,
+      "en": "CHAP. XIV. On the girding of the loins."
+    },
+    {
+      "la": "CAP. XV. De eunte in via cum adversario.",
+      "column": "817c",
+      "chunk": 65,
+      "en": "CHAP. XV. On one going on the way with an adversary."
+    },
+    {
+      "la": "CAP. XVI. De ficu plantata in vinea.",
+      "column": "817d",
+      "chunk": 65,
+      "en": "CHAP. XVI. On the fig tree planted in the vineyard."
+    },
+    {
+      "la": "CAP. XVII. De muliere spiritum infirmitatis habente decem et octo annis.",
+      "column": "818b",
+      "chunk": 65,
+      "en": "CHAP. XVII. On the woman having a spirit of infirmity eighteen years."
+    },
+    {
+      "la": "CAP. XVIII. De hydropico sanato.",
+      "column": "818d",
+      "chunk": 65,
+      "en": "CHAP. XVIII. On the healing of the man with dropsy."
+    },
+    {
+      "la": "CAP. XIX. Invitatus ad nuptias non recumbat in primo loco.",
+      "column": "819b",
+      "chunk": 65,
+      "en": "CHAP. XIX. Let one invited to a wedding not recline in the first place."
+    },
+    {
+      "la": "CAP. XX. De homine, qui fecit coenam magnam et vocavit multos.",
+      "column": "819c",
+      "chunk": 65,
+      "en": "CHAP. XX. On the man who made a great supper and called many."
+    },
+    {
+      "la": "CAP. XXI. De ove, et drachma perditis.",
+      "column": "820a",
+      "chunk": 66,
+      "en": "CHAP. XXI. On the lost sheep and drachma."
+    },
+    {
+      "la": "CAP. XXII. De filio prodigo.",
+      "column": "820b",
+      "chunk": 66,
+      "en": "CHAP. XXII. On the prodigal son."
+    },
+    {
+      "la": "CAP. XXIII. De divite et ejus villico.",
+      "column": "821a",
+      "chunk": 66,
+      "en": "CHAP. XXIII. On the rich man and his steward."
+    },
+    {
+      "la": "CAP. XXIV. De divite epulone, et Lazaro mendico.",
+      "column": "822a",
+      "chunk": 67,
+      "en": "CHAP. XXIV. On the feasting rich man, and Lazarus the beggar."
+    },
+    {
+      "la": "CAP. XXV. De decem leprosis mundatis.",
+      "column": "823b",
+      "chunk": 67,
+      "en": "CHAP. XXV. On the cleansing of the ten lepers."
+    },
+    {
+      "la": "CAP. XXVI. De duobus in agro, quorum unus assumetur, et alter relinquetur.",
+      "column": "823d",
+      "chunk": 67,
+      "en": "CHAP. XXVI. On two in the field, of whom one will be taken, and the other will be left."
+    },
+    {
+      "la": "CAP. XXVII. De Pharisaeo et publicano orantibus.",
+      "column": "824c",
+      "chunk": 67,
+      "en": "CHAP. XXVII. On the Pharisee and the publican praying."
+    },
+    {
+      "la": "CAP. XXVIII. De caeco juxta viam illuminato.",
+      "column": "824d",
+      "chunk": 68,
+      "en": "CHAP. XXVIII. On the blind man illuminated beside the way."
+    },
+    {
+      "la": "CAP. XXIX. De Zachaeo.",
+      "column": "825c",
+      "chunk": 68,
+      "en": "CHAP. XXIX. On Zacchaeus."
+    },
+    {
+      "la": "CAP. XXX. De Domino flente super Jerusalem.",
+      "column": "826a",
+      "chunk": 68,
+      "en": "CHAP. XXX. On the Lord weeping over Jerusalem."
+    },
+    {
+      "la": "CAP. XXXI. De vinea et agricolis.",
+      "column": "826c",
+      "chunk": 68,
+      "en": "CHAP. XXXI. On the vineyard and the husbandmen."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "CAP. VIII. *De eo quod scriptum est",
+      "en": "CHAP. VIII. *On that which is written",
+      "column": "708a",
+      "chunk": 25
+    },
+    {
+      "la": "CAP. XIX. *De eo quod dictum est a servis regis Syriae",
+      "en": "CHAP. XIX. *On this, that it was said by the servants of the king of Syria",
+      "column": "714c",
+      "chunk": 28
+    },
+    {
+      "la": "CAP. XXVI. *De eo quod scriptum est",
+      "en": "CHAP. XXVI. *On this, that it is written",
+      "column": "718d",
+      "chunk": 29
+    }
+  ],
+  "unparsed": [
+    {
+      "raw": "Isaia IX",
+      "reason": "unknown-book",
+      "column": "695a",
+      "chunk": 20,
+      "inline": true
+    },
+    {
+      "raw": "(Tim. II)",
+      "reason": "unknown-book",
+      "column": "699c",
+      "chunk": 22
+    },
+    {
+      "raw": "(Tim. III)",
+      "reason": "unknown-book",
+      "column": "813c",
+      "chunk": 63
+    },
+    {
+      "raw": "(Jor. II)",
+      "reason": "unknown-book",
+      "column": "827b",
+      "chunk": 68
+    }
+  ],
+  "proseNotes": [
+    {
+      "raw": "(ab heri enim et nudiustertius et ex quo coepisti loqui ad servum tuum, et tardioris et impeditioris linguae sum factus.)",
+      "column": "690d",
+      "chunk": 19
+    },
+    {
+      "raw": "(Non est Excerptionum compilatoris.)",
+      "column": "749",
+      "chunk": 40
+    }
+  ]
+}

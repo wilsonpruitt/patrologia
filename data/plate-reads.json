@@ -9,157 +9,1147 @@
  },
  "works": {
     "90021": {
-      "series": "pl",
-      "volume": 175,
-      "scan": "raw/scans/pl175/patrologiaecurs135migngoog.pdf (g135, 1879 Garnier reprint; there is no 1854 copy for this part); second copy patrologiaecurs37unkngoog.pdf (g37)",
-      "page_map": "g135: PDF page = (odd column + 159)/2; g37: (odd column + 171)/2; calibrated 2026-12-26 by header OCR of the printed corner numbers on every page of both copies (translate/victorine-d2/SETUP.md section 1)",
-      "reads": [
-        {
-          "from": "0633",
-          "to": "0634D",
-          "depth": "full",
-          "date": "2026-12-26",
-          "pages": "p396",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; title block and both Prologues read whole at 300 dpi",
-          "found": "Word for word as our Latin after the title patch (APPENDIX. / EXEGETICA DUBIA ... / Priorum excerptionum ... line restored)."
-        },
-        {
-          "from": "0635",
-          "to": "0636D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p397",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet and the head of Book I",
-          "found": "Foot note (51) printed, not in our file: recovered. Key before 'In principio creavit'."
-        },
-        {
-          "from": "0643",
-          "to": "0644D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p402",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; gutter band and the head LIBER SECUNDUS",
-          "found": "Band letter D printed above the head only; the two stray 0643D/0644D anchors below it removed."
-        },
-        {
-          "from": "0653",
-          "to": "0654D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p406",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER TERTIUS",
-          "found": "As above: stray 0653D/0654C anchors."
-        },
-        {
-          "from": "0669",
-          "to": "0670D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p414",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER QUARTUS",
-          "found": "Stray 0669D/0670D anchors removed."
-        },
-        {
-          "from": "0703",
-          "to": "0704D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p431",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER SEPTIMUS",
-          "found": "Anchor checked."
-        },
-        {
-          "from": "0727",
-          "to": "0728D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p443",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER OCTAVUS and the line quadringenti/quadraginti",
-          "found": "Print reads quadraginti decem; ours quadringenti kept (variant listed)."
-        },
-        {
-          "from": "0729",
-          "to": "0732D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p444-p445",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; lines with the editor's brackets",
-          "found": "Round parentheses in our file where the print has square brackets (729, 731): patched."
-        },
-        {
-          "from": "0749",
-          "to": "0752D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p454-p455",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; whole sheet 749/750 and the title and prologue of 751",
-          "found": "NT title block: three lines, the third a roman sentence; ours ran them into one head: patched. Title reads ALLEGORIAE IN EVANGELIA."
-        },
-        {
-          "from": "0763",
-          "to": "0764D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p461",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; top of the sheet",
-          "found": "Editor's square brackets [Sicut ... piscibus]: patched."
-        },
-        {
-          "from": "0773",
-          "to": "0774D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p466",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; right column",
-          "found": "Square brackets [majus vitium ... potest. ] missing: patched."
-        },
-        {
-          "from": "0789",
-          "to": "0790D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p474",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet and the top of the left column",
-          "found": "Foot note (52) printed, not in our file: recovered; punctuation around the key patched."
-        },
-        {
-          "from": "0801",
-          "to": "0802D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p480",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER TERTIUS",
-          "found": "Anchor checked."
-        },
-        {
-          "from": "0807",
-          "to": "0808D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p483",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet",
-          "found": "Foot note (53) printed, not in our file: recovered."
-        },
-        {
-          "from": "0817",
-          "to": "0818D",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p488",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; the Greek word hydor",
-          "found": "Greek 'Υδορ in the running text, in our file as <foreign>."
-        },
-        {
-          "from": "0633",
-          "to": "0828B",
-          "depth": "read",
-          "date": "2026-12-26",
-          "pages": "p396-p493",
-          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; the bottom quarter of every one of the 98 sheets (foot notes and signatures) plus about 100 word-level crops of flagged words (see VARIANTS.tsv, tei-patches/90021.json)",
-          "found": "Foot notes found: (51)-(53) only. 39 word-level patches from letters seen enlarged; NOT a column-by-column collation: the running text of most columns was compared by OCR only (two copies), not read."
-        }
-      ]
+   "series": "pl",
+   "volume": 175,
+   "scan": "raw/scans/pl175/patrologiaecurs135migngoog.pdf (g135, 1879 Garnier reprint; there is no 1854 copy for this part); second copy patrologiaecurs37unkngoog.pdf (g37)",
+   "page_map": "g135: PDF page = (odd column + 159)/2; g37: (odd column + 171)/2; calibrated 2026-12-26 by header OCR of the printed corner numbers on every page of both copies (translate/victorine-d2/SETUP.md section 1)",
+   "reads": [
+    {
+     "from": "0633",
+     "to": "0634D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "p396",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; title block and both Prologues read whole at 300 dpi",
+     "found": "Word for word as our Latin after the title patch (APPENDIX. / EXEGETICA DUBIA ... / Priorum excerptionum ... line restored)."
     },
+    {
+     "from": "0635",
+     "to": "0636D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p397",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet and the head of Book I",
+     "found": "Foot note (51) printed, not in our file: recovered. Key before 'In principio creavit'."
+    },
+    {
+     "from": "0643",
+     "to": "0644D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p402",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; gutter band and the head LIBER SECUNDUS",
+     "found": "Band letter D printed above the head only; the two stray 0643D/0644D anchors below it removed."
+    },
+    {
+     "from": "0653",
+     "to": "0654D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p406",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER TERTIUS",
+     "found": "As above: stray 0653D/0654C anchors."
+    },
+    {
+     "from": "0669",
+     "to": "0670D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p414",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER QUARTUS",
+     "found": "Stray 0669D/0670D anchors removed."
+    },
+    {
+     "from": "0703",
+     "to": "0704D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p431",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER SEPTIMUS",
+     "found": "Anchor checked."
+    },
+    {
+     "from": "0727",
+     "to": "0728D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p443",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER OCTAVUS and the line quadringenti/quadraginti",
+     "found": "Print reads quadraginti decem; ours quadringenti kept (variant listed)."
+    },
+    {
+     "from": "0729",
+     "to": "0732D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p444-p445",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; lines with the editor's brackets",
+     "found": "Round parentheses in our file where the print has square brackets (729, 731): patched."
+    },
+    {
+     "from": "0749",
+     "to": "0752D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p454-p455",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; whole sheet 749/750 and the title and prologue of 751",
+     "found": "NT title block: three lines, the third a roman sentence; ours ran them into one head: patched. Title reads ALLEGORIAE IN EVANGELIA."
+    },
+    {
+     "from": "0763",
+     "to": "0764D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p461",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; top of the sheet",
+     "found": "Editor's square brackets [Sicut ... piscibus]: patched."
+    },
+    {
+     "from": "0773",
+     "to": "0774D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p466",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; right column",
+     "found": "Square brackets [majus vitium ... potest. ] missing: patched."
+    },
+    {
+     "from": "0789",
+     "to": "0790D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p474",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet and the top of the left column",
+     "found": "Foot note (52) printed, not in our file: recovered; punctuation around the key patched."
+    },
+    {
+     "from": "0801",
+     "to": "0802D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p480",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER TERTIUS",
+     "found": "Anchor checked."
+    },
+    {
+     "from": "0807",
+     "to": "0808D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p483",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet",
+     "found": "Foot note (53) printed, not in our file: recovered."
+    },
+    {
+     "from": "0817",
+     "to": "0818D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p488",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; the Greek word hydor",
+     "found": "Greek 'Υδορ in the running text, in our file as <foreign>."
+    },
+    {
+     "from": "0633",
+     "to": "0828B",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p396-p493",
+     "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; the bottom quarter of every one of the 98 sheets (foot notes and signatures) plus about 100 word-level crops of flagged words (see VARIANTS.tsv, tei-patches/90021.json)",
+     "found": "Foot notes found: (51)-(53) only. 39 word-level patches from letters seen enlarged; NOT a column-by-column collation: the running text of most columns was compared by OCR only (two copies), not read."
+    },
+    {
+     "from": "0633",
+     "to": "0634",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0633",
+     "source": "g135 c0633.png",
+     "found": "Title, both prologues, first item of the list: word for word as ours. No foot note."
+    },
+    {
+     "from": "0635",
+     "to": "0636B",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0635",
+     "source": "g135 c0635.png",
+     "found": "As ours but for the stop after 'sub firmamento', which the print lacks. Note 51 read whole."
+    },
+    {
+     "from": "0637A",
+     "to": "0638D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0637",
+     "source": "g135 c0637.png",
+     "found": "0637B print redingrantur; 0638C locator print (Philipp. III), seen in g37 too; 'Eccesia' 0638C. Else as ours."
+    },
+    {
+     "from": "0639A",
+     "to": "0640D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0639",
+     "source": "g135 c0639.png",
+     "found": "As ours; points only (Evam. Christus)."
+    },
+    {
+     "from": "0641A",
+     "to": "0642D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0641",
+     "source": "g135 c0641.png",
+     "found": "0641C 'ad eis' (ours ab); 0642D print lacks 'esse'; points."
+    },
+    {
+     "from": "0643A",
+     "to": "0644D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0643",
+     "source": "g135 c0643.png",
+     "found": "0643A agentur; 0643C Vineam Barrabba. Else as ours."
+    },
+    {
+     "from": "0645A",
+     "to": "0646D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0645",
+     "source": "g135 c0645.png",
+     "found": "0645A processio; 0646D mentem. Else as ours."
+    },
+    {
+     "from": "0647A",
+     "to": "0648D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0647",
+     "source": "g135 c0647.png",
+     "found": "0648D impleverant and locator xxxvi. Else as ours."
+    },
+    {
+     "from": "0649A",
+     "to": "0650D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0649",
+     "source": "g135 c0649.png",
+     "found": "0649B cogitationem; 0649D locator xxiii; 0650A perfectione; 0650B lacks 'alii per allegoriam'."
+    },
+    {
+     "from": "0651A",
+     "to": "0651A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0651",
+     "source": "g135 c0651.png",
+     "found": "First five lines only: operebus."
+    },
+    {
+     "from": "0651A",
+     "to": "0652D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0651",
+     "source": "g135 c0651.png",
+     "found": "0651A print ille virgas (ours illae). 0652B enitent, both. 0652D est animam (ours anima). 0651B differentiae sententiarum varius ; fetus, both. Else word for word as ours; 0652C sepulchrum."
+    },
+    {
+     "from": "0653A",
+     "to": "0654D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0653",
+     "source": "g135 c0653.png",
+     "found": "As ours, word for word. 0654D ends Pharaoni, with a comma (ours a full stop). Book head III as ours."
+    },
+    {
+     "from": "0655A",
+     "to": "0656D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0655",
+     "source": "g135 c0655.png",
+     "found": "0656A print vita saecularitis (ours saecularis). 0655C principum. Else as ours."
+    },
+    {
+     "from": "0657A",
+     "to": "0658D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0657",
+     "source": "g135 c0657.png",
+     "found": "0657A propius (ours proprius); 0657B quam ego dabo (ours quem), Sphaerula quae et ipsae (ours Sphaerulae); 0657C inveniatur (ours inveniuntur); 0657D mundatur (ours mundamur); 0658B sud Decalogo, as ours. Locators 0657A, 0657B as ours."
+    },
+    {
+     "from": "0659A",
+     "to": "0660D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0659",
+     "source": "g135 c0659.png",
+     "found": "0659A Octavini in the bracket (ours Octaviani); 0659B qui, quamvis (ours quia); 0659C Quid res (ours Qui); 0659D qua ipse (ours quia); 0660A amirabile; 0660B nometipsos. 0660D the clause on the second tablet lacking, as in ours."
+    },
+    {
+     "from": "0661A",
+     "to": "0662D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0661",
+     "source": "g135 c0661.png",
+     "found": "As ours; points only. 0661D non convenienter and 0662D vitium saeculi seen enlarged at 300 dpi: both as ours."
+    },
+    {
+     "from": "0663A",
+     "to": "0664D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0663",
+     "source": "g135 c0663.png",
+     "found": "As ours; propositionts at 0664A. 0664A cum delicta, as ours."
+    },
+    {
+     "from": "0665A",
+     "to": "0665B",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0665",
+     "source": "g135 c0665.png",
+     "found": "0665A gratia nata est, as ours; Dnae tabulae; the comma in duabus, tabulis gratia. Left column to the end of chapter XIV."
+    },
+    {
+     "from": "0665B",
+     "to": "0666D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0665",
+     "source": "g135 c0665.png",
+     "found": "0665B tehebant; 0665C sebrietatem; 0665D print lacks 'confessio; tintinnabula, ejusdem fidei'; 0666B quod; 0666D homo, praegratius. munditian in both."
+    },
+    {
+     "from": "0667A",
+     "to": "0668D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0667",
+     "source": "g135 c0667.png",
+     "found": "0667B usus; 0667D ab inimicitias; 0668B exerceeat. peccatorum 0668B in both. Else as ours."
+    },
+    {
+     "from": "0669A",
+     "to": "0670D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0669",
+     "source": "g135 c0669.png",
+     "found": "0669B prohibemus, qui; 0670A cernales; 0670C Sapientiam; 0670D Vestum, 'est ordinate vivere'. ara crucis in both."
+    },
+    {
+     "from": "0671A",
+     "to": "0672D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0671",
+     "source": "g135 c0671.png",
+     "found": "0672C hiemem; 0672D tenent (g37 too). Bracket [diversas] as ours."
+    },
+    {
+     "from": "0673A",
+     "to": "0674D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0673",
+     "source": "g135 c0673.png",
+     "found": "0674A quod; 0674C futuorum. 'sed promissionis' in both, g37 too."
+    },
+    {
+     "from": "0675A",
+     "to": "0676D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0675",
+     "source": "g135 c0675.png",
+     "found": "Word for word as ours; 'omnino populus accedit' in both."
+    },
+    {
+     "from": "0677A",
+     "to": "0678D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0677",
+     "source": "g135 c0677.png",
+     "found": "0677A illic; 0677C est; 0677D sujectionem; 0678B cecidit; 0678D genuflectunt."
+    },
+    {
+     "from": "0679A",
+     "to": "0680D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0679",
+     "source": "g135 c0679.png",
+     "found": "0679D dulcem (g37 too), rhammum; 0680A qui electi, 'et' lacking. Ferunt 0679B and the doubling 0680A-B in both."
+    },
+    {
+     "from": "0681A",
+     "to": "0681D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0681",
+     "source": "g135 c0681.png",
+     "found": "Word for word as ours; Jeroboam in both. Head: 'IN LIBRUM' with broken type."
+    },
+    {
+     "from": "0682A",
+     "to": "0682D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0681",
+     "source": "g135 c0681.png",
+     "found": "Right column only (0681 is S132's). 0682B Phennenna; sol licite; habentur; 'in ea senti'. 0682C print lacks concepit after postulavit (g37 too). Stray stop possessio.Dei. Else as ours."
+    },
+    {
+     "from": "0683A",
+     "to": "0684D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0683",
+     "source": "g135 c0683.png",
+     "found": "0683B Barrabbam; ori parens as ours. 0683C obscuratum (ours obduratum). 0683D 'cum Deo, Philisthiim'. 0684C qui est (ours qui et). 0684D fines jeus; 'nolentibus.' stop."
+    },
+    {
+     "from": "0685A",
+     "to": "0686D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0685",
+     "source": "g135 c0685.png",
+     "found": "0685C redigantur (ours religantur). 0686B promeret (ours premeret), legibus (ours regibus). Seor, Sareth, 'filii vir Jemini' as ours. 0686C Qui Samuel as ours."
+    },
+    {
+     "from": "0687A",
+     "to": "0688D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0687",
+     "source": "g135 c0687.png",
+     "found": "0687A humere. 0687B 'millibus. Naas' as ours. 0687D allii. 0688A exilium. 0688C Philistinorum. 0688D quia (ours qui; g37 too)."
+    },
+    {
+     "from": "0689A",
+     "to": "0690D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0689",
+     "source": "g135 c0689.png",
+     "found": "0690B praeciditur (ours praecipitur). 0690C exproprio; gloriosor. 0689B-C as ours: despiceretur, potentia. 0690D vilior as ours; the words of Exod. IV in round brackets, italic."
+    },
+    {
+     "from": "0691A",
+     "to": "0692D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0691",
+     "source": "g135 c0691.png",
+     "found": "0691A 'Scidit domus' as ours (g37 too); head ends in a comma. 0691B qui primus as ours. 0692A figura as ours. 0692C savientem; novi small. Book head as ours."
+    },
+    {
+     "from": "0693A",
+     "to": "0694D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0693",
+     "source": "g135 c0693.png",
+     "found": "0693B Philistiim in the head. 0693D Venite as ours. 0694A 'cum judicabat', letters c-u-m seen enlarged in g135 and g37, as ours. 0694B 'XXI), Achis'. 0694D aleeno."
+    },
+    {
+     "from": "0695A",
+     "to": "0696D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0695",
+     "source": "g135 c0695.png",
+     "found": "0695A 'tractaverunt, quando' as ours now. 0695C 'ut non extrema', 'innoxie, ei', foedant, all as ours. 0695D 'ait ;'. 0696D 'Invenit puerum' without David; lampentem. Sheet faint, every word legible."
+    },
+    {
+     "from": "0697A",
+     "to": "0698A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0697",
+     "source": "g135 c0697.png",
+     "found": "0697A 'a mundo gloria' as ours. 0697C inuncti, benedicitur as ours. 0697D (Rom. xi) (ours IX). 0698A Pl.ilisthaei. Stopped at the head of Cap. XVI (S134)."
+    },
+    {
+     "from": "0698B",
+     "to": "0698D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0697",
+     "source": "g135 c0697.png",
+     "found": "0698B-D only is this stint's. congugium 0698C, furroris 0698D (print). impetui in both."
+    },
+    {
+     "from": "0699A",
+     "to": "0700D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0699",
+     "source": "g135 c0699.png",
+     "found": "0699A tranquillitate; 0699B nudiusterius in both; 0699C no 'cum' before auctore suo diabolo; 0699D stop after (Sap. II); 0700A ignorantia error, vigilque in both; 0700C comma after Sion, coepit in both."
+    },
+    {
+     "from": "0701A",
+     "to": "0702D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0701",
+     "source": "g135 c0701.png",
+     "found": "0701B despicere; 0702C 'Deus enim est, qui' italic. separavit, regnum, meliorum in both."
+    },
+    {
+     "from": "0703A",
+     "to": "0704D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0703",
+     "source": "g135 c0703.png",
+     "found": "0703A no bracket before GREGORIUS; 0704B obseurat in both. similibus, a custodia, tria millia parabolarum composuit in both."
+    },
+    {
+     "from": "0705A",
+     "to": "0706D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0705",
+     "source": "g135 c0705.png",
+     "found": "0705C latami; 0706A et (for est) sacra Scriptura; 0706D habeat, jxxta. recta, quia ... collocaretur in both."
+    },
+    {
+     "from": "0707A",
+     "to": "0708D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0707",
+     "source": "g135 c0707.png",
+     "found": "0707A Hanc id est; 0707B salatia, comma after potest; 0707C octemperat; 0707D rex et nobilis; 0708A idolatriam, dometam, Basaa; 0708B Quicumque; 0708D sicatus, gaestavit. Non revertetur, Segoth, fide in both."
+    },
+    {
+     "from": "0709A",
+     "to": "0710D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0709",
+     "source": "g135 c0709.png",
+     "found": "0709D super ligna (ours subter); 0710C mauu, Jesabel. rapiuntur, venturum praevidens judicium clamabat, offendebat in both."
+    },
+    {
+     "from": "0711A",
+     "to": "0712D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0711",
+     "source": "g135 c0711.png",
+     "found": "0712A sujectae; 0712B comedit bibit (no et), amonitionem. malus fit, sub verbis in both."
+    },
+    {
+     "from": "0713A",
+     "to": "0713B",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0713",
+     "source": "g135 c0713.png",
+     "found": "0713A-B only is this stint's. incircumscriptae, one word (ours in circumscriptae)."
+    },
+    {
+     "from": "0713C",
+     "to": "0714D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0713",
+     "source": "g135 c0713.png",
+     "found": "0714B Benadad, dixid; 0714C sumni regis. Else as ours. gratiae Dei 0714D in both."
+    },
+    {
+     "from": "0715A",
+     "to": "0716D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0715",
+     "source": "g135 c0715.png",
+     "found": "0715A Deus upright; 0715C at quos; 0716C peocati, 'haec: et'; 0716D Sumanitis twice. contradicente 0716A in both."
+    },
+    {
+     "from": "0717A",
+     "to": "0718D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0717",
+     "source": "g135 c0717.png",
+     "found": "0717C Coenaculnm; 0717D alis; 0718B spirtualem, circumspectisnem, Chisto; 0718C Domino, no quasi. qui Christus, viduae in both."
+    },
+    {
+     "from": "0719A",
+     "to": "0720D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0719",
+     "source": "g135 c0719.png",
+     "found": "0719A conquens; 0719B creaturum; 0720A existimantes., propheta esse; 0720B participatione; 0720D obtinebat Samariam."
+    },
+    {
+     "from": "0721A",
+     "to": "0722D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0721",
+     "source": "g135 c0721.png",
+     "found": "0721A 'tempore tranquillitatem', 'impleatur. Quatuor'; 0721C Jesabel; 0721D dominus, ulttone; 0722D 'homo, Dei'. Syram in both."
+    },
+    {
+     "from": "0723A",
+     "to": "0724D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0723",
+     "source": "g135 c0723.png",
+     "found": "0723B ne virtutibus, dissimilitidinis; 0723C head XXVII, immunatias; 0723D iniquitamento; 0724A afferetur, xxxiii, obsiret; 0724C animo fidelium; 0724D exertium, restitendum. subdito in both."
+    },
+    {
+     "from": "0725A",
+     "to": "0726D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0725",
+     "source": "g135 c0725.png",
+     "found": "0725C expendantur; 0726B bona opere; 0726C servus Babylonis (no regis), V Reg. gemit twice in both."
+    },
+    {
+     "from": "0727A",
+     "to": "0728D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0727",
+     "source": "g135 c0727.png",
+     "found": "0727D 'diligit, me'; 0728C quadraginti decem; 0728D albo coeli (g37 too, enlarged). in fidelium numero, eamdam poenitenti in both."
+    },
+    {
+     "from": "0729A",
+     "to": "0729B",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0729",
+     "source": "g135 c0729.png",
+     "found": "upper part to the end of cap. V: 'fraternae, necessitatis'. Else as ours; sexcenti triginta sex in both."
+    },
+    {
+     "from": "0729C",
+     "to": "0730D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0729",
+     "source": "g135 c0729.png",
+     "found": "0730A 'quam Ecclesiam'; 0730B praecepturi; 0730C Simon Magnus; 0730D promisssionis, stop after 'gaudent', head 'CAP. VIII.' with its stop. videri at 0730A as ours. Left column from CAP. VI only."
+    },
+    {
+     "from": "0731A",
+     "to": "0732D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0731",
+     "source": "g135 c0731.png",
+     "found": "0731A lacks 'et ad gaudia promissae haereditatis ejus induxit' (g37 too). 0731B pertiosis, 'qui in Ecclesia'. 0731D indignatione as ours. 0732 '(D Esdr. iv)' four times. Column ends with 'non'."
+    },
+    {
+     "from": "0733A",
+     "to": "0734D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0733",
+     "source": "g135 c0733.png",
+     "found": "0733A 'non solum' repeats the non of 0732D; Trinitatis as ours; 'CBP. XV'. 0734A santificata, 'Sed non hujusmodi'. 0734C jucunditates."
+    },
+    {
+     "from": "0735A",
+     "to": "0736D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0735",
+     "source": "g135 c0735.png",
+     "found": "0735B pulcha; 'substitueretur.' 0735D Nubuchodonosor, perentem. 0736A delicatas as ours. 0736B 'Curam salutis Esther'. 0736D Bagatham."
+    },
+    {
+     "from": "0737A",
+     "to": "0738D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0737",
+     "source": "g135 c0737.png",
+     "found": "0738C 'cum credentes' (ours patched so). 'Occiso rege, a filiis suis' as ours. Else as ours."
+    },
+    {
+     "from": "0739A",
+     "to": "0740D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0739",
+     "source": "g135 c0739.png",
+     "found": "0739A 'exurge a mortis', 'divae legis'. 0739D lacks 'et' before reducere (g37 too). 0740A lacks inquit (g37 too), 'Tobia vale'. 0740B 'ut gentibus'. 0740D picem."
+    },
+    {
+     "from": "0741A",
+     "to": "0742D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0741",
+     "source": "g135 c0741.png",
+     "found": "0741A decebant. 0741C 'in fidelibus tantum' as ours. 0742D offerens as ours."
+    },
+    {
+     "from": "0743A",
+     "to": "0744A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0743",
+     "source": "g135 c0743.png",
+     "found": "0743A caeci. 0743D silicet; 'fidem mundi' as ours. 744 only to the head of CAP. III."
+    },
+    {
+     "from": "0744A",
+     "to": "0744D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0743",
+     "source": "g135 c0743.png",
+     "found": "right column only; as ours. contra dixerunt two words in both."
+    },
+    {
+     "from": "0745A",
+     "to": "0746D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0745",
+     "source": "g135 c0745.png",
+     "found": "lactus for luctus, ejus saeculi, capiunt tales trahere (0746B). Editor's bracket [facimus] seen."
+    },
+    {
+     "from": "0747A",
+     "to": "0748D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0747",
+     "source": "g135 c0747.png",
+     "found": "worn, italic faint. Filii Dei 0747D, sine peremptio and famulatur 0748B; credentes, committit, quam in both."
+    },
+    {
+     "from": "0749A",
+     "to": "0750C",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0749",
+     "source": "g135 c0749.png",
+     "found": "illustris filius without comma. Isa. IV in both. Head and list of the nine books as ours."
+    },
+    {
+     "from": "0751",
+     "to": "0752A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0751",
+     "source": "g135 c0751.png",
+     "found": "capientes haurire; the rest as ours."
+    },
+    {
+     "from": "0753A",
+     "to": "0754D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0753",
+     "source": "g135 c0753.png",
+     "found": "dicat, quae si his in both; inposterum one word."
+    },
+    {
+     "from": "0755A",
+     "to": "0756D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0755",
+     "source": "g135 c0755.png",
+     "found": "transancta 0756C; colon after vestros."
+    },
+    {
+     "from": "0757A",
+     "to": "0758D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0757",
+     "source": "g135 c0757.png",
+     "found": "intrat 0758A; as ours."
+    },
+    {
+     "from": "0759A",
+     "to": "0760A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0759",
+     "source": "g135 c0759.png",
+     "found": "as ours; closing bracket of (Joan. VIII missing in the print."
+    },
+    {
+     "from": "0760B",
+     "to": "0760D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0759",
+     "source": "g135 c0759.png",
+     "found": "0760B oculo, interpratatur."
+    },
+    {
+     "from": "0761A",
+     "to": "0762D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0761",
+     "source": "g135 c0761.png",
+     "found": "0761A humanitatem. fert; 0761B linquis; 0761D invenielis; 0762A volebant; 0762B traxit, rete; multipticatis."
+    },
+    {
+     "from": "0763A",
+     "to": "0764D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0763",
+     "source": "g135 c0763.png",
+     "found": "0763A sperius; 0763C etc, Alii; 0763D ab beatitudinis; 0764B fatue non lugent."
+    },
+    {
+     "from": "0765A",
+     "to": "0766D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0765",
+     "source": "g135 c0765.png",
+     "found": "0765A superfluitatem. tamen; 0766B luctum ; ad; 0766D estimari. propter persecutionem in both."
+    },
+    {
+     "from": "0767A",
+     "to": "0768D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0767",
+     "source": "g135 c0767.png",
+     "found": "0767D eam, as ours (the OCR of g37 has eum); a Deo parati in both."
+    },
+    {
+     "from": "0769A",
+     "to": "0770D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0769",
+     "source": "g135 c0769.png",
+     "found": "0770D concupiscunt : ore; de longe venientes, faciant ea in both."
+    },
+    {
+     "from": "0771A",
+     "to": "0772D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0771",
+     "source": "g135 c0771.png",
+     "found": "Worn sorts, all legible; no difference."
+    },
+    {
+     "from": "0773A",
+     "to": "0773C",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0773",
+     "source": "g135 c0773.png",
+     "found": "0773B prospera without per; 0773C ex modis."
+    },
+    {
+     "from": "0773C",
+     "to": "0774D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0773",
+     "source": "g135 c0773.png",
+     "found": "From the conclusion of the petitions on. qui est; corruptia; Ira est wanting; Spiritualis. The four square brackets are drawn by hand in g135; g37 (read by eye from 0774B to the foot) has none."
+    },
+    {
+     "from": "0775A",
+     "to": "0776D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0775",
+     "source": "g135 c0775.png",
+     "found": "vitia wanting; quod suavius; Post hoc; sigularitate. es mended by pen."
+    },
+    {
+     "from": "0777A",
+     "to": "0778D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0777",
+     "source": "g135 c0777.png",
+     "found": "adjecit; Haec autem; coelo in terra; qui est; solus est; salvimus."
+    },
+    {
+     "from": "0779A",
+     "to": "0780D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0779",
+     "source": "g135 c0779.png",
+     "found": "quod nominatur; locator Psal. CLXXV worn; sit roman; carum."
+    },
+    {
+     "from": "0781A",
+     "to": "0782D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0781",
+     "source": "g135 c0781.png",
+     "found": "accediam in the head; else as ours."
+    },
+    {
+     "from": "0783A",
+     "to": "0784D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0783",
+     "source": "g135 c0783.png",
+     "found": "de praeteritis; else as ours."
+    },
+    {
+     "from": "0785A",
+     "to": "0786C",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0785",
+     "source": "g135 c0785.png",
+     "found": "si etiam conscientia; non viscera; Proptera; noetrum; sempiternam. Read to 0786C, end of cap. XII."
+    },
+    {
+     "from": "0786D",
+     "to": "0786D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0785",
+     "source": "g135 c0785.png",
+     "found": "et vicino. Right column, foot only."
+    },
+    {
+     "from": "0787A",
+     "to": "0788D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0787",
+     "source": "g135 c0787.png",
+     "found": "cognovimus. Propterea; sine ille; qui solus potes (0788B)."
+    },
+    {
+     "from": "0789A",
+     "to": "0790D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0789",
+     "source": "g135 c0789.png",
+     "found": "flumina (0789B); note 52 at the foot."
+    },
+    {
+     "from": "0791A",
+     "to": "0792D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0791",
+     "source": "g135 c0791.png + g37",
+     "found": "g135 worn at 0791A-0792B: read there in g37 too. per loc arida."
+    },
+    {
+     "from": "0793A",
+     "to": "0794D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0793",
+     "source": "g135 c0793.png",
+     "found": "malorum, quoque, non esse, electus, sublimatem, adscondit."
+    },
+    {
+     "from": "0795A",
+     "to": "0796D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0795",
+     "source": "g135 c0795.png",
+     "found": "ad quos; quod three times (0795D); nundum."
+    },
+    {
+     "from": "0797A",
+     "to": "0798D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0797",
+     "source": "g135 c0797.png",
+     "found": "mittit (0797B) as ours; acccedens; regnum coelorum (0798A)."
+    },
+    {
+     "from": "0799A",
+     "to": "0800A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0799",
+     "source": "g135 c0799.png",
+     "found": "no stop after sanctitatem; right column to the end of CAP. XXXIV."
+    },
+    {
+     "from": "0800A",
+     "to": "0800D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0799",
+     "source": "g135 c0799.png",
+     "found": "none (0800A-D only)"
+    },
+    {
+     "from": "0801A",
+     "to": "0802D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0801",
+     "source": "g135 c0801.png",
+     "found": "0801A recipiat. Nemo; sexum. aetatem."
+    },
+    {
+     "from": "0803A",
+     "to": "0804D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0803",
+     "source": "g135 c0803.png",
+     "found": "0803A contumelisos."
+    },
+    {
+     "from": "0805A",
+     "to": "0806D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0805",
+     "source": "g135 c0805.png",
+     "found": "0805D demis as ours; 0806A derelictus."
+    },
+    {
+     "from": "0807A",
+     "to": "0808D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0807",
+     "source": "g135 c0807.png",
+     "found": "0807D eundo : ; vegationem; 0808D nisi dimissis as ours; note (53)."
+    },
+    {
+     "from": "0809A",
+     "to": "0810D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0809",
+     "source": "g135 c0809.png",
+     "found": "0810C Magdalenae as ours; quinquaginta, Non."
+    },
+    {
+     "from": "0811A",
+     "to": "0812D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0811",
+     "source": "g135 c0811.png",
+     "found": "0811B haemoroissa; Moyse, Samuele; 0811C spiritualem, prolem; delectationem; prophetis as ours; 0812C sensum; 0812D satifactione."
+    },
+    {
+     "from": "0813A",
+     "to": "0814A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0813",
+     "source": "g135 c0813.png",
+     "found": "0813A laborem sollicitum without et; 0813B subjugitur; ut desidiam as ours; 0813C voeis; 0813D Chisto."
+    },
+    {
+     "from": "0814A",
+     "to": "0814D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0813",
+     "source": "g135 c0813.png",
+     "found": "cum for eum; diligat and postulavit wanting; In eos."
+    },
+    {
+     "from": "0815A",
+     "to": "0816D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0815",
+     "source": "g135 c0815.png",
+     "found": "0816C quia non erunt (ours qui)."
+    },
+    {
+     "from": "0817A",
+     "to": "0818D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0817",
+     "source": "g135 c0817.png",
+     "found": "No word differs."
+    },
+    {
+     "from": "0819A",
+     "to": "0820D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0819",
+     "source": "g135 c0819.png",
+     "found": "quanto ... quanto; longe; germinantur; querendum; head pointed wrongly."
+    },
+    {
+     "from": "0821A",
+     "to": "0822D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0821",
+     "source": "g135 c0821.png",
+     "found": "ad wanting before humilitatem; caecori; Sessis; dimissi; ut cum Dominus."
+    },
+    {
+     "from": "0823A",
+     "to": "0824D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0823",
+     "source": "g135 c0823.png",
+     "found": "forstitan; occurerunt; remisti; propinquaret."
+    },
+    {
+     "from": "0825A",
+     "to": "0826D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0825",
+     "source": "g135 c0825.png",
+     "found": "Medicat; Quid Jesum; locuvit; trabentes and irrataverunt as ours."
+    },
+    {
+     "from": "0827A",
+     "to": "0828B",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0827",
+     "source": "g135 c0827.png",
+     "found": "Occiderunt. Read to the end of Book IV."
+    }
+   ]
+  },
   "90001": {
    "series": "pl",
    "volume": 129,

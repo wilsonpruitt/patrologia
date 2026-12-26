@@ -1,0 +1,1241 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6061,
+  "textIdno": 11101,
+  "title": "Excerptiones allegoricae",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 177,
+  "colFirst": "191",
+  "colLast": "285",
+  "counts": {
+    "scripture": 22,
+    "fontes": 0,
+    "heads": 173,
+    "headnotes": 4,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "1Sam.15",
+      "refDisplay": "I Reg. XV",
+      "column": "191",
+      "chunk": 0
+    },
+    {
+      "refKey": "Ps.34",
+      "refDisplay": "Psal. XXXIV",
+      "column": "195a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "203d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Lev.26",
+      "refDisplay": "Levit. XXVI",
+      "column": "206c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Genes. I",
+      "column": "207a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Ibid.",
+      "antecedent": "Genes. I",
+      "antecedentColumn": "207a",
+      "ibidResolved": true,
+      "column": "207a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Ibid.",
+      "antecedent": "Genes. I",
+      "antecedentColumn": "207a",
+      "ibidResolved": true,
+      "column": "207b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Ibid.",
+      "antecedent": "Genes. I",
+      "antecedentColumn": "207a",
+      "ibidResolved": true,
+      "column": "207b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II",
+      "column": "208a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "208b",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II",
+      "column": "208b",
+      "chunk": 4
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "208c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.12",
+      "refDisplay": "Genes. XII",
+      "column": "210b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.12",
+      "refDisplay": "Gen. XII",
+      "column": "217c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II",
+      "column": "240d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II",
+      "column": "241a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Matt.2",
+      "refDisplay": "Matth. II",
+      "column": "241a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Luke.3",
+      "refDisplay": "Luc. III",
+      "column": "241d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Acts.1",
+      "refDisplay": "Act. I",
+      "column": "242b",
+      "chunk": 16
+    },
+    {
+      "refKey": "Acts.6",
+      "refDisplay": "Act. VI",
+      "column": "242b",
+      "chunk": 16
+    },
+    {
+      "refKey": "Acts.12",
+      "refDisplay": "Act. XII",
+      "column": "243b",
+      "chunk": 17
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "277b",
+      "chunk": 28
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "EXCERPTIONUM ALLEGORICARUM LIBRI XXIV",
+      "column": "191",
+      "chunk": 0,
+      "en": "TWENTY-FOUR BOOKS OF ALLEGORICAL SELECTIONS"
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "191",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "PARS PRIMA CONTINENS ORIGINEM ET DISCRETIONEM ARTIUM, SITUM TERRARUM ET SUMMAM HISTORIARUM.",
+      "column": "191",
+      "chunk": 0,
+      "en": "PART ONE CONTAINING THE ORIGIN AND DISTINCTION OF THE ARTS, THE POSITION OF THE LANDS AND THE SUM OF THE HISTORIES."
+    },
+    {
+      "la": "LIBER PRIMUS. Tractat de origine et divisione artium et continet capitula 25.",
+      "column": "193",
+      "chunk": 0,
+      "en": "BOOK ONE. It treats of the origin and division of the arts and contains 25 chapters."
+    },
+    {
+      "la": "CAP. I. De conditione creaturae rationalis.",
+      "column": "193",
+      "chunk": 0,
+      "en": "CHAP. I. On the creation of the rational creature."
+    },
+    {
+      "la": "CAP. II. De tribus bonis primordialibus et duobus externis homini datis.",
+      "column": "194a",
+      "chunk": 0,
+      "en": "CHAP. II. On the three primordial goods and the two outward ones given to man."
+    },
+    {
+      "la": "CAP. III. De tribus malis principalibus.",
+      "column": "195a",
+      "chunk": 0,
+      "en": "CHAP. III. On the three principal evils."
+    },
+    {
+      "la": "CAP. IV. De tribus remediis contra dicta tria mala.",
+      "column": "195b",
+      "chunk": 0,
+      "en": "CHAP. IV. On the three remedies against the said three evils."
+    },
+    {
+      "la": "CAP. V. De tribus scientiis.",
+      "column": "195c",
+      "chunk": 1,
+      "en": "CHAP. V. On the three sciences."
+    },
+    {
+      "la": "CAP. VI. De philosophia et partibus ejus.",
+      "column": "196b",
+      "chunk": 1,
+      "en": "CHAP. VI. On philosophy and its parts."
+    },
+    {
+      "la": "CAP. VII. De theorica et partibus ejus.",
+      "column": "196d",
+      "chunk": 1,
+      "en": "CHAP. VII. On the theoretical and its parts."
+    },
+    {
+      "la": "CAP. VIII. De mathematica et partibus ejus.",
+      "column": "197c",
+      "chunk": 1,
+      "en": "CHAP. VIII. On mathematics and its parts."
+    },
+    {
+      "la": "CAP. IX. De arithmetica.",
+      "column": "198a",
+      "chunk": 1,
+      "en": "CHAP. IX. On arithmetic."
+    },
+    {
+      "la": "CAP. X. De musica et partibus ejus.",
+      "column": "198b",
+      "chunk": 1,
+      "en": "CHAP. X. On music and its parts."
+    },
+    {
+      "la": "CAP. XI. De geometria et partibus ejus.",
+      "column": "198c",
+      "chunk": 1,
+      "en": "CHAP. XI. On geometry and its parts."
+    },
+    {
+      "la": "CAP. XII. De astronomia et astrologia.",
+      "column": "199a",
+      "chunk": 1,
+      "en": "CHAP. XII. On astronomy and astrology."
+    },
+    {
+      "la": "CAP. XIII. De practica, et partibus ejus.",
+      "column": "199c",
+      "chunk": 1,
+      "en": "CHAP. XIII. On the practical, and its parts."
+    },
+    {
+      "la": "CAP. XIV. De mechanica et partibus ejus.",
+      "column": "200a",
+      "chunk": 1,
+      "en": "CHAP. XIV. On the mechanical and its parts."
+    },
+    {
+      "la": "CAP. XV. De lanificio.",
+      "column": "200b",
+      "chunk": 1,
+      "en": "CHAP. XV. On wool-working."
+    },
+    {
+      "la": "CAP. XVI. De armatura.",
+      "column": "200b",
+      "chunk": 2,
+      "en": "CHAP. XVI. On armature."
+    },
+    {
+      "la": "CAP. XVII. De navigatione.",
+      "column": "200c",
+      "chunk": 2,
+      "en": "CHAP. XVII. On navigation."
+    },
+    {
+      "la": "CAP. XVIII. De agricultura.",
+      "column": "201a",
+      "chunk": 2,
+      "en": "CHAP. XVIII. On farming."
+    },
+    {
+      "la": "CAP. XIX. De venatione.",
+      "column": "201a",
+      "chunk": 2,
+      "en": "CHAP. XIX. On hunting."
+    },
+    {
+      "la": "CAP. XX. De medicina.",
+      "column": "201b",
+      "chunk": 2,
+      "en": "CHAP. XX. On medicine."
+    },
+    {
+      "la": "CAP. XXI. De theatrica.",
+      "column": "201b",
+      "chunk": 2,
+      "en": "CHAP. XXI. On theatrics."
+    },
+    {
+      "la": "CAP. XXII. De logica et partibus ejus.",
+      "column": "201c",
+      "chunk": 2,
+      "en": "CHAP. XXII. On logic and its parts."
+    },
+    {
+      "la": "CAP. XXIII. Quomodo legendae sint artes.",
+      "column": "202a",
+      "chunk": 2,
+      "en": "CHAP. XXIII. How the arts are to be read."
+    },
+    {
+      "la": "CAP. XXIV. De inventoribus artium.",
+      "column": "202b",
+      "chunk": 2,
+      "en": "CHAP. XXIV. On the inventors of the arts."
+    },
+    {
+      "la": "CAP. XXV. De magica, et partibus ejus.",
+      "column": "203a",
+      "chunk": 2,
+      "en": "CHAP. XXV. On magic, and its parts."
+    },
+    {
+      "la": "LIBER SECUNDUS. Qui tractat de materia mundanae scripturae atque divinae; et quod mundana divinae subserviat, cum adjectione quorumdam continens decem capitula.",
+      "column": "204b",
+      "chunk": 2,
+      "en": "BOOK TWO. Which treats of the matter of worldly scripture and of divine; and that the worldly is subservient to the divine, with the addition of certain things, containing ten chapters."
+    },
+    {
+      "la": "CAP. I. De materia mundanae scripturae et divinae.",
+      "column": "204b",
+      "chunk": 2,
+      "en": "CHAP. I. On the matter of worldly scripture and of divine."
+    },
+    {
+      "la": "CAP. II. Quare tria visibilia mundi, tria invisibilia Dei demonstrant.",
+      "column": "203c",
+      "chunk": 2,
+      "en": "CHAP. II. Why the three visible things of the world show the three invisible things of God."
+    },
+    {
+      "la": "CAP. III. De Scripturae divinae triplici modo tractandi.",
+      "column": "205a",
+      "chunk": 3,
+      "en": "CHAP. III. On the threefold manner of treating that divine Scripture has."
+    },
+    {
+      "la": "CAP. IV. Quod scriptura mundana subserviat divinae.",
+      "column": "205c",
+      "chunk": 3,
+      "en": "CHAP. IV. That worldly scripture is subservient to the divine."
+    },
+    {
+      "la": "CAP. V. De significatione vocum et rerum.",
+      "column": "205d",
+      "chunk": 3,
+      "en": "CHAP. V. On the signification of words and of things."
+    },
+    {
+      "la": "CAP. VI. Quare Scriptura primum ponat opera conditionis.",
+      "column": "206d",
+      "chunk": 3,
+      "en": "CHAP. VI. Why Scripture first sets down the works of creation."
+    },
+    {
+      "la": "CAP. VII. De creatione mundi, et operibus sex dierum.",
+      "column": "207a",
+      "chunk": 4,
+      "en": "CHAP. VII. On the creation of the world, and the works of the six days."
+    },
+    {
+      "la": "CAP. VIII. De quatuor operibus Dei.",
+      "column": "208b",
+      "chunk": 4,
+      "en": "CHAP. VIII. On the four works of God."
+    },
+    {
+      "la": "CAP. IX. De duobus Testamentis.",
+      "column": "208d",
+      "chunk": 4,
+      "en": "CHAP. IX. On the two Testaments."
+    },
+    {
+      "la": "CAP. X. Unde dicatur Testamentum.",
+      "column": "210a",
+      "chunk": 5,
+      "en": "CHAP. X. Whence a Testament is called."
+    },
+    {
+      "la": "LIBER TERTIUS. De situ terrarum. Cum Adnotationibus domini Thomae Garzonii, theologi. Octo continet capitula.",
+      "column": "210c",
+      "chunk": 5,
+      "en": "BOOK THREE. On the position of the lands. With the Annotations of Dom Thomas Garzoni, theologian. It contains eight chapters."
+    },
+    {
+      "la": "CAP. I. De tribus partibus mundi.",
+      "column": "210c",
+      "chunk": 5,
+      "en": "CHAP. I. On the three parts of the world."
+    },
+    {
+      "la": "CAP. II. De Asia et partibus ejus.",
+      "column": "209d",
+      "chunk": 5,
+      "en": "CHAP. II. On Asia and its parts."
+    },
+    {
+      "la": "CAP. III. De Africa et partibus ejus:",
+      "column": "212b",
+      "chunk": 5,
+      "en": "CHAP. III. On Africa and its parts."
+    },
+    {
+      "la": "CAP. IV. De Europa, et partibus ejus.",
+      "column": "212d",
+      "chunk": 6,
+      "en": "CHAP. IV. On Europe, and its parts."
+    },
+    {
+      "la": "CAP. V. De montibus in toto orbe insignibus.",
+      "column": "213c",
+      "chunk": 6,
+      "en": "CHAP. V. On the notable mountains in the whole world."
+    },
+    {
+      "la": "CAP. VI. De fluminibus in toto orbe insignibus.",
+      "column": "214a",
+      "chunk": 6,
+      "en": "CHAP. VI. On the notable rivers in the whole world."
+    },
+    {
+      "la": "CAP. VII. De insulis mundi.",
+      "column": "214b",
+      "chunk": 6,
+      "en": "CHAP. VII. On the islands of the world."
+    },
+    {
+      "la": "CAP. VIII. De civitatibus et urbibus insignibus.",
+      "column": "214c",
+      "chunk": 6,
+      "en": "CHAP. VIII. On the notable cities and towns."
+    },
+    {
+      "la": "LIBER QUARTUS. Tractat de historia ab Adam usque ad Christum; continet tredecim capitula.",
+      "column": "216b",
+      "chunk": 6,
+      "en": "BOOK FOUR. It treats of the history from Adam even to Christ; it contains thirteen chapters."
+    },
+    {
+      "la": "CAP. I. Per quae sequens currat narratio.",
+      "column": "216b",
+      "chunk": 6,
+      "en": "CHAP. I. Through what the following narration is to run."
+    },
+    {
+      "la": "CAP. II. Patriarchae sunt hi.",
+      "column": "215d",
+      "chunk": 6,
+      "en": "CHAP. II. The patriarchs are these."
+    },
+    {
+      "la": "CAP. III. Judices qui fuerunt.",
+      "column": "215d",
+      "chunk": 6,
+      "en": "CHAP. III. The judges who were."
+    },
+    {
+      "la": "CAP. IV. Reges qui.",
+      "column": "216c",
+      "chunk": 6,
+      "en": "CHAP. IV. The kings who were."
+    },
+    {
+      "la": "CAP. V. Pontifices.",
+      "column": "216c",
+      "chunk": 6,
+      "en": "CHAP. V. The pontiffs."
+    },
+    {
+      "la": "CAP. VI. Historia ab Adam usque ad Moysen.",
+      "column": "216c",
+      "chunk": 7,
+      "en": "CHAP. VI. History from Adam even to Moses."
+    },
+    {
+      "la": "CAP. VII. Historia a Moyse usque ad Josue.",
+      "column": "217d",
+      "chunk": 7,
+      "en": "CHAP. VII. History from Moses even to Joshua."
+    },
+    {
+      "la": "CAP. VIII. Historia ab Josue usque ad Saulem regem.",
+      "column": "218c",
+      "chunk": 8,
+      "en": "CHAP. VIII. History from Joshua even to king Saul."
+    },
+    {
+      "la": "CAP. IX. Historia a Saule usque ad Ezechiam.",
+      "column": "219c",
+      "chunk": 8,
+      "en": "CHAP. IX. History from Saul even to Hezekiah."
+    },
+    {
+      "la": "CAP. X. Historia ab Ezechias usque ad reditum de Babylonia.",
+      "column": "221a",
+      "chunk": 9,
+      "en": "CHAP. X. History from Hezekiah even to the return from Babylonia."
+    },
+    {
+      "la": "CAP. XI. Historia a Cyro usque ad Judam Machabaeum.",
+      "column": "222b",
+      "chunk": 10,
+      "en": "CHAP. XI. History from Cyrus even to Judas Maccabaeus."
+    },
+    {
+      "la": "CAP. XII. Historia ab Juda Machabaeo usque ad Christum.",
+      "column": "224b",
+      "chunk": 11,
+      "en": "CHAP. XII. History from Judas Maccabaeus even to Christ."
+    },
+    {
+      "la": "CAP. XIII. De Herode et genere ejus.",
+      "column": "225b",
+      "chunk": 11,
+      "en": "CHAP. XIII. On Herod and his race."
+    },
+    {
+      "la": "LIBER QUINTUS. Tractat de regnis mundi a tempore quo post diluvium exorta sunt, usquequo in potestatem Romanorum devenerunt, continens capita 21 adnotatiunculis domini Thomae Garzonii, theologi.",
+      "column": "226c",
+      "chunk": 11,
+      "en": "BOOK FIVE. It treats of the kingdoms of the world from the time when they arose after the flood, until they came into the power of the Romans, containing 21 chapters, with the little annotations of Dom Thomas Garzoni, theologian."
+    },
+    {
+      "la": "CAP. I. De regnis mundi",
+      "column": "226c",
+      "chunk": 11,
+      "en": "CHAP. I. On the kingdoms of the world"
+    },
+    {
+      "la": "CAP. II. De regno Scytharum.",
+      "column": "225d",
+      "chunk": 11,
+      "en": "CHAP. II. On the kingdom of the Scythians."
+    },
+    {
+      "la": "CAP. III. De regno Assyriorum.",
+      "column": "227a",
+      "chunk": 11,
+      "en": "CHAP. III. On the kingdom of the Assyrians."
+    },
+    {
+      "la": "CAP. IV. De regno Medorum.",
+      "column": "227d",
+      "chunk": 12,
+      "en": "CHAP. IV. On the kingdom of the Medes."
+    },
+    {
+      "la": "CAP. V. De regno Persarum.",
+      "column": "228a",
+      "chunk": 12,
+      "en": "CHAP. V. On the kingdom of the Persians."
+    },
+    {
+      "la": "CAP. VI. De regno Macedonum.",
+      "column": "229d",
+      "chunk": 13,
+      "en": "CHAP. VI. On the kingdom of the Macedonians."
+    },
+    {
+      "la": "CAP. VII. De regnis Syriae.",
+      "column": "231d",
+      "chunk": 13,
+      "en": "CHAP. VII. On the kingdoms of Syria."
+    },
+    {
+      "la": "CAP. VIII. De regno Asiae.",
+      "column": "232c",
+      "chunk": 13,
+      "en": "CHAP. VIII. On the kingdom of Asia."
+    },
+    {
+      "la": "CAP. IX. De regno Aegypti.",
+      "column": "232d",
+      "chunk": 14,
+      "en": "CHAP. IX. On the kingdom of Egypt."
+    },
+    {
+      "la": "CAP. X. De regno Aegyptiorum post Alexandrum Magnum",
+      "column": "234a",
+      "chunk": 14,
+      "en": "CHAP. X. On the kingdom of the Egyptians after Alexander the Great"
+    },
+    {
+      "la": "CAP. XI. De regno Sicyoniorum",
+      "column": "234c",
+      "chunk": 14,
+      "en": "CHAP. XI. On the kingdom of the Sicyonians"
+    },
+    {
+      "la": "CAP. XII. De regno Argivorum.",
+      "column": "235a",
+      "chunk": 14,
+      "en": "CHAP. XII. On the kingdom of the Argives."
+    },
+    {
+      "la": "CAP. XIII. De regno Atheniensium.",
+      "column": "235b",
+      "chunk": 14,
+      "en": "CHAP. XIII. On the kingdom of the Athenians."
+    },
+    {
+      "la": "CAP. XIV. De regno Lacedaemoniorum.",
+      "column": "235c",
+      "chunk": 14,
+      "en": "CHAP. XIV. On the kingdom of the Lacedaemonians."
+    },
+    {
+      "la": "CAP. XV. De regno Corinthiorum.",
+      "column": "236a",
+      "chunk": 14,
+      "en": "CHAP. XV. On the kingdom of the Corinthians."
+    },
+    {
+      "la": "CAP. XVI. De regno Lydorum.",
+      "column": "236a",
+      "chunk": 14,
+      "en": "CHAP. XVI. On the kingdom of the Lydians."
+    },
+    {
+      "la": "CAP. XVII. De regno Parthorum.",
+      "column": "236b",
+      "chunk": 14,
+      "en": "CHAP. XVII. On the kingdom of the Parthians."
+    },
+    {
+      "la": "CAP. XVIII. De regno Numidiae.",
+      "column": "236c",
+      "chunk": 14,
+      "en": "CHAP. XVIII. On the kingdom of Numidia."
+    },
+    {
+      "la": "CAP. XIX. De regibus Babyloniae.",
+      "column": "236d",
+      "chunk": 14,
+      "en": "CHAP. XIX. On the kings of Babylonia."
+    },
+    {
+      "la": "CAP. XX. De regno Latinorum.",
+      "column": "237a",
+      "chunk": 15,
+      "en": "CHAP. XX. On the kingdom of the Latins."
+    },
+    {
+      "la": "CAP. XXI. De Julio Caesare primo imperatore Romano, et Pompeio Magno.",
+      "column": "237d",
+      "chunk": 15,
+      "en": "CHAP. XXI. On Julius Caesar, the first Roman emperor, and Pompey the Great."
+    },
+    {
+      "la": "LIBER SEXTUS. Tractat de imperatoribus Romanis, a nativitate Christi, id est ab Octavio, usque ad Trajanum; continet capita tredecim.",
+      "column": "240a",
+      "chunk": 15,
+      "en": "BOOK SIX. It treats of the Roman emperors, from the nativity of Christ, that is, from Octavius, even to Trajan; it contains thirteen chapters."
+    },
+    {
+      "la": "CAP. I. De concordia agitur praecedentium et sequentium.",
+      "column": "240a",
+      "chunk": 15,
+      "en": "CHAP. I. It treats of the agreement of what goes before and what follows."
+    },
+    {
+      "la": "CAP. II. De Octaviano secundo monarcha et de nativitate Christi.",
+      "column": "239c",
+      "chunk": 16,
+      "en": "CHAP. II. On Octavian the second monarch and on the nativity of Christ."
+    },
+    {
+      "la": "CAP. III. De Claudio Tiberio Caesare.",
+      "column": "241c",
+      "chunk": 16,
+      "en": "CHAP. III. On Claudius Tiberius Caesar."
+    },
+    {
+      "la": "CAP. IV. De Caio Caligula.",
+      "column": "242d",
+      "chunk": 16,
+      "en": "CHAP. IV. On Caius Caligula."
+    },
+    {
+      "la": "CAP. V. De Claudio Caligulae patruo.",
+      "column": "243a",
+      "chunk": 17,
+      "en": "CHAP. V. On Claudius the uncle of Caligula."
+    },
+    {
+      "la": "CAP. VI. De Nerone.",
+      "column": "243c",
+      "chunk": 17,
+      "en": "CHAP. VI. On Nero."
+    },
+    {
+      "la": "CAP. VII. De Galba Caesare.",
+      "column": "244c",
+      "chunk": 17,
+      "en": "CHAP. VII. On Galba Caesar."
+    },
+    {
+      "la": "CAP. VIII. De Othone.",
+      "column": "244c",
+      "chunk": 17,
+      "en": "CHAP. VIII. On Otho."
+    },
+    {
+      "la": "CAP. IX. De Vitellio.",
+      "column": "244c",
+      "chunk": 17,
+      "en": "CHAP. IX. On Vitellius."
+    },
+    {
+      "la": "CAP. X. De Vespasiano et destructione Jerosolymorum.",
+      "column": "245a",
+      "chunk": 18,
+      "en": "CHAP. X. On Vespasian and the destruction of Jerusalem."
+    },
+    {
+      "la": "CAP. XI. De Tito Vespasiani filio.",
+      "column": "247b",
+      "chunk": 18,
+      "en": "CHAP. XI. On Titus the son of Vespasian."
+    },
+    {
+      "la": "CAP. XII. De Domitiano.",
+      "column": "247b",
+      "chunk": 18,
+      "en": "CHAP. XII. On Domitian."
+    },
+    {
+      "la": "CAP. XIII. De Nerva.",
+      "column": "248b",
+      "chunk": 18,
+      "en": "CHAP. XIII. On Nerva."
+    },
+    {
+      "la": "LIBER SEPTIMUS. Tractat de imperatoribus a Trajano usque ad Constantinum Magnum; continet capitula viginti tria.",
+      "column": "248b",
+      "chunk": 18,
+      "en": "BOOK SEVEN. It treats of the emperors from Trajan even to Constantine the Great; it contains twenty-three chapters."
+    },
+    {
+      "la": "CAP. I. De Trajano Caesare.",
+      "column": "248b",
+      "chunk": 18,
+      "en": "CHAP. I. On Trajan Caesar."
+    },
+    {
+      "la": "CAP. II. De Aelio Adriano.",
+      "column": "247d",
+      "chunk": 19,
+      "en": "CHAP. II. On Aelius Hadrian."
+    },
+    {
+      "la": "CAP. III. De Antonio Pio.",
+      "column": "248c",
+      "chunk": 19,
+      "en": "CHAP. III. On Antoninus Pius."
+    },
+    {
+      "la": "CAP. IV. De Marco Aurelio et Aurelio Commodo.",
+      "column": "249a",
+      "chunk": 19,
+      "en": "CHAP. IV. On Marcus Aurelius and Aurelius Commodus."
+    },
+    {
+      "la": "CAP. V. De L. Aurelio Commodo.",
+      "column": "249c",
+      "chunk": 19,
+      "en": "CHAP. V. On L. Aurelius Commodus."
+    },
+    {
+      "la": "CAP. VI. De Aelio Pertinace.",
+      "column": "249c",
+      "chunk": 19,
+      "en": "CHAP. VI. On Aelius Pertinax."
+    },
+    {
+      "la": "CAP. VII. De Juliano.",
+      "column": "249d",
+      "chunk": 19,
+      "en": "CHAP. VII. On Julian."
+    },
+    {
+      "la": "CAP. VIII. De Severo Caesare.",
+      "column": "249d",
+      "chunk": 19,
+      "en": "CHAP. VIII. On Severus Caesar."
+    },
+    {
+      "la": "CAP. IX. De Aurelio Antonino Bassiano.",
+      "column": "250a",
+      "chunk": 19,
+      "en": "CHAP. IX. On Aurelius Antoninus Bassianus."
+    },
+    {
+      "la": "CAP. X. De Macro Macrino.",
+      "column": "250a",
+      "chunk": 19,
+      "en": "CHAP. X. On Macer Macrinus."
+    },
+    {
+      "la": "CAP. XI. De Marco Aurelio Antonino.",
+      "column": "250b",
+      "chunk": 19,
+      "en": "CHAP. XI. On Marcus Aurelius Antoninus."
+    },
+    {
+      "la": "CAP. XII. De Alexandro Mammea.",
+      "column": "250b",
+      "chunk": 19,
+      "en": "CHAP. XII. On Alexander Mammeas."
+    },
+    {
+      "la": "CAP. XIII. De Maximo Julio.",
+      "column": "250c",
+      "chunk": 19,
+      "en": "CHAP. XIII. On Maximus Julius."
+    },
+    {
+      "la": "CAP. XIV. De Gordiano.",
+      "column": "250c",
+      "chunk": 19,
+      "en": "CHAP. XIV. On Gordian."
+    },
+    {
+      "la": "CAP. XV. De Philippo qui et M. Julius et ejus filio.",
+      "column": "250d",
+      "chunk": 19,
+      "en": "CHAP. XV. On Philip, who is also M. Julius, and his son."
+    },
+    {
+      "la": "CAP. XVI. De Decio.",
+      "column": "250d",
+      "chunk": 19,
+      "en": "CHAP. XVI. On Decius."
+    },
+    {
+      "la": "CAP. XVII. De Gallo Hostiliano, et Volusiano filio ejus, et Aemiliano tyranno.",
+      "column": "251a",
+      "chunk": 19,
+      "en": "CHAP. XVII. On Gallus Hostilianus, and Volusianus his son, and Aemilianus the tyrant."
+    },
+    {
+      "la": "CAP. XVIII. De Valeriano, et Galieno.",
+      "column": "251b",
+      "chunk": 19,
+      "en": "CHAP. XVIII. On Valerian, and Gallienus."
+    },
+    {
+      "la": "CAP. XIX. De Claudio et Quintilio.",
+      "column": "251d",
+      "chunk": 19,
+      "en": "CHAP. XIX. On Claudius and Quintilius."
+    },
+    {
+      "la": "CAP. XX. De Aurelio, seu Aureliano, et Tacito, et Floriano imperatoribus.",
+      "column": "252a",
+      "chunk": 20,
+      "en": "CHAP. XX. On Aurelius, or Aurelian, and Tacitus, and Florian, emperors."
+    },
+    {
+      "la": "CAP. XXI. De Probo.",
+      "column": "252b",
+      "chunk": 20,
+      "en": "CHAP. XXI. On Probus."
+    },
+    {
+      "la": "CAP. XXII. De Caro Narbonensi, et Numeriano.",
+      "column": "252c",
+      "chunk": 20,
+      "en": "CHAP. XXII. On Carus of Narbonne, and Numerian."
+    },
+    {
+      "la": "CAP. XXIII. De Diocletiano et Maximiano imperatoribus",
+      "column": "252c",
+      "chunk": 20,
+      "en": "CHAP. XXIII. On Diocletian and Maximian, emperors"
+    },
+    {
+      "la": "LIBER OCTAVUS Tractat de imperatoribus a Constantino Magno usque ad Zenonem; continet capitula XIV.",
+      "column": "254b",
+      "chunk": 21,
+      "en": "BOOK EIGHT It treats of the emperors from Constantine the Great even to Zeno; it contains XIV chapters."
+    },
+    {
+      "la": "CAP. I. De Constantino inquam Magno.",
+      "column": "254b",
+      "chunk": 21,
+      "en": "CHAP. I. On Constantine, I say, the Great."
+    },
+    {
+      "la": "CAP. II. De Constantio, Constantino et Constante fratribus.",
+      "column": "256b",
+      "chunk": 21,
+      "en": "CHAP. II. On Constantius, Constantine and Constans, brothers."
+    },
+    {
+      "la": "CAP. III. De Juliano Apostata.",
+      "column": "256d",
+      "chunk": 22,
+      "en": "CHAP. III. On Julian the Apostate."
+    },
+    {
+      "la": "CAP. IV. De Joviano.",
+      "column": "257c",
+      "chunk": 22,
+      "en": "CHAP. IV. On Jovian."
+    },
+    {
+      "la": "CAP. V. De Valentiniano Magno.",
+      "column": "257d",
+      "chunk": 22,
+      "en": "CHAP. V. On Valentinian the Great."
+    },
+    {
+      "la": "CAP. VI. De Valente.",
+      "column": "258b",
+      "chunk": 22,
+      "en": "CHAP. VI. On Valens."
+    },
+    {
+      "la": "CAP. VII. De Gratiano et Valentiniano.",
+      "column": "259d",
+      "chunk": 23,
+      "en": "CHAP. VII. On Gratian and Valentinian."
+    },
+    {
+      "la": "CAP. VIII. De Theodosio Magno.",
+      "column": "260c",
+      "chunk": 23,
+      "en": "CHAP. VIII. On Theodosius the Great."
+    },
+    {
+      "la": "CAP. IX. De Arcadio et Honorio principibus.",
+      "column": "261c",
+      "chunk": 23,
+      "en": "CHAP. IX. On Arcadius and Honorius, princes."
+    },
+    {
+      "la": "CAP. X. De Honorio et Theodosio juniore imperatoribus.",
+      "column": "262a",
+      "chunk": 23,
+      "en": "CHAP. X. On Honorius and Theodosius the younger, emperors."
+    },
+    {
+      "la": "CAP. XI. De Theodosio juniore et Valentiniano principibus.",
+      "column": "262c",
+      "chunk": 24,
+      "en": "CHAP. XI. On Theodosius the younger and Valentinian, princes."
+    },
+    {
+      "la": "CAP. XII. De Martiano et Valentiniano imperatoribus.",
+      "column": "263a",
+      "chunk": 24,
+      "en": "CHAP. XII. On Marcian and Valentinian, emperors."
+    },
+    {
+      "la": "CAP. XIII. De Leone Magno.",
+      "column": "263c",
+      "chunk": 24,
+      "en": "CHAP. XIII. On Leo the Great."
+    },
+    {
+      "la": "CAP. XIV. De Leone secundo, Basilico et Zenone.",
+      "column": "264c",
+      "chunk": 24,
+      "en": "CHAP. XIV. On Leo the second, Basilicus and Zeno."
+    },
+    {
+      "la": "LIBER NONUS. Tractat de imperatoribus a Zenone usque ad Carolum Magnum; continens capitula viginti tria.",
+      "column": "264d",
+      "chunk": 24,
+      "en": "BOOK NINE. It treats of the emperors from Zeno even to Charles the Great; containing twenty-three chapters."
+    },
+    {
+      "la": "CAP. I. De Zenone.",
+      "column": "264d",
+      "chunk": 24,
+      "en": "CHAP. I. On Zeno."
+    },
+    {
+      "la": "CAP. II. De Anastasio.",
+      "column": "265b",
+      "chunk": 24,
+      "en": "CHAP. II. On Anastasius."
+    },
+    {
+      "la": "CAP. III. De Justino Seniore.",
+      "column": "265b",
+      "chunk": 24,
+      "en": "CHAP. III. On Justin the Elder."
+    },
+    {
+      "la": "CAP. IV. De Justiniano Magno.",
+      "column": "266b",
+      "chunk": 25,
+      "en": "CHAP. IV. On Justinian the Great."
+    },
+    {
+      "la": "CAP. V. De Justino Juniore.",
+      "column": "267c",
+      "chunk": 25,
+      "en": "CHAP. V. On Justin the Younger."
+    },
+    {
+      "la": "CAP. VI. De Tiberio imperatore L",
+      "column": "268a",
+      "chunk": 25,
+      "en": "CHAP. VI. On Tiberius, emperor L"
+    },
+    {
+      "la": "CAP. VII. De Mauritio imperatore ex Graecis primo apud Romanos.",
+      "column": "268c",
+      "chunk": 26,
+      "en": "CHAP. VII. On Maurice, emperor, the first from the Greeks among the Romans."
+    },
+    {
+      "la": "CAP. VIII. De Phoca.",
+      "column": "269c",
+      "chunk": 26,
+      "en": "CHAP. VIII. On Phocas."
+    },
+    {
+      "la": "CAP. IX. De Hiraclio.",
+      "column": "269d",
+      "chunk": 26,
+      "en": "CHAP. IX. On Heraclius."
+    },
+    {
+      "la": "CAP. X. De Heraclona.",
+      "column": "270c",
+      "chunk": 26,
+      "en": "CHAP. X. On Heraclonas."
+    },
+    {
+      "la": "CAP. XI. De Constante Constantini Heraclii filio.",
+      "column": "270c",
+      "chunk": 26,
+      "en": "CHAP. XI. On Constans, son of Constantine, son of Heraclius."
+    },
+    {
+      "la": "CAP. XII. De Constantino Constantis filio.",
+      "column": "271b",
+      "chunk": 26,
+      "en": "CHAP. XII. On Constantine, son of Constans."
+    },
+    {
+      "la": "CAP. XIII. De Justiniano.",
+      "column": "271c",
+      "chunk": 27,
+      "en": "CHAP. XIII. On Justinian."
+    },
+    {
+      "la": "CAP. XIV. De Leontio imperatore.",
+      "column": "272a",
+      "chunk": 27,
+      "en": "CHAP. XIV. On Leontius, emperor."
+    },
+    {
+      "la": "CAP. XV. De Absimaro seu Tiberio.",
+      "column": "272b",
+      "chunk": 27,
+      "en": "CHAP. XV. On Absimar, or Tiberius."
+    },
+    {
+      "la": "CAP. XVI. Item de Justiniano restituto, et ejus saevitia.",
+      "column": "272d",
+      "chunk": 27,
+      "en": "CHAP. XVI. Again on Justinian restored, and his savagery."
+    },
+    {
+      "la": "CAP. XVII. De Philippico Bardavio.",
+      "column": "273b",
+      "chunk": 27,
+      "en": "CHAP. XVII. On Philippicus Bardavius."
+    },
+    {
+      "la": "CAP. XVIII. De Anastasio Arthemio.",
+      "column": "273c",
+      "chunk": 27,
+      "en": "CHAP. XVIII. On Anastasius Arthemius."
+    },
+    {
+      "la": "CAP. XIX. De Theodosio.",
+      "column": "273d",
+      "chunk": 27,
+      "en": "CHAP. XIX. On Theodosius."
+    },
+    {
+      "la": "CAP. XX De Leone.",
+      "column": "274a",
+      "chunk": 27,
+      "en": "CHAP. XX On Leo."
+    },
+    {
+      "la": "CAP. XXI. De Constantino impio.",
+      "column": "274c",
+      "chunk": 27,
+      "en": "CHAP. XXI. On Constantine the impious."
+    },
+    {
+      "la": "CAP. XXII. De Leone.",
+      "column": "274d",
+      "chunk": 28,
+      "en": "CHAP. XXII. On Leo."
+    },
+    {
+      "la": "CAP. XXIII. De Constantino imperatore et Irene matre ejus.",
+      "column": "275a",
+      "chunk": 28,
+      "en": "CHAP. XXIII. On Constantine, emperor, and Irene his mother."
+    },
+    {
+      "la": "LIBER DECIMUS. Tractat de gente et regibus Francorum ab origine Francorum usque ad Carolum magnum; et post a Carolo Magno usque ad Caroli Simplicis successores; continet capitula decem.",
+      "column": "276c",
+      "chunk": 28,
+      "en": "BOOK TEN. It treats of the nation and kings of the Franks from the origin of the Franks even to Charles the Great; and afterward from Charles the Great even to the successors of Charles the Simple; it contains ten chapters."
+    },
+    {
+      "la": "CAP. I. De origine Francorum.",
+      "column": "276c",
+      "chunk": 28,
+      "en": "CHAP. I. On the origin of the Franks."
+    },
+    {
+      "la": "CAP. II. De gente Francorum, et de regibus eorum.",
+      "column": "276d",
+      "chunk": 28,
+      "en": "CHAP. II. On the nation of the Franks, and on their kings."
+    },
+    {
+      "la": "CAP. III. De Clodoveo rege.",
+      "column": "277a",
+      "chunk": 28,
+      "en": "CHAP. III. On Clovis, king."
+    },
+    {
+      "la": "CAP. IV. De filiis Clodovei.",
+      "column": "278a",
+      "chunk": 29,
+      "en": "CHAP. IV. On the sons of Clovis."
+    },
+    {
+      "la": "CAP. V. De filiis Clotarii, et quibusdam aliis regibus.",
+      "column": "278d",
+      "chunk": 29,
+      "en": "CHAP. V. On the sons of Clothar, and certain other kings."
+    },
+    {
+      "la": "CAP. VI. De regno Caroli Magni.",
+      "column": "280d",
+      "chunk": 30,
+      "en": "CHAP. VI. On the reign of Charles the Great."
+    },
+    {
+      "la": "CAP. VII. Quomodo Carolus Magnus factus est imperator.",
+      "column": "282a",
+      "chunk": 30,
+      "en": "CHAP. VII. How Charles the Great was made emperor."
+    },
+    {
+      "la": "CAP. VIII. De imperio Caroli Magni.",
+      "column": "282b",
+      "chunk": 30,
+      "en": "CHAP. VIII. On the empire of Charles the Great."
+    },
+    {
+      "la": "CAP. IX. De Ludovico pio, et quibusdam aliis regibus.",
+      "column": "282d",
+      "chunk": 31,
+      "en": "CHAP. IX. On Louis the Pious, and certain other kings."
+    },
+    {
+      "la": "CAP. X. De gente Northmannorum, et successoribus Caroli Simplicis.",
+      "column": "284b",
+      "chunk": 31,
+      "en": "CHAP. X. On the nation of the Northmen, and the successors of Charles the Simple."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…studio comparata de qua D. Ambrosius in comment. Epist. ad Colossenses, super illud Apostoli : Induentes novum hominem, qui renovatur secundum imaginem ejus qui creavit eum (Coloss. iii), sic loquitur",
+      "en": "…rose, in his commentary on the Epistle to the Colossians, on that word of the Apostle: *Putting on the new man, who is renewed according to the image of him who created him* (Coloss. iii), speaks thus",
+      "column": "194a",
+      "chunk": 0
+    },
+    {
+      "la": "…abiliter investigans [fn: 10 | Philosophia nullum bonum, nec præstantius, nec optabilius hominibus a diis, nec datum, nec dari posse, inquit Ammonius in Porphyrium. Et Themistius in primo Physic. c. 4",
+      "en": "…osophy: no good either more excellent, or more to be wished, has been given to men by the gods, or can be given, says Ammonius on Porphyry. And Themistius on the first book of the *Physics*, chapter 4",
+      "column": "196d",
+      "chunk": 1
+    },
+    {
+      "la": "Philosophia aliter mortis commentatio definitur a Platone. Philosophia, secundum Albertum De Animal. lib. primo",
+      "en": "In another way philosophy is defined by Plato as the meditation of death. Philosophy, according to Albert, *On Animals*, book I",
+      "column": "196d",
+      "chunk": 1
+    },
+    {
+      "la": "…um, dextrorsum et sinistrorsum. Altimetria metitur altum et profundum, et extenditur sursum et deorsum. Cosmimetria sphaerica metitur, id est rotunda [fn: 15 | Scriptum erat in foribus scholæ Platonis",
+      "en": "…t and to the left. Altimetry measures the high and the deep, and extends upward and downward. Cosmimetry measures spherical things, that is round ones [nt: Over the doors of Plato's school was written",
+      "column": "199a",
+      "chunk": 1
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": [
+    {
+      "raw": "( Excerptionum pars II exstat supra in Appendice ad opera exegetica; pars III, sermonibus centum constans, in Appendice ad opera mystica. )",
+      "column": "285",
+      "chunk": 31
+    }
+  ]
+}
