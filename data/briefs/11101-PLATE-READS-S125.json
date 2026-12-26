@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S125, 11101, chunks 0026-0031. a54 = the 1854 printing, which our file follows; g79 = the 1879 reprint, twelve places by eye (0270C, 0271A, 0273A, 0276A twice, 0276D, 0277A twice, 0280B, 0281C, 0283B, 0284A), other doubtful words through its OCR.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d0/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d0/g79 (doubtful places only)",
+ "page_map": "translate/victorine-d0/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0268C",
+   "to": "0268D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0267",
+   "source": "a54 c0267 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "From the head of chap. VII only. Letter for letter with our file."
+  },
+  {
+   "from": "0269A",
+   "to": "0270D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0269",
+   "source": "a54 c0269 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Note 47* read again. Caesarem printed, both prints. Monothelitarum broken in the type, as already patched."
+  },
+  {
+   "from": "0271A",
+   "to": "0272D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0271",
+   "source": "a54 c0271 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "ad urbe, recedisset, prorexit, Pyrrhum abbatem, Marcianitarum printed. patriacha a54 only."
+  },
+  {
+   "from": "0273A",
+   "to": "0274D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0273",
+   "source": "a54 c0273 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "interfece-/r?nt: the vowel is in three pieces; g79 interfecerunt. Tuduinum both."
+  },
+  {
+   "from": "0275A",
+   "to": "0276D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0275",
+   "source": "a54 c0275 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "eum oculis (ours cum), Marcomiro mortuo (ours Marcomire); vero or vere before Irene, a broken letter."
+  },
+  {
+   "from": "0277A",
+   "to": "0278D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0277",
+   "source": "a54 c0277 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "elevatis (ours clevatis). Childerici both. Sucssione a54."
+  },
+  {
+   "from": "0279A",
+   "to": "0280D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0279",
+   "source": "a54 c0279 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Tutides, Carolus Magnus atque Pippinus both prints."
+  },
+  {
+   "from": "0281A",
+   "to": "0282D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0281",
+   "source": "a54 c0281 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "sitis, edisse printed; edisse seen in g79 too. The paragraph at Consertoque is in the print."
+  },
+  {
+   "from": "0283A",
+   "to": "0285",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0283, c0285",
+   "source": "a54 c0283, c0285 read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Roiloni, benegnissimo, extremam, Gallus printed. The note at 285 is in italics in the print, roman in ours."
+  }
+ ]
+}

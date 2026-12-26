@@ -35,3 +35,9 @@ I read 0000, 0001 and 0003 against the Latin: right, plain, no negative lost. Th
 1. 0248A *Photinum, Gratianum*: both are other well-known men, so `[cj:]` *Pothinum*, *Gatianum* (the harmoniser writes them). 0243D *molestus*, 0252C *a Ganno*: crux only.
 2. *mirabilis* of something terrible: "astonishing", not "wonderful". *virtus* in war: valor.
 3. A deadly scene is told as he tells it (the famine at Jerusalem): plain verbs, no softening.
+
+## After S124 and S125, coordinator's rulings
+1. 0271D "renewed", 0281C "brought forth", 0256A *Maximianus*, 0261A: as the stints did, crux only. 0284A *Gallus* / *Balbus*: `[cj:]` stays. 0262B stays, once.
+2. "Muhammad", "Charles Tudites", Brittany at 0281C and 0282A: YES. Migne's note at 0285 in `[nt:]`: YES.
+3. *debellare*: "subdue" (S122, S123), everywhere. *dolus* wile, *fraus* treachery. *dimidiatus*, "half".
+4. *sitis* (0281C): the printed word in this sentence can only be read as a slip; keep the marker.

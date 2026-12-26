@@ -238,6 +238,83 @@
    "find": "in exsilium\ncum mittere decrevit",
    "replace": "in exsilium\neum mittere decrevit",
    "why": "[line-by-line A] a54 c0259 left col, line 'eum mittere decrevit', x5: first letter has a closed bowl with a cross-bar (e), unlike the open c of 'cum cum' on the line above; ours had cum (the doubled 'Sed cum cum' on the line above is printed so and is kept)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0212C",
+   "find": "piscatores\nnon habet: Numidia",
+   "replace": "piscatores\nnon habet. Numidia",
+   "why": "[stints S121-S125] a54 enlarged: one point on the line; g79 OCR the same"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0230B",
+   "find": "aciem adversus cum",
+   "replace": "aciem adversus eum",
+   "why": "[stints S121-S125] a54 letter filled exactly as the e of aciem two words before; g79 plain eum"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0233D",
+   "find": "regnavit et in Aegyptio, Brennus",
+   "replace": "regnavit et in Aegypto, Brennus",
+   "why": "[stints S121-S125] a54 a broken t, no room for ti; g79 plain Aegypto"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0237B",
+   "find": "Salvius Capetus",
+   "replace": "Silvius Capetus",
+   "why": "[stints S121-S125] a54 S.lvius, the width of an i (seen by the coordinator); g79 plain Silvius"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0237B",
+   "find": "Amulius, Romani",
+   "replace": "Amulius. Romani",
+   "why": "[stints S121-S125] a54 a plain round stop (seen by the coordinator)"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0255A",
+   "find": "quia\n<pb n=\"0255A\"/>\nipse et ostenderet",
+   "replace": "quia\n<pb n=\"0255A\"/>\nipse et ostenderei",
+   "why": "[stints S121-S125] a54 e and a short upright without a crossbar; g79 plain ei"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0259A",
+   "find": "Sed cum cum\na rectitudine",
+   "replace": "Sed cum eum\na rectitudine",
+   "why": "[stints S121-S125] g79 plain eum; a54 not decidable"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0267B",
+   "find": "misit\ncum ad Italiam",
+   "replace": "misit\neum ad Italiam",
+   "why": "[stints S121-S125] a54 remains of the bar; g79 plain eum"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0276A",
+   "find": "matris\nejus cum oculis",
+   "replace": "matris\nejus eum oculis",
+   "why": "[stints S121-S125] a54 plain eum x2; g79 plain"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0277A",
+   "find": "clevatis oculis",
+   "replace": "elevatis oculis",
+   "why": "[stints S121-S125] a54 plain e with its bar x2; g79 plain"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0276D",
+   "find": "gens Marcomire mortuo",
+   "replace": "gens Marcomiro mortuo",
+   "why": "[stints S121-S125] a54 a broken o, no bar inside x6; g79 plain Marcomiro"
   }
  ]
 }
