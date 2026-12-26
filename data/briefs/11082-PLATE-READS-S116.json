@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S116, Victorine C5, De sacramentis, chunks 0158-0163. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0579C",
+      "to": "0580D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0579",
+      "source": "b54 c0579.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "From the PARS head to the foot of both columns. Quid at 579D prints as Quia (worn d). No difference. No foot note."
+    },
+    {
+      "from": "0581A",
+      "to": "0582D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0581",
+      "source": "b54 c0581.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "ad vivificationem, temperaliter plain; 1879 temporaliter. One point: recitasse : flumina (patch). No foot note."
+    },
+    {
+      "from": "0583A",
+      "to": "0584D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0583",
+      "source": "b54 c0583.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "vero virtutis, eamdem, reducta (582D) plain; 1879 the same. No difference. No foot note."
+    },
+    {
+      "from": "0585A",
+      "to": "0586D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0585",
+      "source": "b54 c0585.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Nil etenim for our Nihil (patch), 1879 Nil too. instrumenta corporis sensus, multi plain; 1879 multis. medium with a worn u. No foot note."
+    },
+    {
+      "from": "0587A",
+      "to": "0588D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0587",
+      "source": "b54 c0587.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "ab illa tormenta, etsi plain; 1879 ad illa. No difference. No foot note."
+    },
+    {
+      "from": "0589A",
+      "to": "0590D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0589",
+      "source": "b54 c0589.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "in percipiendo, Cum enim, tunc potuerunt, electis plain; 1879 the same. No difference. No foot note."
+    },
+    {
+      "from": "0591A",
+      "to": "0592D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0591",
+      "source": "b54 c0591.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Si tamen, voluit, damnari plain; 1879 the same. Virgil: three centred italic lines, source line roman. No difference. No foot note."
+    },
+    {
+      "from": "0593A",
+      "to": "0593C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0593",
+      "source": "b54 c0593.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Christus noster plain; 1879 the same. Ink on ignis and Cur, legible. To the end of ch. V. No difference. No foot note."
+    }
+  ]
+}

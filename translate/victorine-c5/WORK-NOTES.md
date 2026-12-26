@@ -148,3 +148,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S115 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S115.md` bind** (keys, binding and loosing; sins returning; who speaks). For the harmoniser: *mereri* deserve / merit and *remunerare* recompense / reward (S114, S115) · *mirabilia* wonderful things (S98, 323A) against "wonders" (566B, the same verses). Markers CONFIRMED (568A the least sure). Wrong locators more: 566B (Ezech. for Eccli.), 568C (I Cor. II), 567B (ibid.).
+
+## After S116 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S116.md` bind** (the pains; the places; who speaks, Father by Father). *inferi* **those below** at 588C-589A only, where Hugh defines them as persons; else hell. 588C *etsi / et si* stays marked (his own restatement has *si*). 593B-C returns in 0169.
