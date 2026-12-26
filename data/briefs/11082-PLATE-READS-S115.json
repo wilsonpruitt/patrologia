@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S115, Victorine C5, De sacramentis, chunks 0152-0157. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0564C",
+      "to": "0564D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0563",
+      "source": "b54 c0563.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Lower part of 564, letter for letter. No difference. No foot note."
+    },
+    {
+      "from": "0565A",
+      "to": "0566D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0565",
+      "source": "b54 c0565.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Letter for letter. (Isai. lviii) in both printings, our file Isa. ostenderis; fuit and quod soli Deo plain. No other difference. No foot note."
+    },
+    {
+      "from": "0567A",
+      "to": "0568D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0567",
+      "source": "b54 c0567.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Letter for letter. verisimile plain in both printings. significatur; with a semicolon, praesumunt habent without a comma. No foot note."
+    },
+    {
+      "from": "0569A",
+      "to": "0570D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0569",
+      "source": "b54 c0569.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Letter for letter. afferendum, postauam, Et uti / nam (end of line, no hyphen; 1879 uti nam in mid-line) plain. consilii. a patre with a stop. No foot note."
+    },
+    {
+      "from": "0571A",
+      "to": "0572D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0571",
+      "source": "b54 c0571.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Letter for letter. afferendum twice, Si fortassis plain. A blot on imputari reum (572C), the letters legible. No foot note."
+    },
+    {
+      "from": "0573A",
+      "to": "0574D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0573",
+      "source": "b54 c0573.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Letter for letter. convenientibus, castita, his homicidium (a speck before the h), judicium judicia, quando peccati, contra illa plain. No stop after non es (574B); intendit, Dominus with a comma. The last line of each column faint but legible. No foot note."
+    },
+    {
+      "from": "0575A",
+      "to": "0576D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0575",
+      "source": "b54 c0575.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Letter for letter. in quaecunque die, impiorum via, Exech., confideri plain. No difference. No foot note."
+    },
+    {
+      "from": "0577A",
+      "to": "0578D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0577",
+      "source": "b54 c0577.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Letter for letter. A raised speck after esse potest (578C). Foot note (5), a single full-width line, as injected at 577D."
+    },
+    {
+      "from": "0579A",
+      "to": "0580B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0579",
+      "source": "b54 c0579.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at most of the marker sites only",
+      "found": "Upper part, to the end of Part 15. operatur ut utrumque utrinque operatur, corpus semel consecratam plain. A blot on iterum (580B). No difference. No foot note."
+    }
+  ]
+}

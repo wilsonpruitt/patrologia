@@ -1,0 +1,38 @@
+[
+ {
+  "col": "0565A",
+  "chunk": "0152",
+  "tei_find": "(Isa.\nLVIII)",
+  "tei_replace": "(Isai.\nLVIII)",
+  "chunk_find": "(Isa. LVIII)",
+  "chunk_replace": "(Isai. LVIII)",
+  "why": "b54, 1879 (S115)"
+ },
+ {
+  "col": "0568C",
+  "chunk": "0153",
+  "tei_find": "possint significatur,\nquasi",
+  "tei_replace": "possint significatur;\nquasi",
+  "chunk_find": "possint significatur, quasi",
+  "chunk_replace": "possint significatur; quasi",
+  "why": "b54 (S115)"
+ },
+ {
+  "col": "0568D",
+  "chunk": "0153",
+  "tei_find": "interpellare\npraesumunt, habent",
+  "tei_replace": "interpellare\npraesumunt habent",
+  "chunk_find": "interpellare praesumunt, habent",
+  "chunk_replace": "interpellare praesumunt habent",
+  "why": "b54, 1879 (S115)"
+ },
+ {
+  "col": "0574D",
+  "chunk": "0155",
+  "tei_find": "perditionem intendit. Dominus per",
+  "tei_replace": "perditionem intendit, Dominus per",
+  "chunk_find": "perditionem intendit. Dominus per",
+  "chunk_replace": "perditionem intendit, Dominus per",
+  "why": "b54 (S115)"
+ }
+]

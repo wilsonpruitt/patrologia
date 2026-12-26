@@ -145,3 +145,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S114 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S114.md` bind** S115 (sin, confession, penitence; *voluntas, facultas, opus* will, ability, work; the man who will not confess). *vultis scire* "do you wish to know". 562A Migne's brackets "man [the work]": check on the built page, as 508D. Markers CONFIRMED (563A the least sure). Wrong locators more: Matth. XIX (551B, IX), Hebr. X the first (VI).
+
+## After S115 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S115.md` bind** (keys, binding and loosing; sins returning; who speaks). For the harmoniser: *mereri* deserve / merit and *remunerare* recompense / reward (S114, S115) · *mirabilia* wonderful things (S98, 323A) against "wonders" (566B, the same verses). Markers CONFIRMED (568A the least sure). Wrong locators more: 566B (Ezech. for Eccli.), 568C (I Cor. II), 567B (ibid.).

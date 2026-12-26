@@ -1652,6 +1652,34 @@
    "find": "occasio me rendi",
    "replace": "occasio merendi",
    "why": "S114 b54 one word loosely set; 1879 merendi (S114)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0565A",
+   "find": "(Isa.\nLVIII)",
+   "replace": "(Isai.\nLVIII)",
+   "why": "S115 b54, 1879 (S115)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0568C",
+   "find": "possint significatur,\nquasi",
+   "replace": "possint significatur;\nquasi",
+   "why": "S115 b54 (S115)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0568D",
+   "find": "interpellare\npraesumunt, habent",
+   "replace": "interpellare\npraesumunt habent",
+   "why": "S115 b54, 1879 (S115)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0574D",
+   "find": "perditionem intendit. Dominus per",
+   "replace": "perditionem intendit, Dominus per",
+   "why": "S115 b54 (S115)"
   }
  ]
 }
