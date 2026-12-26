@@ -1,0 +1,13 @@
+# RUN: tier D, first run (D1 11068 + D0 11101 + D2a 90021)
+**GO: Wilson 2026-12-26 ("Yes"): *De modo dicendi* and both halves of Richard's *Book of Selections*, Opus with Sonnet for setup, 9.5-12.5M tokens, STOP LINE 14M.** Nothing deployed or pushed without asking. Short report to Wilson after part one (D0). `PLAN.md` binds. Setup brief: `SETUP-BRIEF.md`. Stints from S120 (D0, F = `translate/victorine-d0/`) and S130 (D2a, F = `translate/victorine-d2/`). At most 3 agents at once.
+
+## Log and spending (agents, M tokens)
+| setup | stints | harmonise | blind | total |
+|---|---|---|---|---|
+| | | | | |
+
+- PL 177: `patrologiaecurs105unkngoog` = **1854, first printing** (title page seen); `...28unkngoog` = 1879. PL 175: reprints only (Gallica 403 to scripts; Google captcha).
+- 90021 registered as a piece of 11052 (`data/pl-pieces.json`): ends before "LIBER QUINTUS. IN JOANNEM". 11101 has `workStatus: none`: the badge would say "First"; a partial English is recorded (VTT 3 has parts of the *Liber exceptionum*): set `badgeNew` + `badgeNote` before it is built.
+- **D1 (11068) TRANSLATED** by the coordinator, both sheets read whole on the 1854 print; one foot note recovered; `[cj:]` 3, `[sic:]` 1. Integrated. DRAFT About. Blind read RUNNING.
+- **Setup of 11101 and of 90021 RUNNING** (Sonnet).
+- Listed, not changed: live 11065 0002 "disordered love" for *dilectionem* (before the ruling).

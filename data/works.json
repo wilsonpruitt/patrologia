@@ -61755,7 +61755,7 @@
    "cpl": null,
    "translation": {
     "workStatus": "unclear",
-    "englishState": null,
+    "englishState": "ours",
     "note": "Auctor incertus (Hugo de S. Victore?), 'De modo dicendi et meditandi' (1.3K words, on manner of speaking and meditating). Uncertain attribution; no translation located.",
     "confidence": "low",
     "triageBatch": "45"
@@ -222952,6 +222952,48 @@
      "bytes": null,
      "sha256": null,
      "parentIdno": "9177"
+    }
+   ]
+  },
+  {
+   "workIdno": "90021",
+   "author": "Richardus S. Victoris",
+   "attributions": [
+    {
+     "author": "Richardus S. Victoris",
+     "authorIdno": "2350",
+     "authorYear": "1173",
+     "authorStatus": "piece",
+     "authorStatusVerified": false
+    }
+   ],
+   "words": 73200,
+   "volumes": [
+    175
+   ],
+   "colFirst": "633",
+   "colLast": "827C",
+   "cpl": null,
+   "translation": {
+    "workStatus": null,
+    "englishState": null
+   },
+   "texts": [
+    {
+     "idno": "90021",
+     "title": "Allegoriae in Vetus et Novum Testamentum (Liber exceptionum, pars secunda)",
+     "indexName": "Allegoriae in Vetus et Novum Testamentum (Liber exceptionum, pars secunda) (piece of text 11052, cols 633-827C)",
+     "words": 73200,
+     "volume": 175,
+     "colFirst": "633",
+     "colLast": "827C",
+     "pbCount": null,
+     "pbMonotonic": null,
+     "ccCode": null,
+     "tei": false,
+     "bytes": null,
+     "sha256": null,
+     "parentIdno": "11052"
     }
    ]
   }

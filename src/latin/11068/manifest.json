@@ -1,0 +1,61 @@
+{
+  "workIdno": 6028,
+  "textIdno": 11068,
+  "title": "De modo dicendi et meditandi",
+  "authors": [
+    "Auctor incertus (ex Hugone de S. Victore)"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "0877",
+  "colLast": "0880D",
+  "sourceWords": 1474,
+  "sourceNotes": 3,
+  "sourcePbMarks": 17,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 6028,
+      "textIdno": 11068,
+      "work": "De modo dicendi et meditandi",
+      "authors": [
+        "Auctor incertus (ex Hugone de S. Victore)"
+      ],
+      "series": "pl",
+      "volume": 176,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "0877",
+      "colFirst": "0877",
+      "colLast": "0880D",
+      "heads": [
+        "ADMONITIO",
+        "HUGO PARISIENSIS DE MODO DICENDI ET MEDITANDI",
+        "1.",
+        "2.",
+        "3.",
+        "4.",
+        "5.",
+        "6.",
+        "7.",
+        "8.",
+        "9.",
+        "10.",
+        "11.",
+        "12."
+      ],
+      "words": 1488,
+      "noteCount": 3,
+      "incipit": "Hunc libellum exhibuit nobis ms. codex monasterii S."
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/11068.tsv",
+    "rows": 1,
+    "injected": 1,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

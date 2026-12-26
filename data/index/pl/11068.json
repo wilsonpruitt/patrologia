@@ -1,0 +1,140 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6028,
+  "textIdno": 11068,
+  "title": "De modo dicendi et meditandi",
+  "authors": [
+    "Auctor incertus (Hugo de S. Victore?)"
+  ],
+  "authorsDisplay": [
+    "Auctor incertus (Hugo de S. Victore?)"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "877",
+  "colLast": "880d",
+  "counts": {
+    "scripture": 1,
+    "fontes": 1,
+    "heads": 14,
+    "headnotes": 1,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "1Thess.5",
+      "refDisplay": "I Thess. V",
+      "column": "877b",
+      "chunk": 0
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "S. AUGUST. lib. IV De doct. Christ., cap. 14",
+      "column": "880a",
+      "chunk": 0
+    }
+  ],
+  "heads": [
+    {
+      "la": "ADMONITIO",
+      "column": "877",
+      "chunk": 0,
+      "en": "NOTICE"
+    },
+    {
+      "la": "HUGO PARISIENSIS DE MODO DICENDI ET MEDITANDI",
+      "column": "877",
+      "chunk": 0,
+      "en": "HUGH OF PARIS ON THE MANNER OF SPEAKING AND MEDITATING"
+    },
+    {
+      "la": "1.",
+      "column": "877",
+      "chunk": 0,
+      "en": "1."
+    },
+    {
+      "la": "2.",
+      "column": "877b",
+      "chunk": 0,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "877c",
+      "chunk": 0,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "877c",
+      "chunk": 0,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "878a",
+      "chunk": 0,
+      "en": "5."
+    },
+    {
+      "la": "6.",
+      "column": "878b",
+      "chunk": 0,
+      "en": "6."
+    },
+    {
+      "la": "7.",
+      "column": "878c",
+      "chunk": 0,
+      "en": "7."
+    },
+    {
+      "la": "8.",
+      "column": "878d",
+      "chunk": 0,
+      "en": "8."
+    },
+    {
+      "la": "9.",
+      "column": "879b",
+      "chunk": 0,
+      "en": "9."
+    },
+    {
+      "la": "10.",
+      "column": "879c",
+      "chunk": 0,
+      "en": "10."
+    },
+    {
+      "la": "11.",
+      "column": "879d",
+      "chunk": 0,
+      "en": "11."
+    },
+    {
+      "la": "12.",
+      "column": "880a",
+      "chunk": 0,
+      "en": "12."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…s ditiores sunt. Nullam denique scientiam vilem teneas, quia omnis scientia bona est. Nullam, si vacat, Scripturam vel saltem legem contemnas. Si nihil lucraris, nec perdis aliquid. Apostolus enim ait",
+      "en": "…d no writing in contempt, or at least no law [cj: *legem*; read *legere*, \"do not despise at least to read any writing\"]. If thou gainest nothing, neither dost thou lose anything. For the Apostle says",
+      "column": "877b",
+      "chunk": 0
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": [
+    {
+      "raw": "(Exstat inter Prolegomena ad Hugonem, supra Operum ejus tom. I.)",
+      "column": "877",
+      "chunk": 0
+    }
+  ]
+}

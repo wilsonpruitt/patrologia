@@ -172,6 +172,20 @@
    ],
    "startAt": "<div1>\n        <head>INCIPIT LIBER QUINTUS.</head>",
    "englishState": "ours"
+  },
+  {
+   "idno": 90021,
+   "parent": 11052,
+   "cut": "div",
+   "from": "0633",
+   "to": "0827C",
+   "title": "Allegoriae in Vetus et Novum Testamentum (Liber exceptionum, pars secunda)",
+   "volume": 175,
+   "author": "Richardus S. Victoris",
+   "authorIdno": "2350",
+   "authorYear": "1173",
+   "words": 73200,
+   "endBefore": "<div2>\n          <head>LIBER QUINTUS. IN JOANNEM."
   }
  ]
 }

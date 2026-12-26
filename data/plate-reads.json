@@ -67303,6 +67303,32 @@
      "found": "crucia bit, dia olus. Table ends at 372B."
     }
    ]
+  },
+  "11068": {
+   "series": "pl",
+   "volume": 176,
+   "scan": "raw/scans/pl176-1854/bim1854v176.pdf (1854, first printing)",
+   "page_map": "PDF page = (odd column + 1)/2; corners 877/878 = p439, 879/880 = p440 read first",
+   "reads": [
+    {
+     "from": "0877",
+     "to": "0878D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "p439",
+     "source": "b54 read whole at 300 dpi in quarter-page crops, corners first",
+     "found": "Letter for letter as our Latin. Foot note (8) at 0877D, not in our file: recovered. No number printed before 'Ingenio et memoria polleat' (our file: 3.)."
+    },
+    {
+     "from": "0879A",
+     "to": "0880D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "p440",
+     "source": "b54 read whole at 300 dpi in quarter-page crops, corners first",
+     "found": "Letter for letter as our Latin."
+    }
+   ]
   }
  }
 }
