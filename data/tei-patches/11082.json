@@ -1519,6 +1519,20 @@
    "find": "et corum quae in terra",
    "replace": "et eorum quae in terra",
    "why": "S101 b54, 1879 (S101)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0391C",
+   "find": "ut\ncum ipsa quae vinceret",
+   "replace": "ut\neum ipsa quae vinceret",
+   "why": "S103 b54 enlarged: e with its bar; Werner eum (S103)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0387D",
+   "find": "obediens, fuit quia volenti",
+   "replace": "obediens fuit quia volenti",
+   "why": "S103b b54: no comma (S103)"
   }
  ]
 }

@@ -85,7 +85,7 @@ Hugh, with the reader as "thou" (*Ostende mihi, Noli pensare, tu facis*), from 3
 - **375A** *ut nihil sit; aut aliud*: the semicolon dropped. *quasi simile illi*: Werner *ille*, "as if he did something like it".
 - **375B** *sed in alio et per alia*: as printed, Werner the same.
 - ⚑ **376A** *infirmitas ... fovenda est, non ratione humana discutienda*: *discutere* here of a weakness, "dispel", because "infirmity" is the only subject. It may be loosely meant of the things believed ("not to be discussed"): so *non discutere permittimur*, 380A.
-- **376B** *insinuant*: Augustine *insinuent*, all under *docere*. The print makes it the main verb after *quod*.
+- **376B** *insinuant*: Augustine *insinuent*, all under *docere*. The print makes it the main verb after *quod*. At 376C *nec tamen eam Trinitatem natam* still hangs on *docere*, far behind: "do they teach" is put in again.
 - **376D** *pie tantum cavet*: Augustine *tamen*; *tantum ... quantum* construes, "just as far as". *sine ambitu* "without compass": Augustine *sine habitu*. *praesentem* so live 11091.
 - **377C** *illa ea essentia est quae sapientia*: Augustine *ea illi*, "for him". Construes.
 - **378A** *aequales sunt in singulis*: Augustine *singulis*, equal to the single ones. *quod tres*: "what three they are".
