@@ -198,3 +198,6 @@ Latin / English by script: 0036 4/5 · 0037 6/6 · 0038 33/27 · 0039 22/22 · 0
 ## HARMONISE R15 (H1, 2026-12-25)
 What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
 - *cast* for *missus in mare* (8:8, 0779D-0780B) · *sulfur* · *Judea* · *spurn* for *respuere* (0780B: "spit out") · *attendants* for *satellites* (0786A, as S85) · *there is adjoined* (0792D) · 6:12 and 8:1 as now in S81 (0780D, 0781A).
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0779B** `[cj:]` *crudelitatis* / *credulitatis*, and **0779C** `[cj:]` *in credulitate* / *in crudelitate*: the two words have changed places; blood is the cruelty of killing (0778D). **0781A** `[cj:]` *eisdem promissionis modum* / *eisdem modis*. **0781C** `[cj:]` *et* lost.

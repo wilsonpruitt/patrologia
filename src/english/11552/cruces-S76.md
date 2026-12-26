@@ -151,3 +151,6 @@ Latin / English by script, on lists that do not match (*nisi* "but", *ne* "lest"
 What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
 - *abiding place* for *mansio* (0693A, 0697C: "dwelling") · *resides* for *residet* (0696C: "sits") · *sacred Scripture* for *sacra Scriptura* (0688A, 0689B, 0691A: "Holy") · *subjoin* for *subjungere*, *adjoin* for *adjungere* (0685D, 0693C, 0695D, 0696A).
 - **0689B** reworded: "since what is just does not approve that divine and spiritual things are like to qualities of things so misshapen ... or that anything of these can be in those". The redundant negatives of the Latin (*non esse, nec posse*, after *non probante*) are now said once.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0690D** the marker now has *luxuriae ... gula*: the endings were exchanged; the conclusion (*gula ad luxuriam pertinere*) asks for it.

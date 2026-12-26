@@ -152,3 +152,6 @@ Latin / English by script (*foris* "without", *ne* "lest", *sine*, *nonnisi* cou
 ## HARMONISE R15 (H1, 2026-12-25)
 What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
 - *authority* for *potestas* beside *virtus* (0758C, 0759C) · *comeliness* for *decor* (0748A) · *joyousness* for *jucunditas* (0752D) · *pious* for *pia* (0752C) · *menaces* (0748C) · *fatherland* (0752D, 0757D) · *bodily abiding* (0744A).
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0746C** now a `[cj:]`: *jaspidis* has fallen out; three things are explained and need three names. **0750A** *praecepto Patris* goes with *resurrexit*: it answers the roar of the lion; Migne's comma stands late. **0758D** *intuitu fervoris*: "out of". **0759D** `[cj:]` *auditores* / *laudatores*. **0745D** *admittendam*, perhaps *admirandam*: crux only.

@@ -160,3 +160,6 @@ Latin / English by script: 0029 4/4 · 0030 4/4 · 0031 18/17 · 0032 8/8 · 003
 ## HARMONISE R15 (H1, 2026-12-25)
 What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
 - *there came* for *factum est*, *facta sunt* of earthquake, silence and thunders; *became* of sun and moon (0769B-C, 0775B-0776A, 0777C-D) · *cupidity* (0767D, 0768D: "covetousness") · *slay* (0761D, 0763D, 0764C) · *chastisement* for *animadversio* (0770A) · *joyousness* (0762D) · *fatherland* (0762D, 0774D) · *abiding place*, *habitation* (0772D) · *receive the kingdom*, Matt 25:34 (0762A). *mittere in terram* stays "send" (8:5).
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0767C** *hypocrisis* is the genitive and the devil the subject; the comma after it is the printer's. **0774C** *adhuc*: "yet further". **0768B** *defectus*: *eventus* (0769A) would serve as well as *effectus*.

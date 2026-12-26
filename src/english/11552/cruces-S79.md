@@ -152,3 +152,6 @@ Love words, § A: *diligere* 0729D, 0734A, 0735A; *amare* 0740D-0741A; *amor* 07
 What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
 - *slay* (0730A, 0730C) · *damned* for *damnandi, damnantur* (0731D, 0732A) · *wicked deed* (0732A, 0737C) · *add* for *subdere* (0731C, 0735B, 0739B, 0739C) · *there is understood* (0737A) · *the gentile world* (0736A) · *Judea* · Matt 25:34 "Come, you blessed of my Father" (0732B).
 - **0738B** *In isto nullam justitiae laudem*: "In this man there is no praise of justice"; a verb is supplied.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0734C** `[cj:]` *quidem* / *quidam*.

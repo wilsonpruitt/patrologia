@@ -150,3 +150,6 @@ Latin / English by script (*nisi* "but" and the like not counted on both sides):
 What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
 - *threat* for *comminatio* (0707B, 0708A) · *menaces* for *minae* (0699A) · *enlighten* for *illustrare* (0707B) · *wrath* for *iratum* (0700D) · *fatherland* for *patria* (0703B) · *sacred Scripture* (0709D) · 0700B "whatsoever he wills".
 - **0704B** *quo angelus*: "or on the day on which".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0699A** order. **0703C** `[cj:]` *arca* / *arce*. **0707A** `[cj:]` *quantum* / *quoniam*. **0708D** *ut* of result, as in the sentence before. **0703B** *patienter inviolabilem*, perhaps *patientiae*: crux only.

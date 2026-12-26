@@ -173,3 +173,6 @@ Love words, § A: *diligere* 0717C, 0725C, 0727A; *amare* 0724C, 0727A, 0727C; *
 ## HARMONISE R15 (H1, 2026-12-25)
 What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
 - *slay* for *occidere* (2:13, 0721C, 0723A) · *bridle* for *refrenare* (0714D, 0715D, 0722C: "curb") · *wicked deed* for *scelus* (0725A, 0726C: "crime") · *there is added* for *subditur* (0715A, 0715C, 0715D, 0719D, 0722C, 0723D) · *aptly* for *apte* (0715D, 0720A: "fitly") · *there is understood* for *subauditur* (0727D) · *as if he said* (0713C, 0717C) · *sacred Scripture* (0725B).
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0722A** *Talem* goes with *Filium hominis*. **0723A** `[cj:]` *solidum* / *solum*: Antipas is his companion. **0728A** *tribuit* understood from the sentence before. **0716B** *quidem*, probably *quidam*: crux only.
