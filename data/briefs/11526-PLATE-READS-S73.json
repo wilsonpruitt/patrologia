@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S73, C3 Adnotationes mysticae in Psalmos, chunks 0030-0035. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, through their OCR: u0196 aligned with our whole range by script, all three at every marked word.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c3/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c3/u0196, g104, cur (OCR in sweep-data)",
+  "page_map": "translate/victorine-c3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0353A",
+      "to": "0354D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0353",
+      "source": "s262 c0353.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Below the head ADNOTATIO IN PSALMUM CXVIII. only; above it is S72's. diductis, tardante, pluerent, aruerant, infusionis, diducitur, singulum, stolide, lugetur, oritur, diducentis, irriganda, eminentiora, prophetae (F395-F409) plain. Migne's: memoris, hunc parva (0354D). Our file agrees. No foot note."
+    },
+    {
+      "from": "0355A",
+      "to": "0356D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0355",
+      "source": "s262 c0355.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Migne's: ad summa dicitur (0355D), figentem, quemamodum (0356D). Our file agrees. No foot note."
+    },
+    {
+      "from": "0357A",
+      "to": "0358D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0357",
+      "source": "s262 c0357.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Migne's: diaboli, legem (0357C), custodiunt (0358C), angelus, Rom. XVIII (0358D). Our file agrees. No foot note."
+    },
+    {
+      "from": "0359A",
+      "to": "0360D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0359",
+      "source": "s262 c0359.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Right margin of 0360 smeared; the line ends read beside the OCR of u0196, which agrees. Migne's: ratio cum (0360A; u0196 eum), Psal. I (0360B), circumpectionis (0360D). Our file agrees. No foot note."
+    },
+    {
+      "from": "0361A",
+      "to": "0362D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0361",
+      "source": "s262 c0361.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Migne's: forte accipiat (0361D, enlarged). Our file agrees. No foot note."
+    },
+    {
+      "from": "0363A",
+      "to": "0364D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0363",
+      "source": "s262 c0363.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Right margin of 0364 smeared; the line ends read beside the OCR of u0196, which agrees. Migne's: no stop after universa vanitas (0364A), alterius (0364C), tali aliquid (0364D). Our file agrees. No foot note."
+    },
+    {
+      "from": "0365A",
+      "to": "0366D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0365",
+      "source": "s262 c0365.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Migne's: hoc isti (0365D, enlarged), non gustandum (0366D). Our file agrees. No foot note."
+    },
+    {
+      "from": "0367A",
+      "to": "0368D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0367",
+      "source": "s262 c0367.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Migne's: timor elationis (0368B, enlarged), Rom. XVIII (0367D). Our file agrees. No foot note."
+    },
+    {
+      "from": "0369A",
+      "to": "0370B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0369",
+      "source": "s262 c0369.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+      "found": "Above the head ADNOTATIO IN PSALMUM CXXXVIII. only; below it is S74's (looked at for the flags). perflant (0370B, enlarged) against our perfiant: pending patch. quomodo. et plain. No foot note."
+    }
+  ]
+}
