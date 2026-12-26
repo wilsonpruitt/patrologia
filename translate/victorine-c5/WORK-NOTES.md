@@ -11,7 +11,7 @@ Voice: Hugh in English here: `src/english/11084/0004.md`, `src/english/11090/000
 | **the definition (317D)** | "A sacrament is a bodily or material element set forth outwardly to the senses, representing by likeness, signifying by institution, and containing by sanctification, some invisible and spiritual grace." | the pilot tries it on the Latin and fixes it word for word; then it never varies |
 | *similitudo · institutio · sanctificatio* | likeness · institution · sanctification | |
 | *repraesentare · significare · continere · conferre* | represent · signify · contain · confer | |
-| *opus conditionis · opus restaurationis · conditio · creatio · reparatio, reparare* | work of creation · work of restoration · creation (condition, of a state) · creating · reparation, restore | 183B: "the work of creation is the creating of the world" |
+| *opus conditionis · opus restaurationis · conditio · creatio (see "After S98") · reparatio, reparare* | work of creation · work of restoration · creation (condition, of a state) · creating · reparation, restore | 183B: "the work of creation is the creating of the world" |
 | *causae primordiales* | primordial causes | |
 | *voluntas · beneplacitum · signum beneplaciti · operatio, permissio, praeceptio, prohibitio* | will · good pleasure · sign of the good pleasure · working, permission, precept, prohibition | *velle* will, *velle esse* will to be, *nolle* will not, *non velle* not will |
 | *potentia, sapientia, bonitas (benignitas) · potestas* | power, wisdom, goodness (kindness) · authority beside *potentia*, else power | 0216, 0228 settle: say how |
@@ -41,3 +41,14 @@ Voice: Hugh in English here: `src/english/11084/0004.md`, `src/english/11090/000
 
 ## Who owns what
 `STINTS.tsv`, last column. The pilot = S98 (I.8-9) and S108 (II.8-9); S89 may run beside them for the voice. All later stints read the pilot's tables.
+
+## After S98, the pilot (coordinator, 2026-12-26): binds every stint
+I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5 at the head of `src/english/11082/cruces-S98.md` bind** (heads; the definition and its three parts; terms; who speaks). Read chunks 0054-0056 in English for the voice.
+- **The definition, final:** "a sacrament is a bodily or material element set forth outwardly to the senses, representing by likeness, and signifying by institution, and containing by sanctification, some invisible and spiritual grace". Short form (319A) without the two "and".
+- RULED: *dispensatio* dispensation, *dispensator* dispenser · *remedium* remedy, *medicamentum* medicament, *medicina* medicine, *antidotum* antidote · *observantia* observance · *clausula* section in the preface, "close" at 204C · *creatio* **creation**, "creating" only for the act (183B, 322B) · *foris / intus* outwardly / inwardly · *deficere / proficere* fail / advance · *pietas* tenderness, of God · *contemnere* hold in contempt · *articulus necessitatis* the strait of necessity · *debitum* what is due (of power and merit), debt (in marriage).
+- *indulgentia*: **indulgence** where a thing is granted or allowed (orders, marriage, law: 317-318, 421-422, II.11-12, 1 Cor 7:6); **pardon** where sins are forgiven (II.13-15).
+- *velle*: "will" wherever will is in question; "wish" in the bare formula (*volentibus tractare*, *si quis vult scire*).
+- Markers of S98 all CONFIRMED (318B *eruditione* / *conditione* too: the three that follow show it; 317B the weakest). 316A: the full stop dropped, crux: YES. 325D crux only.
+- **Expect ten sense-changing misprints in a stint of this size, not six:** *sensuum / sexuum*, *mortalitatem / immortalitatem*, *invisibilia / visibilia*. Ask of each sentence whether it says what the next one takes for granted.
+- Punctuation is the print's (style § 8): its semicolons before a main verb stay; a stop that changes who does what is dropped with a crux.
+- Locators: 323A (Psal. LXXI) is Ps 135:4, not in the census: test every locator yourself.

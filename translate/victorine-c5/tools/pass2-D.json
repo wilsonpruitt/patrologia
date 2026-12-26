@@ -1,0 +1,101 @@
+[
+ {
+  "col": "0363A",
+  "chunk": "0073",
+  "tei_find": "peccalo erant:",
+  "tei_replace": "peccato erant:",
+  "chunk_find": "pro peccalo erant:",
+  "chunk_replace": "pro peccato erant:",
+  "why": "b54 sheet 363, col 363A line 6 (enlarged x3): \"peccato erant : alia pro delicto\": t, same sort as the t of erant beside it; ours peccalo is a non-word."
+ },
+ {
+  "col": "0366C",
+  "chunk": "0075",
+  "tei_find": "vel tlara.",
+  "tei_replace": "vel tiara.",
+  "chunk_find": "vel tlara.",
+  "chunk_replace": "vel tiara.",
+  "why": "b54 sheet 365, col 366C head CAP. VIII (enlarged x4): \"vel tiara.\" t-i-a-r-a (i with its dot, joined to the t); ours tlara is a non-word."
+ },
+ {
+  "col": "0366C",
+  "chunk": "0075",
+  "tei_find": "De bacuio episcopi",
+  "tei_replace": "De baculo episcopi",
+  "chunk_find": "De bacuio episcopi",
+  "chunk_replace": "De baculo episcopi",
+  "why": "b54 sheet 365, col 366C head CAP. XV (enlarged x4): \"De bacuıo\": the fifth letter is a short stroke at x-height WITHOUT a dot (the i of episcopi beside it has its dot), a worn or short-set l; sixth letter o. Reprint u176 OCR reads baculo. Moderate confidence: letter remains fit l, not i."
+ },
+ {
+  "col": "0399C",
+  "chunk": "0087",
+  "tei_find": "<hi>Deus, Deus meus, ut quid dereliquisti me?",
+  "tei_replace": "<hi>Deus, Deus meus, utquid dereliquisti me?",
+  "chunk_find": "*Deus, Deus meus, ut quid dereliquisti me?",
+  "chunk_replace": "*Deus, Deus meus, utquid dereliquisti me?",
+  "why": "b54 sheet 399, col 399C (enlarged x2.2): italic \"Deus, Deus meus, utquid dereliquisti me?\" set as ONE word, no space, as the three later occurrences in 399D (which ours has as utquid); ours has ut quid in two words."
+ },
+ {
+  "col": "0412A",
+  "chunk": "0090",
+  "tei_find": "mediatore egnit homo",
+  "tei_replace": "mediatore eguit homo",
+  "chunk_find": "mediatore egnit homo",
+  "chunk_replace": "mediatore eguit homo",
+  "why": "b54 sheet 411, col 412A (enlarged x10): \"In hoc ergo mediatore eguit homo ad Deum\": the fifth letter is an open-topped u, not n; ours egnit is a non-word."
+ },
+ {
+  "col": "0422C",
+  "chunk": "0095",
+  "tei_find": "Novo Testamento Nazaraos",
+  "tei_replace": "Novo Testamento Nazaraeos",
+  "chunk_find": "Novo Testamento Nazaraos",
+  "chunk_replace": "Novo Testamento Nazaraeos",
+  "why": "b54 sheet 421, col 422C (enlarged x6): \"Nazaræos\": after the r the plate has a worn two-piece sign (a dot and a short stroke), the remains of the ae ligature, not a plain a; the same word is set Nazaraeis / Nazaraei with ae earlier in the passage (ours), and the 1879 reprint OCR reads Nazarcos (its c = ae ligature as in its Nazarcis for Nazaraeis). Ours Nazaraos is a non-word. Moderate confidence (worn)."
+ },
+ {
+  "col": "0430B",
+  "chunk": "0098",
+  "tei_find": "praedicta officio et ordines",
+  "tei_replace": "praedicta officia et ordines",
+  "chunk_find": "praedicta officio et ordines",
+  "chunk_replace": "praedicta officia et ordines",
+  "why": "b54 sheet 429, col 430B (line 7 from B start, \"Ipse praedicta officia et ordines ecclesiasticos\"), enlarged x4: after the f-f-i-c-i the last letter is an a with its closed bowl and straight right stem, same a as in praedicta beside it; not an o. The word closes with -ia, not -io."
+ },
+ {
+  "col": "0432B",
+  "chunk": "0099",
+  "tei_find": "<hi>Quo aetate ordinandi",
+  "tei_replace": "<hi>Qua aetate ordinandi",
+  "chunk_find": "## CAP. XXI. *Quo aetate ordinandi",
+  "chunk_replace": "## CAP. XXI. *Qua aetate ordinandi",
+  "why": "b54 sheet 431, col 432B, head CAP. XXI (italic), enlarged x12: Q-u-a, the third letter has a closed bowl and right stem like the a of aetate, not an o. (Chunk front-matter heads: list and manifest.json repeat Quo; regenerate with the chunker.)"
+ },
+ {
+  "col": "0434D",
+  "chunk": "0100",
+  "tei_find": "incedere, ut intratum",
+  "tei_replace": "incedere, ut intraturi",
+  "chunk_find": "incedere, ut intratum",
+  "chunk_replace": "incedere, ut intraturi",
+  "why": "b54 sheet 433, col 434D last line, enlarged x10: \"ut intraturi\": after t-u there is r and then an i with its dot above (the right-hand dot over the last letter), the last letter slightly smudged; not m. The u-m of ours has no r and no dot. The next col 435A begins \"ad sancta\" so the sense runs on."
+ },
+ {
+  "col": "0440B",
+  "chunk": "0102",
+  "tei_find": "meum intende, Domine,\nad adjuvandum",
+  "tei_replace": "meum intende. Domine,\nad adjuvandum",
+  "chunk_find": "meum intende, Domine, ad adjuvandum",
+  "chunk_replace": "meum intende. Domine, ad adjuvandum",
+  "why": "b54 sheet 439, col 440B (italic quotation, Psal. LXIX), enlarged x10: after \"intende\" a full stop (round dot at the baseline) and then a capital D of \"Domine,\" with a comma after it; not a comma after intende. Set so in the print."
+ },
+ {
+  "col": "0441B",
+  "chunk": "0103",
+  "tei_find": "pacem domni imprecatur",
+  "tei_replace": "pacem domui imprecatur",
+  "chunk_find": "pacem domni imprecatur",
+  "chunk_replace": "pacem domui imprecatur",
+  "why": "b54 sheet 441, col 441B (\"Pontifex ecclesiam ingrediens pacem domui imprecatur\"), enlarged x8: d-o-m then a u-shaped letter and an i (the fourth letter is open at the top like the u of imprecatur and of Christus nearby, not a closed arch n), so domui; the same phrase is the quotation Pax huic domui two columns back. Ours domni is a non-word."
+ }
+]

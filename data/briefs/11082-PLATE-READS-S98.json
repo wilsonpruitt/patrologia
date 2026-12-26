@@ -1,0 +1,100 @@
+{
+  "_note": "Stint S98 (pilot), Victorine C5, De sacramentis, chunks 0051-0058. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0310D",
+      "to": "0310D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0309",
+      "source": "b54 c0309.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0309.png in strips at the doubtful places only, and by OCR",
+      "found": "Right column from CAP. VIII to the foot, letter for letter. The rest of the page is S97's."
+    },
+    {
+      "from": "0311A",
+      "to": "0312D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0311",
+      "source": "b54 c0311.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0311.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter with our file. 311C secundum merito sua plain (1879 merita). 312D ends Vel / 313A homines potius homines. No foot note."
+    },
+    {
+      "from": "0313A",
+      "to": "0314D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0313",
+      "source": "b54 c0313.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0313.png in strips at the doubtful places only, and by OCR",
+      "found": "One difference: 313B Judaei; (ours a comma), pending. diligunt, populi, Dei, ante feruntur, babentia plain, all also in 1879. No foot note."
+    },
+    {
+      "from": "0315A",
+      "to": "0316D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0315",
+      "source": "b54 c0315.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0315.png in strips at the doubtful places only, and by OCR",
+      "found": "Many worn sorts. Pending: 315A no comma after conjugio; 315D alia, subjectum, E quibus. etiosa, sensuum, damnationis plain in both printings; 316A full stop after virum plain. No foot note."
+    },
+    {
+      "from": "0317A",
+      "to": "0318D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0317",
+      "source": "b54 c0317.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0317.png in strips at the doubtful places only, and by OCR",
+      "found": "Upper band and Part IX. materiate read at x4: t; 1879 materiale. contiueat turned n; 1879 contineat. praecipitur, potuerunt, eruditione plain in both printings. No stop after vadunt. No foot note."
+    },
+    {
+      "from": "0319A",
+      "to": "0320D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0319",
+      "source": "b54 c0319.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0319.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. inter se Deum, invisibilia sacramenta plain in both printings. 320A a blank of about four letters after Hoc; round stop after despiciunt. No foot note."
+    },
+    {
+      "from": "0321A",
+      "to": "0322D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0321",
+      "source": "b54 c0321.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0321.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. prostati, excercitationis plain in both printings. No foot note."
+    },
+    {
+      "from": "0323A",
+      "to": "0324D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0323",
+      "source": "b54 c0323.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0323.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. resugeret, qui quidquid in both printings; etsi one word on b54, et si in 1879. Locators Psal. LXXI, Eccli. XXXI as our file. No foot note."
+    },
+    {
+      "from": "0325A",
+      "to": "0326D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0325",
+      "source": "b54 c0325.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0325.png in strips at the doubtful places only, and by OCR",
+      "found": "One difference: 325B est; (ours a comma), pending. specimen, vitutem, praecipienten, mortalitatem, veneramur, et invisibilem, inveniantur plain in both printings; portingere worn on b54, plain in 1879. No foot note."
+    },
+    {
+      "from": "0327A",
+      "to": "0328B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0327",
+      "source": "b54 c0327.png read by eye in half-column crops at native size, both columns, corners and last lines; u176 c0327.png in strips at the doubtful places only, and by OCR",
+      "found": "To the end of Part IX, letter for letter. pertractis in both printings. No foot note. The page from PARS DECIMA is S99's."
+    }
+  ]
+}

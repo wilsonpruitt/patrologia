@@ -1,0 +1,146 @@
+[
+ {
+  "col": "0467D",
+  "chunk": "0113",
+  "tei_find": "causa tertii; tertio vero virtus",
+  "tei_replace": "causa tertii; in tertio vero virtus",
+  "chunk_find": "causa tertii; tertio vero virtus",
+  "chunk_replace": "causa tertii; in tertio vero virtus",
+  "why": "b54 sheet 467, col 467D (left column, line 7 of the D section, enlarged x2.2): \"in secundo autem causa tertii; in tertio vero virtus\": the plate has IN before tertio (parallel with in primo / in secundo); ours lost the word."
+ },
+ {
+  "col": "0468B",
+  "chunk": "0113",
+  "tei_find": "et vini nihilum redactam",
+  "tei_replace": "et vini in nihilum redactam",
+  "chunk_find": "et vini nihilum redactam",
+  "chunk_replace": "et vini in nihilum redactam",
+  "why": "b54 sheet 467, col 468B (right column, enlarged x2.2): line \"Nec ipsam substantiam panis et vini in nihilum re-|dactam\": IN stands between vini and nihilum on the plate; ours lost it."
+ },
+ {
+  "col": "0468B",
+  "chunk": "0113",
+  "tei_find": "quia eoepit esse aliud",
+  "tei_replace": "quia coepit esse aliud",
+  "chunk_find": "quia eoepit esse aliud",
+  "chunk_replace": "quia coepit esse aliud",
+  "why": "b54 sheet 467, col 468B (enlarged x2.2): \"quia cœpit esse aliud quod non fuit\": the ligature oe, first letter c (round, open to the right), not e; the same word two lines later in ours is coepit."
+ },
+ {
+  "col": "0470A",
+  "chunk": "0114",
+  "tei_find": "corpore Christi indigne videntur secundum",
+  "tei_replace": "corpore Christi indigna videntur secundum",
+  "chunk_find": "## CAP. XII. *Quod ea quae in corpore Christi indigne videntur",
+  "chunk_replace": "## CAP. XII. *Quod ea quae in corpore Christi indigna videntur",
+  "why": "b54 sheet 469, head CAP. XII at the top of col 470A (enlarged x2.2): \"Quod ea quae in corpore Christi indigna videntur secundum speciem solam fiunt\": the last letter is a (blotted but a round bowl with its tail, the same a as in quae two words before); agrees with the grammar (ea quae... indigna). Ours indigne."
+ },
+ {
+  "col": "0470A",
+  "chunk": "0114",
+  "tei_find": "corpore Christi indigne videntur secundum",
+  "tei_replace": "corpore Christi indigna videntur secundum",
+  "chunk_find": "\"CAP. XII. *Quod ea quae in corpore Christi indigne videntur",
+  "chunk_replace": "\"CAP. XII. *Quod ea quae in corpore Christi indigna videntur",
+  "why": "SAME head, in the chunk front-matter heads: line of 0114 (second row only for that line; tei_find identical to the row above, apply once). b54 sheet 469, head CAP. XII at the top of col 470A (enlarged x2.2): \"Quod ea quae in corpore Christi indigna videntur secundum speciem solam fiunt\": the last letter is a (blotted but a round bowl with its tail, the same a as in quae two words before); agrees with the grammar (ea quae... indigna). Ours indigne."
+ },
+ {
+  "col": "0480B",
+  "chunk": "0118",
+  "tei_find": "De eo quod sota corporalia venduntur",
+  "tei_replace": "De eo quod sola corporalia venduntur",
+  "chunk_find": "## CAP. V. *De eo quod sota corporalia venduntur",
+  "chunk_replace": "## CAP. V. *De eo quod sola corporalia venduntur",
+  "why": "b54 sheet 479, head CAP. V at the top of 480C (right column, enlarged x3): \"De eo quod sola corporalia venduntur.\" Bold italic, heavily inked; the fourth word is s-o-l-a, its l a plain italic stem of the same shape as the l of corporalia in the same line (no crossbar, so not t); the reprint prints sola; sense needs sola. Ours sota."
+ },
+ {
+  "col": "0480B",
+  "chunk": "0118",
+  "tei_find": "De eo quod sota corporalia venduntur",
+  "tei_replace": "De eo quod sola corporalia venduntur",
+  "chunk_find": "\"CAP. V. *De eo quod sota corporalia venduntur",
+  "chunk_replace": "\"CAP. V. *De eo quod sola corporalia venduntur",
+  "why": "SAME head in the front-matter heads: line of its chunk (tei_find identical to the row above; apply once). b54 sheet 479, head CAP. V at the top of 480C (right column, enlarged x3): \"De eo quod sola corporalia venduntur.\" Bold italic, heavily inked; the fourth word is s-o-l-a, its l a plain italic stem of the same shape as the l of corporalia in the same line (no crossbar, so not t); the reprint prints sola; sense needs sola. Ours sota."
+ },
+ {
+  "col": "0481C",
+  "chunk": "0119",
+  "tei_find": "innuit <note>(I Cor. I)</note>. ubi virum",
+  "tei_replace": "innuit <note>(I Cor. I)</note>, ubi virum",
+  "chunk_find": "innuit [n: (I Cor. I)]. ubi virum",
+  "chunk_replace": "innuit [n: (I Cor. I)], ubi virum",
+  "why": "b54 sheet 481, col 481C (left column, line \"Apostolus innuit (I Cor. i), ubi virum imaginem Dei\", enlarged x2.6): a COMMA after the closing parenthesis, then ubi; ours has a full stop (and lower-case ubi after it)."
+ },
+ {
+  "col": "0485A",
+  "chunk": "0120",
+  "tei_find": "illud est, cujus-consensus",
+  "tei_replace": "illud est, cujus consensus",
+  "chunk_find": "illud est, cujus-consensus",
+  "chunk_replace": "illud est, cujus consensus",
+  "why": "b54 sheet 485, col 485A (left column, line 3-4, enlarged x2.4): line ends \"Ergo aliud illud est, cu-\" and the next begins \"jus consensus inter masculum et feminam conjugium\": the hyphen is the plate's line-end hyphen, no hyphen inside the word; ours joined it as cujus-consensus."
+ },
+ {
+  "col": "0486A",
+  "chunk": "0121",
+  "tei_find": "usque ad tompus",
+  "tei_replace": "usque ad tempus",
+  "chunk_find": "usque ad tompus complacitum",
+  "chunk_replace": "usque ad tempus complacitum",
+  "why": "b54 sheet 485, col 486A (right column, line 2, enlarged x2.4): line ends \"usque ad tem-\" and the next begins \"pus complacitum\"; the letters tem- are run together in a heavy blot (t, a round letter, m; the second cannot be told from e or o by shape). Plate worn there; reprint reads tempus; ours tompus is no word, tempus is the only reading the blot allows."
+ },
+ {
+  "col": "0502D",
+  "chunk": "0125",
+  "tei_find": "sicut superius,\ndiximus, quod",
+  "tei_replace": "sicut superius\ndiximus, quod",
+  "chunk_find": "sicut superius, diximus, quod",
+  "chunk_replace": "sicut superius diximus, quod",
+  "why": "b54 502D (sheet 501 right col, line 4-5): \"certum est, sicut superius\" ends the line with NO comma; next line \"diximus, quod ea quae\" (x4 enlarged, right of \"superius\" is clear paper). Ours had a stray comma after superius."
+ },
+ {
+  "col": "0509D",
+  "chunk": "0128",
+  "tei_find": "dum fidem fugium,",
+  "tei_replace": "dum fidem fugiunt,",
+  "chunk_find": "dum fidem fugium,",
+  "chunk_replace": "dum fidem fugiunt,",
+  "why": "b54 509D (sheet 509 right col, line \"rum dum fidem fugiunt, quia continentes esse vel\"): plate letters f-u-g-i-u-n-t (final n then t); ours had -ium. Reprint u176 also fugiunt."
+ },
+ {
+  "col": "0515C",
+  "chunk": "0130",
+  "tei_find": "ad religionem. Christianitatis",
+  "tei_replace": "ad religionem Christianitatis",
+  "chunk_find": "ad religionem. Christianitatis",
+  "chunk_replace": "ad religionem Christianitatis",
+  "why": "b54 515C (sheet 515 left col, \"dum eos ad religionem Christianitatis divina gratia\", x3): no stop after religionem, same line, clear paper between the words. Ours had a stray full stop."
+ },
+ {
+  "col": "0516A",
+  "chunk": "0130",
+  "tei_find": "Responsio Gregorii ad Augustinum. (Cap. 37.</hi> </emph>",
+  "tei_replace": "Responsio Gregorii ad Augustinum.</hi> </emph> (Cap. 37.",
+  "chunk_find": "*Responsio Gregorii ad Augustinum. (Cap. 37.*",
+  "chunk_replace": "*Responsio Gregorii ad Augustinum.* (Cap. 37.",
+  "why": "b54 516A (sheet 515 right col, x3): italic ends at \"Augustinum.\"; \"(Cap. 37.\" is upright roman (round parens, roman digits). Ours had the italic running on over the roman bracket. The plate prints no closing paren after 37 (kept, PLATE)."
+ },
+ {
+  "col": "0527B",
+  "chunk": "0135",
+  "tei_find": "vel comprehenditur vel liguratur,",
+  "tei_replace": "vel comprehenditur vel figuratur,",
+  "chunk_find": "vel comprehenditur vel liguratur,",
+  "chunk_replace": "vel comprehenditur vel figuratur,",
+  "why": "b54 527B (sheet 527 left col, line \"lestia vel comprehenditur vel figuratur, in quibus\", x10): first letter is a stem with a small hook at the top and no visible crossbar (worn f, not l); then i-g-u-r-a-t-u-r. Sense needs figuratur; reprint OCR also figaratur. Plate worn at that letter."
+ },
+ {
+  "col": "0528C",
+  "chunk": "0136",
+  "tei_find": "Necdum tamen perfactio\n",
+  "tei_replace": "Necdum tamen perfectio\n",
+  "chunk_find": "Necdum tamen perfactio est",
+  "chunk_replace": "Necdum tamen perfectio est",
+  "why": "b54 528C (sheet 527 right col, \"per-|f?ctio est\", x6): second letter of the line-start syllable is ink-worn to two specks (reads as a broken e, not a closed a); reprint perfectio; ours perfactio is a nonsense form. Plate worn."
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "col": "0313B",
+  "chunk": "0051",
+  "tei_find": "in secundo\ngenere, Judaei, in tertio genere",
+  "tei_replace": "in secundo\ngenere, Judaei; in tertio genere",
+  "chunk_find": "in secundo genere, Judaei, in tertio genere",
+  "chunk_replace": "in secundo genere, Judaei; in tertio genere",
+  "why": "b54 and the 1879 reprint, enlarged (stint S98)"
+ },
+ {
+  "col": "0315A",
+  "chunk": "0053",
+  "tei_find": "sacramentum, in\nconjugio, alterius societatis, sacramentum",
+  "tei_replace": "sacramentum, in\nconjugio alterius societatis, sacramentum",
+  "chunk_find": "sacramentum, in conjugio, alterius societatis, sacramentum",
+  "chunk_replace": "sacramentum, in conjugio alterius societatis, sacramentum",
+  "why": "b54 and the 1879 reprint, enlarged (stint S98)"
+ },
+ {
+  "col": "0315D",
+  "chunk": "0053",
+  "tei_find": "Post haec\nal a quaedam ratio",
+  "tei_replace": "Post haec alia quaedam ratio",
+  "chunk_find": "Post haec al a quaedam ratio",
+  "chunk_replace": "Post haec alia quaedam ratio",
+  "why": "b54 and the 1879 reprint, enlarged (stint S98)"
+ },
+ {
+  "col": "0315D",
+  "chunk": "0053",
+  "tei_find": "et in caeteris duobus\nsubjeetum",
+  "tei_replace": "et in caeteris duobus\nsubjectum",
+  "chunk_find": "et in caeteris duobus subjeetum",
+  "chunk_replace": "et in caeteris duobus subjectum",
+  "why": "b54 and the 1879 reprint, enlarged (stint S98)"
+ },
+ {
+  "col": "0315D",
+  "chunk": "0053",
+  "tei_find": "Equibus prima, scilicet ratio",
+  "tei_replace": "E quibus prima, scilicet ratio",
+  "chunk_find": "Equibus prima, scilicet ratio",
+  "chunk_replace": "E quibus prima, scilicet ratio",
+  "why": "b54 and the 1879 reprint, enlarged (stint S98)"
+ },
+ {
+  "col": "0325B",
+  "chunk": "0057",
+  "tei_find": "dispensationis\nest, susceptio vero",
+  "tei_replace": "dispensationis\nest; susceptio vero",
+  "chunk_find": "dispensationis est, susceptio vero",
+  "chunk_replace": "dispensationis est; susceptio vero",
+  "why": "b54 and the 1879 reprint, enlarged (stint S98)"
+ }
+]

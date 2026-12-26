@@ -1029,6 +1029,48 @@
    "find": "excludit vel sicut diximus",
    "replace": "excludit vel, sicut diximus",
    "why": "COORD1 b54 prints a comma after vel (coordinator, enlarged)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0313B",
+   "find": "in secundo\ngenere, Judaei, in tertio genere",
+   "replace": "in secundo\ngenere, Judaei; in tertio genere",
+   "why": "S98 b54 and the 1879 reprint, enlarged (stint S98)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0315A",
+   "find": "sacramentum, in\nconjugio, alterius societatis, sacramentum",
+   "replace": "sacramentum, in\nconjugio alterius societatis, sacramentum",
+   "why": "S98 b54 and the 1879 reprint, enlarged (stint S98)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0315D",
+   "find": "Post haec\nal a quaedam ratio",
+   "replace": "Post haec alia quaedam ratio",
+   "why": "S98 b54 and the 1879 reprint, enlarged (stint S98)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0315D",
+   "find": "et in caeteris duobus\nsubjeetum",
+   "replace": "et in caeteris duobus\nsubjectum",
+   "why": "S98 b54 and the 1879 reprint, enlarged (stint S98)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0315D",
+   "find": "Equibus prima, scilicet ratio",
+   "replace": "E quibus prima, scilicet ratio",
+   "why": "S98 b54 and the 1879 reprint, enlarged (stint S98)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0325B",
+   "find": "dispensationis\nest, susceptio vero",
+   "replace": "dispensationis\nest; susceptio vero",
+   "why": "S98 b54 and the 1879 reprint, enlarged (stint S98)"
   }
  ]
 }

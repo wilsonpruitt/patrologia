@@ -1,0 +1,32 @@
+# PASS-LOG-D (11082, reader D, cols 399-466 and 363-372, 2026-12-26). Sheet = b54 c<odd>.png (two columns); read in 4 crops per sheet (each column in halves, about 800 x 1300 px at native size), doubtful places enlarged x3 to x14; the OCR-flag rows of the sheet looked at against the same lines.
+## Part 1, prologue of Book II to the start of Part One (cols 363-372)
+- c0363 (363/364): read, both columns and the full-width blocks (Explicit liber primus, INCIPIT PROLOGUS, LIBRI SECUNDI PARTES XVIII, 18 items). 1 patch: 363A "peccalo erant" -> peccato (plate peccato, t like the t of erant beside it). Prologue word for word with ours, stops included.
+- c0365 (365/366): read (TABULA LIBRI SECUNDI, parts 1-6, both columns). 2 patches: 366C "vel tlara" -> tiara; 366C "bacuio" -> baculo (the fifth letter is a dotless x-height stroke, worn l; the i of episcopi beside it has its dot; reprint OCR baculo). "CAP. I De dedicatione" (365 right, V part): plate has a gap and no clear stop after I, kept. 370A heading CAPITULA SEXTAE DECIMAE: see 369.
+- c0367 (367/368): read. No patch. Every list item agrees.
+- c0369 (369/370): read. No patch. 369 left bottom: the plate prints CAPITULA SEXTAE DECIMAE PARTIS at the foot of the LEFT column (369D); ours has it after the [0370A] anchor (anchor placement, not patched). 370 right: lines 370-XXIII at the foot are damaged on the plate ("Quod Deus conscientia n.s.., .este", XXII "judici.m"); ours reads nostra, teste / judicium; PLATE damage, flagged. The chunk head "TABULA LIBRI SECUNDI. (cont.)" at 369C is the chunker's, not printed.
+- c0371 (371/372): read, top table (cols 371-372 AB), the full-width INCIPIT LIBER SECUNDUS / PARS PRIMA / CAP. PRIMUM block and the body CD of both columns. No patch. PLATE: "crucia / bit" at the line end of CAP. V of Part 18 (371A) has no hyphen on the plate (ours "crucia bit", as printed); "dia olus" (CAP. XI) and "INCARTIONE" printed so.
+## Part 2, cols 399-466
+- c0399 (399/400): read. 1 patch: 399C "ut quid dereliquisti me?" (italic, first of four) -> utquid, one word on the plate as in the three later ones. Rest agrees.
+- c0401 (401/402): read. No patch. PLATE: 402C "in tote est ipsa pars" (plate letter after t-o-t is a round e-like sign, reprint prints tote too; ours tote).
+- c0403 (403/404): read. No patch. PLATE: 403A "divi- / dia pars homo" (dividia for dimidia, printed so; line above has dimidia); 404D "noluisse voraciter dicitur": second letter a clogged round blob with a vertical sliver, fits o better than e; both OCRs and the reprint read veraciter; ours voraciter kept, flagged for the translator (sense wants veraciter).
+- c0405 (405/406): read. No patch. Thin faint print, every line legible.
+- c0407 (407/408): read. No patch.
+- c0409 (409/410): read. No patch. PLATE: 409B "componuntnr" (u printed as n, enlarged x10; reprint componuntur).
+- c0411 (411/412): read. 1 patch: 412A "egnit" -> eguit (open-topped u, x10). PLATE worn: 412B "qui nor aliqua" last letter n with broken right stem reads like r (x2.4), ours non kept.
+- c0413 (413/414): read. No patch.
+- c0415 (415/416): read, with the full-width PARS SECUNDA block in the middle of the sheet. No patch.
+- c0417 (417/418): read. No patch. PLATE: 418B "sub uuo tamen" (printed so).
+- c0419 (419/420): read. No patch. PLATE: 419A "in comver- / satione" (the plate has m, enlarged x14).
+- c0421 (421/422): read, with the PARS TERTIA block. 1 patch: 422C "Nazaraos" -> Nazaraeos (worn ae ligature). PLATE?: 421C "Summum capitis summium est mentis" (second word looks like 7 glyphs, summium; ours summum; flagged).
+- c0423 (423/424): read. No patch. PLATE-printed as ours: 423C cousuevit (n for n, plate prints cousuevit; sense consuevit), 'Cap. VIII De exorcistis:' with colon.
+- c0425 (425/426): read. No patch. Signature mark 'PATROL. CLXXVI.' and '14' at foot (printed; not in ours, apparatus of the plate).
+- c0427 (427/428): read. No patch.
+- c0429 (429/430): read. 1 patch: 430B 'praedicta officio et ordines' -> officia (x4: last letter a, as the a of praedicta beside it). PLATE-printed as ours: 429A 'compassiones' (for compassionis), 'Timotheum' etc. fine.
+- c0431 (431/432): read, with the foot note (4). 1 patch: 432B head CAP. XXI 'Quo aetate' -> 'Qua aetate' (italic head, x12: third letter has the closed bowl of an a). Placement (not patched): the plate sets the note mark (4) BEFORE 'De aetate vero' at the paragraph start; ours has [cn: 4] after 'De' (inject-plate-notes anchor). Heads list in chunk 0099 front matter + manifest.json still carry Quo.
+- c0433 (433/434): read, with the PARS QUARTA block. 1 patch: 434D last line 'ut intratum' -> 'ut intraturi' (x10: t-u-r then i with its dot; no m).
+- c0435 (435/436): read. No patch.
+- c0437 (437/438): read. No patch. 438C body 'Archiespiscopi utuntur pallio' is printed so (head above has Archiepiscopi); 438B head 'De baculo episcopi' printed baculo (confirms the 366C patch). CAP. XVII head has no final stop (printed).
+- c0439 (439/440): read, with the PARS QUINTA block. 1 patch: 440B italic Psal. LXIX 'intende, Domine,' -> 'intende. Domine,' (x10: full stop dot after intende, capital D after).
+- c0441 (441/442): read, with the PARS SEXTA block. 1 patch: 441B 'pacem domni imprecatur' -> domui (x8: m, a u-shaped letter, i; moderate). Plate bottom: a pencil underline under 'Medio' (442D) is a mark in the scan, not print.
+- c0443 (443/444): read. No patch. PLATE: 443C/D 'in quo baptizari ubemur' (jubemur, j not printed; x5: u-b-e-m-u-r); 443A 'Item quaudo homines' (u for n, as printed at x1; not enlarged).
+- c0445 (445/446): read. No patch.
