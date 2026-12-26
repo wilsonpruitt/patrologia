@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S132, 90021, chunks 0010-0015. The scans are the 1879 reprint; our file follows another printing. Pages read by eye at about 0.8 of the 300 dpi render, word by word against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (by eye at 0672D, 0674B-C, 0679C-0680D; else its OCR in FLAGS2-A.tsv)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0665B",
+   "to": "0666D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0665",
+   "source": "g135 c0665.png",
+   "found": "0665B tehebant; 0665C sebrietatem; 0665D print lacks 'confessio; tintinnabula, ejusdem fidei'; 0666B quod; 0666D homo, praegratius. munditian in both."
+  },
+  {
+   "from": "0667A",
+   "to": "0668D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0667",
+   "source": "g135 c0667.png",
+   "found": "0667B usus; 0667D ab inimicitias; 0668B exerceeat. peccatorum 0668B in both. Else as ours."
+  },
+  {
+   "from": "0669A",
+   "to": "0670D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0669",
+   "source": "g135 c0669.png",
+   "found": "0669B prohibemus, qui; 0670A cernales; 0670C Sapientiam; 0670D Vestum, 'est ordinate vivere'. ara crucis in both."
+  },
+  {
+   "from": "0671A",
+   "to": "0672D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0671",
+   "source": "g135 c0671.png",
+   "found": "0672C hiemem; 0672D tenent (g37 too). Bracket [diversas] as ours."
+  },
+  {
+   "from": "0673A",
+   "to": "0674D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0673",
+   "source": "g135 c0673.png",
+   "found": "0674A quod; 0674C futuorum. 'sed promissionis' in both, g37 too."
+  },
+  {
+   "from": "0675A",
+   "to": "0676D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0675",
+   "source": "g135 c0675.png",
+   "found": "Word for word as ours; 'omnino populus accedit' in both."
+  },
+  {
+   "from": "0677A",
+   "to": "0678D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0677",
+   "source": "g135 c0677.png",
+   "found": "0677A illic; 0677C est; 0677D sujectionem; 0678B cecidit; 0678D genuflectunt."
+  },
+  {
+   "from": "0679A",
+   "to": "0680D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0679",
+   "source": "g135 c0679.png",
+   "found": "0679D dulcem (g37 too), rhammum; 0680A qui electi, 'et' lacking. Ferunt 0679B and the doubling 0680A-B in both."
+  },
+  {
+   "from": "0681A",
+   "to": "0681D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0681",
+   "source": "g135 c0681.png",
+   "found": "Word for word as ours; Jeroboam in both. Head: 'IN LIBRUM' with broken type."
+  }
+ ]
+}

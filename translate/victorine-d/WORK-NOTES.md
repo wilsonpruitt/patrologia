@@ -54,3 +54,6 @@ I read half of 0000 and 0002 against the Latin: right, plain, no negative lost. 
 
 ## After S131, coordinator's rulings
 I read a third of 0006 and every marker: right. 0657A: the marker opens on our *proprius*, as it does: YES. 0660D, 0661D, 0662D, 0664A, 0665A: stay. 0652B *enitent*, 0661A-B, 0658B: crux only. 0659A Asahel: YES. Commas supplied in a closing list that cannot be read without them: YES, listed once in the cruces, not each time. *luxuria* lust. *Hebraea* "passing over".
+
+## After S132, coordinator's rulings
+I read the opening of 0012 and every marker: right. All six markers stay. 0669C *ara crucis*: crux only. *Jesus* for Joshua: "Jesus the son of Nun" where he argues from the name; "Joshua" wherever the Latin has *Josue*, and also where *Jesus* stands for him with no play on the name. *dummodo*: "provided that".

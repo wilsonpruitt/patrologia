@@ -27,3 +27,4 @@
 - Spending: 3.47 + S124 .40 + S125 .37 + S130 .47 = **4.71M.**
 - **PART ONE HARMONISED** (.50M; `../victorine-d0/reports/HARMONISE.md`, `ABOUT-RAW.md`, GLOSSARY § R17, `src/english/11101/cruces.md`): about 160 replacements, a dozen mended in sense, none said the reverse; 30 markers stand. Coordinator RULES: *Festus* / *Hephaestus* stays, 0229B out: YES. A patch of mine at 0255A had hit the wrong word (*ostenderei*): mended, the other ten checked. **BLIND READ of part one RUNNING.** Spending 5.2M.
 - **S131 DONE** (.38M; 0005-0009; 6 `[cj:]`, 1 patch waits). Coordinator read the markers and a third of 0006: right, no negative lost. **S132, S133 and the blind read of part one RUNNING.**
+- **S132 DONE** (.46M; 0010-0015; 4 `[cj:]`, 1 `[var:]`, 1 `[d:]`; 2 patches wait). Coordinator read the opening of Joshua and every marker: right, no negative lost. **S133, S134 and the blind read of part one RUNNING.** Spending 5.2 + .38 + .46 = 6.0M.
