@@ -133,3 +133,8 @@ No live English of the same Latin. 11091 0016-0017 (live, S59-S60) tells ch. II,
 
 ## TERMS
 Tables 2-4. ⚑ where a later stint may clash: *virtus* "strength" of the angels' nature · *complacitum* "well-pleasing" · *moles* "bulk" beside *massa* · *electio* "election" · *cui fit* "to whom" · *discretio* "distinction".
+
+# HARMONISE R16 (H1, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for these: *complacitum* **pleasure** (244C-D, 251C-D); *moderamen* **guiding** (251A); *motus* **movement** (250C); "wish" for *voluerit* before a verb of saying (244D, 251B).
+- **Markers out:** 240B *honum*, 248A *habueruut*: letters turned. Kept: the five `[cj:]`; 249D the least sure.
+- **Reordered:** 244A "and what was evil for someone, of which he could not be the author, was not good".

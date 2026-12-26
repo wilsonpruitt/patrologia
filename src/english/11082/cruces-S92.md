@@ -117,3 +117,8 @@ Both right. Ps. 113:11 without *Deus autem noster in caelo*. Rom. 9:19 with *Et*
 
 ## TERMS
 Tables 2 and 3.
+
+# HARMONISE R16 (H1, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for these: *complacitum* **pleasure** (236C), beside *beneplacitum* good pleasure; "faith wished to distinguish" (226C).
+- **Marker out:** 227B *ad esse* for *adesse*, as the mirror of 187C and 190B. Kept: all nine `[cj:]`; 228A and 236D the least sure.
+- **Reordered:** 226B "he from whom there was one who, with him, was the same that he himself was" · 226C "Which is eternal to him who is given in time and is received, lest ..." · 234D "it is from that which is just in it that whatever is just from it is just" · 235A "because the first cause, to which it belongs of itself to be what it is, has no cause" · 236D "but, hidden as it is, it is shown from that" · 238A "but these, that is, precept and prohibition, signify only those things which regard the very persons" · 238B "as it is good and well-pleasing that that should be which, before it is, is future".

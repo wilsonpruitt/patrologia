@@ -133,3 +133,8 @@ Tables 2-4. ⚑ where a later stint may clash: *praeceptio* "command" (S96) · *
 "command, prohibition, concession" stand alike in both. Clashes for the coordinator: *media* "in the middle" here (268C-269B), "indifferent" there (281B) · *custodia* "guarding" here, "a guard" there.
 
 **Coordinator, 2026-12-26:** 273C *fugit / surgit*: marker taken out, crux only (the printed word gives a sense; no witness).
+
+# HARMONISE R16 (H1, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for these: *possibilitas* **capability** (275C three times; *impossibilitas* impossibility); *media* **indifferent** (269B too); *mereri* before an infinitive **deserve** (268A).
+- **Markers out, by § R16 E:** 269C *pecasset*, 271C *scientia*, 271D *illae*, 276C *quam*, 276D *in terra culturas* and *homines*: a lost letter and bare endings. **278D** *genere humano* (was `[cj:]`), an ending: "appointed to the human race for this lower life". Kept: 266B *fortis*, 269A, 271B *bonum*, 271D *inobedentia* (as one word it says the reverse) and *visibiliter*, 278A.
+- **Reordered:** 268C "the whole of what is commanded, whatever is good either to do or to beware of" · 272C "with that liberty, namely" · 274A-B "Yet it does not seem to me that it can fittingly be said that even virtues of this sort merit nothing" · 278C "Yet **it can be believed** that the first obedience": *credi* repeated from the sentence before, on which the infinitive hangs · 279C "is of nature, not of fault: this is manifestly clear from this, that".

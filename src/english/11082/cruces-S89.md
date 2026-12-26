@@ -104,3 +104,9 @@ Commas of the print dropped: 183A *omnium, sunt* · 183A *factum est, ut essent*
 
 ## TERMS
 Tables 2-4. ⚑ where a later stint may clash: *principium* "beginning", *scientia* "science" of the arts, *species* "appearance", *simul* "at once".
+
+# HARMONISE R16 (H1, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for these.
+- **Markers out, by § R16 E:** 183C *tractatio quae* (for *tractatioque*) · 187C and 190B *adesse* (for *ad esse*): two words run together or parted; the English has the true word. Kept: 183 *si*, 196A *per materiam* (still the least sure), the three Hebrew slips of 186A and C.
+- **English mended:** 183A "of which the scripture was made", now "about which" · 184C "in this that he was made", now "in that he was made" · 188B "we will to define", now "we wish" · 188D-189A: "both that what it was, it was from him, and that what it was to be, was to be sought from him" · 189A: "not to be content with this, that through creation it had received being from the Creator, until it should attain also to being beautiful and being blessed".
+- 196B *jubeturque* "is commanded": left, no *praecipere* is near.

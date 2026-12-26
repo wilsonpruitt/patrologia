@@ -1,0 +1,100 @@
+{
+  "_note": "Stint S119, Victorine C5, De sacramentis, chunks 0000-0002, 0074-0076. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0173",
+      "to": "0174D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0173",
+      "source": "b54 c0173.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "Title, preface, list, table of the Prologue I-V. aeducit, narrranda. A full stop after postulabat, in both printings. No foot note."
+    },
+    {
+      "from": "0175A",
+      "to": "0176D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0175",
+      "source": "b54 c0175.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "No difference."
+    },
+    {
+      "from": "0177A",
+      "to": "0178D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0177",
+      "source": "b54 c0177.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "sive sui definitione, as our file. No final stop at I.4.III."
+    },
+    {
+      "from": "0179A",
+      "to": "0180D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0179",
+      "source": "b54 c0179.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "No final stop at I.6.XXX."
+    },
+    {
+      "from": "0181A",
+      "to": "0182D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0181",
+      "source": "b54 c0181.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "No final stop at I.12.VI. The closing line stands under both columns."
+    },
+    {
+      "from": "0364A",
+      "to": "0364A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0363",
+      "source": "b54 c0363.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "Prologue of Book II and list of parts, full width. Colon after profunditates (patch)."
+    },
+    {
+      "from": "0365A",
+      "to": "0366D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0365",
+      "source": "b54 c0365.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "duos populos, the d worn (patch)."
+    },
+    {
+      "from": "0367A",
+      "to": "0368D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0367",
+      "source": "b54 c0367.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "praecepto sacramento, intinctum, as our file."
+    },
+    {
+      "from": "0369A",
+      "to": "0370D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0369",
+      "source": "b54 c0369.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "Comma at the end of II.13.IX. Worn type at II.17.XXI-XXIII, our words fit."
+    },
+    {
+      "from": "0371A",
+      "to": "0372B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0371",
+      "source": "b54 c0371.png read by eye in half pages, both columns, against our Latin; worn places enlarged; 1879 by eye only where named in the cruces",
+      "found": "crucia bit, dia olus. Table ends at 372B."
+    }
+  ]
+}

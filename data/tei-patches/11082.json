@@ -1715,6 +1715,20 @@
    "find": "judica bunt\njusti",
    "replace": "judicabunt justi",
    "why": "S117 b54 one word loosely set; 1879 judicabunt (S117)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0365C",
+   "find": "duas vitas,\nquos populos",
+   "replace": "duas vitas,\nduos populos",
+   "why": "S119 b54 x5: a d without its head, no tail of a q; the head II.2.IV (S119)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0364A",
+   "find": "profunditates; sed quia",
+   "replace": "profunditates: sed quia",
+   "why": "S119 b54, 1879: colon (S119)"
   }
  ]
 }

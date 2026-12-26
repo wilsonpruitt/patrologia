@@ -784,3 +784,144 @@ Shared Scripture: Matt 25:34 "Come, you blessed of my Father, receive the kingdo
 | river · tree · fruits · leaves | grace · Christ · teaching of the apostles, justice here and glory beyond · precepts | 0875C-0876B |
 
 **One image, more than one meaning, in the second half: his.** Temple: the active (0791D), the sacrament of redemption (0798B), holy Church (0821C, 0823C) · heaven: holy Church (0794D, 0800D), the sacred oracle (0798B), angels (0843D) · throne: angelic powers (0846C), dignity of the judge (0856D), the holy Fathers (0860C) · seven heads: vices (0799D), princes (0804C), states of the age (0835A) · ten horns: attack on the Decalogue (0799D, 0804C), ten kings (0835D) · beast: the princes, Antichrist (0813D), the devil (0834B) · white horse: the elect (0761D), the man taken up (0850A); horses: depraved men (0817D), bodies or subjects (0851D) · sun: Christ (0798D), Antichrist (0826C), the heat of persecution (0851C) · earth: the obstinate (0802B), Judea (0823D), and at 0803C either earthly men or the perfect; sea: the inconstant (0802B), the nations (0824C), sea of glass baptism (0820B) · jasper: eternity (0746C), Christ (0865B), faith (0871A) · gates: apostles (0866A), preaching and entry (0874B), the faith of the saints (0881C) · a hundred: blessedness (0771D), expectation of the fatherland (0809D), perfection (0869C) · thousand six hundred: four times four hundred, and six, a hundred, a thousand (0817D-0818A).
+
+## R16. Settled by harmonise of C5, 2026-12-26 (11082 Hugh, *De sacramentis Christianae fidei*). New or changed rows only; § R16 over § R15
+Written by H1 before the other three began. Counted by script against the Latin in every finished chunk (0003-0073, 0077-0166; 0167-0172 as far as they stood): each Latin word, column by column, with its English. **The stints agree to an unusual degree**: most rows below only confirm. **H2, H3, H4 mark the places that still stand otherwise in that range.** Tables of detail: the heads of `src/english/11082/cruces-S89.md` to `-S119.md`.
+
+**A. The words that run through the work**
+
+| Latin | English | limits |
+|---|---|---|
+| *sacramentum · res · virtus* | sacrament (all 619 places) · thing · power | *virtus* virtue where it is exercised or merited; strength, of the angels' nature |
+| *similitudo · institutio · sanctificatio* | likeness · institution · sanctification | the three of the definition, no exception |
+| *repraesentare · significare · continere · conferre* | represent · signify · contain · confer | |
+| *opus conditionis · conditio · creatio* | work of creation · creation; condition, of a state · creation; "creating" for the act (183B, 204A, 322B) | |
+| *opus restaurationis · restaurare, reparare · reparatio* | work of restoration · restore · reparation | buildings are repaired (431B-C) |
+| *beneplacitum · complacitum* | good pleasure; well-pleasing, as predicate · **pleasure** | *complacitum* only 236C, 244C-D, 251C; "a well-pleasing" as a noun could not be read |
+| *velle* | **will**, wherever a will is in question, God's always; **wish**, where it is only a manner of asking, saying, thinking, defining (*si quis vult scire, definire, dicere, intelligere; volentibus tractare; vis scire*) | list B |
+| *nolle · non velle* | will not, "willed not" · does not will, did not will | kept apart where he argues (I.4, I.7, II.1.VI); "unwilling" for *nolens, invitus* and in plain narrative |
+| *vis scire · vultis scire* | dost thou wish to know · do you wish to know | |
+| *potentia · potestas · auctoritas* | power · power · authority | "authority" is only *auctoritas*. **H4** 486D *potestatem habere super feminam* "to have power over" |
+| *cognitio · scientia · notitia · agnitio* | cognition · knowledge ("science" of the arts, 185C-D) · acquaintance · recognition | |
+| *principium · exordium · primordium* | beginning · beginning · first beginning | "outset" only 254B, where *principium* stands beside it |
+| *appetitus justi, commodi · appetere* | the appetite for the just, for the advantageous · reach for | |
+| *concupiscentia · concupiscere · delictum · crimen · scelus* | concupiscence · covet · offense · crime · wicked deed | |
+| *vitium* | flaw, of nature; vice, of a habit and where vices are fought | |
+| *culpa · poena · reatus · macula* | fault · punishment · guilt · stain | *poena* "pain" where it is felt (II.16-18, and of Christ, 389-390) |
+| *justitia · injustitia* | justice · injustice | |
+| **_mereri, promereri_** | **merit**, where what is earned is a good (God, eternity, grace, mercy, pardon, glory, reward), or the word stands alone; **deserve**, with punishment and evil, and before an infinitive ("deserve to receive, to be loosed") | "merit" before an infinitive only 385B-C, 561D-562A, where *meritum* is the argument. **H3** 416D "has deserved to receive", 426A "deserved to confess ... and to be praised", 455D "to be merited by a saving confession". **H4** 527B "merits mercy", 560A "thou dost not merit it", 575D "deserve that the same should always" |
+| **_remunerare, remuneratio · praemium · merces_** | **recompense · reward · wage** | never "reward" for the verb. **H4** 527A, 539C, 561D (11), 562A (4), 581A |
+| *retributio · retribuere · recompensare, recompensatio* | recompense · render, repay · give in compensation, compensation | |
+| *dispensatio, dispensator* | dispensation, dispenser | |
+| *species · forma · figura · imago, simulacrum* | appearance (*per speciem* by sight) · form · figure · image | |
+| *persona · natura · substantia · essentia · existere* | person · nature · substance · essence · exist | |
+| *homo · humanitas · vir* | man · humanity · man, husband | *homo* is never "humanity" |
+| *animus · anima · mens · spiritus* | spirit · soul · mind · spirit | "mind" for *animus* where *spiritus* or *anima* stands in the same sentence and must be told from it (301C, 526A), and in Augustine's *praesto est animi mei sensibus* |
+| *praecipere, mandare · praeceptum · mandatum · praeceptio* | command · precept · commandment · command (of the three, I.6) | **H4** 537D "commanding", not "instructing" |
+| *jubere, jussio* | bid, bidding | "command" may stay where no *praecipere* is near. **H3** 446A: *praecepit* commanded, *jussit* bade, both times |
+| *indulgentia · venia, ignoscere* | indulgence, of a thing allowed; pardon, of sins · pardon | |
+| *poenitentia · poenitere · compunctio* | penitence · be penitent, do penitence · compunction | |
+| *conjugium · matrimonium · nuptiae · connubium* | marriage · matrimony · wedlock, wedding · wedded union | |
+| *foris · intus* | outwardly · inwardly; outside · within, of place, of the two books and the two senses | |
+| *constare in · constare ex* | consist in (what a thing is made of: faith, a definition) ; stand in (what salvation, a sacrament, merit rests on) · consist of | *constat* alone: it is established |
+| *debere · oportet · convenit · decet* | ought (duty) , be to (what is settled), owe · must, ought, it is needful, it behooves · it is fitting, befits, suits; agree · it becomes | **past**: "it was right that", "was to": never "ought to have" where the thing was done |
+| *quoniam · quia* | since; that, after a verb of saying · because; that, after a verb of saying | "because" for *quoniam* where "since" would be heard of time |
+| *ergo, igitur, itaque* | then; "therefore" where it opens the clause or draws the conclusion of a proof; *itaque* "and so" | |
+| *siquidem · quippe · sane* | for; indeed · for · indeed, surely | |
+| *vivificare · vegetare* | quicken · **enliven** | everywhere, not only where the two meet. **H2** 336C "that it could quicken". **H3** 383B "to enliven it" |
+| *existimare · putare · aestimare · censere, arbitrari* | suppose · think · reckon · judge, hold | **H2** 299B *putaverunt* "thought". **H3** 463A "be supposed". **H4** 594D, 597A, 602D, 614D "suppose" |
+
+**The open points**
+
+| Latin | English | places |
+|---|---|---|
+| *mansio* | dwelling | 203B, 203C done |
+| *possibilitas* | capability | I.6 (275C-276D) done: "the capability of sinning, of dying"; *impossibilitas* "impossibility". 549A "the possibility of damnation" stays: it is said of a thing that may befall, not of a power |
+| *moderari, moderamen* | guide, guiding | 251A done; "moderate" of a man's own measure (540D) |
+| *motus* | movement, of will, mind, soul, desire; motion, of bodies, and "without motion" of God | 198B, 200D, 250C done |
+| *mirabilia* | **wonderful things** | **H2** 323A right, but *Qui facit mirabilia magna solus* "who alone does great wonderful things". **H3** 393B, 469C. **H4** 566B twice |
+| *mayest, mightest* | never "mayst" | **H2** 352C, 352D (3), 353A, 355C (2), 356A, 359D. **H3** 378D (2), 436A, 436B. **H4** 570D, 572A, 578A, 579A |
+| *vox* | word; "voice" 443C-444D, of a sound heard, and in Scripture | |
+| *electio, eligere* | election, elect, of free choice in I.5 and of God; choice, choose, of men and what they take | |
+| *qualis* | of what kind; "such as" where it only compares; "what kind of" before a noun | |
+| *claritas* | brightness; glory at John 17:5 | John 17:22-24 (412D) brightness, *gloria* beside it |
+| *conscientia* | conscience; consciousness, of a mind that knows or does not know (217B, 218B, 228A, 387B, 446A, 587A); *conscientia aliena* the knowledge of others | |
+| *quantum ad* | **as regards**; "as far as pertains to, as far as regards" only where *pertinet, spectat* stands | **H2** 298B, 304B, 304C, 310B "with regard to"; 360C-D "as far as regards" |
+| *praedestinati* | predestined | **H4** 544B-C, 545A, 549A-C, 550B-C, 586D "predestinated" |
+
+**B. "Will to" that only wishes.** H1 done (188B, 199C, 224C, 226C, 245A, 251B, 260C). **H2** 283C interpret, 288D *voluit ostendere*, 291B consider, 317D define, 330C mark out. **H3** 396C determine, 423B set, 448B twice, 451B be stubborn, 453C twice, 454B say. **H4** 485C define, 519C close, 519D give an answer, 522A bring forward, 524C say, 539C *Vis mereri Deum* "Dost thou wish to merit God?", 552D hear, 557A, 559B understand, 560B be secure, 561D, 563C understand, 571A-B know, hear, 597A know. All the rest of "will to" (the script counts about 150) is a will: it stays.
+
+**C. The definitions: one wording wherever they return**
+
+| of | English | where |
+|---|---|---|
+| the two works | The work of creation is that by which it was brought about that things which were not should be. The work of restoration is that by which it was brought about that things which had perished should be better. | 183A-B, 204A-B, 334B |
+| sacrament | a bodily or material element set forth outwardly to the senses, representing by likeness, and signifying by institution, and containing by sanctification, some invisible and spiritual grace | 317D; short form without "and" 319A; 443B "represents by a certain natural quality, signifies by the institution added over and above, ... by sanctification it may contain" |
+| the older saying | A sacrament is the sign of a sacred thing | 317B, 341D, 364A |
+| faith | a kind of certainty of the spirit about absent things, established above opinion and below knowledge · a certainty of absent things established above opinion and below knowledge | 330C, 330D · 331A |
+| faith (Heb 11:1) | the substance of things to be hoped for, the argument of things not appearing | 327-330 |
+| if thou seest, it is not faith | (every time) | 217A, 331B, 541D |
+| predestination · providence | the preparation of grace · the care of those things which are to be rendered to subjects | 213D · 213B |
+| free choice | the power and aptness of the will by which it is moved to either side; elects by power, judges by liberty | 255D |
+| original sin | the corruption or flaw which we draw by being born, through ignorance in the mind, through concupiscence in the flesh | 299A |
+| lie · vow | a false signification with the will of deceiving · a voluntary pledge of the spirit; a certain testifying of a spontaneous promise | 357A · 358B; 521B |
+| person | an individual of rational substance | 405D, 406A |
+| the Church | the body of Christ, quickened by one Spirit, and united by one faith, and sanctified | 416B |
+| simony | to will to purchase spiritual grace with money | 477C |
+| marriage | the lawful consent, that is, made between lawful persons and lawfully, of male and female to observe an undivided manner of life | 485C; first form 483A |
+| the four fears | servile, worldly, initial, filial | 528B-C |
+| to cherish | to will to have, to possess, to enjoy | 529A, 534A-C |
+| penitence · its fruit | grief for what was committed; the disapproval of a deed · the correction of an offense | 555A-B |
+
+**D. Scripture that comes back** (script: runs of four Latin words in italics, six in roman, all finished chunks: 57 groups; those not named here agree already)
+
+| verse | English | places |
+|---|---|---|
+| Gen. 1:1-5 | as `cruces-S89.md` table 3 | 187-197 |
+| Gen. 2:24 | For this cause a man shall leave his father and his mother, and shall cleave to his wife, and they shall be two in one flesh | 481A-483B, 516B-517D |
+| Exod. 20:12 | Honor thy father and thy mother, that it may be well with thee, and thou mayest be long-lived upon the earth | 348A. **H2** 355C (2), 356A |
+| Exod. 20:17 | Thou shalt not covet thy neighbor's wife | 359-360. **H4** 546C |
+| Gen. 17:14 | that soul shall perish from his people | 344B, 349D, 448A, 450C |
+| Ps. 15:2 · 31:5 | Thou art my God, since thou hast no need of my goods · thou hast remitted the impiety of my sin | 243A, 533B · 551B, 565A |
+| Ecclus. 31:9 | For he has done wonderful things in his life | 323A. **H4** 566B |
+| Ecclus. 18:1 | He who lives for ever created all things at once | 188A, 190A, 249A |
+| Matt. 5:8 | Blessed are the clean of heart; for they shall see God | 195D, 599A, 613 |
+| Matt. 7:2 · 25:41 | In what measure you have measured, in the same it shall be measured back to you · Go, you accursed, into eternal fire | 593B, 610D · 417B, 600B |
+| Matt. 19:12 | He who can grasp it, let him grasp it | 377B, 436D. **H4** 501C "take" |
+| Matt. 28:19 · Mark 16:16 | baptizing them in the name of the Father, and of the Son, and of the Holy Spirit · He who has believed and has been baptized will be saved | 443-460 · 452-453, 568B |
+| John 3:5 | Unless a man has been born again of water and the Holy Spirit, he cannot enter into the kingdom of God | eleven places, right |
+| John 6:64 | The flesh profits nothing; it is the Spirit that quickens (338A "does not profit anything") | **H2** 338A. **H3** 467D. 482C right |
+| John 17:5 | which I had, before the world was, with thee · where he has *fieret*: before the world was made | 396A-B · 600A. **H4** 612B "came to be" |
+| John 20:23 | Whose sins you shall remit, they are remitted to them; and whose you shall retain, they shall be retained | 551D-552A, 566C, 568A-D, right (*retenta erunt*) |
+| Rom. 1:20 | For the invisible things of him, from the creature of the world, are seen, being understood through the things that have been made | 218A-B, 302D |
+| Rom. 5:5 | The charity of God is poured out in our hearts through the Holy Spirit who has been given to us | 202B, 547D |
+| Rom. 8:1 | There is now nothing of damnation for those who are in Christ Jesus | 304B. **H3** 391C |
+| Rom. 8:9 | he who does not have the Spirit of Christ, he is not his | 413D. **H3** 416B |
+| Rom. 8:28 | We know that for those who cherish God all things work together for good, for those who according to the purpose have been called saints | 544D-545A, 549A |
+| 1 Cor. 2:9 | What neither eye has seen, nor ear heard, nor has it ascended into the heart of man | 329B-C |
+| 1 Cor. 2:15 | The spiritual man judges all things, and **he himself** is judged by no one | 198A. **H3** 405D, 418C |
+| 1 Cor. 13:12 | through a mirror in an enigma | 196D, 342A-D |
+| Ezek. 18 | In whatsoever hour the sinner shall have groaned, he shall be saved | 560A, 564D, 567A-C |
+
+**E. Form.** "Omnipotent". Plain futures "will". A turn of speech is shown by "thou sayest", "they say", once where only an infinitive hangs. No brackets of ours but the markers. *Dei Filius, Verbum, Spiritus sanctus* with capitals, *divinitas* small. **First person** too: "we will", not "we shall", in plain futures (0009 done); "shall we say?" as a question stays, and "shall" in "if it shall seem". **H2** 0050, 0065. **H3** 0085. **H4** 0122, 0125, 0136, 0141, 0146, 0147, 0162-0164, 0166-0168, 0170-0172, unless it is Scripture.
+
+**Markers, one treatment for the whole work.**
+1. OUT, to the crux, the English having the true word: a non-word of the print (*quiquid, visibila, dixtinximus*); a letter turned (*honum, habueruut*); a word parted or run together (*ad esse, adesse, ex stitisse, tractatio quae*); a bare wrong ending or a relative in the wrong gender, where the clause cannot be read otherwise (*omnem quod, scientia accepit, quaedam qui, genere humano deputatum*). These were nearly all `[sic:]`.
+2. IN: a slip that makes another true word and so another sense (*fortis / foris, aeterna / terrena, praecesserat / processerat*); a lost or added *non*; two words changed about; a slip in a Hebrew word; `[var:]` where he argues from the reading; `[d:]`.
+3. Two witnesses against the print, or his own other work and Werner: IN, unless the sense is the same. Werner with the print: crux.
+4. The gloss is so worded that it can stand in the English sentence in place of the words before the bracket.
+By this rule H1 took out 27 of 62. **H2 has 32 `[sic:]`, H3 43, H4 46: most fall under 1;** look twice at *creato* 0045, *merito* 0051, *aliquid* 0041, *unus et* 0089, *Quidem* 0095, *formarent* 0106, *condemnatur* 0107, *aut* 0115, 0119, *ego* 0144, *vitae* 0109, *Vera* 0086, which may be under 2.
+
+*Rows added after the reading, each harmoniser under his own sub-head:*
+
+**H1 (0003-0038)**
+
+| Latin | English | limits |
+|---|---|---|
+| *hoc vel hoc* | this or that | the print repeats the word; "this or this" cannot be read (239B, 260A) |
+| *singulariter, singulare* | singularly | not "singly" (209A, 209D) |
+| *media* (of the three kinds of things) | indifferent | 269B; "in the middle" only of place |
+| *quod propositum est, ut dictum est* | set forth, as has been said | |
+| *deserere* without object (207C) | give way | crux |
+| *de quibus (scriptura facta est)* | about which | "of which" would be heard of the stuff it is made of |
+| *debuit, debuerunt* of what was done or arranged | it was right that; was to | 188C, 194B, 201B, 202C, 243D, 253A |

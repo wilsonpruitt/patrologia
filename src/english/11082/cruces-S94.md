@@ -141,3 +141,9 @@ Taken over from S93: *electio* election · *habilitas* aptness (R13 has "ability
 
 ## TERMS
 Tables 2-6. ⚑ where a later stint may clash: *velle* "willing" · *motus* "movement" · *mansio* "dwelling" · *cognominatio* "surnaming" · *moderari* "guide" · *vindicta* "vengeance".
+
+# HARMONISE R16 (H1, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for these: *vegetare* **enliven** (263C); *vivificare* **quicken** (265B); "we do not wish to dispute" (260C).
+- **Markers out:** 254D *ex stitisse*, 263B *dixtinximus*. Kept: 257A `[d:]`, 261B `[var:]`, 264B `[cj:]`.
+- **Reordered:** 260A *ad hoc vel ad hoc* "toward this or toward that", as *hoc vel hoc* at 239B · 261C "because the race of men does not subsist all at once, but in the succession of times ...": the print's semicolon parts the two halves of the reason and is dropped · 263B "distinguished as things to be pursued" · 265B "that it might quicken through sense, and rule through reason, the body itself joined to it".
+- 263C: the live 11084 has "quicken" for the same *vegetare*. A difference by § R16.

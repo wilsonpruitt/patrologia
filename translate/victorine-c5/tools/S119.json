@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0365C",
+  "chunk": "0075",
+  "tei_find": "duas vitas,\nquos populos",
+  "tei_replace": "duas vitas,\nduos populos",
+  "chunk_find": "duas vitas, quos populos",
+  "chunk_replace": "duas vitas, duos populos",
+  "why": "b54 x5: a d without its head, no tail of a q; the head II.2.IV (S119)"
+ },
+ {
+  "col": "0364A",
+  "chunk": "0074",
+  "tei_find": "profunditates; sed quia",
+  "tei_replace": "profunditates: sed quia",
+  "chunk_find": "profunditates; sed quia",
+  "chunk_replace": "profunditates: sed quia",
+  "why": "b54, 1879: colon (S119)"
+ }
+]

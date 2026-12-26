@@ -157,3 +157,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S117 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S117.md` bind** (who speaks, with sources). *custodia* of Satan ward. Markers CONFIRMED (598B the least sure; 602C, 606A, 606D stay though Werner shares the print: the sense fails outright). 608A, 598A crux only.
+
+## After S119 (coordinator, 2026-12-26)
+- For the harmonisers: heads: *supradictorum* one English; *modis* manners / ways one rule; "Incarnation of the Word" capital in heads and lists, small in running text. **After any change of a head run `python3 translate/victorine-c5/tools/tables.py`; the last line must say "0 to look at" (H4 mends the tables).**

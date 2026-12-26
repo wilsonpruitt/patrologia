@@ -123,3 +123,9 @@ Same Latin, same English, but: "respond", "it is needful" stay by the words of t
 
 ## TERMS
 Table 3.
+
+# HARMONISE R16 (H1, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for these: *deitas* Godhead (done before); "wished to remove place" (224C).
+- **Markers out, by § R16 E:** 213A *omnem*, 214D *quiquid*, *Sec*, 216C *potet*, 218A *conspisciuntur*, 219B *visibila*, 220C *quood*, 223A *Creato rem*: non-words, a word parted, an ending. **213A** *quaedam qui facturus*, **219D** *qui foris sunt*, **221A** *exit ratione* (these three were `[cj:]`): a relative in the wrong gender and a lost case, for *quae, quae, ratio*. The English now has the true word: "certain things that he was not going to do", "the things that are outside", "reason goes out". Kept: 212A, 213A *praedestinatio / praescientia*, 217C, 217D `[var:]`, 222D.
+- **Reordered or reworded:** 213D "what they are" · 215A "he can neither do anything other nor anything better" (as live 11062) · 217C "as to him who was unknown or was doubtfully believed, both made him known when he was not known, and asserted him when he was in part believed" · 219A the clause "which had been made nearest and more akin" now follows "In that" · 219C "And he himself" · 222B "can in no way either grow ... or decrease" · 223B-C commas; "and consider" · 223C "that by it that flesh is even cleansed" (*emundetur*, of the flesh) · 223D "and whether they do not at once reckon" (both verbs hang on *Dicant si*) · 225D "the love by which it loves that wisdom, begotten of itself, and does not divide from itself that wisdom which abides in it": for "her".
+- **222D** "**They say** that thus nothing can be in place": *dicunt* repeated once, after an indicative sentence, so that the reader does not take it for Hugh's.
