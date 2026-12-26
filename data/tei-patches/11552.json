@@ -203,6 +203,48 @@
    "find": "comminatus est malos,\nUbi",
    "replace": "comminatus est malos.\nUbi",
    "why": "S78 s262: full stop"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0836B",
+   "find": "per Christianismi professionem, vocati,",
+   "replace": "per Christianismi professionem; vocati,",
+   "why": "PASS2C PLATE s262 sheet 835 right col, 836B line 5, enlarged 2.4x: 'per Christianismi professionem; vocati,' a clear semicolon; TEI has a comma. Matches the series 'vocati, per praedicationem, electi per ...'."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0841B",
+   "find": "delectabiliter inhaerent.\ntantis nonnunquam",
+   "replace": "delectabiliter inhaerent,\ntantis nonnunquam",
+   "why": "PASS2C PLATE s262 sheet 841 left col, 841B line 'haerent, tantis nonnunquam', enlarged 2.4x: the mark after inhaerent is a comma with a tail (not a period), and the next word is lower-case: the sentence 'Superbientes etenim ... qui mundanis delectabiliter inhaerent, tantis ... obcaecantur' runs on."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0850B",
+   "find": "se nuntiavit. Fit\nexercitus qui sunt",
+   "replace": "se nuntiavit. Et\nexercitus qui sunt",
+   "why": "PASS2C PLATE s262 sheet 849 right col, 850B line 'mundo se nuntiavit. E' at the right margin, enlarged 4x: a single E (the t is not printed: plate fault, one sort short), next line begins 'exercitus qui sunt in coelo eum sequebantur'. TEI 'Fit' has no ground in the plate or the sense (it quotes et exercitus qui sunt in coelo, Apoc. XIX.14). Patch to Et; also logged in FLAGS2-C."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0857A",
+   "find": "justorum qui in libro vitae scripti sunt damnabuntur.\nIn ipsis quippe",
+   "replace": "justorum qui in libro vitae scripti sunt damnabuntur:\nIn ipsis quippe",
+   "why": "PASS2C PLATE s262 sheet 857 left col, 857A line 'tur: In ipsis quippe', enlarged 10x: two dots, a colon (upper dot at x-height, lower dot on the baseline); TEI has a full stop."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0860A",
+   "find": "inditam innovationem, innovabitur itaque",
+   "replace": "inditam innovationem. innovabitur itaque",
+   "why": "PASS2C PLATE s262 sheet 859 right col, first line of 860A, enlarged 5x: 'innovationem. innovabitur' a round full stop followed by a lower-case i (a comma would show a tail). Patched to the plate's stop, lower case kept as printed; the lower-case after a stop is a fault of the plate (FLAGS2-C), the sentence reads on."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0879C",
+   "find": "scribere, id est,\nnoli ea absque",
+   "replace": "scribere, id est\nnoli ea absque",
+   "why": "PASS2C plate prints no comma after \"id est\" (line end, clear at 6x; room for a comma at the margin); next line begins noli"
   }
  ]
 }
