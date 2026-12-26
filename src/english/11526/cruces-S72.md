@@ -119,3 +119,7 @@ Latin / English by script, word lists that do not match: 0024 42/73 · 0025 22/4
 0335D "flee from the age" / "from the world". 0339B "but also to fix" / "and to fix": *et ... figere*. The clause leaves *Quid est autem* without its answer; *nisi* for *et* would give it, as in the question before. 0340A "by depraved ways", 0343B "among good ways of life" / "conduct", "among men of good conduct" (*mores*, § R2). 0340B question mark set. 0343D "penalty" twice / "punishment" (*poena*, § R2). 0344C "shall fall" / "will fall" (Ps 90:7). 0349A "there has risen up ... a light for the right of heart" / "there has risen in the darkness a light for the upright of heart" (Ps 111:4, as 0313C); "shall" / "will" in Ps 88:16. "have wandered in the wilderness" / "have gone astray in the solitude" (Ps 106:4, as 0399A). 0350A "in the rendering" / "in the recompense" (*retributio*). 0350D Matt 5 as § R8: "they who mourn ... they who suffer persecution on account of justice".
 **Marker out:** 0336D.
 **Looked at and left:** 0339D "the angelic virtues", 0316C "the angelic powers": *virtutes* both; here the names of the orders follow, and "powers" is *potestates*.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0345D** *cujus pulchritudini*: the soul's beauty; "she to whose beauty". **0349C** `[cj:]` *non tamen* / *non tantum*: two sentences on he serves *jure conditionis*. **0351D** `[cj:]` *tam* / *tamen*.
+- **0342C** the recapitulation has rams and lambs and leaves out the sheep: his, or *per oves* has dropped out. No marker.

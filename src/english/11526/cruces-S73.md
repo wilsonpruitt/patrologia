@@ -110,3 +110,6 @@ Latin / English by script, word lists that do not match: 0030 39/70 · 0031 40/7
 2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
 0353C the Latin shown, *deducere* and *ducere*: without it the sentence says nothing. 0354D "shall give" / "will give"; question mark set (*Quam multos putamus ... possunt.*). 0358D question mark set. 0360C "shall toss, shall scorn" / "will" (Ps 43:6, as 0297A). 0361C question mark dropped: a statement. 0364D "because thy servant hears" / "for" (as 0277C). 0366D "trustingly" / "with confidence" (*confidenter*). 0367B "those who mourn" / "they who". 0367D "of the wisdom and knowledge" / "of the wisdom and of the knowledge" (as 0310A, 0317B). 0370A "the rendering" / "the recompense".
 **Marker out:** 0365D.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0361A** *inter nos*: perhaps *intra nos*, "within us". **0363D** *de quo* is God, *de qua* the house: put in order. **0367C** *quia* gives no reason for what stands before it, unless it explains *percussit*. No marker for these.

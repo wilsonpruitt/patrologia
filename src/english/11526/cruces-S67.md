@@ -119,3 +119,6 @@ See section 2 above. ⚑ to settle: *fremere* roar · *formosus* fair · *fastid
 2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
 0267D "cast down by insistence" / "cast down by their pressing" (*instantia*, so in 0336A).
 **Looked at and left:** *formosus* fair, *fastidire* feel distaste, *ebrietas* drunkenness, *saturari* be filled, *exspectatio* waiting, *circumspectio* "looking about" as a degree of waiting: they hold through the work. *in virtute tua* (Ps 121:7) "strength".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0266D** *hos ... illos*: "the first ... the second". **0272A** *nostram*: the foulness, "which does not exist". **0273B** *scilicet* brings in the whole phrase.

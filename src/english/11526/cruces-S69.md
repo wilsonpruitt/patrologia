@@ -100,3 +100,6 @@ Table above. Beside it: *praelatio* prelacy · *beneplacitum* good pleasure · *
 0291D, 0292A "all the deeps", "dark as the deep" / "all the abysses", "dark as the abyss" (Ps 134:6; the same words and the same argument at 0366D). 0292C-D, 0294D, 0304B "the vanity of the age", "come from the age", "coming from the age", "renouncing the age" / "world": *saeculum* where a man leaves it for the cloister, as 0329D. 0296D "the Orient from on high" / "the dayspring" (as 0349B). 0299C "lawful, unlawful love" / "licit, illicit"; 0302A "unlawful delight" / "illicit". 0301C "there seems to be this" / "this difference". 0304C "refused" / "has refused" (Ps 76:3, as 0357C).
 **Marker out:** 0297A.
 **Looked at and left:** *insidiae* "ambushes" in 0305B-0306A, where *laquei* are the snares.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0296B** *prae caeteris omnibus*: beyond other kinds of animal. **0296D** *quodammodo* goes with *dextrum cornu*. **0303B** `[cj:]` *duximus* / *diximus*. **0304A** `[cj:]` *ea* / *ex*. **0305C** `[cj:]` *aliisque* / *aliique*: the vices are the serpents.

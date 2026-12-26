@@ -118,3 +118,6 @@ s262, 0404D, *sed per orationem ante mortem pravi consensus erigitur.* and white
 0388C "And how many, think we, are the things" / "And how many do we think are the things ... judgment? Whence it comes about": the question ended four clauses too late. 0389D-0390A "crimes" three times / "wicked deeds" (*scelera*, § R4; *crimen* is "crime"). 0400A "how many do we see labor" / "how many we see labor": an exclamation with a full stop. 0400C "unlawful love" / "illicit". 0401C "If thou willest to be perfect" / "If thou wilt" (as 0374C). 0402D-0403A 1 Cor 2:9 as § R12 (as 0375A). 0404D "was congratulating himself" / "was rejoicing"; one question for two (*eripitur? nisi quod*).
 **Marker out:** 0399B (the patch). **Marker in:** 0403C.
 **Looked at and left:** 0399C *varia forte*: *varia* goes with *genera*, so it construes; not the case of 0317B. 0401B the ages: crux only.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0388D** *imprudenter*: perhaps *impudenter*; crux only. **0401B** `[cj:]` *triginta, vel quadraginta quinque* / *triginta quinque, vel quadraginta*: men fail from forty, and thirty-five is half of seventy. This is over the ruling that left the ages without a marker.

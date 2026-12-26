@@ -79,3 +79,6 @@ Latin / English by script, markers left out, on word lists that do not match (En
 0309C "Almighty his name" / "omnipotent is his name" (Exod 15:3, as 0269B). 0312D "people. The Lord" / "people, the Lord" (the patched comma). 0313C "Zion" / "Sion"; "in the light of thy face" / "of thy countenance" (Ps 88:16, *vultus*; *facies* is "face", 0349A). 0315A, 0319A "lust against" / "covet against" (Gal 5:17, § R8, as 0327D). 0318C "That which is of the spirit toward God it ought" / "That peace which is of the spirit toward God the spirit ought": the reader lost who does what. 0319A "for every injury, for which it is full peace" / "for every injury: for the spirit it is full peace". 0319B "guiles and ambushes" / "wiles and snares". 0320A "in the way of life of perfection" / "in a manner of life of perfection" (*conversatio*); question mark after "lordship" (*quantum putamus ... dominationis.*).
 **Marker in:** 0314C. **Patches:** the English follows all three.
 **Settled:** Ps 121:3 as S70 has it (it comes back nowhere else); Ps 137:3 "power"; Ps 83:8 "from virtue to virtue"; *pietas* "piety" of men and angels.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0306A** *a quo*: God, not the neighbors. **0311D** a stop before "That the flood": the Latin has a comma.

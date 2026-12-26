@@ -105,3 +105,7 @@ Latin / English by script, word lists that do not match (English "but" left out)
 0369C "lechery" / "lust" (§ R2). 0371A Rom 8:28 as 0279D. 0371D, 0372C question marks set in Ps 4:3 and 49:16. 0373B, 0384B "retribution" / "recompense". 0377B "foul thought" / "shameful" (*turpis*). 0378D "the piety of the divine dispensation" / "tenderness"; 0379A "to be pious" / "to be tender": of God (§ R1). 0385A "From the highest heaven" / "From highest heaven" (Ps 18:7, as 0292B); Isa 7:14 "will conceive, and will bear" (§ R9). 0386B "the B. Virgin Mary" / "the Blessed Virgin Mary".
 **Marker out:** 0381D *que*; the `[cj:]` of the same sentence stays.
 **Settled:** *illicitus* "illicit" for the whole work. *terra* stays "earth" in Psalm 71, also in Ps 84:12 (0386D), where the other pieces have "land".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0369C** `[cj:]` *imperfectio ... imperfectio* / *perfectio ... perfectio*: what makes a man such as he ought to be is perfection, and *illam perfectionem quae secundum formam est* follows. 1855 and both 1880 copies have *imperfectio*. This is over the line above that kept it bare.
+- **0371D** `[cj:]` *voluptates* / *voluntates*: he counts thought, affection and intention.
