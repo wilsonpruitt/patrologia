@@ -47,3 +47,6 @@ S76 title, prologues, Book I cap. 1-2 (four kinds of vision, greeting) · S77 I.
 ## After S80 (coordinator, 2026-12-25)
 - **The tables at the head of `cruces-S80.md` bind** (4:1-5:14; what stands for what): *sedes* seat, *thronus* throne, *sedilia* chairs · *lampas* torch · *mare vitreum* sea of glass · *fulgura, voces, tonitrua* lightnings, voices, thunders · *sigillum, signaculum* seal · *cithara* harp · *phiala* bowl · *odoramenta* perfumes, *incensum* incense · *solvere* loose (a seal), pay (a promise) · *exhibitio* performance · *illustrare* enlighten, *illuminare* illuminate.
 - Where *virtus* and *potestas* stand in one list: "power" and "authority".
+
+## After S83 (coordinator, 2026-12-25)
+- **The tables at the head of `cruces-S83.md` bind** (11:15-14:5; images): *draco* and Antichrist "he", *bestia* and *imago* "it" · *character* mark · *plaga* of the beast stroke (of the angels: plague) · *occidere* slay · *diadema* diadem · *solitudo* (12:6, 12:14) wilderness · *principatus* princedom · *exhibitio* performance of a promise, else showing forth.

@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S79, C4 In Apocalypsim Joannis, chunks 0016-0021. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and script for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0728D",
+      "to": "0728D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0727 (right column, from the head of Chapter IX)",
+      "source": "s262 c0727.png read by eye in half-columns at native size, corners read, against our file",
+      "found": "Our file agrees. No foot note."
+    },
+    {
+      "from": "0729A",
+      "to": "0730D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0729",
+      "source": "s262 c0729.png read by eye in half-columns at native size, corners read, against our file",
+      "found": "malus existi (0729A), Et quantum tanquam fur (0730C) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0731A",
+      "to": "0732D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0731",
+      "source": "s262 c0731.png read by eye in half-columns at native size, corners read, against our file",
+      "found": "Qui vicerit sic, (0731C) with the comma after sic; nunquam fuisse non scriptum (0732B), Matth. xv (0732B) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0733A",
+      "to": "0734D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0733",
+      "source": "s262 c0733.png read by eye in half-columns at native size, corners read, against our file",
+      "found": "suae perfectionis (0733A), Et quantum quae (0733D), per futurum (0734A), pravitatem virtutis (0734C), quidem episcopi (0734D) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0735A",
+      "to": "0736D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0735",
+      "source": "s262 c0735.png read by eye in half-columns at native size, corners read, against our file",
+      "found": "quod tunc ignorant (0735A), ad horam tentationis (0735B), non in terra in qua (0736D) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0737A",
+      "to": "0738D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0737",
+      "source": "s262 c0737.png read by eye in half-columns at native size, corners read, against our file",
+      "found": "nulla celanda celat (0738A), quam nunquam diu (0738C) plain; specks after scribe (0737C). Our file agrees. Signature PATROL. CXCVI. 24 at the foot. No foot note."
+    },
+    {
+      "from": "0739A",
+      "to": "0740D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0739",
+      "source": "s262 c0739.png read by eye in half-columns at native size, corners read, against our file",
+      "found": "similitudinem tibi dixit (0739A), a quo sunt certa bona (0740B) plain; the commas of quia et, si quis (0739C) there. Our file agrees. No foot note."
+    },
+    {
+      "from": "0741A",
+      "to": "0742D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0741",
+      "source": "s262 c0741.png read by eye in half-columns at native size, corners read, against our file",
+      "found": "irreprehensibilium judicans (0742B), emovere (0742D) plain; stop after Thyatirae (0742A). Our file agrees. Book I ends with a short rule. No foot note."
+    }
+  ]
+}

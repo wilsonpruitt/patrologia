@@ -1,0 +1,100 @@
+{
+  "_note": "Stint S83, C4 In Apocalypsim Joannis, chunks 0042-0048. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and script for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0794C",
+      "to": "0794D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0793 (right column, from the head of Chapter VIII)",
+      "source": "s262 c0793.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "mortalitas plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0795A",
+      "to": "0796D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0795",
+      "source": "s262 c0795.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "peccati, talis ac tempus, servis suis plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0797A",
+      "to": "0798D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0797",
+      "source": "s262 c0797.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "terram. (full stop, 0797A) where our file has a comma; par justitiam plain. Else our file agrees. No foot note."
+    },
+    {
+      "from": "0799A",
+      "to": "0800D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0799",
+      "source": "s262 c0799.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "audivit (enlarged), principium, partem (0799C), praeliabantur (0800C), Ecclesia adjuvante, gratia plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0801A",
+      "to": "0802D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0801",
+      "source": "s262 c0801.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "dono, et bonorum angelorum; (0801C), cautelam without ad, animalibus plain; ad vos (0802B) worn. Our file agrees. No foot note."
+    },
+    {
+      "from": "0803A",
+      "to": "0804D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0803",
+      "source": "s262 c0803.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "septem diademata and magnum (0804C) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0805A",
+      "to": "0806D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0805",
+      "source": "s262 c0805.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "quorum nomina sunt scripta without non (0805D) plain; Chri-/tianorum (0806D). Else our file agrees. No foot note."
+    },
+    {
+      "from": "0807A",
+      "to": "0808D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0807",
+      "source": "s262 c0807.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "conformantis, potior, apud quod, antemos plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0809A",
+      "to": "0810D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0809",
+      "source": "s262 c0809.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "designat (enlarged) plain; rutilant with a worn r (0809D, enlarged) where our file has tutilant: pending patch. (Galat. II) as printed. Else our file agrees. No foot note."
+    },
+    {
+      "from": "0811A",
+      "to": "0811D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0811 (left column, to the end of Chapter VI)",
+      "source": "s262 c0811.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "no stop before Dicat; enlm (enlarged). Our file agrees. No foot note."
+    }
+  ]
+}
