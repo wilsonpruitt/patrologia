@@ -70,3 +70,6 @@ I read the opening of 0046 and the open places: right. 0770C stays. 0768D *chari
 
 ## After S139, coordinator's rulings
 0774D: the brackets are a reader's pen in g135; g37 has none (seen by the coordinator). They go out of the Latin (the two patches deleted) and out of the English. The square brackets at 0729C and 0763A stand in both copies: print. 0773D, 0774D, 0777D, 0785A, 0785C, 0786A: the markers stay. *acedia* sloth. 0780A, 0782A: crux only.
+
+## After S140, coordinator's rulings
+0789B: the print and Matt. 7:25 have *flumina*: patch, marker OUT, "the rivers come". 0793D: the print's *electus* answers *reprobis*: patch, "each elect man". 0797B stays. 0788B, 0787A: patch. 0792B: crux only. *retributio*: recompense.

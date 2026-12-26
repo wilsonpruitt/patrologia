@@ -726,3 +726,6 @@ This work's `[sic:]` markers stood on columns nobody had read. All were read thi
 The Latin is corrected in `data/tei-patches/8970.json` and each marker is removed from the English.
 
 Full ledger for all 23 works swept: `data/plate-sweep/2026-08-29-sic-sweep.tsv`.
+
+## CORRECTION, 2026-12-26 (found while 90021 was translated)
+- **0730A** *Cantus pullorum*: cockcrow, the hour when Raguel rises to dig the grave (Tob. 8:11, *circa pullorum cantum*). It was "the singing of the young birds".
