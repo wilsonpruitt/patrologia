@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S141, 90021, chunks 0059-0063. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in halves (two columns together, 0.77 of 300 dpi), every line against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (only through FLAGS2-C and VARIANTS2-C; not opened)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0800A",
+   "to": "0800D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0799",
+   "source": "g135 c0799.png",
+   "found": "none (0800A-D only)"
+  },
+  {
+   "from": "0801A",
+   "to": "0802D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0801",
+   "source": "g135 c0801.png",
+   "found": "0801A recipiat. Nemo; sexum. aetatem."
+  },
+  {
+   "from": "0803A",
+   "to": "0804D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0803",
+   "source": "g135 c0803.png",
+   "found": "0803A contumelisos."
+  },
+  {
+   "from": "0805A",
+   "to": "0806D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0805",
+   "source": "g135 c0805.png",
+   "found": "0805D demis as ours; 0806A derelictus."
+  },
+  {
+   "from": "0807A",
+   "to": "0808D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0807",
+   "source": "g135 c0807.png",
+   "found": "0807D eundo : ; vegationem; 0808D nisi dimissis as ours; note (53)."
+  },
+  {
+   "from": "0809A",
+   "to": "0810D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0809",
+   "source": "g135 c0809.png",
+   "found": "0810C Magdalenae as ours; quinquaginta, Non."
+  },
+  {
+   "from": "0811A",
+   "to": "0812D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0811",
+   "source": "g135 c0811.png",
+   "found": "0811B haemoroissa; Moyse, Samuele; 0811C spiritualem, prolem; delectationem; prophetis as ours; 0812C sensum; 0812D satifactione."
+  },
+  {
+   "from": "0813A",
+   "to": "0814A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0813",
+   "source": "g135 c0813.png",
+   "found": "0813A laborem sollicitum without et; 0813B subjugitur; ut desidiam as ours; 0813C voeis; 0813D Chisto."
+  }
+ ]
+}

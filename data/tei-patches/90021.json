@@ -59,20 +59,6 @@
   },
   {
    "work": "90021",
-   "col": "0774D",
-   "find": "Propterea\nmajus vitium est non amare bonum",
-   "replace": "Propterea\n[majus vitium est non amare bonum",
-   "why": "PLATE g135 sheet 773/774 (enlarged x3, right column, in the exposition of the fifth petition): the opening square bracket [ stands before 'majus vitium'; the TEI dropped it. (The editor's other brackets in the piece, [Octaviani], [diversas], [lotionem], [ facimus ], [depositas], are in our file.)"
-  },
-  {
-   "work": "90021",
-   "col": "0774D",
-   "find": "inveniri\npotest.</p>",
-   "replace": "inveniri\npotest. ]</p>",
-   "why": "PLATE g135 sheet 773/774, right column: the closing bracket ] stands after 'potest.' at the end of the paragraph (with a space before it); the TEI dropped it. See the opening bracket at 'majus vitium'."
-  },
-  {
-   "work": "90021",
    "col": "0789A",
    "find": "impotentiam. <hi>libera nos a malo</hi>,</p>",
    "replace": "impotentiam, <hi>libera nos a malo</hi>.</p>",
@@ -500,13 +486,6 @@
   },
   {
    "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
-   "col": "0715A",
-   "find": "<hi>Deus enim est, qui operatur in\nnobis",
-   "replace": "Deus enim est, qui <hi>operatur in\nnobis",
-   "why": "[line-by-line] print sets 'Deus enim est, qui' upright and only 'operatur... perficere' italic; ours italicised Deus (chunk) / the whole clause (TEI)"
-  },
-  {
-   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
    "col": "0717B",
    "find": "nemo, nisi per illum",
    "replace": "nemo, nisi qui per illum",
@@ -924,6 +903,132 @@
    "find": "lapidem,</hi> \nPerversa",
    "replace": "lapidem.</hi> \nPerversa",
    "why": "[line-by-line] g135 sheet 825: print full stop after the italic ... super lapidem; ours comma runs the next sentence on."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0654D",
+   "find": "filii Israel Pharaoni.",
+   "replace": "filii Israel Pharaoni,",
+   "why": "[stints S131-S141] print comma"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0672D",
+   "find": "manibus tenet, dum",
+   "replace": "manibus tenent, dum",
+   "why": "[stints S131-S141] g135 and g37 plain"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0679D",
+   "find": "vel sapientem, vel ducem,",
+   "replace": "vel sapientem, vel dulcem,",
+   "why": "[stints S131-S141] g135 and g37 plain; Sermon aut dulcem"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0688D",
+   "find": "ad discernendum, qui vetitum",
+   "replace": "ad discernendum, quia vetitum",
+   "why": "[stints S131-S141] g135 and g37 plain; Isidore"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0720B",
+   "find": "corporis participationi confirmari",
+   "replace": "corporis participatione confirmari",
+   "why": "[stints S131-S141] g135 plain; Raban, Angelomus, Gloss"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0721A",
+   "find": "perfecte impleatur, Quatuor",
+   "replace": "perfecte impleatur. Quatuor",
+   "why": "[stints S131-S141] g135 plain"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0728D",
+   "find": "velut\nin alio coeli",
+   "replace": "velut\nin albo coeli",
+   "why": "[stints S131-S141] g135 and g37 plain; Bede"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0788B",
+   "find": "Domine: qui\nsolus potest,",
+   "replace": "Domine: qui\nsolus potes,",
+   "why": "[stints S131-S141] g135 plain"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0787A",
+   "find": "velle cognovimus,\nPropterea",
+   "replace": "velle cognovimus.\nPropterea",
+   "why": "[stints S131-S141] print has the stop"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0789B",
+   "find": "veniunt fulmina,",
+   "replace": "veniunt flumina,",
+   "why": "[stints S131-S141] g135; Matt. 7:25"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0793D",
+   "find": "Sic et erectus quisque",
+   "replace": "Sic et electus quisque",
+   "why": "[stints S131-S141] print electus, answering reprobis"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0801A",
+   "find": "fine recipiat, Nemo",
+   "replace": "fine recipiat. Nemo",
+   "why": "[stints S131-S141] print has the stop"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0811B",
+   "find": "prophetis,\nMoyse. Samuele,",
+   "replace": "prophetis,\nMoyse, Samuele,",
+   "why": "[stints S131-S141] print comma"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0713A",
+   "find": "saporem in\ncircumscriptae",
+   "replace": "saporem\nincircumscriptae",
+   "why": "[stints S131-S141] one word in g135; Gregory"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0715A",
+   "find": "<hi>Deus</hi> \n enim est, qui <hi>operatur",
+   "replace": "Deus \n enim est, qui <hi>operatur",
+   "why": "[stints S131-S141] print sets Deus upright"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0699D",
+   "find": "(Sap. II)</note>\n            </hi> \nPotest",
+   "replace": "(Sap. II)</note>\n            </hi>. \nPotest",
+   "why": "[stints S131-S141] print has the stop"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0730D",
+   "find": "peccatoribus gaudent</p>",
+   "replace": "peccatoribus gaudent.</p>",
+   "why": "[stints S131-S141] print has the stop"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0729D",
+   "find": "CAP. VIII <hi>De hostibus",
+   "replace": "CAP. VIII. <hi>De hostibus",
+   "why": "[stints S131-S141] print has the stop"
   }
  ]
 }
