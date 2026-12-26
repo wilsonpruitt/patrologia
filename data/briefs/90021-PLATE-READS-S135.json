@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S135, 90021, chunks 0028-0032. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in six crops each at the full 300 dpi render, word by word against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (by eye at 0728D; else its OCR in FLAGS2-B.tsv)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0713C",
+   "to": "0714D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0713",
+   "source": "g135 c0713.png",
+   "found": "0714B Benadad, dixid; 0714C sumni regis. Else as ours. gratiae Dei 0714D in both."
+  },
+  {
+   "from": "0715A",
+   "to": "0716D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0715",
+   "source": "g135 c0715.png",
+   "found": "0715A Deus upright; 0715C at quos; 0716C peocati, 'haec: et'; 0716D Sumanitis twice. contradicente 0716A in both."
+  },
+  {
+   "from": "0717A",
+   "to": "0718D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0717",
+   "source": "g135 c0717.png",
+   "found": "0717C Coenaculnm; 0717D alis; 0718B spirtualem, circumspectisnem, Chisto; 0718C Domino, no quasi. qui Christus, viduae in both."
+  },
+  {
+   "from": "0719A",
+   "to": "0720D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0719",
+   "source": "g135 c0719.png",
+   "found": "0719A conquens; 0719B creaturum; 0720A existimantes., propheta esse; 0720B participatione; 0720D obtinebat Samariam."
+  },
+  {
+   "from": "0721A",
+   "to": "0722D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0721",
+   "source": "g135 c0721.png",
+   "found": "0721A 'tempore tranquillitatem', 'impleatur. Quatuor'; 0721C Jesabel; 0721D dominus, ulttone; 0722D 'homo, Dei'. Syram in both."
+  },
+  {
+   "from": "0723A",
+   "to": "0724D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0723",
+   "source": "g135 c0723.png",
+   "found": "0723B ne virtutibus, dissimilitidinis; 0723C head XXVII, immunatias; 0723D iniquitamento; 0724A afferetur, xxxiii, obsiret; 0724C animo fidelium; 0724D exertium, restitendum. subdito in both."
+  },
+  {
+   "from": "0725A",
+   "to": "0726D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0725",
+   "source": "g135 c0725.png",
+   "found": "0725C expendantur; 0726B bona opere; 0726C servus Babylonis (no regis), V Reg. gemit twice in both."
+  },
+  {
+   "from": "0727A",
+   "to": "0728D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0727",
+   "source": "g135 c0727.png",
+   "found": "0727D 'diligit, me'; 0728C quadraginti decem; 0728D albo coeli (g37 too, enlarged). in fidelium numero, eamdam poenitenti in both."
+  },
+  {
+   "from": "0729A",
+   "to": "0729B",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0729",
+   "source": "g135 c0729.png",
+   "found": "upper part to the end of cap. V: 'fraternae, necessitatis'. Else as ours; sexcenti triginta sex in both."
+  }
+ ]
+}
