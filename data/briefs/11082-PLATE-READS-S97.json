@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S97, Victorine C5, De sacramentis, chunks 0045-0050. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0296B",
+      "to": "0296D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0295",
+      "source": "b54 c0295.png read by eye in half-column crops at native size, corners and last lines; u176 c0295.png in strips at the doubtful places only, and by OCR",
+      "found": "Right column from CAP. XXI to the foot, letter for letter. The rest of the page is S96's."
+    },
+    {
+      "from": "0297A",
+      "to": "0298D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0297",
+      "source": "b54 c0297.png read by eye in half-column crops at native size, corners and last lines; u176 c0297.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. 297D poena vera and 298D creato plain, both printings. 298D traduxit is followed by a raised dot (1879 a semicolon); our file has a spaced hyphen. No foot note."
+    },
+    {
+      "from": "0299A",
+      "to": "0300D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0299",
+      "source": "b54 c0299.png read by eye in half-column crops at native size, corners and last lines; u176 c0299.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. 299C no stop between est and sed. 300B fecerit; a semicolon (1879 a comma). 300D paterno semine sunt, both printings."
+    },
+    {
+      "from": "0301A",
+      "to": "0302D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0301",
+      "source": "b54 c0301.png read by eye in half-column crops at native size, corners and last lines; u176 c0301.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter in the text. Head of CAP. XXXI: the last word is worn, \"ammum\"; b54 may have had animum, 1879 and the list (181C) have animam. Not settled, no patch."
+    },
+    {
+      "from": "0303A",
+      "to": "0304D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0303",
+      "source": "b54 c0303.png read by eye in half-column crops at native size, corners and last lines; u176 c0303.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. 303A assignari videmur, 303C maculam ... dilatatur, both printings. 304B imputatur. quantum and tollitur; Hoc as our file."
+    },
+    {
+      "from": "0305A",
+      "to": "0306D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0305",
+      "source": "b54 c0305.png read by eye in half-column crops at native size, corners and last lines; u176 c0305.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. 305A misericord am: worn sort, a blank where the i stood; 1879 misericordiam: patch filed. 305B eousque, our file cousque: patch filed."
+    },
+    {
+      "from": "0307A",
+      "to": "0308D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0307",
+      "source": "b54 c0307.png read by eye in half-column crops at native size, corners and last lines; u176 c0307.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. 308D Isaias ait: the a worn to a dot, 1879 ait: the patch in our file is right."
+    },
+    {
+      "from": "0309A",
+      "to": "0310D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0309",
+      "source": "b54 c0309.png read by eye in half-column crops at native size, corners and last lines; u176 c0309.png in strips at the doubtful places only, and by OCR",
+      "found": "Both columns to CAP. VIII; the foot of the right column is S98's. 309A super erat, two words, both printings (1879 at a line end)."
+    }
+  ]
+}

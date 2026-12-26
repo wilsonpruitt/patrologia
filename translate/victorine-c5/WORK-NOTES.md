@@ -94,3 +94,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S96 (coordinator, 2026-12-26)
 - **Table 1 at the head of `cruces-S96.md` binds** (the two appetites): *appetitus justi* the appetite for the just, *appetitus commodi* the appetite for the advantageous, *commodum* advantage, *appetere* reach for, *affectus / effectus* affection / effect, *necessitas concupiscendi* necessity of coveting · *fomentum* sustenance · *possibilitas* capability · *instructus* instructed (281B). *media* indifferent, *custodia* guard (over what S96's cruces say). Markers CONFIRMED (294D the least sure). 285B-C, 289C, 291B crux only.
+
+## After S97 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S97.md` bind** (original sin; the lawsuit of man, God and the devil): *causa* **cause** · *patronus* patron · *vindicare* claim · *satisfacere* make satisfaction · *recompensare, retributio* give in compensation, recompense · *vegetare* enliven beside *vivificare* quicken · *purgatorium* purgatorial fire · *lavacrum* washing. 11093 (*Miscellanea*, Latin) has the lawsuit: a second witness.
+- A misprint INSIDE a quotation is `[cj:]`; `[var:]` only where Hugh's own Bible differs.

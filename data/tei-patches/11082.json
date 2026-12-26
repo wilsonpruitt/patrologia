@@ -1498,6 +1498,20 @@
    "find": "potentiam\nsuam et gratiam ostendit",
    "replace": "potentiam\nsuam, et gratiam ostendit",
    "why": "S94 b54, 1879: comma (S94)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0305A",
+   "find": "per misericord am in tertia",
+   "replace": "per misericordiam in tertia",
+   "why": "S97 b54 worn i; 1879 misericordiam (S97)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0305B",
+   "find": "cousque peccata patrum in filiis",
+   "replace": "eousque peccata patrum in filiis",
+   "why": "S97 b54 enlarged: e; 1879 eousque (S97)"
   }
  ]
 }

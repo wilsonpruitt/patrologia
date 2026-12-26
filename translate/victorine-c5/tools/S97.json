@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0305A",
+  "chunk": "0048",
+  "tei_find": "per misericord am in tertia",
+  "tei_replace": "per misericordiam in tertia",
+  "chunk_find": "per misericord am in tertia",
+  "chunk_replace": "per misericordiam in tertia",
+  "why": "b54 worn i; 1879 misericordiam (S97)"
+ },
+ {
+  "col": "0305B",
+  "chunk": "0048",
+  "tei_find": "cousque peccata patrum in filiis",
+  "tei_replace": "eousque peccata patrum in filiis",
+  "chunk_find": "cousque peccata patrum in filiis",
+  "chunk_replace": "eousque peccata patrum in filiis",
+  "why": "b54 enlarged: e; 1879 eousque (S97)"
+ }
+]
