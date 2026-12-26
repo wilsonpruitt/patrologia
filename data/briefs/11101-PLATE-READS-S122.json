@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S122, 11101, chunks 0011-0015. a54 = the 1854 printing, which our file follows; g79 = the 1879 reprint, opened only at the doubtful places named here.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d0/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d0/g79 (doubtful places only)",
+ "page_map": "translate/victorine-d0/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0224B",
+   "to": "0224D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0223",
+   "source": "a54 c0223.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "From CAP. XII to the foot of 224. Word for word with our file. The upper part of the sheet is S121's."
+  },
+  {
+   "from": "0225A",
+   "to": "0226D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0225",
+   "source": "a54 c0225.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Agrees. inclinabit, origne, Doside, Pompeins as our file. No foot note."
+  },
+  {
+   "from": "0227A",
+   "to": "0228D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0227",
+   "source": "a54 c0227.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Agrees; notes 34, 35 agree."
+  },
+  {
+   "from": "0229A",
+   "to": "0230D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0229",
+   "source": "a54 c0229.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "0230B a54 'adversus cum' with a filled letter, as in 'aciem' beside it; g79 plain eum: patch. Note 36 agrees."
+  },
+  {
+   "from": "0231A",
+   "to": "0232D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0231",
+   "source": "a54 c0231.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Agrees, names letter by letter. Notes 37, 38 agree."
+  },
+  {
+   "from": "0233A",
+   "to": "0234D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0233",
+   "source": "a54 c0233.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "0233D Aegypto, not Aegyptio (g79 plain): patch. Note 39 agrees."
+  },
+  {
+   "from": "0235A",
+   "to": "0236D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0235",
+   "source": "a54 c0235.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Agrees. Note 40: 32, not 52, in both prints: patch. Notes 41-45 agree."
+  },
+  {
+   "from": "0237A",
+   "to": "0238D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0237",
+   "source": "a54 c0237.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "0237B S.lvius Capetus (Silvius plain in g79; ours Salvius) and a stop after Amulius: patches. Note 46 agrees."
+  },
+  {
+   "from": "0239A",
+   "to": "0239C",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0239",
+   "source": "a54 c0239.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "To the end of CAP. I of Book VI, with the upper half of 240 and note 47. vitiis plain (g79 vitis); malorum in both. The rest is S123's."
+  }
+ ]
+}
