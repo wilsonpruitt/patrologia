@@ -23,3 +23,6 @@ I read 0000 and 0003 against the Latin: right, exact, alive; no negative lost. T
 ## After S144, coordinator's rulings
 I read half of 0005, the end of TIT. XLI and every `[cj:]`: right, no negative lost. Its four tables bind. 0483A, 0483B, 0488A stay; **0483C marker OUT** (crux only: a conjecture needs a sentence that is false or impossible as printed, not one that would be neater). 0494C as printed, crux: YES. *exemplum* "copy" only against *exemplar*: YES. *conditio* "creation", or "condition" of a state.
 **S150:** Titles XXV and XXVI come back at 0584D-0585A: same English as 0491; there the print has *non clarescunt*, here no *non*: look at both prints, translate each as it stands, one crux.
+
+## After S145, coordinator's rulings
+I read TIT. LXXIV and LXXV whole (0509A-0511A) and every marker: right, no negative lost; the letter to a troubled friend reads as a letter. Its four tables bind. All three `[cj:]` stay. *animus* "mind" in TIT. LXX, *anima* "she" in TIT. LII: YES, there only. The misplaced points at 0503C, 0505C, 0510D read by the sense, listed: YES. 0508C, 0513C: crux only.

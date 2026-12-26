@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S145, 90031 Miscellanea I-II, chunks 0010-0015. a54 = 1854, the control; g79 = 1879.",
+  "series": "pl",
+  "volume": 177,
+  "scan": "raw/scans/victorine-d3/a54",
+  "second_witness": "raw/scans/victorine-d3/g79",
+  "page_map": "raw/scans/victorine-d3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0498A",
+      "to": "0498D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0497",
+      "source": "a54 c0497.png read whole by eye in quarter crops, corners checked; not opened",
+      "found": "tranfusa (498A) plain. A blot after coeperit (498B). Foot: end of note 48."
+    },
+    {
+      "from": "0499A",
+      "to": "0500D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0499",
+      "source": "a54 c0499.png read whole by eye in quarter crops, corners checked; g79 col. 500 read by eye",
+      "found": "concludens (500D) plain. No foot note."
+    },
+    {
+      "from": "0501A",
+      "to": "0502D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0501",
+      "source": "a54 c0501.png read whole by eye in quarter crops, corners checked; g79 col. 502 read by eye",
+      "found": "Semicolon after rara sunt (502C): patch. Points at 501A as in our file. Foot: note 48*, disceptariut."
+    },
+    {
+      "from": "0503A",
+      "to": "0504D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0503",
+      "source": "a54 c0503.png read whole by eye in quarter crops, corners checked; g79 503-504 read by eye",
+      "found": "seperequitans, adversitate twice (504A). Foot: note 49, keyed before Ferculum."
+    },
+    {
+      "from": "0505A",
+      "to": "0506D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0505",
+      "source": "a54 c0505.png read whole by eye in quarter crops, corners checked; g79 col. 506 read by eye",
+      "found": "solum credere est fidei, non (505C); boni mali (506C); no stop after de fide. No foot note."
+    },
+    {
+      "from": "0507A",
+      "to": "0508D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0507",
+      "source": "a54 c0507.png read whole by eye in quarter crops, corners checked; g79 col. 508 read by eye",
+      "found": "alitur, non salvatur; Magnan ecessitate (508D). No foot note."
+    },
+    {
+      "from": "0509A",
+      "to": "0510D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0509",
+      "source": "a54 c0509.png read whole by eye in quarter crops, corners checked; g79 col. 510 read by eye",
+      "found": "parvulis; et qui (510D). No stop after cathedra. No foot note."
+    },
+    {
+      "from": "0511A",
+      "to": "0512D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0511",
+      "source": "a54 c0511.png read whole by eye in quarter crops, corners checked; not opened",
+      "found": "creaturae [Creatori] (512C). Foot: note 50."
+    },
+    {
+      "from": "0513A",
+      "to": "0513C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0513",
+      "source": "a54 c0513.png read whole by eye in quarter crops, corners checked; g79 col. 513 read by eye",
+      "found": "nunquam vult, et nunquam potest (513C). No foot note."
+    }
+  ]
+}
