@@ -169,7 +169,12 @@ const prettyKey = k => {
 };
 const correctionFor = (noteContent, col) => {
   for (const c of corrections.get(String(col).toLowerCase()) ?? []) {
-    if (noteContent.includes(c.refDisplay)) return c;
+    // whole reference only: "I Cor. VI" must not match "I Cor. VII", nor "I Cor. I" match "II Cor. I" (11082, col. 592B)
+    const i = noteContent.indexOf(c.refDisplay);
+    if (i < 0) continue;
+    const before = noteContent[i - 1] ?? '', after = noteContent[i + c.refDisplay.length] ?? '';
+    if (/[A-Za-z0-9]/.test(before) || /[A-Za-z0-9]/.test(after)) continue;
+    return c;
   }
   return null;
 };
