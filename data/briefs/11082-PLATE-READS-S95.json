@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S95, Victorine C5, De sacramentis, chunks 0034-0038. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0266B",
+      "to": "0266D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0265",
+      "source": "b54 c0265.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Right column from CAP. V. fortis for foris in both printings. Else letter for letter. No foot note."
+    },
+    {
+      "from": "0267A",
+      "to": "0268D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0267",
+      "source": "b54 c0267.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Letter for letter; the setup patch at 0267D (dittography) confirmed. No stop after laederetur in either printing. No foot note."
+    },
+    {
+      "from": "0269A",
+      "to": "0270D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0269",
+      "source": "b54 c0269.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "demonstrare, pecasset in both printings. Else letter for letter. No foot note."
+    },
+    {
+      "from": "0271A",
+      "to": "0272D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0271",
+      "source": "b54 c0271.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "bonum, scientia, inobedentia, illae, visibiliter as our file. An ink blot between hominis and per (0271D), not type. dicimus with a semicolon (pending). No foot note."
+    },
+    {
+      "from": "0273A",
+      "to": "0274D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0273",
+      "source": "b54 c0273.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "infirmi-mitatem over the line end (0273A), not in u176. fugit in both. No foot note."
+    },
+    {
+      "from": "0275A",
+      "to": "0276D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0275",
+      "source": "b54 c0275.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "quam (0276C), in terra culturas, homines (0276D) in both printings. No foot note."
+    },
+    {
+      "from": "0277A",
+      "to": "0278D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0277",
+      "source": "b54 c0277.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "vita aeterna (0278A), genere humano (0278D) in both printings. No foot note."
+    },
+    {
+      "from": "0279A",
+      "to": "0280B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0279",
+      "source": "b54 c0279.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Letter for letter. No foot note in the columns."
+    }
+  ]
+}

@@ -88,3 +88,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S94 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S94.md` bind** (free choice; turning away and turning to; the spirit joined to the body). *habilitas* aptness, also of free choice here · *motus* **movement**, of will and mind; motion, of bodies · *moderamen* guiding (S93's "governance" at 251A to follow) · *exordium* outset beside *principium*, else beginning · *mansio* **dwelling** (live 11084, R8; S90's "abiding place" to follow at harmonise) · *liberum arbitrium* free choice, *electio* election · *spiritus rationalis* small s.
 - 253D as rendered: YES. Markers CONFIRMED.
+
+## After S95 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S95.md` bind** (the two senses, the two goods, the two precepts; the state before sin). *praeceptum naturae · disciplinae* the precept of nature · of discipline; its three parts *praeceptio, prohibitio, concessio* **command, prohibition, concession** · *necessaria, noxia, media* necessary, harmful, **indifferent** · *custodia* **guard** · *in patria, in via* in the fatherland, on the way · *gratia creatrix, salvatrix* creating, saving grace · *genus humanum* the human race.
