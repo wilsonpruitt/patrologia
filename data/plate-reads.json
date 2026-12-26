@@ -63289,6 +63289,708 @@
      "found": "Corners 173/174. Five lines, then the rule and the next work. Words agree. No foot note."
     }
    ]
+  },
+  "11526": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "raw/scans/victorine-c3/s262 (300 dpi)",
+   "second_witness": "raw/scans/victorine-c3/u0196, g104, cur (OCR; single words by eye)",
+   "page_map": "translate/victorine-c3/PAGE-MAP.tsv",
+   "reads": [
+    {
+     "from": "0265D",
+     "to": "0266D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0265 (below the rule)",
+     "source": "s262 c0265.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Title in heavy type, full width, under the end of the preceding work and a double rule; short rule; ADNOTATIO IN PSALMUM II. No author line. Our file agrees. No foot note."
+    },
+    {
+     "from": "0267A",
+     "to": "0268D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0267",
+     "source": "s262 c0267.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "persuasitas (0267A) plain, enlarged; 1880 (u0196, g104, cur, seen) the same: Migne's. Comma after judicio (0268A) plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0269A",
+     "to": "0270D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0269",
+     "source": "s262 c0269.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Astisterunt (0269B) plain; 1880 (u0196, g104, seen) the same: Migne's. Full stop before Quia ad Creatoris (0270B) plain. I Joan without a point. Our file agrees. No foot note."
+    },
+    {
+     "from": "0271A",
+     "to": "0272D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0271",
+     "source": "s262 c0271.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "cum in coelis (0271B) plain c, enlarged; u0196 prints eum (seen). ti-|melio (0271C) plain; 1880 timelio (three copies seen). comma after concipiunt (0272C) and after sublimitas (0271A) plain. Psal. XX plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0273A",
+     "to": "0274D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0273",
+     "source": "s262 c0273.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Head ADNOTATIO IN PSALMUM XXX. plain. requiescum (0273A) plain; 1880 the same (g104, cur, seen). 0273B the first letter of ustuanti is a clogged ae ligature, too wide for a u: aestuanti; u0196 prints ustuanti (seen). 0274A a closing square bracket after intelligentiam., with no opening bracket in the piece; u0196 has none (seen). quae hoc ipsum quod capere non potest (0274B) plain; 1880 the same (u0196, g104, seen). No foot note."
+    },
+    {
+     "from": "0275A",
+     "to": "0276D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0275",
+     "source": "s262 c0275.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "exacuet, Quanto, id ejus appetitum (0275B-C), profectum (0275B), quemdam et spontaneum (0275C) plain. No stop after norunt (0276A). requiescam (0276D) in the closing quotation, against requiescum at 0273A. Our file agrees. No foot note."
+    },
+    {
+     "from": "0277A",
+     "to": "0278D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0277",
+     "source": "s262 c0277.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+     "found": "No difference. 0277C non tam amant quam tolerant plain; 0278A-D refrain with and without ego as in our file. Our file agrees with s262. No foot note."
+    },
+    {
+     "from": "0279A",
+     "to": "0280D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0279",
+     "source": "s262 c0279.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+     "found": "quantum plain three times (0279D), 1880 the same; no stop after de misericordia tua; Placuit, inquam, mihi (0280B) plain; non introivi (0280D) plain. FLAGS F084-F089 noise. Our file agrees with s262. No foot note."
+    },
+    {
+     "from": "0281A",
+     "to": "0282D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0281",
+     "source": "s262 c0281.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+     "found": "quam pium tam bonum est (0281B) plain; cum consilio vanitatis (0281D, 0282B) plain; quasi quemdam plain; no stop after recipio (0282C). FLAGS F091-F099 noise. Our file agrees with s262. No foot note."
+    },
+    {
+     "from": "0283A",
+     "to": "0284D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0283",
+     "source": "s262 c0283.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+     "found": "interne quietis (0283A), inter portam (0283C), Quonam (0284A; 1880 Quoniam), non jam cum facile (0284B, c plain), redarguet (0284C), Figunt (0284D), audivi ecclesiam (0284D) plain; malignantium with a comma before Sed (0284B, enlarged); no stop after sedebo (0284D, enlarged). FLAGS F101-F105 noise or 1880. Our file agrees with s262. No foot note."
+    },
+    {
+     "from": "0285A",
+     "to": "0286D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0285",
+     "source": "s262 c0285.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+     "found": "ab effectu meo (0285B) plain, enlarged; circo (0286B) plain, enlarged, 1880 cito (g104 seen); haedum anteactum and agnum agniculum immaculatum (0286C-D) plain, 1880 the same. FLAGS F110, F112 noise. Our file agrees with s262. No foot note."
+    },
+    {
+     "from": "0287A",
+     "to": "0288D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0287",
+     "source": "s262 c0287.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+     "found": "unamaliquam one word (0288D), 1880 two; colon after non studeant (0288B). FLAGS F115-F118 noise. Our file agrees with s262. No foot note."
+    },
+    {
+     "from": "0289A",
+     "to": "0290D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0289",
+     "source": "s262 c0289.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+     "found": "quamtum-|libet (0289B), tornitruo (0289C), in communem (0290C) plain; no comma between Deus and aliquando (0289D). FLAGS F122-F127 noise. Our file agrees with s262. No foot note."
+    },
+    {
+     "from": "0291A",
+     "to": "0291C",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0291",
+     "source": "s262 c0291.png read whole by eye in enlarged halves, left column, corners read, word by word against our file; 1880 (u0196, g104, cur) by OCR at doubtful words only",
+     "found": "Left column only (0291A-D); the sheet is over-inked but legible throughout; no difference. Our file agrees with s262. No foot note."
+    },
+    {
+     "from": "0291C",
+     "to": "0292D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0291",
+     "source": "s262 c0291.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+     "found": "No difference. The left column is heavily inked, all words legible. FLAGS F135 arrogantiae, F137 addet, F139 (Isa. I) stand. No foot note."
+    },
+    {
+     "from": "0293A",
+     "to": "0294D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0293",
+     "source": "s262 c0293.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+     "found": "No difference. voluit facere (0294B), Nihil itaque (0294B), confidentes (0294D) plain. F144, F146 noise. No foot note."
+    },
+    {
+     "from": "0295A",
+     "to": "0296D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0295",
+     "source": "s262 c0295.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+     "found": "One difference: 0295D surgunt with a broken s; our file urgunt (pending patch). in commo-|dum as two words, no stop after occurrit (0296C). F154-F164 noise. No foot note."
+    },
+    {
+     "from": "0297A",
+     "to": "0298D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0297",
+     "source": "s262 c0297.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+     "found": "No difference. impleverint (0297A), quam Pater in qua (0298D) plain. F165, F166, F173, F176 noise. No foot note."
+    },
+    {
+     "from": "0299A",
+     "to": "0300D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0299",
+     "source": "s262 c0299.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+     "found": "No difference. confringet eos (0299B), secundum detulit (0299C), stantem (0300A), parvitatis (0300B) plain. F179, F180, F182 noise. No foot note."
+    },
+    {
+     "from": "0301A",
+     "to": "0302D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0301",
+     "source": "s262 c0301.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+     "found": "No difference. variatur (0301C), quam quidem quid (0302A) plain. F185, F189, F190 noise. No foot note."
+    },
+    {
+     "from": "0303A",
+     "to": "0304D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0303",
+     "source": "s262 c0303.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+     "found": "No difference. cuncutitur (0303A) enlarged: clear cun-, blotted middle; second read of F192. duximus (0303B), ea consideratione (0304A) plain. Line ends of 0304A are worn but legible (enlarged). F193, F196, F201, F204 noise. No foot note."
+    },
+    {
+     "from": "0305A",
+     "to": "0305C",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0305",
+     "source": "s262 c0305.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+     "found": "Left column only. No difference. confringentis desertum, et confringet (0305A), aliisque (0305C) plain. F207, F216 (0305D, S70) seen too: accedens, (Psal. II) stand. F215 noise. No foot note."
+    },
+    {
+     "from": "0305C",
+     "to": "0306D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0305",
+     "source": "s262 c0305.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "From 0305C, line 12. No difference. fesium (0306C, enlarged), reliqui, gratiam (0306D) plain. No foot note."
+    },
+    {
+     "from": "0307A",
+     "to": "0308D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0307",
+     "source": "s262 c0307.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "No difference. ut fontem (0308B, enlarged) plain. No foot note."
+    },
+    {
+     "from": "0309A",
+     "to": "0310D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0309",
+     "source": "s262 c0309.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "No difference. et justitiam (0310A) plain. No foot note."
+    },
+    {
+     "from": "0311A",
+     "to": "0312D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0311",
+     "source": "s262 c0311.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "0312D 'dabit,' comma for our full stop (pending). luxum (0312D, enlarged), (I Cor. XII) at 0311D plain. No foot note."
+    },
+    {
+     "from": "0313A",
+     "to": "0314D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0313",
+     "source": "s262 c0313.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "0314B eum for our cum (enlarged), 0314C psalle for our psallo (worn letter, enlarged): pending. No foot note."
+    },
+    {
+     "from": "0315A",
+     "to": "0316D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0315",
+     "source": "s262 c0315.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "0315C ueque, a turned letter, enlarged; our file neque. interiora (0316A, enlarged) plain. Right edge of col. 316 heavily inked, legible. No foot note."
+    },
+    {
+     "from": "0317A",
+     "to": "0318D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0317",
+     "source": "s262 c0317.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "No difference. varia forte (0317B, enlarged) plain. No foot note."
+    },
+    {
+     "from": "0319A",
+     "to": "0320D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0319",
+     "source": "s262 c0319.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "No difference. non aedificat (0320D, enlarged) plain. The right corner number is damaged (reads 32-); the page follows 317/318 and precedes 321/322. No foot note."
+    },
+    {
+     "from": "0321A",
+     "to": "0322B",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0321",
+     "source": "s262 c0321.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+     "found": "To 0322B, Amen. No difference. No foot note."
+    },
+    {
+     "from": "0321B",
+     "to": "0322D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0321",
+     "source": "s262 c0321.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Heads XL and XLIV plain. et ea vult (0322B) plain, enlarged; u0196 the same (seen). dicit (not dejicit) after statu 0322C plain. Our file agrees. The top of the sheet, to 0321B and 0322B, belongs to S70. No foot note (PATROL. CXCVI. / 11 is the signature)."
+    },
+    {
+     "from": "0323A",
+     "to": "0324D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0323",
+     "source": "s262 c0323.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Head LXXIV plain. 0323C 'simul ?um prius': the first letter is a clogged e, closed at the middle, unlike the open c of 'sed cum plenum' lower down (enlarged x4); the OCR of s262 reads eum; u0196 prints eum (seen), g104 and cur the same by OCR. Our file has cum: pending patch. contradicit (0323C) plain; 1880 contradicet. No foot note."
+    },
+    {
+     "from": "0325A",
+     "to": "0326D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0325",
+     "source": "s262 c0325.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Corner 325 printed '323' with a battered 5. Heads LXXX and LXXX plain, both. Full stop after possit (0326A) plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0327A",
+     "to": "0328D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0327",
+     "source": "s262 c0327.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Head LXXXIV plain. Nunc autem quae ad pacem tuam sunt, sed venient (0327D) plain; mittit crystallum without suam (0328C) plain; full stop after impleri potest (0327C) plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0329A",
+     "to": "0330D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0329",
+     "source": "s262 c0329.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Head XCVIII plain. lassessit (0330D) plain, enlarged; 1880 the same (three copies by OCR). tota die (0329D) plain, as patched. Our file agrees. No foot note."
+    },
+    {
+     "from": "0331A",
+     "to": "0332D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0331",
+     "source": "s262 c0331.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "effectus cordis (0331A) plain, enlarged; u0196 the same (seen). cum post dici (0331C), eruptionem (0332D), districtus (0331D) plain, enlarged or at size; 1880 the same by OCR. Deut. XXXII plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0333A",
+     "to": "0334D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0333",
+     "source": "s262 c0333.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Head CIV plain. et|hucusque charitas (0334D) plain, enlarged; 1880 the same (g104, cur by OCR). Full stop after praedicere (0334B) plain. Moysen et Aaron in the closing italic (0334D) plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0335A",
+     "to": "0336C",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0335",
+     "source": "s262 c0335.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+     "found": "Read down to the head CXIII, which belongs to S72. Full stop after justitiae (0335A) plain. in|tempore cadat (0336C) plain, enlarged; u0196 the same (seen). Our file agrees. No foot note."
+    },
+    {
+     "from": "0335C",
+     "to": "0336D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0335",
+     "source": "s262 c0335.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "Below the head ADNOTATIO IN PSALMUM CXIII. only. corpore sua (0336D) plain; 1880 corpora (three copies seen). a solito plain. The upper part is S71's. Our file agrees. No foot note."
+    },
+    {
+     "from": "0337A",
+     "to": "0338D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0337",
+     "source": "s262 c0337.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "eopse, non illam abundantia (0338A) plain, 1880 the same (three copies seen). supra semetipsam (0338C) plain, 1880 the same (seen). Eccle. X plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0339A",
+     "to": "0340D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0339",
+     "source": "s262 c0339.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "quam esuriunt (0340A) plain. No stop after et caetera (0340A). Full stop after stare (0339A). Our file agrees. No foot note."
+    },
+    {
+     "from": "0341A",
+     "to": "0342D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0341",
+     "source": "s262 c0341.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "nunc in semetipsa, in subjecta (0341B) plain; 1880 the same (two copies seen). super mundanorum in two words (0342A), 1880 the same (three seen), with istum for istud. conaretur ut ad solam (0342B) plain, 1880 the same (three seen), with itaque for utique. Our file agrees. No foot note."
+    },
+    {
+     "from": "0343A",
+     "to": "0344D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0343",
+     "source": "s262 c0343.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "ut ea nobis (0344B) plain, 1880 the same (three seen). comma before Si facis (0344D) plain. semicolon after dicimus (0344B). sic illud laetitiae (0344D) plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0345A",
+     "to": "0346D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0345",
+     "source": "s262 c0345.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "delicti sui faciem (0345B) plain, 1880 the same (three seen). requirebat plain. Exod. XXXI plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0347A",
+     "to": "0348D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0347",
+     "source": "s262 c0347.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "Psal. X, comma after tangi (0347D) plain. voluntatem Domini (0348D) plain, 1880 the same (three seen). Full stops after opus non erat, crescere (0348B), infirmitas (0348C). Our file agrees. No foot note."
+    },
+    {
+     "from": "0349A",
+     "to": "0350D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0349",
+     "source": "s262 c0349.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "semicolon after dejicere (0349C) plain. amicum tuum, filium suum plain; u0196 the same (seen). Our file agrees. No foot note."
+    },
+    {
+     "from": "0351A",
+     "to": "0352D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0351",
+     "source": "s262 c0351.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "majoris tam claritatis (0351D) plain, 1880 the same (three seen). The last letter of utique (0351D) has lost its bar and looks like c; 1880 utique (three seen). convivus (0352A) plain, 1880 the same (three seen). (sic) after divinarum is in the print. Psal. CX plain. Our file agrees but for the e. No foot note."
+    },
+    {
+     "from": "0353A",
+     "to": "0354A",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0353",
+     "source": "s262 c0353.png read by eye in halves of each column, corners read, word by word against our file; doubtful words seen beside u0196, g104, cur",
+     "found": "Above the head only; below it is S73's. dicturus es centum (0354A) plain, 1880 the same (three seen); the e of centum has lost its bar. Our file agrees. No foot note."
+    },
+    {
+     "from": "0353A",
+     "to": "0354D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0353",
+     "source": "s262 c0353.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Below the head ADNOTATIO IN PSALMUM CXVIII. only; above it is S72's. diductis, tardante, pluerent, aruerant, infusionis, diducitur, singulum, stolide, lugetur, oritur, diducentis, irriganda, eminentiora, prophetae (F395-F409) plain. Migne's: memoris, hunc parva (0354D). Our file agrees. No foot note."
+    },
+    {
+     "from": "0355A",
+     "to": "0356D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0355",
+     "source": "s262 c0355.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Migne's: ad summa dicitur (0355D), figentem, quemamodum (0356D). Our file agrees. No foot note."
+    },
+    {
+     "from": "0357A",
+     "to": "0358D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0357",
+     "source": "s262 c0357.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Migne's: diaboli, legem (0357C), custodiunt (0358C), angelus, Rom. XVIII (0358D). Our file agrees. No foot note."
+    },
+    {
+     "from": "0359A",
+     "to": "0360D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0359",
+     "source": "s262 c0359.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Right margin of 0360 smeared; the line ends read beside the OCR of u0196, which agrees. Migne's: ratio cum (0360A; u0196 eum), Psal. I (0360B), circumpectionis (0360D). Our file agrees. No foot note."
+    },
+    {
+     "from": "0361A",
+     "to": "0362D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0361",
+     "source": "s262 c0361.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Migne's: forte accipiat (0361D, enlarged). Our file agrees. No foot note."
+    },
+    {
+     "from": "0363A",
+     "to": "0364D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0363",
+     "source": "s262 c0363.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Right margin of 0364 smeared; the line ends read beside the OCR of u0196, which agrees. Migne's: no stop after universa vanitas (0364A), alterius (0364C), tali aliquid (0364D). Our file agrees. No foot note."
+    },
+    {
+     "from": "0365A",
+     "to": "0366D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0365",
+     "source": "s262 c0365.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Migne's: hoc isti (0365D, enlarged), non gustandum (0366D). Our file agrees. No foot note."
+    },
+    {
+     "from": "0367A",
+     "to": "0368D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0367",
+     "source": "s262 c0367.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Migne's: timor elationis (0368B, enlarged), Rom. XVIII (0367D). Our file agrees. No foot note."
+    },
+    {
+     "from": "0369A",
+     "to": "0370B",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0369",
+     "source": "s262 c0369.png read by eye in halves of each column, corners read, word by word against our file; u0196 by OCR",
+     "found": "Above the head ADNOTATIO IN PSALMUM CXXXVIII. only; below it is S74's (looked at for the flags). perflant (0370B, enlarged) against our perfiant: pending patch. quomodo. et plain. No foot note."
+    },
+    {
+     "from": "0369B",
+     "to": "0370D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0369",
+     "source": "s262 c0369.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "Below the head ADNOTATIO IN PSALMUM CXXXVIII. only; the upper part is S73's. salicia (0370D) plain, 1880 the same. Our file agrees. No foot note."
+    },
+    {
+     "from": "0371A",
+     "to": "0372D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0371",
+     "source": "s262 c0371.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "recta affectandi, salicia (three times), voluptates, detestanta plain, 1880 the same (seen). Right margin worn; nothing lost. Our file agrees. No foot note."
+    },
+    {
+     "from": "0373A",
+     "to": "0374D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0373",
+     "source": "s262 c0373.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "(II Cor. I) (0374C) plain, 1880 the same. Our file agrees. No foot note."
+    },
+    {
+     "from": "0375A",
+     "to": "0376D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0375",
+     "source": "s262 c0375.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "exsultamus (0375B) plain, our file exultamus: pending patch. devotionis organum (0375C), inexperta (0375D), glorificatio humilitatis (0376C) plain, 1880 the same (seen). No foot note."
+    },
+    {
+     "from": "0377A",
+     "to": "0378D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0377",
+     "source": "s262 c0377.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "mens in turpem (0377B) plain, enlarged: setup's patch confirmed; 1880 the same. usque prius (0378D) plain, 1880 the same. No foot note."
+    },
+    {
+     "from": "0379A",
+     "to": "0380D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0379",
+     "source": "s262 c0379.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "manifestus (0380A), ad locutionem, se quasi (0380B) plain, 1880 the same (seen). in excelso locuti sunt, hoc (0380B): comma, our file semicolon: pending patch. No foot note."
+    },
+    {
+     "from": "0381A",
+     "to": "0382D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0381",
+     "source": "s262 c0381.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "quem decet (0381C), que supervenienti, divinae, dispositioni frivolae (0381D) plain; 1880 the same but for que, where cur has quae (OCR). 1880 per dispositionem eligimus (0382D). Our file agrees. No foot note."
+    },
+    {
+     "from": "0383A",
+     "to": "0384D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0383",
+     "source": "s262 c0383.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "eis solent, mysteria, affectum (0383A), forti (0383B), ob auditionis, minime (0383C), dedignatio (0383D), aequa (0384A) plain; 1880 the same where seen (mysteria, ob auditionis by OCR only). (II Cor. xxi) plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0385A",
+     "to": "0386D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0385",
+     "source": "s262 c0385.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "(Matth. V.) (0385A) plain, 1880 the same. Printer's signature PATROL. CXCVI. 13 at the foot. Our file agrees. No foot note."
+    },
+    {
+     "from": "0387A",
+     "to": "0388B",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0387",
+     "source": "s262 c0387.png read by eye, whole page, both columns, corners read, against our file; doubtful words enlarged and seen beside u0196; stops compared a second time by script with the OCR of s262",
+     "found": "Above the head ADNOTATIO IN PSALMUM XC. only; below it is S75's. quam haeretica (0388A), spiritualis (0388B) plain, 1880 the same (seen). Our file agrees. No foot note."
+    },
+    {
+     "from": "0387C",
+     "to": "0388D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0387",
+     "source": "s262 c0387.png read by eye, whole text of the range, both columns, against our file; corners taken from the page map; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "Below the head ADNOTATIO IN PSALMUM XC. only; above it is S74's. nocturno. A sagitta (0387C), satis imprudenter (0388D) plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0389A",
+     "to": "0390D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0389",
+     "source": "s262 c0389.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "Three verses set as verse (0389B-C); the third, Gutta cavat, also on its own line, run on in our file. (Job xvii), (Jer. iv) plain. et quartam (0390D) plain. The whole of 0390D is on this sheet. Our file agrees. No foot note."
+    },
+    {
+     "from": "0391A",
+     "to": "0392D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0391",
+     "source": "s262 c0391.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "in Dei judicio (0392D) plain, enlarged, a blot before Dei. Right margin worn in 0392A-D; nothing lost. Our file agrees. No foot note."
+    },
+    {
+     "from": "0393A",
+     "to": "0394D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0393",
+     "source": "s262 c0393.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "quando occultius (0393D) plain, enlarged; emittit (0393B) plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0395A",
+     "to": "0396D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0395",
+     "source": "s262 c0395.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "singularibus, quas circa ... circa (0395B) plain; (I Paral. x) plain. Right margin inked; nothing lost. Our file agrees. No foot note."
+    },
+    {
+     "from": "0397A",
+     "to": "0398D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0397",
+     "source": "s262 c0397.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "contentio (0397B), fideliter twice (0397A-B), (Psal. lviii) twice plain. Our file agrees. No foot note."
+    },
+    {
+     "from": "0399A",
+     "to": "0400D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0399",
+     "source": "s262 c0399.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "nomine persequente (0399B): second letter filled with ink, enlarged, looks like o; u0196 seen beside it has nemine. in tentatione (0400C) plain, two words. Our file agrees. No foot note."
+    },
+    {
+     "from": "0401A",
+     "to": "0402D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0401",
+     "source": "s262 c0401.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "Head EXPOSITIO CANTICI HABACUC. across both columns. (Job 30) arabic; triginta, vel quadraginta quinque (0401B), (Luc. vi) plain. saepe (0402D) worn. Our file agrees. No foot note."
+    },
+    {
+     "from": "0403A",
+     "to": "0404D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0403",
+     "source": "s262 c0403.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+     "found": "de hoc dicit (0403C), voluit; tibi (0403C), eripitur? nisi (0404D) plain. Right margin worn; nothing lost. Ends 0404D erigitur. with nothing printed below; c0405 opens In Cantica canticorum explicatio. Our file agrees. No foot note."
+    }
+   ]
   }
  }
 }
