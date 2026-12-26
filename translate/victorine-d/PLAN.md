@@ -51,3 +51,5 @@ Same steps as C5: setup (chunks, every column line by line at the plate, censuse
 Two pages for Richard's book · byline "Richard of Saint Victor" with a note that Migne printed it as Hugh's · title *The Book of Selections* · D2b not under Richard's name unless setup proves it.
 
 **State 2026-12-26:** D1 (11068) and D2a (11101 + 90021) LIVE, about 12.4M against 9.5-12.5M planned: count on the upper end of the estimates below. D3a next, own go.
+
+**D3a (90031) LIVE 2026-12-26, about 7.2M against 5.7-7.4M planned.** Left: D2b, D3b, each its own go.
