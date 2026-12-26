@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S90, Victorine C5, De sacramentis, chunks 0009-0013. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0197B",
+      "to": "0198D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0197",
+      "source": "b54 c0197.png read by eye, both columns at native size, corners and last lines, then an OCR of the sheet run against our Latin for lost words; u176 at the doubtful places",
+      "found": "Word for word with our file. dijudicabat, sursum, vero clear on b54. No foot note."
+    },
+    {
+      "from": "0199A",
+      "to": "0200D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0199",
+      "source": "b54 c0199.png read by eye, both columns at native size, corners and last lines, then an OCR of the sheet run against our Latin for lost words; u176 at the doubtful places",
+      "found": "Word for word. accedit, esse bonum, Nam est illo as our file; accedit and esse on 1879 too. No foot note."
+    },
+    {
+      "from": "0201A",
+      "to": "0202D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0201",
+      "source": "b54 c0201.png read by eye, both columns at native size, corners and last lines, then an OCR of the sheet run against our Latin for lost words; u176 at the doubtful places",
+      "found": "Word for word. inferiorem animae, super coelestes, servi utem religit on both printings. Printer's signature at the foot only."
+    },
+    {
+      "from": "0203A",
+      "to": "0204D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0203",
+      "source": "b54 c0203.png read by eye, both columns at native size, corners and last lines, then an OCR of the sheet run against our Latin for lost words; u176 at the doubtful places",
+      "found": "Word for word. comme / morantur: b54 breaks the line without a hyphen, 1879 commemorantur. con-/ruptione on b54, corruptione on 1879. No foot note."
+    },
+    {
+      "from": "0205A",
+      "to": "0206D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0205",
+      "source": "b54 c0205.png read by eye, both columns at native size, corners and last lines, then an OCR of the sheet run against our Latin for lost words; u176 at the doubtful places",
+      "found": "One point: 206C comma after probatur (pending). The column mark C stands twice on the plate. No foot note."
+    },
+    {
+      "from": "0207A",
+      "to": "0208D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0207",
+      "source": "b54 c0207.png read by eye, both columns at native size, corners and last lines, then an OCR of the sheet run against our Latin for lost words; u176 at the doubtful places",
+      "found": "Word for word. deseruit, consistit on both printings; raised point after continent, 1879 a semicolon. No foot note."
+    },
+    {
+      "from": "0209A",
+      "to": "0210D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0209",
+      "source": "b54 c0209.png read by eye, both columns at native size, corners and last lines, then an OCR of the sheet run against our Latin for lost words; u176 at the doubtful places",
+      "found": "Word for word. potens with a full stop on both printings; facit clear on b54. No foot note."
+    },
+    {
+      "from": "0211A",
+      "to": "0211A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0211",
+      "source": "b54 c0211.png read by eye, both columns at native size, corners and last lines, then an OCR of the sheet run against our Latin for lost words; u176 at the doubtful places",
+      "found": "Left column to CAP. XIII. his, divisim as our file."
+    }
+  ]
+}

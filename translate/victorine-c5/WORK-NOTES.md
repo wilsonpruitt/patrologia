@@ -67,3 +67,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 - **A marker needs a sense that fails, not a better sense.** 465A and 473C came out for that reason. A liturgical text takes no `[var:]`.
 - Innocent III, *Mysteria* (`sources/pl/tei/11831.xml`, Latin), retells the chapters on the mass: a second witness.
 - For Wilson's list of faults in live works: 11064 chunk 0011 (s22) "Nor is only the body and blood signified" (should be "Nor are the body and blood only signified"); 11081 at 0032B a comma.
+
+## After S90 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S90.md` bind** (the primordial causes; before and after). *propter* "for the sake of" in the argument of I.2.I · *causaliter* "as cause" · *prior, posterior* earlier, later · *discretio* of the three "distinction" · *immensitas, pulchritudo, utilitas* immensity, beauty, usefulness · *mansio* abiding place.
+- RULED: ***potentia* and *potestas* are both "power"** where they name one member of power, wisdom, goodness (I.2-3; over the row above); "authority" only for *potestas* over persons, and where both stand in one list as two things. Markers CONFIRMED (199D the least sure).

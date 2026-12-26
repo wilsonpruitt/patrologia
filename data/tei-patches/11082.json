@@ -1449,6 +1449,13 @@
    "find": "asserere negantes\nconantur",
    "replace": "asserere negante\nconantur",
    "why": "COORD3 b54 at the line end: negante, with de Petro (reader F, coordinator)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0206C",
+   "find": "excellentior esse probatur;\nquod omnium",
+   "replace": "excellentior esse probatur,\nquod omnium",
+   "why": "S90 b54, 1879: comma (S90)"
   }
  ]
 }
