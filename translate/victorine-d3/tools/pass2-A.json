@@ -1,0 +1,110 @@
+[
+ {
+  "col": "0472A",
+  "chunk": "0000",
+  "tei_find": "malum putaro,",
+  "tei_replace": "malum putare,",
+  "chunk_find": "malum putaro,",
+  "chunk_replace": "malum putare,",
+  "why": "a54 final letter: e-shape with the eye filled in (round tail like the e of 'bare' above), not o; g79 plainly 'putare'; infinitive after Improbare"
+ },
+ {
+  "col": "0481D",
+  "chunk": "0004",
+  "tei_find": "muttas ostendit",
+  "tei_replace": "multas ostendit",
+  "chunk_find": "muttas ostendit",
+  "chunk_replace": "multas ostendit",
+  "why": "a54: m,u, two tall worn strokes (first with a stub of crossbar, second plain), a, s: l then t, not tt; g79 plainly multas; muttas is a non-word"
+ },
+ {
+  "col": "0501A",
+  "chunk": "0011",
+  "tei_find": "astrictus, homo a\ncorrectione",
+  "tei_replace": "astrictus. Homo a\ncorrectione",
+  "chunk_find": "astrictus, homo a correctione",
+  "chunk_replace": "astrictus. Homo a correctione",
+  "why": "a54: clear full stop after astrictus, then a worn capital H (tall stem with foot serif, right stem lost; wide as the H of 'Hic' two lines below, not the h-form of 'hiems'); g79 has comma + lowercase homo. SENSE-CHANGING (sentence break). a54 rules (g79 reprint corrects)"
+ },
+ {
+  "col": "0501B",
+  "chunk": "0011",
+  "tei_find": "super mel dulcis. et haereditas mea super mel et\nfavum",
+  "tei_replace": "super mel dulcis, et haereditas mea super, mel et\nfavum",
+  "chunk_find": "super mel dulcis. et haereditas mea super mel et favum",
+  "chunk_replace": "super mel dulcis, et haereditas mea super, mel et favum",
+  "why": "a54: comma after dulcis (ours has a full stop) and a comma after the second super (ours has none); italic commas; g79 comma after dulcis"
+ },
+ {
+  "col": "0502B",
+  "chunk": "0011",
+  "tei_find": "in via pietatis turbat\niracundia",
+  "tei_replace": "in via pietatis, turbat\niracundia",
+  "chunk_find": "in via pietatis turbat iracundia",
+  "chunk_replace": "in via pietatis, turbat iracundia",
+  "why": "a54: a stop sits after pietatis (dot at baseline, comma tail filled in; OCR of both prints reads comma), ours has none"
+ },
+ {
+  "col": "0504D",
+  "chunk": "0012",
+  "tei_find": "effectus tribuit -\nquod non esset",
+  "tei_replace": "effectus tribuit·\nquod non esset",
+  "chunk_find": "effectus tribuit - quod non esset",
+  "chunk_replace": "effectus tribuit· quod non esset",
+  "why": "a54: a raised point directly after tribuit (no dash, no space before it; worn semicolon or colon, bottom lost), space, quod; g79 has no stop at all; ours has a spaced hyphen that neither print has"
+ },
+ {
+  "col": "0508B",
+  "chunk": "0013",
+  "tei_find": "Tales sunt qui, scrutantur",
+  "tei_replace": "Tales sunt qui scrutantur",
+  "chunk_find": "Tales sunt qui, scrutantur",
+  "chunk_replace": "Tales sunt qui scrutantur",
+  "why": "a54 and g79: no comma after qui (line \"num. Tales sunt qui scrutantur secreta naturae,\"); ours has a comma that splits the relative clause"
+ },
+ {
+  "col": "0520A",
+  "chunk": "0018",
+  "tei_find": "TIT. LXXXIX. <hi>De Dei. mulieris",
+  "tei_replace": "TIT. LXXXIX. <hi>De Dei, mulieris",
+  "chunk_find": "## TIT. LXXXIX. *De Dei. mulieris",
+  "chunk_replace": "## TIT. LXXXIX. *De Dei, mulieris",
+  "why": "a54 head: a dot with a short tail after Dei (comma, not a full stop; OCR of a54 reads it as a stop, g79 plainly comma); ours has a full stop, which would split the list Dei, mulieris et diaboli. Note the chunk front-matter heads line carries the same text, so the find is anchored on the leading ## (the heads line is metadata and also wants the comma)"
+ },
+ {
+  "col": "0521A",
+  "chunk": "0018",
+  "tei_find": "sicut poeniientia Dei",
+  "tei_replace": "sicut poenitentia Dei",
+  "chunk_find": "sicut poeniientia Dei",
+  "chunk_replace": "sicut poenitentia Dei",
+  "why": "a54: p, oe ligature, n, i (dotted), then a tall stroke with its crossbar worn off (a t; same height as the following t-stroke), e, n, t, i, a; g79 plainly poeni-/tentia. Ours poeniientia is a non-word. SENSE-CHANGING (non-word to word)"
+ },
+ {
+  "col": "0544B",
+  "chunk": "0027",
+  "tei_find": "rem communem existimes",
+  "tei_replace": "rem communem existimes.",
+  "chunk_find": "rem communem existimes",
+  "chunk_replace": "rem communem existimes.",
+  "why": "a54 raised point and g79 full stop after existimes; ours has no stop before the 0544C anchor"
+ },
+ {
+  "col": "0530C",
+  "chunk": "0022",
+  "tei_find": "ut cognoceres",
+  "tei_replace": "ut cognosceres",
+  "chunk_find": "ut cognoceres",
+  "chunk_replace": "ut cognosceres",
+  "why": "a54: cognosceres, full s before c (c 93 OCR, seen in the crop); g79 cognosceres; ours drops the s (non-word)"
+ },
+ {
+  "col": "0522C",
+  "chunk": "0019",
+  "tei_find": "Erat emim tunc",
+  "tei_replace": "Erat enim tunc",
+  "chunk_find": "Erat emim tunc",
+  "chunk_replace": "Erat enim tunc",
+  "why": "a54: worn n (reads like m, e-m-i-m with the second stem fused), g79 enim clearly; ours emim is a non-word"
+ }
+]

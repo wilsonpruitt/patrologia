@@ -9,7 +9,7 @@
   "volume": 177,
   "colFirst": "0469C",
   "colLast": "0634A",
-  "sourceWords": 68673,
+  "sourceWords": 68672,
   "sourceNotes": 443,
   "sourcePbMarks": 653,
   "chunkCount": 62,
@@ -341,7 +341,7 @@
         "TIT. LXVII. *Quod charitas nunquam excidit.*",
         "TIT. LXVIII. *Quare conscientiae hominum velatae sint.*"
       ],
-      "words": 1322,
+      "words": 1321,
       "noteCount": 8,
       "incipit": "Salomon est Christus, lectulus Salomonis cor contemplantis, ferculum"
     },
@@ -480,7 +480,7 @@
         "TIT. LXXXVI. *Quomodo Christus dixit: « Pater meus.*",
         "TIT. LXXXVII. *Quare idem Deus, et homo.*",
         "TIT LXXXVIII. *Mysterium de purificatione Mariae.*",
-        "TIT. LXXXIX. *De Dei. mulieris et diaboli, de mortis incurrenda assertione.*",
+        "TIT. LXXXIX. *De Dei, mulieris et diaboli, de mortis incurrenda assertione.*",
         "TIT. XC. *De paenitentia Dei et amore ejus in creaturas vario.*"
       ],
       "words": 887,
@@ -1546,12 +1546,12 @@
   ],
   "plateNotes": {
     "source": "data/plate-notes/90031.tsv",
-    "rows": 6,
-    "injected": 6,
+    "rows": 7,
+    "injected": 7,
     "byLayer": {
       "cn": 0,
       "vl": 0,
-      "fn": 6,
+      "fn": 7,
       "vl-prose": 0
     },
     "trimmedAnchor": 0,

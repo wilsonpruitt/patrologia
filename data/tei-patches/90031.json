@@ -168,6 +168,90 @@
    "find": "conturbaverunt,</hi> qui hujus mundi",
    "replace": "conturbaverunt,</hi> quia hujus mundi",
    "why": "F0835: ours qui, print 'quia hujus mundi' (both prints, enlarged)"
+  },
+  {
+   "work": "90031",
+   "col": "0472A",
+   "find": "malum putaro,",
+   "replace": "malum putare,",
+   "why": "reader A: a54 final letter: e-shape with the eye filled in (round tail like the e of 'bare' above), not o; g79 plainly 'putare'; infinitive after Improbare"
+  },
+  {
+   "work": "90031",
+   "col": "0481D",
+   "find": "muttas ostendit",
+   "replace": "multas ostendit",
+   "why": "reader A: a54: m,u, two tall worn strokes (first with a stub of crossbar, second plain), a, s: l then t, not tt; g79 plainly multas; muttas is a non-word"
+  },
+  {
+   "work": "90031",
+   "col": "0501A",
+   "find": "astrictus, homo a\ncorrectione",
+   "replace": "astrictus. Homo a\ncorrectione",
+   "why": "reader A: a54: clear full stop after astrictus, then a worn capital H (tall stem with foot serif, right stem lost; wide as the H of 'Hic' two lines below, not the h-form of 'hiems'); g79 has comma + lowercase homo. SENSE-CHANGING (sentence break). a54 rules (g79 reprint corrects)"
+  },
+  {
+   "work": "90031",
+   "col": "0501B",
+   "find": "super mel dulcis. et haereditas mea super mel et\nfavum",
+   "replace": "super mel dulcis, et haereditas mea super, mel et\nfavum",
+   "why": "reader A: a54: comma after dulcis (ours has a full stop) and a comma after the second super (ours has none); italic commas; g79 comma after dulcis"
+  },
+  {
+   "work": "90031",
+   "col": "0502B",
+   "find": "in via pietatis turbat\niracundia",
+   "replace": "in via pietatis, turbat\niracundia",
+   "why": "reader A: a54: a stop sits after pietatis (dot at baseline, comma tail filled in; OCR of both prints reads comma), ours has none"
+  },
+  {
+   "work": "90031",
+   "col": "0504D",
+   "find": "effectus tribuit -\nquod non esset",
+   "replace": "effectus tribuit·\nquod non esset",
+   "why": "reader A: a54: a raised point directly after tribuit (no dash, no space before it; worn semicolon or colon, bottom lost), space, quod; g79 has no stop at all; ours has a spaced hyphen that neither print has"
+  },
+  {
+   "work": "90031",
+   "col": "0508B",
+   "find": "Tales sunt qui, scrutantur",
+   "replace": "Tales sunt qui scrutantur",
+   "why": "reader A: a54 and g79: no comma after qui (line \"num. Tales sunt qui scrutantur secreta naturae,\"); ours has a comma that splits the relative clause"
+  },
+  {
+   "work": "90031",
+   "col": "0520A",
+   "find": "TIT. LXXXIX. <hi>De Dei. mulieris",
+   "replace": "TIT. LXXXIX. <hi>De Dei, mulieris",
+   "why": "reader A: a54 head: a dot with a short tail after Dei (comma, not a full stop; OCR of a54 reads it as a stop, g79 plainly comma); ours has a full stop, which would split the list Dei, mulieris et diaboli. Note the chunk front-matter heads line carries the same text, so the find is anchored on the leading ## (the heads line is metadata and also wants the comma)"
+  },
+  {
+   "work": "90031",
+   "col": "0521A",
+   "find": "sicut poeniientia Dei",
+   "replace": "sicut poenitentia Dei",
+   "why": "reader A: a54: p, oe ligature, n, i (dotted), then a tall stroke with its crossbar worn off (a t; same height as the following t-stroke), e, n, t, i, a; g79 plainly poeni-/tentia. Ours poeniientia is a non-word. SENSE-CHANGING (non-word to word)"
+  },
+  {
+   "work": "90031",
+   "col": "0544B",
+   "find": "rem communem existimes",
+   "replace": "rem communem existimes.",
+   "why": "reader A: a54 raised point and g79 full stop after existimes; ours has no stop before the 0544C anchor"
+  },
+  {
+   "work": "90031",
+   "col": "0530C",
+   "find": "ut cognoceres",
+   "replace": "ut cognosceres",
+   "why": "reader A: a54: cognosceres, full s before c (c 93 OCR, seen in the crop); g79 cognosceres; ours drops the s (non-word)"
+  },
+  {
+   "work": "90031",
+   "col": "0522C",
+   "find": "Erat emim tunc",
+   "replace": "Erat enim tunc",
+   "why": "reader A: a54: worn n (reads like m, e-m-i-m with the second stem fused), g79 enim clearly; ours emim is a non-word"
   }
  ]
 }

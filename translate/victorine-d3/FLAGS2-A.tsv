@@ -1,463 +1,463 @@
 id	column	chunk	sheet	our_word	a54_ocr	g79_ocr	type	context	listed_or_view	setup_verdict	verdict
-F0001	0469C	0000	469	PRIMUS.	(absent)	(absent)	tei-extra-word(absent in both)	LIBER PRIMUS. ELUCIDATIONES VARIAE IN SCRIPTURAM	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	
-F0002	0469C	0000	469	Quae	=	Qua	g79-differs(ours a word)	VARIAE IN SCRIPTURAM MORALITER. Quae miscellanea dicuntur, quod mistim	listed		
-F0003	0469C	0000	469	confuse	=	conf	g79-differs(ours a word)	dicuntur, quod mistim et confuse procedunt; alii enim ista	listed		
-F0004	0469C	0000	469	ipso	pro	(absent)	a54-differs	alii enim ista ab ipso Hugone collecta censent, ut	listed		
-F0005	0469C	0000	469	censent,	(absent)	=	nonword	ab ipso Hugone collecta censent, ut ea, ubi commodum	view (setup viewed)	ok: censent: a54 absent (target on next line, not boxed); print line not seen here	
-F0006	0469C	0000	469	non	(absent)	(absent)	negative	institutum suum applicet; alii non ab Hugone, sed ex	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0007	0469C	0000	469	ab	a	(absent)	a54-differs	suum applicet; alii non ab Hugone, sed ex operibus	listed		
-F0008	0469C	0000	469	quae	q	(absent)	a54-differs	ejus scriptis inserta deprehenderunt: quae si impressa invenero, titulum	listed		
-F0009	0469C	0000	469	signavero.	(absent)	signacero.	nonword	titulum duntaxat et locum signavero. TITULUS I. De eo	view (setup viewed)	ok: signavero: boxed word in print is 'locum', target on next line; g79 signavero agrees	
-F0010	0470C	0000	469	totum	totam	=	a54-differs	in ipso vides; et totum quod in ipso vides,	listed		
-F0011	0470D	0000	469	suum;	suus;	=	a54-differs	est. Quaerunt oculi gaudium suum; venit bonum hoc, et	listed		
-F0012	0471A	0000	471	Ego	=	Egro	g79-differs(ours a word)	et respondet suavitas: Sum. Ego totum sum; et totum	listed		
-F0013	0471C	0000	471	quae	qui	qua	a54-differs	videt mundum et ea quae in mundo sunt. Qui	listed		
-F0014	0471C	0000	471	quae	qua	quse	a54-differs	contemplationis, videt et ea quae videntur oculo rationis et	listed		
-F0015	0471C	0000	471	quae	qu:	qus	a54-differs	oculo rationis, ea quidem quae videntur oculo carnis videt;	listed		
-F0016	0471C	0000	471	quae	qua	=	a54-differs	oculo contemplationis, nec ea quae videntur oculo rationis. Propterea	listed		
-F0017	0471D	0000	471	Duo	=	Due	g79-differs(ours a word)	experientiam judicat omnem bonitatem. Duo sunt verum et bonum,	listed		
-F0018	0471D	0000	471	duo	=	due	g79-differs(ours a word)	Sicut lumen istud corporeum duo in se habet, splendorem	listed		
-F0019	0471D	0000	471	se	=	so	g79-differs(ours a word)	istud corporeum duo in se habet, splendorem et ardorem,	listed		
-F0020	0472A	0000	471	putaro,	putare,	putare,	a54-differs+g79-same	odire? Improbare et malum putaro, hoc est judicium falsum,	view (setup viewed)	PLATE: 0472A ours putaro, = print putaro, (read enlarged 300dpi a54); a54 OCR putare wrong. Migne's own (putare meant)	
-F0021	0472B	0000	471	Ideo	Meo	=	a54-differs	disputationi eorum (Eccle. III) Ideo litigant homines contendentes judicio,	listed		
-F0022	0472B	0000	471	neque	=	teque	negative	judicare de bono, quia neque bonum in veritate, neque	view (setup viewed)	ok: negative 'neque' seen on the print (tile, sheet 1 of negatives)	
-F0023	0472D	0000	471	quae	qu:	quee	a54-differs	qua et per quam quae recta sunt omnia et	listed		
-F0024	0472D	0000	471	nec	(absent)	neo	negative	bonum nec vere summum nec vere bonum; et ideo	view (setup viewed)	ok: negative 'nec' seen on the print (tile, sheet 1 of negatives)	
-F0025	0472D	0000	471	quae	qua	=	a54-differs	bonum; et ideo omnia quae ad ipsum bona	listed		
-F0026	0473A	0000	473	non	=	n	negative	sunt, non vera bona sunt. Omnia	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0027	0473A	0000	473	tantum	tum	tanià	a54-differs	sunt. Omnia tamen bona, tantum bona sunt, quantum ad	listed		
-F0028	0473A	0000	473	non	nun	=	a54-differs	vere summum bonum est, non universaliter, sed in suo	listed		
-F0029	0473B	0000	473	nobis?	bis?	(absent)	a54-differs	est (ibid.) Quid est nobis? Tendentibus ad summum bonum.	listed		
-F0030	0473B	0000	473	alia	=	allia	g79-differs(ours a word)	bonum pervenire non datur, alia quaedam summa bona sunt	listed		
-F0031	0473C	0000	473	cognovi,	=	novi,	g79-differs(ours a word)	Deum. Dominum, inquit, non cognovi, et Israel non dimittam	listed		
-F0032	0473C	0000	473	contrarius	=	rarius	g79-differs(ours a word)	Joan. II) hoc est contrarius Christo. Si ergo qui	listed		
-F0033	0473C	0000	473	Pharaones	=	res	nonword(g79 reads a word)	Ecce ergo constituamus tres Pharaones contra tres deos. Moysi	view (setup viewed)	ok: Pharaones print agrees	
-F0034	0473D	0001	473	facta	faeta	faeta	a54-differs+g79-same	et omnia corporalia quae facta sunt propter ipsum facta	view (setup viewed)	ok: facta	
-F0035	0473D	0001	473	sunt.	=	»ut	g79-differs(ours a word)	sunt propter ipsum facta sunt. Sicut ergo spiritualia bona	listed		
-F0036	0473D	0001	473	inter	=	i&ter	g79-differs(ours a word)	illud referuntur bonum quod inter corporalia omnia supremum collocatum	listed		
-F0037	0474A	0001	473	summum	summam	=	a54-differs	hominem referuntur quasi ad summum suum; spiritualia bona quae	listed		
-F0038	0474A	0001	473	non	mon	=	a54-differs	est, sed ipsi bonum non est, qui solus ipse	listed		
-F0039	0474C	0001	473	bona	=	bone	g79-differs(ours a word)	illud. Quaecunque autem corporaliter bona dicuntur, secundum quod bona	listed		
-F0040	0474C	0001	473	Quaecunque	Quicunque	Quzcunque	a54-differs	sunt homini, bona dicuntur. Quaecunque autem corporaliter bona sunt	listed		
-F0041	0474C	0001	473	sunt	=	eunt	g79-differs(ours a word)	Quaecunque autem corporaliter bona sunt homini, secundum quinque sensuum	listed		
-F0042	0474D	0001	473	quae	quas	=	a54-differs	bona dicuntur, sicut illa quae cruciant, mala. Similiter in	listed		
-F0043	0475A	0001	475	animae	anima	=	a54-differs	quanta putanda est excellentia animae rationalis, quae inaestimabili dignitate	listed		
-F0044	0475A	0001	475	mala,	sala,	=	a54-differs	vera bona et vera mala, non vera bona et	listed		
-F0045	0475A	0001	475	non	nen	nou	negative	in civitate quod Dominus non fecerit (Amos III) Quod	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0046	0475B	0001	475	nullum	=	lum	negative	homo non facit, ita nullum malum est foris ad	view (setup viewed)	ok: negative 'nullum' seen on the print (tile, sheet 1 of negatives)	
-F0047	0475B	0001	475	bonum	nonum	=	a54-differs	Sunt ergo quatuor, verum bonum et verum malum: et	listed		
-F0048	0475B	0001	475	non	nou	=	negative	se est bonum et non ad aliquid. Est item	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0049	0475D	0001	475	elatio;	datio;	=	a54-differs	justitia Pharisaei orta est elatio; ex injustitia publicani, humiliatio.	listed		
-F0050	0475D	0001	475	vere	vero	vero	a54-differs+g79-same	verum malum; hic ex vere malo verum bonum. Item	view (setup viewed)	PATCH: 0475D vere -> vero (print 'vero malo verum', both prints)	
-F0051	0475D	0001	475	nascitur,	pascitur,	=	a54-differs	bono non verum bonum nascitur, sicut quando ex fomento	listed		
-F0052	0475D	0001	475	non	mon	=	a54-differs	ex non vero bono non verum malum nascitur, sicut	listed		
-F0053	0475D	0001	475	immoderatam	=	immoderata	g79-differs(ours a word)	cibi faucibus irritatis per immoderatam edacitatem stomachus oneratur. Ex	listed		
-F0054	0476A	0001	475	etiam	=	eliam	g79-differs(ours a word)	per abstinentiam macerata, ipsa etiam boni operis exsecutione affligitur.	listed		
-F0055	0476A	0001	475	malum	malam	=	a54-differs	verum bonum et verum malum nascitur, sicut quando animus	listed		
-F0056	0476B	0001	475	sic	=	sie	g79-differs(ours a word)	ad iniquitatem inclinatur. Cum sic igitur et ex bono	listed		
-F0057	0476B	0001	475	operatur.	operator.	=	a54-differs	boni et mali natura operatur. Quod autem ex bono	listed		
-F0058	0476D	0002	475	etiam,	=	eliam,	g79-differs(ours a word)	dimittas propter malum, quia etiam, facto bono, in tua	listed		
-F0059	0476D	0002	475	fiat.	=	flat.	g79-differs(ours a word)	potestate est ne malum fiat. Et hoc quidem de	listed		
-F0060	0477A	0002	477	neque	=	aeque	negative	vita carnis, nec mors, neque ea quae in vita	view (setup viewed)	ok: negative 'neque' seen on the print (tile, sheet 1 of negatives)	
-F0061	0477A	0002	477	vel	=	e]	g79-differs(ours a word)	morte sunt, vera bona vel mala sunt, ita his	listed		
-F0062	0477B	0003	477	VII)	=	vir).	g79-differs(ours a word)	et eligere bonum (Isa. VII) Butyrum est, ut omnes	listed		
-F0063	0477C	0003	477	affectu	feci	(absent)	a54-differs	comedere est cor in affectu pietatis, et foris per	listed		
-F0064	0477D	0003	477	non	=	on	negative	refectionem butyro et melle non eguit in quo a	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0065	0477D	0003	477	plenitudo	p'enitudo	=	a54-differs	esse coepit, omnium semper plenitudo virtutum fuit. Comedit tamen	listed		
-F0066	0478A	0003	477	charitate	claritate	=	a54-differs	aspiciens, et possessa perfectissima charitate utens. Non ergo ad	listed		
-F0067	0478A	0003	477	Et	£t	(absent)	a54-differs	praedictum fuerat per Psalmistam: Et erit tanquam lignum quod	listed		
-F0068	0478A	0003	477	suo.	sue.	=	a54-differs	suum dabit in tempore suo. Et folium ejus non	listed		
-F0069	0478D	0003	477	habeo	habes	=	a54-differs	accedere ait: Ego cibum habeo quem vos nescitis (ibid.)	listed		
-F0070	0478D	0003	477	cum	(absent)	(absent)	tei-extra-word(absent in both)	habens. Alio quodam tempore cum doceret turbas Judaeorum, ait:	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	
-F0071	0479B	0003	479	quae	=	qui	g79-differs(ours a word)	et non creditis. Opera quae ego facio in nomine	listed		
-F0072	0479B	0003	479	buytrum.	=	butyrum.	nonword(g79 reads a word)	meo (ibid.) hic est buytrum. Sequitur amaritudo: Propter quod	view (setup viewed)	PLATE: 0479B buytrum print buytrum (not butyrum) both prints; keep, crux	
-F0073	0479B	0003	479	me	=	ue	g79-differs(ours a word)	amaritudo: Propter quod opus me lapidatis (ibid.) Et alibi	listed		
-F0074	0479B	0003	479	Sed	Bed	=	a54-differs	eum apprehendere (Joan. VII) Sed ipse, malum reprobans, exivit	listed		
-F0075	0479B	0003	479	eorum.	=	corum	g79-differs(ours a word)	reprobans, exivit de manibus eorum. Et quid singula narramus?	listed		
-F0076	0479C	0003	479	(Luc.	(Lac.	(absent)	a54-differs	quia nesciunt quid faciunt (Luc. XXIII) Ecce butyrum optimum,	listed		
-F0077	0480A	0004	479	Verus	rus	rus	a54-differs+g79-same	erat, esse cibum divinitatis. Verus ergo homo Emmanuel qui	view (setup viewed)	ok: Verus = ve-|rus across line break (print 'rus' after band letter)	
-F0078	0480C	0004	479	erat,	=	orat,	g79-differs(ours a word)	et hoc nescire virtutis erat, et discere dignationis, quia	listed		
-F0079	0480D	0004	479	laetitiae	letitia	kwtitie	a54-differs	Deus, Deus tuus oleo laetitiae prae consortibus tuis (Psal.	listed		
-F0080	0480D	0004	479	his	=	lis	g79-differs(ours a word)	Filius Dei, didicit ex his quae passus est obedientiam,	listed		
-F0081	0480D	0004	479	quae	qua	qua»	a54-differs+g79-same	Dei, didicit ex his quae passus est obedientiam, et	view (setup viewed)	ok: quae	
-F0082	0481C	0004	481	natum	natu	(absent)	a54-differs	inter quas simia deformem natum trahens, risu omnium castigari	listed		
-F0083	0481C	0004	481	risu	visu	=	a54-differs	simia deformem natum trahens, risu omnium castigari non potuit	listed		
-F0084	0481C	0004	481	summae	summa»	=	a54-differs	animus perversus in conspectu summae veritatis tortuosum et pravum,	listed		
-F0085	0481C	0004	481	personaliter	=	aliter	g79-differs(ours a word)	mutatur (Eccli. XXVII) Stultus personaliter unus est, sed instabilitate	listed		
-F0086	0481D	0004	481	muttas	muilas	multas	a54-differs	alio ad aliud transiens, muttas ostendit formas in uno	listed		
-F0087	0481D	0004	481	non	nou.	=	negative	bestiis comparetur, tamen facere non potuit ut in quo	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0088	0481D	0004	481	praevalent	valeat	preevalent	a54-differs	lynces. Si odoratum interrogas, praevalent canes. Et quaecunque in	listed		
-F0089	0482A	0004	481	neque	=	nequein	negative	alibi quaeras bonum tuum neque in illo considas ubi	view (setup viewed)	ok: negative 'neque' seen on the print (tile, sheet 1 of negatives)	
-F0090	0482B	0005	481	quae	quas	=	a54-differs	offerimus, ut, hac praemissa quae inter nos constat pace,	listed		
-F0091	0482C	0005	481	quae	qui.	=	a54-differs	nos constat pace, illam quae ad Deum est obtinere	listed		
-F0092	0482C	0005	481	tenere	=	tenero	g79-differs(ours a word)	conversationis pacem vel concordiam tenere amplius aut exhibere non	listed		
-F0093	0482C	0005	481	quae	qui	=	a54-differs	et spiritum, per illam quae est inter spiritum et	listed		
-F0094	0482C	0005	481	quaedam	quasdam	=	a54-differs	et Deum. Nam est quaedam pax inter animam et	listed		
-F0095	0482D	0005	481	Non	=	Von	negative	testatur de sapientia, dicens: Non invenitur in terra suaviter	view (setup viewed)	ok: negative 'Non' seen on the print (tile, sheet 1 of negatives)	
-F0096	0482D	0005	481	creaturae.	creatura.	=	a54-differs	dignitate et libertate rationalis creaturae. Sola rationalis creatura ita	listed		
-F0097	0483A	0005	483	non	mon	=	a54-differs	bonum suum non esset, sed illi a	listed		
-F0098	0483A	0005	483	Primae	Primas	=	a54-differs	aliae ad inflammationem iniquitatis. Primae aedificantes, secundae sustentantes, tertiae	listed		
-F0099	0483B	0005	483	distinxit,	=	tinxit,	g79-differs(ours a word)	divisit tempora, et loca distinxit, aedificantibus et sustentantibus exercitationibus,	listed		
-F0100	0483B	0005	483	conservantur,	=	conversantur,	g79-differs(ours a word)	loca conceduntur, pauca aedificantibus conservantur, exceptis his qui se	listed		
-F0101	0483C	0005	483	duae	dux:	=	a54-differs	ad activos. Hae sunt duae vitae, et duo populi,	listed		
-F0102	0483C	0005	483	incoporalia	incorporalia	incorporalia	a54-differs+g79-same	cognitionis a corporalibus ad incoporalia transeuntibus. Illic elementum est	view (setup viewed)	PATCH: 0483C incoporalia -> incorporalia (print 'incorporalia transeuntibus')	
-F0103	0483D	0005	483	duae	dux	=	a54-differs	superbia, avaritia et gula; duae inobedientiae, naturae et disciplinae.	listed		
-F0104	0484A	0005	483	non	mon	=	a54-differs	Quo ego vado vos non potestis venire. Quaeretis me,	listed		
-F0105	0484C	0005	483	non	nou	=	negative	ad hujus vitae usum non appetunt, verius intus ad	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0106	0484D	0005	483	aeternae.	eterna.	=	a54-differs	deinde spiritualibus spirituales et aeternae. Postremo exercitatis sufficit ad	listed		
-F0107	0485A	0005	485	et	e&	el	a54-differs	virtutis. Primo studio historia et allegoria proponitur, secundo tropologia	listed		
-F0108	0485A	0005	485	TIT.	Tis.	Tir.	a54-differs	auditorum desideria virtutis accendit. TIT. XIV. Quod Deus cum	listed		
-F0109	0485A	0005	485	vitae.	vita.	=	a54-differs	non sunt per meritum vitae. Cum quibusdam est Deus	listed		
-F0110	0485B	0005	485	vitae.	viue.	=	a54-differs	Deo sunt per meritum vitae. Cum quibusdam Deus non	listed		
-F0111	0485B	0005	485	gratiae,	gratis,	graliw,	a54-differs	est per favorem manifestum gratiae, et ipsi cum Deo	listed		
-F0112	0485C	0006	485	promissam	promissum	promissum	a54-differs+g79-same	et mendacium accusatur, et promissam exigitur. Votum autem aliud	view (setup viewed)	PATCH: 0485C promissam -> promissum (print 'promissum exigitur')	
-F0113	0485C	0006	485	haec	hac	hwc	a54-differs	in Tyro et Sidone haec facta fuissent, etc. (Matth.	listed		
-F0114	0486A	0006	485	praedicationis	proedicatio»	preedicalionis	a54-differs	praescivit, et quibusdam aliis praedicationis verbum non impendit, quos	listed		
-F0115	0486A	0006	485	docentem	docens	=	a54-differs	impendit, quos credituros si docentem audissent, agnovit. Quorumdam enim	listed		
-F0116	0486A	0006	485	operatus	ope)	opera'us	a54-differs	operatus non est, quae operatus est in Capharnaum et	listed		
-F0117	0486C	0006	485	apperentium	apparentium	apparentium	a54-differs+g79-same	rerum sperandarum, argumentum non apperentium (Hebr. XI) Cum enim	view (setup viewed)	PATCH: 0486C apperentium -> apparentium (print 'apparentium')	
-F0118	0486D	0006	485	quae	qui	=	a54-differs	per experientiam, quando ea quae in nobis sunt sentiuntur	listed		
-F0119	0487B	0006	487	non	mon	=	a54-differs	sine omni cognitione esse non potest. Multi tamen credunt	listed		
-F0120	0487B	0006	487	asinae	=	asini	g79-differs(ours a word)	est: Boves arabant, et asinae pascebantur juxta eos (Job	listed		
-F0121	0487B	0006	487	juxta	justa.	=	a54-differs	arabant, et asinae pascebantur juxta eos (Job I) Hi	listed		
-F0122	0487B	0006	487	quae	qua	qus	a54-differs	tria sunt genera hominum quae sequuntur. Est enim quoddam	listed		
-F0123	0487C	0006	487	Ecclesia	Ec«lesia	elesia	a54-differs	genus hominum in sancta Ecclesia quibus credere est solum	listed		
-F0124	0487C	0006	487	non	nou.	=	negative	vivunt ut nati sunt, non amando vel approbando in	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0125	0487C	0006	487	humanae,	humana,	humans,	a54-differs	attentius considerantium statum vitae humanae, et dubium, et ex	listed		
-F0126	0487D	0006	487	Haec	Hac	=	a54-differs	salvatorem et remuneratorem exspectare. Haec cognitio fidei simplicibus ante	listed		
-F0127	0488A	0006	487	coepit,	capit,	=	a54-differs	persona Redemptoris manifeste agi coepit, et Salvator per legem	listed		
-F0128	0489C	0007	489	laedit:	lit	=	a54-differs	strepitum facit, et pondere laedit: quia multi torpent a	listed		
-F0129	0489C	0007	489	TIT.	Tiv.	Tir.	a54-differs	torpentes sunt, non nocentes. TIT. XXII. De tribus motibus	listed		
-F0130	0489D	0007	489	Sic	=	Sie	g79-differs(ours a word)	quae sequuntur liberum arbitrium. Sic enim prima fuit dispositio	listed		
-F0131	0490A	0007	489	Nec	=	Neo	negative	est imperantis, debitum obedientis. Nec culpatur qui ducitur, quia	view (setup viewed)	ok: negative 'Nec' seen on the print (tile, sheet 1 of negatives)	
-F0132	0490C	0007	489	homionis,	hominis,	hominis,	a54-differs+g79-same	TIT. XXIV. De sensu homionis, carnali et spirituali. Duo	view (setup viewed)	PATCH: 0490C homionis -> hominis (print 'hominis, carnali')	
-F0133	0490C	0007	489	spirituali.	=	spiritualis	g79-differs(ours a word)	sensu homionis, carnali et spirituali. Duo sensus in homine	listed		
-F0134	0490D	0007	489	sua	=	sue	g79-differs(ours a word)	interioris quidem sensus bona sua agnoscere. Nam spernit exteriora,	listed		
-F0135	0491A	0007	491	TIT.	Tiv.	Tir.	a54-differs	et remanent in se. TIT. XXVI. De conceptu et	listed		
-F0136	0491A	0007	491	Sapientiae.	Sapientia.	Sapientiee.	a54-differs	De conceptu et partu Sapientiae. Nondum erant abyssi, et	listed		
-F0137	0491B	0008	491	natura	=	nature	g79-differs(ours a word)	a natura. Quae a natura sunt, praecedentem habent causam	listed		
-F0138	0491B	0008	491	veniunt	=	venient	g79-differs(ours a word)	a diabolo mala. Aliquando veniunt quae bona videntur et	listed		
-F0139	0491C	0008	491	non	=	nou	negative	esse potest. In Babylone non requirit unus alterum; sed	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	
-F0140	0491C	0008	491	non	=	noz	negative	etiam confusionem mundanam inordinatam non relinquit Sapientia divina. Respondent	view (setup viewed)	ok: negative 'non': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0141	0491D	0008	491	coeli	=	coli	g79-differs(ours a word)	De mysterio in forma coeli et terrae. Qualis terra	listed		
-F0142	0491D	0008	491	terrae.	terra.	terrs.	a54-differs	in forma coeli et terrae. Qualis terra tales et	listed		
-F0143	0492A	0008	491	justitiae.	justitia.	justitio.	a54-differs	De fructu et desiderio justitiae. Beati qui esuriunt et	listed		
-F0144	0492B	0008	491	nostri	=	nostris	g79-differs(ours a word)	esset. Sed misericordia Dei nostri sanctis desideriis indubitatum spopondit	listed		
-F0145	0492D	0008	491	animae,	anima,	animse,	a54-differs	humani. Quanta est dignitas animae, si corporis gloria tanta	listed		
-F0146	0492D	0008	491	sine	siue	=	a54-differs	suscipiet, et tunc quoque sine miseria subjectum spiritui sociabitur	listed		
-F0147	0492D	0008	491	cui	=	eui	g79-differs(ours a word)	spiritui sociabitur ad gloriam, cui nunc in miseria est	listed		
-F0148	0492D	0008	491	cum	cui	=	a54-differs	non potuit populus loqui cum	listed		
-F0149	0493A	0008	493	(Eccles.	=	(Eccle.	g79-differs(ours a word)	ceciderit non habet sublevantem (Eccles. IV) Duo sunt, qui	listed		
-F0150	0493B	0008	493	solum.	solui.	=	a54-differs	simul esse quam unum solum. TIT. XXXVIII. De divisione	listed		
-F0151	0493B	0008	493	unitas	unita	unita	a54-differs+g79-same	ipsum hominem. Iniquitas bene unitas male divisit. Charitas male	view (setup viewed)	PATCH: 0493B Iniquitas bene unitas male divisit -> unita (print 'unita male divisit. C', both prints)	
-F0152	0493C	0008	493	philosophiae.	=	philosophia.	g79-differs(ours a word)	XXXIX. De triplici operatione philosophiae. Naturalis operatio philosophiae per	listed		
-F0153	0493C	0008	493	sensuum	=	sensum	g79-differs(ours a word)	ad singularia sine experimento sensuum infirma: quibus quasi baculo	listed		
-F0154	0493C	0008	493	philosophiae	philosophis	=	a54-differs	non valens. Rationalis operatio philosophiae extra sensus est agens	listed		
-F0155	0494A	0008	493	exsultatio,	=	exultatio,	g79-differs(ours a word)	similem pariter speculatio et exsultatio, quoniam ab animi qualitate	listed		
-F0156	0494A	0008	493	formatur;	formas	=	a54-differs	animi qualitate motus corporis formatur; et constat in alio	listed		
-F0157	0494B	0008	493	pusillanime	pusillanimes:	pusillanimes	a54-differs+g79-same	TIT. XLI. Quod prius pusillanime fovendi sunt per consolationem	view (setup viewed)	PATCH: 0494B pusillanime -> pusillanimes (print 'pusillanimes', a54 OCR + g79)	
-F0158	0494B	0008	493	coelorum,	=	co:lorum,,	g79-differs(ours a word)	Scriba doctus in regno coelorum, qui profert de thesauro	listed		
-F0159	0494B	0008	493	vetere	vetera	vetera	a54-differs+g79-same	XIII) Nova sunt consolationes, vetere increpationes. Vetus enim lex	view (setup viewed)	PATCH: 0494B vetere -> vetera (print 'vetera increpationes')	
-F0160	0494C	0008	493	nova.	novo.	=	a54-differs	severitas loquitur, vetera et nova. Vel ideo sequuntur vetera,	listed		
-F0161	0494D	0009	493	intelligentiae,	intelligenti,	intelligentize,	a54-differs	Est in sapientia spiritus intelligentiae, certus, suavis, amans bonum,	listed		
-F0162	0494D	0009	493	VII)	(absent)	(absent)	tei-extra-word(absent in both)	nihil vetat benefacere (Sap. VII) etc. Virtus et veritas	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	
-F0163	0495A	0009	495	TIT.	Tiv.	Tir.	a54-differs	vere diligit in cognitione. TIT. XLIV. De duplici amore	listed		
-F0164	0495B	0009	495	affectu	affecti	=	a54-differs	destruitur; sed tamen ex affectu eorum quae pariter amantur,	listed		
-F0165	0495B	0009	495	quae	qua	=	a54-differs	tamen ex affectu eorum quae pariter amantur, quia quaedam	listed		
-F0166	0495B	0009	495	pravae	prava	=	a54-differs	feno, sine opere peccatum pravae delectationis; in stipula, illicitae	listed		
-F0167	0495B	0009	495	illicitae	illicit	illieite	a54-differs	pravae delectationis; in stipula, illicitae culpa cogitationis. Sunt alii	listed		
-F0168	0495C	0009	495	quae	«qua	quee	a54-differs	primum erudiri in iis quae manifesta sunt, et exerceri	listed		
-F0169	0495D	0009	495	duo,	Quo,	=	a54-differs	et post haec sequuntur duo, gaudium et dolor. De	listed		
-F0170	0496B	0009	495	per	uer	=	a54-differs	modici sine difficultate transeamus per arctum; exemplum patientiae, ne	listed		
-F0171	0496B	0009	495	patientiae,	patienti,	patientiee,	a54-differs	transeamus per arctum; exemplum patientiae, ne deficiamus in longum;	listed		
-F0172	0496B	0009	495	(Matth.	=	(Matt.	g79-differs(ours a word)	habet ubi caput reclinet (Matth. VIII) exemplum humilitatis dedit	listed		
-F0173	0496D	0009	495	multa	inulta	=	a54-differs	et gloriam sprevit: et multa alia ad haec pertinentia	listed		
-F0174	0497B	0009	497	ipsa	=	ipse	g79-differs(ours a word)	Propter hoc etiam in ipsa rerum conditione, primum materiam	listed		
-F0175	0497D	0009	497	suum	suam	=	a54-differs	Christi patientia vicerunt, regem suum paupertatis amore et humilitatis	listed		
-F0176	0498A	0010	497	nec	=	nsc	negative	homo factus est, qui nec falleretur judicando, nec falleret	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0177	0498A	0010	497	falleretur	=	fallere.	nonword(g79 reads a word)	factus est, qui nec falleretur judicando, nec falleret miserando.	view (setup viewed)	ok: fallere- = falle-|retur line break	
-F0178	0498B	0010	497	naturae	natura	naturse	a54-differs	sicut particeps factus fuerat naturae nostrae, ita participes vos	listed		
-F0179	0498B	0010	497	dictum	dictam	diotum	a54-differs	positi estis. Audite quod dictum est: Dominus judicabit fines	listed		
-F0180	0498B	0010	497	terrae	terra	=	a54-differs	est: Dominus judicabit fines terrae (I Reg. II) Propter	listed		
-F0181	0498C	0010	497	quae	qua	=	a54-differs	fovent: Prima ad purganda quae putrida sunt; secunda autem	listed		
-F0182	0498C	0010	497	sunt;	=	eunt;	g79-differs(ours a word)	ad purganda quae putrida sunt; secunda autem ad viva	listed		
-F0183	0498C	0010	497	sunt	=	eunt	g79-differs(ours a word)	quo exemplum formatur. Hi sunt etiam duo gladii, quos	listed		
-F0184	0498D	0010	497	qui	qué	=	a54-differs	dicere potuit: Plures sunt qui nobiscum sunt quam qui	listed		
-F0185	0499A	0010	499	(Matth.	(Math.	=	a54-differs	meis fecistis, mihi fecistis (Matth. XXV) Ergo in Christiano	listed		
-F0186	0499B	0010	499	non	nom	=	a54-differs	lupo, quia de ovibus non curatis. Saltem si lac	listed		
-F0187	0499B	0010	499	pretium	prelium	=	a54-differs	non solum mercenarii pastores pretium pro custodia quaeritis, sed	listed		
-F0188	0499C	0010	499	gloriatio	=	gloria'	g79-differs(ours a word)	VI.) In cruce Christi gloriatio est; in cruce dextri	listed		
-F0189	0499D	0010	499	poenam	=	po»nam	g79-differs(ours a word)	latro, culpam humiliter agnosceres, poenam patienter sustineres, veniam devote	listed		
-F0190	0500B	0011	499	malum	malui	=	a54-differs	pateretur. Nunc autem primum malum ejus factum est, ut	listed		
-F0191	0500B	0011	499	illud	iud	=	a54-differs	egestatem illius patiatur, ut illud non habeat; deinde secundum	listed		
-F0192	0500D	0011	499	fine	(Ine	flne	a54-differs	aperietur deorsum, ut sine fine cadat et ad finem	listed		
-F0193	0501B	0011	501	angustiae.	angusti.	angustis.	a54-differs	nec recedit in tempore angustiae. Et si durum videatur	listed		
-F0194	0501B	0011	501	mel	=	uel	g79-differs(ours a word)	et haereditas mea super mel et favum (Eccli. XXIV)	listed		
-F0195	0501C	0011	501	veniae	veni:	veni:	a54-differs+g79-same	quarta, quae ex fiducia veniae ad gratiarum actionem mentem	view (setup viewed)	ok: veniae	
-F0196	0502A	0011	501	viae	vix	=	a54-differs	autem redeuntibus ad vitam viae demonstrantur, pro una multae,	listed		
-F0197	0502A	0011	501	Sic	Sit	=	a54-differs	longae, pro levi laboriosae. Sic enim dignum fuit ut	listed		
-F0198	0502B	0011	501	viae,	vis,	=	a54-differs	in Evangelio. Duae sunt viae, una lata ad perditionem,	listed		
-F0199	0502C	0011	501	quae	qua	=	a54-differs	In omni enim genere quae pretiosa sunt, rara sunt,	listed		
-F0200	0502C	0011	501	quae	qui	=	a54-differs	pretiosa sunt, rara sunt, quae vilia sunt, numero abundant.	listed		
-F0201	0502C	0011	501	Duae	Du:	Duse	a54-differs	stringere ad regulam aequitatis. Duae ergo viae sunt, una	listed		
-F0202	0502D	0011	501	secundum	eundum	=	a54-differs	facientis, est potestatis. Justitia secundum meritum patientis, est aequitatis.	listed		
-F0203	0503A	0011	503	peccatorem,	peccato-	torem,	a54-differs	Cum ergo Deus punit peccatorem, juste facit, quia ejus	listed		
-F0204	0503A	0011	503	justitia	=	justitie	g79-differs(ours a word)	vero justificatur, justus est justitia quam accipit; sed non	listed		
-F0205	0503B	0011	503	solam	=	solem	g79-differs(ours a word)	sine justitia sua per solam gratiam justitiam accipit. TIT.	listed		
-F0206	0503B	0012	503	quae	qua	=	a54-differs	et dici exercitia virtutum, quae vitam operantis aedificant. TIT.	listed		
-F0207	0503C	0012	503	quae	qua»	quie	a54-differs	sternitur propter filias Jerusalem, quae teneris et infirmis proposita	listed		
-F0208	0503D	0012	503	congrue	=	congruo	g79-differs(ours a word)	currus per terram trahitur, congrue per currum cor terrenis	listed		
-F0209	0504B	0012	503	Salomonis	+(49)	+(49)	plate-has-words-TEI-lacks	ferculo et lectulo Salomonis Ferculum Salomonis est cor	view		
-F0210	0504C	0012	503	quae	qua	qute	a54-differs	sternitur propter filias Jerusalem, quae teneris et infirmis proposita	listed		
-F0211	0504C	0012	503	TIT.	Tiv.	(absent)	a54-differs	ad ferculum Salomonis pertineas. TIT. LXIII. De quatuor modis	listed		
-F0212	0504C	0012	503	totum	=	totam	g79-differs(ours a word)	gratia: ne, si natura totum posset, gratia non quaereretur;	listed		
-F0213	0504D	0012	503	Creatoris	Crea-	Crea-	a54-differs+g79-same	tres in creatura divinitatem Creatoris	view (setup viewed)	ok: Crea-|toris	
-F0214	0505B	0012	505	humilia	=	milia	g79-differs(ours a word)	in altero autem, quam humilia de nobis sentire debeamus.	listed		
-F0215	0505C	0012	505	sensum,	sensui,	(absent)	a54-differs	secunda de littera ad sensum, tertia in sensu. TIT.	listed		
-F0216	0505C	0012	505	TIT.	Tis.	(absent)	a54-differs	sensum, tertia in sensu. TIT. LXVI. De tribus gradibus	listed		
-F0217	0505C	0012	505	quae	qui	(absent)	a54-differs	solam eligere; secundus, ea quae electa sunt per rationem	listed		
-F0218	0505C	0012	505	quae	qu»	(absent)	a54-differs	per rationem approbare; tertius, quae approbata sunt per puritatem	listed		
-F0219	0505C	0012	505	electionem	electio.	electiount.	a54-differs	autem primum per pietatem electionem faciunt. Postea ex ratione	listed		
-F0220	0505D	0012	505	Sic	=	Sie	g79-differs(ours a word)	cognitionis, tertii rationis assertionem. Sic per tempora crevit fides.	listed		
-F0221	0505D	0012	505	eadem	=	eandem	g79-differs(ours a word)	quem vero et quodammodo eadem salus implenda ac perficienda	listed		
-F0222	0506C	0013	505	quae	qua	=	a54-differs	est, non novit ea quae intus aguntur. Foris canes	listed		
-F0223	0507A	0013	507	charitate,	claritate,	=	a54-differs	pergens ad stabilimentum. Sursum charitate, deorsum humilitate. Ad consilium	listed		
-F0224	0507C	0013	507	sic	=	sie	g79-differs(ours a word)	sic gloriari potest? quis sic humiliari? Usque ad infimum	listed		
-F0225	0507D	0013	507	animae	anima	animswe	a54-differs	cognoscendae veritatis intantum naturale animae est, ut, quantumlibet sit	listed		
-F0226	0507D	0013	507	etiam	eam	=	a54-differs	quaeritur. Nemo falli vult, etiam si quisque fallere velit:	listed		
-F0227	0508A	0013	507	non	mon	=	a54-differs	et non bonum. Propterea non inveniunt verum bonum. Alius	listed		
-F0228	0508A	0013	507	sic	=	sie	g79-differs(ours a word)	et verum est quod sic laedi potest. Sed verum	listed		
-F0229	0508B	0013	507	hi	li	=	a54-differs	quia verum est. Et hi recte quidem diriguntur quia	listed		
-F0230	0508D	0013	507	charitate,	claritate,	=	a54-differs	inclinat ad precem. Magna charitate, magna necessitate, magna utilitate.	listed		
-F0231	0508D	0013	507	Magnan	=	Magna	nonword(g79 reads a word)	qua tantum diligitur impius. Magnan ecessitate, qua alitur, non	view (setup viewed)	VARIANT: 0508D print (a54) 'Magnan ecessitate' (word division slip; g79 'Magna necessitate'); ours = a54; not patched, translator reads Magna necessitate	
-F0232	0508D	0013	507	ecessitate,	=	necessitate,	nonword(g79 reads a word)	tantum diligitur impius. Magnan ecessitate, qua alitur, non salvatur	view (setup viewed)	VARIANT: same as F0231	
-F0233	0508D	0014	507	respiratione,	(absent)	(absent)	nonword	LXXIV. De magna peccatoris respiratione, et dubiorum circa conscientiam	view (setup viewed)	ok: target on next line	
-F0234	0508D	0014	507	dubiorum	(absent)	(absent)	nonword	magna peccatoris respiratione, et dubiorum circa conscientiam decisione.	view (setup viewed)	ok: target on next line	
-F0235	0509A	0014	509	equidem,	=	quidem,	g79-differs(ours a word)	tua non habes. Recte equidem, charissime, moveris, imperfectum tuum	listed		
-F0236	0509A	0014	509	moveris,	=	noveris	nonword(g79 reads a word)	habes. Recte equidem, charissime, moveris, imperfectum tuum considerans. Justus	view (setup viewed)	VARIANT: 0509A ours moveris = a54 print 'moveris,'; g79 reads noveris	
-F0237	0509B	0014	509	quidem	=	idem	g79-differs(ours a word)	doles, reminisci. Et haec quidem tanto magis tibi fiunt	listed		
-F0238	0509C	0014	509	patiatur.	=	patietur.	g79-differs(ours a word)	ut non intelligat quid patiatur. Et tamen post haec	listed		
-F0239	0509C	0014	509	haec	hic	(absent)	a54-differs	patiatur. Et tamen post haec omnia adhuc vivit misericordia	listed		
-F0240	0509C	0014	509	aeterna,	"""terna"	swterna,	a54-differs	omnia adhuc vivit misericordia aeterna, cui ille clamavit: Ab	listed		
-F0241	0509D	0014	509	scientiam.	scientia.	(absent)	a54-differs	culpam, nec illuminatus per scientiam. Ipsi enim confiteor culpam	listed		
-F0242	0509D	0014	509	pietatis	=	etatis	g79-differs(ours a word)	misericordiam implorans, ut manu pietatis suae tergat maculas ignorantiae	listed		
-F0243	0509D	0014	509	suae	su:	suce	a54-differs	implorans, ut manu pietatis suae tergat maculas ignorantiae meae;	listed		
-F0244	0510B	0014	509	LXXVI)	=	xxvi).	g79-differs(ours a word)	non sum locutus (Psal. LXXVI) Non est mirum si	listed		
-F0245	0510B	0014	509	sit	ait	=	a54-differs	LXXV. Quod sacra Scriptura sit cathedra Cathedra doctoris sacra	listed		
-F0246	0510C	0014	509	quae	qua	=	a54-differs	pars cathedrae contemplatio est, quae latet in abscondito; anterior	listed		
-F0247	0510C	0014	509	quae	qua	=	a54-differs	Postea ex his duobus quae in occulto contemplationis sunt,	listed		
-F0248	0510D	0014	509	quae	qui	quse	a54-differs	anteproponatur. Unde et ea quae retrorsum consistunt, pistillia in	listed		
-F0249	0511A	0014	511	Attingit	=	Attingi!	g79-differs(ours a word)	malitiam. Sapientia vincit malitiam. Attingit ergo a fine usque	listed		
-F0250	0511C	0014	511	pejus.	prjus.	=	a54-differs	deficiens atque decrescens in pejus. Qui sunt gaudium vanitatis,	listed		
-F0251	0511D	0014	511	quae	qui	quie	a54-differs	animam intro redire compellit; quae tamen ex ipso quod	listed		
-F0252	0512A	0014	511	ligat,	=	liget,	g79-differs(ours a word)	consolationis componit, dolor exercitationis ligat, gaudium felicitatis sanat. Fit	listed		
-F0253	0512A	0014	511	LXXVIII.	=	LXXVII.	g79-differs(ours a word)	in dolorem confusionis. TIT. LXXVIII. De sex modis operandi.	listed		
-F0254	0512B	0015	511	Primum	Primus	=	a54-differs	Sextum tantummodo malum est. Primum et secundum, et tertium	listed		
-F0255	0512C	0015	511	non	nou	=	negative	hi hoc vere incrementum non esse, in quo neque	view (setup viewed)	ok: negative 'non': OCR a54 'nou' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0256	0512C	0015	511	videatur,	=	videntur,	g79-differs(ours a word)	fuerunt, sed forte impossibile videatur, ut de una simplici	listed		
-F0257	0512D	0015	511	nec	=	ncc	negative	quia quod simplex est, nec minus esse quam est,	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0258	0513A	0015	513	Neque	=	Noque	negative	et vini substantia fuit? Neque haec corpori Christi extrinsecus	view (setup viewed)	ok: negative 'Neque': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0259	0513B	0015	513	Haec	Hac	Heec	a54-differs	veraciter fieri nullatenus dubitandum. Haec itaque opera tria ad	listed		
-F0260	0513C	0015	513	creatura	=	iura	g79-differs(ours a word)	se non potest, in creatura non vult. Angelus et	listed		
-F0261	0513C	0015	513	non	=	von	negative	vult, aliquando potest et non vult, nunquam vult, et	view (setup viewed)	ok: negative 'non': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0262	0513C	0015	513	Sic	=	Sie	g79-differs(ours a word)	sed quantum ad justitiam. Sic in Genesi Deus sex	listed		
-F0263	0513C	0015	513	LXXIX.	=	CXIX.	g79-differs(ours a word)	per tria dilatatur. TIT. LXXIX. De fuga a vitiis	listed		
-F0264	0514A	0016	513	prospera	=	prospere	g79-differs(ours a word)	et exardescat quod calet; prospera et adversa fugimus, quando	listed		
-F0265	0514A	0016	513	nec	=	neo	negative	per cupiditatem timentes dissolvi, nec in ea quae cruciant	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0266	0514A	0016	513	quae	=	eaque	g79-differs(ours a word)	dissolvi, nec in ea quae cruciant jactamur praesumptione frangi	listed		
-F0267	0514B	0016	513	illic	=	illuc	g79-differs(ours a word)	non poteris. Sequentur enim illic retributione quae hic delectatione	listed		
-F0268	0514B	0016	513	quae	qua	quie	a54-differs	Sequentur enim illic retributione quae hic delectatione committuntur. Propterea	listed		
-F0269	0514B	0016	513	consolationem.	=	consolatione:	g79-differs(ours a word)	deficias in via, audi consolationem. Panes tibi offerentur. Reficieris,	listed		
-F0270	0514B	0016	513	deficias.	delicias.	delicias.	a54-differs+g79-same	tibi offerentur. Reficieris, ne deficias. Nec exspectabis in fine	view (setup viewed)	PATCH: 0514B deficias -> delicias (print 'delicias. Nec exspectab-')	
-F0271	0514B	0016	513	fine	=	line	g79-differs(ours a word)	deficias. Nec exspectabis in fine viae sed occurrent tibi	listed		
-F0272	0514B	0016	513	deficias	delicias	difleias	a54-differs	sed occurrent tibi ne deficias in via. Habitantes terram	listed		
-F0273	0514C	0016	513	non	=	gon	negative	cor hominis confirmat, quia non in solo pane vivit	view (setup viewed)	ok: negative 'non': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0274	0514C	0016	513	litterae,	=	littera,	g79-differs(ours a word)	vilitatem praetendunt in specie litterae, sed dulcedinem servant in	listed		
-F0275	0514D	0016	513	intelligentiae,	intelligentis,	=	a54-differs	servant in profunditate spiritualis intelligentiae, hic est panis sub	listed		
-F0276	0514D	0016	513	luce	=	lucet	g79-differs(ours a word)	sed parum videt in luce contemplationis. Rachel quae interpretatur	listed		
-F0277	0515A	0016	515	vitis	=	vilis	g79-differs(ours a word)	contemplatione. In his duabus vitis quasi quaedam contentio est	listed		
-F0278	0515A	0016	515	animae	anima	=	a54-differs	quasi quaedam contentio est animae sanctae alternatim nitentis ad	listed		
-F0279	0515A	0016	515	sapientiae.	sapientiam.	sapientis	a54-differs	et actio pro amplexu sapientiae. Qui in contemplatione est	listed		
-F0280	0515B	0016	515	cinis,	(absent)	(absent)	tei-extra-word(absent in both)	omnia quid fuerunt nisi cinis, indicia corruptionis, signa mortalitatis?	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	
-F0281	0515D	0016	515	aeternae	terni	=	a54-differs	qui in suavitate dulcedinis aeternae requiescunt. De pauperibus dictum	listed		
-F0282	0515D	0016	515	filii	lilii	=	a54-differs	multo magis servi, et filii qui pro merito boni	listed		
-F0283	0515D	0016	515	Filiis	=	Filii	g79-differs(ours a word)	reficiat per formam fidei. Filiis proponitur panis triticeus, ut	listed		
-F0284	0515D	0016	515	consolationem,	consolatio[	consolatio-	a54-differs+g79-same	incitamentum dilectionis, pauperes ad consolationem, servos ad corroborationem, filios	view (setup viewed)	ok: consolatio-|nem line break	
-F0285	0516A	0017	515	quae	qua	qua	a54-differs+g79-same	et exemplum. De Jerusalem quae descendit de coelo; de	view (setup viewed)	ok: quae	
-F0286	0516B	0017	515	oblatum	oblatam	=	a54-differs	Remedium in eo quod oblatum est ad redemptionem; exemplum,	listed		
-F0287	0516B	0017	515	factum	=	faetum	g79-differs(ours a word)	remedium in eo quod factum est. exemplum in eo	listed		
-F0288	0516B	0017	515	coelo	=	collo	g79-differs(ours a word)	Jerusalem novam, descendentem de coelo (Apoc. XXI) De coelo	listed		
-F0289	0516B	0017	515	(Rom.	=	(Hom.	g79-differs(ours a word)	Induimini Dominum Jesum Christum (Rom. XIII) formam igitur, id	listed		
-F0290	0516D	0017	515	quia	qu'a	=	a54-differs	annorum in Jerusalem ascendit, quia post perfectionem operis et	listed		
-F0291	0517A	0017	517	contemplationis	=	contemplationi	g79-differs(ours a word)	virtutem charitatis, ad pacem contemplationis proficit. Parentes Jesu ab	listed		
-F0292	0517A	0017	517	redeunt,	=	eunt,	g79-differs(ours a word)	Jerusalem itinere unius diei redeunt, quia sensus carnis, qui	listed		
-F0293	0517A	0017	517	operis	=	eris	g79-differs(ours a word)	qui per exercitium boni operis internam veritatem nutrivit, per	listed		
-F0294	0517A	0017	517	ille	je	(absent)	a54-differs	potuit promereri. Hic est ille unus dies, in quo	listed		
-F0295	0517A	0017	517	peccati	peccaüi	(absent)	a54-differs	in ea nunquam sine peccati macula consistit. Non enim	listed		
-F0296	0517B	0017	517	triduum	=	iduum	g79-differs(ours a word)	a contemplatione aeternorum. Post triduum Jesus in templo invenitur,	listed		
-F0297	0517C	0017	517	hydriae	hydria	=	a54-differs	animae ad Deum. Sex hydriae sex sunt aetates in	listed		
-F0298	0517C	0017	517	infantia,	infamia,	=	a54-differs	senectus. Prima, id est infantia, quasi quodam diluvio lubricae	listed		
-F0299	0517D	0017	517	dividitur	dividi-	(absent)	a54-differs	erigitur, et per concupiscentiam dividitur et dispergitur. Tertia, id	listed		
-F0300	0517D	0017	517	subjicitur	=	itur	g79-differs(ours a word)	servire jam cogitur, et subjicitur regimini, ut per timorem	listed		
-F0301	0517D	0017	517	est	idest	=	a54-differs	divinum discat. Quinta, id est virilis aetas, post timorem	listed		
-F0302	0517D	0017	517	obrutum	=	obruit.	g79-differs(ours a word)	humanum genus primo diluvio obrutum est. Secundo, in aedificatione	listed		
-F0303	0517D	0017	517	divisione	=	die	g79-differs(ours a word)	aedificatione elatum et in divisione linguarum dispersum. Tertio, in	listed		
-F0304	0518A	0017	517	Quae	Quas	Quse	a54-differs	deficiunt, divinae consolationes succedunt. Quae quidem ministrantibus minus saporis	listed		
-F0305	0518D	0017	517	virtus	tus	virius	a54-differs	natura erat, voluntas spiritus virtus erat. Ideo voluntas Patris	listed		
-F0306	0519A	0017	519	carnis	=	carni	g79-differs(ours a word)	carnis dirigebatur, voluntas spiritus coronabatur.	listed		
-F0307	0519C	0018	519	qua	=	que	g79-differs(ours a word)	possumus qua venit, sequamur qua praecessit, ut adipisci mereamur	listed		
-F0308	0519D	0018	519	coelis	=	collis	g79-differs(ours a word)	noster, qui es in coelis (Matth. VI) TIT. LXXXVII.	listed		
-F0309	0520C	0018	519	nos,	uos,	=	a54-differs	tunc ipsum poenitet super nos, ne ad bonum, ad	listed		
-F0310	0520C	0018	519	fuit.	luit.	=	a54-differs	et bene incedentis amor fuit. Sunt enim tria quaedam	listed		
-F0311	0520C	0018	519	quaedam	quadam	=	a54-differs	fuit. Sunt enim tria quaedam genera rerum, unum a	listed		
-F0312	0520D	0018	519	quae	qui	qu&	a54-differs	conditionem provectorum. Prima amantur quae facta sunt, sed quasi	listed		
-F0313	0520D	0018	519	non	mon	=	a54-differs	sunt, sed quasi corde non amantur, quia postea mala	listed		
-F0314	0520D	0018	519	tantum	=	tantam	g79-differs(ours a word)	Creatoris fuit, quoniam in tantum homo ab ipso dilectus	listed		
-F0315	0521A	0018	521	quae	=	qua	g79-differs(ours a word)	incautus fuit, ut faceret quae facienda non erant, ut	listed		
-F0316	0521A	0018	521	poeniientia	peeniieutia	poenitentia	a54-differs	sciendum est quod sicut poeniientia Dei non est mutata	listed		
-F0317	0521B	0019	521	loquimur,	loquitur,	=	a54-differs	scientibus enim legem Dei loquimur, sermo noster ad vos	listed		
-F0318	0521C	0019	521	quae	qu:	qua	a54-differs	illa et dilecta illa quae dilectum noverat, et experta	listed		
-F0319	0521C	0019	521	myrrhae	=	myrrha	g79-differs(ours a word)	et experta dicebat: Fasciculus myrrhae dilectus meus mihi (Cant.	listed		
-F0320	0521D	0019	521	non	mon	=	a54-differs	secundum carnem cognovistis jam non cognoscitis, quia transitorium est	listed		
-F0321	0522C	0019	521	emim	=	enim	nonword(g79 reads a word)	proximus et amicus. Erat emim tunc in Ur Chaldaeorum,	view (setup viewed)	VARIANT: 0522C a54 print 'emim' (looks so), g79 'enim'; ours emim = a54, keep	
-F0322	0522D	0019	521	quae	qui	quee	a54-differs	terra exire est, ea quae foris possidentur, terrena bona	listed		
-F0323	0522D	0019	521	orta	=	orto	g79-differs(ours a word)	in nobis et nobiscum orta sunt, vitiis abrenuntiare. De	listed		
-F0324	0522D	0019	521	gratiae.	gratis.	=	a54-differs	irae, Deus in filiis gratiae. Quando ergo in Ur	listed		
-F0325	0522D	0019	521	in	án	NN	a54-differs	Beor, quod dicitur habitantis in	listed		
-F0326	0523A	0019	523	quae	=	qua	g79-differs(ours a word)	requiescit, quia sapiunt ea quae sunt carnis, et ambulant	listed		
-F0327	0523A	0019	523	relinquere.	=	quere.	g79-differs(ours a word)	et desideria ejus mala relinquere. Hoc est enim de	listed		
-F0328	0523B	0019	523	corporis	=	corpus	g79-differs(ours a word)	videretur, sed quod sensu corporis perciperetur, non esset; et	listed		
-F0329	0523B	0019	523	absentiae	absenti»	absentize	a54-differs	sensu carnis perpetuum opprobrium absentiae Creatoris, et esset in	listed		
-F0330	0523B	0019	523	Ne	(absent)	(absent)	negative	attingens ad Creatorem suum. Ne igitur sensus carnis in	view (setup viewed)	ok: negative 'Ne': OCR a54 '(absent)' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0331	0523B	0019	523	Creator	=	Creatoris	g79-differs(ours a word)	VII) si nunquam ad Creator is sui contemplationem admitteretur,	listed		
-F0332	0523C	0019	523	quae	qua	quce	a54-differs	admitteretur, assumpsit Creator carnem; quae a sensu carnis in	listed		
-F0333	0523C	0019	523	inveniret	=	veniret	g79-differs(ours a word)	et ingrederetur, et pascua inveniret (Joan X) Pascua foris	listed		
-F0334	0523C	0019	523	foris	furis	=	a54-differs	inveniret (Joan X) Pascua foris in carne Salvatoris, pascua	listed		
-F0335	0523C	0019	523	animae.	anima.	animo.	a54-differs	XCII. De duplici vita animae. Duplex est vita animae:	listed		
-F0336	0523C	0019	523	animae:	anima:	animse	a54-differs	animae. Duplex est vita animae: alia, qua vivit in	listed		
-F0337	0523C	0019	523	nisi	uisi	=	negative	doloris. Nec dolor est, nisi ubi gaudium fuit et	view (setup viewed)	ok: negative 'nisi': OCR a54 'uisi' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0338	0523D	0019	523	Cum	Cui	=	a54-differs	sensum doloris non habent. Cum autem mortuus fuerit sensus	listed		
-F0339	0524A	0019	523	contra	=	contre	g79-differs(ours a word)	Arguam te, et statuam contra faciem tuam (Psal. XLIX)	listed		
-F0340	0524A	0020	523	meditatio;	latio;	=	a54-differs	(Judic. I) Ad conscientiam meditatio; ad famam praedicatio. Ad	listed		
-F0341	0524B	0020	523	cognoscendae	cognoscenda	cognoscenda	a54-differs+g79-same	tempore otii primum lectio cognoscendae veritatis et exercendae virtutis	view (setup viewed)	ok: cognoscendae (print ae ligature)	
-F0342	0524B	0020	523	coepit	cupit	ccpit	a54-differs	sicut scriptum est: Quae coepit Jesus facere et docere	listed		
-F0343	0524C	0020	523	Sic	=	Sie	g79-differs(ours a word)	jam prorsus non sit. Sic prius studio nostro, cooperante	listed		
-F0344	0524C	0020	523	TIT.	Tiv.	Tiv.	a54-differs+g79-same	et ipsa destruatur mortalitas. TIT. XCV. De tribus locis	view (setup viewed)	ok: TIT.	
-F0345	0524D	0020	523	non	nou	=	negative	caedimur. In deserto esurimus; non tamen flagellamur. In terra	view (setup viewed)	ok: negative 'non': OCR a54 'nou' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0346	0524D	0020	523	conversatione	conversa-	conversa-	a54-differs+g79-same	saeculari confusio est, in conversatione	view (setup viewed)	ok: line break	
-F0347	0525A	0020	525	requietio.	=	requie-	nonword(g79 reads a word)	est, in vita coelesti requietio. In carne peccatum, in	view (setup viewed)	ok: line break	
-F0348	0525A	0020	525	non	nox.	=	a54-differs	Dominum, qui dixit: Dominum non cognovit et Israel non	listed		
-F0349	0525B	0020	525	bonae	bon:	(absent)	a54-differs	In deserto sunt delectationes bonae et paucae, non tamen	listed		
-F0350	0525B	0020	525	paucae,	pauci,	boneeetpaucee,	a54-differs	sunt delectationes bonae et paucae, non tamen nullae. In	listed		
-F0351	0525C	0020	525	multae,	multi,	(absent)	a54-differs	delectationes, et bonae, et multae, et solae. TIT. XCVI.	listed		
-F0352	0525C	0020	525	solae.	sola.	soles.	a54-differs	bonae, et multae, et solae. TIT. XCVI. De duobus	listed		
-F0353	0525D	0020	525	(Rom.	=	(Hom.	g79-differs(ours a word)	cum plenitudo gentium intraverit (Rom. XII) tunc et Judaea	listed		
-F0354	0526A	0020	525	intrat,	=	intret,	g79-differs(ours a word)	renuit. Petrus autem prius intrat, postea linteamina conspicit, quia	listed		
-F0355	0526A	0020	525	Haec,	Hac,	Hsec	a54-differs	ad intelligentiam prophetarum pervenit. Haec, frater, breviter explanata ad	listed		
-F0356	0526A	0020	525	nisi	uisi	=	negative	praesens tibi sufficere crederem, nisi aliud aliquid adhuc quod	view (setup viewed)	ok: negative 'nisi': OCR a54 'uisi' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0357	0526B	0020	525	suae	su:&	suse	a54-differs	perpeti per considerationem infirmitatis suae quodammodo tardatur, ut non	listed		
-F0358	0527A	0021	527	vis,	sis,	=	a54-differs	negligentem scriptorem habere non vis, aequum tibi videtur ut	listed		
-F0359	0527B	0021	527	significari	=	signi-	g79-differs(ours a word)	est Petrum, consilium mentis significari asserui; et tamen causam,	listed		
-F0360	0527D	0021	527	non	nou	=	negative	quia in praesenti tractatione non agitur qualis Petrus in	view (setup viewed)	ok: negative 'non': OCR a54 'nou' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0361	0527D	0021	527	mecum	cum	cum	a54-differs+g79-same	tuae, qui nemine lacessente mecum litigo, et quasi qui	view (setup viewed)	ok: me-|cum line break (box is start of right-col line)	
-F0362	0528A	0021	527	delexit,	=	dilexit,	nonword(g79 reads a word)	Petrus, qui amplius Christum delexit, minus a Christo dilectus	view (setup viewed)	VARIANT: 0528A ours delexit = a54 de-|lexit; g79 dilexit; keep	
-F0363	0528A	0021	527	manare	mare	=	a54-differs	unde fons hujus quaestionis manare videtur, inspicerem, non inveni	listed		
-F0364	0528A	0021	527	his	=	lis	g79-differs(ours a word)	Joannis, diligis me plus his (Joan. XXI) non affirmando,	listed		
-F0365	0528B	0021	527	tu	iu	=	a54-differs	fuit, cum interrogaretur: Domine, tu scis quia amo te	listed		
-F0366	0528B	0021	527	querel	querela	querela	a54-differs+g79-same	meruit? Nonne ista est querel a illorum qui in	view (setup viewed)	PATCH: 0528B 'querel a illorum' -> 'querela illorum' (print 'querela', both prints)	
-F0367	0528C	0021	527	paterfamilias	=	familias	g79-differs(ours a word)	(Matth. XX.) Sed quid paterfamilias uni illorum, et in	listed		
-F0368	0528C	0021	527	Non	(absent)	Nou	negative	facere sicut et tibi. Non licet mihi facere quod	view (setup viewed)	ok: negative 'Non': OCR a54 '(absent)' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0369	0528C	0021	527	non	mon	=	a54-differs	minus me diligis. Nunquid non recte Dominus ista dicenti	listed		
-F0370	0528D	0021	527	quam	plusquam	=	a54-differs	Volo huic facere plus quam tibi. Nunquid non licet	listed		
-F0371	0528D	0021	527	Nunquid	=	Numquid	g79-differs(ours a word)	facere plus quam tibi. Nunquid non licet mihi facere,	listed		
-F0372	0528D	0021	527	tuam	(iam	=	a54-differs	suscipe, ut scias mentem tuam in nullam affirmationem praecipitem	listed		
-F0373	0529A	0021	529	tenerius,	tene	(absent)	a54-differs	Joanne castitas laudabatur. Joannes tenerius, et Petrus constantius diligebat.	listed		
-F0374	0529A	0022	529	justitiam	justi	cognosjustitiam	a54-differs	usque Galgalam, ut cognosceres justitiam Domini (Mich. VI) Balac	listed		
-F0375	0529B	0022	529	tamen	=	famen	g79-differs(ours a word)	cui benedixerat Deus, cum tamen prophetae maledictio in benedictionem	listed		
-F0376	0529B	0022	529	vocati	=	vocali	g79-differs(ours a word)	his qui secundum propositum vocati sunt sancti (Rom. VIII)	listed		
-F0377	0529B	0022	529	(Rom.	(Hom.	([tom.	a54-differs	propositum vocati sunt sancti (Rom. VIII) Propheta ergo iniquus	listed		
-F0378	0529B	0022	529	Dei	De:	(absent)	a54-differs	iniquus maledicere volens populo Dei ad benedicendum licet invitus	listed		
-F0379	0529C	0022	529	ei	«i	'ia	a54-differs	Dominus, et priora beneficia ei ad memoriam revocat, dicens:	listed		
-F0380	0529C	0022	529	quae	qua	=	a54-differs	Christiane, ne unquam eorum quae tibi impensa sunt bonorum	listed		
-F0381	0529D	0022	529	suis	=	iis	g79-differs(ours a word)	etiam metuens ne forte suis viribus ad subversionem tui	listed		
-F0382	0530A	0022	529	Non	Nou.	Nou	negative	Satana (I Cor. II) Non enim ignoramus cogitationes ejus.	view (setup viewed)	ok: negative 'Non': OCR a54 'Nou.' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0383	0530B	0022	529	quos	=	quod	g79-differs(ours a word)	eis tantummodo requiem invenit quos concupiscentiae carnalis affectus a	listed		
-F0384	0530B	0022	529	quam	=	per,quam	g79-differs(ours a word)	desudat, voluptas vero per quam acquisitis immoderate atque illicite	listed		
-F0385	0530C	0022	529	cognoceres	=	cognosceres	nonword(g79 reads a word)	enim quod sequitur, ut cognoceres justitiam sive misericordiam Domini.	view (setup viewed)	ok: co-|gnosceres	
-F0386	0530D	0022	529	nisi	uisi	=	negative	quid tibi jam restat, nisi ut gratias agas et	view (setup viewed)	ok: negative 'nisi': OCR a54 'uisi' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0387	0530D	0022	529	dedero	de-	(absent)	a54-differs	Sed fortasse satisfaciam, si dedero	listed		
-F0388	0531B	0022	531	neque	=	utnequein	negative	Sic tamen offer, ut neque in discretione munerum unitatem	view (setup viewed)	ok: negative 'neque': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0389	0531B	0022	531	neque	=	meque	negative	munerum unitatem trinitatis dividas, neque in participatione donorum, trinitatem	view (setup viewed)	ok: negative 'neque': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0390	0531C	0022	531	hoc	hec	hoec	a54-differs+g79-same	te et proximum tuum hoc modo judicare debes. Vide	view (setup viewed)	ok: hoc	
-F0391	0532B	0023	531	interiora	=	inferiora	g79-differs(ours a word)	fregit Jesus panem, ut interiora ejus patescerent, et ibi	listed		
-F0392	0532C	0023	531	viae	=	vise	g79-differs(ours a word)	corde concipiunt, in fine viae claritatem ejus videbunt. Sunt	listed		
-F0393	0532C	0023	531	igneae	ignes	=	a54-differs	videbunt. Sunt itaque linguae igneae quae veniunt ad nos,	listed		
-F0394	0532C	0023	531	quae	qua	=	a54-differs	Sunt itaque linguae igneae quae veniunt ad nos, et	listed		
-F0395	0532D	0023	531	non	mon	=	a54-differs	sociavit, quia eum nobis non natura, sed gratia in	listed		
-F0396	0532D	0023	531	quando	quanto	=	a54-differs	tamen subesse dedignantur. Qui quando in praecepto obedientiae murmurant,	listed		
-F0397	0533B	0023	533	Nisi	=	Nisiego	negative	eo quod scriptum est: Nisi ego abiero Paracletus non	view (setup viewed)	ok: negative 'Nisi': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0398	0533B	0023	533	haec	ha:c	=	a54-differs	id est consolator, et haec consolatio quasi lac erat	listed		
-F0399	0533B	0023	533	consolatio	=	latio	g79-differs(ours a word)	est consolator, et haec consolatio quasi lac erat de	listed		
-F0400	0533C	0024	533	Spiritus	=	ritus	g79-differs(ours a word)	quem consummata sunt omnia. Spiritus Domini replevit orbem terrarum	listed		
-F0401	0533D	0024	533	dici,	=	diei,	g79-differs(ours a word)	corda hominum non potuit dici, consummatum est. Propter hoc	listed		
-F0402	0533D	0024	533	facta	faeta	=	a54-differs	Propter hoc enim omnia facta sunt a quo facta	listed		
-F0403	0533D	0024	533	vasa	=	vaga	g79-differs(ours a word)	divinitatis, et voluit ut vasa cordium praepararentur ut, dum	listed		
-F0404	0534B	0024	533	spiritus	=	spritus	g79-differs(ours a word)	operatur gaudium iniquitatis, et spiritus mundi operatur gaudium vanitatis.	listed		
-F0405	0534B	0024	533	percepto	percepte	=	a54-differs	quo de praemio justitiae percepto exsultatur; gaudium veritatis contra	listed		
-F0406	0534B	0024	533	vanitatis.	vani»	tatis.	a54-differs	gaudium felicitatis contra gaudium vanitatis. Et expellunt bona gaudia	listed		
-F0407	0534C	0024	533	aeterna,	?terna,	eelerna,	a54-differs	gaudia advenerunt plena et aeterna, sicut Salvator promisit, ut	listed		
-F0408	0534D	0024	533	est	(absent)	(absent)	tei-extra-word(absent in both)	enim amor Dei, et est amor mundi, et amor	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	
-F0409	0535A	0024	535	solus,	solas,	=	a54-differs	ubi non est vel solus, sicut in iis qui	listed		
-F0410	0535A	0024	535	iis	lis	=	a54-differs	vel solus, sicut in iis qui solum Deum amant,	listed		
-F0411	0535B	0024	535	igneae	=	ignes	g79-differs(ours a word)	Creatorem suum. Propterea linguae igneae apostolis datae sunt, ut	listed		
-F0412	0535C	0024	535	nisi	=	nisiin	negative	Haec vero dona non nisi in unum congregatis, et	view (setup viewed)	ok: negative 'nisi': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0413	0535C	0024	535	unum	=	usum	g79-differs(ours a word)	dona non nisi in unum congregatis, et ad superiora	listed		
-F0414	0535C	0024	535	per	r	(absent)	a54-differs	per dilectionem proximi sublevatis per dilectionem Dei. Et nos	listed		
-F0415	0535C	0024	535	TIT.	Tiv.	(absent)	a54-differs	simus. Quod etc. Amen. TIT. CIV. De sacramento et	listed		
-F0416	0535C	0024	535	poenitentiae.	penitentia.	ponitentio	a54-differs	sacramento et re sacramenti poenitentiae. Sacramentum poenitentiae est exterior	listed		
-F0417	0535D	0024	535	aeterna	ceterna	eterpa	a54-differs	Mala aeterna aufert, bona aeterna confert Talis ac tantus	listed		
-F0418	0535D	0024	535	tantus	tan:tis	=	a54-differs	aeterna confert Talis ac tantus est fructus poenitentiae. Hunc	listed		
-F0419	0536A	0024	535	quae	=	quo)	g79-differs(ours a word)	TIT. CVI. De tribus quae sunt in poenitentia. Tria	listed		
-F0420	0536B	0024	535	ne	=	nequid	negative	V) Et iterum: Vide ne quid tibi deterius contingat	view (setup viewed)	ok: negative 'ne': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0421	0536C	0025	535	sapientia;	=	patientia;	g79-differs(ours a word)	agendum bonum necessaria est sapientia; ad tolerandum malum necessaria	listed		
-F0422	0536C	0025	535	fiat.	=	flat.	g79-differs(ours a word)	ne malum patiens malus fiat. Qui enim bonum facit	listed		
-F0423	0536D	0025	535	poena	poma	=	a54-differs	sic malum quod est poena patiendum est. Poena autem	listed		
-F0424	0537A	0025	537	iniquitatem,	iniqui-	iniqui-	a54-differs+g79-same	Post primam, tertio per iniquitatem, qua anteacta peccata et	view (setup viewed)	ok: line break	
-F0425	0537A	0025	537	vidi	vi.i	=	a54-differs	respexerat qui dicebat: Si vidi solem cum fulgeret, et	listed		
-F0426	0537B	0025	537	nec	=	1ec	negative	patientiam, ut non cedat nec recedat. Operetur bonum pro	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0427	0537B	0025	537	proficeret	proficere:	(absent)	a54-differs	sic factus est ut proficeret de bono innocentiae, per	listed		
-F0428	0537B	0025	537	innocentiam	=	innocentia	g79-differs(ours a word)	Sed mutans locum et innocentiam deserens, deficere coepit, et	listed		
-F0429	0537C	0025	537	volatum	latum	(absent)	a54-differs	mens sublevata fuerat per volatum contemplationis. Has carnes in	listed		
-F0430	0537D	0025	537	resurrectionem	=	resurrectio.	g79-differs(ours a word)	(Exod. XII) et post resurrectionem a Christo piscis assus	listed		
-F0431	0537D	0025	537	quae	qua	quie	a54-differs	Mollis enim caro est quae dicit, ferre non possum,	listed		
-F0432	0537D	0025	537	TIT.	Tiv.	Tir.	a54-differs	est enim similia praeparare. TIT. CIX. De fuga Eliae	listed		
-F0433	0538C	0025	537	pertransibit	=	pertransiit	g79-differs(ours a word)	nequaquam diu retinetur. Ecce pertransibit Dominus. Spiritus grandis et	listed		
-F0434	0538C	0025	537	non	=	nou	negative	Dominus. Post spiritum commotio; non in commotione Dominus. Post	view (setup viewed)	ok: negative 'non': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0435	0538C	0025	537	duritiae	duri	duri	a54-differs+g79-same	superbiae dejicit, et petras duritiae dissolvit. Sed hic nequaquam	view (setup viewed)	ok: line break	
-F0436	0538D	0025	537	quae	=	qua	g79-differs(ours a word)	mens ejus dulcedinem percipit, quae post laborem poenitentiae et	listed		
-F0437	0539A	0025	539	timeremus;	=	timere'	nonword(g79 reads a word)	amorem. Servus nuntiavit quod timeremus; Filius revelavit quod amaremus.	view (setup viewed)	ok: line break	
-F0438	0539A	0025	539	Filius	Fili.s	=	a54-differs	Servus nuntiavit quod timeremus; Filius revelavit quod amaremus. Duo	listed		
-F0439	0539B	0026	539	Quae	Qua	=	a54-differs	de pigmentario et aromatibus. Quae est ista quae ascendit	listed		
-F0440	0539B	0026	539	quae	qua	=	a54-differs	aromatibus. Quae est ista quae ascendit per desertum sicut	listed		
-F0441	0540A	0026	539	faciunt,	faciant,	=	a54-differs	quasi in pugna exhortationem faciunt, quia hominem in ratione	listed		
-F0442	0540A	0026	539	vitiorum	=	vitio-	g79-differs(ours a word)	primam suggestionem susceptam, turba vitiorum sequens in deceptam mentem	listed		
-F0443	0540D	0026	539	angelis	=	angeli	g79-differs(ours a word)	et terra, coram omnibus angelis Dei arguaris et damneris.	listed		
-F0444	0540D	0026	539	virtutum,	virtus	=	a54-differs	et exhortatur ad imitationem virtutum, et admittit ad participationem	listed		
-F0445	0541A	0026	541	roboramur;	robora-	(absent)	a54-differs	patientiam illorum ad tolerantiam roboramur; secunda, cum per tentationem	listed		
-F0446	0541D	0026	541	et	€t	(absent)	a54-differs	per exempla sanctorum, ita et vos ipsum reficiatis per	listed		
-F0447	0541D	0026	541	CXIV.	=	XXIV.	g79-differs(ours a word)	praestare dignetur, etc. TIT. CXIV. Quod finis legis Christus	listed		
-F0448	0541D	0027	541	(Rom.	=	(Hom.	g79-differs(ours a word)	ad justitiam omni credenti (Rom. X) Qui autem ad	listed		
-F0449	0542A	0027	541	tibi	tilii	=	a54-differs	sine fine. Nihil ergo tibi sufficiat ante finem; nihil	listed		
-F0450	0542A	0027	541	deficias	delicias	=	a54-differs	habeas non requiescas; non deficias donec ad Christum pervenias.	listed		
-F0451	0542A	0027	541	veritas	=	verita	g79-differs(ours a word)	ad Christum pervenias. Christus veritas est, et Christus sapientia	listed		
-F0452	0542B	0027	541	nec	=	nee	negative	sua ignorare. Et propterea nec sapientia mundi, nec prudentia	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0453	0542C	0027	541	patientiae	patienti	patientis	a54-differs	Recordamini passionis ejus, recordamini patientiae ejus, recordamini mausuetudinis et	listed		
-F0454	0542C	0027	541	mausuetudinis	mansuetudinis	mansuetudinis	a54-differs+g79-same	recordamini patientiae ejus, recordamini mausuetudinis et humilitatis ejus: Cum	view (setup viewed)	PATCH: 0542C mausuetudinis -> mansuetudinis (print 'mansuetudinis et humi-')	
-F0455	0542D	0027	541	Has	Mas	=	a54-differs	regno meo (Luc. XXII) Has igitur, fratres, promissiones ante	listed		
-F0456	0543A	0027	543	tranquillitatis	=	tranquillitati	g79-differs(ours a word)	intus apud se in tranquillitatis sinu quiescit. Inquietudo inquieta	listed		
-F0457	0543B	0027	543	filiae	=	fili	g79-differs(ours a word)	patre et matre. Egredimini, filiae Sion, et videte regem	listed		
-F0458	0544A	0027	543	hoc	(absent)	(absent)	tei-extra-word(absent in both)	omnem creaturam suam (dicit hoc Scriptura: Nihil odisti eorum	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	
-F0459	0544A	0027	543	Nihil	=	Ni/iil	negative	suam (dicit hoc Scriptura: Nihil odisti eorum quae fecisti,	view (setup viewed)	ok: negative 'Nihil': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	
-F0460	0544A	0027	543	et	e!	ej	a54-differs	inquiunt, amant fortia vina, et caetera hujusmodi. Multa sunt	listed		
-F0461	0544A	0027	543	dici	diei	=	a54-differs	Multa sunt talia quae dici possent ad hunc modum.	listed		
-F0462	0544C	0027	543	TIT.	Tiv.	(absent)	a54-differs	ad quod tu vis. TIT. CXIX. Quomodo debitores non	listed		
+F0001	0469C	0000	469	PRIMUS.	(absent)	(absent)	tei-extra-word(absent in both)	LIBER PRIMUS. ELUCIDATIONES VARIAE IN SCRIPTURAM	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	read: ok
+F0002	0469C	0000	469	Quae	=	Qua	g79-differs(ours a word)	VARIAE IN SCRIPTURAM MORALITER. Quae miscellanea dicuntur, quod mistim	listed		read: ok
+F0003	0469C	0000	469	confuse	=	conf	g79-differs(ours a word)	dicuntur, quod mistim et confuse procedunt; alii enim ista	listed		read: ok
+F0004	0469C	0000	469	ipso	pro	(absent)	a54-differs	alii enim ista ab ipso Hugone collecta censent, ut	listed		read: ok
+F0005	0469C	0000	469	censent,	(absent)	=	nonword	ab ipso Hugone collecta censent, ut ea, ubi commodum	view (setup viewed)	ok: censent: a54 absent (target on next line, not boxed); print line not seen here	read: ok
+F0006	0469C	0000	469	non	(absent)	(absent)	negative	institutum suum applicet; alii non ab Hugone, sed ex	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0007	0469C	0000	469	ab	a	(absent)	a54-differs	suum applicet; alii non ab Hugone, sed ex operibus	listed		read: ok
+F0008	0469C	0000	469	quae	q	(absent)	a54-differs	ejus scriptis inserta deprehenderunt: quae si impressa invenero, titulum	listed		read: ok
+F0009	0469C	0000	469	signavero.	(absent)	signacero.	nonword	titulum duntaxat et locum signavero. TITULUS I. De eo	view (setup viewed)	ok: signavero: boxed word in print is 'locum', target on next line; g79 signavero agrees	read: ok
+F0010	0470C	0000	469	totum	totam	=	a54-differs	in ipso vides; et totum quod in ipso vides,	listed		read: ok
+F0011	0470D	0000	469	suum;	suus;	=	a54-differs	est. Quaerunt oculi gaudium suum; venit bonum hoc, et	listed		read: ok
+F0012	0471A	0000	471	Ego	=	Egro	g79-differs(ours a word)	et respondet suavitas: Sum. Ego totum sum; et totum	listed		read: ok
+F0013	0471C	0000	471	quae	qui	qua	a54-differs	videt mundum et ea quae in mundo sunt. Qui	listed		read: ok
+F0014	0471C	0000	471	quae	qua	quse	a54-differs	contemplationis, videt et ea quae videntur oculo rationis et	listed		read: ok
+F0015	0471C	0000	471	quae	qu:	qus	a54-differs	oculo rationis, ea quidem quae videntur oculo carnis videt;	listed		read: ok
+F0016	0471C	0000	471	quae	qua	=	a54-differs	oculo contemplationis, nec ea quae videntur oculo rationis. Propterea	listed		read: ok
+F0017	0471D	0000	471	Duo	=	Due	g79-differs(ours a word)	experientiam judicat omnem bonitatem. Duo sunt verum et bonum,	listed		read: ok
+F0018	0471D	0000	471	duo	=	due	g79-differs(ours a word)	Sicut lumen istud corporeum duo in se habet, splendorem	listed		read: ok
+F0019	0471D	0000	471	se	=	so	g79-differs(ours a word)	istud corporeum duo in se habet, splendorem et ardorem,	listed		read: ok
+F0020	0472A	0000	471	putaro,	putare,	putare,	a54-differs+g79-same	odire? Improbare et malum putaro, hoc est judicium falsum,	view (setup viewed)	PLATE: 0472A ours putaro, = print putaro, (read enlarged 300dpi a54); a54 OCR putare wrong. Migne's own (putare meant)	PATCH putare (a54 round-tailed e, g79 putare)
+F0021	0472B	0000	471	Ideo	Meo	=	a54-differs	disputationi eorum (Eccle. III) Ideo litigant homines contendentes judicio,	listed		read: ok
+F0022	0472B	0000	471	neque	=	teque	negative	judicare de bono, quia neque bonum in veritate, neque	view (setup viewed)	ok: negative 'neque' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0023	0472D	0000	471	quae	qu:	quee	a54-differs	qua et per quam quae recta sunt omnia et	listed		read: ok
+F0024	0472D	0000	471	nec	(absent)	neo	negative	bonum nec vere summum nec vere bonum; et ideo	view (setup viewed)	ok: negative 'nec' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0025	0472D	0000	471	quae	qua	=	a54-differs	bonum; et ideo omnia quae ad ipsum bona	listed		read: ok
+F0026	0473A	0000	473	non	=	n	negative	sunt, non vera bona sunt. Omnia	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0027	0473A	0000	473	tantum	tum	tanià	a54-differs	sunt. Omnia tamen bona, tantum bona sunt, quantum ad	listed		read: ok
+F0028	0473A	0000	473	non	nun	=	a54-differs	vere summum bonum est, non universaliter, sed in suo	listed		read: ok
+F0029	0473B	0000	473	nobis?	bis?	(absent)	a54-differs	est (ibid.) Quid est nobis? Tendentibus ad summum bonum.	listed		read: ok
+F0030	0473B	0000	473	alia	=	allia	g79-differs(ours a word)	bonum pervenire non datur, alia quaedam summa bona sunt	listed		read: ok
+F0031	0473C	0000	473	cognovi,	=	novi,	g79-differs(ours a word)	Deum. Dominum, inquit, non cognovi, et Israel non dimittam	listed		read: ok
+F0032	0473C	0000	473	contrarius	=	rarius	g79-differs(ours a word)	Joan. II) hoc est contrarius Christo. Si ergo qui	listed		read: ok
+F0033	0473C	0000	473	Pharaones	=	res	nonword(g79 reads a word)	Ecce ergo constituamus tres Pharaones contra tres deos. Moysi	view (setup viewed)	ok: Pharaones print agrees	read: ok
+F0034	0473D	0001	473	facta	faeta	faeta	a54-differs+g79-same	et omnia corporalia quae facta sunt propter ipsum facta	view (setup viewed)	ok: facta	read: ok
+F0035	0473D	0001	473	sunt.	=	»ut	g79-differs(ours a word)	sunt propter ipsum facta sunt. Sicut ergo spiritualia bona	listed		read: ok
+F0036	0473D	0001	473	inter	=	i&ter	g79-differs(ours a word)	illud referuntur bonum quod inter corporalia omnia supremum collocatum	listed		read: ok
+F0037	0474A	0001	473	summum	summam	=	a54-differs	hominem referuntur quasi ad summum suum; spiritualia bona quae	listed		read: ok
+F0038	0474A	0001	473	non	mon	=	a54-differs	est, sed ipsi bonum non est, qui solus ipse	listed		read: ok
+F0039	0474C	0001	473	bona	=	bone	g79-differs(ours a word)	illud. Quaecunque autem corporaliter bona dicuntur, secundum quod bona	listed		read: ok
+F0040	0474C	0001	473	Quaecunque	Quicunque	Quzcunque	a54-differs	sunt homini, bona dicuntur. Quaecunque autem corporaliter bona sunt	listed		read: ok
+F0041	0474C	0001	473	sunt	=	eunt	g79-differs(ours a word)	Quaecunque autem corporaliter bona sunt homini, secundum quinque sensuum	listed		read: ok
+F0042	0474D	0001	473	quae	quas	=	a54-differs	bona dicuntur, sicut illa quae cruciant, mala. Similiter in	listed		read: ok
+F0043	0475A	0001	475	animae	anima	=	a54-differs	quanta putanda est excellentia animae rationalis, quae inaestimabili dignitate	listed		read: ok
+F0044	0475A	0001	475	mala,	sala,	=	a54-differs	vera bona et vera mala, non vera bona et	listed		read: ok
+F0045	0475A	0001	475	non	nen	nou	negative	in civitate quod Dominus non fecerit (Amos III) Quod	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0046	0475B	0001	475	nullum	=	lum	negative	homo non facit, ita nullum malum est foris ad	view (setup viewed)	ok: negative 'nullum' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0047	0475B	0001	475	bonum	nonum	=	a54-differs	Sunt ergo quatuor, verum bonum et verum malum: et	listed		read: ok
+F0048	0475B	0001	475	non	nou	=	negative	se est bonum et non ad aliquid. Est item	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0049	0475D	0001	475	elatio;	datio;	=	a54-differs	justitia Pharisaei orta est elatio; ex injustitia publicani, humiliatio.	listed		read: ok
+F0050	0475D	0001	475	vere	vero	vero	a54-differs+g79-same	verum malum; hic ex vere malo verum bonum. Item	view (setup viewed)	PATCH: 0475D vere -> vero (print 'vero malo verum', both prints)	read: ok
+F0051	0475D	0001	475	nascitur,	pascitur,	=	a54-differs	bono non verum bonum nascitur, sicut quando ex fomento	listed		read: ok
+F0052	0475D	0001	475	non	mon	=	a54-differs	ex non vero bono non verum malum nascitur, sicut	listed		read: ok
+F0053	0475D	0001	475	immoderatam	=	immoderata	g79-differs(ours a word)	cibi faucibus irritatis per immoderatam edacitatem stomachus oneratur. Ex	listed		read: ok
+F0054	0476A	0001	475	etiam	=	eliam	g79-differs(ours a word)	per abstinentiam macerata, ipsa etiam boni operis exsecutione affligitur.	listed		read: ok
+F0055	0476A	0001	475	malum	malam	=	a54-differs	verum bonum et verum malum nascitur, sicut quando animus	listed		read: ok
+F0056	0476B	0001	475	sic	=	sie	g79-differs(ours a word)	ad iniquitatem inclinatur. Cum sic igitur et ex bono	listed		read: ok
+F0057	0476B	0001	475	operatur.	operator.	=	a54-differs	boni et mali natura operatur. Quod autem ex bono	listed		read: ok
+F0058	0476D	0002	475	etiam,	=	eliam,	g79-differs(ours a word)	dimittas propter malum, quia etiam, facto bono, in tua	listed		read: ok
+F0059	0476D	0002	475	fiat.	=	flat.	g79-differs(ours a word)	potestate est ne malum fiat. Et hoc quidem de	listed		read: ok
+F0060	0477A	0002	477	neque	=	aeque	negative	vita carnis, nec mors, neque ea quae in vita	view (setup viewed)	ok: negative 'neque' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0061	0477A	0002	477	vel	=	e]	g79-differs(ours a word)	morte sunt, vera bona vel mala sunt, ita his	listed		read: ok
+F0062	0477B	0003	477	VII)	=	vir).	g79-differs(ours a word)	et eligere bonum (Isa. VII) Butyrum est, ut omnes	listed		read: ok
+F0063	0477C	0003	477	affectu	feci	(absent)	a54-differs	comedere est cor in affectu pietatis, et foris per	listed		read: ok
+F0064	0477D	0003	477	non	=	on	negative	refectionem butyro et melle non eguit in quo a	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0065	0477D	0003	477	plenitudo	p'enitudo	=	a54-differs	esse coepit, omnium semper plenitudo virtutum fuit. Comedit tamen	listed		read: ok
+F0066	0478A	0003	477	charitate	claritate	=	a54-differs	aspiciens, et possessa perfectissima charitate utens. Non ergo ad	listed		read: ok
+F0067	0478A	0003	477	Et	£t	(absent)	a54-differs	praedictum fuerat per Psalmistam: Et erit tanquam lignum quod	listed		read: ok
+F0068	0478A	0003	477	suo.	sue.	=	a54-differs	suum dabit in tempore suo. Et folium ejus non	listed		read: ok
+F0069	0478D	0003	477	habeo	habes	=	a54-differs	accedere ait: Ego cibum habeo quem vos nescitis (ibid.)	listed		read: ok
+F0070	0478D	0003	477	cum	(absent)	(absent)	tei-extra-word(absent in both)	habens. Alio quodam tempore cum doceret turbas Judaeorum, ait:	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	read: ok
+F0071	0479B	0003	479	quae	=	qui	g79-differs(ours a word)	et non creditis. Opera quae ego facio in nomine	listed		read: ok
+F0072	0479B	0003	479	buytrum.	=	butyrum.	nonword(g79 reads a word)	meo (ibid.) hic est buytrum. Sequitur amaritudo: Propter quod	view (setup viewed)	PLATE: 0479B buytrum print buytrum (not butyrum) both prints; keep, crux	VARIANT: a54 buytrum = ours, g79 butyrum; no patch
+F0073	0479B	0003	479	me	=	ue	g79-differs(ours a word)	amaritudo: Propter quod opus me lapidatis (ibid.) Et alibi	listed		read: ok
+F0074	0479B	0003	479	Sed	Bed	=	a54-differs	eum apprehendere (Joan. VII) Sed ipse, malum reprobans, exivit	listed		read: ok
+F0075	0479B	0003	479	eorum.	=	corum	g79-differs(ours a word)	reprobans, exivit de manibus eorum. Et quid singula narramus?	listed		read: ok
+F0076	0479C	0003	479	(Luc.	(Lac.	(absent)	a54-differs	quia nesciunt quid faciunt (Luc. XXIII) Ecce butyrum optimum,	listed		read: ok
+F0077	0480A	0004	479	Verus	rus	rus	a54-differs+g79-same	erat, esse cibum divinitatis. Verus ergo homo Emmanuel qui	view (setup viewed)	ok: Verus = ve-|rus across line break (print 'rus' after band letter)	read: ok
+F0078	0480C	0004	479	erat,	=	orat,	g79-differs(ours a word)	et hoc nescire virtutis erat, et discere dignationis, quia	listed		read: ok
+F0079	0480D	0004	479	laetitiae	letitia	kwtitie	a54-differs	Deus, Deus tuus oleo laetitiae prae consortibus tuis (Psal.	listed		read: ok
+F0080	0480D	0004	479	his	=	lis	g79-differs(ours a word)	Filius Dei, didicit ex his quae passus est obedientiam,	listed		read: ok
+F0081	0480D	0004	479	quae	qua	qua»	a54-differs+g79-same	Dei, didicit ex his quae passus est obedientiam, et	view (setup viewed)	ok: quae	read: ok
+F0082	0481C	0004	481	natum	natu	(absent)	a54-differs	inter quas simia deformem natum trahens, risu omnium castigari	listed		read: ok
+F0083	0481C	0004	481	risu	visu	=	a54-differs	simia deformem natum trahens, risu omnium castigari non potuit	listed		read: ok
+F0084	0481C	0004	481	summae	summa»	=	a54-differs	animus perversus in conspectu summae veritatis tortuosum et pravum,	listed		read: ok
+F0085	0481C	0004	481	personaliter	=	aliter	g79-differs(ours a word)	mutatur (Eccli. XXVII) Stultus personaliter unus est, sed instabilitate	listed		read: ok
+F0086	0481D	0004	481	muttas	muilas	multas	a54-differs	alio ad aliud transiens, muttas ostendit formas in uno	listed		PATCH multas
+F0087	0481D	0004	481	non	nou.	=	negative	bestiis comparetur, tamen facere non potuit ut in quo	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0088	0481D	0004	481	praevalent	valeat	preevalent	a54-differs	lynces. Si odoratum interrogas, praevalent canes. Et quaecunque in	listed		read: ok
+F0089	0482A	0004	481	neque	=	nequein	negative	alibi quaeras bonum tuum neque in illo considas ubi	view (setup viewed)	ok: negative 'neque' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0090	0482B	0005	481	quae	quas	=	a54-differs	offerimus, ut, hac praemissa quae inter nos constat pace,	listed		read: ok
+F0091	0482C	0005	481	quae	qui.	=	a54-differs	nos constat pace, illam quae ad Deum est obtinere	listed		read: ok
+F0092	0482C	0005	481	tenere	=	tenero	g79-differs(ours a word)	conversationis pacem vel concordiam tenere amplius aut exhibere non	listed		read: ok
+F0093	0482C	0005	481	quae	qui	=	a54-differs	et spiritum, per illam quae est inter spiritum et	listed		read: ok
+F0094	0482C	0005	481	quaedam	quasdam	=	a54-differs	et Deum. Nam est quaedam pax inter animam et	listed		read: ok
+F0095	0482D	0005	481	Non	=	Von	negative	testatur de sapientia, dicens: Non invenitur in terra suaviter	view (setup viewed)	ok: negative 'Non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0096	0482D	0005	481	creaturae.	creatura.	=	a54-differs	dignitate et libertate rationalis creaturae. Sola rationalis creatura ita	listed		read: ok
+F0097	0483A	0005	483	non	mon	=	a54-differs	bonum suum non esset, sed illi a	listed		read: ok
+F0098	0483A	0005	483	Primae	Primas	=	a54-differs	aliae ad inflammationem iniquitatis. Primae aedificantes, secundae sustentantes, tertiae	listed		read: ok
+F0099	0483B	0005	483	distinxit,	=	tinxit,	g79-differs(ours a word)	divisit tempora, et loca distinxit, aedificantibus et sustentantibus exercitationibus,	listed		read: ok
+F0100	0483B	0005	483	conservantur,	=	conversantur,	g79-differs(ours a word)	loca conceduntur, pauca aedificantibus conservantur, exceptis his qui se	listed		read: ok
+F0101	0483C	0005	483	duae	dux:	=	a54-differs	ad activos. Hae sunt duae vitae, et duo populi,	listed		read: ok
+F0102	0483C	0005	483	incoporalia	incorporalia	incorporalia	a54-differs+g79-same	cognitionis a corporalibus ad incoporalia transeuntibus. Illic elementum est	view (setup viewed)	PATCH: 0483C incoporalia -> incorporalia (print 'incorporalia transeuntibus')	read: ok
+F0103	0483D	0005	483	duae	dux	=	a54-differs	superbia, avaritia et gula; duae inobedientiae, naturae et disciplinae.	listed		read: ok
+F0104	0484A	0005	483	non	mon	=	a54-differs	Quo ego vado vos non potestis venire. Quaeretis me,	listed		read: ok
+F0105	0484C	0005	483	non	nou	=	negative	ad hujus vitae usum non appetunt, verius intus ad	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0106	0484D	0005	483	aeternae.	eterna.	=	a54-differs	deinde spiritualibus spirituales et aeternae. Postremo exercitatis sufficit ad	listed		read: ok
+F0107	0485A	0005	485	et	e&	el	a54-differs	virtutis. Primo studio historia et allegoria proponitur, secundo tropologia	listed		read: ok
+F0108	0485A	0005	485	TIT.	Tis.	Tir.	a54-differs	auditorum desideria virtutis accendit. TIT. XIV. Quod Deus cum	listed		read: ok
+F0109	0485A	0005	485	vitae.	vita.	=	a54-differs	non sunt per meritum vitae. Cum quibusdam est Deus	listed		read: ok
+F0110	0485B	0005	485	vitae.	viue.	=	a54-differs	Deo sunt per meritum vitae. Cum quibusdam Deus non	listed		read: ok
+F0111	0485B	0005	485	gratiae,	gratis,	graliw,	a54-differs	est per favorem manifestum gratiae, et ipsi cum Deo	listed		read: ok
+F0112	0485C	0006	485	promissam	promissum	promissum	a54-differs+g79-same	et mendacium accusatur, et promissam exigitur. Votum autem aliud	view (setup viewed)	PATCH: 0485C promissam -> promissum (print 'promissum exigitur')	read: ok
+F0113	0485C	0006	485	haec	hac	hwc	a54-differs	in Tyro et Sidone haec facta fuissent, etc. (Matth.	listed		read: ok
+F0114	0486A	0006	485	praedicationis	proedicatio»	preedicalionis	a54-differs	praescivit, et quibusdam aliis praedicationis verbum non impendit, quos	listed		read: ok
+F0115	0486A	0006	485	docentem	docens	=	a54-differs	impendit, quos credituros si docentem audissent, agnovit. Quorumdam enim	listed		read: ok
+F0116	0486A	0006	485	operatus	ope)	opera'us	a54-differs	operatus non est, quae operatus est in Capharnaum et	listed		read: ok
+F0117	0486C	0006	485	apperentium	apparentium	apparentium	a54-differs+g79-same	rerum sperandarum, argumentum non apperentium (Hebr. XI) Cum enim	view (setup viewed)	PATCH: 0486C apperentium -> apparentium (print 'apparentium')	read: ok
+F0118	0486D	0006	485	quae	qui	=	a54-differs	per experientiam, quando ea quae in nobis sunt sentiuntur	listed		read: ok
+F0119	0487B	0006	487	non	mon	=	a54-differs	sine omni cognitione esse non potest. Multi tamen credunt	listed		read: ok
+F0120	0487B	0006	487	asinae	=	asini	g79-differs(ours a word)	est: Boves arabant, et asinae pascebantur juxta eos (Job	listed		read: ok
+F0121	0487B	0006	487	juxta	justa.	=	a54-differs	arabant, et asinae pascebantur juxta eos (Job I) Hi	listed		read: ok
+F0122	0487B	0006	487	quae	qua	qus	a54-differs	tria sunt genera hominum quae sequuntur. Est enim quoddam	listed		read: ok
+F0123	0487C	0006	487	Ecclesia	Ec«lesia	elesia	a54-differs	genus hominum in sancta Ecclesia quibus credere est solum	listed		read: ok
+F0124	0487C	0006	487	non	nou.	=	negative	vivunt ut nati sunt, non amando vel approbando in	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0125	0487C	0006	487	humanae,	humana,	humans,	a54-differs	attentius considerantium statum vitae humanae, et dubium, et ex	listed		read: ok
+F0126	0487D	0006	487	Haec	Hac	=	a54-differs	salvatorem et remuneratorem exspectare. Haec cognitio fidei simplicibus ante	listed		read: ok
+F0127	0488A	0006	487	coepit,	capit,	=	a54-differs	persona Redemptoris manifeste agi coepit, et Salvator per legem	listed		read: ok
+F0128	0489C	0007	489	laedit:	lit	=	a54-differs	strepitum facit, et pondere laedit: quia multi torpent a	listed		read: ok
+F0129	0489C	0007	489	TIT.	Tiv.	Tir.	a54-differs	torpentes sunt, non nocentes. TIT. XXII. De tribus motibus	listed		read: ok
+F0130	0489D	0007	489	Sic	=	Sie	g79-differs(ours a word)	quae sequuntur liberum arbitrium. Sic enim prima fuit dispositio	listed		read: ok
+F0131	0490A	0007	489	Nec	=	Neo	negative	est imperantis, debitum obedientis. Nec culpatur qui ducitur, quia	view (setup viewed)	ok: negative 'Nec' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0132	0490C	0007	489	homionis,	hominis,	hominis,	a54-differs+g79-same	TIT. XXIV. De sensu homionis, carnali et spirituali. Duo	view (setup viewed)	PATCH: 0490C homionis -> hominis (print 'hominis, carnali')	read: ok
+F0133	0490C	0007	489	spirituali.	=	spiritualis	g79-differs(ours a word)	sensu homionis, carnali et spirituali. Duo sensus in homine	listed		read: ok
+F0134	0490D	0007	489	sua	=	sue	g79-differs(ours a word)	interioris quidem sensus bona sua agnoscere. Nam spernit exteriora,	listed		read: ok
+F0135	0491A	0007	491	TIT.	Tiv.	Tir.	a54-differs	et remanent in se. TIT. XXVI. De conceptu et	listed		read: ok
+F0136	0491A	0007	491	Sapientiae.	Sapientia.	Sapientiee.	a54-differs	De conceptu et partu Sapientiae. Nondum erant abyssi, et	listed		read: ok
+F0137	0491B	0008	491	natura	=	nature	g79-differs(ours a word)	a natura. Quae a natura sunt, praecedentem habent causam	listed		read: ok
+F0138	0491B	0008	491	veniunt	=	venient	g79-differs(ours a word)	a diabolo mala. Aliquando veniunt quae bona videntur et	listed		read: ok
+F0139	0491C	0008	491	non	=	nou	negative	esse potest. In Babylone non requirit unus alterum; sed	view (setup viewed)	ok: negative 'non' seen on the print (tile, sheet 1 of negatives)	read: ok
+F0140	0491C	0008	491	non	=	noz	negative	etiam confusionem mundanam inordinatam non relinquit Sapientia divina. Respondent	view (setup viewed)	ok: negative 'non': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0141	0491D	0008	491	coeli	=	coli	g79-differs(ours a word)	De mysterio in forma coeli et terrae. Qualis terra	listed		read: ok
+F0142	0491D	0008	491	terrae.	terra.	terrs.	a54-differs	in forma coeli et terrae. Qualis terra tales et	listed		read: ok
+F0143	0492A	0008	491	justitiae.	justitia.	justitio.	a54-differs	De fructu et desiderio justitiae. Beati qui esuriunt et	listed		read: ok
+F0144	0492B	0008	491	nostri	=	nostris	g79-differs(ours a word)	esset. Sed misericordia Dei nostri sanctis desideriis indubitatum spopondit	listed		read: ok
+F0145	0492D	0008	491	animae,	anima,	animse,	a54-differs	humani. Quanta est dignitas animae, si corporis gloria tanta	listed		read: ok
+F0146	0492D	0008	491	sine	siue	=	a54-differs	suscipiet, et tunc quoque sine miseria subjectum spiritui sociabitur	listed		read: ok
+F0147	0492D	0008	491	cui	=	eui	g79-differs(ours a word)	spiritui sociabitur ad gloriam, cui nunc in miseria est	listed		read: ok
+F0148	0492D	0008	491	cum	cui	=	a54-differs	non potuit populus loqui cum	listed		read: ok
+F0149	0493A	0008	493	(Eccles.	=	(Eccle.	g79-differs(ours a word)	ceciderit non habet sublevantem (Eccles. IV) Duo sunt, qui	listed		read: ok
+F0150	0493B	0008	493	solum.	solui.	=	a54-differs	simul esse quam unum solum. TIT. XXXVIII. De divisione	listed		read: ok
+F0151	0493B	0008	493	unitas	unita	unita	a54-differs+g79-same	ipsum hominem. Iniquitas bene unitas male divisit. Charitas male	view (setup viewed)	PATCH: 0493B Iniquitas bene unitas male divisit -> unita (print 'unita male divisit. C', both prints)	read: ok
+F0152	0493C	0008	493	philosophiae.	=	philosophia.	g79-differs(ours a word)	XXXIX. De triplici operatione philosophiae. Naturalis operatio philosophiae per	listed		read: ok
+F0153	0493C	0008	493	sensuum	=	sensum	g79-differs(ours a word)	ad singularia sine experimento sensuum infirma: quibus quasi baculo	listed		read: ok
+F0154	0493C	0008	493	philosophiae	philosophis	=	a54-differs	non valens. Rationalis operatio philosophiae extra sensus est agens	listed		read: ok
+F0155	0494A	0008	493	exsultatio,	=	exultatio,	g79-differs(ours a word)	similem pariter speculatio et exsultatio, quoniam ab animi qualitate	listed		read: ok
+F0156	0494A	0008	493	formatur;	formas	=	a54-differs	animi qualitate motus corporis formatur; et constat in alio	listed		read: ok
+F0157	0494B	0008	493	pusillanime	pusillanimes:	pusillanimes	a54-differs+g79-same	TIT. XLI. Quod prius pusillanime fovendi sunt per consolationem	view (setup viewed)	PATCH: 0494B pusillanime -> pusillanimes (print 'pusillanimes', a54 OCR + g79)	read: ok
+F0158	0494B	0008	493	coelorum,	=	co:lorum,,	g79-differs(ours a word)	Scriba doctus in regno coelorum, qui profert de thesauro	listed		read: ok
+F0159	0494B	0008	493	vetere	vetera	vetera	a54-differs+g79-same	XIII) Nova sunt consolationes, vetere increpationes. Vetus enim lex	view (setup viewed)	PATCH: 0494B vetere -> vetera (print 'vetera increpationes')	read: ok
+F0160	0494C	0008	493	nova.	novo.	=	a54-differs	severitas loquitur, vetera et nova. Vel ideo sequuntur vetera,	listed		read: ok
+F0161	0494D	0009	493	intelligentiae,	intelligenti,	intelligentize,	a54-differs	Est in sapientia spiritus intelligentiae, certus, suavis, amans bonum,	listed		read: ok
+F0162	0494D	0009	493	VII)	(absent)	(absent)	tei-extra-word(absent in both)	nihil vetat benefacere (Sap. VII) etc. Virtus et veritas	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	read: ok
+F0163	0495A	0009	495	TIT.	Tiv.	Tir.	a54-differs	vere diligit in cognitione. TIT. XLIV. De duplici amore	listed		read: ok
+F0164	0495B	0009	495	affectu	affecti	=	a54-differs	destruitur; sed tamen ex affectu eorum quae pariter amantur,	listed		read: ok
+F0165	0495B	0009	495	quae	qua	=	a54-differs	tamen ex affectu eorum quae pariter amantur, quia quaedam	listed		read: ok
+F0166	0495B	0009	495	pravae	prava	=	a54-differs	feno, sine opere peccatum pravae delectationis; in stipula, illicitae	listed		read: ok
+F0167	0495B	0009	495	illicitae	illicit	illieite	a54-differs	pravae delectationis; in stipula, illicitae culpa cogitationis. Sunt alii	listed		read: ok
+F0168	0495C	0009	495	quae	«qua	quee	a54-differs	primum erudiri in iis quae manifesta sunt, et exerceri	listed		read: ok
+F0169	0495D	0009	495	duo,	Quo,	=	a54-differs	et post haec sequuntur duo, gaudium et dolor. De	listed		read: ok
+F0170	0496B	0009	495	per	uer	=	a54-differs	modici sine difficultate transeamus per arctum; exemplum patientiae, ne	listed		read: ok
+F0171	0496B	0009	495	patientiae,	patienti,	patientiee,	a54-differs	transeamus per arctum; exemplum patientiae, ne deficiamus in longum;	listed		read: ok
+F0172	0496B	0009	495	(Matth.	=	(Matt.	g79-differs(ours a word)	habet ubi caput reclinet (Matth. VIII) exemplum humilitatis dedit	listed		read: ok
+F0173	0496D	0009	495	multa	inulta	=	a54-differs	et gloriam sprevit: et multa alia ad haec pertinentia	listed		read: ok
+F0174	0497B	0009	497	ipsa	=	ipse	g79-differs(ours a word)	Propter hoc etiam in ipsa rerum conditione, primum materiam	listed		read: ok
+F0175	0497D	0009	497	suum	suam	=	a54-differs	Christi patientia vicerunt, regem suum paupertatis amore et humilitatis	listed		read: ok
+F0176	0498A	0010	497	nec	=	nsc	negative	homo factus est, qui nec falleretur judicando, nec falleret	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0177	0498A	0010	497	falleretur	=	fallere.	nonword(g79 reads a word)	factus est, qui nec falleretur judicando, nec falleret miserando.	view (setup viewed)	ok: fallere- = falle-|retur line break	read: ok
+F0178	0498B	0010	497	naturae	natura	naturse	a54-differs	sicut particeps factus fuerat naturae nostrae, ita participes vos	listed		read: ok
+F0179	0498B	0010	497	dictum	dictam	diotum	a54-differs	positi estis. Audite quod dictum est: Dominus judicabit fines	listed		read: ok
+F0180	0498B	0010	497	terrae	terra	=	a54-differs	est: Dominus judicabit fines terrae (I Reg. II) Propter	listed		read: ok
+F0181	0498C	0010	497	quae	qua	=	a54-differs	fovent: Prima ad purganda quae putrida sunt; secunda autem	listed		read: ok
+F0182	0498C	0010	497	sunt;	=	eunt;	g79-differs(ours a word)	ad purganda quae putrida sunt; secunda autem ad viva	listed		read: ok
+F0183	0498C	0010	497	sunt	=	eunt	g79-differs(ours a word)	quo exemplum formatur. Hi sunt etiam duo gladii, quos	listed		read: ok
+F0184	0498D	0010	497	qui	qué	=	a54-differs	dicere potuit: Plures sunt qui nobiscum sunt quam qui	listed		read: ok
+F0185	0499A	0010	499	(Matth.	(Math.	=	a54-differs	meis fecistis, mihi fecistis (Matth. XXV) Ergo in Christiano	listed		read: ok
+F0186	0499B	0010	499	non	nom	=	a54-differs	lupo, quia de ovibus non curatis. Saltem si lac	listed		read: ok
+F0187	0499B	0010	499	pretium	prelium	=	a54-differs	non solum mercenarii pastores pretium pro custodia quaeritis, sed	listed		read: ok
+F0188	0499C	0010	499	gloriatio	=	gloria'	g79-differs(ours a word)	VI.) In cruce Christi gloriatio est; in cruce dextri	listed		read: ok
+F0189	0499D	0010	499	poenam	=	po»nam	g79-differs(ours a word)	latro, culpam humiliter agnosceres, poenam patienter sustineres, veniam devote	listed		read: ok
+F0190	0500B	0011	499	malum	malui	=	a54-differs	pateretur. Nunc autem primum malum ejus factum est, ut	listed		read: ok
+F0191	0500B	0011	499	illud	iud	=	a54-differs	egestatem illius patiatur, ut illud non habeat; deinde secundum	listed		read: ok
+F0192	0500D	0011	499	fine	(Ine	flne	a54-differs	aperietur deorsum, ut sine fine cadat et ad finem	listed		read: ok
+F0193	0501B	0011	501	angustiae.	angusti.	angustis.	a54-differs	nec recedit in tempore angustiae. Et si durum videatur	listed		read: ok
+F0194	0501B	0011	501	mel	=	uel	g79-differs(ours a word)	et haereditas mea super mel et favum (Eccli. XXIV)	listed		read: ok
+F0195	0501C	0011	501	veniae	veni:	veni:	a54-differs+g79-same	quarta, quae ex fiducia veniae ad gratiarum actionem mentem	view (setup viewed)	ok: veniae	read: ok
+F0196	0502A	0011	501	viae	vix	=	a54-differs	autem redeuntibus ad vitam viae demonstrantur, pro una multae,	listed		read: ok
+F0197	0502A	0011	501	Sic	Sit	=	a54-differs	longae, pro levi laboriosae. Sic enim dignum fuit ut	listed		read: ok
+F0198	0502B	0011	501	viae,	vis,	=	a54-differs	in Evangelio. Duae sunt viae, una lata ad perditionem,	listed		read: ok
+F0199	0502C	0011	501	quae	qua	=	a54-differs	In omni enim genere quae pretiosa sunt, rara sunt,	listed		read: ok
+F0200	0502C	0011	501	quae	qui	=	a54-differs	pretiosa sunt, rara sunt, quae vilia sunt, numero abundant.	listed		read: ok
+F0201	0502C	0011	501	Duae	Du:	Duse	a54-differs	stringere ad regulam aequitatis. Duae ergo viae sunt, una	listed		read: ok
+F0202	0502D	0011	501	secundum	eundum	=	a54-differs	facientis, est potestatis. Justitia secundum meritum patientis, est aequitatis.	listed		read: ok
+F0203	0503A	0011	503	peccatorem,	peccato-	torem,	a54-differs	Cum ergo Deus punit peccatorem, juste facit, quia ejus	listed		read: ok
+F0204	0503A	0011	503	justitia	=	justitie	g79-differs(ours a word)	vero justificatur, justus est justitia quam accipit; sed non	listed		read: ok
+F0205	0503B	0011	503	solam	=	solem	g79-differs(ours a word)	sine justitia sua per solam gratiam justitiam accipit. TIT.	listed		read: ok
+F0206	0503B	0012	503	quae	qua	=	a54-differs	et dici exercitia virtutum, quae vitam operantis aedificant. TIT.	listed		read: ok
+F0207	0503C	0012	503	quae	qua»	quie	a54-differs	sternitur propter filias Jerusalem, quae teneris et infirmis proposita	listed		read: ok
+F0208	0503D	0012	503	congrue	=	congruo	g79-differs(ours a word)	currus per terram trahitur, congrue per currum cor terrenis	listed		read: ok
+F0209	0504B	0012	503	Salomonis	+(49)	+(49)	plate-has-words-TEI-lacks	ferculo et lectulo Salomonis Ferculum Salomonis est cor	view		read: ok
+F0210	0504C	0012	503	quae	qua	qute	a54-differs	sternitur propter filias Jerusalem, quae teneris et infirmis proposita	listed		read: ok
+F0211	0504C	0012	503	TIT.	Tiv.	(absent)	a54-differs	ad ferculum Salomonis pertineas. TIT. LXIII. De quatuor modis	listed		read: ok
+F0212	0504C	0012	503	totum	=	totam	g79-differs(ours a word)	gratia: ne, si natura totum posset, gratia non quaereretur;	listed		read: ok
+F0213	0504D	0012	503	Creatoris	Crea-	Crea-	a54-differs+g79-same	tres in creatura divinitatem Creatoris	view (setup viewed)	ok: Crea-|toris	read: ok
+F0214	0505B	0012	505	humilia	=	milia	g79-differs(ours a word)	in altero autem, quam humilia de nobis sentire debeamus.	listed		read: ok
+F0215	0505C	0012	505	sensum,	sensui,	(absent)	a54-differs	secunda de littera ad sensum, tertia in sensu. TIT.	listed		read: ok
+F0216	0505C	0012	505	TIT.	Tis.	(absent)	a54-differs	sensum, tertia in sensu. TIT. LXVI. De tribus gradibus	listed		read: ok
+F0217	0505C	0012	505	quae	qui	(absent)	a54-differs	solam eligere; secundus, ea quae electa sunt per rationem	listed		read: ok
+F0218	0505C	0012	505	quae	qu»	(absent)	a54-differs	per rationem approbare; tertius, quae approbata sunt per puritatem	listed		read: ok
+F0219	0505C	0012	505	electionem	electio.	electiount.	a54-differs	autem primum per pietatem electionem faciunt. Postea ex ratione	listed		read: ok
+F0220	0505D	0012	505	Sic	=	Sie	g79-differs(ours a word)	cognitionis, tertii rationis assertionem. Sic per tempora crevit fides.	listed		read: ok
+F0221	0505D	0012	505	eadem	=	eandem	g79-differs(ours a word)	quem vero et quodammodo eadem salus implenda ac perficienda	listed		read: ok
+F0222	0506C	0013	505	quae	qua	=	a54-differs	est, non novit ea quae intus aguntur. Foris canes	listed		read: ok
+F0223	0507A	0013	507	charitate,	claritate,	=	a54-differs	pergens ad stabilimentum. Sursum charitate, deorsum humilitate. Ad consilium	listed		read: ok
+F0224	0507C	0013	507	sic	=	sie	g79-differs(ours a word)	sic gloriari potest? quis sic humiliari? Usque ad infimum	listed		read: ok
+F0225	0507D	0013	507	animae	anima	animswe	a54-differs	cognoscendae veritatis intantum naturale animae est, ut, quantumlibet sit	listed		read: ok
+F0226	0507D	0013	507	etiam	eam	=	a54-differs	quaeritur. Nemo falli vult, etiam si quisque fallere velit:	listed		read: ok
+F0227	0508A	0013	507	non	mon	=	a54-differs	et non bonum. Propterea non inveniunt verum bonum. Alius	listed		read: ok
+F0228	0508A	0013	507	sic	=	sie	g79-differs(ours a word)	et verum est quod sic laedi potest. Sed verum	listed		read: ok
+F0229	0508B	0013	507	hi	li	=	a54-differs	quia verum est. Et hi recte quidem diriguntur quia	listed		read: ok
+F0230	0508D	0013	507	charitate,	claritate,	=	a54-differs	inclinat ad precem. Magna charitate, magna necessitate, magna utilitate.	listed		read: ok
+F0231	0508D	0013	507	Magnan	=	Magna	nonword(g79 reads a word)	qua tantum diligitur impius. Magnan ecessitate, qua alitur, non	view (setup viewed)	VARIANT: 0508D print (a54) 'Magnan ecessitate' (word division slip; g79 'Magna necessitate'); ours = a54; not patched, translator reads Magna necessitate	VARIANT: a54 Magnan = ours, g79 Magna; no patch
+F0232	0508D	0013	507	ecessitate,	=	necessitate,	nonword(g79 reads a word)	tantum diligitur impius. Magnan ecessitate, qua alitur, non salvatur	view (setup viewed)	VARIANT: same as F0231	VARIANT: a54 ecessitate = ours, g79 necessitate; no patch (misplaced n in a54, with F0231)
+F0233	0508D	0014	507	respiratione,	(absent)	(absent)	nonword	LXXIV. De magna peccatoris respiratione, et dubiorum circa conscientiam	view (setup viewed)	ok: target on next line	read: ok
+F0234	0508D	0014	507	dubiorum	(absent)	(absent)	nonword	magna peccatoris respiratione, et dubiorum circa conscientiam decisione.	view (setup viewed)	ok: target on next line	read: ok
+F0235	0509A	0014	509	equidem,	=	quidem,	g79-differs(ours a word)	tua non habes. Recte equidem, charissime, moveris, imperfectum tuum	listed		read: ok
+F0236	0509A	0014	509	moveris,	=	noveris	nonword(g79 reads a word)	habes. Recte equidem, charissime, moveris, imperfectum tuum considerans. Justus	view (setup viewed)	VARIANT: 0509A ours moveris = a54 print 'moveris,'; g79 reads noveris	VARIANT: a54 moveris, = ours, g79 noveris; no patch
+F0237	0509B	0014	509	quidem	=	idem	g79-differs(ours a word)	doles, reminisci. Et haec quidem tanto magis tibi fiunt	listed		read: ok
+F0238	0509C	0014	509	patiatur.	=	patietur.	g79-differs(ours a word)	ut non intelligat quid patiatur. Et tamen post haec	listed		read: ok
+F0239	0509C	0014	509	haec	hic	(absent)	a54-differs	patiatur. Et tamen post haec omnia adhuc vivit misericordia	listed		read: ok
+F0240	0509C	0014	509	aeterna,	"""terna"	swterna,	a54-differs	omnia adhuc vivit misericordia aeterna, cui ille clamavit: Ab	listed		read: ok
+F0241	0509D	0014	509	scientiam.	scientia.	(absent)	a54-differs	culpam, nec illuminatus per scientiam. Ipsi enim confiteor culpam	listed		read: ok
+F0242	0509D	0014	509	pietatis	=	etatis	g79-differs(ours a word)	misericordiam implorans, ut manu pietatis suae tergat maculas ignorantiae	listed		read: ok
+F0243	0509D	0014	509	suae	su:	suce	a54-differs	implorans, ut manu pietatis suae tergat maculas ignorantiae meae;	listed		read: ok
+F0244	0510B	0014	509	LXXVI)	=	xxvi).	g79-differs(ours a word)	non sum locutus (Psal. LXXVI) Non est mirum si	listed		read: ok
+F0245	0510B	0014	509	sit	ait	=	a54-differs	LXXV. Quod sacra Scriptura sit cathedra Cathedra doctoris sacra	listed		read: ok
+F0246	0510C	0014	509	quae	qua	=	a54-differs	pars cathedrae contemplatio est, quae latet in abscondito; anterior	listed		read: ok
+F0247	0510C	0014	509	quae	qua	=	a54-differs	Postea ex his duobus quae in occulto contemplationis sunt,	listed		read: ok
+F0248	0510D	0014	509	quae	qui	quse	a54-differs	anteproponatur. Unde et ea quae retrorsum consistunt, pistillia in	listed		read: ok
+F0249	0511A	0014	511	Attingit	=	Attingi!	g79-differs(ours a word)	malitiam. Sapientia vincit malitiam. Attingit ergo a fine usque	listed		read: ok
+F0250	0511C	0014	511	pejus.	prjus.	=	a54-differs	deficiens atque decrescens in pejus. Qui sunt gaudium vanitatis,	listed		read: ok
+F0251	0511D	0014	511	quae	qui	quie	a54-differs	animam intro redire compellit; quae tamen ex ipso quod	listed		read: ok
+F0252	0512A	0014	511	ligat,	=	liget,	g79-differs(ours a word)	consolationis componit, dolor exercitationis ligat, gaudium felicitatis sanat. Fit	listed		read: ok
+F0253	0512A	0014	511	LXXVIII.	=	LXXVII.	g79-differs(ours a word)	in dolorem confusionis. TIT. LXXVIII. De sex modis operandi.	listed		read: ok
+F0254	0512B	0015	511	Primum	Primus	=	a54-differs	Sextum tantummodo malum est. Primum et secundum, et tertium	listed		read: ok
+F0255	0512C	0015	511	non	nou	=	negative	hi hoc vere incrementum non esse, in quo neque	view (setup viewed)	ok: negative 'non': OCR a54 'nou' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0256	0512C	0015	511	videatur,	=	videntur,	g79-differs(ours a word)	fuerunt, sed forte impossibile videatur, ut de una simplici	listed		read: ok
+F0257	0512D	0015	511	nec	=	ncc	negative	quia quod simplex est, nec minus esse quam est,	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0258	0513A	0015	513	Neque	=	Noque	negative	et vini substantia fuit? Neque haec corpori Christi extrinsecus	view (setup viewed)	ok: negative 'Neque': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0259	0513B	0015	513	Haec	Hac	Heec	a54-differs	veraciter fieri nullatenus dubitandum. Haec itaque opera tria ad	listed		read: ok
+F0260	0513C	0015	513	creatura	=	iura	g79-differs(ours a word)	se non potest, in creatura non vult. Angelus et	listed		read: ok
+F0261	0513C	0015	513	non	=	von	negative	vult, aliquando potest et non vult, nunquam vult, et	view (setup viewed)	ok: negative 'non': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0262	0513C	0015	513	Sic	=	Sie	g79-differs(ours a word)	sed quantum ad justitiam. Sic in Genesi Deus sex	listed		read: ok
+F0263	0513C	0015	513	LXXIX.	=	CXIX.	g79-differs(ours a word)	per tria dilatatur. TIT. LXXIX. De fuga a vitiis	listed		read: ok
+F0264	0514A	0016	513	prospera	=	prospere	g79-differs(ours a word)	et exardescat quod calet; prospera et adversa fugimus, quando	listed		read: ok
+F0265	0514A	0016	513	nec	=	neo	negative	per cupiditatem timentes dissolvi, nec in ea quae cruciant	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0266	0514A	0016	513	quae	=	eaque	g79-differs(ours a word)	dissolvi, nec in ea quae cruciant jactamur praesumptione frangi	listed		read: ok
+F0267	0514B	0016	513	illic	=	illuc	g79-differs(ours a word)	non poteris. Sequentur enim illic retributione quae hic delectatione	listed		read: ok
+F0268	0514B	0016	513	quae	qua	quie	a54-differs	Sequentur enim illic retributione quae hic delectatione committuntur. Propterea	listed		read: ok
+F0269	0514B	0016	513	consolationem.	=	consolatione:	g79-differs(ours a word)	deficias in via, audi consolationem. Panes tibi offerentur. Reficieris,	listed		read: ok
+F0270	0514B	0016	513	deficias.	delicias.	delicias.	a54-differs+g79-same	tibi offerentur. Reficieris, ne deficias. Nec exspectabis in fine	view (setup viewed)	PATCH: 0514B deficias -> delicias (print 'delicias. Nec exspectab-')	read: ok
+F0271	0514B	0016	513	fine	=	line	g79-differs(ours a word)	deficias. Nec exspectabis in fine viae sed occurrent tibi	listed		read: ok
+F0272	0514B	0016	513	deficias	delicias	difleias	a54-differs	sed occurrent tibi ne deficias in via. Habitantes terram	listed		read: ok
+F0273	0514C	0016	513	non	=	gon	negative	cor hominis confirmat, quia non in solo pane vivit	view (setup viewed)	ok: negative 'non': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0274	0514C	0016	513	litterae,	=	littera,	g79-differs(ours a word)	vilitatem praetendunt in specie litterae, sed dulcedinem servant in	listed		read: ok
+F0275	0514D	0016	513	intelligentiae,	intelligentis,	=	a54-differs	servant in profunditate spiritualis intelligentiae, hic est panis sub	listed		read: ok
+F0276	0514D	0016	513	luce	=	lucet	g79-differs(ours a word)	sed parum videt in luce contemplationis. Rachel quae interpretatur	listed		read: ok
+F0277	0515A	0016	515	vitis	=	vilis	g79-differs(ours a word)	contemplatione. In his duabus vitis quasi quaedam contentio est	listed		read: ok
+F0278	0515A	0016	515	animae	anima	=	a54-differs	quasi quaedam contentio est animae sanctae alternatim nitentis ad	listed		read: ok
+F0279	0515A	0016	515	sapientiae.	sapientiam.	sapientis	a54-differs	et actio pro amplexu sapientiae. Qui in contemplatione est	listed		read: ok
+F0280	0515B	0016	515	cinis,	(absent)	(absent)	tei-extra-word(absent in both)	omnia quid fuerunt nisi cinis, indicia corruptionis, signa mortalitatis?	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	read: ok
+F0281	0515D	0016	515	aeternae	terni	=	a54-differs	qui in suavitate dulcedinis aeternae requiescunt. De pauperibus dictum	listed		read: ok
+F0282	0515D	0016	515	filii	lilii	=	a54-differs	multo magis servi, et filii qui pro merito boni	listed		read: ok
+F0283	0515D	0016	515	Filiis	=	Filii	g79-differs(ours a word)	reficiat per formam fidei. Filiis proponitur panis triticeus, ut	listed		read: ok
+F0284	0515D	0016	515	consolationem,	consolatio[	consolatio-	a54-differs+g79-same	incitamentum dilectionis, pauperes ad consolationem, servos ad corroborationem, filios	view (setup viewed)	ok: consolatio-|nem line break	read: ok
+F0285	0516A	0017	515	quae	qua	qua	a54-differs+g79-same	et exemplum. De Jerusalem quae descendit de coelo; de	view (setup viewed)	ok: quae	read: ok
+F0286	0516B	0017	515	oblatum	oblatam	=	a54-differs	Remedium in eo quod oblatum est ad redemptionem; exemplum,	listed		read: ok
+F0287	0516B	0017	515	factum	=	faetum	g79-differs(ours a word)	remedium in eo quod factum est. exemplum in eo	listed		read: ok
+F0288	0516B	0017	515	coelo	=	collo	g79-differs(ours a word)	Jerusalem novam, descendentem de coelo (Apoc. XXI) De coelo	listed		read: ok
+F0289	0516B	0017	515	(Rom.	=	(Hom.	g79-differs(ours a word)	Induimini Dominum Jesum Christum (Rom. XIII) formam igitur, id	listed		read: ok
+F0290	0516D	0017	515	quia	qu'a	=	a54-differs	annorum in Jerusalem ascendit, quia post perfectionem operis et	listed		read: ok
+F0291	0517A	0017	517	contemplationis	=	contemplationi	g79-differs(ours a word)	virtutem charitatis, ad pacem contemplationis proficit. Parentes Jesu ab	listed		read: ok
+F0292	0517A	0017	517	redeunt,	=	eunt,	g79-differs(ours a word)	Jerusalem itinere unius diei redeunt, quia sensus carnis, qui	listed		read: ok
+F0293	0517A	0017	517	operis	=	eris	g79-differs(ours a word)	qui per exercitium boni operis internam veritatem nutrivit, per	listed		read: ok
+F0294	0517A	0017	517	ille	je	(absent)	a54-differs	potuit promereri. Hic est ille unus dies, in quo	listed		read: ok
+F0295	0517A	0017	517	peccati	peccaüi	(absent)	a54-differs	in ea nunquam sine peccati macula consistit. Non enim	listed		read: ok
+F0296	0517B	0017	517	triduum	=	iduum	g79-differs(ours a word)	a contemplatione aeternorum. Post triduum Jesus in templo invenitur,	listed		read: ok
+F0297	0517C	0017	517	hydriae	hydria	=	a54-differs	animae ad Deum. Sex hydriae sex sunt aetates in	listed		read: ok
+F0298	0517C	0017	517	infantia,	infamia,	=	a54-differs	senectus. Prima, id est infantia, quasi quodam diluvio lubricae	listed		read: ok
+F0299	0517D	0017	517	dividitur	dividi-	(absent)	a54-differs	erigitur, et per concupiscentiam dividitur et dispergitur. Tertia, id	listed		read: ok
+F0300	0517D	0017	517	subjicitur	=	itur	g79-differs(ours a word)	servire jam cogitur, et subjicitur regimini, ut per timorem	listed		read: ok
+F0301	0517D	0017	517	est	idest	=	a54-differs	divinum discat. Quinta, id est virilis aetas, post timorem	listed		read: ok
+F0302	0517D	0017	517	obrutum	=	obruit.	g79-differs(ours a word)	humanum genus primo diluvio obrutum est. Secundo, in aedificatione	listed		read: ok
+F0303	0517D	0017	517	divisione	=	die	g79-differs(ours a word)	aedificatione elatum et in divisione linguarum dispersum. Tertio, in	listed		read: ok
+F0304	0518A	0017	517	Quae	Quas	Quse	a54-differs	deficiunt, divinae consolationes succedunt. Quae quidem ministrantibus minus saporis	listed		read: ok
+F0305	0518D	0017	517	virtus	tus	virius	a54-differs	natura erat, voluntas spiritus virtus erat. Ideo voluntas Patris	listed		read: ok
+F0306	0519A	0017	519	carnis	=	carni	g79-differs(ours a word)	carnis dirigebatur, voluntas spiritus coronabatur.	listed		read: ok
+F0307	0519C	0018	519	qua	=	que	g79-differs(ours a word)	possumus qua venit, sequamur qua praecessit, ut adipisci mereamur	listed		read: ok
+F0308	0519D	0018	519	coelis	=	collis	g79-differs(ours a word)	noster, qui es in coelis (Matth. VI) TIT. LXXXVII.	listed		read: ok
+F0309	0520C	0018	519	nos,	uos,	=	a54-differs	tunc ipsum poenitet super nos, ne ad bonum, ad	listed		read: ok
+F0310	0520C	0018	519	fuit.	luit.	=	a54-differs	et bene incedentis amor fuit. Sunt enim tria quaedam	listed		read: ok
+F0311	0520C	0018	519	quaedam	quadam	=	a54-differs	fuit. Sunt enim tria quaedam genera rerum, unum a	listed		read: ok
+F0312	0520D	0018	519	quae	qui	qu&	a54-differs	conditionem provectorum. Prima amantur quae facta sunt, sed quasi	listed		read: ok
+F0313	0520D	0018	519	non	mon	=	a54-differs	sunt, sed quasi corde non amantur, quia postea mala	listed		read: ok
+F0314	0520D	0018	519	tantum	=	tantam	g79-differs(ours a word)	Creatoris fuit, quoniam in tantum homo ab ipso dilectus	listed		read: ok
+F0315	0521A	0018	521	quae	=	qua	g79-differs(ours a word)	incautus fuit, ut faceret quae facienda non erant, ut	listed		read: ok
+F0316	0521A	0018	521	poeniientia	peeniieutia	poenitentia	a54-differs	sciendum est quod sicut poeniientia Dei non est mutata	listed		PATCH poenitentia
+F0317	0521B	0019	521	loquimur,	loquitur,	=	a54-differs	scientibus enim legem Dei loquimur, sermo noster ad vos	listed		read: ok
+F0318	0521C	0019	521	quae	qu:	qua	a54-differs	illa et dilecta illa quae dilectum noverat, et experta	listed		read: ok
+F0319	0521C	0019	521	myrrhae	=	myrrha	g79-differs(ours a word)	et experta dicebat: Fasciculus myrrhae dilectus meus mihi (Cant.	listed		read: ok
+F0320	0521D	0019	521	non	mon	=	a54-differs	secundum carnem cognovistis jam non cognoscitis, quia transitorium est	listed		read: ok
+F0321	0522C	0019	521	emim	=	enim	nonword(g79 reads a word)	proximus et amicus. Erat emim tunc in Ur Chaldaeorum,	view (setup viewed)	VARIANT: 0522C a54 print 'emim' (looks so), g79 'enim'; ours emim = a54, keep	PATCH enim (a54 worn n, g79 enim)
+F0322	0522D	0019	521	quae	qui	quee	a54-differs	terra exire est, ea quae foris possidentur, terrena bona	listed		read: ok
+F0323	0522D	0019	521	orta	=	orto	g79-differs(ours a word)	in nobis et nobiscum orta sunt, vitiis abrenuntiare. De	listed		read: ok
+F0324	0522D	0019	521	gratiae.	gratis.	=	a54-differs	irae, Deus in filiis gratiae. Quando ergo in Ur	listed		read: ok
+F0325	0522D	0019	521	in	án	NN	a54-differs	Beor, quod dicitur habitantis in	listed		read: ok
+F0326	0523A	0019	523	quae	=	qua	g79-differs(ours a word)	requiescit, quia sapiunt ea quae sunt carnis, et ambulant	listed		read: ok
+F0327	0523A	0019	523	relinquere.	=	quere.	g79-differs(ours a word)	et desideria ejus mala relinquere. Hoc est enim de	listed		read: ok
+F0328	0523B	0019	523	corporis	=	corpus	g79-differs(ours a word)	videretur, sed quod sensu corporis perciperetur, non esset; et	listed		read: ok
+F0329	0523B	0019	523	absentiae	absenti»	absentize	a54-differs	sensu carnis perpetuum opprobrium absentiae Creatoris, et esset in	listed		read: ok
+F0330	0523B	0019	523	Ne	(absent)	(absent)	negative	attingens ad Creatorem suum. Ne igitur sensus carnis in	view (setup viewed)	ok: negative 'Ne': OCR a54 '(absent)' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0331	0523B	0019	523	Creator	=	Creatoris	g79-differs(ours a word)	VII) si nunquam ad Creator is sui contemplationem admitteretur,	listed		read: ok
+F0332	0523C	0019	523	quae	qua	quce	a54-differs	admitteretur, assumpsit Creator carnem; quae a sensu carnis in	listed		read: ok
+F0333	0523C	0019	523	inveniret	=	veniret	g79-differs(ours a word)	et ingrederetur, et pascua inveniret (Joan X) Pascua foris	listed		read: ok
+F0334	0523C	0019	523	foris	furis	=	a54-differs	inveniret (Joan X) Pascua foris in carne Salvatoris, pascua	listed		read: ok
+F0335	0523C	0019	523	animae.	anima.	animo.	a54-differs	XCII. De duplici vita animae. Duplex est vita animae:	listed		read: ok
+F0336	0523C	0019	523	animae:	anima:	animse	a54-differs	animae. Duplex est vita animae: alia, qua vivit in	listed		read: ok
+F0337	0523C	0019	523	nisi	uisi	=	negative	doloris. Nec dolor est, nisi ubi gaudium fuit et	view (setup viewed)	ok: negative 'nisi': OCR a54 'uisi' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0338	0523D	0019	523	Cum	Cui	=	a54-differs	sensum doloris non habent. Cum autem mortuus fuerit sensus	listed		read: ok
+F0339	0524A	0019	523	contra	=	contre	g79-differs(ours a word)	Arguam te, et statuam contra faciem tuam (Psal. XLIX)	listed		read: ok
+F0340	0524A	0020	523	meditatio;	latio;	=	a54-differs	(Judic. I) Ad conscientiam meditatio; ad famam praedicatio. Ad	listed		read: ok
+F0341	0524B	0020	523	cognoscendae	cognoscenda	cognoscenda	a54-differs+g79-same	tempore otii primum lectio cognoscendae veritatis et exercendae virtutis	view (setup viewed)	ok: cognoscendae (print ae ligature)	read: ok
+F0342	0524B	0020	523	coepit	cupit	ccpit	a54-differs	sicut scriptum est: Quae coepit Jesus facere et docere	listed		read: ok
+F0343	0524C	0020	523	Sic	=	Sie	g79-differs(ours a word)	jam prorsus non sit. Sic prius studio nostro, cooperante	listed		read: ok
+F0344	0524C	0020	523	TIT.	Tiv.	Tiv.	a54-differs+g79-same	et ipsa destruatur mortalitas. TIT. XCV. De tribus locis	view (setup viewed)	ok: TIT.	read: ok
+F0345	0524D	0020	523	non	nou	=	negative	caedimur. In deserto esurimus; non tamen flagellamur. In terra	view (setup viewed)	ok: negative 'non': OCR a54 'nou' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0346	0524D	0020	523	conversatione	conversa-	conversa-	a54-differs+g79-same	saeculari confusio est, in conversatione	view (setup viewed)	ok: line break	read: ok
+F0347	0525A	0020	525	requietio.	=	requie-	nonword(g79 reads a word)	est, in vita coelesti requietio. In carne peccatum, in	view (setup viewed)	ok: line break	read: ok
+F0348	0525A	0020	525	non	nox.	=	a54-differs	Dominum, qui dixit: Dominum non cognovit et Israel non	listed		read: ok
+F0349	0525B	0020	525	bonae	bon:	(absent)	a54-differs	In deserto sunt delectationes bonae et paucae, non tamen	listed		read: ok
+F0350	0525B	0020	525	paucae,	pauci,	boneeetpaucee,	a54-differs	sunt delectationes bonae et paucae, non tamen nullae. In	listed		read: ok
+F0351	0525C	0020	525	multae,	multi,	(absent)	a54-differs	delectationes, et bonae, et multae, et solae. TIT. XCVI.	listed		read: ok
+F0352	0525C	0020	525	solae.	sola.	soles.	a54-differs	bonae, et multae, et solae. TIT. XCVI. De duobus	listed		read: ok
+F0353	0525D	0020	525	(Rom.	=	(Hom.	g79-differs(ours a word)	cum plenitudo gentium intraverit (Rom. XII) tunc et Judaea	listed		read: ok
+F0354	0526A	0020	525	intrat,	=	intret,	g79-differs(ours a word)	renuit. Petrus autem prius intrat, postea linteamina conspicit, quia	listed		read: ok
+F0355	0526A	0020	525	Haec,	Hac,	Hsec	a54-differs	ad intelligentiam prophetarum pervenit. Haec, frater, breviter explanata ad	listed		read: ok
+F0356	0526A	0020	525	nisi	uisi	=	negative	praesens tibi sufficere crederem, nisi aliud aliquid adhuc quod	view (setup viewed)	ok: negative 'nisi': OCR a54 'uisi' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0357	0526B	0020	525	suae	su:&	suse	a54-differs	perpeti per considerationem infirmitatis suae quodammodo tardatur, ut non	listed		read: ok
+F0358	0527A	0021	527	vis,	sis,	=	a54-differs	negligentem scriptorem habere non vis, aequum tibi videtur ut	listed		read: ok
+F0359	0527B	0021	527	significari	=	signi-	g79-differs(ours a word)	est Petrum, consilium mentis significari asserui; et tamen causam,	listed		read: ok
+F0360	0527D	0021	527	non	nou	=	negative	quia in praesenti tractatione non agitur qualis Petrus in	view (setup viewed)	ok: negative 'non': OCR a54 'nou' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0361	0527D	0021	527	mecum	cum	cum	a54-differs+g79-same	tuae, qui nemine lacessente mecum litigo, et quasi qui	view (setup viewed)	ok: me-|cum line break (box is start of right-col line)	read: ok
+F0362	0528A	0021	527	delexit,	=	dilexit,	nonword(g79 reads a word)	Petrus, qui amplius Christum delexit, minus a Christo dilectus	view (setup viewed)	VARIANT: 0528A ours delexit = a54 de-|lexit; g79 dilexit; keep	VARIANT: a54 de-|lexit = ours, g79 dilexit; no patch
+F0363	0528A	0021	527	manare	mare	=	a54-differs	unde fons hujus quaestionis manare videtur, inspicerem, non inveni	listed		read: ok
+F0364	0528A	0021	527	his	=	lis	g79-differs(ours a word)	Joannis, diligis me plus his (Joan. XXI) non affirmando,	listed		read: ok
+F0365	0528B	0021	527	tu	iu	=	a54-differs	fuit, cum interrogaretur: Domine, tu scis quia amo te	listed		read: ok
+F0366	0528B	0021	527	querel	querela	querela	a54-differs+g79-same	meruit? Nonne ista est querel a illorum qui in	view (setup viewed)	PATCH: 0528B 'querel a illorum' -> 'querela illorum' (print 'querela', both prints)	read: ok
+F0367	0528C	0021	527	paterfamilias	=	familias	g79-differs(ours a word)	(Matth. XX.) Sed quid paterfamilias uni illorum, et in	listed		read: ok
+F0368	0528C	0021	527	Non	(absent)	Nou	negative	facere sicut et tibi. Non licet mihi facere quod	view (setup viewed)	ok: negative 'Non': OCR a54 '(absent)' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0369	0528C	0021	527	non	mon	=	a54-differs	minus me diligis. Nunquid non recte Dominus ista dicenti	listed		read: ok
+F0370	0528D	0021	527	quam	plusquam	=	a54-differs	Volo huic facere plus quam tibi. Nunquid non licet	listed		read: ok
+F0371	0528D	0021	527	Nunquid	=	Numquid	g79-differs(ours a word)	facere plus quam tibi. Nunquid non licet mihi facere,	listed		read: ok
+F0372	0528D	0021	527	tuam	(iam	=	a54-differs	suscipe, ut scias mentem tuam in nullam affirmationem praecipitem	listed		read: ok
+F0373	0529A	0021	529	tenerius,	tene	(absent)	a54-differs	Joanne castitas laudabatur. Joannes tenerius, et Petrus constantius diligebat.	listed		read: ok
+F0374	0529A	0022	529	justitiam	justi	cognosjustitiam	a54-differs	usque Galgalam, ut cognosceres justitiam Domini (Mich. VI) Balac	listed		read: ok
+F0375	0529B	0022	529	tamen	=	famen	g79-differs(ours a word)	cui benedixerat Deus, cum tamen prophetae maledictio in benedictionem	listed		read: ok
+F0376	0529B	0022	529	vocati	=	vocali	g79-differs(ours a word)	his qui secundum propositum vocati sunt sancti (Rom. VIII)	listed		read: ok
+F0377	0529B	0022	529	(Rom.	(Hom.	([tom.	a54-differs	propositum vocati sunt sancti (Rom. VIII) Propheta ergo iniquus	listed		read: ok
+F0378	0529B	0022	529	Dei	De:	(absent)	a54-differs	iniquus maledicere volens populo Dei ad benedicendum licet invitus	listed		read: ok
+F0379	0529C	0022	529	ei	«i	'ia	a54-differs	Dominus, et priora beneficia ei ad memoriam revocat, dicens:	listed		read: ok
+F0380	0529C	0022	529	quae	qua	=	a54-differs	Christiane, ne unquam eorum quae tibi impensa sunt bonorum	listed		read: ok
+F0381	0529D	0022	529	suis	=	iis	g79-differs(ours a word)	etiam metuens ne forte suis viribus ad subversionem tui	listed		read: ok
+F0382	0530A	0022	529	Non	Nou.	Nou	negative	Satana (I Cor. II) Non enim ignoramus cogitationes ejus.	view (setup viewed)	ok: negative 'Non': OCR a54 'Nou.' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0383	0530B	0022	529	quos	=	quod	g79-differs(ours a word)	eis tantummodo requiem invenit quos concupiscentiae carnalis affectus a	listed		read: ok
+F0384	0530B	0022	529	quam	=	per,quam	g79-differs(ours a word)	desudat, voluptas vero per quam acquisitis immoderate atque illicite	listed		read: ok
+F0385	0530C	0022	529	cognoceres	=	cognosceres	nonword(g79 reads a word)	enim quod sequitur, ut cognoceres justitiam sive misericordiam Domini.	view (setup viewed)	ok: co-|gnosceres	PATCH cognosceres (both prints have the s)
+F0386	0530D	0022	529	nisi	uisi	=	negative	quid tibi jam restat, nisi ut gratias agas et	view (setup viewed)	ok: negative 'nisi': OCR a54 'uisi' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0387	0530D	0022	529	dedero	de-	(absent)	a54-differs	Sed fortasse satisfaciam, si dedero	listed		read: ok
+F0388	0531B	0022	531	neque	=	utnequein	negative	Sic tamen offer, ut neque in discretione munerum unitatem	view (setup viewed)	ok: negative 'neque': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0389	0531B	0022	531	neque	=	meque	negative	munerum unitatem trinitatis dividas, neque in participatione donorum, trinitatem	view (setup viewed)	ok: negative 'neque': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0390	0531C	0022	531	hoc	hec	hoec	a54-differs+g79-same	te et proximum tuum hoc modo judicare debes. Vide	view (setup viewed)	ok: hoc	read: ok
+F0391	0532B	0023	531	interiora	=	inferiora	g79-differs(ours a word)	fregit Jesus panem, ut interiora ejus patescerent, et ibi	listed		read: ok
+F0392	0532C	0023	531	viae	=	vise	g79-differs(ours a word)	corde concipiunt, in fine viae claritatem ejus videbunt. Sunt	listed		read: ok
+F0393	0532C	0023	531	igneae	ignes	=	a54-differs	videbunt. Sunt itaque linguae igneae quae veniunt ad nos,	listed		read: ok
+F0394	0532C	0023	531	quae	qua	=	a54-differs	Sunt itaque linguae igneae quae veniunt ad nos, et	listed		read: ok
+F0395	0532D	0023	531	non	mon	=	a54-differs	sociavit, quia eum nobis non natura, sed gratia in	listed		read: ok
+F0396	0532D	0023	531	quando	quanto	=	a54-differs	tamen subesse dedignantur. Qui quando in praecepto obedientiae murmurant,	listed		read: ok
+F0397	0533B	0023	533	Nisi	=	Nisiego	negative	eo quod scriptum est: Nisi ego abiero Paracletus non	view (setup viewed)	ok: negative 'Nisi': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0398	0533B	0023	533	haec	ha:c	=	a54-differs	id est consolator, et haec consolatio quasi lac erat	listed		read: ok
+F0399	0533B	0023	533	consolatio	=	latio	g79-differs(ours a word)	est consolator, et haec consolatio quasi lac erat de	listed		read: ok
+F0400	0533C	0024	533	Spiritus	=	ritus	g79-differs(ours a word)	quem consummata sunt omnia. Spiritus Domini replevit orbem terrarum	listed		read: ok
+F0401	0533D	0024	533	dici,	=	diei,	g79-differs(ours a word)	corda hominum non potuit dici, consummatum est. Propter hoc	listed		read: ok
+F0402	0533D	0024	533	facta	faeta	=	a54-differs	Propter hoc enim omnia facta sunt a quo facta	listed		read: ok
+F0403	0533D	0024	533	vasa	=	vaga	g79-differs(ours a word)	divinitatis, et voluit ut vasa cordium praepararentur ut, dum	listed		read: ok
+F0404	0534B	0024	533	spiritus	=	spritus	g79-differs(ours a word)	operatur gaudium iniquitatis, et spiritus mundi operatur gaudium vanitatis.	listed		read: ok
+F0405	0534B	0024	533	percepto	percepte	=	a54-differs	quo de praemio justitiae percepto exsultatur; gaudium veritatis contra	listed		read: ok
+F0406	0534B	0024	533	vanitatis.	vani»	tatis.	a54-differs	gaudium felicitatis contra gaudium vanitatis. Et expellunt bona gaudia	listed		read: ok
+F0407	0534C	0024	533	aeterna,	?terna,	eelerna,	a54-differs	gaudia advenerunt plena et aeterna, sicut Salvator promisit, ut	listed		read: ok
+F0408	0534D	0024	533	est	(absent)	(absent)	tei-extra-word(absent in both)	enim amor Dei, et est amor mundi, et amor	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	read: ok
+F0409	0535A	0024	535	solus,	solas,	=	a54-differs	ubi non est vel solus, sicut in iis qui	listed		read: ok
+F0410	0535A	0024	535	iis	lis	=	a54-differs	vel solus, sicut in iis qui solum Deum amant,	listed		read: ok
+F0411	0535B	0024	535	igneae	=	ignes	g79-differs(ours a word)	Creatorem suum. Propterea linguae igneae apostolis datae sunt, ut	listed		read: ok
+F0412	0535C	0024	535	nisi	=	nisiin	negative	Haec vero dona non nisi in unum congregatis, et	view (setup viewed)	ok: negative 'nisi': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0413	0535C	0024	535	unum	=	usum	g79-differs(ours a word)	dona non nisi in unum congregatis, et ad superiora	listed		read: ok
+F0414	0535C	0024	535	per	r	(absent)	a54-differs	per dilectionem proximi sublevatis per dilectionem Dei. Et nos	listed		read: ok
+F0415	0535C	0024	535	TIT.	Tiv.	(absent)	a54-differs	simus. Quod etc. Amen. TIT. CIV. De sacramento et	listed		read: ok
+F0416	0535C	0024	535	poenitentiae.	penitentia.	ponitentio	a54-differs	sacramento et re sacramenti poenitentiae. Sacramentum poenitentiae est exterior	listed		read: ok
+F0417	0535D	0024	535	aeterna	ceterna	eterpa	a54-differs	Mala aeterna aufert, bona aeterna confert Talis ac tantus	listed		read: ok
+F0418	0535D	0024	535	tantus	tan:tis	=	a54-differs	aeterna confert Talis ac tantus est fructus poenitentiae. Hunc	listed		read: ok
+F0419	0536A	0024	535	quae	=	quo)	g79-differs(ours a word)	TIT. CVI. De tribus quae sunt in poenitentia. Tria	listed		read: ok
+F0420	0536B	0024	535	ne	=	nequid	negative	V) Et iterum: Vide ne quid tibi deterius contingat	view (setup viewed)	ok: negative 'ne': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0421	0536C	0025	535	sapientia;	=	patientia;	g79-differs(ours a word)	agendum bonum necessaria est sapientia; ad tolerandum malum necessaria	listed		read: ok
+F0422	0536C	0025	535	fiat.	=	flat.	g79-differs(ours a word)	ne malum patiens malus fiat. Qui enim bonum facit	listed		read: ok
+F0423	0536D	0025	535	poena	poma	=	a54-differs	sic malum quod est poena patiendum est. Poena autem	listed		read: ok
+F0424	0537A	0025	537	iniquitatem,	iniqui-	iniqui-	a54-differs+g79-same	Post primam, tertio per iniquitatem, qua anteacta peccata et	view (setup viewed)	ok: line break	read: ok
+F0425	0537A	0025	537	vidi	vi.i	=	a54-differs	respexerat qui dicebat: Si vidi solem cum fulgeret, et	listed		read: ok
+F0426	0537B	0025	537	nec	=	1ec	negative	patientiam, ut non cedat nec recedat. Operetur bonum pro	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0427	0537B	0025	537	proficeret	proficere:	(absent)	a54-differs	sic factus est ut proficeret de bono innocentiae, per	listed		read: ok
+F0428	0537B	0025	537	innocentiam	=	innocentia	g79-differs(ours a word)	Sed mutans locum et innocentiam deserens, deficere coepit, et	listed		read: ok
+F0429	0537C	0025	537	volatum	latum	(absent)	a54-differs	mens sublevata fuerat per volatum contemplationis. Has carnes in	listed		read: ok
+F0430	0537D	0025	537	resurrectionem	=	resurrectio.	g79-differs(ours a word)	(Exod. XII) et post resurrectionem a Christo piscis assus	listed		read: ok
+F0431	0537D	0025	537	quae	qua	quie	a54-differs	Mollis enim caro est quae dicit, ferre non possum,	listed		read: ok
+F0432	0537D	0025	537	TIT.	Tiv.	Tir.	a54-differs	est enim similia praeparare. TIT. CIX. De fuga Eliae	listed		read: ok
+F0433	0538C	0025	537	pertransibit	=	pertransiit	g79-differs(ours a word)	nequaquam diu retinetur. Ecce pertransibit Dominus. Spiritus grandis et	listed		read: ok
+F0434	0538C	0025	537	non	=	nou	negative	Dominus. Post spiritum commotio; non in commotione Dominus. Post	view (setup viewed)	ok: negative 'non': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0435	0538C	0025	537	duritiae	duri	duri	a54-differs+g79-same	superbiae dejicit, et petras duritiae dissolvit. Sed hic nequaquam	view (setup viewed)	ok: line break	read: ok
+F0436	0538D	0025	537	quae	=	qua	g79-differs(ours a word)	mens ejus dulcedinem percipit, quae post laborem poenitentiae et	listed		read: ok
+F0437	0539A	0025	539	timeremus;	=	timere'	nonword(g79 reads a word)	amorem. Servus nuntiavit quod timeremus; Filius revelavit quod amaremus.	view (setup viewed)	ok: line break	read: ok
+F0438	0539A	0025	539	Filius	Fili.s	=	a54-differs	Servus nuntiavit quod timeremus; Filius revelavit quod amaremus. Duo	listed		read: ok
+F0439	0539B	0026	539	Quae	Qua	=	a54-differs	de pigmentario et aromatibus. Quae est ista quae ascendit	listed		read: ok
+F0440	0539B	0026	539	quae	qua	=	a54-differs	aromatibus. Quae est ista quae ascendit per desertum sicut	listed		read: ok
+F0441	0540A	0026	539	faciunt,	faciant,	=	a54-differs	quasi in pugna exhortationem faciunt, quia hominem in ratione	listed		read: ok
+F0442	0540A	0026	539	vitiorum	=	vitio-	g79-differs(ours a word)	primam suggestionem susceptam, turba vitiorum sequens in deceptam mentem	listed		read: ok
+F0443	0540D	0026	539	angelis	=	angeli	g79-differs(ours a word)	et terra, coram omnibus angelis Dei arguaris et damneris.	listed		read: ok
+F0444	0540D	0026	539	virtutum,	virtus	=	a54-differs	et exhortatur ad imitationem virtutum, et admittit ad participationem	listed		read: ok
+F0445	0541A	0026	541	roboramur;	robora-	(absent)	a54-differs	patientiam illorum ad tolerantiam roboramur; secunda, cum per tentationem	listed		read: ok
+F0446	0541D	0026	541	et	€t	(absent)	a54-differs	per exempla sanctorum, ita et vos ipsum reficiatis per	listed		read: ok
+F0447	0541D	0026	541	CXIV.	=	XXIV.	g79-differs(ours a word)	praestare dignetur, etc. TIT. CXIV. Quod finis legis Christus	listed		read: ok
+F0448	0541D	0027	541	(Rom.	=	(Hom.	g79-differs(ours a word)	ad justitiam omni credenti (Rom. X) Qui autem ad	listed		read: ok
+F0449	0542A	0027	541	tibi	tilii	=	a54-differs	sine fine. Nihil ergo tibi sufficiat ante finem; nihil	listed		read: ok
+F0450	0542A	0027	541	deficias	delicias	=	a54-differs	habeas non requiescas; non deficias donec ad Christum pervenias.	listed		read: ok
+F0451	0542A	0027	541	veritas	=	verita	g79-differs(ours a word)	ad Christum pervenias. Christus veritas est, et Christus sapientia	listed		read: ok
+F0452	0542B	0027	541	nec	=	nee	negative	sua ignorare. Et propterea nec sapientia mundi, nec prudentia	view (setup viewed)	ok: negative 'nec': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0453	0542C	0027	541	patientiae	patienti	patientis	a54-differs	Recordamini passionis ejus, recordamini patientiae ejus, recordamini mausuetudinis et	listed		read: ok
+F0454	0542C	0027	541	mausuetudinis	mansuetudinis	mansuetudinis	a54-differs+g79-same	recordamini patientiae ejus, recordamini mausuetudinis et humilitatis ejus: Cum	view (setup viewed)	PATCH: 0542C mausuetudinis -> mansuetudinis (print 'mansuetudinis et humi-')	read: ok
+F0455	0542D	0027	541	Has	Mas	=	a54-differs	regno meo (Luc. XXII) Has igitur, fratres, promissiones ante	listed		read: ok
+F0456	0543A	0027	543	tranquillitatis	=	tranquillitati	g79-differs(ours a word)	intus apud se in tranquillitatis sinu quiescit. Inquietudo inquieta	listed		read: ok
+F0457	0543B	0027	543	filiae	=	fili	g79-differs(ours a word)	patre et matre. Egredimini, filiae Sion, et videte regem	listed		read: ok
+F0458	0544A	0027	543	hoc	(absent)	(absent)	tei-extra-word(absent in both)	omnem creaturam suam (dicit hoc Scriptura: Nihil odisti eorum	view (setup viewed)	ok: word after the boxed tile word is on the print (OCR dropped a short word); read in context	read: ok
+F0459	0544A	0027	543	Nihil	=	Ni/iil	negative	suam (dicit hoc Scriptura: Nihil odisti eorum quae fecisti,	view (setup viewed)	ok: negative 'Nihil': OCR a54 '=' is n/u confusion, other copy agrees or word next to a real print line; not at risk (not individually viewed)	read: ok
+F0460	0544A	0027	543	et	e!	ej	a54-differs	inquiunt, amant fortia vina, et caetera hujusmodi. Multa sunt	listed		read: ok
+F0461	0544A	0027	543	dici	diei	=	a54-differs	Multa sunt talia quae dici possent ad hunc modum.	listed		read: ok
+F0462	0544C	0027	543	TIT.	Tiv.	(absent)	a54-differs	ad quod tu vis. TIT. CXIX. Quomodo debitores non	listed		read: ok

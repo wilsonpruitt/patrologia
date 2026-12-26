@@ -4,7 +4,7 @@
 3. **Everything ruled for Hugh holds:** `translate/victorine-b1/GLOSSARY.md`, all sections, later over earlier. *amor* love, *dilectio* dilection, *charitas* charity, *diligere* cherish. *affectus* affection. *meditatio, contemplatio* meditation, contemplation. God is addressed as "thou".
 4. **Shared text:** the same Latin gets our live English (11080 at 0577A-0579A; 11082 at 0489-0490, 0591-0592; 11081; letters 11086), except where the glossary has ruled later. Open the live chunk; do not trust the quoted sentence of the table.
 5. **The three titles that only point** (LXVII, LXXX, CC): translated as printed. They are Letters I, III and II of the live *Letters* (11086): LXVII = Letter I, LXXX = Letter III (John of Seville), CC = Letter II.
-6. **Foot notes 48-53** stand as `[fn: n | …]`; each needs `[nt: …]` at the same place in the English. 48 is signed by Migne's own editor and names Ignatius of Loyola.
+6. **Foot notes 48, 48*, 49-53** stand as `[fn: n | …]`; each needs `[nt: …]` at the same place in the English. 48 is signed by Migne's own editor and names Ignatius of Loyola.
 7. **Numbers of titles as printed:** TIT. CCXVI at 0585D (for CXCVI) and CAP. XVII at 0613A (for XLVII) stand; crux, no marker in a head.
 8. **Copies.** The 1854 print (`a54`) lacks 555-558 and 611-618: there `g79` (1879) alone; ours stands where it construes. Elsewhere a54 rules.
 9. 0514B *delicias*: the print's letters; the sense wants *deficias* ("lest thou faint"): `[cj:]` or `[sic:]` as the stint sees it on the page. 0566B *juste*: as printed.
