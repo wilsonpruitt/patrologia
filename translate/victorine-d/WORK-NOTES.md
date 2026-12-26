@@ -60,3 +60,6 @@ I read the opening of 0012 and every marker: right. All six markers stay. 0669C 
 
 ## After S133, coordinator's rulings
 I read the chapter on obedience: right. 0690D *tanto sit vilior*: Gregory (PL 76), Paterius and Raban all have *verior*, "the truer": `[cj:]` (the harmoniser sets it). In borrowed passages this is the test: where the source, seen in the file, has another word and ours says less or the reverse, mark it; where both say much the same, crux only.
+
+## After S134, coordinator's rulings
+0698D *impetui*: marker OUT, crux only. 0701D *separavit*: Gregory (PL 76) *superavit*, "overcame": `[cj:]` IN. 0701C, 0704D, 0709D: as printed, crux only. The rest of S134's markers stay.
