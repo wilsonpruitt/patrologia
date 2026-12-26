@@ -16,5 +16,23 @@
   "chunk_find": "geminam fora titudinem quasi",
   "chunk_replace": "geminam fortitudinem quasi",
   "why": "PLATE s262 p295/296 right column, enlarged x4: line ends \"geminam fo?-\" at the squeezed right margin (hyphen), next line begins \"titudinem\": the word is for-|titudinem = fortitudinem. TEI \"fora titudinem\" is two non-words (fora + titudinem). Not examined in the reprints."
+ },
+ {
+  "col": "0311D",
+  "chunk": "0014",
+  "tei_find": "tunc innudasse non",
+  "tei_replace": "tunc inundasse non",
+  "chunk_find": "tunc innudasse non",
+  "chunk_replace": "tunc inundasse non",
+  "why": "PLATE s262 p311 left col, enlarged x5: \"inundasse\" (i-n-u-n-d-a-s-s-e) is printed; TEI \"innudasse\" is a transposition and no word."
+ },
+ {
+  "col": "0329D",
+  "chunk": "0021",
+  "tei_find": "tota dic circa hoc intentum",
+  "tei_replace": "tota die circa hoc intentum",
+  "chunk_find": "tota dic circa hoc intentum",
+  "chunk_replace": "tota die circa hoc intentum",
+  "why": "PLATE s262 p329 left col bottom, enlarged x5: \"tota die circa hoc intentum\"; TEI \"dic\" is no word (OCR e/c)."
  }
 ]

@@ -27,3 +27,12 @@ c0379 (cols 379/380): compared line by line, both columns, incl. head CXLIII. No
 c0381 (cols 381/382): compared line by line, both columns. No patch. One plate fault flagged (0381D 'que' for quae, FLAGS2-B). F545 looked at: plate 'prudentiae', TEI = plate.
 c0383 (cols 383/384): compared line by line, both columns, incl. head LXXI. No patch. Two plate faults flagged (0383C 'quam minime operatio'; locator 'II Cor. xxi'). Right edge of col 384 blobbed (sheet defect), legible/confirmed by context. F552-F555 looked at: TEI = plate.
 c0385 (cols 385/386): compared line by line, both columns. No fault. Printer's signature 'PATROL. CXCVI. 13' at foot (not text, not in TEI, correct). F569-F571 looked at: TEI = plate.
+c0387 (cols 387/388): compared line by line, both columns, incl. head XC. No fault. Right edge of col 388 partly blobbed (sheet defect), legible. F572-F587 looked at: TEI = plate (bdellium, tentantis, praeventa, resistere etc. all print as in TEI).
+c0389 (cols 389/390): compared line by line, both columns. No fault. F597 looked at: plate 'facile', TEI = plate.
+c0391 (cols 391/392): compared line by line, both columns. No fault. 0392B 'ascribitur' enlarged 3x: glyph c/e ambiguous in the 1-bit scan, reprint u0196 reads ascribitur, TEI kept. F601-F606 looked at: TEI = plate.
+c0393 (cols 393/394): compared line by line, both columns. No fault. F609 looked at: TEI = plate.
+c0395 (cols 395/396): compared line by line, both columns. No fault. Right edge of col 396 heavily smeared (sheet defect), words legible by context and agree with TEI. F612-F614 looked at: TEI = plate.
+c0397 (cols 397/398): compared line by line, both columns. No patch. One plate fault flagged (0397B 'dura contentio', enlarged). F617-F627 looked at: TEI = plate. Right edge of col 398 clean.
+c0399 (cols 399/400): compared line by line, both columns. No fault. F630-F640 looked at: citation numerals (xvii, xxiv) and quidquid print as in TEI.
+c0401 (cols 401/402): compared line by line, both columns, incl. head EXPOSITIO CANTICI HABACUC. No fault (plate prints '(Job 30)' in arabic numerals; TEI = plate). F650-F654 looked at: TEI = plate.
+c0403 (cols 403/404, end of the work at 404D 'pravi consensus erigitur.'): compared line by line, both columns; nothing prints below the last line, no foot note. No fault. F657-F668 looked at: TEI = plate. Right edge of col 404 clipped/blobbed (sheet defect), legible.

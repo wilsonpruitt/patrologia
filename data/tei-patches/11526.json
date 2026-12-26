@@ -182,6 +182,34 @@
    "find": "in tanta festinatione\nmeus in turpem cogitationem labitur",
    "replace": "in tanta festinatione\nmens in turpem cogitationem labitur",
    "why": "PLATE s262 p377 (enlarged): the line reads \"natione mens in turpem\"; our file has \"meus\" (CC misreading of n as u). Reprints agree on mens. One letter."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0340C",
+   "find": "describiutr",
+   "replace": "describitur",
+   "why": "PASS2B s262 enlarged 340 right col 3rd line: describitur"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0344D",
+   "find": "nimirum, si illud",
+   "replace": "nimirum, sic illud",
+   "why": "PASS2B s262 enlarged: 'Sic nimirum, sic illud laetitiae oleum' (c lost)"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0345B",
+   "find": "requierebat",
+   "replace": "requirebat",
+   "why": "PASS2B s262 enlarged: requirebat (TEI has a stray e)"
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0349C",
+   "find": "dejicere, et nunc vere",
+   "replace": "dejicere; et nunc vere",
+   "why": "PASS2B s262 enlarged 5x: semicolon after dejicere, not comma"
   }
  ]
 }

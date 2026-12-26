@@ -16,3 +16,13 @@ Foot strips of 265-285 empty (only "Digitized by Google"); no asterisks, margina
 305: compared line by line, both columns (cols 305-306): no difference; s262 prints 'fesium' at 306C (FLAGS2-A).
 307: compared line by line, both columns (cols 307-308): no difference.
 309: compared line by line, both columns (cols 309-310): no difference.
+311: compared line by line, both columns (cols 311-312). One patch (0311D innudasse -> inundasse, enlarged x5).
+313: compared line by line, both columns (cols 313-314): no difference.
+315: compared line by line, both columns (cols 315-316): no difference; s262 'ueque' at 315C is a worn n, TEI neque stands (FLAGS2-A; chunk to verify).
+317: compared line by line, both columns (cols 317-318): no difference.
+319: compared line by line, both columns (cols 319-320): no difference (Currus italic enlarged, matches).
+321: compared line by line, both columns (cols 321-322; Ps XXVIII end, heads Ps XL and Ps XLIV mid-sheet, Ps XL and XLIV starts, as printed): no difference. Foot: signature '11' only (running matter).
+323: first copy of s262 (pdf 193) is legible; compared line by line, both columns (cols 323-324; head Ps LXXIV mid-sheet): no difference.
+325: first copy of s262 (pdf 194) legible; compared line by line, both columns (cols 325-326; two heads 'PSALMUM LXXX' as printed): no difference.
+327: compared line by line, both columns (cols 327-328; head Ps LXXXIV mid-sheet): no difference.
+329: compared line by line, both columns (cols 329-330; head Ps XCVIII mid-sheet). One patch (0329D 'tota dic' -> 'tota die', enlarged x5).
