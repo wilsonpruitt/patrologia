@@ -57,3 +57,6 @@ I read a third of 0006 and every marker: right. 0657A: the marker opens on our *
 
 ## After S132, coordinator's rulings
 I read the opening of 0012 and every marker: right. All six markers stay. 0669C *ara crucis*: crux only. *Jesus* for Joshua: "Jesus the son of Nun" where he argues from the name; "Joshua" wherever the Latin has *Josue*, and also where *Jesus* stands for him with no play on the name. *dummodo*: "provided that".
+
+## After S133, coordinator's rulings
+I read the chapter on obedience: right. 0690D *tanto sit vilior*: Gregory (PL 76), Paterius and Raban all have *verior*, "the truer": `[cj:]` (the harmoniser sets it). In borrowed passages this is the test: where the source, seen in the file, has another word and ours says less or the reverse, mark it; where both say much the same, crux only.
