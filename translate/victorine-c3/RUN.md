@@ -6,7 +6,7 @@ Method, briefs and rules as C1 (same author, same volume): `translate/victorine-
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| 0.65 | S67 .32 S68 .34 S69 .36 S70 .36 S71 .33 S72 .33 S73 .33 S74 .33 S75 .36 · harmonise .59 | | | |
+| 0.65 | S67 .32 S68 .34 S69 .36 S70 .36 S71 .33 S72 .33 S73 .33 S74 .33 S75 .36 · harmonise .59 · blind reads .29 + .32 | | | |
 
 - **SETUP, first pass DONE** (Sonnet, 0.22M; `SETUP.md`): 49 chunks, nine stints S67-S75, no notes or figures, 26 patches, 508 of 789 flags viewed; ⚠ only ONE sheet compared line by line. Order and numerals are the plate's; the head XXX stands over Ps. 4. RULINGs YES. **Second pass (two Sonnet agents, A cols 265-334, B cols 335-404): RUNNING.**
 - Plan: S67 alone; then S68 (settles Ps. 28), S71, S72; then S69, S70, S73; then S74, S75.
@@ -22,3 +22,4 @@ Method, briefs and rules as C1 (same author, same volume): `translate/victorine-
 - **S70 DONE** (0.36M; 0012-0016; 1 `[sic:]`, 7 `[cj:]`; 3 patches). Coordinator read 0014 and 0016: right, no negative lost (0320D *non* the print's). Markers CONFIRMED. 0314C seen by the coordinator on s262: *psalle*; patch it, and set `[cj:]` *psalle*, read *psallam*, "and then I shall confidently sing". Wisdom as King "he": YES, crux; "from virtue to virtue": YES; *pietas* piety: YES; 0312D crux: YES. Harmonise Ps 121:3 ("whose sharing is in the selfsame") and 137:3 ("power"). New wrong locator 0311D.
 - **S75 DONE, all 49 chunks translated** (0.36M; 0043-0048; 6 `[cj:]`, 2 `[var:]`). Coordinator read 0046 and 0048: right, no negative lost. 0399B seen enlarged: blot, read *nemine* and patched (marker to go); 0403C gets a `[cj:]`; 0401B ages: crux, no line in the About. The work ends at 0404D, no explicit. New wrong locators 0396C, 0401C. **Spent so far 3.71M.** Stint patches applied (tag STINTS, 10 rows). Harmonise brief `data/briefs/VICC3-HARMONISE-BRIEF.md`.
 - **HARMONISED** (0.59M; 84 edits in 34 chunks; 95 markers; § R14). Rulings: 0403C marker kept; 0339B crux only; "shall" and "will" left. Correction to the S73 line above: TEI 11127 is **Abelard, *Sic et Non***. Re-chunk check clean; INTEGRATED: ⛔ never re-chunk. **Spent 4.30M.** Next: two blind reads.
+- **BLIND READS DONE** (0.29 + 0.32M; 12 + 8 findings; no negative lost or added in the English; worst: 0322B a penitent who "wills" his sins, 0306A). 8 new `[cj:]`, 1 out: now 102 markers (66/23/13). 23 locators corrected on the page. About DRAFT in. Preflight 13/13, built locally, page seen. **TOTAL 4.91M** (stop line 6M). WAITS for Wilson: About, "ours", one deploy, push.
