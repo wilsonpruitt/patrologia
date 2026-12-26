@@ -5,7 +5,7 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 S90 .41 S91 .43 S92 .45 S93 .47 S94 .47 S95 .42 S96 .45 S97 .46 S100 .35 S101 .46 S103 .48 S102 .54 S104 .47 S105 .45 S106 .49 S107 .52 S109 .48 S110 .38 S111 .49 S112 .44 S113 .41 S114 .45 S115 .50 S116 .49 S118 .45 S117 .50 S119 .36 | H1 HCOST | | |
+| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 S90 .41 S91 .43 S92 .45 S93 .47 S94 .47 S95 .42 S96 .45 S97 .46 S100 .35 S101 .46 S103 .48 S102 .54 S104 .47 S105 .45 S106 .49 S107 .52 S109 .48 S110 .38 S111 .49 S112 .44 S113 .41 S114 .45 S115 .50 S116 .49 S118 .45 S117 .50 S119 .36 | H1 .60 | | |
 
 - **2026-12-26 SETUP, first pass: RUNNING** (Sonnet; `SETUP-BRIEF.md`). Then the line-by-line pass (six agents, two rounds of three), then the pilot (S89 and the stint with I.9 / II.8).
 - **SETUP, first pass: HALF DONE** (Sonnet, 0.13M; `SETUP.md`): scans, page map, tables restored in plate order, Werner aligned. Coordinator took out 12 bad patches (4 paragraph splits, 3 in mid-sentence; 8 moved anchors), added forced breaks (`data/chunk-breaks.json`), re-chunked: **173 chunks, 31 stints S89-S119** (`STINTS.tsv`). **Second half RUNNING:** agent P (plate, flags), agent Q (census); `SETUP-B-BRIEF.md`.
