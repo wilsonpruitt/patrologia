@@ -37,3 +37,4 @@
 - **S137 DONE** (0038-0043; 3 `[cj:]`; no patch). Its points: as it did, YES. **S136, S138, S139 RUNNING.**
 - **S136 DONE** (0033-0037; 5 `[cj:]`, 1 `[var:]`, 1 `[d:]`; 2 patches wait). Its points: as it did, YES. **LIVE WORKS, fault found:** 8970 (Gloss on Tobit) "the singing of the young birds" for *cantus pullorum*, cockcrow. **S138, S139, S140 RUNNING.** Then S141, S142: ALL OF PART TWO.
 - **S138 DONE** (.35M; 0044-0047; 2 `[cj:]`). **FOUND: the Lord's Prayer chapters are the *Expositio* printed under Abelard's name (11120): WORK-NOTES "After S138".** **S139, S140, S141 RUNNING.** Spending 9.1M.
+- **S139 DONE** (.29M; 0048-0053; 5 `[cj:]`, 1 `[sic:]`). When patching: delete the two 0774D bracket rows (pen, not print). Witness for this text: 7351 (PL 40.1089-90), a list of variants. **S140, S141, S142 RUNNING: the last three.** Spending 9.4M.

@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S140, 90021, chunks 0054-0058. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in half-column crops at 0.85 of the 300 dpi render, against our Latin; corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (c0791 by eye; else its OCR in FLAGS2-C.tsv)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0786D",
+   "to": "0786D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0785",
+   "source": "g135 c0785.png",
+   "found": "et vicino. Right column, foot only."
+  },
+  {
+   "from": "0787A",
+   "to": "0788D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0787",
+   "source": "g135 c0787.png",
+   "found": "cognovimus. Propterea; sine ille; qui solus potes (0788B)."
+  },
+  {
+   "from": "0789A",
+   "to": "0790D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0789",
+   "source": "g135 c0789.png",
+   "found": "flumina (0789B); note 52 at the foot."
+  },
+  {
+   "from": "0791A",
+   "to": "0792D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0791",
+   "source": "g135 c0791.png + g37",
+   "found": "g135 worn at 0791A-0792B: read there in g37 too. per loc arida."
+  },
+  {
+   "from": "0793A",
+   "to": "0794D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0793",
+   "source": "g135 c0793.png",
+   "found": "malorum, quoque, non esse, electus, sublimatem, adscondit."
+  },
+  {
+   "from": "0795A",
+   "to": "0796D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0795",
+   "source": "g135 c0795.png",
+   "found": "ad quos; quod three times (0795D); nundum."
+  },
+  {
+   "from": "0797A",
+   "to": "0798D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0797",
+   "source": "g135 c0797.png",
+   "found": "mittit (0797B) as ours; acccedens; regnum coelorum (0798A)."
+  },
+  {
+   "from": "0799A",
+   "to": "0800A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0799",
+   "source": "g135 c0799.png",
+   "found": "no stop after sanctitatem; right column to the end of CAP. XXXIV."
+  }
+ ]
+}

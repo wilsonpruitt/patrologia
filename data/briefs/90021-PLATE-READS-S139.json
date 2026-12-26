@@ -1,0 +1,73 @@
+{
+ "_note": "Stint S139, 90021, chunks 0048-0053. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in half-column crops at full 300 dpi, against our Latin; corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (by eye 0774B-D; else its OCR in FLAGS2-C.tsv)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0773C",
+   "to": "0774D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0773",
+   "source": "g135 c0773.png",
+   "found": "From the conclusion of the petitions on. qui est; corruptia; Ira est wanting; Spiritualis. The four square brackets are drawn by hand in g135; g37 (read by eye from 0774B to the foot) has none."
+  },
+  {
+   "from": "0775A",
+   "to": "0776D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0775",
+   "source": "g135 c0775.png",
+   "found": "vitia wanting; quod suavius; Post hoc; sigularitate. es mended by pen."
+  },
+  {
+   "from": "0777A",
+   "to": "0778D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0777",
+   "source": "g135 c0777.png",
+   "found": "adjecit; Haec autem; coelo in terra; qui est; solus est; salvimus."
+  },
+  {
+   "from": "0779A",
+   "to": "0780D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0779",
+   "source": "g135 c0779.png",
+   "found": "quod nominatur; locator Psal. CLXXV worn; sit roman; carum."
+  },
+  {
+   "from": "0781A",
+   "to": "0782D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0781",
+   "source": "g135 c0781.png",
+   "found": "accediam in the head; else as ours."
+  },
+  {
+   "from": "0783A",
+   "to": "0784D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0783",
+   "source": "g135 c0783.png",
+   "found": "de praeteritis; else as ours."
+  },
+  {
+   "from": "0785A",
+   "to": "0786C",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0785",
+   "source": "g135 c0785.png",
+   "found": "si etiam conscientia; non viscera; Proptera; noetrum; sempiternam. Read to 0786C, end of cap. XII."
+  }
+ ]
+}

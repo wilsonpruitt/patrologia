@@ -67,3 +67,6 @@ I read the chapter on obedience: right. 0690D *tanto sit vilior*: Gregory (PL 76
 ## After S138, coordinator's rulings
 I read the opening of 0046 and the open places: right. 0770C stays. 0768D *charitatem justitiae*: the other print of the text (11120) has *claritatem*, and the just are to be "made manifest to all" by it (Matt. 13:43): `[cj:]` *claritatem*, "brightness", IN. 0771C, 0764B, 0765D: crux only. *mites* gentle, *saturari* sated, *extranei* outsiders, *sanctificare* hallow in the first petition: YES.
 **The exposition of the Lord's Prayer (0767-0773) is word for word the *Expositio orationis dominicae* that Migne prints under Abelard's name (11120, PL 178).** Who had it from whom is not settled by us: write "printed under Abelard's name", never "Abelard's". For the About.
+
+## After S139, coordinator's rulings
+0774D: the brackets are a reader's pen in g135; g37 has none (seen by the coordinator). They go out of the Latin (the two patches deleted) and out of the English. The square brackets at 0729C and 0763A stand in both copies: print. 0773D, 0774D, 0777D, 0785A, 0785C, 0786A: the markers stay. *acedia* sloth. 0780A, 0782A: crux only.
