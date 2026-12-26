@@ -25,3 +25,10 @@ YES = apply the replacement of the report as it stands (keep every `[column]` ma
 
 ## How the fixes are applied (all four)
 One agent, exact replacements, in the order of the chunks. Before each: the Latin sentence. After each: columns, notes, italics, paragraphs unchanged. A `[cj:]`: its printed words stand unbroken in the Latin chunk; its gloss can stand in the place of the English words before it. Then, over the whole work: "afterward" > "afterwards"; heads: *modis* "manners" in I.5.XXVIII and II.2.VIII, *supradictorum* "the things said above" in I.10.VIII and II.5.III (chunk heads and tables; `tools/tables.py` must end "0 to look at"); `verify-english.mjs 11082`.
+
+## B (`data/briefs/VICC5-BLIND-READ-B.md`)
+- **English, all YES:** 0086 394C "not two at all" · 0081 383A "when" · 0079 378D: "the man whom he assumed" (no marker; crux: 7424 *quem non tota Trinitas*) · 0085 393A · 0067 346B (the comma) · 0078 374C "in one" · 0056 322C, both · 0088 404B · 0047 303D "ought not to change" · 0087 400C · 0068 351B · 0046 300D "sown" (crux: *satis*).
+- **New markers, YES:** 0070 352D *praeveniris* · 0086 398B *Deus* · 0086 396A *pro te* (and the comma) · 0068 350B *de quo* · 0073 362C *cultum* · 0063 336D *sententiam* · **0061 332B: `[cj: *fides ejus*; read *spes ejus*, "its hope"]`** (the sentence before says that faith without cognition could not rouse *spem suam*), the English else as it stands.
+- **NO, crux only:** 0080 381B (Werner has it) · 0053 316B.
+- **H, ten hard sentences: YES, all,** checked again against the Latin (9 above all: 395D).
+- Then "afterwards" and the two heads in this range too.

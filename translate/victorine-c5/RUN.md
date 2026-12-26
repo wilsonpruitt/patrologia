@@ -5,7 +5,7 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 S90 .41 S91 .43 S92 .45 S93 .47 S94 .47 S95 .42 S96 .45 S97 .46 S100 .35 S101 .46 S103 .48 S102 .54 S104 .47 S105 .45 S106 .49 S107 .52 S109 .48 S110 .38 S111 .49 S112 .44 S113 .41 S114 .45 S115 .50 S116 .49 S118 .45 S117 .50 S119 .36 | H1 .60 H4 .63 H3 .45 H2 .38 | A .39 C .40 D .41 | |
+| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 S90 .41 S91 .43 S92 .45 S93 .47 S94 .47 S95 .42 S96 .45 S97 .46 S100 .35 S101 .46 S103 .48 S102 .54 S104 .47 S105 .45 S106 .49 S107 .52 S109 .48 S110 .38 S111 .49 S112 .44 S113 .41 S114 .45 S115 .50 S116 .49 S118 .45 S117 .50 S119 .36 | H1 .60 H4 .63 H3 .45 H2 .38 | A .39 B .34 C .40 D .41 | |
 
 - **2026-12-26 SETUP, first pass: RUNNING** (Sonnet; `SETUP-BRIEF.md`). Then the line-by-line pass (six agents, two rounds of three), then the pilot (S89 and the stint with I.9 / II.8).
 - **SETUP, first pass: HALF DONE** (Sonnet, 0.13M; `SETUP.md`): scans, page map, tables restored in plate order, Werner aligned. Coordinator took out 12 bad patches (4 paragraph splits, 3 in mid-sentence; 8 moved anchors), added forced breaks (`data/chunk-breaks.json`), re-chunked: **173 chunks, 31 stints S89-S119** (`STINTS.tsv`). **Second half RUNNING:** agent P (plate, flags), agent Q (census); `SETUP-B-BRIEF.md`.
@@ -56,3 +56,4 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 - **BLIND READ C DONE** (0089-0132; 0.40M; no negative lost or reversed; worst: 0103 442B a contrast lost, 0091 414B the reach of a *non*). Rulings: `BLIND-RULINGS.md`; to be applied together with A, B, D. **BLIND READ B RUNNING.**
 - **BLIND READ D DONE** (0133-0172, preface, tables; 0.41M; no negative lost in the English; worst: 0162 588B a phrase misjoined, 0141 541A "not bound" for "ought not"). Rulings in `BLIND-RULINGS.md`.
 - **BLIND READ A DONE** (0003-0045; 0.39M; no sentence missing; worst: 0030 258A a negation that could be heard the wrong way, 0006 192D "former / latter"). Rulings in `BLIND-RULINGS.md`. **FIXES of A, C, D RUNNING (one agent); B still reading.**
+- **BLIND READ B DONE** (0046-0073, 0077-0088; 0.34M; no negative lost; worst: 0086 394C "not altogether two" for "not two at all"). **ALL FOUR READS IN.** Rulings in `BLIND-RULINGS.md`; the fixing agent has B too.
