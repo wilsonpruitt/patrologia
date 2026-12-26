@@ -16,7 +16,7 @@ Voice: Hugh in English here: `src/english/11084/0004.md`, `src/english/11090/000
 | *voluntas · beneplacitum · signum beneplaciti · operatio, permissio, praeceptio, prohibitio* | will · good pleasure · sign of the good pleasure · working, permission, precept, prohibition | *velle* will, *velle esse* will to be, *nolle* will not, *non velle* not will |
 | *potentia, sapientia, bonitas (benignitas) · potestas* | power, wisdom, goodness (kindness) · authority beside *potentia*, else power | 0216, 0228 settle: say how |
 | *oculus carnis, rationis, contemplationis* | eye of the flesh, of reason, of contemplation | |
-| *cognitio · fides · credulitas* | knowledge · faith · belief | |
+| *cognitio · scientia · notitia · agnitio · fides · credulitas* | **cognition** · knowledge · acquaintance · recognition · faith · belief | corrected after S99: 331B-C defines *cognitio* by *scientia* |
 | *appetitus justi, commodi* | appetite for the just, for the advantageous | *commodum* advantage |
 | *liberum arbitrium · concupiscentia · ignorantia · vitium · culpa · poena · reatus* | free choice · concupiscence · ignorance · flaw (vice, of a habit) · fault · punishment · guilt | R13 |
 | *dispensatio, dispensator · remedium · observantia · clausula* | ⚑ dispensation, dispenser · remedy · observance · section | the pilot settles |
@@ -52,3 +52,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 - **Expect ten sense-changing misprints in a stint of this size, not six:** *sensuum / sexuum*, *mortalitatem / immortalitatem*, *invisibilia / visibilia*. Ask of each sentence whether it says what the next one takes for granted.
 - Punctuation is the print's (style § 8): its semicolons before a main verb stay; a stop that changes who does what is dropped with a crux.
 - Locators: 323A (Psal. LXXI) is Ps 135:4, not in the census: test every locator yourself.
+
+## After S99 (coordinator, 2026-12-26)
+- **Tables 1-5 at the head of `src/english/11082/cruces-S99.md` bind** (faith; the degrees of certainty; the three eyes; who speaks). *cognitio* **cognition** everywhere, in heads too (I.3 *De cognitione divinitatis*); *scientia* knowledge; *notitia* acquaintance; *constare in* consist in; *approbare* approve of a side taken, prove of things not seen; *aestimatio* reckoning, *existimatio* supposition; *per speciem* by sight.
+- Markers CONFIRMED (331C *non* one too many: his own sentence before it; 337C kept). *velle* before a verb of saying or thinking, where will is not in question: "wish".

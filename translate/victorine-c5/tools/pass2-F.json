@@ -1,0 +1,11 @@
+[
+ {
+  "col": "0551B",
+  "chunk": "0145",
+  "tei_find": "inter se, dicentes. <hi>Quis est hic",
+  "tei_replace": "inter se, dicentes, <hi>Quis est hic",
+  "chunk_find": "inter se, dicentes. *Quis est hic",
+  "chunk_replace": "inter se, dicentes, *Quis est hic",
+  "why": "b54 sheet 551, col 551B (left column, 3rd crop of the middle, enlarged x3): \"murmuraverunt inter se, dicentes, Quis est hic qui etiam\": the mark after dicentes has a tail, a comma, like the comma after \"inter se,\" on the same line; ours has a stop."
+ }
+]

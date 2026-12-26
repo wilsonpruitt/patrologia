@@ -1267,6 +1267,13 @@
    "find": "voraciter",
    "replace": "veraciter",
    "why": "COORD2 b54 404D: second letter ink-filled, read as e (coordinator, enlarged); the OCR of b54 and the 1879 reprint read veraciter; reader D thought it could be o"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0328D",
+   "find": "solum possunt, comprehendi",
+   "replace": "solum possunt comprehendi",
+   "why": "S99 b54 and 1879: no comma (stint S99)"
   }
  ]
 }

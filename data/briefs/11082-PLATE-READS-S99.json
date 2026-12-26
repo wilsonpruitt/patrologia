@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S99, Victorine C5, De sacramentis, chunks 0059-0063. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0327C",
+      "to": "0328D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0327",
+      "source": "b54 c0327.png read by eye in third-column crops enlarged 1.25, corners and last lines; u176 c0327.png in strips at the doubtful places only",
+      "found": "From PARS DECIMA to the foot. One difference: 328D possunt comprehendi without a comma (pending). Hebr. xii as our file. No foot note."
+    },
+    {
+      "from": "0329A",
+      "to": "0330D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0329",
+      "source": "b54 c0329.png read by eye in third-column crops enlarged 1.25, corners and last lines; u176 c0329.png in strips at the doubtful places only",
+      "found": "Letter for letter. imaginabiliter (328D/329), per ea quae occulta, secundi dubitantes plain in both printings. A reader's underline at 329C in medio."
+    },
+    {
+      "from": "0331A",
+      "to": "0332D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0331",
+      "source": "b54 c0331.png read by eye in third-column crops enlarged 1.25, corners and last lines; u176 c0331.png in strips at the doubtful places only",
+      "found": "Letter for letter. esse non potest qua, quid scit quod plain in both printings; 1879 credendi, creduntur are its own faults."
+    },
+    {
+      "from": "0333A",
+      "to": "0334D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0333",
+      "source": "b54 c0333.png read by eye in third-column crops enlarged 1.25, corners and last lines; u176 c0333.png in strips at the doubtful places only",
+      "found": "Letter for letter. fides sane plain."
+    },
+    {
+      "from": "0335A",
+      "to": "0336D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0335",
+      "source": "b54 c0335.png read by eye in third-column crops enlarged 1.25, corners and last lines; u176 c0335.png in strips at the doubtful places only",
+      "found": "Letter for letter. passibilitatem, putat, scientiam, incredibile plain in both printings. Broken upright mark after seriem 336A, b54 only. Num. ii as our file."
+    },
+    {
+      "from": "0337A",
+      "to": "0338D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0337",
+      "source": "b54 c0337.png read by eye in third-column crops enlarged 1.25, corners and last lines; u176 c0337.png in strips at the doubtful places only",
+      "found": "Letter for letter. comparent, proferantur minores, si quis plain in both printings. Matth. ii as our file."
+    },
+    {
+      "from": "0339A",
+      "to": "0339D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0339",
+      "source": "b54 c0339.png read by eye in third-column crops enlarged 1.25, corners and last lines; u176 c0339.png in strips at the doubtful places only",
+      "found": "Left column to the head of CAP. VII, letter for letter. The rest is S100's."
+    }
+  ]
+}
