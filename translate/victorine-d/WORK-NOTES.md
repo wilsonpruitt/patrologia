@@ -22,3 +22,11 @@ I read 0000, 0001 and 0003 against the Latin: right, plain, no negative lost. Th
 7. `SHARED-ENGLISH.tsv`: its columns are right, its quoted sentences often are not: open the live chunk.
 8. **History (Books IV-X):** *imperator* emperor; *imperium* empire, rule; *regnum* kingdom, reign (by sense); *consul* consul; *dux* leader, duke (of the Franks and after); *patricius* patrician; *caesar* Caesar as a title; *persecutio* persecution; *haeresis* heresy; *synodus, concilium* synod, council; *major domus* mayor of the palace; *Franci* Franks, *Galli* Gauls, *Northmanni* Northmen, *Hunni, Gothi, Vandali, Langobardi* Huns, Goths, Vandals, Lombards; *anno ab Urbe condita* from the founding of the City; *anno Domini / ab incarnatione Domini* in the year of the Lord / from the Incarnation of the Lord. Regnal lists keep their form: "X reigned N years."
 9. Both halves were read line by line on the print and patched; chunk numbers are unchanged. The patch at 0252D: the print has the letter C twice there; nothing to do.
+
+## After S121 and S122, coordinator's rulings
+1. *summus pontifex*: "supreme pontiff" of the pope (as 11082), "high pontiff" of a Jewish one. *pontifex* pontiff.
+2. 0214B *Cygnus*: marker OUT, crux only. 0224B, 0216D, 0214C, 0222C: as S121 did.
+3. Note 33, a lost *non*: as printed in the note; say so in the crux.
+4. *Azarias* for Ahaziah: "Azariah", crux only.
+5. Biblical names in their usual form even where the Latin form is another person's in English: *Maria* the sister of Aaron is **Miriam**, *Ur* beside her **Hur** (0210C). *Tobias* the book and man, Tobias. A `[cj:]` whose better reading is only the same name again needs no gloss.
+6. *foedus* between states: treaty.

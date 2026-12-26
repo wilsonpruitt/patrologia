@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S123, 11101, chunks 0016-0020. a54 = the 1854 printing, which our file follows; g79 = the 1879 reprint: four places by eye (0241A, 0247A, 0247D-0248C, 0254B), the doubtful names through its OCR.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d0/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d0/g79 (doubtful places only)",
+ "page_map": "translate/victorine-d0/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0239D",
+   "to": "0240D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0239",
+   "source": "a54 c0239.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. Artures, socer printed. Only the part of the sheet below the head of Book VI, chap. II."
+  },
+  {
+   "from": "0241A",
+   "to": "0242D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0241",
+   "source": "a54 c0241.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. nec offensam. volebat: the stop is printed; Cunque printed; decollari as patched."
+  },
+  {
+   "from": "0243A",
+   "to": "0244D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0243",
+   "source": "a54 c0243.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. Bellinum, Octovianae, molestus, Vitelii printed."
+  },
+  {
+   "from": "0245A",
+   "to": "0246D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0245",
+   "source": "a54 c0245.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. invertit, penetrabilia printed."
+  },
+  {
+   "from": "0247A",
+   "to": "0248D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0247",
+   "source": "a54 c0247.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Trajan usigitur (word space misplaced; g79 Trajanus igitur); cometra (broken sort; g79 geometra); comma after mensas broken, g79 whole. Flaviarum, Photinum, Gratianum, Antonius printed."
+  },
+  {
+   "from": "0249A",
+   "to": "0250D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0249",
+   "source": "a54 c0249.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. jurisperiti: j not inked. Phesceninum, Vestali, Maximo filio, unus post Neronem printed."
+  },
+  {
+   "from": "0251A",
+   "to": "0252D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0251",
+   "source": "a54 c0251.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. Saturnum, Eliandus, Sarmium, Heduno, Ganno printed; no stop after the head of chap. XXIII; gutter letter C twice, as noted at setup."
+  },
+  {
+   "from": "0253A",
+   "to": "0254B",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0253",
+   "source": "a54 c0253.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. tertius victus, possideret printed; comma after possideret broken (g79 whole); no stop after Galliarum (g79 has one). Only the part above the head of Book VIII."
+  }
+ ]
+}

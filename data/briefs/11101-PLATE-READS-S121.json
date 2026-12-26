@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S121, 11101, chunks 0005-0010. a54 = the 1854 printing, which our file follows; g79 = the 1879 reprint: sheet 215 seen whole, the marker sites elsewhere in its OCR only.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d0/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d0/g79 (doubtful places only)",
+ "page_map": "translate/victorine-d0/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0210A",
+   "to": "0210D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0209",
+   "source": "a54 c0209.png read by eye in thirds of the sheet, word by word against our Latin, corners checked",
+   "found": "Word for word as our file. Note 26 agrees."
+  },
+  {
+   "from": "0211A",
+   "to": "0212D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0211",
+   "source": "a54 c0211.png read by eye in thirds of the sheet, word by word against our Latin, corners checked",
+   "found": "Point after 'non habet' (patch 1); vowel of elephant.s broken (patch 2). Notes 27, 28 agree."
+  },
+  {
+   "from": "0213A",
+   "to": "0214D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0213",
+   "source": "a54 c0213.png read by eye in thirds of the sheet, word by word against our Latin, corners checked",
+   "found": "Word for word as our file. Notes 28 (end)-32 agree."
+  },
+  {
+   "from": "0215A",
+   "to": "0216D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0215",
+   "source": "a54 c0215.png read by eye in thirds of the sheet, word by word against our Latin, corners checked",
+   "found": "Ahialon: h with an almost closed foot, h in g79. Note 33 agrees (enumerar, last letter lost)."
+  },
+  {
+   "from": "0217A",
+   "to": "0218D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0217",
+   "source": "a54 c0217.png read by eye in thirds of the sheet, word by word against our Latin, corners checked",
+   "found": "Word for word as our file; the left edge read on a second crop."
+  },
+  {
+   "from": "0219A",
+   "to": "0220D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0219",
+   "source": "a54 c0219.png read by eye in thirds of the sheet, word by word against our Latin, corners checked",
+   "found": "Phinces for Phinees (ours sound, kept)."
+  },
+  {
+   "from": "0221A",
+   "to": "0222D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0221",
+   "source": "a54 c0221.png read by eye in thirds of the sheet, word by word against our Latin, corners checked",
+   "found": "Word for word as our file."
+  },
+  {
+   "from": "0223A",
+   "to": "0224B",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0223",
+   "source": "a54 c0223.png read by eye in thirds of the sheet, word by word against our Latin, corners checked",
+   "found": "convoca o, robis as setup found. Read to the end of ch. XI only."
+  }
+ ]
+}
