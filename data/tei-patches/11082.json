@@ -1547,6 +1547,13 @@
    "find": "ubi caro crat, quae",
    "replace": "ubi caro erat, quae",
    "why": "S104 b54 ink-filled first letter; 1879 erat (S104)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0423C",
+   "find": "disponuntur: non solum",
+   "replace": "disponuntur; non solum",
+   "why": "S105 b54, 1879: semicolon (S105)"
   }
  ]
 }
