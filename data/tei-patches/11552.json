@@ -63,6 +63,76 @@
    "find": "Palmos",
    "replace": "Patmos",
    "why": "RULED s262: t with its hairline bar worn away; Patmos four times elsewhere; 1880 Patmos"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0716C",
+   "find": "quod to\nsive in dilectione Dei",
+   "replace": "quod te\nsive in dilectione Dei",
+   "why": "PASS2A PLATE s262 sheet 715 right col lines 6-7 of 716C, enlarged 2.2x: \"id est, quod te / sive in dilectione\"; \"to\" is no sense (te minorasti). Reprints not consulted (s262 clear)."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0716D",
+   "find": "imperfectum, cum admonet ut",
+   "replace": "imperfectum, eum admonet ut",
+   "why": "PASS2A PLATE s262 sheet 715 right col 716D line 2, enlarged 2.2x: \"vident imperfectum, eum admonet ut poenitendo\" (initial e, not c; compare cujus above). eum = the bishop; sense holds (Dominus ... eum admonet ut ... recuperet). Reprints not consulted; if reprints print cum, s262 still decides. Judgement of a sort: both construe, plate reads eum."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0720C",
+   "find": "vel succendere\ndicitur, eum non hoc",
+   "replace": "vel succendere\ndicitur, cum non hoc",
+   "why": "PASS2A PLATE s262 sheet 719 right col, 720C line 2, enlarged 2.2x: \"cendere dicitur, cum non hoc vel illud ipse, sed, ipso praecipiente\"; cum (temporal) is required by the construction. s262 OCR and a reprint also read cum (flag F176)."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0739B",
+   "find": "perfecta satus minime",
+   "replace": "perfecta salus minime",
+   "why": "PASS2A PLATE s262 sheet 739 left col (739B), line \"bus perfecta salus minime consistit apud se extolle-\", read at native size and enlarged 2.2x: \"salus\" (l, not t). \"satus\" is no word here; the reprint reads salus (F251), s262 OCR safus."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0739C",
+   "find": "quia et si quis charitate caret",
+   "replace": "quia et, si quis charitate caret",
+   "why": "PASS2A PLATE s262 sheet 739 left col (739C), enlarged 2.4x: \"quia et, si quis charitate caret, pauper est,\" a small comma stands after \"et\" (thin, lower than baseline, like the others on the line). TEI has none. Low-confidence-by-size, but the mark is a comma, not a speck."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0757C",
+   "find": "coram Agno humittando se",
+   "replace": "coram Agno humiliando se",
+   "why": "PASS2A Plate (enlarged 3x): humiliando, ten letters h-u-m-i-l-i-a-n-d-o, the l and second i worn but the stroke count fits; humittando is a non-word and the sense (humiliando se, illum exaltando) needs humiliando. Flag F337 (alt humiliando). Worn sorts, moderate-high confidence."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0765A",
+   "find": "id est, cum cum secundum processum",
+   "replace": "id est, cum secundum processum",
+   "why": "PASS2A Plate line 1 of col 765A reads \"ruisset sigillum, id est, cum secundum processum\": one cum. TEI has it doubled (dittography). Clear at native size."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0759D",
+   "find": "andivi",
+   "replace": "audivi",
+   "why": "RULED2 s262 enlarged by the coordinator: a worn u, the same shape as in audivi elsewhere on the sheet"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0765D",
+   "find": "bordei",
+   "replace": "hordei",
+   "why": "RULED2 s262 enlarged by the coordinator: h with its foot closed by ink, as in hordei elsewhere on the sheet"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0698A",
+   "find": "a diripientibus cum minime",
+   "replace": "a diripientibus eum minime",
+   "why": "S76 s262: the bar of the e is lost, as in egenum a line above; 1880 eum; Ps. 34:10 eum"
   }
  ]
 }

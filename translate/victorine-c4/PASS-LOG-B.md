@@ -23,3 +23,6 @@
 | 809 (809A-810D) | both columns read; ONE patch: 810C `citharaeodorum` -> `citharaedorum` (plate and lemma 810B). Rest agrees; CAPUT VI head as TEI. Flags OCR noise (18 DIFF, 8 F/G). |
 | 811 (811A-812D) | both columns read; text agrees with TEI except 4 plate faults sent to FLAGS2-B (811A no stop before Dicat; 811B enlm; 812A par duas; 812B principallum, TEI normalised). CAPUT VII head as TEI. Flags OCR noise (15 DIFF, 13 F/G); F584 enlm = plate fault. |
 | 813 (813A-814D) | both columns read; text agrees with TEI; one plate fault to FLAGS2-B (814B dololorem across the line break, F599). Flags OCR noise (17 DIFF, 9 F/G). |
+| 815 (815A-816D) | both columns read; text agrees with TEI; CAPUT VIII head as TEI; 815D infinalitatem confirmed as printed (enlarged x4, fi ligature then nalitatem), kept. Flags OCR noise (13 DIFF, 10 F/G). |
+| 817 (817A-818D) | both columns read; text agrees with TEI; one plate fault to FLAGS2-B (817A "ultimis / bus": die dropped, cur reprint has diebus; F612). LIBER QUINTUS, DE VISIONE QUINTA, PROLOGUS heads as TEI. Flags OCR noise (18 DIFF, 8 F/G). |
+| 819 (819A-820D) | both columns read; text agrees with TEI; CAPUT PRIMUM head as TEI; one plate fault to FLAGS2-B (819B transitoris for transitoria, F621). Flags OCR noise (21 DIFF, 5 F/G). |

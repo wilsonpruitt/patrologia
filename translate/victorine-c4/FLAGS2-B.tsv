@@ -11,3 +11,5 @@ chunk	col	what	reading	reprints_reading
 0049	0812A	par duas bestias (par for per; clear a, enlarged x3); TEI keeps par	par	u0196 OCR: per
 0049	0812B	principallum virtutum (extra l, enlarged x3; the next occurrence, 812B line 10, prints principalium); TEI has principalium, so TEI differs from the plate; not patched (plate misprint)	principallum	not consulted
 0049	0814B	majorem dolo-/lorem habeat: dololorem (syllable repeated across the line break; read at native size; sense: dolorem); TEI keeps dololorem	dolo-lorem	not consulted
+0050	0817A	"in ultimis / bus, ex amore": the syllables "die" are missing before bus (line 2 ends ultimis, line 3 begins bus; enlarged x3); TEI keeps ultimis bus	ultimis bus	cur OCR: ultimis diebus (g104 garbled)
+0051	0819B	Ista est transitoris, illa perpetua (clear s, enlarged x4; sense wants transitoria); TEI keeps transitoris	transitoris	cur/g104 OCR transitoria (F621)

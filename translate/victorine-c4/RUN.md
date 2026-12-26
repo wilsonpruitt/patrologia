@@ -5,8 +5,8 @@ Method, briefs and rules as C3 (same author, same volume): `translate/victorine-
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| .30 | S76 .34 | | | |
+| .30 + A .29 | S76 .34 | | | |
 
 - **SETUP, first pass DONE** (Sonnet, 0.30M; `SETUP.md`): 79 chunks (target 1200), thirteen stints S76-S88, no notes or figures, 8 structural patches (title; stray column marks). Column marks step back at Book heads as on the plate: YES. Coordinator saw 692C on s262: two specks where the *s* of *utrosque* stood, and *descendit in* wants the accusative: our file right, NOT patched. 687C *Patmos* patched. Title one plain head: YES.
-- **SETUP pass 2** (`SETUP2-BRIEF.md`; A cols 713-770, B 771-829, C 830-888; Sonnet): A, B RUNNING; C next. S76, S77 (cols 683-712) rest on the first pass.
+- **SETUP pass 2** (`SETUP2-BRIEF.md`; A cols 713-770, B 771-829, C 830-888; Sonnet): **A DONE** (0.29M; 29 sheets; 7 patches applied, 7 faults of the plate; coordinator saw 0716D *eum*, 0739C, and settled 0759D *audivi*, 0765D *hordei* as worn sorts: patched). B, C RUNNING. S76, S77 (cols 683-712) rest on the first pass.
 - **S76 DONE** (0.34M; 0000-0004; 3 `[sic:]`, 16 `[cj:]`, six of them from Hugh's text of Dionysius; 1 patch, 0698A *eum*). Coordinator read 0001 and 0003: right, clear, no negative lost (0688C *non* lost in the print). Markers CONFIRMED (0688C kept). RULED: *anagoge* "anagogy"; *animus* "mind" in this work; *testis, testimonium* "witness" throughout; *saecularis* "worldly" business, "secular" princes; 0689B crux. Title and heads as tabled. **S77 RUNNING.**
