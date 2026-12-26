@@ -81,3 +81,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S92 (coordinator, 2026-12-26)
 - **Table 2 at the head of `cruces-S92.md` binds** (the words of the will): *velle* will, *velle esse* will to be, *nolle* "wills not, willed not", *non velle* "does not, did not will"; *facere, fieri* do, be done all through I.4 (come to be, where he argues of being: I.3); *cassari* be annulled; *ratum* ratified. *unum · unus* one thing · one person, the Latin shown where he turns on it.
 - Markers CONFIRMED (228A, 236D the least sure). 234A, 239D, 236C crux only.
+
+## After S93 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S93.md` bind** (good in itself, good for someone; the angels' powers). *virtus* of the angels' nature strength, of merit virtue · *moles* bulk beside *massa* mass · *perfici* be completed (237B), be perfected where *perfectus* is argued · *quoniam* "since" · *propter se, propter illum* for his own sake, for the sake of him · *pro quo* on whose behalf. Markers CONFIRMED (249D the least sure). 244B, 248B crux only.

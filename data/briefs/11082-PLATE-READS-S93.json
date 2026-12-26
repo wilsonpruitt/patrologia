@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S93, Victorine C5, De sacramentis, chunks 0024-0028. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0240B",
+      "to": "0240D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0239",
+      "source": "b54 c0239.png read by eye, both columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Right column from CAP. XIV. honum on the plate; 1879 bonum. No foot note."
+    },
+    {
+      "from": "0241A",
+      "to": "0242D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0241",
+      "source": "b54 c0241.png read by eye, both columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word, but 242A ipsnm (turned u) where ours has ipsum. 242B 'esset quod ex ipso' without non, 1879 too. No foot note."
+    },
+    {
+      "from": "0243A",
+      "to": "0244D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0243",
+      "source": "b54 c0243.png read by eye, both columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. 244B hic on both printings. No foot note."
+    },
+    {
+      "from": "0245A",
+      "to": "0246C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0245",
+      "source": "b54 c0245.png read by eye, both columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. secundum ipsa, in ipso, hominibus on both printings. No foot note."
+    },
+    {
+      "from": "0247A",
+      "to": "0248D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0247",
+      "source": "b54 c0247.png read by eye, both columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. habueruut on b54; ex hoc modo on both printings. No foot note."
+    },
+    {
+      "from": "0249A",
+      "to": "0250D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0249",
+      "source": "b54 c0249.png read by eye, both columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. concederet, antequam, simul ipsa, cognitionis suae on both printings. No foot note."
+    },
+    {
+      "from": "0251A",
+      "to": "0252D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0251",
+      "source": "b54 c0251.png read by eye, both columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. sequitur. aut; pars potestas; inter se quidem (the last two on both printings). A reader's ink underlines. No foot note."
+    },
+    {
+      "from": "0253A",
+      "to": "0253A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0253",
+      "source": "b54 c0253.png read by eye, both columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Left column to CAP. XVI. Word for word."
+    }
+  ]
+}
