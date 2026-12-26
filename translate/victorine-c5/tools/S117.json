@@ -1,0 +1,29 @@
+[
+ {
+  "col": "0598D",
+  "chunk": "0165",
+  "tei_find": "procul dubio cum videre mali",
+  "tei_replace": "procul dubio eum videre mali",
+  "chunk_find": "procul dubio cum videre mali",
+  "chunk_replace": "procul dubio eum videre mali",
+  "why": "b54 x3: bar of the e; Augustine eum (S117)"
+ },
+ {
+  "col": "0598D",
+  "chunk": "0165",
+  "tei_find": "vivorum et mortuorum:\nprocul",
+  "tei_replace": "vivorum et mortuorum;\nprocul",
+  "chunk_find": "vivorum et mortuorum: procul",
+  "chunk_replace": "vivorum et mortuorum; procul",
+  "why": "b54: semicolon; 1879 (S117)"
+ },
+ {
+  "col": "0601B",
+  "chunk": "0166",
+  "tei_find": "judica bunt\njusti",
+  "tei_replace": "judicabunt justi",
+  "chunk_find": "judica bunt justi",
+  "chunk_replace": "judicabunt justi",
+  "why": "b54 one word loosely set; 1879 judicabunt (S117)"
+ }
+]

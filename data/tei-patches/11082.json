@@ -1694,6 +1694,27 @@
    "find": "videre cupiebat, Ea quippe",
    "replace": "videre cupiebat. Ea quippe",
    "why": "S118 b54 stop with a slight tail; 1879 full stop (S118)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0598D",
+   "find": "procul dubio cum videre mali",
+   "replace": "procul dubio eum videre mali",
+   "why": "S117 b54 x3: bar of the e; Augustine eum (S117)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0598D",
+   "find": "vivorum et mortuorum:\nprocul",
+   "replace": "vivorum et mortuorum;\nprocul",
+   "why": "S117 b54: semicolon; 1879 (S117)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0601B",
+   "find": "judica bunt\njusti",
+   "replace": "judicabunt justi",
+   "why": "S117 b54 one word loosely set; 1879 judicabunt (S117)"
   }
  ]
 }

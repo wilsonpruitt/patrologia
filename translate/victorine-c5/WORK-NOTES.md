@@ -154,3 +154,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S118 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S118.md` bind** (seeing God). *visio* vision, in heads too (S117 "sight" at 599D to follow); *species* sight, in *per speciem*. *finem sine fine* "end without end" at 610A-B and in the last words alike. Wrong locator: 614B (Apoc. XX for I). Markers CONFIRMED. 612D crux only.
+
+## After S117 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S117.md` bind** (who speaks, with sources). *custodia* of Satan ward. Markers CONFIRMED (598B the least sure; 602C, 606A, 606D stay though Werner shares the print: the sense fails outright). 608A, 598A crux only.
