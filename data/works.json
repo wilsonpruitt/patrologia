@@ -222998,6 +222998,48 @@
      "parentIdno": "11052"
     }
    ]
+  },
+  {
+   "workIdno": "90031",
+   "author": "Hugo de S. Victore",
+   "attributions": [
+    {
+     "author": "Hugo de S. Victore",
+     "authorIdno": "",
+     "authorYear": "",
+     "authorStatus": "piece",
+     "authorStatusVerified": false
+    }
+   ],
+   "words": 67793,
+   "volumes": [
+    177
+   ],
+   "colFirst": "469C",
+   "colLast": "634A",
+   "cpl": null,
+   "translation": {
+    "workStatus": null,
+    "englishState": null
+   },
+   "texts": [
+    {
+     "idno": "90031",
+     "title": "Miscellanea, libri I-II",
+     "indexName": "Miscellanea, libri I-II (piece of text 11093, cols 469C-634A)",
+     "words": 67793,
+     "volume": 177,
+     "colFirst": "469C",
+     "colLast": "634A",
+     "pbCount": null,
+     "pbMonotonic": null,
+     "ccCode": null,
+     "tei": false,
+     "bytes": null,
+     "sha256": null,
+     "parentIdno": "11093"
+    }
+   ]
   }
  ]
 }
