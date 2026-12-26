@@ -17,7 +17,7 @@ Each reading is plain on s262; the 1880 OCR shows no other form unless said.
 
 ### Our file against s262 (pending patches)
 - **0314B** *Longe tamen cum singularis*: s262 *eum*, enlarged; 1880 (g104, cur, by OCR) the same. "go before him": love outstrips fear. English follows the plate.
-- **0314C** *fiducialiter psallo*: s262 has a broken last letter, with the head of an *e*; 1880 *psalle* (three copies by OCR). English "confidently sing". *psallam* is likely ("then I will sing"), but no copy has it; the crux only.
+- **0314C** `[cj:]` (set in HARMONISE R14) *fiducialiter psalle*: s262 has a broken last letter, with the head of an *e*; 1880 *psalle* (three copies by OCR); patched. No copy has another reading, but he is speaking of himself (*Sit ipse fortitudo mea ... Non timebo*): *psallam*, "I shall confidently sing".
 - **0312D** *suo dabit. Dominus*: s262 a comma. The English keeps our full stop until the patch lands.
 
 ### Read by the sense, no marker
@@ -73,3 +73,9 @@ Latin / English by script, markers left out, on word lists that do not match (En
 
 ## TERMS
 *puteus · cisterna · torrens · fons · rivus · fluvius, flumen · lacus · stagnum · abyssus · diluvium* well · cistern · torrent · fountain · brook · river · lake · pool · abyss · flood · *pelagus* ocean, *mare* sea · *terminus · finis · metae* limit · border (or end) · bounds · *jubilus, jubilatio* jubilation · *stridere · sibilare · rugire* creak · whistle · roar · *dispositio* arrangement · *fabrica* building · *requies, quies* rest, quiet · *gigantes* giants · *criminalia · venialia* criminal · venial · *affectus pietatis* affection of piety · *medullitus* to the marrow · *militia* soldiery · *praerogativa* prerogative · *vim facere, vim pati, violenti* do violence, suffer violence, the violent: one word · *diripere · praedo · praeda · spolia* plunder · robber · booty · spoils · *machina · machinamenta · aries · balista · fundibalarius · propugnaculum* engine · siege works · battering ram · catapult · slinger · battlement · *gazophylacium · gaza* treasury · riches · *charisma* spiritual gift · *exhibere* (peace) furnish, *exigere* exact, *impetrare* obtain by asking, *obtinere* gain, *adipisci* attain, *acquirere* acquire: the four peaces, kept apart · *instantia* pressing on · *de virtute in virtutem* (Ps 83:8) from virtue to virtue ⚑ · *currus Dei decem millibus multiplex* the chariot of God is manifold with ten thousands (11527) · *participatio ejus in idipsum* whose sharing is in the selfsame ⚑ S73, Ps 121 · *plebs* people, as *populus*.
+
+## HARMONISE R14
+2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
+0309C "Almighty his name" / "omnipotent is his name" (Exod 15:3, as 0269B). 0312D "people. The Lord" / "people, the Lord" (the patched comma). 0313C "Zion" / "Sion"; "in the light of thy face" / "of thy countenance" (Ps 88:16, *vultus*; *facies* is "face", 0349A). 0315A, 0319A "lust against" / "covet against" (Gal 5:17, § R8, as 0327D). 0318C "That which is of the spirit toward God it ought" / "That peace which is of the spirit toward God the spirit ought": the reader lost who does what. 0319A "for every injury, for which it is full peace" / "for every injury: for the spirit it is full peace". 0319B "guiles and ambushes" / "wiles and snares". 0320A "in the way of life of perfection" / "in a manner of life of perfection" (*conversatio*); question mark after "lordship" (*quantum putamus ... dominationis.*).
+**Marker in:** 0314C. **Patches:** the English follows all three.
+**Settled:** Ps 121:3 as S70 has it (it comes back nowhere else); Ps 137:3 "power"; Ps 83:8 "from virtue to virtue"; *pietas* "piety" of men and angels.

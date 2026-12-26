@@ -114,3 +114,8 @@ Latin / English by script, on word lists that do not match: 0000 29/31 · 0001 4
 
 ## TERMS
 See section 2 above. ⚑ to settle: *fremere* roar · *formosus* fair · *fastidire* feel distaste · *hostis* enemy · *ebrietas* drunkenness · *saturari* be filled.
+
+## HARMONISE R14
+2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
+0267D "cast down by insistence" / "cast down by their pressing" (*instantia*, so in 0336A).
+**Looked at and left:** *formosus* fair, *fastidire* feel distaste, *ebrietas* drunkenness, *saturari* be filled, *exspectatio* waiting, *circumspectio* "looking about" as a degree of waiting: they hold through the work. *in virtute tua* (Ps 121:7) "strength".

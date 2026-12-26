@@ -581,3 +581,53 @@ Question, objection, answer, a Father's words, titles of books: head of `src/eng
 
 **Form.** A full stop or comma that the print leaves out inside a paragraph is set in English; one that it sets inside a clause is dropped; both are listed. "And for this it is to be seen that" for *Ad quod videndum est quod*.
 Shared Scripture: Ezek 18 "In whatsoever hour the sinner shall have groaned, he shall be saved" (or "he shall live in life"); Ps 31:5 "I said: I will confess against myself my injustice to the Lord; and thou hast remitted the impiety of my sin"; Rom 5:19 "Through the disobedience of one many were made sinners"; John 3:5 "Unless a man has been born again of water and the Holy Spirit, he cannot enter into the kingdom of God"; Rom 7:18 "To will lies near me, but to accomplish the good I do not find"; 1 Cor 7:5 "Do not defraud one another"; Ps 72:27 "Thou hast destroyed all who commit fornication away from thee"; Matt 19:6 "What God has joined let not man separate".
+
+## R14. Settled by harmonise of C3, 2026-12-25 (11526 Richard, *Adnotationes mysticae in Psalmos*). New or changed rows only; § R14 over § R13
+Psalm 2, Psalm 4 and how a verse is set: head of `src/english/11526/cruces-S67.md`. Psalms 25 and 28: `cruces-S68.md`, `-S69.md`. Psalms 40-104: `cruces-S71.md`. Psalms 113-118, mountains and hills, light: `cruces-S72.md`. Tears, the four laws, the two eyes, Adam and Eve, the four treasuries: `cruces-S73.md`. Organs and songs, the hand and its five fingers, the fleece: `cruces-S74.md`. The seven temptations, Habakkuk: `cruces-S75.md`.
+
+**The images, one word each through the work**
+
+| image | stands for | where |
+|---|---|---|
+| nations · peoples · kings · princes | perverse thoughts · vain thoughts · fraudulent demons · violent demons | Ps 2 |
+| cedars · cedars of Lebanon · the calf of Lebanon · unicorns, one horn, two horns | pride of the world · pride of holiness · Christ, and one's own will offered up · those who cherish Christ; salvation now, security to come | Ps 28 |
+| flame, foreign fire · Christ's own fire | lust · charity | Ps 28 |
+| the desert of Idumaea · of Kadesh | without virtues, shaken by fear · without vices, stirred by love | Ps 28 |
+| stag · thickets · serpents | the ready and timorous man · the depths of Scripture · vices | Ps 28 |
+| many waters · the flood · the ark · clean and unclean animals · giants | drifting thoughts · wisdom · a good conscience · affections · temptations more than human | Ps 28 |
+| mountains, rams · hills, sheep and lambs · plains · valleys | contemplative men, the highest angels · speculative men, the lower angels · active men · the impious | Ps 113 |
+| Egypt · Babylon · Jerusalem | darkness · confusion · vision of peace | Ps 80, 134 · 136 · 28 |
+| Moses · Aaron · Samuel | discernment · devotion · circumspection | Ps 98 |
+| Adam · Eve | reason, intellect · affection | Ps 121 |
+| birds, beasts, man | sudden, violent, fraudulent temptation | Ps 139 |
+| heaven, first · second · third | subtlety of understanding · brightness of justice · sublimity of glory (Ps 121); faith · contemplation · sight (Ps 2) | 0365B · 0271A |
+
+**Rows**
+
+| Latin | English | limits |
+|---|---|---|
+| *saeculum* | world, where a man leaves it for the cloister or is bound by its cares; age, else (to the end of the age, in this age, the age to come, *montes saeculi*) | R1 "age"; *saecularis* worldly |
+| *licitus · illicitus* | licit · illicit | this work: he argues from the pair (0299C, 0381B-0382D). R8, R13 "unlawful". *licet* it is allowed |
+| *retributio, retribuere* | recompense · repay | *remuneratio* recompense too; *recompensatio* compensation |
+| *instantia* | pressing (on) | not "insistence" |
+| *insidiae · laquei · dolus* | snares · snares · wile | "ambushes" only 0305B-0306A, beside *laquei* |
+| *abyssus* | abyss, abysses | also Ps 134:6, 106:26; not "the deep" |
+| *virtus* | power, of God, of the voice of the Lord, of what the Lord gives his people (Ps 28:4, 28:11, 137:3) · virtue, moral, and Ps 83:8 "from virtue to virtue" · strength, of the body, and Ps 121:7 | *Dominus virtutum* the Lord of powers; "of the virtues" 0321D, where charity is their queen; "angelic virtues" 0339D, beside the orders |
+| *vultus · facies* | countenance · face | "face" for *vultus* where it is one image with *facies* (0271D-0272B, 0274D) |
+| *homo · vir* | man · man | "human being" for *homo* only 0378C-D, where he sets them against each other |
+| *circumspectio* | circumspection | "looking about" as a degree of waiting (0274B) and of God (0305B); *circumspicere* look about |
+| *iniquus · malignus · nequam, nequitia* | iniquitous · malignant · wicked, wickedness | |
+| *formido · metus · timor · trepidare* | dread · dread, *metuere* fear or dread · fear · quake, tremble | *formidare* "be afraid" beside *metuere* (0390A) |
+| *jubilus, jubilatio, jubilare* | jubilation, jubilate | |
+| *excessus mentis · per excessum · excedere (metas)* | excess of mind · through excess, in excess · exceed | R12 |
+| *speculum · speculatio, speculativus* | mirror, the Latin shown once · speculation, speculative | |
+| *conversatio* | manner of life | "conversation" at Phil 3:20, 0365B |
+| *organum · instrumentum* | organ · instrument | Ps 136 |
+| *complacere* | be well pleasing | "in whom I have well pleased myself" for the Father's voice (0296A) |
+| *gratulatio · gratulari, congratulari* | rejoicing, and "congratulation" over another's good beside *gloriatio* (0375B-0376C) · rejoice | |
+| *incola · peregrinus* | sojourner · pilgrim | |
+| *eruditio, discretio ...* | the five organs, the five fingers | `cruces-S74.md` |
+| *pietas* | tenderness, of God · piety, of men and angels | R1 |
+
+**Form.** A question that the print closes with a full stop has its mark; a statement that it closes with a question mark has a full stop (R11, B13). *Sion*.
+Shared Scripture, one wording at every return: Ps 42:3 "Send forth thy light, and thy truth"; Ps 43:6 "In thee we will toss our enemies with the horn, and in thy name we will scorn those who rise up against us"; Ps 43:22 "for thy sake we are mortified all the day"; Ps 76:3 "My soul has refused to be consoled"; Ps 88:16-17 "Blessed is the people that knows jubilation ... in the light of thy countenance they will walk, and in thy name they will exult all the day, and in thy justice they will be exalted"; Ps 90:7 "A thousand will fall at thy side, and ten thousand at thy right hand"; Ps 106:26 "They ascend even to the heavens, and descend even to the abysses"; Ps 111:4 "a light has risen in the darkness for the upright of heart"; Ps 118:37 "Turn away my eyes, that they may not see vanity"; Ps 121:1 "I was glad in the things which were said to me: We shall go into the house of the Lord"; Ps 134:6 "All things whatsoever the Lord willed, he has done, in heaven and on earth, in the sea and in all the abysses"; Ps 138:16 "Thy eyes have seen my imperfect one"; Ps 143:1 "Blessed is the Lord my God, who teaches my hands for battle, and my fingers for war"; Num 23:10 "Let my soul die the death of the just"; Luke 1:78 "the dayspring from on high has visited us"; Rom 8:28 "all things work together for good, for those who according to purpose have been called saints"; Rom 11:33 "O the depth of the riches of the wisdom and of the knowledge of God!"; Phil 4:7 "which surpasses all sense".

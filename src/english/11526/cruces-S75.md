@@ -37,7 +37,7 @@ Each reading is plain on s262, enlarged, and the same in 1880 unless said.
 - **0393D** `[cj:]` *quando occultius tanto securius*; read *quanto*.
 - **0395B** `[cj:]` *circa consilia fratrum, circa praecepta Patrum praesumunt*; read *contra* twice: *non modo contra consilium, verum etiam contra praeceptum praesumunt*, 0397B, and *rebellionibus* follows. In the same clause *singularibus, quas*: *singularitatibus* is wanted ("singularities"), no marker.
 - **0397B** `[cj:]` *dura contentio effunditur*; read *contemptio*: he takes up *Effusa est contemptio super principes*.
-- **0399B** `[cj:]` *Fugit enim ejusmodi anima, nomine persequente*; read *nemine*: Prov 28:1 *Fugit impius nemine persequente*. **The second letter is filled with ink on s262; it looks like an *o*, closed on the right, but an *e* cannot be ruled out. 1880 has *nemine*.** If a cleaner copy of 1855 shows *e*, the marker falls and the Latin takes a patch.
+- **0399B** *Fugit enim ejusmodi anima, nemine persequente* (Prov 28:1 *Fugit impius nemine persequente*). The second letter is filled with ink on s262; the coordinator, enlarging, reads *e*, as 1880 has it; patched. No marker (HARMONISE R14). "flees with no one pursuing".
 - **0400C** `[cj:]` *etsi juxta viam sedeat devotionis in tentatione*; read *intentione*. It answers *discretionis illuminatione*, and *in* leaves *viam ... eam* without its *devotionis*. The blind man sits by the way by his devotion, not in a temptation of devotion.
 - **0401D** `[var:]` *Qui amat animam suam plus quam me*: Matt 10:37 *patrem aut matrem*. He argues to laying down one's soul (*animam suam ponat*, the next sentence).
 
@@ -67,7 +67,7 @@ Each reading is plain on s262, enlarged, and the same in 1880 unless said.
 - **0402B-C** *manifestare non debuit ... celari non oportuit*: "was not to", "it was not right": not a fault that God avoided.
 - **0402C** *mundo ... eum*: the world.
 - **0403B** *Neque enim qui unam uxorem reliquerit, centum in hoc saeculo, sed in futuro ... minime habebit*: *habebit* taken twice.
-- **0403C** *quod te scire voluit; tibi tamen dicere noluit*: the stop parts the relative from its verb; a comma. *de hoc dicit, quasi cui mentiri non audeat*: likely *Deo hoc dicit*, "he says this to God". The printed words bear the sense.
+- **0403C** *quod te scire voluit; tibi tamen dicere noluit*: the stop parts the relative from its verb; a comma. *de hoc dicit, quasi cui mentiri non audeat*: `[cj:]` (set in HARMONISE R14) *Deo hoc dicit*, "he says this to God". *cui* wants a person, and his argument from *facies*, not *faciet*, rests on it: the prophet speaks to God, to whom no one would dare to lie.
 - **0403D** *Nobis autem revelavit per Spiritum suum*: without *Deus* here; "he".
 - **0404D** *eripitur? nisi quod*: mark as printed; "what, but that often".
 
@@ -112,3 +112,9 @@ s262, 0404D, *sed per orationem ante mortem pravi consensus erigitur.* and white
 | *centuplum* | the hundredfold | |
 | *delectamentum · deliciae · sapor* | enjoyment · delights · savor | R6 |
 | *dolosus* | deceitful | *dolus* wile |
+
+## HARMONISE R14
+2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
+0388C "And how many, think we, are the things" / "And how many do we think are the things ... judgment? Whence it comes about": the question ended four clauses too late. 0389D-0390A "crimes" three times / "wicked deeds" (*scelera*, § R4; *crimen* is "crime"). 0400A "how many do we see labor" / "how many we see labor": an exclamation with a full stop. 0400C "unlawful love" / "illicit". 0401C "If thou willest to be perfect" / "If thou wilt" (as 0374C). 0402D-0403A 1 Cor 2:9 as § R12 (as 0375A). 0404D "was congratulating himself" / "was rejoicing"; one question for two (*eripitur? nisi quod*).
+**Marker out:** 0399B (the patch). **Marker in:** 0403C.
+**Looked at and left:** 0399C *varia forte*: *varia* goes with *genera*, so it construes; not the case of 0317B. 0401B the ages: crux only.

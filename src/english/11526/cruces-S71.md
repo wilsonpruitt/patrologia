@@ -39,7 +39,7 @@ Each numeral fits the psalm quoted: XL = Ps 40:10 · XLIV = 44:10 · LXXIV = 74:
 - **0322B** *in loco quem posuit*: Ps 83:7, no locator.
 - **0322C** *imo jam de tranquillitatis suae statu dicit*: the subject goes back from the flesh to the inward man. Perhaps *dejicit* ("casts him down from the state of his tranquility"; *dejecit* follows two lines below). Rendered as printed.
 - **0321D** *Dominus virtutum*: "the Lord of the virtues", because he draws *regina virtutum* from it ("Hence"). ⚑ S68 has "the Lord of powers" at Ps 28.
-- **0323A** *fac quidquid vis, recte utique*: *recte utique* is his answer to them; a full stop in English. *quod Augustinus dicit*: *In Epist. Joannis ad Parthos*, tract. VII, 8 (*Dilige, et quod vis fac*); from memory, not looked up.
+- **0323A** *fac quidquid vis, recte utique*: *recte utique* is his answer to them; a full stop in English. *quod Augustinus dicit*: *In Epist. Joannis ad Parthos*, tract. VII, 8 (*Dilige, et quod vis fac*); from memory, not looked up. The words as he has them, *Habe charitatem, et fac quidquid vis*, stand under Augustine's name, *De disciplina ecclesiastica*, in Abelard's *Sic et Non* (TEI 11127, PL 178, 1575D); see 0358D (S73).
 - **0323A** *opera discreta*: "works done with discernment"; he opposes *minime sapienter*.
 - **0323B-0324A** Wis 8:1, roman and without locator, both times.
 - **0324A** *Tu nescio quis*: "Thou, I know not who". *In vestitu deaurato circumamicta varietate.* stands alone as a sentence, as printed. 11093 has a fuller ending (*ut alium aeque utilem aspernetur*).
@@ -117,3 +117,8 @@ Latin / English by script, on word lists that do not match ("but" and "without" 
 | *principari* | be prince | S67 |
 | *munus* (*prophetiae*) | gift | R12 |
 | *Christi · unctio* | Christs · unction | R5 |
+
+## HARMONISE R14
+2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
+0322B "My tears were my bread" / "have been" (Ps 41:4, as 0304D). 0326A "to the depths" / "to the abysses" (Ps 106:26, as 0317C, 0321A, 0404C). 0326C "the cares of the age" / "worldly cares". 0329A "in a mighty hand and a lofty arm" / "with a mighty hand and an uplifted arm" (as 0317D, 0320A). 0331B "to belong to it ... toward itself and the people" / "to the priest ... toward himself and the people".
+**Looked at and left:** *Dominus virtutum* "of the virtues" here only. 0324B *cur ita facis*: a question inside a sentence, no mark. The patch of 0323C (*eum*) stands in the English.

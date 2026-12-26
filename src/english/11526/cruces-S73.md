@@ -23,13 +23,13 @@ Every reading is plain on s262, enlarged where doubtful; the 1880 copies print t
 - **0356D** `[cj:]` *ista de meo sensu figentem*: *fingentem*, as S68 at 0284D.
 - **0356D** `[sic:]` *quemamodum*: *quemadmodum*.
 - **0358C** `[cj:]` *corpus non custodiunt*: *constituunt*. The reason given is *nam neque corpus, neque pars corporis sunt*, and *quae vere constituunt corpus virtutum* follows (0358D). *custodiunt* comes from the verse.
-- **0358D** `[cj:]` *quod angelus dicit: Habe charitatem, et fac quod vis*: no angel says this. It is Augustine's *Dilige, et quod vis fac* (on 1 John), reworded; probably *Aug.* read as *ang.* A line search of the TEI on disk did not find the wording printed here in any other work.
+- **0358D** `[cj:]` *quod angelus dicit: Habe charitatem, et fac quod vis*: no angel says this. It is Augustine's *Dilige, et quod vis fac* (on 1 John), reworded; probably *Aug.* read as *ang.* The wording printed here was current as Augustine's (HARMONISE R14): Abelard, *Sic et Non*, prologue (TEI 11127, PL 178, 1345D), *illud est beati Augustini de ecclesiastica disciplina tractantis: Habe, inquit, charitatem, et fac quod vis*; again at 1575D *et fac quidquid vis*, word for word what 11526 has at 0323A, where *Augustinus dicit* follows. Without a name in Hildebert's *Sermones* (TEI 10940, PL 171, 0431D) and in the *Sermones* of Elias of Coxyde (TEI 11730, PL 209, 0999A). The conjecture is as good as certain.
 - **0360A** `[sic:]` *ratio cum ignorare non patitur*: *eum*; u0196 corrects. As 0271B, 0284B.
 - **0360D** `[sic:]` *circumpectionis*: *circumspectionis*; u0196 corrects.
 - **0361D** `[cj:]` *haereditatem forte accipiat*: *sorte* (Num 33:54; *Sorte divisit eis terram* is the proof he brings).
 - **0364C** `[cj:]` *ut alterius jam non sim homo vivens*: *ulterius*.
 - **0364D** `[cj:]` *si forte tali aliquid promittat et mihi*: *tale aliquid*.
-- **0365D** `[sic:]` *hoc isti, ni fallor, intelligi vult*: *iste*, his word for the Psalmist against the Apostle (0365B, 0366A-B).
+- **0365D** (marker taken out in HARMONISE R14: a bare ending) *hoc isti, ni fallor, intelligi vult*: *iste*, his word for the Psalmist against the Apostle (0365B, 0366A-B).
 - **0368B** `[cj:]` *omnis timor elationis*: *tumor*. 11093, 0726D, prints *tumor elationis* in the same sentence; and fear of elation is not what the spirit of fear casts down.
 
 ### Read by the sense, no marker
@@ -105,3 +105,8 @@ Latin / English by script, word lists that do not match: 0030 39/70 · 0031 40/7
 | *signum · prodigium* | sign · prodigy | |
 | *spirare, spiratio · flare, flatus · aspiratio · insufflare* | breathe, breathing · blow, blowing · inbreathing · blow in | |
 | *historia · moralitas · allegoria · anagoge* | history · morality · allegory · anagogy | the four treasuries: West, North, East, South |
+
+## HARMONISE R14
+2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
+0353C the Latin shown, *deducere* and *ducere*: without it the sentence says nothing. 0354D "shall give" / "will give"; question mark set (*Quam multos putamus ... possunt.*). 0358D question mark set. 0360C "shall toss, shall scorn" / "will" (Ps 43:6, as 0297A). 0361C question mark dropped: a statement. 0364D "because thy servant hears" / "for" (as 0277C). 0366D "trustingly" / "with confidence" (*confidenter*). 0367B "those who mourn" / "they who". 0367D "of the wisdom and knowledge" / "of the wisdom and of the knowledge" (as 0310A, 0317B). 0370A "the rendering" / "the recompense".
+**Marker out:** 0365D.

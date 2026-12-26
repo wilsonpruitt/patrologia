@@ -19,7 +19,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 
 ### Marked in the text
 - **0335D** `[var:]` *Non est impiis gaudere, dicit Dominus*: Isa 48:22, 57:21 *Non est pax impiis*. The argument is from *gaudere*. No locator. Again at 0340B, not marked twice. As 11527, 0185B.
-- **0336D** `[sic:]` *corpore sua*: s262, plain; 1880 *corpora sua*. "their bodies".
+- **0336D** *corpore sua*: s262, plain; 1880 *corpora sua*. "their bodies". Marker taken out in HARMONISE R14: a bare ending.
 - **0336D** `[var:]` Gen 3:19 *Terra es, et in terram ibis*, as 0267B and 11527.
 - **0337D** `[var:]` Joel 3:18 *colles fluent lac, et mel*, Vulg. *fluent lacte*. He argues from the honey too (0338A).
 - **0341B** `[cj:]` *nunc in semetipsa, in subjecta creatura*: s262 and 1880. The second *nunc* has fallen out; *modo per speculum, modo sine speculo* stands just before, and the two manners are the subject. As printed the greatness would be seen in itself, in the creature.
@@ -113,3 +113,9 @@ Latin / English by script, word lists that do not match: 0024 42/73 · 0025 22/4
 | *vulnus · plaga · verbera · ulcus* | wound · blow · lashes · sore | |
 | *conditio · creatio* | creation, both | |
 | *faux* | throat | ⚑ "jaws" 11088, 11556 |
+
+## HARMONISE R14
+2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
+0335D "flee from the age" / "from the world". 0339B "but also to fix" / "and to fix": *et ... figere*. The clause leaves *Quid est autem* without its answer; *nisi* for *et* would give it, as in the question before. 0340A "by depraved ways", 0343B "among good ways of life" / "conduct", "among men of good conduct" (*mores*, § R2). 0340B question mark set. 0343D "penalty" twice / "punishment" (*poena*, § R2). 0344C "shall fall" / "will fall" (Ps 90:7). 0349A "there has risen up ... a light for the right of heart" / "there has risen in the darkness a light for the upright of heart" (Ps 111:4, as 0313C); "shall" / "will" in Ps 88:16. "have wandered in the wilderness" / "have gone astray in the solitude" (Ps 106:4, as 0399A). 0350A "in the rendering" / "in the recompense" (*retributio*). 0350D Matt 5 as § R8: "they who mourn ... they who suffer persecution on account of justice".
+**Marker out:** 0336D.
+**Looked at and left:** 0339D "the angelic virtues", 0316C "the angelic powers": *virtutes* both; here the names of the orders follow, and "powers" is *potestates*.

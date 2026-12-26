@@ -22,7 +22,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprint u0196 (wo
 - **0378D** `[cj:]` *usque prius fuit tantum fraudulenta, fiat*: s262 and 1880. *fiat* wants *ut*, and *fuit* a subject: *ut quae prius fuit*.
 - **0380B** `[cj:]` *Cogitaverunt, hoc pertinet ad locutionem*: s262 and 1880. The verse has three members and he takes three (*primo cogitatur, postea dicitur, tandem conclamatur*); the eye has passed from one *hoc pertinet ad* to the next.
 - **0380B** `[sic:]` *se quasi*: s262 and 1880; *sed quasi*. The accusative has no place in the clause.
-- **0381D** `[sic:]` *que supervenienti*: s262; the 1880 copy cur has *quae*. *quae*.
+- **0381D** (marker taken out in HARMONISE R14: *e* for *ae*, a spelling) *que supervenienti*: s262; the 1880 copy cur has *quae*. *quae*.
 - **0381D** `[cj:]` *humanam dispositionem divinae, dispositioni frivolae resultare*: s262 and 1880. The comma parts *divinae* from its noun, and makes the arrangement that is resisted the frivolous one. *divinae dispositioni frivole resultare*.
 - **0383A** `[cj:]` *Inter eos utique eis solent*: s262 and 1880. The relative is wanting (the next member has *inter eos, inquam, quorum*), and it is by the ruler that they stand: *qui ei solent*.
 - **0383A** `[cj:]` *mysteria ordinare*: s262 and 1880 (OCR). A ruler orders offices and services; *ministeria*, as *dum ejus ministerio* in the next sentence.
@@ -99,3 +99,9 @@ Latin / English by script, word lists that do not match (English "but" left out)
 | *dignatio · dignitas* | condescension · dignity | R9; the likeness of the two words is lost |
 | *singularis · specialis* | singular · special | |
 | *conflare, conflator, conflatio, conflatorium* | smelt, smelter, smelting, smelting-furnace | |
+
+## HARMONISE R14
+2026-12-25. Was / is, by column. Rules: `translate/victorine-b1/GLOSSARY.md` § R14; report: `translate/victorine-c3/reports/HARMONISE.md`.
+0369C "lechery" / "lust" (§ R2). 0371A Rom 8:28 as 0279D. 0371D, 0372C question marks set in Ps 4:3 and 49:16. 0373B, 0384B "retribution" / "recompense". 0377B "foul thought" / "shameful" (*turpis*). 0378D "the piety of the divine dispensation" / "tenderness"; 0379A "to be pious" / "to be tender": of God (§ R1). 0385A "From the highest heaven" / "From highest heaven" (Ps 18:7, as 0292B); Isa 7:14 "will conceive, and will bear" (§ R9). 0386B "the B. Virgin Mary" / "the Blessed Virgin Mary".
+**Marker out:** 0381D *que*; the `[cj:]` of the same sentence stays.
+**Settled:** *illicitus* "illicit" for the whole work. *terra* stays "earth" in Psalm 71, also in Ps 84:12 (0386D), where the other pieces have "land".
