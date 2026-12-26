@@ -8,7 +8,7 @@ a54 = the 1854 print, the control, which our file follows; g79 = the 1879 reprin
 | Latin | English |
 |---|---|
 | *EXCERPTIONUM ALLEGORICARUM LIBRI XXIV* | TWENTY-FOUR BOOKS OF ALLEGORICAL SELECTIONS; *Excerptiones* in the text: Selections |
-| *Cum scholiis domini Thomae Garzonii a Bagnacaballo ... theologi* | With the scholia of Dom Thomas Garzoni of Bagnacavallo, theologian ... ⚑ "Dom" for *dominus* |
+| *Cum scholiis domini Thomae Garzonii a Bagnacaballo ... theologi* | With the scholia of Dom Thomas Garzoni of Bagnacavallo, theologian ... ("Dom" ruled) |
 | *PARS PRIMA continens ...* | PART ONE CONTAINING THE ORIGIN AND DISTINCTION OF THE ARTS, THE POSITION OF THE LANDS AND THE SUM OF THE HISTORIES. |
 | *LIBER PRIMUS ... DECIMUS* | BOOK ONE ... BOOK TEN, a stop where our Latin has one (none after OCTAVUS) |
 | *Tractat de ... continet capitula 25 / decem* | It treats of ... it contains 25 / ten chapters (figure for figure, word for word, Roman for Roman) |
@@ -89,7 +89,8 @@ Usual English form: Octavian, Trajan, Constantine the Great, Zeno, Charles the G
 In words where the Latin has words, in figures where it has figures. A number that is wrong stays: crux.
 
 ### 7. Garzoni's notes
-`[cn: n | ...]`: nothing in the English, not even the key. A starred one: `[nt: ...]` at the same place, before the stop, his titles in italics, his persons in their usual form, his "our *Platea*" = "our *Piazza*" (his Italian book). What he tells the reader to do is "thou". ⚑ **47\*** (S125) needs one too.
+`[fn: n | ...]` in the Latin, for all 48, starred or not; in the English a translated `[nt: ...]` at the same place, in the same order, before the stop, without the key (coordinator, "After S120", 1).
+Titles in italics and in English where they have a usual English name (*On the Dream of Scipio*, *Statesman*, *Mechanical Questions*); *Almagest, Quadripartitum, Syntaxis, Onomasticon, Officina* stay. Numbers of books in Roman, chapters in figures. A Bible locator inside a note stays as printed: (Coloss. iii). His « » kept; words of Scripture in italics as the print has them, though our Latin has lost those italics. Persons in the usual form: Aureoli, Eucherius, Nicholas of Lyra, Steuco, Averroes, Marsilio Ficino, Polydore Vergil, Alessandro Sardi, Gregory of Toulouse, Julius Barbaranus. "Our *Piazza*" (*Platea nostra*) and "our *Palace*" (*palatium nostrum*) are his own books. The reader is "thou".
 
 ### 8. Phrases that come back
 | Latin | English |
@@ -100,7 +101,7 @@ In words where the Latin has words, in figures where it has figures. A number th
 | *mysteria rerum gestarum* | the mysteries of the things done |
 | *ortus, cursus, occasus regnorum* | the rise, course and setting of the kingdoms |
 | *summa historiarum* · *summam ponere* | the sum of the histories · set down the sum |
-| *situs terrarum* | the position of the lands ⚑ or "situation" |
+| *situs terrarum* | the position of the lands (ruled) |
 | *transmigratio Babylonis* | the transmigration of Babylon (as live 11061) |
 | *sicut supradictum est* · *ut diximus* | as has been said above · as we have said |
 | *Sciendum est (autem, quoque) quod* · *Verbi gratia* | It is (But, also) to be known that · For example |
@@ -115,17 +116,17 @@ In words where the Latin has words, in figures where it has figures. A number th
 - **0198B** *In numero semper proportio, aut spatium, aut motus inesse cernitur* (both). He has just said *sed non e diverso*, "not the other way about": the *non* is lost. `[cj:]` *non semper*.
 - **0200B** *matularum* (both), "chamber-pots", among things of tufts and felt: `[cj:]` *mattularum*, as live 11087, 760D.
 - **0202A** *et sic ad rhetoricam transeundum* (a54; g79 *ab*): rhetoric is part of the eloquence with which he began, and the order is logic, ethics, the theoretical, the mechanical (11087, 810B). `[cj:]` *theoricam*.
-- **0204A** *facta quaeruntur* (g79 plain, a54 broken in the first letter): `[cj:]` *fata*, as live 811B. ⚑ The weakest of the six: "deeds" can be read.
+- **0204A** *facta quaeruntur* (g79 plain, a54 broken in the first letter): `[cj:]` *fata*, as live 811B. Ruled: stays.
 - **0207D** *Terra die* (both, no doubt of the letters) for *Tertia die*, between the second and the fourth day. `[sic:]`, the English having the sense.
 - **0208A** *pro nunquam ... frigus vel aestus attingit* (both): a relative (*quem* or *quo*) is wanted. `[sic:]`, the negative kept in the English.
-⚑ For the last two: glossary R16, rule 1 (out, to the crux) or 2 (in). I put them in: each makes another true word, and the sentence cannot be read as printed.
+The last two are ruled: they stay in the text.
 
 ## CRUCES
 - **0191** *Decimus sermones diversos singulos ... editos*: no verb; none given. *brevitati studemus. Ideo facimus*: one sentence. "we study brevity" keeps *studium*.
 - **0193A** *ad imaginem et similitudinem suam secundum dilectionem*. 11082 (264C-D) has *Imago secundum rationem, similitudo secundum dilectionem*, and the pairs after it here want the same; some words have probably fallen out. As printed (both).
 - **0194A-B** *in creatione*, *in conditione*: "creation" both times; *Sub Deo ... conditione, supra mundum dignitate*: "by his condition".
-- **0195C** *difficile mobilis, facile mobilis*: taken with *qualitas*, as in the definition of a habit, not with *subjecti* beside it.
-- **0196B** *Logica namque facundiae rectitudine veritatem, venustatem administrat* (both). To match *rectius, veracius, honestius* it should be *rectitudinem, veritatem, venustatem*. As printed; no marker, since nothing false is said. ⚑
+- **0195C** *Subjectum dicimus animum*: "By the subject we mean the spirit"; so wherever *A dicimus B* defines (ruled). *difficile mobilis, facile mobilis*: taken with *qualitas*, as in the definition of a habit, not with *subjecti* beside it.
+- **0196B** *Logica namque facundiae rectitudine veritatem, venustatem administrat* (both). To match *rectius, veracius, honestius* it should be *rectitudinem, veritatem, venustatem*. As printed; crux only (ruled).
 - **0196C** *in divina fuerit ratione. nulla*: the stop is a comma. *nihil minus continet* "contains nothing less", as live.
 - **0197A** *physiologia naturalis*: comma supplied. *de visibilibus visibilium formis* "visible forms"; 11087 (809D) has "invisible". His next lines call abstract quantity *forma visibilis*. As printed.
 - **0197B** *aut contigua*: 11087 *continua*. "contiguous". *alia distracta ad aliquid* (both): three lines on he has *discreta ad aliquid*. "drawn apart".
@@ -134,9 +135,9 @@ In words where the Latin has words, in figures where it has figures. A number th
 - **0199C** *divitur* for *dividitur*: a non-word of a54, out by R16. **0200A** *prudentiae* prudence (11087 *providentiae*).
 - **0200C** *arctavo*: knife, as *artavis* in 11087, 761B.
 - **0201A** *indagine pennarum, odore*: the print puts the comma after *pennarum*; 11087 before it ("by the smell of feathers"). The print is right: a line hung with feathers.
-- **0201B** *per annum*: our file; both prints *per anum*. "by the anus" (patch).
+- **0201B** *per anum*: our file had *annum*; now patched to the print.
 - **0202B** *logica tractat de rebus* (both), after "all the rest of the concepts of things"; 11087 (758D) *de ipsis intellectibus*. As printed. *constitutionem. Mathematica*: left as two sentences.
-- **0202C** *Neharot*: Nimrod (11087, 766B, *Nemrod gigas*). ⚑ I kept the printed name (WORK-NOTES 3): it hides the man but turns him into no one else. *Jobal*: Jubal, Gen. 4:21; 11087 has Tubal.
+- **0202C** *Neharot*: Nimrod (11087, 766B, *Nemrod gigas*). The printed name is kept, without a mark (ruled); `[cj:]` only where the printed form is another known person or place, or a common word. *Jobal*: Jubal, Gen. 4:21; 11087 has Tubal.
 - **0203A** *Aptius*: Apicius. *Alcmon*: 11087 *Alcinon, al. Alcman*. *Phoenix*: a person here.
 - **0204A** *Haruspicinam (aruspicinam)*, *hararum (ararum)*: the editor's second spellings, kept in Latin; *arae* are altars.
 - **0204C** *bonitatem* "goodness": 11087 *benignitatem*. *alto, Decor*, **0204D** *appetitibus: Rationalis*: stops.
@@ -148,7 +149,9 @@ In words where the Latin has words, in figures where it has figures. A number th
 - **0207A** *in uno trium* (both): "in one of the three"; perhaps *in imo*. **0207B** *per quam sol creditur gyrasse*: *creditur* belongs to the light; "by which the sun goes" is supplied by the sense. **0207C** *vocata dignoscitur*, singular with *quae*: no English.
 - **0208B** *debuit experiri*: "was to have experience", not "ought". **0208C** *diem secundum*: a semicolon. **0208D** *distinguitur, Vetus*: a stop.
 - **0209A** *Josue Hennum, id est filium, Num*: "that is, the son of Nun", without the second comma. Hebrew *ben*.
-- **0209B** *viginti quatuor* (both): his own count is five, eight and nine, and two lines on he says twenty-two, as 11061 and 11087 do. Kept, WORK-NOTES 5. ⚑ `[cj:]`? *liber Machabaeorum*: singular, as printed.
+- **0209B** *viginti quatuor* (both): his own count is five, eight and nine, and two lines on he says twenty-two, as 11061 and 11087 do. Kept, WORK-NOTES 5. Crux only (ruled). *liber Machabaeorum*: singular, as printed.
+
+**Garzoni's notes.** 5: "to an image" for *ad imaginem*, as in the text; *in gratuitis* "in the gifts of grace". · 10: *nec ... nec ... nec datum, nec dari posse* piles up its negatives: "no good ... has been given ... or can be given". · 12: he gives the four species to Hugh (*ab Hugone*), whom he takes for the author. · 13: *Sap. x*: the verse is Wisd. 11:21; as printed. · 15: *ignatus* (both prints): *ignarus*, "ignorant". · 17: *affert idem concernentes*: the subject is the author. · 20: *cum additione materiae*: as "goldsmith", "blacksmith". · 22: *inquit. Apud Homerum*: a colon. · 24: *nam cur ... est* has no question in it; "why" as printed. *in Platonis Georgiam*: the *Gorgias*. · 25: *sucurrit* (both prints): *succurrit*, "comes to thy mind"; from "the reader" he passes to "thou".
 
 ## VULGATE (compared with the file on disk; no `[var:]`)
 0195A Ps. 34:6 *Fiat via illorum ... persequens eos*: he makes it a statement about man. · 0207A Gen. 1:2 *spiritus Dei*: here *Domini*. · 0207B Gen. 1:3 *Dixitque*: *Dixit autem*. · 0208B Gen. 2:2 *ab universo opere*: *ab omni*. The other places agree. Gen. 1 is worded as `11082/cruces-S89.md`.
@@ -159,4 +162,4 @@ In words where the Latin has words, in figures where it has figures. A number th
 - `SHARED-ENGLISH.tsv`: the last column often gives the wrong sentences, because sentence numbers begin again in each paragraph (0195B, 0195C, 0196A, 0198A-C, 0200B, 0205). The column numbers are right. **S121-S125: go to the column, not to the quoted English.**
 
 ## TERMS
-Tables 1-8 above. ⚑ list: Dom · position of the lands · Neharot · the two `[sic:]` · *facta* · *rectitudine* · the number twenty-four.
+Tables 1-8 above. No ⚑ is open: all are ruled in WORK-NOTES, "After S120".
