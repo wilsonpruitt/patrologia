@@ -1,0 +1,95 @@
+{
+  "_note": "Stint S152, 90031 Miscellanea I-II, chunks 0050-0055. a54 = 1854, the control; g79 = 1879, alone for 611-618.",
+  "series": "pl",
+  "volume": 177,
+  "scan": "raw/scans/victorine-d3/a54",
+  "second_witness": "raw/scans/victorine-d3/g79",
+  "page_map": "raw/scans/victorine-d3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0602C",
+      "to": "0602D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0601",
+      "source": "a54 c0601.png, right column, read by eye, corner checked; g79 0602C-D the same lines",
+      "found": "mondum, vel te tenuiter plain in both."
+    },
+    {
+      "from": "0603A",
+      "to": "0604D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0603",
+      "source": "a54 c0603.png read whole by eye in quarter crops, corners checked; g79 0603A-B looked at",
+      "found": "inobedienter (603A) plain in both; virtu-tutum (604B)."
+    },
+    {
+      "from": "0605A",
+      "to": "0606D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0605",
+      "source": "a54 c0605.png read whole by eye in quarter crops, corners checked; g79 0606C looked at",
+      "found": "Terram, viventium (605B); sua se factione (606C) in both."
+    },
+    {
+      "from": "0607A",
+      "to": "0608D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0607",
+      "source": "a54 c0607.png read whole by eye in quarter crops, corners checked; g79 0608A-C looked at",
+      "found": "aeras (607A); adversarios armat (608B) in both."
+    },
+    {
+      "from": "0609A",
+      "to": "0610D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0609",
+      "source": "a54 c0609.png read whole by eye in quarter crops, corners checked; g79 0609A-B looked at",
+      "found": "Sed qui haec (609B) in both."
+    },
+    {
+      "from": "0611A",
+      "to": "0612D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0611",
+      "source": "g79 c0611.png read whole by eye in quarter crops, corners checked; a54 wants the sheet",
+      "found": "contempserat (612A); Domine, faci, Primun (612D): slips of g79.",
+      "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+      "from": "0613A",
+      "to": "0614D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0613",
+      "source": "g79 c0613.png read whole by eye in quarter crops, corners checked (left edge of col. 613 cut off); a54 wants the sheet",
+      "found": "importunat (613A); head cut off before VII.",
+      "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+      "from": "0615A",
+      "to": "0616D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0615",
+      "source": "g79 c0615.png read whole by eye in quarter crops, corners checked; a54 wants the sheet",
+      "found": "potest (615C), seccati (616A), non ipsius (616B), conformationem (616D).",
+      "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+      "from": "0617A",
+      "to": "0617C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0617",
+      "source": "g79 c0617.png, left column, read by eye (left edge cut off); a54 wants the sheet",
+      "found": "nec ejusdem (617B).",
+      "scan": "raw/scans/victorine-d3/g79"
+    }
+  ]
+}

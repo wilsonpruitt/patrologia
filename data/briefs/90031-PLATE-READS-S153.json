@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S153, 90031, chunks 0056-0061. a54 (1854) is the control; pages read by eye in half-columns, word by word against our Latin, corners checked; 617-618 on g79 only. g79 seen elsewhere at the places named.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d3/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d3/g79 (1879)",
+ "page_map": "translate/victorine-d3/SETUP.md",
+ "reads": [
+  {
+   "from": "0617D",
+   "to": "0618D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "g79 c0617",
+   "source": "g79 c0617",
+   "found": "g79 alone (a54 lacks the sheet). Left edge of col. 617 cut. 0618A 'canticum ejus. Id est', 'Apud me oratio.': stops only; ours construes. Foot: nothing."
+  },
+  {
+   "from": "0619A",
+   "to": "0620D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "a54 c0619",
+   "source": "a54 c0619",
+   "found": "No difference. 0619C 'a vita tua' and 0620C 'per lucem; quae' as in our file. Foot: nothing."
+  },
+  {
+   "from": "0621A",
+   "to": "0622D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "a54 c0621; g79 c0621",
+   "source": "a54 c0621; g79 c0621",
+   "found": "0621A 'patratis' (broken a), ours 'patruelis': patch. 0622D the clause twice in a54, once in g79. 0621D 'complicari', 0621C 'facias', both. Foot: nothing."
+  },
+  {
+   "from": "0623A",
+   "to": "0624D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "a54 c0623; g79 col. 623 upper half",
+   "source": "a54 c0623; g79 col. 623 upper half",
+   "found": "No difference. 0623B three goods for four, both. 0624A 'necesse posse'. Foot: nothing."
+  },
+  {
+   "from": "0625A",
+   "to": "0626D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "a54 c0625; g79 625C-626D",
+   "source": "a54 c0625; g79 625C-626D",
+   "found": "0625A comma after 'concedente' (g79 clear): patch. 0625D a54 'bono', g79 'bona': patch. 0626D 'bona' with a worn b. Foot: nothing."
+  },
+  {
+   "from": "0627A",
+   "to": "0628D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "a54 c0627",
+   "source": "a54 c0627",
+   "found": "0627C comma after 'virtute', both: patch. 0628D ends without a stop. Foot: nothing."
+  },
+  {
+   "from": "0629A",
+   "to": "0630D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "a54 c0629; g79 col. 629",
+   "source": "a54 c0629; g79 col. 629",
+   "found": "0629B 'cum eo' (letter filled): patch. 0629C 'lacessunt', 0629D 'vitae et fuge', both. Foot: nothing."
+  },
+  {
+   "from": "0631A",
+   "to": "0632D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "a54 c0631",
+   "source": "a54 c0631",
+   "found": "No difference. Foot: nothing."
+  },
+  {
+   "from": "0633A",
+   "to": "0634A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "a54 c0633",
+   "source": "a54 c0633",
+   "found": "To the end of Book II. No difference. Foot: nothing."
+  }
+ ]
+}

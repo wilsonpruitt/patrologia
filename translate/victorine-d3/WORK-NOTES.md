@@ -42,3 +42,8 @@ I read TIT. CLXXVII and CLXXVIII and every marker: right, no negative lost. Its 
 
 ## After S149, coordinator's rulings
 I read TIT. CLXXIII to 0568C and the marker: right, no negative lost; the eleven fires are told apart cleanly. Its tables bind. *depasci* "eat away" in the fire title; "distinguish" in CLXIX; *opifex* "workman" there; "fairness of the flesh": YES. The marker 0571C stays. All five cruces: crux only.
+
+## After S151 and S152, coordinator's rulings
+I read the prologue and CHAP. I, XLIX, L against the Latin, and every marker: right, no negative lost. S151's tables 1-3 bind Book II. All seven markers stay (0588B, 0589B, 0598A, 0603A, 0608B, 0612A, 0616D). 0593A: the 1854 page has *est*, seen; the later print's *et* is taken into the Latin (evident slip); no marker, one crux. 0615C *potes* restored. 0606C, 0616C, 0597B, 0588A: crux only.
+**For the harmoniser (Book II):** Ps. 1:1 "has not gone in" (S143, S151; S153 changes) · Isa. 9:6 one wording, "Wonderful, strong God"? take the live Victorine wording, grep · *susceptor* "upholder" (11090) · *utilitas tribulationis* "usefulness" · *mirabilia* "wonderful things" · 0600B: the 1854 print has the indent.
+**For the About:** TIT. CXCIX (contempt of the world) draws on two monastic texts under Macarius's name (7846, PL 67.1163; 8756, PL 103.451-452).

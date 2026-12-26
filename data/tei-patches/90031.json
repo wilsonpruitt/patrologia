@@ -437,13 +437,6 @@
   },
   {
    "work": "90031",
-   "col": "0615C",
-   "find": "quod non potes retinere?",
-   "replace": "quod non potest retinere?",
-   "why": "reader B: g79 only: 'potest' printed (enlarged); ours 'potes'. SENSE (person)"
-  },
-  {
-   "work": "90031",
    "col": "0617A",
    "find": "totum cognovimus. <hi>In voce cataractarum",
    "replace": "totum cognovimus, <hi>In voce cataractarum",
@@ -511,6 +504,41 @@
    "find": "<note>(dicit hoc Scriptura: <hi>Nihil odisti eorum quae fecisti, Domine \n [Sap. X]</hi> )</note>",
    "replace": "(dicit hoc Scriptura: <hi>Nihil odisti eorum quae fecisti, Domine</hi> <note>(Sap. X)</note>)",
    "why": "S147, markup only: the author's own parenthesis was tagged as a note; only [Sap. X] is one"
+  },
+  {
+   "work": "90031",
+   "col": "0566C",
+   "find": "suadet nobis justitiam,",
+   "replace": "suadet nobis justitiam;",
+   "why": "S149: a54 semicolon"
+  },
+  {
+   "work": "90031",
+   "col": "0572D",
+   "find": "puritas in saphiro",
+   "replace": "puritas in sapphiro",
+   "why": "S150: a54 sap-/phiro"
+  },
+  {
+   "work": "90031",
+   "col": "0572C",
+   "find": "sed dum calcamur",
+   "replace": "sed, dum calcamur",
+   "why": "S150: a54 comma"
+  },
+  {
+   "work": "90031",
+   "col": "0594B",
+   "find": "ad me cognescendum",
+   "replace": "ad me cognoscendum",
+   "why": "S151: both prints cognoscendum"
+  },
+  {
+   "work": "90031",
+   "col": "0593A",
+   "find": "pastor est lupus;",
+   "replace": "pastor et lupus;",
+   "why": "S151, seen by the coordinator: a54 est, g79 et; \"Duo sunt ... ambo\" cannot take est: evident slip mended in the later print"
   }
  ]
 }

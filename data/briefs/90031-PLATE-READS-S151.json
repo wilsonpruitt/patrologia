@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S151, 90031 Miscellanea I-II, chunks 0045-0049. a54 = 1854, the control; g79 = 1879, OCR of every page compared word by word, enlarged at 15 places.",
+  "series": "pl",
+  "volume": 177,
+  "scan": "raw/scans/victorine-d3/a54",
+  "second_witness": "raw/scans/victorine-d3/g79",
+  "page_map": "raw/scans/victorine-d3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0587B",
+      "to": "0588D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0587",
+      "source": "a54 c0587.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+      "found": "gloriosus (588B) and pondus solis (588A) plain in both prints; 588D pointer as our file."
+    },
+    {
+      "from": "0589A",
+      "to": "0590D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0589",
+      "source": "a54 c0589.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+      "found": "praedicandi (589B) plain in both prints; Quatuor sunt materiae (590A); perdit (590C)."
+    },
+    {
+      "from": "0591A",
+      "to": "0592D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0591",
+      "source": "a54 c0591.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+      "found": "habet (591B), invenit. Unde (591D), no comma after homine (592A) as our file."
+    },
+    {
+      "from": "0593A",
+      "to": "0594D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0593",
+      "source": "a54 c0593.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+      "found": "a54 est lupus (593A), g79 et lupus; cognoscendum (594B) in both, our file cognescendum; claudit, Oculi, inquit as patched."
+    },
+    {
+      "from": "0595A",
+      "to": "0596D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0595",
+      "source": "a54 c0595.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+      "found": "se ducunt (595D) two words in both; Ponamus (595D) as patched."
+    },
+    {
+      "from": "0597A",
+      "to": "0598D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0597",
+      "source": "a54 c0597.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+      "found": "te laudo (597B); animus (597C) as patched; no stop after deserit (597C) and confidimus (598A); sinistram maxillam (598A) plain."
+    },
+    {
+      "from": "0599A",
+      "to": "0600D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0599",
+      "source": "a54 c0599.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+      "found": "quia multum custoditur (600A) in both; Duas alas (600B) has its own indent."
+    },
+    {
+      "from": "0601A",
+      "to": "0602B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0601",
+      "source": "a54 c0601.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+      "found": "quia hujus mundi (601D) as patched; no stop after the locator at 602A in a54, g79 has it."
+    }
+  ]
+}
