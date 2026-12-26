@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S105, Victorine C5, De sacramentis, chunks 0092-0098. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0415B",
+      "to": "0416D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0415",
+      "source": "b54 c0415.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "Part 2 head to the foot of both columns. Nothing against our file."
+    },
+    {
+      "from": "0417A",
+      "to": "0418D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0417",
+      "source": "b54 c0417.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "uuo 418B (marker). Broken mark after relati."
+    },
+    {
+      "from": "0419A",
+      "to": "0420D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0419",
+      "source": "b54 c0419.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "comversatione 419A (marker)."
+    },
+    {
+      "from": "0421A",
+      "to": "0422D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0421",
+      "source": "b54 c0421.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "Quidem 422D (marker); head IV sacris."
+    },
+    {
+      "from": "0423A",
+      "to": "0424D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0423",
+      "source": "b54 c0423.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "cousuevit 423C, ingredietur twice 424A (markers); disponuntur; (patch)."
+    },
+    {
+      "from": "0425A",
+      "to": "0426D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0425",
+      "source": "b54 c0425.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "Nothing against our file. 425A aut (marker, by Isidore)."
+    },
+    {
+      "from": "0427A",
+      "to": "0428D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0427",
+      "source": "b54 c0427.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "Aaram 427A, hic est 427C (markers); eivitatem 428C."
+    },
+    {
+      "from": "0429A",
+      "to": "0430D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0429",
+      "source": "b54 c0429.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "compassiones 429A, arca, et proprium sanguinem 429D (markers); altario 429D (patch)."
+    },
+    {
+      "from": "0431A",
+      "to": "0431B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0431",
+      "source": "b54 c0431.png read by eye in half-column crops at native size, corners and last lines; u176 by OCR and in strips at the doubtful places only",
+      "found": "To CAP. XVIII. No stop after dividuntur."
+    }
+  ]
+}

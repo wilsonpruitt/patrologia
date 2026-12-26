@@ -116,3 +116,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S104 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S104.md` bind** (man, person, whole and part; *homo* from *humus*; who speaks). *claritas* brightness where *gloria* stands beside it, glory at John 17:5 · *vocabulum* term.
 - ⛔ **No square brackets of our own in the English** (supplied words stand plain): the page shows them raw. Only the markers have brackets.
+
+## After S105 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S105.md` bind** (two lives, two peoples, two powers; the orders of the Church). ***potestas* power** all through II.2-3, *auctoritas* authority (over the row above) · *praelati* those set over others (earthly), prelates (of the Church) · *instituere* institute · *patrocinium, obsequium* protection, service. Second witness: Ivo, *Sermo* II (10744, Latin). 426D (ibid.) is right after all. Markers CONFIRMED; 420C crux only.
