@@ -1029,6 +1029,13 @@
    "find": "CAP. VIII <hi>De hostibus",
    "replace": "CAP. VIII. <hi>De hostibus",
    "why": "[stints S131-S141] print has the stop"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0816C",
+   "find": "opera, qui non erunt",
+   "replace": "opera, quia non erunt",
+   "why": "[stint S142] g135 plain quia; qui does not construe"
   }
  ]
 }

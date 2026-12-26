@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S142, 90021, chunks 0064-0068. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in half-column crops, against our Latin; corners checked; eight lines enlarged.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (OCR only, at the doubtful places)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0814A",
+   "to": "0814D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0813",
+   "source": "g135 c0813.png",
+   "found": "cum for eum; diligat and postulavit wanting; In eos."
+  },
+  {
+   "from": "0815A",
+   "to": "0816D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0815",
+   "source": "g135 c0815.png",
+   "found": "0816C quia non erunt (ours qui)."
+  },
+  {
+   "from": "0817A",
+   "to": "0818D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0817",
+   "source": "g135 c0817.png",
+   "found": "No word differs."
+  },
+  {
+   "from": "0819A",
+   "to": "0820D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0819",
+   "source": "g135 c0819.png",
+   "found": "quanto ... quanto; longe; germinantur; querendum; head pointed wrongly."
+  },
+  {
+   "from": "0821A",
+   "to": "0822D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0821",
+   "source": "g135 c0821.png",
+   "found": "ad wanting before humilitatem; caecori; Sessis; dimissi; ut cum Dominus."
+  },
+  {
+   "from": "0823A",
+   "to": "0824D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0823",
+   "source": "g135 c0823.png",
+   "found": "forstitan; occurerunt; remisti; propinquaret."
+  },
+  {
+   "from": "0825A",
+   "to": "0826D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0825",
+   "source": "g135 c0825.png",
+   "found": "Medicat; Quid Jesum; locuvit; trabentes and irrataverunt as ours."
+  },
+  {
+   "from": "0827A",
+   "to": "0828B",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0827",
+   "source": "g135 c0827.png",
+   "found": "Occiderunt. Read to the end of Book IV."
+  }
+ ]
+}

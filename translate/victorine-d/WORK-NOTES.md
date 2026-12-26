@@ -73,3 +73,6 @@ I read the opening of 0046 and the open places: right. 0770C stays. 0768D *chari
 
 ## After S140, coordinator's rulings
 0789B: the print and Matt. 7:25 have *flumina*: patch, marker OUT, "the rivers come". 0793D: the print's *electus* answers *reprobis*: patch, "each elect man". 0797B stays. 0788B, 0787A: patch. 0792B: crux only. *retributio*: recompense.
+
+## After S142, coordinator's rulings (for H2)
+0825C *suscipientem* / *suspicientem* (Bede): stays. 0817B stays. 0821B, 0822C, 0826B: as S142 did. The Latin at 0816C is patched to *quia*.

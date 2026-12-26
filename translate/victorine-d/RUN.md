@@ -40,3 +40,4 @@
 - **S139 DONE** (.29M; 0048-0053; 5 `[cj:]`, 1 `[sic:]`). When patching: delete the two 0774D bracket rows (pen, not print). Witness for this text: 7351 (PL 40.1089-90), a list of variants. **S140, S141, S142 RUNNING: the last three.** Spending 9.4M.
 - **S140 DONE** (0054-0058; 1 `[cj:]` stays; 4 patches). **S141, S142 RUNNING.** Live 8970 corrected locally (cockcrow, 0730A): goes with the next deploy.
 - **S141 DONE** (.31M; 0059-0063; 4 `[cj:]`, 1 `[sic:]`). 18 patches of S131-S141 applied by the new `translate/victorine-bundle/word_patch.py` (each word at its own place), brackets at 0774D out, re-chunked, 69 chunks as before. **S142 RUNNING (the last). HARMONISE H1 (0000-0032) RUNNING; H2 (0033-0068) RUNNING** (`../victorine-d2/HARMONISE-BRIEF.md`). Spending 10.1M.
+- **S142 DONE: THE WHOLE BOOK IS TRANSLATED** (0064-0068; 2 `[cj:]`; 1 patch applied). 69 of 69 chunks, verifier OK. H1, H2 RUNNING.

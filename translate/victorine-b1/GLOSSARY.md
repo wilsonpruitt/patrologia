@@ -1004,3 +1004,16 @@ Counted in all 32 chunks. Names, one form each: the last table of `src/english/1
 **D. Editors' notes** (`[fn: n | …]`, Garzoni 5-53): all translated in `[nt: …]` before the stop, without the key; "book IV", "chapter 4" in full, never "chap." or "c."; titles in italics.
 
 **E. Markers on names.** A spelling of the same name, however odd: none. A corrupt form he never sets right: crux. The name of another known person or place: `[cj:]`. A fact of his that is wrong (a father, a year, a number): crux, never a marker.
+
+## R18. Settled by harmonise of D, part two, 2026-12-26 (90021 Richard, *Liber exceptionum*, part two). New or changed rows only; § R18 over § R17
+**Names with a meaning:** the table at the head of `src/english/90021/cruces.md` binds this part and later works that take the same name in the same sense. *Judaea* **Judea** (§ R15), never "Judaea".
+
+**H1. The words of allegory (Genesis to Kings; the whole part)**
+
+| Latin | English | limits |
+|---|---|---|
+| *significat · designat · exprimit · figurat · insinuat · innuit · repraesentat · praesignat* | signifies · designates · expresses · figures · intimates · hints · represents · signifies beforehand | one each, never exchanged; so in the closing sentence too |
+| *per X intelligitur, accipitur* · *typum gerere, tenere, exprimere* | by X is understood, is taken · bear, hold, express the type of | |
+| *X, qui interpretatur m* | X, who is interpreted *m* | never "as", "means" |
+| *Moralis sententia de · explicatio · expositio · moralitas de eodem* | A moral meaning of · explanation · exposition · reading of the same | |
+| *A igitur b, c d* (closing list) | "A, then, b, c d": image, comma, meaning; no verb unless he has *est* | |
