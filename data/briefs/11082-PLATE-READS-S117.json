@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S117, Victorine C5, De sacramentis, chunks 0164-0168. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176, by OCR at every marker site, by eye at most",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0593C",
+      "to": "0594D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0593",
+      "source": "b54 c0593.png read by eye in thirds of each column, corners and last lines",
+      "found": "From CAP. VI. Letter for letter. 594B 'ipsis' plain (1879 ipsi); 594C worn c in fecere; Virgil italic, source line roman. No foot note."
+    },
+    {
+      "from": "0595A",
+      "to": "0596D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0595",
+      "source": "b54 c0595.png read by eye in thirds of each column, corners and last lines",
+      "found": "Letter for letter. 595C 'populi salute', 596A 'coelo aperiri' plain. Foot note (6), key after aperiri, as our file."
+    },
+    {
+      "from": "0597A",
+      "to": "0598D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0597",
+      "source": "b54 c0597.png read by eye in thirds of each column, corners and last lines",
+      "found": "598D last line 'eum videre', ours cum; semicolon after mortuorum, ours colon. 597A Greek and 'chronous' both printed."
+    },
+    {
+      "from": "0599A",
+      "to": "0600D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0599",
+      "source": "b54 c0599.png read by eye in thirds of each column, corners and last lines",
+      "found": "Letter for letter. 599A damaged sort before iv; 600B no stop after timebit; 600C comma after Cogitationibus worn to a point; 600D 'Haec verba'."
+    },
+    {
+      "from": "0601A",
+      "to": "0602D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0601",
+      "source": "b54 c0601.png read by eye in thirds of each column, corners and last lines",
+      "found": "601A stray point after quo; 601B 'judicabunt' loosely set, ours in two words. 602A 'removeri', 602B 'non si', 602C 'nondum fuerat' plain."
+    },
+    {
+      "from": "0603A",
+      "to": "0604D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0603",
+      "source": "b54 c0603.png read by eye in thirds of each column, corners and last lines",
+      "found": "603A l of vel worn; 603D 'consil o' with a gap (1879 too); 604C 'incorruptio, inquit, corruptionem possidebit' plain; no stop after inimicos."
+    },
+    {
+      "from": "0605A",
+      "to": "0606D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0605",
+      "source": "b54 c0605.png read by eye in thirds of each column, corners and last lines",
+      "found": "605B 'sensualis' plain; 605C blot in 'in eo'; 606A head 'corvora'; 606D 'quartum corpus', 'In hac pondere' plain."
+    },
+    {
+      "from": "0607A",
+      "to": "0608D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0607",
+      "source": "b54 c0607.png read by eye in thirds of each column, corners and last lines",
+      "found": "607A 'hanc quippe ratione' plain; 607B blot in incorruptibilem; 608A 'judicatus' plain, the m of Impius clotted (1879 Impius)."
+    },
+    {
+      "from": "0609A",
+      "to": "0610A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0609",
+      "source": "b54 c0609.png read by eye in thirds of each column, corners and last lines",
+      "found": "Only to the rule before Part 18. Letter for letter. No foot note."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "_note": "Stint S118, Victorine C5, De sacramentis, chunks 0169-0172. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0609B",
+      "to": "0610D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0609",
+      "source": "b54 c0609.png read by eye in overlapping half-columns, corners, first and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at every marker site only",
+      "found": "Lower part of 609 and of 610, from the head of Part 18. zecunda and aqualiter in heads. No other difference. No foot note."
+    },
+    {
+      "from": "0611A",
+      "to": "0612D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0611",
+      "source": "b54 c0611.png read by eye in overlapping half-columns, corners, first and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at every marker site only",
+      "found": "Letter for letter. nec quodlibet, quod praestitit ei non praestetur, sine ut cognoscant, despiciunt plain. (Matth. xxv) with a worn t. No foot note."
+    },
+    {
+      "from": "0613A",
+      "to": "0614D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0613",
+      "source": "b54 c0613.png read by eye in overlapping half-columns, corners, first and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at every marker site only",
+      "found": "Letter for letter. responaeo worn. in hoc vita, sicuti aliquando, videbimus cum plain. After cupiebat (613C) a stop with a slight tail. No foot note."
+    },
+    {
+      "from": "0615A",
+      "to": "0616D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0615",
+      "source": "b54 c0615.png read by eye in overlapping half-columns, corners, first and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at every marker site only",
+      "found": "Letter for letter. cujus auditu, quantum me ea admonenti, eamve non possit, quare utique, possit dicere plain. No foot note."
+    },
+    {
+      "from": "0617A",
+      "to": "0618B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0617",
+      "source": "b54 c0617.png read by eye in overlapping half-columns, corners, first and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at every marker site only",
+      "found": "To the end of the work. eique worn; me mores and vocabimus plain, also in 1879. The parenthesis at 618B is in the text. No foot note; the prologue of De arca Noe morali follows below."
+    }
+  ]
+}

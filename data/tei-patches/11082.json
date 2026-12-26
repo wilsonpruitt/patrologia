@@ -1687,6 +1687,13 @@
    "find": "simile recitasse; flumina",
    "replace": "simile recitasse: flumina",
    "why": "S116 b54: colon (S116)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0613C",
+   "find": "videre cupiebat, Ea quippe",
+   "replace": "videre cupiebat. Ea quippe",
+   "why": "S118 b54 stop with a slight tail; 1879 full stop (S118)"
   }
  ]
 }
