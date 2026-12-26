@@ -1,5 +1,5 @@
 # RUN: tier D, first run (D1 11068 + D0 11101 + D2a 90021)
-**GO: Wilson 2026-12-26 ("Yes"): *De modo dicendi* and both halves of Richard's *Book of Selections*, Opus with Sonnet for setup, 9.5-12.5M tokens, STOP LINE 14M.** Nothing deployed or pushed without asking. Short report to Wilson after part one (D0). `PLAN.md` binds. Setup brief: `SETUP-BRIEF.md`. Stints from S120 (D0, F = `translate/victorine-d0/`) and S130 (D2a, F = `translate/victorine-d2/`). At most 3 agents at once.
+**GO: Wilson 2026-12-26 ("Yes"): *De modo dicendi* and both halves of Richard's *Book of Selections*, Opus with Sonnet for setup, 9.5-12.5M tokens, STOP LINE 15M (Wilson "Yes", 2026-12-26; was 14M).** Nothing deployed or pushed without asking. Short report to Wilson after part one (D0). `PLAN.md` binds. Setup brief: `SETUP-BRIEF.md`. Stints from S120 (D0, F = `translate/victorine-d0/`) and S130 (D2a, F = `translate/victorine-d2/`). At most 3 agents at once.
 
 ## Log and spending (agents, M tokens)
 | setup | stints | harmonise | blind | total |
