@@ -129,3 +129,12 @@ Wrong locators as printed, both in the census: 599A (Joan. IV) = John 14:21, the
 
 ## TERMS
 Tables above. ⚑ S118: *conflagratio* conflagration · *claritas* · *custodia* ward (S95 guard) · *seducere* seduce · *languores* languors. "Gehenna", "the Dialogues", Isa 66:24 with "shall" made to agree with S116.
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 4** (§ R16, markers, 1: the English has the true word): 594B *ipsis* · 596A *coelo* · 603D *consil o* · 607A *ratione*.
+- "Wish" for "will" where he only wishes, asks or means (§ R16 B): 597A, 603C.
+- First person "will", not "shall": 601A, 601D, 604C, 607D.
+- 594B *ipsis* and 596A *coelo* are true words, but neither has a place in its clause: out.
+- 597A: the gloss reworded and the marker moved to its own words. *existimo, existimemus* **suppose** (594D, 597A, 602D).
+- Kept though doubted: 598B, 602C, 606A, 606D (coordinator, after S117).

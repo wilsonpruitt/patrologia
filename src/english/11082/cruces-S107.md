@@ -151,3 +151,11 @@ Tables 2-3. **Compared with S106 (0099-0105 and its tables) at the end:** John 3
 ⚑ where a later stint may clash: *consignare* seal · *condonare* grant · *subintelligere* understand · *linire* anoint.
 
 **Coordinator, 2026-12-26:** 458A: both `[sic:]` taken out and the Latin restored (*glorificent*, *nuptias*): b54 has lost the ends of four lines, and our file fills in the other two; 1879 reset the broken forms.
+
+# HARMONISE R16 (H3, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for what is said here.
+- **Markers out, § R16 E 1:** 448D *formarent*, 451C *condemnatur*, 455B *quid*, 455B-C *vitae*, 459D *participerant*, 462B *quando*: bare endings and slips that give no other sense. Kept: 452B, 452D, 454A, 455B *agnitionem*, 462A.
+- **"Wish"** where *velle* is only a manner of saying: 448B (twice), 451B, 453C (*Quare ita dicere voluit; Vis nosse*), 454B. "One who wills to believe" (453C) stays: the will is argued · 456B *credere nolentes* "unwilling to believe" · 455D *promerendam* "to be merited" · 459D *omnes unctionem accipere debuerunt* "it was right that all should receive" · 453A "my Father".
+- **450B-C** *sine periculo salutis non contemnebatur*, three times: "was **not held in contempt without danger** to salvation": the old order ("was not without danger ... held in contempt") could be heard as "was in no danger".
+- **458C** *persona* ablative: "whether it is from a Catholic, or from a heretic, ... from a person of whatever condition, age, or sex, that he has received it".
+- **Reordered or reworded:** 451B "that he could have heard and known it, and ought to have" · 451D "because there it was the sacrament alone" · 456C "who, it is established, through another's sin have been alienated from God".

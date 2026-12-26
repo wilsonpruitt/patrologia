@@ -7,10 +7,10 @@ b54 = the 1854 printing, the control. "1879" = u176, by eye in strips at the mar
 ## 1. Heads (S119 takes the lists from these)
 | place | English |
 |---|---|
-| VI (S102 owns it) | That the Word with flesh assumed a rational soul; and what that soul was in wisdom and virtue and justice and goodness and merit. |
+| VI (S102 owns it) | That the Word with flesh assumed a rational soul; and of what kind that soul was in wisdom and virtue and justice and goodness and merit. |
 | VII | On the flesh which the Word assumed, of what kind it was according to passibility; and sense and affection. (the list has commas) |
 | VIII | How that which is written is to be understood: « He was conceived of the Holy Spirit. » (list: *est* for *sit*) |
-| IX | On the union of the word, the soul, and the flesh. (list: *Verbi et animae et carnis*) |
+| IX | On the union of the Word, the soul, and the flesh. (list: *Verbi et animae et carnis*) |
 | X | On the separation of the soul and the flesh in Christ. |
 
 ## 2. God, man, person (ch. IX; S104 goes on with it)
@@ -125,3 +125,12 @@ Tables 2-4. ⚑ to be looked at: head VI (S102) has "what that soul was" for *qu
 Taken over from it: head VI word for word; *Christus homo* "the man Christ"; 394B "he who took up and what he took up should be one person in the Trinity. For when man was assumed, no quaternity was made, but the Trinity abode" (as 380C). The same already: working, Godhead, condescension, beholden, "from the time when", "in that", pass one's life, dispensation, capability not met. Left standing: *qualis* and *concedere*, under TERMS.
 
 **Coordinator, 2026-12-26:** 393D made `[cj:]` *uteretur* / *ureretur*: Hugh's own 11085 and Werner have it, and *obumbravit* (shade against burning) needs it.
+
+# HARMONISE R16 (H3, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for what is said here.
+- **Head IX** (0086): "On the union of the **Word**, the soul, and the flesh". *verbum*, small in the print, is "the Word" wherever the Son is meant (0083, 0084, 0086; also 0088, 0090): § R16 E.
+- **Markers out, § R16 E 1:** 388B *irc*, 389B *perfeetum*, 390A *sci licet*, 398D *Chistus* (non-words, a word parted), 396D *Vera*, 400B *mercenarii* (one wrong letter or ending; no other reading is possible). Kept: 390B, 393D, 399A `[var:]` (Ambrose argues from *creavit*).
+- ***mirabilia* wonderful things** (393B) · Rom 8:1 "There is now nothing of damnation" (391C).
+- **Sense mended. 392C** *Sed quomodo carnem ministrare potuit non caro? aut non carnem gignere caro?* was "or flesh not beget flesh?": the two halves answer each other, *non caro* and *non carnem* are both "that which is not flesh". Now "or flesh beget that which is not flesh?" The live 11085 (0005) has the old wording: for Wilson's list.
+- 389D *Primus homo ... talis esse debuit*: "it was right that the first man ... should be such" (a past that was done) · 393B *de quo etiam solo*: "from this alone".
+- **Reordered or reworded:** 388C-D "as if he would not have been worthy, even without having worked" · 398A "because man who was God, and God who was man, was one" · 399A "the Father" · 399C "and other things are brought forward" · **400C** *Dereliquit illis*: "To them it forsook" could not be read; now "As regards them it forsook it, but the humanity itself it did not forsake. As regards them it forsook it, but as regards itself it did not forsake it."

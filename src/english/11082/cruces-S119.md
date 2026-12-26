@@ -61,3 +61,9 @@ The two lists of parts take the words of the part heads, "of" for "on" after "tr
 
 ## TERMS
 *studium* eagerness (here only) ⚑ · *dictare, dictamen* dictate, composition · *clausula* section · *constitutio* constitution · *distinctio* division (of the Prologue) ⚑ · *series* series · *incisio* break · *instrumentum* instrument · *intendere* attention ⚑ · *mappula* little napkin (0101: "a certain little napkin") · *fimbriae* borders.
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English, preface, prologue of Book II, lists and tables. Two items follow a head that H3 changed: II.1.VI "of what kind that soul was", II.8.IX "What kind of change". Nothing else changed. `tables.py`: 505 items, 402 agree, 103 known differences of the print, 0 to look at.
+- Crux 9, *digno sanctis*: the English on disk has "worthy of holy things", not "worthy of the saints" as the crux says. It stays: the sentence sets the "higher sacraments of faith" against the "lesser instruments", things against things.
+- The three markers (13-15) stay: each printed word is a true word and turns the sense about.
+- II.12.V *Quod votum* "What vow" and I.7.XIII *Quod justitiae sit mensura* stand as printed and rendered.

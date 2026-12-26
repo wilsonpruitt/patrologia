@@ -143,3 +143,13 @@ John 20:23 *retenta erunt* · Isa 58:9 with 65:24 in his own words · 1 Cor 11:2
 ## TERMS
 As the tables, and: *improperium* reproach · *assertio* assertion · *contemptor* contemner · *torpor* torpor · *infidelitas* unbelief · *ruina* downfall (S114) · *perfunctorie* as a mere form · *praesidium* safeguard · *interpellare* appeal to · *intercessor · mediator · auxiliator* intercessor · mediator · helper · *condire* season · *elatio, tumor* elation, swelling · *contumax, contumacia · obstinatus* stubborn, stubbornness · in his obstinacy · *miseratio* compassion · *alludere* play with · *demulcere* soothe · *propitius* propitious · *acervus · pretium* heap · price · *curiositas* curiosity · *pulsare* strike · *plectere* punish · *litterator* man of letters · *ingratus, ingratitudo* ungrateful, ingratitude · *commutatio* exchange · *liquor* liquid · *fama* good repute · *scapulae* shoulders · *conversa* converse · *sceleris reatus* the guilt of a wicked deed.
 **Compared with S114 at the end:** heads, John 20:23, Ps 31:5, "In whatsoever hour", pardon, condign, be moved by compunction, strait of necessity, reproach: the same. ⚑ *remunerari*, *mereri* (S114 "merit"; here "deserve to be absolved", as live 11540).
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 6** (§ R16, markers, 1: the English has the true word): 570D *uti nam* · 573A *convenientibus* · 573A *castita* · 573B *his* · 574C *judicia* · 574C *peccati*.
+- "Wish" for "will" where he only wishes, asks or means (§ R16 B): 571A, 571A, 571A, 571A, 571B, 571B, 576C.
+- Reordered or reworded, so that it can be followed; the sense is the same: 567D.
+- "mayest", not "mayst": 4 places.
+- 571A-B *scire, audire volunt*: "wish"; but *verum esse volunt hoc quod ipsi volunt* and *vel sicut volunt* keep "will", because there the will is weighed.
+- 566B *mirabilia* **wonderful things**, twice, over the row above. 575D *neque mereris ut*: "deserve", before a clause of what is said to him.
+- 573B *his* for *bis* is a true word, but cannot be construed beside *homicidium*: out.

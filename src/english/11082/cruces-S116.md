@@ -120,3 +120,10 @@ Wrong locators as printed, both in the census: 579D (Psalm. CXXVIII) = Ps 138:16
 
 ## TERMS
 Tables 2 and 3. ⚑ *inferi* "those below" · *ergastulum* dungeon · *conscientia futurae damnationis* consciousness (S91), else conscience · *flagitium · facinus · scelus* outrage · misdeed · wicked deed · *delectatio* delight · *secundum veniam* by way of pardon (0123, 0124) · *articulus tentationis* strait of temptation (S98) · *necessitudines* kindred · *vincere* conquer, of vices · *velle* "hold", of a party (593A; R13).
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 2** (§ R16, markers, 1: the English has the true word): 582B *temperaliter* · 586D *multi*.
+- **587A *idem Paulus tenebras appellasse ostenditur*: "the same Paul" was wrong. *idem* is the object: "that same thing Paul is shown to have called darknesses".**
+- 588C, 589C: two glosses reworded so that they can stand in the sentence; at 589C the marker moved to *in percipiendo*.
+- 581A *ut remuneretur* recompensed; 586D *praedestinati* predestined.

@@ -119,3 +119,11 @@ Mark 4:24 *in eadem* added · Luke 6:28, Matt 5:44 *inimicis vestris* · John 17
 ## TERMS
 *conflagratio* conflagration · *innovatio, innovare* renewing, renew · *tribula* threshing sledge · *eliquare* clarify · *exterminare* exterminate · *vicissitudo mali* the return of evil (S116) · *stuprum* debauchery · *hostis* foe · *aerius* aerial · *cassari* be annulled · *compati* have compassion · *deformitas (leprae)* disfigurement · *majores* forebears · *ambire ad* canvass for · *deferre* confer · *fastidium* distaste · *fatigatio* weariness · *offensio* offense · *compago* framework · *peritus, peritia* skilled, skill · *expertus, experiens* who has experienced, who experiences.
 **Compared with S116 and with S117's chunks** (its cruces not yet on disk): 610D-611A worded as 593B-C, the change of print shown; 612B as 599D-600A; "will see him whom they pierced", "clean of heart", "conflagration", "Son of man": the same. ⚑ *visio*: S117 "sight", here "vision".
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 3** (§ R16, markers, 1: the English has the true word): 614A *cum* · 615A *auditu* · 618B *me mores*.
+- First person "will", not "shall": 615B, 616C, 618B.
+- 614A *cum* for *eum*, 615A *auditu* for *audit*, 618B *me mores*: out.
+- 611A, 615C: the markers moved to their own words, the glosses fitted to the sentence.
+- First person "will", in the last sentence too: "There we will call [cj] and we will see; we will see and we will love; we will love and we will praise. Behold what will be in the end without end." "Shall" stays in Scripture (1 John 3:2).

@@ -150,3 +150,10 @@ Rev 19:8 shorter · Ps 118:104, Acts 1:1, 1 Cor 7:25, Matt 19:12, Ps 21:23, Ps 6
 
 ## TERMS
 Tables 2-4. **Compared with S105 at the end and brought into line with it:** *lector* reader · *energumenus* energumen · *summi sacerdotes* high priests · *Vetus Instrumentum* Old Testament · *corporalis palla* cloth of the corporal · *orarium* italic · primicerius, treasurer, doorkeeper, cup, paten the same from the start. No clash left. ⚑ *vox* voice (S107: Part 6 goes on) · ⚑ *exhibere* perform, beside S108 "offer, show" · *munus* "gift" 442C, of our devotion; "present" 432A.
+
+# HARMONISE R16 (H3, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for what is said here.
+- **Markers out, § R16 E 1:** 435B *inter textam*, 438C *Archiespiscopi*, 439B *quodammode*, 442D *si*, 443A *quaudo*, 443C *ubemur*. **441C** *Scriptura figuratur* (was `[cj:]`): only the capital is wrong, and the capital is the editor's. The English now has "by which the writing is traced". Kept: 431D (still the weakest), 441A, 442B, 447B, and the two `[var:]`.
+- 446A *jussit* **bade**, *praecepit* commanded, both times · "mayest" (436A, 436B) · *sociantur* "are joined in fellowship" (437B) · 432A *volunt* "wish".
+- 443B *ipsum est Verbum Dei*: "word", small, as six times in the same argument.
+- **Reordered or reworded:** 436D "and, as one of those who are about to go in to the holy place, let him voluntarily take up the bulwark of chastity for covering the private parts" · 439A "and so are the things which are considered about the orders".

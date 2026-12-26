@@ -137,3 +137,17 @@ Exod 32:32 *Si non dimittis eis hanc noxam, dele me de libro* (Vulg. *aut si non
 
 # TERMS
 As table 2. ⚑ *electio, eligere* "choice, choose" against S94 "election" (of God's or the will's turning) · ⚑ *signare* "signify" at 545A, 549B · ⚑ *species* "kinds".
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 8** (§ R16, markers, 1: the English has the true word): 538D *huod* · 543A *essse* · 543A *interum* · 545A *Augustinus* · 546D *perfecto* · 549A *ego* · 549B *seivit* · 550B *erat*.
+- "Wish" for "will" where he only wishes, asks or means (§ R16 B): 539C.
+- First person "will", not "shall": 542A, 542B.
+- Reordered or reworded, so that it can be followed; the sense is the same: 545A, 546A, 549B.
+- *praecipere* command: 537D, 548A.
+- 538D: the marker moved to its own words (*possidere vellent*).
+- 539C *Vis mereri Deum, fac*: a question and its answer (§ R16 B): one question mark more than the Latin.
+- 546A *quia illud diligit bene facit*: as printed the clause has no sense in English. *illud* is taken as *ille*, beside *iste*: "that man ... this man". Crux only, a wrong ending.
+- 549B *Usque adeo prorsus omnia*: the verb *cooperantur*, which Augustine lets be understood from the verse, is given: "do all things whatsoever so work".
+- 550B *erat* for *erant*: a bare ending, three plurals beside it: out.
+- *praedestinati* **predestined**, eight places; 547D the verse of Rom. 5:5 and 546C that of Exod. 20:17 as § R16 D.

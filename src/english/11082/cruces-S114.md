@@ -146,3 +146,13 @@ Matt 9:2 and Mark 2:5 *Confide* left out · Matt 9:6 *Surge et ambula* (9:5) · 
 
 ## TERMS
 As the tables, and: *auctoritas* authority · *umbra* shadow · *praevaricatio* transgression · *confabulari* talk together · *familiaris* familiar · *latebrae* hiding places · *intorquere* twist · *coaequales* equals · *lepra* leprosy · *arbitrium* (of the priest) judgment · *torpor* torpor · *arctare* press hard · *maceratio carnis* wearing down of the flesh · *occasio* pretext (occasion, 561D) · *attractus* drawing · *prolatio* utterance · *satagere* busy oneself · *astruere* maintain · *scrupulus* scruple · *arrha* earnest · *resipiscere* come to one's senses · *dilectio, diligere · amor, amare · charitas* as § A; 562D-563A has all three · *fenerator* moneylender · *indicium* token · *officiosus, sedulus, devotus* dutiful, assiduous, devoted · *singularis* individual ⚑ (S91 "singularly").
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 6** (§ R16, markers, 1: the English has the true word): 554C *ad veritatem confessionem* · 556B *tribuant* · 561A *impedire* · 562A *ipseo* · 562C *aqualis* · 562D *habeatnr*.
+- "Wish" for "will" where he only wishes, asks or means (§ R16 B): 559B, 560B, 561D, 563C.
+- First person "will", not "shall": 555C.
+- Reordered or reworded, so that it can be followed; the sense is the same: 555D, 564B.
+- *remunerari* **recompensed**, thirteen places in 561D-562A, over table 3. *mereri* is "deserve" only at 555D-556A (a bad priest, or none).
+- 563A: the marker moved to its own words (*ei Deo*, "by God").
+- 564B *Mala voluit Deus hic judicari*: "Evil works God willed to be judged"; "The evil God willed" could be misheard.

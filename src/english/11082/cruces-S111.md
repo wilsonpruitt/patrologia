@@ -164,3 +164,11 @@ Gen 2:24 *Quamobrem*, *matrem suam*; *Erunt duo in carne una* · Lev 18:7 *Turpi
 
 ## TERMS
 Tables 2-4. ⚑ where it may clash: *commutatio* exchange and *recompensatio* compensation (S112 begins inside this argument) · *germanitas* kinship · *genus* descent · *dolus* deceit · *testificatio* testifying · *spondere* pledge (S109 "engage").
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 5** (§ R16, markers, 1: the English has the true word): 512C *siquiden* · 513D *ae aradibus* · 514D *occulata* · 516B *Cartalitano* · 518B *mucltetur*.
+- "Wish" for "will" where he only wishes, asks or means (§ R16 B): 519D, 522A, 522A, 522B.
+- Reordered or reworded, so that it can be followed; the sense is the same: 509C, 509C, 509D, 515B.
+- 515B *Sed quod adhuc*: the *quod* clause has no main verb; "But this was because".
+- 522A-B *si auctoritatem vis, si ... proferre voluero, vis scire*: "wish".

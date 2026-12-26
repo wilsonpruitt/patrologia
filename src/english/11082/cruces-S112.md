@@ -116,3 +116,11 @@ Matt 22:37 heart, soul, mind: his order heart, mind, soul · Prov 5:9 *Ne des*: 
 
 ## TERMS
 Tables 1-5. ⚑ *metuere* fear (R14 dread) · *acidia* sloth beside *tristitia* sadness · *pro* in place of · *servus* servant (S65, S111 slave, of condition) · *praecipere* instruct (to a person), make a precept.
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 5** (§ R16, markers, 1: the English has the true word): 524B *potest* · 524D *ei* · 525B *quantun* · 526A *concuicatur* · 526B *blandem*.
+- "Wish" for "will" where he only wishes, asks or means (§ R16 B): 528B, 532D, 533D, 534B.
+- First person "will", not "shall": 528D.
+- 530B: the English now runs "and that dowries ... are empty", so that the gloss can stand for the words before it.
+- 527A *remuneratur* recompensed; 527B *meretur* merits (what is earned is mercy).

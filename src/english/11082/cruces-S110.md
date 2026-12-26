@@ -129,3 +129,13 @@ None wrong. (Matth. V) 506C is 5:32; (Luc. XIV; Matth. X) 508A is Luke 14:26 wit
 ## TERMS
 Tables 2 and 3. ⚑ where it may clash: *solvere* dissolve / loose · *confoederatio* covenant · *turpitudo* ugliness · *fictus* feigned · *infra* within.
 Live 11091 (0051) words Innocent's decree a little otherwise; its Latin differs.
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 2** (§ R16, markers, 1: the English has the true word): 496C *habueru* · 509A *adulterius*.
+- "Wish" for "will" where he only wishes, asks or means (§ R16 B): 501D.
+- Reordered or reworded, so that it can be followed; the sense is the same: 497A, 507A, 508C.
+- 501C *capere*: "grasp" (Matt. 19:12, § R16 D), in the verse and in the tempted man's answer to it.
+- 502C: *Si quis autem ... intelligat* and *Si quis igitur ... existimet* are one protasis, begun twice (table 4): the stop between them is a semicolon in English. 506B: the stop before *Qui hoc scilicet putant* likewise.
+- 508C *debitum suum perdidit*: now says what is lost, "what was due to himself", as the crux above explains it.
+- 503A *quae manifeste falsa sunt*: left as printed, crux only.

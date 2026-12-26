@@ -138,3 +138,14 @@ Gen 2:24 *Propter hoc* (so Eph 5:31) for *Quam ob rem*, and *matrem suam* · Joh
 
 ## TERMS
 Tables 2 and 3. ⚑ where it may clash: *sancire* sanction · *sociare* join in fellowship · *spondere* engage · *stips* allowance · *providentia* provision · *obnoxius* liable · *verenda* shameful things · *officium* office in Augustine's saying.
+
+# HARMONISE R16 (H4, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand but for what is named here and in § R16 of the GLOSSARY.
+- **Markers out, 6** (§ R16, markers, 1: the English has the true word): 481C *aut* · 482C *uqa* · 483B *Ilas* · 483C *constans est coeperit* · 485C *mutua societatis* · 490C *judici*.
+- "Wish" for "will" where he only wishes, asks or means (§ R16 B): 485C, 488B, 492A, 492D.
+- First person "will", not "shall": 491C, 492C.
+- Reordered or reworded, so that it can be followed; the sense is the same: 480C, 486B, 487A, 487A, 488B, 489C.
+- 481C *aut* and 490C *judici* are true words, but neither can be construed: no reader of the English could take them otherwise.
+- 486D *super eam feminam potestatem habere*: "power" (§ R16 A), over the row of the cruces above.
+- 493A the full stop before *Cum idcirco* made a semicolon: the *cum* clause has no other main verb.
+- 486B *futurum esse debuit*: "was to be", of a thing arranged (§ R16).

@@ -125,3 +125,12 @@ Matt 27:50 as above · John 10:18 shortened · John 17: *et mundus credat*, *Sed
 
 ## TERMS that may clash ⚑
 *claritas* **brightness**, John 17:22, 24, beside *gloria* glory in one sentence (S103 has "glory" for *claritate* in John 17:5, 396A) · *vocabulum* term (S94 "title") · *moles* bulk (S93) · *habitatio* habitation, *inhabitatio* indwelling (live 11091) · *sociari* be bound in fellowship.
+
+# HARMONISE R16 (H3, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for what is said here.
+- **"The Word"** for *verbum* of the Son, 0088 and 0090. 412C *per Verbum eorum*: "through their **word**" (the preaching of the apostles; the capital is the print's).
+- **Markers out, § R16 E 1:** 402C *tote*, 403A *dividia*, 404C *babuisse*, 405B *unus et*, 405D *eum*, 409B *componuntnr*, 411C *et est*: non-words, or a slip that gives no other sense. **409A** *nomen totius partis communicare* (was `[cj:]`): a bare ending, *partis* for *partes*, and "the whole part" is nothing. The English now has the true word: "the parts cannot share the name of the whole". Kept: 404B, 408B, 409C, 410C, 413C.
+- **Our own brackets taken away:** 402A "or, if Christ is said", 413A "or whether", 414D "how much more excellently is God".
+- *moderabatur* **guided** (404D) · 1 Cor 2:15 "and **he himself** is judged by no one" (405D) · *sociari* **be joined in fellowship** (409B, 410B, 412C).
+- **414A** *Pater noster qui est in coelis*: "Our Father who **art** in heaven": *est* for *es*, a bare ending beside *qui es ubique* in the same sentence.
+- **Reordered or reworded:** 403D "But when man is called man, and the person is called man, it is said on account of the whole man" · 410B "yet most truly it is this alone which, when it is joined to that in fellowship, works well or ill, and this alone which, when it is separated from that, is recompensed" · 411A "and it is that very same person which it was before" · 412C "so that through that which, taken from what is ours, he had made one with himself he might unite us to himself".

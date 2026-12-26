@@ -925,3 +925,32 @@ By this rule H1 took out 27 of 62. **H2 has 32 `[sic:]`, H3 43, H4 46: most fall
 | *deserere* without object (207C) | give way | crux |
 | *de quibus (scriptura facta est)* | about which | "of which" would be heard of the stuff it is made of |
 | *debuit, debuerunt* of what was done or arranged | it was right that; was to | 188C, 194B, 201B, 202C, 243D, 253A |
+
+**H3 (0077-0117)**
+
+| Latin | English | limits |
+|---|---|---|
+| *verbum*, small in the print, of the Son | the Word | 388D-411D; of the apostles' preaching, the readings, and the word that sanctifies: "word", also where the print has a capital (412C, 424B, 443B) |
+| *sociare, sociari* | join, be joined in fellowship | not "bind" (382C, 409B, 410B, 412C, 437B); with S109 |
+| *qualis* in heads | of what kind; what kind of | II.1.VI, II.8.IX |
+| *fovere* | foster | never "cherish", which is *diligere* (467C) |
+| *moderari* | guide | 404D; "moderate" of a man's own deeds, 436B |
+| *volunt* of an opinion | wish | 422D, 423B; added to list B: 432A, 453C *Vis nosse* |
+| *credere nolentes* | unwilling to believe | 456B |
+| *debuit* of what was done | it was right that | 389D, 459D |
+| *Pater noster qui est in coelis* (414A) | Our Father who art in heaven | *est* for *es* |
+| *sine periculo non contemnebatur* | was not held in contempt without danger | 450B-C, the order; "not without danger held in contempt" can be heard the wrong way |
+
+**H4 (0118-0172; 0000-0002, 0074-0076)**
+
+| Latin | English | limits |
+|---|---|---|
+| *capere (verbum)* | grasp | Matt. 19:12 and what the tempted man says after it, 501C |
+| *si vis, si volueris* before hearing, having an authority, being secure, making God better | if thou wishest | added to list B: 492A, 492D, 501D, 522B, 528B, 532D, 533D, 534B, 554-561, 576C, 603C. "Will" stays of vows, of continence, of merit (561D "if thou willest to have great merit"), of God |
+| *mereri* before *ut* or an infinitive | deserve | 506B, 555D-556A, 565C-D, 568D, 575D, 578B, 593A; *promereri* (594C, Virgil) deserve well of |
+| *debitum suum perdere* | lose what is due to him | 508C; "his own debt" says the reverse of what is meant |
+| *remunerari* | recompense, be recompensed | 561D-562A too (S114 "be rewarded") |
+| *idem* (neuter) with a name beside it | that same thing | 587A; never "the same Paul" there |
+| *mala* as object before *Deus* | evil works, evil things | 564B; "the evil God" could be misheard |
+| *existimare* | suppose | 594D, 597A, 602D done |
+| *digno sanctis* (364A) | worthy of holy things | crux |

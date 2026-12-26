@@ -13,7 +13,7 @@ b54 = the 1854 printing, the control. "1879" = u176, looked at in strips at ever
 | III | *How the Son alone took up flesh.* |
 | IV | *On the distinction of the three persons in the one Godhead.* |
 | V | *That the Word assumed flesh with punishment without fault; with mortality without iniquity.* |
-| VI (S103 repeats it with "(cont.)") | *That the Word with flesh assumed a rational soul; and what that soul was in wisdom and virtue and justice and goodness and merit.* |
+| VI (S103 repeats it with "(cont.)") | *That the Word with flesh assumed a rational soul; and of what kind that soul was in wisdom and virtue and justice and goodness and merit.* |
 
 ## 2. The Incarnation
 | Latin | English | limits |
@@ -124,3 +124,10 @@ John 5:19 *omnia quae facit Pater*, *quaecunque facit Pater* for *quaecumque ill
 Tables 2-3. ⚑ where S103, S104 may clash: *Deus homo* God-man, *Christus homo* the man Christ, *proficere* advance, *per gratiam* through grace, *obnoxius* beholden, *enliven / quicken*.
 
 **Coordinator, 2026-12-26:** 381B *gratiae aequale*: marker taken out, crux only (Werner has it too: the text Hugh gave, not the print). *concedere* grant (385D).
+
+# HARMONISE R16 (H3, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for what is said here.
+- **Head VI** (0082, 0083): "and **of what kind** that soul was in wisdom ..." (*qualis*, as head VII and § R16).
+- **Markers out, § R16 E 1:** 374D *duerum*, 377A *tamem*: non-words. Kept: 378A, 379D, 383A.
+- *sociari* **be joined in fellowship** (382C; *sociare* S109, § R16) · "mayest" (378D, twice).
+- **Reordered or reworded:** 374B-C "since the working would not be demonstrated to be the same, by the very fact that the relation would be proved not to have been made to the same one on both sides" (*in eo ipso ... quod*) · 377D "in the way that three men are one nature" · 380D "and **this** the only-begotten" · 382A "Now **as to how** Levi ... was tithed, and Christ ... was not tithed, they think that no other cause can be found" · 387B "showed to human cognition, through certain advances of revelation, more and more as it behooved, that he had what he himself had full and perfect from the beginning".

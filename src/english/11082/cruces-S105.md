@@ -119,3 +119,11 @@ Heb 7:19 *neminem ad perfectum duxit* · Prov 3:16 *longaevitas vitae* · Ps 132
 
 ## TERMS
 Tables 2-4. ⚑ where a later stint may clash: *potestas* power (S106: 432D *jus aut potestatem*; Part 4 on the vestments) · *praelatus* · *obsequium* obedient service · *manus impositio* the laying on of the hand (S107, II.7) · *pudicus* decent · *unctio* anointing · *lector* reader.
+
+# HARMONISE R16 (H3, 2026-12-26): over what stands above
+Read again whole, Latin beside English. The tables above stand, but for what is said here.
+- **Markers out, § R16 E 1:** 418B *uuo*, 419A *comversatione*, 422D *Quidem* (*volunt* has no other subject), 423C *cousuevit*, 427A *Aaram*, 427C *hic est*, 429A *compassiones*, 429D *et proprium sanguinem* (a lost *per*, so Ivo). Kept: 424A, 425A, 429D *arca*.
+- *merere* before an infinitive **deserve** (416D, 426A) · *volunt* of an opinion **wish** (422D, 423B) · *jussi* **bidden** (426C, *praecepit* near it), *cum jussione* "at the bidding" (431B) · Rom 8:9 "He who **does not have** the Spirit of Christ" (416B) · 1 Cor 2:15 "he himself" (418C) · *Verbum Dei, Verbum facere* of readers: "word", small (424B).
+- **420C** *nunquam ita ... elongari posse, quando si ratio postulaverit*: the "when" could not be followed. *quando* is taken as giving the reason: "can never be so removed from the royal power, **since**, if reason and necessity have demanded it, both the power itself owes them patronage". *quin* remains likely. ⚑
+- **Reordered or reworded:** 418A "But in order that in each life justice may be kept" · 420A "and can grant in it only that which they possess" · 422C "This we read also in the New Testament, in the Acts of the apostles, that those Nazarites Priscilla and Aquila first did, and Paul the apostle also" · 423D "all of which the Lord Jesus Christ ... showed in himself".
+- Stops put in: 419A after "precepts", 431B after "treasurer".
