@@ -1,0 +1,73 @@
+{
+ "_note": "Stint S149, 90031, chunks 0033-0038. a54 (1854) is the control; pages read by eye in half-columns, word by word against our Latin, corners checked. g79 not read through: its OCR compared at the doubtful places, sheet 571 also seen.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d3/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d3/g79 (1879), OCR at the doubtful places; c0571 by eye at low size",
+ "page_map": "translate/victorine-d3/SETUP.md",
+ "reads": [
+  {
+   "from": "0559B",
+   "to": "0560D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0559",
+   "source": "a54 c0559.png",
+   "found": "0560C 'suis extrinsecus occasio'; foris belongs with viam aperiendo by the sense (0560B). Reader B's three patches of the sheet seen and right. Foot: nothing."
+  },
+  {
+   "from": "0561A",
+   "to": "0562D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0561",
+   "source": "a54 c0561.png",
+   "found": "No difference. 0561A 'Unum est illud', both prints. Foot: nothing."
+  },
+  {
+   "from": "0563A",
+   "to": "0564D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0563",
+   "source": "a54 c0563.png",
+   "found": "No difference. 0564A 'ut non dicam semper non'. Foot: nothing."
+  },
+  {
+   "from": "0565A",
+   "to": "0566D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0565",
+   "source": "a54 c0565.png",
+   "found": "0565A 'spir ali', two letters gone: spiritali. 0566B juste. 0566C 'justitiam; secunda' (ours a comma). Foot: nothing."
+  },
+  {
+   "from": "0567A",
+   "to": "0568D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0567",
+   "source": "a54 c0567.png",
+   "found": "0567A menti, 0568A excessus, 0568B 'seorsum, depascitur simul': as ours, both prints. 0567D commune (worn c). Foot: nothing."
+  },
+  {
+   "from": "0569A",
+   "to": "0570D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0569",
+   "source": "a54 c0569.png",
+   "found": "0569B (Luc. II), 0570C visa, as ours. Foot: nothing."
+  },
+  {
+   "from": "0571A",
+   "to": "0572A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0571",
+   "source": "a54 c0571.png",
+   "found": "0571C caliditatis, 0571D aperimur, both prints; the doubled words of 0571D stand once in the print. Read to the end of TIT. CLXXIII. Foot: nothing."
+  }
+ ]
+}

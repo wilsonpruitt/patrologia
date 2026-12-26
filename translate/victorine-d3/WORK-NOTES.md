@@ -39,3 +39,6 @@ I read every marker in its place, TIT. CXXXIX and the opening of TIT. CLVIII: ri
 
 ## After S150, coordinator's rulings
 I read TIT. CLXXVII and CLXXVIII and every marker: right, no negative lost. Its tables bind. All five markers stay. 0585A with its *non*, "The heart is a pot" (0586A), *licita* (0585D): as it did, crux only. "hale, healthy, sickly, sick": YES.
+
+## After S149, coordinator's rulings
+I read TIT. CLXXIII to 0568C and the marker: right, no negative lost; the eleven fires are told apart cleanly. Its tables bind. *depasci* "eat away" in the fire title; "distinguish" in CLXIX; *opifex* "workman" there; "fairness of the flesh": YES. The marker 0571C stays. All five cruces: crux only.
