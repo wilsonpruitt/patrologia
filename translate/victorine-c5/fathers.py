@@ -1,9 +1,8 @@
 # FATHERS.tsv: stretches shared with the Fathers (Augustine first): where each begins and ends in our text, and every place our Latin differs from the source. By chunk.
-import re,json,collections,pickle,sys,difflib
+import re,json,collections,sys,difflib
 sys.path.insert(0,'/Users/wilsonpruitt/patrologia/translate/victorine-c5')
 from lib import *
-SC='/private/tmp/claude-501/s/826141793762/scratchpad/c5q/'
-A,cm=pickle.load(open(SC+'A_cm.pkl','rb')); rows=pickle.load(open(SC+'shared_rows.pkl','rb')); TT=json.load(open(SC+'titles.json'))
+A=tei_tokens(SD+'patched.xml'); cm=chunk_map(A); rows=json.load(open(SD+'shared-rows.json')); TT=json.load(open(SD+'titles.json'))
 FA=re.compile(r'^(Augustinus|Gregorius I:|Isidorus Hispalensis|Ambrosius|Hieronymus|Beda|Eugyppius|Alcuinus|Hilarius|Gennadius|Leo I|Cassiodorus|Fulgentius|Julianus Toletanus|Hildefonsus|Cyprianus|Origenes|Joannes Chrysostomus|Prosper|Boethius|Paterius|Primasius|Rabanus|Auctor incertus \((Augustinus|Beda|Ambrosius|Hieronymus|Gregorius|Isidorus|Alcuinus))')
 PRI=[('II.1',77,91),('II.6',104,110),('II.11',119,132),('II.16-18',158,172)]
 def pri(ch):

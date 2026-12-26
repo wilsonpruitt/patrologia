@@ -1,11 +1,10 @@
 # CENSUS-SHARED.tsv (priority groups), CENSUS-SHARED-OTHERS.tsv (everything else, per work), from sweep-data/shared-raw.jsonl.
 # Runs are merged into stretches (small gaps of <=12 words each side); runs that are Scripture only are left out.
-import json,re,collections,pickle,sys,difflib
+import json,re,collections,sys,difflib
 sys.path.insert(0,'/Users/wilsonpruitt/patrologia/translate/victorine-c5')
 from lib import *
-SC='/private/tmp/claude-501/s/826141793762/scratchpad/c5q/'
-A,cm=pickle.load(open(SC+'A_cm.pkl','rb'))
-TT=json.load(open(SC+'titles.json'))
+A=tei_tokens(SD+'patched.xml'); cm=chunk_map(A)
+TT=json.load(open(SD+'titles.json'))
 # Vulgate 6-gram coverage of our tokens
 VG=set()
 for l in open(ROOT+'sources/vulgate/clementine-flat.txt',encoding='utf-8'):
@@ -57,7 +56,7 @@ for idno,rs in runs.items():
         if sc>=0.85: continue
         rows.append(dict(grp=grp,idno=idno,i0=c['i0'],i1=c['i1'],j0=c['j0'],j1=c['j1'],matched=matched,sc=sc,bcol=c['bcol']))
 rows.sort(key=lambda r:(r['i0'],r['grp'],r['idno']))
-pickle.dump(rows,open(SC+'shared_rows.pkl','wb'))
+json.dump(rows,open(SD+'shared-rows.json','w'))
 print(len(rows),collections.Counter(r['grp'] for r in rows))
 def title(idno): return TT.get(idno,'?').replace('<title>','').replace('</title>','')[:80]
 srccache={}

@@ -1,9 +1,8 @@
 # SHARED-ENGLISH.tsv: for each stretch shared with a Victorine work that has live English (src/english/<idno>): our chunk/column, that work's chunk and sentence ids, Latin differences, the live English copied out.
-import re,os,glob,json,collections,pickle,sys,difflib
+import re,os,glob,json,collections,sys,difflib
 sys.path.insert(0,'/Users/wilsonpruitt/patrologia/translate/victorine-c5')
 from lib import *
-SC='/private/tmp/claude-501/s/826141793762/scratchpad/c5q/'
-A,cm=pickle.load(open(SC+'A_cm.pkl','rb')); rows=pickle.load(open(SC+'shared_rows.pkl','rb')); TT=json.load(open(SC+'titles.json'))
+A=tei_tokens(SD+'patched.xml'); cm=chunk_map(A); rows=json.load(open(SD+'shared-rows.json')); TT=json.load(open(SD+'titles.json'))
 ka=[a[0] for a in A]
 def work_stream(idno):
     st=[]; col=None
