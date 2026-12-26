@@ -12,3 +12,4 @@
 - **S146 DONE** (.52M; 0016-0021; 1 `[cj:]`, 2 `[var:]`). The setup's patch at 0514B WITHDRAWN (coordinator saw the page: *deficias*), re-chunked. Coordinator read TIT. LXXXIII (theophany) whole: right. **S147, S148, S149 RUNNING.** Spending 2.37M.
 - **S147 DONE** (.47M; 0022-0027; 1 `[cj:]`, 3 `[var:]`; its 3 patches and S145's applied, re-chunked). Coordinator read TIT. CXVI-CXVIII: right. **S148, S149, S150 RUNNING.** Spending 2.84M.
 - **S148 DONE** (.45M; 0028-0032; 4 `[cj:]`, no patch). Coordinator read the markers and two titles: right. **S149, S150, S151 (opens Book II) RUNNING.** Spending 3.29M.
+- **S150 DONE** (.40M; 0039-0044; 4 `[cj:]`, 1 `[var:]`; 2 small patches wait). Coordinator read TIT. CLXXVII-CLXXVIII and the markers: right. Fault for the list of live 11080: 0844B-C *misericordia / miseria* changed about in its Latin. **S149, S151, S152 RUNNING.** Spending 3.69M.

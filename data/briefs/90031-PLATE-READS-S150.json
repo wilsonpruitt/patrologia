@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S150, 90031, chunks 0039-0044. a54 (1854) is the control; every page of the range read by eye in quarter crops against our Latin, corners and foot looked at. Foot notes: 52 and 53 only.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d3/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d3/g79 (1879): sheets 577, 579, 583, 585 reduced, the lower three quarters of each; 0572C-D and 0582B-C enlarged; 585 is cut off at the left margin",
+ "page_map": "translate/victorine-d3/SETUP.md",
+ "reads": [
+  {
+   "from": "0572B",
+   "to": "0572D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0571",
+   "source": "a54 c0571.png, crops of quarter pages, word by word",
+   "found": "Right column from TIT. CLXXIV. sed, dum (comma); sap-/phiro. locum, corruptionum as our file (both prints)."
+  },
+  {
+   "from": "0573A",
+   "to": "0574D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0573",
+   "source": "a54 c0573.png, crops of quarter pages, word by word",
+   "found": "0573A vinae (g79 vivae). Foot note 52 agrees."
+  },
+  {
+   "from": "0575A",
+   "to": "0576D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0575",
+   "source": "a54 c0575.png, crops of quarter pages, word by word",
+   "found": "Agrees with our file."
+  },
+  {
+   "from": "0577A",
+   "to": "0578D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0577",
+   "source": "a54 c0577.png, crops of quarter pages, word by word",
+   "found": "0578B debitem, enlarged (g79 debitum). g79: effectus 0577A, in quo 0578B."
+  },
+  {
+   "from": "0579A",
+   "to": "0580D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0579",
+   "source": "a54 c0579.png, crops of quarter pages, word by word",
+   "found": "nisi, praemittenda in both. Foot note 53 agrees. No closing parenthesis at 0579D."
+  },
+  {
+   "from": "0581A",
+   "to": "0582D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0581",
+   "source": "a54 c0581.png, crops of quarter pages, word by word",
+   "found": "velanime; Greek as our file; sursum bonum; no sive ut fiant."
+  },
+  {
+   "from": "0583A",
+   "to": "0584D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0583",
+   "source": "a54 c0583.png, crops of quarter pages, word by word",
+   "found": "argumentum in both."
+  },
+  {
+   "from": "0585A",
+   "to": "0586D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0585",
+   "source": "a54 c0585.png, crops of quarter pages, word by word",
+   "found": "non clarescunt in both; ebumbrandis, first letter broken; TIT. CCXVI; licita; Corolla."
+  },
+  {
+   "from": "0587A",
+   "to": "0587A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0587",
+   "source": "a54 c0587.png, crops of quarter pages, word by word",
+   "found": "TIT. CXCVIII agrees."
+  }
+ ]
+}

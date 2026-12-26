@@ -36,3 +36,6 @@ I read the opening of TIT. XCIX and TIT. CXVI-CXVIII whole against the Latin: ri
 ## After S148, coordinator's rulings
 I read every marker in its place, TIT. CXXXIX and the opening of TIT. CLVIII: right. Its tables bind. All four `[cj:]` stay, 0544D too (*disponat* "arrange" wants no infinitive). 0556C comma, 0551A, 0553A, 0549B: as it did, crux only.
 **Book II (S151-S153):** *Vulgate* psalm numbers and wording as printed; the verse in italics as the live *Mystical Notes on the Psalms* (11526) and the other live Victorines have it where they have it. TITLE of a chapter: "CHAP. XII." He speaks to a "dearest brother" in the prologue: "thou".
+
+## After S150, coordinator's rulings
+I read TIT. CLXXVII and CLXXVIII and every marker: right, no negative lost. Its tables bind. All five markers stay. 0585A with its *non*, "The heart is a pot" (0586A), *licita* (0585D): as it did, crux only. "hale, healthy, sickly, sick": YES.
