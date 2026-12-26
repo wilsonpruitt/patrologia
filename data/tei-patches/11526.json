@@ -1,0 +1,187 @@
+{
+ "note": "Setup patches for 11526 Adnotationes mysticae in Psalmos (PL 196). Control s262 (1855). Sequential, each find matches once. No [sic:]/[var:] written. Anchors moved/removed as described.",
+ "patches": [
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0265D",
+   "find": "<div1>\n        <head>ADNOTATIO IN PSALMUM II.</head>\n<p>\n          <pb n=\"0265D\"/> <hi>Quare fremuerunt",
+   "replace": "<div1>\n        <head>MYSTICAE ADNOTATIONES IN PSALMOS.</head>\n<p><pb n=\"0265D\"/></p>\n</div1>\n\n<div1>\n        <head>ADNOTATIO IN PSALMUM II.</head>\n<p>\n          <hi>Quare fremuerunt",
+   "why": "PLATE s262 p265 (u0196, g104, cur agree): below the end of the preceding work (11547) and a heavy rule, full width, the title MYSTICAE ADNOTATIONES IN PSALMOS. (plate: MYSTICÆ), a short dash, then ADNOTATIO IN PSALMUM II. and the lemma. The TEI had no title. Title section of its own (the page builder drops text before the first plain head); the anchor 0265D moves up into it as in C1 (11527): the work is listed from 265D and the first text word is still in 265D. The running head ADNOTATIONES MYSTICAE IN PSALMOS. is Migne running matter, left out."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0273A",
+   "find": "<head>ADNOTATIO IN PSALMUM XXX.</head>\n\n<pb n=\"0273\"/>\n<p>\n          <pb n=\"0273A\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM XXX.</head>\n\n<p>\n          <pb n=\"0273A\"/>",
+   "why": "Bare page anchor <pb n=\"0273\"/> (no band letter) between the head and the text, directly followed by 0273A: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0277A",
+   "find": "<head>ADNOTATIO IN PSALMUM XXV.</head>\n\n<pb n=\"0277\"/>\n<p>\n          <pb n=\"0277A\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM XXV.</head>\n\n<p>\n          <pb n=\"0277A\"/>",
+   "why": "Bare page anchor <pb n=\"0277\"/> (no band letter) between the head and the text, directly followed by 0277A: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0285C",
+   "find": "<head>ADNOTATIO IN PSALMUM XXVIII.</head>\n\n<pb n=\"0285\"/>\n<p>\n          <pb n=\"0285C\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM XXVIII.</head>\n\n<p>\n          <pb n=\"0285C\"/>",
+   "why": "Bare page anchor <pb n=\"0285\"/> (no band letter) between the head and the text, directly followed by 0285C: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0321B",
+   "find": "<head>ADNOTATIO IN PSALMUM XL.</head>\n\n<pb n=\"0321\"/>\n<p>\n          <pb n=\"0321B\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM XL.</head>\n\n<p>\n          <pb n=\"0321B\"/>",
+   "why": "Bare page anchor <pb n=\"0321\"/> (no band letter) between the head and the text, directly followed by 0321B: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0323B",
+   "find": "<head>ADNOTATIO IN PSALMUM LXXIV.</head>\n\n<pb n=\"0323\"/>\n<p>\n          <pb n=\"0323B\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM LXXIV.</head>\n\n<p>\n          <pb n=\"0323B\"/>",
+   "why": "Bare page anchor <pb n=\"0323\"/> (no band letter) between the head and the text, directly followed by 0323B: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0325C",
+   "find": "<head>ADNOTATIO IN PSALMUM LXXX.</head>\n\n<pb n=\"0325\"/>\n<p>\n          <pb n=\"0325C\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM LXXX.</head>\n\n<p>\n          <pb n=\"0325C\"/>",
+   "why": "Bare page anchor <pb n=\"0325\"/> (no band letter) between the head and the text, directly followed by 0325C: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0327D",
+   "find": "<head>ADNOTATIO IN PSALMUM LXXXIV.</head>\n\n<pb n=\"0327\"/>\n<p>\n          <pb n=\"0327D\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM LXXXIV.</head>\n\n<p>\n          <pb n=\"0327D\"/>",
+   "why": "Bare page anchor <pb n=\"0327\"/> (no band letter) between the head and the text, directly followed by 0327D: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0329B",
+   "find": "<head>ADNOTATIO IN PSALMUM XCVIII.</head>\n\n<pb n=\"0329\"/>\n<p>\n          <pb n=\"0329B\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM XCVIII.</head>\n\n<p>\n          <pb n=\"0329B\"/>",
+   "why": "Bare page anchor <pb n=\"0329\"/> (no band letter) between the head and the text, directly followed by 0329B: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0333D",
+   "find": "<head>ADNOTATIO IN PSALMUM CIV.</head>\n\n<pb n=\"0333\"/>\n<p>\n          <pb n=\"0333D\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CIV.</head>\n\n<p>\n          <pb n=\"0333D\"/>",
+   "why": "Bare page anchor <pb n=\"0333\"/> (no band letter) between the head and the text, directly followed by 0333D: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0335C",
+   "find": "<head>ADNOTATIO IN PSALMUM CXIII.</head>\n\n<pb n=\"0335\"/>\n<p>\n          <pb n=\"0335C\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXIII.</head>\n\n<p>\n          <pb n=\"0335C\"/>",
+   "why": "Bare page anchor <pb n=\"0335\"/> (no band letter) between the head and the text, directly followed by 0335C: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0343A",
+   "find": "<head>ADNOTATIO IN PSALMUM CXVII.</head>\n\n<pb n=\"0343\"/>\n<p>\n          <pb n=\"0344A\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXVII.</head>\n\n<p>\n          <pb n=\"0343A\"/>",
+   "why": "PLATE s262 p343 (viewed): CXVII starts in the lower left column under the full-width head, in band A of col 343 (the A mark at the top of the sheet still governs; B is at line 28 of the left column: \"gau-|dere\", 343B in our file). The TEI put the right-column anchor 0344A at the first word of the left column; 0344A is correctly present again at \"quam strenue pugnandum\" (right column, repeated A under the head). Bare 0343 + 0344A replaced by 0343A."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0343D",
+   "find": "<head>ADNOTATIO IN PSALMUM CXVIII.</head>\n\n<pb n=\"0343\"/>\n<p>\n          <pb n=\"0343D\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXVIII.</head>\n\n<p>\n          <pb n=\"0343D\"/>",
+   "why": "Bare page anchor <pb n=\"0343\"/> (no band letter) between the head and the text, directly followed by 0343D: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0345A",
+   "find": "<head>ADNOTATIO IN PSALMUM CXVIII.</head>\n\n<pb n=\"0345\"/>\n<p>\n          <pb n=\"0345A\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXVIII.</head>\n\n<p>\n          <pb n=\"0345A\"/>",
+   "why": "Bare page anchor <pb n=\"0345\"/> (no band letter) between the head and the text, directly followed by 0345A: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0353A",
+   "find": "<head>ADNOTATIO IN PSALMUM CXVIII.</head>\n\n<pb n=\"0353\"/>\n<p>\n          <pb n=\"0353A\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXVIII.</head>\n\n<p>\n          <pb n=\"0353A\"/>",
+   "why": "Bare page anchor <pb n=\"0353\"/> (no band letter) between the head and the text, directly followed by 0353A: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0363A",
+   "find": "<head>ADNOTATIO IN PSALMUM CXXI.</head>\n\n<pb n=\"0363\"/>\n<p>\n          <pb n=\"0363A\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXXI.</head>\n\n<p>\n          <pb n=\"0363A\"/>",
+   "why": "Bare page anchor <pb n=\"0363\"/> (no band letter) between the head and the text, directly followed by 0363A: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0365D",
+   "find": "<head>ADNOTATIO IN PSALMUM CXXXIV.</head>\n\n<pb n=\"0365\"/>\n<p>\n          <pb n=\"0365D\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXXXIV.</head>\n\n<p>\n          <pb n=\"0365D\"/>",
+   "why": "Bare page anchor <pb n=\"0365\"/> (no band letter) between the head and the text, directly followed by 0365D: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0367C",
+   "find": "<head>ADNOTATIO IN PSALMUM CXXXIV.</head>\n\n<pb n=\"0367\"/>\n<p>\n          <pb n=\"0367C\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXXXIV.</head>\n\n<p>\n          <pb n=\"0367C\"/>",
+   "why": "Bare page anchor <pb n=\"0367\"/> (no band letter) between the head and the text, directly followed by 0367C: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0369B",
+   "find": "<head>ADNOTATIO IN PSALMUM CXXXVIII.</head>\n\n<pb n=\"0369\"/>\n<p>\n          <pb n=\"0369B\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXXXVIII.</head>\n\n<p>\n          <pb n=\"0369B\"/>",
+   "why": "Bare page anchor <pb n=\"0369\"/> (no band letter) between the head and the text, directly followed by 0369B: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0369D",
+   "find": "<head>ADNOTATIO IN PSALMUM CXXXVI.</head>\n\n<pb n=\"0369\"/>\n<p>\n          <pb n=\"0369D\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXXXVI.</head>\n\n<p>\n          <pb n=\"0369D\"/>",
+   "why": "Bare page anchor <pb n=\"0369\"/> (no band letter) between the head and the text, directly followed by 0369D: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0377A",
+   "find": "<head>ADNOTATIO IN PSALMUM CXXXIX.</head>\n\n<pb n=\"0377\"/>\n<p>\n          <pb n=\"0377A\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXXXIX.</head>\n\n<p>\n          <pb n=\"0377A\"/>",
+   "why": "Bare page anchor <pb n=\"0377\"/> (no band letter) between the head and the text, directly followed by 0377A: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0383D",
+   "find": "<head>ADNOTATIO IN PSALMUM LXXI.</head>\n\n<pb n=\"0383\"/>\n<p>\n          <pb n=\"0383D\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM LXXI.</head>\n\n<p>\n          <pb n=\"0383D\"/>",
+   "why": "Bare page anchor <pb n=\"0383\"/> (no band letter) between the head and the text, directly followed by 0383D: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0387C",
+   "find": "<head>ADNOTATIO IN PSALMUM XC.</head>\n\n<pb n=\"0387\"/>\n<p>\n          <pb n=\"0387C\"/>",
+   "replace": "<head>ADNOTATIO IN PSALMUM XC.</head>\n\n<p>\n          <pb n=\"0387C\"/>",
+   "why": "Bare page anchor <pb n=\"0387\"/> (no band letter) between the head and the text, directly followed by 0387C: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0401B",
+   "find": "<head>EXPOSITIO CANTICI HABACUC.</head>\n\n<pb n=\"0401\"/>\n<p>\n          <pb n=\"0401B\"/>",
+   "replace": "<head>EXPOSITIO CANTICI HABACUC.</head>\n\n<p>\n          <pb n=\"0401B\"/>",
+   "why": "Bare page anchor <pb n=\"0401\"/> (no band letter) between the head and the text, directly followed by 0401B: no such mark on the plate (s262 viewed at this head); the lettered anchor is the plate's own (band letter beside the first lines). Removed; no word touched."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0379C",
+   "find": "<head>ADNOTATIO IN PSALMUM CXLIII.</head>\n\n<pb n=\"0379\"/>\n<p> <hi>Benedictus",
+   "replace": "<head>ADNOTATIO IN PSALMUM CXLIII.</head>\n\n<p>\n          <pb n=\"0379C\"/> <hi>Benedictus",
+   "why": "PLATE s262 p379 (viewed): the lower-left start of CXLIII lies in band C of col 379 (the D mark in the gutter stands at line 6 of the lemma, where our file has 0379D); the upper half of the sheet already used A, B, C. The TEI had the bare page anchor 0379 (no band letter) as the only anchor above the first words. Replaced by 0379C (repeated under the head, as B19 ruling 3)."
+  },
+  {
+   "work": "11526 Richard, Adnotationes mysticae in Psalmos (PL 196)",
+   "col": "0377B",
+   "find": "in tanta festinatione\nmeus in turpem cogitationem labitur",
+   "replace": "in tanta festinatione\nmens in turpem cogitationem labitur",
+   "why": "PLATE s262 p377 (enlarged): the line reads \"natione mens in turpem\"; our file has \"meus\" (CC misreading of n as u). Reprints agree on mens. One letter."
+  }
+ ]
+}

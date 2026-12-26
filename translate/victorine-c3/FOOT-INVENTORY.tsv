@@ -1,0 +1,6 @@
+sheets	layer_read	result
+265-403 odd (70 sheets, s262)	lower 27% of every sheet, both columns, on contact sheets at about 560 px per sheet; plus OCR scan of the last 4 lines of every column for a numeral in brackets, asterisk, Forte or F.; plus word-height test for small-type foot lines	No foot note, no numbered note, no asterisk or letter key, no Forte, no al., no table, no figure on any foot strip. Only exception to the height test: col 357, last line shorter type of 22 px against 29: a short last line of a piece (viewed: not a note).
+291/292, 321/322, 353/354, 385/386	foot of sheet	Printer signature PATROL. CXCVI. with 10, 11, 12, 13: not Migne text, not carried
+267, 269, 271, 273 (part), 275 and head/start sheets listed in PASS-LOG	whole sheet at 300 dpi	No marginal notes; marginalia are band letters A-D and the running heads only
+TEI <note> elements	271 (chunker count)	All are inline Scripture locators set in the running text: see CENSUS-SCRIPTURE.tsv
+Not done	whole-sheet read of the other 60 sheets	Foot strips only at low resolution; a note set in the MIDDLE of a page would be missed. coverage.json says spot.

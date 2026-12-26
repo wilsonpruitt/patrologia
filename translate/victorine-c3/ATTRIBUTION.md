@@ -1,0 +1,11 @@
+# ATTRIBUTION, C3 (11526), half a page
+
+Pages opened and named: s262 (Migne 1855) sheet 265/266 (title, running heads), 273/274 (head XXX), 405/406 (the next work), and the heads of every other piece listed in CENSUS-VERSES.tsv; TEI sources/pl/tei/11526.xml and 11093.xml (head note of the Miscellanea). No English translation and no modern edition was opened.
+
+Titles in use. On the plate: main title MYSTICAE ADNOTATIONES IN PSALMOS. (set MYSTICAE with ae-ligature, bold, full width, 265D, below the end of 11547 and a rule); running head on sheets ADNOTATIONES MYSTICAE IN PSALMOS. (left of an opening) and RICHARDI S. VICTORIS OPP. PARS I. - EXEGETICA. (right). Corpus Corporum title: Adnotationes mysticae in Psalmos. Last piece: EXPOSITIO CANTICI HABACUC. (not an Adnotatio in a Psalm; it is a short piece on Hab. 3:2, 401B-404D, and the work's last words are "pravi consensus erigitur").
+
+Are all the pieces Richard's? The plate prints one title and Richard's name only in the running head of the volume part; it gives no author line per piece and no source note. 26 pieces plus Habacuc follow one another under that single title. Nothing opened in this pass tests the authorship of any single piece, and none is marked as doubtful on the plate. Not decided here.
+
+The piece shared with the Miscellanea (11093, printed under Hugh in PL 177). The overlap is not one annotation but short parallels: 152 runs of 8+ words (1,707 words in all, longest 40) between 11093 and this work. In 11093 they are chiefly in cols 0718-0726 (1,018 of 4,061 words there, Lib. I, the titles on the Passion and on stags, the right and left hand of God, De duplici igne) and then single runs scattered over cols 0478-0891. On our side they fall in Ps XXVIII (0292-0305 and 0319-0322), XLIV (0324), LXXXIV and XCVIII (0329-0334), CXXXIV (0366-0368) and Ps XC (0387, 0396). The runs are broken, out of order and nowhere cover a whole annotation, so they are the same material set in other words (excerpts or a common source), not the same piece copied whole. The head note on 11093 itself says some think the Miscellanea are Hugh's, others excerpts from Hugh's works. Direction of borrowing is not settled by a word count.
+
+Also the numeral XXX heads the piece on Ps IV (lemma "In pace in idipsum dormiam", closing locator "(Psal. IV)"): Migne's misprint; the TEI repeats it.

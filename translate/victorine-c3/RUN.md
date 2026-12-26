@@ -6,5 +6,8 @@ Method, briefs and rules as C1 (same author, same volume): `translate/victorine-
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
+| 0.22 + | | | | |
 
-- **SETUP, first pass (Sonnet; `SETUP-BRIEF.md`): RUNNING.** A second pass (line by line, the rest of the columns) follows.
+- **SETUP, first pass DONE** (Sonnet, 0.22M; `SETUP.md`): 49 chunks, nine stints S67-S75, no notes or figures, 26 patches, 508 of 789 flags viewed; ⚠ only ONE sheet compared line by line. Order and numerals are the plate's; the head XXX stands over Ps. 4. RULINGs YES. **Second pass (two Sonnet agents, A cols 265-334, B cols 335-404): RUNNING.**
+- Plan: S67 alone; then S68 (settles Ps. 28), S71, S72; then S69, S70, S73; then S74, S75.
+- **S67 RUNNING.**

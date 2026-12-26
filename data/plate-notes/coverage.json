@@ -42,6 +42,17 @@
    "verified": "2026-12-25"
   },
   {
+   "idno": "11526",
+   "series": "pl",
+   "volume": 196,
+   "tier": 3,
+   "coverage": "spot",
+   "notes_recovered": 0,
+   "columns": "0265D-0404D: the foot strip (lower 27%, both columns) of all 70 plate sheets (s262, cols 265-403 odd) viewed as contact sheets; full sheets of 267, 269, 271, 275 and the head and start sheets (265, 273, 277, 285, 321-345, 363-387, 401) at 300 dpi, 2026-12-25",
+   "method": "2026-12-25 Victorine bundle C3 setup (translate/victorine-c3/SETUP.md, FOOT-INVENTORY.tsv): corner numbers read first (PAGE-MAP.tsv). No numbered notes, no asterisk or letter keys, no al. variants, no tables or figures on any foot strip; OCR of s262 shows no line at a sheet foot opening with a numeral in parentheses or an asterisk. Marginalia are band letters and the signatures PATROL. CXCVI. 10, 11, 12, 13 (at 291/292, 321/322, 353/354, 385/386). All 271 TEI <note> tags (the chunker's count) are inline Scripture locators printed in the running text. Foot strips of every sheet, but only the sheets listed above were read whole: a spot check wide enough to license shipping without [cn:], not a claim that a mid-page note is impossible.",
+   "verified": "2026-12-25"
+  },
+  {
    "idno": "11527",
    "series": "pl",
    "volume": 196,

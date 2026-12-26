@@ -1,0 +1,1 @@
+apply('in tanta festinatione\nmeus in turpem cogitationem labitur','in tanta festinatione\nmens in turpem cogitationem labitur','0377B','PLATE s262 p377 (enlarged): the line reads "natione mens in turpem"; our file has "meus" (CC misreading of n as u). Reprints agree on mens. One letter.')
