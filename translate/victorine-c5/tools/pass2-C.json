@@ -1,0 +1,110 @@
+[
+ {
+  "col": "0326B",
+  "chunk": "0057",
+  "tei_find": "prop situm\nerat",
+  "tei_replace": "propositum\nerat",
+  "chunk_find": "prop situm erat",
+  "chunk_replace": "propositum erat",
+  "why": "worn letters on b54 at 'prop|situm' (prop, worn gap, s-t-m); same word; reprint propositum"
+ },
+ {
+  "col": "0339D",
+  "chunk": "0064",
+  "tei_find": "potuit. Credere videlicet",
+  "tei_replace": "potuit: Credere videlicet",
+  "chunk_find": "potuit. Credere videlicet",
+  "chunk_replace": "potuit: Credere videlicet",
+  "why": "b54 prints a colon after potuit (x3)"
+ },
+ {
+  "col": "0341B",
+  "chunk": "0064",
+  "tei_find": "sed ratione vinceretor;",
+  "tei_replace": "sed ratione vinceretur;",
+  "chunk_find": "sed ratione vinceretor;",
+  "chunk_replace": "sed ratione vinceretur;",
+  "why": "DOUBTFUL: b54 has an ink blot on the penultimate-but-two vowel (x3, neither o nor u legible); reprint vinceretur; patch only if coordinator accepts reprint+grammar"
+ },
+ {
+  "col": "0356B",
+  "chunk": "0071",
+  "tei_find": "Homocidium sit",
+  "tei_replace": "Homicidium sit",
+  "chunk_find": "Homocidium sit",
+  "chunk_replace": "Homicidium sit",
+  "why": "b54 x8: H-o, worn m, i with dot, c-i-d-i-u-m; second vowel is i; reprint Homicidium"
+ },
+ {
+  "col": "0360B",
+  "chunk": "0072",
+  "tei_find": "uxorem promixi tui; nec",
+  "tei_replace": "uxorem proximi tui; nec",
+  "chunk_find": "uxorem promixi tui; nec",
+  "chunk_replace": "uxorem proximi tui; nec",
+  "why": "b54 x5 clearly p-r-o-x-i-m-i"
+ },
+ {
+  "col": "0374D",
+  "chunk": "0078",
+  "tei_find": "operatio\nducrum una",
+  "tei_replace": "operatio\nduerum una",
+  "chunk_find": "operatio ducrum una",
+  "chunk_replace": "operatio duerum una",
+  "why": "b54 x8: d-u-then a round letter with cross-bar (e)-r-u-m; plate prints duerum (slip for duorum, flagged PLATE); ours had c"
+ },
+ {
+  "col": "0378B",
+  "chunk": "0079",
+  "tei_find": "justa nihi per\nse",
+  "tei_replace": "justa nisi per\nse",
+  "chunk_find": "non potest esse justa nihi per se",
+  "chunk_replace": "non potest esse justa nisi per se",
+  "why": "b54 x3: n-i-s-i"
+ },
+ {
+  "col": "0383B",
+  "chunk": "0082",
+  "tei_find": "resuscitandara\nrediisse",
+  "tei_replace": "resuscitandam\nrediisse",
+  "chunk_find": "et resuscitandara rediisse",
+  "chunk_replace": "et resuscitandam rediisse",
+  "why": "b54: line ends resuscitan-, next line opens dam rediisse"
+ },
+ {
+  "col": "0384A",
+  "chunk": "0082",
+  "tei_find": "quasi in semetipse melior",
+  "tei_replace": "quasi in semetipso melior",
+  "chunk_find": "quasi in semetipse melior",
+  "chunk_replace": "quasi in semetipso melior",
+  "why": "b54 x4: semetipso (clear o); reprint semetipso"
+ },
+ {
+  "col": "0386C",
+  "chunk": "0082",
+  "tei_find": "Filium postulantem. Patrem annuentem.",
+  "tei_replace": "Filium postulantem, Patrem annuentem.",
+  "chunk_find": "Filium postulantem. Patrem annuentem.",
+  "chunk_replace": "Filium postulantem, Patrem annuentem.",
+  "why": "b54 x4: comma after postulantem, Patrem capital"
+ },
+ {
+  "col": "0387D",
+  "chunk": "0083",
+  "tei_find": "quidquam minneretur",
+  "tei_replace": "quidquam minueretur",
+  "chunk_find": "quidquam minneretur",
+  "chunk_replace": "quidquam minueretur",
+  "why": "b54: m-i-n-u-e-r-e-t-u-r; reprint minueretur"
+ },
+ {
+  "col": "0395C",
+  "chunk": "0086",
+  "tei_find": "forte\ndicator vobis",
+  "tei_replace": "forte\ndicatur vobis",
+  "chunk_find": "ne forte dicator vobis",
+  "chunk_replace": "ne forte dicatur vobis",
+  "why": "DOUBTFUL: b54 vowel after t is worn away (x7: d i c a(worn) t [blank] r); reprint dicatur; grammar"
+ }
+]

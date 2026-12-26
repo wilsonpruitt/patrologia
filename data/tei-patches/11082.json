@@ -637,6 +637,398 @@
    "find": "nt exordium, solum conjugii sacramentum\n<pb n=\"0480D\"/>",
    "replace": "nt exordium, solum conjugii sacramentum\n",
    "why": "STRAY ANCHOR at the PARS head (R2, C4 rule): below the full-width head on b54 sheet 479 the gutter prints NO band letter in the lower half (enlarged x1.5 on the lower half of the sheet; the letter stands once, above the head), so the second 0480D that follows the head is removed. The lower-half text then follows the preceding anchor."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0191",
+   "find": "locus fuit. in eo scilicet",
+   "replace": "locus fuit in eo scilicet",
+   "why": "PASS2-A b54 sheet 191, col 191A line 17 (enlarged x3): \"faciem abyssi tenebrarum locus fuit in eo scilicet\": NO stop after fuit on the plate (only a wider word space); ours has a stray stop and a lower-case in."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0191",
+   "find": "et quae prius aquae,\nerant factae",
+   "replace": "et quae prius aquae\nerant factae",
+   "why": "PASS2-A b54 sheet 191, col 191D, line ends \"et quae prius aquae\" / next line opens \"erant factae sunt aquae\" (enlarged x3): no comma after aquae at the line end; ours has one."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0192",
+   "find": "in illa unde facta et in ista",
+   "replace": "in illa unde facta est et in ista",
+   "why": "PASS2-A b54 sheet 191, col 192D line 1 (enlarged): \"in illa unde facta est et in ista quae facta est uno\": plate has est after the first facta; ours lost it."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0195A",
+   "find": "<hi>Fiat lux, et</hi> statim",
+   "replace": "<hi>Fiat lux; et</hi> statim",
+   "why": "PASS2-A b54 sheet 195, col 195A line 14 (enlarged x3): \"Deus : Fiat lux; et statim lux facta est (Gen. i)\": a semicolon stands after lux (italic), not a comma."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0195B",
+   "find": "<hi>Fiat lux, et divisit",
+   "replace": "<hi>Fiat lux: et divisit",
+   "why": "PASS2-A b54 sheet 195, col 195B line 1 (enlarged x3): \"dixit : Fiat lux : et divisit lucem a tenebris\": a colon (spaced, with a speck under it) after lux, not a comma. Compare line 14 of 195A which prints a semicolon in the same words."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0196A",
+   "find": "sermo\nspiritum: sic",
+   "replace": "sermo\nspiritum; sic",
+   "why": "PASS2-A b54 sheet 195, col 196A line 4 (enlarged x3): \"sermo spiritum; sic praecursor Joannes Christum;\": a semicolon after spiritum; ours has a colon."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0196B",
+   "find": "creatur\nlux, quando semetipsum",
+   "replace": "creatur\nlux; quando semetipsum",
+   "why": "PASS2-A b54 sheet 195, col 196B, line \"tur lux ; quando semetipsum agnoscere incipit\" (enlarged x3): a semicolon after lux; ours has a comma."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0197D",
+   "find": "bonum esse videtur; et utrumque",
+   "replace": "bonum esse videtur, et utrumque",
+   "why": "PASS2-A b54 sheet 197, col 197D (enlarged x3): \"esse videtur, bonum esse videtur, et utrumque non\": comma after the second videtur; ours has a semicolon."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0207C",
+   "find": "desernit tempora",
+   "replace": "deseruit tempora",
+   "why": "PASS2-A b54 sheet 207, col 207C line 2 (enlarged x3): \"deseruit tempora ordinans\": u, not n; ours desernit is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0208A",
+   "find": "itaque cresudorum",
+   "replace": "itaque creandorum",
+   "why": "PASS2-A b54 sheet 207, col 208A (enlarged x3): line ends \"itaque creэn-\" (the a worn to a reversed-c shape, then n), next line opens \"dorum\": creandorum. Ours cresudorum is a non-word (OCR). Plate letters crean-dorum."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0208C",
+   "find": "tria continent-potestas,",
+   "replace": "tria continent: potestas,",
+   "why": "PASS2-A b54 sheet 207, col 208C line 5 (enlarged x3): \"haec tria continent · potestas, sapientia et bonitas\": a raised point (middle dot) with a space either side, no hyphen. Ours has a hyphen and no spaces. Coordinator: the file has no other middle dot; if the pipeline cannot carry U+00B7, use a colon or leave the hyphen and mark it."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0209C",
+   "find": "viderat aerum quoddam",
+   "replace": "viderat aevum quoddam",
+   "why": "PASS2-A b54 sheet 209, col 209C (enlarged x3): \"quem viderat ævum quoddam pro-|lixum\": ae-v-u-m (v clear); ours aerum (r for v)."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0211A",
+   "find": "in tribus in Trinitas",
+   "replace": "in tribus his Trinitas",
+   "why": "PASS2-A b54 sheet 211, col 211A line 1 of CAP. XII (enlarged x3): \"Et inventa est in tribus his Trinitas ineffabilis\": his (h-i-s), ours in."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0211A",
+   "find": "divisium se ad",
+   "replace": "divisim se ad",
+   "why": "PASS2-A b54 sheet 211, col 211A, next line (enlarged x3): \"speciem divisim se ad cognitionem\": ends -sim (the last letter m, a little blotted); ours divisium is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0211C",
+   "find": "Haec enim, omnia in causis",
+   "replace": "Haec enim omnia in causis",
+   "why": "PASS2-A b54 sheet 211, col 211C (enlarged x3): \"Hæc enim omnia in causis rerum consistunt\": no comma after enim; ours has one."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0223C",
+   "find": "in carae posita",
+   "replace": "in carne posita",
+   "why": "PASS2-A b54 sheet 223, col 223C (line \"humana in carne posita immaculata esse possit\", enlarged check): carne; ours carae is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0224C",
+   "find": "ipse jure nominatur Spiritus autem",
+   "replace": "ipse jure nominatur. Spiritus autem",
+   "why": "PASS2-A b54 sheet 223, col 224C (enlarged x3): \"localis et ipse jure nominatur. Spiritus au-|tem increatus\": a small light stop stands after nominatur, then the capital S; ours has no stop. (Faint on the plate, the capital makes it a sentence break.)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0226D",
+   "find": "donum Dei est, quia donum est Patris",
+   "replace": "donum Dei est; quia donum est Patris",
+   "why": "PASS2-A b54 sheet 225, col 226D (enlarged x3): \"donum Dei est; quia donum\" - semicolon after est (comma in ours)."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0227B",
+   "find": "Cum antem quae in Deo",
+   "replace": "Cum autem quae in Deo",
+   "why": "PASS2-A b54 sheet 227, col 227B (enlarged x3): \"Cum autem quae in Deo\": second letter u, not n; ours \"antem\" is a non-word."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0227D",
+   "find": "Spiritus\nsanctos; sed non solus",
+   "replace": "Spiritus\nsanctus; sed non solus",
+   "why": "PASS2-A b54 sheet 227, col 227D: \"bonus Spiritus | sanctus ; sed non solus\" - ending -us (native size, clear u); ours sanctos."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0228C",
+   "find": "quia de ipsa solo magis",
+   "replace": "quia de ipso solo magis",
+   "why": "PASS2-A b54 sheet 227, col 228C (enlarged x3, line \"quia de ips? solo magis dubitari\"): final letter of ipso is a small closed round bowl, same shape as the o of the line above (de ipso solo, first occurrence, clear); no a-tail seen; type slightly worn. Moderate confidence."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0233D",
+   "find": "quod voluit sed quod voluit,",
+   "replace": "quod voluit: sed quod voluit,",
+   "why": "PASS2-A b54 sheet 233, col 233D last-but-one line (enlarged x3): \"quod voluit · sed quod vo-|luit\": a raised point stands after voluit; ours has no mark. Coordinator may render the raised point as a colon/semicolon per house rule."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0239B",
+   "find": "in ambignum,",
+   "replace": "in ambiguum,",
+   "why": "PASS2-A b54 sheet 239, col 239B first lines (enlarged x3): \"in ambi-|guum, ut non facile\": the second line opens guum with a clear u; ours ambignum."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0240C",
+   "find": "est bonum quod voluit; et quod noluit",
+   "replace": "est bonum quod voluit: et quod noluit",
+   "why": "PASS2-A b54 sheet 239, col 240C line 2 (enlarged x3): \"bonum quod voluit : et quod noluit malum\" - two stacked dots (colon) after voluit; ours semicolon."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0246A",
+   "find": "Et sunt alta multa fortassis",
+   "replace": "Et sunt alia multa fortassis",
+   "why": "PASS2-A b54 sheet 245, col 246A line 1 (enlarged x8): \"Et sunt alia multa fortassis\": letters a-l-i-a, the third a short stem without crossbar (dot worn); a t would show an ascender and bar as in \"multa\" next to it. Ours alta."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0247B",
+   "find": "quando facita est sapientia",
+   "replace": "quando facta est sapientia",
+   "why": "PASS2-A b54 sheet 247, col 247B line 1 (enlarged x3): \"quando fac ta est\": letters f-a-c-t-a with a small gap between c and t, no i; ours facita has an extra i."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0252C",
+   "find": "quae conditione\nsibi divinitus",
+   "replace": "quae conditione\nsibi subjecta fuerant pro concessa potestate sibi divinitus",
+   "why": "PASS2-B LOST LINE. b54 252C (right column, third paragraph): line ends \"quae condi-/tione sibi subjecta fuerant pro concessa potestate/sibi divinitus sine praesumptione valerent.\" Ours lacks \"subjecta fuerant pro concessa potestate sibi\". Read at native size, line clear."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0257B",
+   "find": "sed a idcirco gratia deserebantur",
+   "replace": "sed idcirco a gratia deserebantur",
+   "why": "PASS2-B WORD ORDER. b54 257B (left col, top, end of line \"non habuerunt; sed idcirco a gratia deserebantur\"): plate prints \"sed idcirco a gratia\"; ours \"sed a idcirco gratia\". Native size, clear."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0258A",
+   "find": "mota non est. Nes tamen",
+   "replace": "mota non est. Nec tamen",
+   "why": "PASS2-B LETTER. b54 258A (right col, line \"mensuram mota non est. Nec tamen illi malum erat\"): plate prints Nec, c clear at x4 (same c as in \"tamen\" next to it, \"Nec\" not \"Nes\"); ours Nes."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0258A",
+   "find": "ad quod mota non est quia si secundum",
+   "replace": "ad quod mota non est. quia si secundum",
+   "why": "PASS2-B STOP. b54 258A (right col, line \"surram non moveri ad quod mota non est. quia si se-\"): a full stop (round dot, enlarged x4) stands after est and quia is lower case; ours has no stop. Plate as printed (stop before lower-case quia is the plate/Migne punctuation)."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0267D",
+   "find": "in dono, sed in iis\nquae proposita fuerant in dono, sed in iis\nquae proposita",
+   "replace": "in dono, sed in iis\nquae proposita",
+   "why": "PASS2-B DITTOGRAPHY. b54 267D (left col, lines 2-4): plate reads \"Non remuneraretur in his quae jam data fuerant in dono, sed in iis / quae proposita fuerant in praemio.\" (one \"sed in iis quae proposita fuerant\"); ours repeats \"in dono, sed in iis quae proposita fuerant\" twice. Native size, three lines read."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0281A",
+   "find": "diligentius non considerare",
+   "replace": "diligentius nos considerare",
+   "why": "PASS2-B LETTER (nos/non). b54 281A (left col, line \"usum diligentius nos considerare oportet.\"): plate prints nos, final s clear at x4; ours non."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0288A",
+   "find": "sive aliquando faciat Deus, hoc tamen",
+   "replace": "sive aliquando faciat sive non faciat Deus, hoc tamen",
+   "why": "PASS2-B LOST WORDS. b54 288A (right col, first line): plate \"sive aliquando faciat sive non faciat Deus, hoc tamen\" (top line of the column, clear at native size); ours lacks \"sive non faciat\"."
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0301C",
+   "find": "mentem infecit; alierum,",
+   "replace": "mentem infecit; alterum,",
+   "why": "PASS2-B plate (b54, 301 left col) prints alte-/rum; ours alierum is a misreading of t as i"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0308D",
+   "find": "Sicut Isaias sit: <hi>",
+   "replace": "Sicut Isaias ait: <hi>",
+   "why": "PASS2-B b54 308D: first letter of the word before 'it:' is worn to a dot fragment (z4); sit is not Latin sense; 1879 reprint OCR reads ait. b54 shows only '.it', so this is PLATE-worn, patched on sense + reprint"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0311D",
+   "find": "redemptionem\ngeneris generis humani",
+   "replace": "redemptionem\ngeneris humani",
+   "why": "PASS2-B dittography: b54 311 left col prints 'redem-/ptionem generis humani' once; ours repeats generis"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0313A",
+   "find": "<hi>delectus.</hi>",
+   "replace": "<hi>detectus.</hi>",
+   "why": "PASS2-B b54 313 left col, italic third letter of 'de?ectus' has the same glyph (tall stem, no visible bar) as the t of 'tectus' beside it, at x10; two lines above the plate prints roman 'sunt detecti'; ours delectus is a t/l misreading. Letters seen d-e-(t/l glyph)-e-c-t-u; verdict rests on glyph identity + sense (tectus/detectus)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0315A",
+   "find": "conjugii\nofficio Propterea",
+   "replace": "conjugii\nofficio. Propterea",
+   "why": "PASS2-B b54 315 left col line 'jugii officio. Propterea' prints a full stop after officio (also in 1879 reprint 'officio. Propterea'); ours lacks it"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0315A",
+   "find": "aliena epe egens",
+   "replace": "aliena ope egens",
+   "why": "PASS2-B b54 315 left col: the first letter of 'ope' is a solid round bowl with no bar (compare e of 'egens' beside it, which has the bar), z5; 1879 reprint reads 'ope'; sense: ope egens. ours epe is an OCR slip"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0316A",
+   "find": "suadendo decepit, femina",
+   "replace": "suadendo decepit; femina",
+   "why": "PASS2-B b54 316 left-hand of right col (316A): semicolon printed after decepit (enlarged x3, dot over comma clear); 1879 reprint also ';'. Changes the clause division only"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0317B",
+   "find": "Tertium. quae sit",
+   "replace": "Tertium, quae sit",
+   "why": "PASS2-B b54 317 left col: comma printed after Tertium (zoom x5: low comma, no dot above); ours has full stop"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0320A",
+   "find": "venerari despiciunt, quia",
+   "replace": "venerari despiciunt. quia",
+   "why": "PASS2-B b54 319 right col (320A): small round faint dot, no tail, at baseline after despiciunt (x4), lower-case quia follows; compare 258A. Ours has comma. Judgement call: dot vs worn comma"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0326B",
+   "find": "prop situm\nerat",
+   "replace": "propositum\nerat",
+   "why": "PASS2-C worn letters on b54 at 'prop|situm' (prop, worn gap, s-t-m); same word; reprint propositum"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0339D",
+   "find": "potuit. Credere videlicet",
+   "replace": "potuit: Credere videlicet",
+   "why": "PASS2-C b54 prints a colon after potuit (x3)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0341B",
+   "find": "sed ratione vinceretor;",
+   "replace": "sed ratione vinceretur;",
+   "why": "PASS2-C DOUBTFUL: b54 has an ink blot on the penultimate-but-two vowel (x3, neither o nor u legible); reprint vinceretur; patch only if coordinator accepts reprint+grammar"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0356B",
+   "find": "Homocidium sit",
+   "replace": "Homicidium sit",
+   "why": "PASS2-C b54 x8: H-o, worn m, i with dot, c-i-d-i-u-m; second vowel is i; reprint Homicidium"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0360B",
+   "find": "uxorem promixi tui; nec",
+   "replace": "uxorem proximi tui; nec",
+   "why": "PASS2-C b54 x5 clearly p-r-o-x-i-m-i"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0374D",
+   "find": "operatio\nducrum una",
+   "replace": "operatio\nduerum una",
+   "why": "PASS2-C b54 x8: d-u-then a round letter with cross-bar (e)-r-u-m; plate prints duerum (slip for duorum, flagged PLATE); ours had c"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0378B",
+   "find": "justa nihi per\nse",
+   "replace": "justa nisi per\nse",
+   "why": "PASS2-C b54 x3: n-i-s-i"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0383B",
+   "find": "resuscitandara\nrediisse",
+   "replace": "resuscitandam\nrediisse",
+   "why": "PASS2-C b54: line ends resuscitan-, next line opens dam rediisse"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0384A",
+   "find": "quasi in semetipse melior",
+   "replace": "quasi in semetipso melior",
+   "why": "PASS2-C b54 x4: semetipso (clear o); reprint semetipso"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0386C",
+   "find": "Filium postulantem. Patrem annuentem.",
+   "replace": "Filium postulantem, Patrem annuentem.",
+   "why": "PASS2-C b54 x4: comma after postulantem, Patrem capital"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0387D",
+   "find": "quidquam minneretur",
+   "replace": "quidquam minueretur",
+   "why": "PASS2-C b54: m-i-n-u-e-r-e-t-u-r; reprint minueretur"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0395C",
+   "find": "forte\ndicator vobis",
+   "replace": "forte\ndicatur vobis",
+   "why": "PASS2-C DOUBTFUL: b54 vowel after t is worn away (x7: d i c a(worn) t [blank] r); reprint dicatur; grammar"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0371D",
+   "find": "mittin habet",
+   "replace": "mitti non habet",
+   "why": "COORD1 b54 371D prints \"mitti non habet\", the o heavily inked (coordinator, enlarged); Werner 779B the same"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0324B",
+   "find": "excludit vel sicut diximus",
+   "replace": "excludit vel, sicut diximus",
+   "why": "COORD1 b54 prints a comma after vel (coordinator, enlarged)"
   }
  ]
 }

@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0371D",
+  "chunk": "0077",
+  "tei_find": "mittin habet",
+  "tei_replace": "mitti non habet",
+  "chunk_find": "mittin habet",
+  "chunk_replace": "mitti non habet",
+  "why": "b54 371D prints \"mitti non habet\", the o heavily inked (coordinator, enlarged); Werner 779B the same"
+ },
+ {
+  "col": "0324B",
+  "chunk": "0057",
+  "tei_find": "excludit vel sicut diximus",
+  "tei_replace": "excludit vel, sicut diximus",
+  "chunk_find": "excludit vel sicut diximus",
+  "chunk_replace": "excludit vel, sicut diximus",
+  "why": "b54 prints a comma after vel (coordinator, enlarged)"
+ }
+]

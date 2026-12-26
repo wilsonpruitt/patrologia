@@ -1,0 +1,34 @@
+# PASS-LOG-C (reader C, cols 321-398, b54). One line per sheet, read in 3 vertical thirds per column at native size, both columns; flag rows of the sheet glanced against the crops.
+- c0321 (cols 321/322): read in full, no difference from our Latin. Flag rows: OCR noise.
+- c0323 (cols 323/324): read in full. One doubtful: 0324B/C "excludit vel sicut diximus," the plate shows a faint small mark after "vel" (worn comma?), enlarged x3: not patched, FLAGS2-C. Other flag rows OCR noise (ut/et at 0323C: plate prints "ut").
+- c0325 (cols 325/326): read in full. Patch: 0326B "prop situm" -> "propositum" (worn letters on plate). PLATE faults kept: 0325B "vitutem", "praecipienten.", 0326A "portingere" (letters read o-r-t-i-n). Rest OCR noise.
+- c0327 (cols 327/328): read in full. PARS DECIMA is a full-width head across both columns, upper block = Cap. VII (left) + Cap. VIII (right), lower block = Cap. primum/II (left) + continuation (right); the chunks already stand in that reading order. No difference from our Latin.
+- c0329 (cols 329/330): read in full, no difference. (flag rows OCR noise)
+- c0331 (cols 331/332): read in full, no difference.
+- c0333 (cols 333/334): read in full, no difference (0333A plate prints worn Ili, ours Hi).
+- c0335 (cols 335/336): read in full, no difference. (the '(cont.)' head at 336C is a chunker device, not on the plate: new paragraph only)
+- c0337 (cols 337/338): read in full, no difference.
+- c0339 (cols 339/340): read in full. Patch: 0339D 'potuit. Credere' -> 'potuit: Credere' (plate prints a colon, enlarged x3). Rest agrees.
+- c0341 (cols 341/342): read in full. 0341B 'vinceretor': the penultimate letter on b54 is an ink blot (enlarged x3), neither o nor u legible; the 1879 reprint prints vinceretur. Offered as a doubtful patch. Rest agrees.
+- c0343 (cols 343/344): read in full, no difference. PARS UNDECIMA full-width head mid-sheet; chunks stand in reading order.
+- c0345 (cols 345/346): read in full. PLATE fault: head of CAP. VI at 0345C prints 'secunaa' (ours has 'secunda'; plate kept, FLAGS2-C). Rest agrees.
+- c0347 (cols 347/348): read in full, no difference. Gutter letters A, B, C only (no D), so no 0347D/0348D anchor is missing; PARS DUODECIMA full-width head.
+- c0349 (cols 349/350): read in full. Plate faults kept (already ours): 'in carue', 'erant Propterea' (no stop). No difference.
+- c0351 (cols 351/352): read in full, no difference.
+- c0353 (cols 353/354): read in full, no difference. PLATE (kept as ours): 0354D 'visibiter'.
+- c0355 (cols 355/356): read in full. Patch: 0356B 'Homocidium' -> 'Homicidium' (enlarged x8: Ho, worn m, i with dot, cidium; reprint Homicidium). 'alteruis' at 0356B is the plate's (alte-ruis), kept.
+- c0357 (cols 357/358): read in full, no difference ('rem' roman between italics, as ours; '(cont.)' head at 0358C is a chunker device, plate has only a paragraph).
+- c0359 (cols 359/360): read in full. Patch: 0360B 'promixi' -> 'proximi' (enlarged x5: p-r-o-x-i-m-i; reprint proximi). Italic bounds at 0359B/C and 0360B agree with the plate.
+- c0361 (cols 361/362): read in full, no difference. Italic bounds at 0361D agree (Carnem cum sanguine... roman, Non occides italic).
+- c0373 (cols 373/374): read in full. Patch: 0374D 'ducrum' -> 'duerum' (x8: the third letter has the cross-bar of an e; the plate's own slip for duorum, FLAGS2-C PLATE). Rest agrees; italics of 0373B agree.
+- c0375 (cols 375/376): read in full, no difference. Greek οὐσίαν at 376D read (cf SETUP-P).
+- c0377 (cols 377/378): read in full. Patch: 0378B 'nihi per se' -> 'nisi per se' (x3). PLATE: 0377A 'tamem' (x4, final m); 0378A '(I Cor. XXI)' numeral worn (plate looks xvi/xxi; ours kept, cf SETUP-P).
+- c0379 (cols 379/380): read in full, no difference. Chunker head '(cont.)' at 0379B is not on the plate. Greek ὑπόστασεις at 379C seen (cf SETUP-P).
+- c0381 (cols 381/382): read in full, no difference. Plate-kept: 0381D 'a que' (worn q-u-e with raised thin e), '(Hebr. VII). in qua' lowercase after stop.
+- c0383 (cols 383/384): read in full. Patches: 0383B 'resuscitandara' -> 'resuscitandam' (plate line ends resuscitan- and next opens dam); 0384A 'semetipse' -> 'semetipso' (x4, clear o; reprint semetipso).
+- c0385 (cols 385/386): read in full. Patch: 0386C 'postulantem. Patrem' -> 'postulantem, Patrem' (plate prints a comma, x4; changes sentence division). Rest agrees; the 'coepit' flag rows are OCR of the oe ligature.
+- c0387 (cols 387/388): read in full. Patch: 0387D 'minneretur' -> 'minueretur' (plate and reprint). Rest agrees; '(cont.)' head at 0387B is chunker's.
+- c0389 (cols 389/390): read in full, no difference (plate kept: 'sci licet' split, 'perfeetum' as ours).
+- c0391 (cols 391/392): read in full, no difference.
+- c0393 (cols 393/394): read in full, no difference.
+- c0395 (cols 395/396): read in full. 0395C 'dicator': on b54 the vowel after t is worn away (enlarged x7: d i c a(worn) t [blank] r); reprint dicatur. Doubtful patch offered. Rest agrees.

@@ -1,0 +1,236 @@
+[
+ {
+  "col": "0191",
+  "chunk": "0006",
+  "tei_find": "locus fuit. in eo scilicet",
+  "tei_replace": "locus fuit in eo scilicet",
+  "chunk_find": "locus fuit. in eo scilicet",
+  "chunk_replace": "locus fuit in eo scilicet",
+  "why": "b54 sheet 191, col 191A line 17 (enlarged x3): \"faciem abyssi tenebrarum locus fuit in eo scilicet\": NO stop after fuit on the plate (only a wider word space); ours has a stray stop and a lower-case in."
+ },
+ {
+  "col": "0191",
+  "chunk": "0006",
+  "tei_find": "et quae prius aquae,\nerant factae",
+  "tei_replace": "et quae prius aquae\nerant factae",
+  "chunk_find": "et quae prius aquae, erant factae",
+  "chunk_replace": "et quae prius aquae erant factae",
+  "why": "b54 sheet 191, col 191D, line ends \"et quae prius aquae\" / next line opens \"erant factae sunt aquae\" (enlarged x3): no comma after aquae at the line end; ours has one."
+ },
+ {
+  "col": "0192",
+  "chunk": "0006",
+  "tei_find": "in illa unde facta et in ista",
+  "tei_replace": "in illa unde facta est et in ista",
+  "chunk_find": "in illa unde facta et in ista",
+  "chunk_replace": "in illa unde facta est et in ista",
+  "why": "b54 sheet 191, col 192D line 1 (enlarged): \"in illa unde facta est et in ista quae facta est uno\": plate has est after the first facta; ours lost it."
+ },
+ {
+  "col": "0195A",
+  "chunk": "0007",
+  "tei_find": "<hi>Fiat lux, et</hi> statim",
+  "tei_replace": "<hi>Fiat lux; et</hi> statim",
+  "chunk_find": "*Fiat lux, et* statim",
+  "chunk_replace": "*Fiat lux; et* statim",
+  "why": "b54 sheet 195, col 195A line 14 (enlarged x3): \"Deus : Fiat lux; et statim lux facta est (Gen. i)\": a semicolon stands after lux (italic), not a comma."
+ },
+ {
+  "col": "0195B",
+  "chunk": "0007",
+  "tei_find": "<hi>Fiat lux, et divisit",
+  "tei_replace": "<hi>Fiat lux: et divisit",
+  "chunk_find": "*Fiat lux, et divisit lucem a tenebris; et vocavit lucem diem, et tenebras noctem [n: (ibid.)]*",
+  "chunk_replace": "*Fiat lux: et divisit lucem a tenebris; et vocavit lucem diem, et tenebras noctem [n: (ibid.)]*",
+  "why": "b54 sheet 195, col 195B line 1 (enlarged x3): \"dixit : Fiat lux : et divisit lucem a tenebris\": a colon (spaced, with a speck under it) after lux, not a comma. Compare line 14 of 195A which prints a semicolon in the same words."
+ },
+ {
+  "col": "0196A",
+  "chunk": "0008",
+  "tei_find": "sermo\nspiritum: sic",
+  "tei_replace": "sermo\nspiritum; sic",
+  "chunk_find": "sermo spiritum: sic",
+  "chunk_replace": "sermo spiritum; sic",
+  "why": "b54 sheet 195, col 196A line 4 (enlarged x3): \"sermo spiritum; sic praecursor Joannes Christum;\": a semicolon after spiritum; ours has a colon."
+ },
+ {
+  "col": "0196B",
+  "chunk": "0008",
+  "tei_find": "creatur\nlux, quando semetipsum",
+  "tei_replace": "creatur\nlux; quando semetipsum",
+  "chunk_find": "creatur lux, quando semetipsum",
+  "chunk_replace": "creatur lux; quando semetipsum",
+  "why": "b54 sheet 195, col 196B, line \"tur lux ; quando semetipsum agnoscere incipit\" (enlarged x3): a semicolon after lux; ours has a comma."
+ },
+ {
+  "col": "0197D",
+  "chunk": "0009",
+  "tei_find": "bonum esse videtur; et utrumque",
+  "tei_replace": "bonum esse videtur, et utrumque",
+  "chunk_find": "bonum esse videtur; et utrumque",
+  "chunk_replace": "bonum esse videtur, et utrumque",
+  "why": "b54 sheet 197, col 197D (enlarged x3): \"esse videtur, bonum esse videtur, et utrumque non\": comma after the second videtur; ours has a semicolon."
+ },
+ {
+  "col": "0207C",
+  "chunk": "0012",
+  "tei_find": "desernit tempora",
+  "tei_replace": "deseruit tempora",
+  "chunk_find": "desernit tempora",
+  "chunk_replace": "deseruit tempora",
+  "why": "b54 sheet 207, col 207C line 2 (enlarged x3): \"deseruit tempora ordinans\": u, not n; ours desernit is a non-word."
+ },
+ {
+  "col": "0208A",
+  "chunk": "0012",
+  "tei_find": "itaque cresudorum",
+  "tei_replace": "itaque creandorum",
+  "chunk_find": "itaque cresudorum",
+  "chunk_replace": "itaque creandorum",
+  "why": "b54 sheet 207, col 208A (enlarged x3): line ends \"itaque creэn-\" (the a worn to a reversed-c shape, then n), next line opens \"dorum\": creandorum. Ours cresudorum is a non-word (OCR). Plate letters crean-dorum."
+ },
+ {
+  "col": "0208C",
+  "chunk": "0013",
+  "tei_find": "tria continent-potestas,",
+  "tei_replace": "tria continent: potestas,",
+  "chunk_find": "tria continent-potestas,",
+  "chunk_replace": "tria continent: potestas,",
+  "why": "b54 sheet 207, col 208C line 5 (enlarged x3): \"haec tria continent · potestas, sapientia et bonitas\": a raised point (middle dot) with a space either side, no hyphen. Ours has a hyphen and no spaces. Coordinator: the file has no other middle dot; if the pipeline cannot carry U+00B7, use a colon or leave the hyphen and mark it."
+ },
+ {
+  "col": "0209C",
+  "chunk": "0013",
+  "tei_find": "viderat aerum quoddam",
+  "tei_replace": "viderat aevum quoddam",
+  "chunk_find": "viderat aerum quoddam",
+  "chunk_replace": "viderat aevum quoddam",
+  "why": "b54 sheet 209, col 209C (enlarged x3): \"quem viderat ævum quoddam pro-|lixum\": ae-v-u-m (v clear); ours aerum (r for v)."
+ },
+ {
+  "col": "0211A",
+  "chunk": "0013",
+  "tei_find": "in tribus in Trinitas",
+  "tei_replace": "in tribus his Trinitas",
+  "chunk_find": "in tribus in Trinitas",
+  "chunk_replace": "in tribus his Trinitas",
+  "why": "b54 sheet 211, col 211A line 1 of CAP. XII (enlarged x3): \"Et inventa est in tribus his Trinitas ineffabilis\": his (h-i-s), ours in."
+ },
+ {
+  "col": "0211A",
+  "chunk": "0013",
+  "tei_find": "divisium se ad",
+  "tei_replace": "divisim se ad",
+  "chunk_find": "divisium se ad",
+  "chunk_replace": "divisim se ad",
+  "why": "b54 sheet 211, col 211A, next line (enlarged x3): \"speciem divisim se ad cognitionem\": ends -sim (the last letter m, a little blotted); ours divisium is a non-word."
+ },
+ {
+  "col": "0211C",
+  "chunk": "0014",
+  "tei_find": "Haec enim, omnia in causis",
+  "tei_replace": "Haec enim omnia in causis",
+  "chunk_find": "Haec enim, omnia in causis",
+  "chunk_replace": "Haec enim omnia in causis",
+  "why": "b54 sheet 211, col 211C (enlarged x3): \"Hæc enim omnia in causis rerum consistunt\": no comma after enim; ours has one."
+ },
+ {
+  "col": "0223C",
+  "chunk": "0018",
+  "tei_find": "in carae posita",
+  "tei_replace": "in carne posita",
+  "chunk_find": "in carae posita",
+  "chunk_replace": "in carne posita",
+  "why": "b54 sheet 223, col 223C (line \"humana in carne posita immaculata esse possit\", enlarged check): carne; ours carae is a non-word."
+ },
+ {
+  "col": "0224C",
+  "chunk": "0018",
+  "tei_find": "ipse jure nominatur Spiritus autem",
+  "tei_replace": "ipse jure nominatur. Spiritus autem",
+  "chunk_find": "ipse jure nominatur Spiritus autem",
+  "chunk_replace": "ipse jure nominatur. Spiritus autem",
+  "why": "b54 sheet 223, col 224C (enlarged x3): \"localis et ipse jure nominatur. Spiritus au-|tem increatus\": a small light stop stands after nominatur, then the capital S; ours has no stop. (Faint on the plate, the capital makes it a sentence break.)"
+ },
+ {
+  "col": "0226D",
+  "chunk": "0019",
+  "tei_find": "donum Dei est, quia donum est Patris",
+  "tei_replace": "donum Dei est; quia donum est Patris",
+  "chunk_find": "donum Dei est, quia donum est Patris",
+  "chunk_replace": "donum Dei est; quia donum est Patris",
+  "why": "b54 sheet 225, col 226D (enlarged x3): \"donum Dei est; quia donum\" - semicolon after est (comma in ours)."
+ },
+ {
+  "col": "0227B",
+  "chunk": "0019",
+  "tei_find": "Cum antem quae in Deo",
+  "tei_replace": "Cum autem quae in Deo",
+  "chunk_find": "Cum antem quae in Deo",
+  "chunk_replace": "Cum autem quae in Deo",
+  "why": "b54 sheet 227, col 227B (enlarged x3): \"Cum autem quae in Deo\": second letter u, not n; ours \"antem\" is a non-word."
+ },
+ {
+  "col": "0227D",
+  "chunk": "0019",
+  "tei_find": "Spiritus\nsanctos; sed non solus",
+  "tei_replace": "Spiritus\nsanctus; sed non solus",
+  "chunk_find": "Spiritus sanctos; sed non solus",
+  "chunk_replace": "Spiritus sanctus; sed non solus",
+  "why": "b54 sheet 227, col 227D: \"bonus Spiritus | sanctus ; sed non solus\" - ending -us (native size, clear u); ours sanctos."
+ },
+ {
+  "col": "0228C",
+  "chunk": "0019",
+  "tei_find": "quia de ipsa solo magis",
+  "tei_replace": "quia de ipso solo magis",
+  "chunk_find": "quia de ipsa solo magis",
+  "chunk_replace": "quia de ipso solo magis",
+  "why": "b54 sheet 227, col 228C (enlarged x3, line \"quia de ips? solo magis dubitari\"): final letter of ipso is a small closed round bowl, same shape as the o of the line above (de ipso solo, first occurrence, clear); no a-tail seen; type slightly worn. Moderate confidence."
+ },
+ {
+  "col": "0233D",
+  "chunk": "0022",
+  "tei_find": "quod voluit sed quod voluit,",
+  "tei_replace": "quod voluit: sed quod voluit,",
+  "chunk_find": "quod voluit sed quod voluit,",
+  "chunk_replace": "quod voluit: sed quod voluit,",
+  "why": "b54 sheet 233, col 233D last-but-one line (enlarged x3): \"quod voluit · sed quod vo-|luit\": a raised point stands after voluit; ours has no mark. Coordinator may render the raised point as a colon/semicolon per house rule."
+ },
+ {
+  "col": "0239B",
+  "chunk": "0023",
+  "tei_find": "in ambignum,",
+  "tei_replace": "in ambiguum,",
+  "chunk_find": "in ambignum,",
+  "chunk_replace": "in ambiguum,",
+  "why": "b54 sheet 239, col 239B first lines (enlarged x3): \"in ambi-|guum, ut non facile\": the second line opens guum with a clear u; ours ambignum."
+ },
+ {
+  "col": "0240C",
+  "chunk": "0024",
+  "tei_find": "est bonum quod voluit; et quod noluit",
+  "tei_replace": "est bonum quod voluit: et quod noluit",
+  "chunk_find": "est bonum quod voluit; et quod noluit",
+  "chunk_replace": "est bonum quod voluit: et quod noluit",
+  "why": "b54 sheet 239, col 240C line 2 (enlarged x3): \"bonum quod voluit : et quod noluit malum\" - two stacked dots (colon) after voluit; ours semicolon."
+ },
+ {
+  "col": "0246A",
+  "chunk": "0026",
+  "tei_find": "Et sunt alta multa fortassis",
+  "tei_replace": "Et sunt alia multa fortassis",
+  "chunk_find": "Et sunt alta multa fortassis",
+  "chunk_replace": "Et sunt alia multa fortassis",
+  "why": "b54 sheet 245, col 246A line 1 (enlarged x8): \"Et sunt alia multa fortassis\": letters a-l-i-a, the third a short stem without crossbar (dot worn); a t would show an ascender and bar as in \"multa\" next to it. Ours alta."
+ },
+ {
+  "col": "0247B",
+  "chunk": "0027",
+  "tei_find": "quando facita est sapientia",
+  "tei_replace": "quando facta est sapientia",
+  "chunk_find": "quando facita est sapientia",
+  "chunk_replace": "quando facta est sapientia",
+  "why": "b54 sheet 247, col 247B line 1 (enlarged x3): \"quando fac ta est\": letters f-a-c-t-a with a small gap between c and t, no i; ours facita has an extra i."
+ }
+]

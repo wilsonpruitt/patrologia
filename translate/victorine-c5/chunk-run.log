@@ -1,19 +1,19 @@
-applied 70 TEI patch(es) from data/tei-patches/11082.json
+applied 147 TEI patch(es) from data/tei-patches/11082.json
 173 chunks → /Users/wilsonpruitt/patrologia/src/latin/11082
   0000    421w  0173–0175A  DE SACRAMENTIS CHRISTIANAE FIDEI. … TABULA PROLOGI. *In distinctione prologi capitula sunt haec.*
   0001   1554w  0175B–0179B  TABULA PRIORIS LIBRI.
   0002   1317w  0179C–0182D  TABULA PRIORIS LIBRI. (cont.)
   0003    988w  0183–0185D  LIBRI PRIORIS DE SACRAMENTIS PROLOGUS Quare lectionem mutaverit. … CAP. VI. *Quomodo omnes artes subserviunt divinae sapientiae.*
-  0004    418w  0186A–0187A  CAP. VII. *De numero librorum sacri eloquii.*
+  0004    427w  0186A–0187A  CAP. VII. *De numero librorum sacri eloquii.*
   0005   1222w  0187B–0190A  PARS PRIMA. HEXAMERON IN OPERA CONDITIONIS. … CAP. V. *Simul creata fuisse omnia, id est visibilia et invisibilia.*
-  0006   1231w  0190B–0192D  CAP. VI. *De prima informitate rerum omnium qualis fuit, et quandiu mundus in illa permansit.*
+  0006   1232w  0190B–0192D  CAP. VI. *De prima informitate rerum omnium qualis fuit, et quandiu mundus in illa permansit.*
   0007   1172w  0193A–0195C  CAP. VII. *De distinctione formationis.* … CAP. XI. *Quod tres dies lux illuminavit, et quare ante solem facta est.*
   0008    817w  0195D–0197B  CAP. XII. *Sacramentum divinorum operum.*
   0009   1330w  0197C–0200B  CAP. XIII. *Quare dicit Scriptura: « Vidit Deus lucem. »* … CAP. XVII. *De opere secundae diei quando factum est firmamentum.*
   0010   1298w  0200C–0203B  CAP. XVIII. *De qua materia factum sit firmamentum, et quale factum sit.* … CAP. XXV. *Quomodo tribus diebus sequentibus ornatus est mundus.*
   0011    720w  0203C–0206A  CAP. XXVI. *Utrum de ipsis elementis facta sunt quae ad ornatum illorum facta sunt.* … CAP. XXX. *Quatuor esse per quae sermo subsequens decurrit.*
   0012   1310w  0205B–0208B  PARS SECUNDA. DE CAUSA CREATIONIS HOMINIS, ET DE CAUSIS PRIMORDIALIBUS RERUM OMNIUM. … CAP. V. *Quod divinae voluntati et bonitas adfuit et potestas.*
-  0013   1247w  0208C–0211A  CAP. VI. *De tribus perfectis et perficientibus omnia.* … CAP. XII. *Quod tria visibilia mundi, tria invisibilia Dei demonstrant.*
+  0013   1248w  0208C–0211A  CAP. VI. *De tribus perfectis et perficientibus omnia.* … CAP. XII. *Quod tria visibilia mundi, tria invisibilia Dei demonstrant.*
   0014   1269w  0211B–0214A  CAP. XIII. *Quod similitudo Dei in rationali creatura perfectior est quam foris.* … CAP. XXI. *De praedestinatione divina.*
   0015   1196w  0214B–0216D  CAP. XXII. *De potestate Dei et quod potestas dupliciter consideratur in Deo esse: et utroque modo Deum omnipotentem esse.*
   0016   1410w  0217A–0220B  PARS TERTIA. DE COGNITIONE DIVINITATIS. … CAP. XI. *Quod Deus est trinus et unus.*
@@ -27,21 +27,21 @@ applied 70 TEI patch(es) from data/tei-patches/11082.json
   0024   1055w  0240B–0242B  CAP. XIV. *Quod semper impletur voluntas Dei.* … CAP. XIX. *De tribus generibus boni.*
   0025   1257w  0242C–0244D  CAP. XX. *Majus bonum esse illud quo majus bonum est.* … CAP. XXIV. *Quod operatio et permissio Dei signa sunt quid esse bonum sit, etiam si illud bonum non sit; praeceptio et prohibitio signa sunt quid bonum sit, etiam si illud esse bonum non sit.*
   0026    721w  0245A–0246C  CAP. XXV. *Beneplacitum Dei esse aliquando ad rem; aliquando ad actum rei.* … CAP. XXVI. *De rerum ordine in primis et secundis et tertiis.*
-  0027   1314w  0245C–0249C  PARS QUINTA. DE CREATIONE ANGELORUM ET NATURA, ET CONFIRMATIONE ET LAPSU, ET CAETERIS QUAE AD IPSOS PERTINENT. … CAP. VI. *Quales fuerunt angeli quando primo facti sunt.*
-  0028   1351w  0249D–0253A  CAP. VII. *Quod non sunt facti de materia praejacente sicut corporea.* … CAP. XV. *Utrum perfecti facti sint angeli an imperfecti.*
+  0027   1314w  0247A–0249C  PARS QUINTA. DE CREATIONE ANGELORUM ET NATURA, ET CONFIRMATIONE ET LAPSU, ET CAETERIS QUAE AD IPSOS PERTINENT. … CAP. VI. *Quales fuerunt angeli quando primo facti sunt.*
+  0028   1357w  0249D–0253A  CAP. VII. *Quod non sunt facti de materia praejacente sicut corporea.* … CAP. XV. *Utrum perfecti facti sint angeli an imperfecti.*
   0029   1281w  0253B–0255D  CAP. XVI. *Quod tribus modis perfectum dicitur: secundum tempus, secundum naturam, et universaliter.* … CAP. XXI. *Quid sit liberum arbitrium.*
   0030   1379w  0256A–0259A  CAP. XXII. *Quod semper liberum arbitrium non ad praesens spectat, sed ad futurum: nec ad omne, sed ad contingens tantum.* … CAP. XXVII. *Quomodo Deus omnem voluntatem et potestatem angelorum ad suae voluntatis ordinem et dispositionem intorquet.*
   0031   1173w  0259B–0261D  CAP. XXVIII. *Quod quatuor modis Deus coercet voluntatem et potestatem malorum angelorum.* … CAP. XXXI. *Utrum plures remanserunt, quam ceciderunt.*
   0032    514w  0262A–0264A  CAP. XXXII. *De discreta cognominatione angelorum.* … CAP. XXXIV. *De ministeriis angelicis.*
   0033   1208w  0263B–0266B  PARS SEXTA. DE CREATIONE HOMINIS ET STATU EJUS ANTE PECCATU … CAP. IV. *De libero arbitrio.*
-  0034   1314w  0266C–0269B  CAP. V. *De duplici sensu animae.* … CAP. VIII. *De tribus generibus rerum.*
+  0034   1306w  0266C–0269B  CAP. V. *De duplici sensu animae.* … CAP. VIII. *De tribus generibus rerum.*
   0035   1108w  0269C–0271D  CAP. IX. *De gemina custodia vitae inferioris.* … CAP. XIV. *De cognitione creatoris.*
   0036   1345w  0272A–0275A  CAP. XV. *De cognitione sui.--Homo utrum a principio praescierit lapsum et ruinam suam, et caetera omnia mala quae in ipsum et per ipsum in posteros transierint, et utrum etiam praescierit bona quae habiturus fuisset, si in obedientia perstitisset.* … CAP. XVII. *De virtute hominis ante peccatum.*
   0037    995w  0275B–0277B  CAP. XVIII. *Qualis creatus sit primus homo secundum corpus.* … CAP. XXIII. *Utrum justi an injusti nascerentur.*
   0038   1222w  0277C–0280B  CAP. XXIV. *Utrum paternae justitiae haeredes essent.* … CAP. XXVI. *Utrum perfecti nascerentur statura et scientia.*
   0039   1144w  0280C–0283B  CAP. XXVII. *De institutione primi hominis.* … CAP. XXXI. *De ligno vitae.*
   0040    697w  0283C–0284D  CAP. XXXII. *De ligno scientiae boni et mali.* … CAP. XXXVI. *Quare dormienti costa abstracta est.*
-  0041   1080w  0285A–0288A  CAP. XXXVII. *De sex modis operandi.*
+  0041   1083w  0285A–0288A  CAP. XXXVII. *De sex modis operandi.*
   0042   1224w  0287B–0290C  PARS SEPTIMA. DE LAPSU PRIMI HOMINIS. … CAP. IX. *De duobus generibus tentationum.*
   0043   1117w  0290D–0293B  CAP. X. *Uter plus peccavit Adam an Eva.* … CAP. XIV. *De mensura inferioris boni.*
   0044   1320w  0293C–0296B  CAP. XV. *De mensura boni superioris.* … CAP. XX. *Quod necessitas concupiscendi non excusat, quia a voluntate venit.*
@@ -51,13 +51,13 @@ applied 70 TEI patch(es) from data/tei-patches/11082.json
   0048    454w  0305A–0306B  CAP. XXXVIII. *Utrum omnia peccata praecedentium patrum ad filios transeant.*
   0049    723w  0305C–0307D  PARS OCTAVA. DE REPARATIONE HOMINIS. … CAP. III. *Quomodo dispositus est homo ad poenitentiam.*
   0050   1241w  0308A–0310D  CAP. IV. *De causa hominis adversus Deum et diabolum.* … CAP. VII. *Quid ad nos pertinuit passio Christi.*
-  0051   1194w  0311A–0313C  CAP. VIII. *De justitia potestatis et aequitatis.* … CAP. XI. *Qua ratione instituta sunt sacramenta.*
+  0051   1193w  0311A–0313C  CAP. VIII. *De justitia potestatis et aequitatis.* … CAP. XI. *Qua ratione instituta sunt sacramenta.*
   0052    415w  0313D–0314C  CAP. XII. *De tempore institutionis sacramentorum.*
   0053   1147w  0314D–0318A  CAP. XIII. *De institutione conjugii ante peccatum.*
   0054    567w  0317B–0319A  PARS NONA. DE INSTITUTIONE SACRAMENTORUM. … CAP. II. *Quid sit sacramentum.*
   0055   1236w  0319B–0322A  CAP. III. *Quare instituta sint sacramenta.*
   0056    710w  0322B–0323C  CAP. IV. *De distinctione trium operum et trium operantium.*
-  0057   1179w  0323D–0326B  CAP. V. *Institutionem sacramentorum quantum ad Deum dispensationis esse, quantum ad hominem necessitatis.*
+  0057   1178w  0323D–0326B  CAP. V. *Institutionem sacramentorum quantum ad Deum dispensationis esse, quantum ad hominem necessitatis.*
   0058    591w  0326C–0328B  CAP. VI. *De materia sacramentorum.* … CAP. VIII. *De tribus quae necessaria sunt ad salutem.*
   0059     66w  0327C–0327C  PARS DECIMA. DE FIDE.
   0060   1359w  0327D–0331B  CAP. II. *Quid sit fides.*
@@ -68,7 +68,7 @@ applied 70 TEI patch(es) from data/tei-patches/11082.json
   0065    708w  0341D–0344A  CAP. IX. *De sacramento fidei et virtute.*
   0066    757w  0343B–0345C  PARS UNDECIMA. DE NATURALI LEGE. … CAP. V. *Prima differentia, secunda differentia, tertia differentia.*
   0067   1120w  0345D–0348C  CAP. VI. *Quare prima mutata sunt per secunda.* … CAP. VII. *De tribus generibus operum.*
-  0068   1186w  0347C–0351B  PARS DUODECIMA DE LEGE SCRIPTA … CAP. III. *De praeparatione legis.*
+  0068   1186w  0349A–0351B  PARS DUODECIMA DE LEGE SCRIPTA … CAP. III. *De praeparatione legis.*
   0069    468w  0351C–0352C  CAP. IV. *De sacramentis legis scriptae.* … CAP. V. *De immobilibus praeceptis.*
   0070   1120w  0352D–0355A  CAP. VI. *De tribus praeceptis primae tabulae.*
   0071   1542w  0355B–0358C  CAP. VII. *De septem aliis praeceptis quae sunt secundae tabulae.*
@@ -77,7 +77,7 @@ applied 70 TEI patch(es) from data/tei-patches/11082.json
   0074    320w  0364A–0364A  INCIPIT PROLOGUS SECUNDI LIBRI. … LIBRI SECUNDI PARTES SUNT XVIII.
   0075   1580w  0365A–0369C  TABULA LIBRI SECUNDI.
   0076    715w  0369D–0372B  TABULA LIBRI SECUNDI. (cont.)
-  0077    443w  0371C–0373A  INCIPIT LIBER SECUNDUS DE INCARTIONE VERBI ET TEMPORE GRATIAE … CAP. II. *Quare Filius missus est potius quam Pater vel Spiritus sanctus.*
+  0077    444w  0371C–0373A  INCIPIT LIBER SECUNDUS DE INCARTIONE VERBI ET TEMPORE GRATIAE … CAP. II. *Quare Filius missus est potius quam Pater vel Spiritus sanctus.*
   0078   1462w  0373B–0376A  CAP. III. *Quomodo solus Filius carnem suscepit.*
   0079   1569w  0376B–0379B  CAP. IV. *De discretione trium personarum in deitate una.*
   0080    917w  0379C–0381C  CAP. IV. *De discretione trium personarum in deitate una.* (cont.)
@@ -95,31 +95,31 @@ applied 70 TEI patch(es) from data/tei-patches/11082.json
   0092    994w  0415B–0417D  PARS SECUNDA. DE UNITATE ECCLESIAE. … CAP. III. *De duobus parietibus Ecclesiae, clericis et laicis.*
   0093   1133w  0418A–0420C  CAP. IV. *Duas esse vitas, et secundum duas vitas duos populos: et in duobus populis duas potestates, et in utraque diversos gradus et ordines dignitatum; et unam inferiorem, alteram superiorem.* … CAP. VII. *Quomodo Ecclesia terrena possideat.*
   0094    338w  0420D–0422B  CAP. VIII. *Quot modis in saeculari potestate determinanda est justitia.* … CAP. IX. *De ornamentis regiis.*
-  0095   1165w  0421B–0424D  PARS TERTIA. DE ECCLESIASTICIS ORDINIBUS. … CAP. VII. *De lectoribus.*
+  0095   1165w  0421C–0424D  PARS TERTIA. DE ECCLESIASTICIS ORDINIBUS. … CAP. VII. *De lectoribus.*
   0096    649w  0425A–0426B  CAP. VIII. *De exorcistis:* … CAP. X. *De subdiaconis.*
   0097    690w  0426C–0428A  CAP. XI. *De diaconis.*
   0098   1298w  0428B–0431B  CAP. XII. *De presbyteris.* … CAP. XVII. *De archidiaconis.*
   0099    761w  0431C–0434B  CAP. XVIII. *De primicerio.* … CAP. XXIV. *Qua ratione mutatio possit fieri ordinatorum.*
-  0100   1345w  0433B–0437A  PARS QUARTA. DE INDUMENTIS SACRIS. … CAP. IX. *De indumentis novi sacerdotii.*
+  0100   1345w  0433C–0437A  PARS QUARTA. DE INDUMENTIS SACRIS. … CAP. IX. *De indumentis novi sacerdotii.*
   0101    608w  0437B–0438D  CAP. X. *De stola vel orario.* … CAP. XVII. *De vasis sacris*
   0102    736w  0439A–0440D  PARS QUINTA. DE DEDICATIONE ECCLESIAE. … CAP. II. *De his quae visibiliter aguntur in ea.*
   0103    598w  0441A–0442D  CAP. III. *Quod sit mysterium supradictorum.*
-  0104    187w  0441D–0443A  PARS SEXTA. DE SACRAMENTO BAPTISMI
+  0104    187w  0443A–0443A  PARS SEXTA. DE SACRAMENTO BAPTISMI
   0105   2185w  0443B–0447D  CAP. II. *Quid sit baptismus, et de nomine Dei in quo fit baptismus, et de fide et verbo sanctificante.*
   0106   1166w  0448A–0450D  CAP. III. *Quare institutum sit sacramentum baptismi.* … CAP. IV. *Quando institutum sit sacramentum baptismi.*
   0107    464w  0451A–0451D  CAP. V. *Quando homines obligari coeperunt praecepto percipiendi baptismi.* … CAP. VI. *Quid distet inter baptismum Joannis, et Christi; et de forma baptismi Joannis, et Christi.*
   0108   1200w  0452A–0454C  CAP. VII. *Utrum post datum praeceptum baptismi aliquis salvari possit nisi actualiter percepto sacramento baptismi.*
   0109   1061w  0454D–0457A  CAP. VIII. *De sacramentis neophytorum.* … CAP. X. *De exorcismo.*
   0110   1217w  0457B–0460C  CAP. XI. *De his quae post exorcizationem sequuntur in baptismo.* … CAP. XV. *De forma baptismatis.*
-  0111    688w  0459C–0462C  PARS SEPTIMA. DE CONFIRMATIONE. … CAP. VI. *Quanto tempore debeant esse sub disciplina chrismatis qui manus impositionem acceperunt.*
-  0112   1347w  0461C–0465C  PARS OCTAVA. DE SACRAMENTO CORPORIS ET SANGUINIS CHRISTI. … CAP. V. *Quod agnus paschalis figura corporis Christi fuit.*
+  0111    688w  0459D–0462C  PARS SEPTIMA. DE CONFIRMATIONE. … CAP. VI. *Quanto tempore debeant esse sub disciplina chrismatis qui manus impositionem acceperunt.*
+  0112   1347w  0461D–0465C  PARS OCTAVA. DE SACRAMENTO CORPORIS ET SANGUINIS CHRISTI. … CAP. V. *Quod agnus paschalis figura corporis Christi fuit.*
   0113   1316w  0465D–0468C  CAP. VI. *Quod sacramentum altaris et figura est quantum ad panis et vini speciem, et res est quantum ad corporis Christi veritatem.* … CAP. IX. *Qualis intelligenda est mutatio panis et vini in corpus Christi.*
   0114   1303w  0468D–0471C  CAP. X. *Quid significant tres portiones illae quae de corpore Christi in sacramento altaris fiunt.* … CAP. XIII. *Quid fiat de corpore Christi et corporali praesentia ejus post sumptionem sacramenti*
   0115    248w  0472A–0472C  CAP. XIV. *Quod celebratio consecrationis corporis Christi missa vocatur, et quando missa, et a quo primum instituta est et unde missa dicitur.*
   0116   1205w  0471D–0475B  PARS NONA. DE MINORIBUS SACRAMENTIS ET SACRIS. … CAP. VIII. *De aliis sacramentis quae in factis constant.*
   0117   1024w  0475C–0478B  CAP. IX. *De his sacramentis quae verbis constant.* … CAP. X. *De sacris et non sacramentis.*
   0118   1022w  0477C–0480D  PARS DECIMA. DE SIMONIA. … CAP. V. *De eo quod sota corporalia venduntur.*
-  0119    939w  0479D–0482D  PARS UNDECIMA. DE SACRAMENTO CONJUGII. … CAP. III. *De duplici institutione conjugii, et de causa institutionis duplici.*
+  0119    939w  0481A–0482D  PARS UNDECIMA. DE SACRAMENTO CONJUGII. … CAP. III. *De duplici institutione conjugii, et de causa institutionis duplici.*
   0120   1195w  0483A–0485D  CAP. IV. *Quid sit conjugium et qui illud legitime contrahere possint, et quis consensus sit legitimus.*
   0121   1205w  0486A–0488C  CAP. V. *Quando conjugium esse incipiat.*
   0122   2498w  0488D–0494A  CAP. VI. *De iis qui occulte nubunt, vel postquam nupserint contra conjugium aliqua verenda faciunt.*
@@ -174,7 +174,7 @@ applied 70 TEI patch(es) from data/tei-patches/11082.json
   0171   1309w  0614D–0617B  CAP. XVII. *Quid distet inter videre et credere.* … CAP. XXI. *In tribus constare beatitudinem veram.*
   0172    218w  0618A–0618B  CAP. XXII. *Quod sanctis in futuro non ad dolorem, sed ad gaudium proficiet praeteritorum memoria.*
 
-validation OK: 1778 column marks, 605 notes, 185417 words conserved
-⬜ PLATE SPOT CHECK OWED for 11082 — no data/plate-notes/11082.tsv and coverage is "unrecorded". Migne's conjecture notes are NOT captured for this work.
-   Do not infer a zero from a sibling book: sample the plate for THIS work, then set coverage "spot" (checked zero) or recover the notes and re-run.
+validation OK: 1763 column marks, 605 notes, 185428 words conserved
+11082: 4 plate notes — 4 injected, 0 skipped
+  · note 4 (col 0432B): excerpt began at the marker — placed after *De*
 ⚠ unrecognized tags stripped (text kept, tags logged): foreign

@@ -1,0 +1,146 @@
+[
+ {
+  "col": "0252C",
+  "chunk": "0028",
+  "tei_find": "quae conditione\nsibi divinitus",
+  "tei_replace": "quae conditione\nsibi subjecta fuerant pro concessa potestate sibi divinitus",
+  "chunk_find": "quae conditione sibi divinitus",
+  "chunk_replace": "quae conditione sibi subjecta fuerant pro concessa potestate sibi divinitus",
+  "why": "LOST LINE. b54 252C (right column, third paragraph): line ends \"quae condi-/tione sibi subjecta fuerant pro concessa potestate/sibi divinitus sine praesumptione valerent.\" Ours lacks \"subjecta fuerant pro concessa potestate sibi\". Read at native size, line clear."
+ },
+ {
+  "col": "0257B",
+  "chunk": "0030",
+  "tei_find": "sed a idcirco gratia deserebantur",
+  "tei_replace": "sed idcirco a gratia deserebantur",
+  "chunk_find": "sed a idcirco gratia deserebantur",
+  "chunk_replace": "sed idcirco a gratia deserebantur",
+  "why": "WORD ORDER. b54 257B (left col, top, end of line \"non habuerunt; sed idcirco a gratia deserebantur\"): plate prints \"sed idcirco a gratia\"; ours \"sed a idcirco gratia\". Native size, clear."
+ },
+ {
+  "col": "0258A",
+  "chunk": "0030",
+  "tei_find": "mota non est. Nes tamen",
+  "tei_replace": "mota non est. Nec tamen",
+  "chunk_find": "mota non est. Nes tamen",
+  "chunk_replace": "mota non est. Nec tamen",
+  "why": "LETTER. b54 258A (right col, line \"mensuram mota non est. Nec tamen illi malum erat\"): plate prints Nec, c clear at x4 (same c as in \"tamen\" next to it, \"Nec\" not \"Nes\"); ours Nes."
+ },
+ {
+  "col": "0258A",
+  "chunk": "0030",
+  "tei_find": "ad quod mota non est quia si secundum",
+  "tei_replace": "ad quod mota non est. quia si secundum",
+  "chunk_find": "ad quod mota non est quia si secundum",
+  "chunk_replace": "ad quod mota non est. quia si secundum",
+  "why": "STOP. b54 258A (right col, line \"surram non moveri ad quod mota non est. quia si se-\"): a full stop (round dot, enlarged x4) stands after est and quia is lower case; ours has no stop. Plate as printed (stop before lower-case quia is the plate/Migne punctuation)."
+ },
+ {
+  "col": "0267D",
+  "chunk": "0034",
+  "tei_find": "in dono, sed in iis\nquae proposita fuerant in dono, sed in iis\nquae proposita",
+  "tei_replace": "in dono, sed in iis\nquae proposita",
+  "chunk_find": "in dono, sed in iis quae proposita fuerant in dono, sed in iis quae proposita",
+  "chunk_replace": "in dono, sed in iis quae proposita",
+  "why": "DITTOGRAPHY. b54 267D (left col, lines 2-4): plate reads \"Non remuneraretur in his quae jam data fuerant in dono, sed in iis / quae proposita fuerant in praemio.\" (one \"sed in iis quae proposita fuerant\"); ours repeats \"in dono, sed in iis quae proposita fuerant\" twice. Native size, three lines read."
+ },
+ {
+  "col": "0281A",
+  "chunk": "0039",
+  "tei_find": "diligentius non considerare",
+  "tei_replace": "diligentius nos considerare",
+  "chunk_find": "diligentius non considerare",
+  "chunk_replace": "diligentius nos considerare",
+  "why": "LETTER (nos/non). b54 281A (left col, line \"usum diligentius nos considerare oportet.\"): plate prints nos, final s clear at x4; ours non."
+ },
+ {
+  "col": "0288A",
+  "chunk": "0041",
+  "tei_find": "sive aliquando faciat Deus, hoc tamen",
+  "tei_replace": "sive aliquando faciat sive non faciat Deus, hoc tamen",
+  "chunk_find": "sive aliquando faciat Deus, hoc tamen",
+  "chunk_replace": "sive aliquando faciat sive non faciat Deus, hoc tamen",
+  "why": "LOST WORDS. b54 288A (right col, first line): plate \"sive aliquando faciat sive non faciat Deus, hoc tamen\" (top line of the column, clear at native size); ours lacks \"sive non faciat\"."
+ },
+ {
+  "col": "0301C",
+  "chunk": "0046",
+  "tei_find": "mentem infecit; alierum,",
+  "tei_replace": "mentem infecit; alterum,",
+  "chunk_find": "mentem infecit; alierum, id est",
+  "chunk_replace": "mentem infecit; alterum, id est",
+  "why": "plate (b54, 301 left col) prints alte-/rum; ours alierum is a misreading of t as i"
+ },
+ {
+  "col": "0308D",
+  "chunk": "0050",
+  "tei_find": "Sicut Isaias sit: <hi>",
+  "tei_replace": "Sicut Isaias ait: <hi>",
+  "chunk_find": "Sicut Isaias sit: *Puer",
+  "chunk_replace": "Sicut Isaias ait: *Puer",
+  "why": "b54 308D: first letter of the word before 'it:' is worn to a dot fragment (z4); sit is not Latin sense; 1879 reprint OCR reads ait. b54 shows only '.it', so this is PLATE-worn, patched on sense + reprint"
+ },
+ {
+  "col": "0311D",
+  "chunk": "0051",
+  "tei_find": "redemptionem\ngeneris generis humani",
+  "tei_replace": "redemptionem\ngeneris humani",
+  "chunk_find": "redemptionem generis generis humani",
+  "chunk_replace": "redemptionem generis humani",
+  "why": "dittography: b54 311 left col prints 'redem-/ptionem generis humani' once; ours repeats generis"
+ },
+ {
+  "col": "0313A",
+  "chunk": "0051",
+  "tei_find": "<hi>delectus.</hi>",
+  "tei_replace": "<hi>detectus.</hi>",
+  "chunk_find": "*delectus.*",
+  "chunk_replace": "*detectus.*",
+  "why": "b54 313 left col, italic third letter of 'de?ectus' has the same glyph (tall stem, no visible bar) as the t of 'tectus' beside it, at x10; two lines above the plate prints roman 'sunt detecti'; ours delectus is a t/l misreading. Letters seen d-e-(t/l glyph)-e-c-t-u; verdict rests on glyph identity + sense (tectus/detectus)"
+ },
+ {
+  "col": "0315A",
+  "chunk": "0053",
+  "tei_find": "conjugii\nofficio Propterea",
+  "tei_replace": "conjugii\nofficio. Propterea",
+  "chunk_find": "conjugii officio Propterea",
+  "chunk_replace": "conjugii officio. Propterea",
+  "why": "b54 315 left col line 'jugii officio. Propterea' prints a full stop after officio (also in 1879 reprint 'officio. Propterea'); ours lacks it"
+ },
+ {
+  "col": "0315A",
+  "chunk": "0053",
+  "tei_find": "aliena epe egens",
+  "tei_replace": "aliena ope egens",
+  "chunk_find": "aliena epe egens",
+  "chunk_replace": "aliena ope egens",
+  "why": "b54 315 left col: the first letter of 'ope' is a solid round bowl with no bar (compare e of 'egens' beside it, which has the bar), z5; 1879 reprint reads 'ope'; sense: ope egens. ours epe is an OCR slip"
+ },
+ {
+  "col": "0316A",
+  "chunk": "0053",
+  "tei_find": "suadendo decepit, femina",
+  "tei_replace": "suadendo decepit; femina",
+  "chunk_find": "suadendo decepit, femina",
+  "chunk_replace": "suadendo decepit; femina",
+  "why": "b54 316 left-hand of right col (316A): semicolon printed after decepit (enlarged x3, dot over comma clear); 1879 reprint also ';'. Changes the clause division only"
+ },
+ {
+  "col": "0317B",
+  "chunk": "0054",
+  "tei_find": "Tertium. quae sit",
+  "tei_replace": "Tertium, quae sit",
+  "chunk_find": "Tertium. quae sit",
+  "chunk_replace": "Tertium, quae sit",
+  "why": "b54 317 left col: comma printed after Tertium (zoom x5: low comma, no dot above); ours has full stop"
+ },
+ {
+  "col": "0320A",
+  "chunk": "0055",
+  "tei_find": "venerari despiciunt, quia",
+  "tei_replace": "venerari despiciunt. quia",
+  "chunk_find": "venerari despiciunt, quia",
+  "chunk_replace": "venerari despiciunt. quia",
+  "why": "b54 319 right col (320A): small round faint dot, no tail, at baseline after despiciunt (x4), lower-case quia follows; compare 258A. Ours has comma. Judgement call: dot vs worn comma"
+ }
+]

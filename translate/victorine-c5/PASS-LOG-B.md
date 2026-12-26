@@ -1,0 +1,43 @@
+# PASS-LOG-B (reader B, cols 249-320, b54 sheets c0249..c0319), 2026-12-26
+Each sheet: both columns, every line, native 1.0 crops in thirds (page x-range found from the gutter), our Latin beside; FLAGS2-B rows of the sheet glanced at.
+- c0249 (cols 249-250): read. No difference. (FLAGS rows: all OCR noise.)
+- c0251 (cols 251-252): read. 1 patch: 0252C lost line (see pass2-B.json). Plate prints "sequitur. aut voluntati" (251D, full stop before lower-case aut): plate's own, kept.
+- c0253 (253-254): read. No difference. Plate: 254D "ex / stitisse" (hyphen lost in print), 253A "nomi / natur" (worn at the line end), a hand-written "55" in the margin of 254A (owner's mark).
+- c0255 (255-256): read. No difference.
+- c0257 (257-258): read. 3 patches: 257B "sed idcirco a gratia" (ours "sed a idcirco gratia"); 258A "Nec tamen" (ours Nes); 258A "non est. quia" (plate has a stop; enlarged x4, round dot).
+- c0259 (259-260): read. No difference.
+- c0261 (261-262): read incl. foot note (3). No patch; foot note in plate-notes: plate prints "xxxii ubi" with a gap and no comma, quotation in italics (see FLAGS2/SETUP2-B). 261C plate "qnia".
+- c0263 (263-264): read. No difference (PARS SEXTA head, "PECCATU" as printed).
+- c0265 (265-266): read. No difference. Plate 266B "fortis" for foris (kept).
+- c0267 (267-268): read. 1 patch: 267D dittography "sed in iis quae proposita fuerant in dono" twice in ours.
+- c0269 (269-270): read. No difference.
+- c0271 (271-272): read. No patch. 272D... (271D) an ink blot like ; or : stands after "inobedientia hominis" before "per" (enlarged x3): plate fault/uncertain stop, ours has none, flagged. 271C plate "scientia accepit" (kept).
+- c0273 (273-274): read. No difference.
+- c0275 (275-276): read. No difference.
+- c0277 (277-278): read. No difference.
+- c0279 (279-280): read. No difference.
+- c0281 (281-282): read. 1 patch: 281A 'nos considerare' (ours non). Rest no difference.
+- c0283 (283-284): read. No difference.
+- c0285 (285-286): read. No difference.
+- c0287 (287-288): read. 1 patch: 288A lost 'sive non faciat'. PARS SEPTIMA head as printed.
+- c0289 (289-290): read. No difference. Plate 289B 'duae in obedientiae' two words (kept).
+- c0291 (291-292): read. No difference. Plate 292D has a hair-line through 'velle quod'; 292C head 'iusti'.
+- c0293 (293-294): read. No difference.
+- c0295 (295-296): read. No difference.
+- c0297 (297-298): read. No difference. 298D ends 'traduxit · ignorantiam' (raised dot printed; ours ' - ').
+- c0299 (299-300): read. No difference. Quotations at 299D/300B italic then roman reference, as ours.
+- c0301 (301-302) left col read: PATCH 0301C alierum -> alterum (plate alte-/rum).
+- c0301 right col (302) read: no further difference. 302D '(Rom. 1)' printed in italic with the quotation; ours puts it in a note.
+- c0303 (303-304): read. No difference. Vertical hand-ruled bar in left margin of 303B (owner's mark).
+- c0305 (305-306): read. No difference. Hand-drawn underline under 'in medio' in 306C (owner's mark, not print).
+- c0307 (307-308): read. PATCH 0308D 'Isaias sit' -> 'ait' (b54 letter worn, '.it' only; reprint ait). Rest no difference.
+- c0309 (309-310): read. No difference. 309B 'Judicium vero / quia descendens' is as printed (no lost line); 310A 'secuudum' u-turned n printed, ours secundum.
+- c0311 left col (311): PATCH 0311D 'generis generis' -> once (plate once).
+- c0311 right col (312): read. No further difference.
+- c0313 (313-314) left col read: PATCH 0313A delectus -> detectus (italic t/l glyph identical to the t of tectus; roman 'detecti' above).
+- c0313 right col (314): read. No further difference.
+- c0315 (315-316) left col read: PATCH 0315A 'officio.' (stop missing in ours) and PATCH 0315A epe -> ope. PLATE: 315D 'al a quaedam' (i of alia dropped, gap printed), 315B 'ne etiosa' (otiosa; first letter c/e shape), 315D 'Equibus'.
+- c0315 right col (316): PATCH 0316A 'decepit,' -> 'decepit;' (semicolon printed). Rest no difference.
+- c0317 (317-318) left col read: PATCH 0317B 'Tertium.' -> 'Tertium,'. PLATE: 317D 'materiate' printed (materiale intended). 317D defn quote in guillemets as ours.
+- c0317 right col (318): read. No further difference.
+- c0319 (319-320): read. PATCH 0320A 'despiciunt, quia' -> 'despiciunt. quia' (faint round dot, no tail; judgement call). Hand underline under 'medio' in 319C.
