@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S70, C3 Adnotationes mysticae in Psalmos, chunks 0012-0016. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c3/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c3/u0196, g104, cur (OCR only)",
+  "page_map": "translate/victorine-c3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0305C",
+      "to": "0306D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0305",
+      "source": "s262 c0305.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "From 0305C, line 12. No difference. fesium (0306C, enlarged), reliqui, gratiam (0306D) plain. No foot note."
+    },
+    {
+      "from": "0307A",
+      "to": "0308D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0307",
+      "source": "s262 c0307.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "No difference. ut fontem (0308B, enlarged) plain. No foot note."
+    },
+    {
+      "from": "0309A",
+      "to": "0310D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0309",
+      "source": "s262 c0309.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "No difference. et justitiam (0310A) plain. No foot note."
+    },
+    {
+      "from": "0311A",
+      "to": "0312D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0311",
+      "source": "s262 c0311.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "0312D 'dabit,' comma for our full stop (pending). luxum (0312D, enlarged), (I Cor. XII) at 0311D plain. No foot note."
+    },
+    {
+      "from": "0313A",
+      "to": "0314D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0313",
+      "source": "s262 c0313.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "0314B eum for our cum (enlarged), 0314C psalle for our psallo (worn letter, enlarged): pending. No foot note."
+    },
+    {
+      "from": "0315A",
+      "to": "0316D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0315",
+      "source": "s262 c0315.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "0315C ueque, a turned letter, enlarged; our file neque. interiora (0316A, enlarged) plain. Right edge of col. 316 heavily inked, legible. No foot note."
+    },
+    {
+      "from": "0317A",
+      "to": "0318D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0317",
+      "source": "s262 c0317.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "No difference. varia forte (0317B, enlarged) plain. No foot note."
+    },
+    {
+      "from": "0319A",
+      "to": "0320D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0319",
+      "source": "s262 c0319.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "No difference. non aedificat (0320D, enlarged) plain. The right corner number is damaged (reads 32-); the page follows 317/318 and precedes 321/322. No foot note."
+    },
+    {
+      "from": "0321A",
+      "to": "0322B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0321",
+      "source": "s262 c0321.png read by eye in halves, corners read, word by word against our file; 1880 by OCR over the whole range",
+      "found": "To 0322B, Amen. No difference. No foot note."
+    }
+  ]
+}
