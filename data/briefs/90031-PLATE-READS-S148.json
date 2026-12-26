@@ -1,0 +1,93 @@
+{
+  "_note": "Stint S148, 90031 Miscellanea I-II, chunks 0028-0032. a54 = 1854, the control; g79 = 1879, alone for 555-558.",
+  "series": "pl",
+  "volume": 177,
+  "scan": "raw/scans/victorine-d3/a54",
+  "second_witness": "raw/scans/victorine-d3/g79",
+  "page_map": "raw/scans/victorine-d3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0544D",
+      "to": "0544D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0543",
+      "source": "a54 c0543.png, right column from TIT. CXIX, read by eye; g79 the same lines",
+      "found": "illuminare (544D) plain in both."
+    },
+    {
+      "from": "0545A",
+      "to": "0546D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0545",
+      "source": "a54 c0545.png read whole by eye in quarter crops, corners checked; g79 both columns read by eye (left edge of 545 cut off)",
+      "found": "a54 faint in places, made out with g79. lene ad tactum (546D) confirmed in g79."
+    },
+    {
+      "from": "0547A",
+      "to": "0548D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0547",
+      "source": "a54 c0547.png read whole by eye in quarter crops, corners checked; g79 col. 547 read by eye",
+      "found": "extrinsecus (547A), infusionem (547B) plain in both. verbum. Dei (547B): stop in g79, a54 blurred."
+    },
+    {
+      "from": "0549A",
+      "to": "0550D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0549",
+      "source": "a54 c0549.png read whole by eye in quarter crops, corners checked; g79 549B only",
+      "found": "Matth. XIV (549B), Si spiritus (549B) in both."
+    },
+    {
+      "from": "0551A",
+      "to": "0552D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0551",
+      "source": "a54 c0551.png read whole by eye in quarter crops, corners checked; g79 cols 551 and 552A-B read by eye",
+      "found": "laborarent (551A), in carne visibilium specie (552A), Revertente (552B) in both. No foot note."
+    },
+    {
+      "from": "0553A",
+      "to": "0554D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0553",
+      "source": "a54 c0553.png read whole by eye in quarter crops, corners checked; g79 col. 553 read by eye",
+      "found": "pugnaturus (553A) in both. ipso (554B) as patched. Foot: PATROL. CLXXVII, 18."
+    },
+    {
+      "from": "0555A",
+      "to": "0556D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0555",
+      "source": "g79 c0555.png read whole by eye in quarter crops, corners checked; a54 wants the sheet",
+      "found": "sapienta (555B), Sis (556B), simulitudinem (556C), Sapientio (556D): slips of g79. Prudentia sapientiam regit (556D) plain.",
+      "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+      "from": "0557A",
+      "to": "0558D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0557",
+      "source": "g79 c0557.png read whole by eye in quarter crops, corners checked; a54 wants the sheet",
+      "found": "Fili Dei (558A). Three alii clauses (558D).",
+      "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+      "from": "0559A",
+      "to": "0559A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0559",
+      "source": "a54 c0559.png, left column to TIT. CLXII, read by eye",
+      "found": "exercitatos (559A) as patched."
+    }
+  ]
+}

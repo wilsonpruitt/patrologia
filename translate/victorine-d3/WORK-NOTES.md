@@ -32,3 +32,7 @@ I read TIT. LXXXIII whole, TIT. LXXXI in part, 0520 and 0523 against the Latin: 
 
 ## After S147, coordinator's rulings
 I read the opening of TIT. XCIX and TIT. CXVI-CXVIII whole against the Latin: right, no negative lost. Its tables bind. *pius, pietas* of men and God together in one title: "tender, tenderness" (XCIX, CXIII, CXVII): YES; elsewhere of men "piety". *piscis assus* "roasted" where he argues from *assari*, else "broiled": YES. 0537A *habeat* for *abeat*: a slip of a letter, by the sense, no marker: YES. 0543A marker stays. *localis* (TIT. CXVIII): "the man of places". The author's own parenthesis at 0544A is text now, only the locator a note.
+
+## After S148, coordinator's rulings
+I read every marker in its place, TIT. CXXXIX and the opening of TIT. CLVIII: right. Its tables bind. All four `[cj:]` stay, 0544D too (*disponat* "arrange" wants no infinitive). 0556C comma, 0551A, 0553A, 0549B: as it did, crux only.
+**Book II (S151-S153):** *Vulgate* psalm numbers and wording as printed; the verse in italics as the live *Mystical Notes on the Psalms* (11526) and the other live Victorines have it where they have it. TITLE of a chapter: "CHAP. XII." He speaks to a "dearest brother" in the prologue: "thou".

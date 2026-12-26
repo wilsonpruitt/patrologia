@@ -11,3 +11,4 @@
 - **S145 DONE** (.48M; 0010-0015; 3 `[cj:]`; 1 patch waits). Coordinator read TIT. LXXIV-LXXV and the markers: right. **S146, S147, S148 RUNNING.** Spending 1.85M; forecast 7.2M, and the coordinator about .5M: inside the stop line of 8.5M.
 - **S146 DONE** (.52M; 0016-0021; 1 `[cj:]`, 2 `[var:]`). The setup's patch at 0514B WITHDRAWN (coordinator saw the page: *deficias*), re-chunked. Coordinator read TIT. LXXXIII (theophany) whole: right. **S147, S148, S149 RUNNING.** Spending 2.37M.
 - **S147 DONE** (.47M; 0022-0027; 1 `[cj:]`, 3 `[var:]`; its 3 patches and S145's applied, re-chunked). Coordinator read TIT. CXVI-CXVIII: right. **S148, S149, S150 RUNNING.** Spending 2.84M.
+- **S148 DONE** (.45M; 0028-0032; 4 `[cj:]`, no patch). Coordinator read the markers and two titles: right. **S149, S150, S151 (opens Book II) RUNNING.** Spending 3.29M.
