@@ -122,3 +122,5 @@ John 5:19 *omnia quae facit Pater*, *quaecunque facit Pater* for *quaecumque ill
 
 ## TERMS
 Tables 2-3. ⚑ where S103, S104 may clash: *Deus homo* God-man, *Christus homo* the man Christ, *proficere* advance, *per gratiam* through grace, *obnoxius* beholden, *enliven / quicken*.
+
+**Coordinator, 2026-12-26:** 381B *gratiae aequale*: marker taken out, crux only (Werner has it too: the text Hugh gave, not the print). *concedere* grant (385D).

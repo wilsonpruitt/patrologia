@@ -1533,6 +1533,13 @@
    "find": "obediens, fuit quia volenti",
    "replace": "obediens fuit quia volenti",
    "why": "S103b b54: no comma (S103)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0381D",
+   "find": "etiam Levi a que veteris",
+   "replace": "etiam Levi a quo veteris",
+   "why": "S102 b54 last letter broken; 1879 and Werner quo (S102)"
   }
  ]
 }

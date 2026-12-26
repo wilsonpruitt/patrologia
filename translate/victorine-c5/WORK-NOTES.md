@@ -108,3 +108,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S103 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S103.md` bind** (God, man, the man, person; what is said of each). *vitium* flaw of nature, **vice** where vices are conquered (*victor vitiorum*) · *qualis* "of what kind" in heads · *concedere* grant (R13) · *quaternitas* quaternity · *assumens, assumptum* he who took up, what he took up.
 - **Where Hugh's own other work AND Werner agree against the print, mark it `[cj:]`,** even if the printed word gives some sense.
+
+## After S102 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S102.md` bind**: *Deus homo* the God-man, *Christus homo* the man Christ · *ex quo* from the time when · *proficere* advance · *liber, liberatus* free, freed · *concedere* grant · *singularitas* singularity. Markers CONFIRMED but 381B.
+- **A reading that Werner shares with the print is Hugh's text as it went about: no marker,** crux only (unless the sense fails outright).
