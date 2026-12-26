@@ -1,0 +1,11 @@
+[
+ {
+  "col": "0836B",
+  "chunk": "0057",
+  "tei_find": "per Christianismi professionem, vocati,",
+  "tei_replace": "per Christianismi professionem; vocati,",
+  "chunk_find": "per Christianismi professionem, vocati,",
+  "chunk_replace": "per Christianismi professionem; vocati,",
+  "why": "PLATE s262 sheet 835 right col, 836B line 5, enlarged 2.4x: 'per Christianismi professionem; vocati,' a clear semicolon; TEI has a comma. Matches the series 'vocati, per praedicationem, electi per ...'."
+ }
+]

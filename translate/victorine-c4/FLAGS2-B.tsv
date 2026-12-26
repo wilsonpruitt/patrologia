@@ -13,3 +13,8 @@ chunk	col	what	reading	reprints_reading
 0049	0814B	majorem dolo-/lorem habeat: dololorem (syllable repeated across the line break; read at native size; sense: dolorem); TEI keeps dololorem	dolo-lorem	not consulted
 0050	0817A	"in ultimis / bus, ex amore": the syllables "die" are missing before bus (line 2 ends ultimis, line 3 begins bus; enlarged x3); TEI keeps ultimis bus	ultimis bus	cur OCR: ultimis diebus (g104 garbled)
 0051	0819B	Ista est transitoris, illa perpetua (clear s, enlarged x4; sense wants transitoria); TEI keeps transitoris	transitoris	cur/g104 OCR transitoria (F621)
+0052	0823B	sui neminem del ere aggredi (the letter after del has no bowl and a gap follows, enlarged x4; plate reads del ere, sense debere); TEI has debere, so TEI differs from the plate (damaged b); not patched	del ere (b lost)	F-row DIFF d 0823B debere/delere (OCR delere)
+0053	0825C	et hereticos dissipasti, et dumnasti (u for a; enlarged x4); TEI has damnasti, so TEI differs from the plate; not patched (plate misprint)	dumnasti	not consulted (OCR of plate also dumnasti)
+0055	0828C	et luxuria latosos efficiunt (second letter reads a, may be a filled u; enlarged x4; sense lutosos); TEI has lutosos, kept	latosos (? ink-filled u)	not consulted
+0055	0828D	contra populum videlicet fidelinm (n for u, ink-filled; enlarged x4); TEI has fidelium, kept	fidelinm	not consulted
+0055	0828B	daemonibus libertus transitus aperietur (libertus, clear; enlarged x4; the summary at 829C prints liber transitus, sense liber); TEI keeps libertus	libertus	not consulted

@@ -133,6 +133,48 @@
    "find": "a diripientibus cum minime",
    "replace": "a diripientibus eum minime",
    "why": "S76 s262: the bar of the e is lost, as in egenum a line above; 1880 eum; Ps. 34:10 eum"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0777C",
+   "find": "et terrae motus magnus.</hi>",
+   "replace": "et terraemotus magnus.</hi>",
+   "why": "PASS2B PLATE s262 777 left col lower half, enlarged x3: the lemma prints terræmotus as one word (the commentary below prints terraemotus, as TEI has it); TEI lemma has terrae motus as two words, the only such split in the file."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0782B",
+   "find": "ut dici non luceret",
+   "replace": "ut diei non luceret",
+   "why": "PASS2B PLATE s262 781 right col lower half (782B), enlarged x3: prints 'ut diei non luceret' (clear i after e; matches the lemma 'tertia pars diei non luceret'). TEI 'dici' is not a word here. Reprints also read diei."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0799C",
+   "find": "trahebat tertiam parem stellarum",
+   "replace": "trahebat tertiam partem stellarum",
+   "why": "PASS2B PLATE s262 799 left col lower half (799C lemma, Apoc 12:4), enlarged x3: prints 'tertiam partem stellarum' clearly; TEI 'parem' is a typo (flag F522); the commentary at 799D also has 'tertiam partem stellarum'."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0800C",
+   "find": "angeli ejus praelibantur cum dracone",
+   "replace": "angeli ejus praeliabantur cum dracone",
+   "why": "PASS2B PLATE s262 799 right col lower half (800C lemma, Apoc 12:7), enlarged x3: prints 'angeli ejus praeliabantur cum dracone' (as the commentary below, 800D, also has it). TEI 'praelibantur' (a real word, wrong verb) is a typo; flag F527."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0801C",
+   "find": "supernae pietatis dono, ut bonorum angelorum;",
+   "replace": "supernae pietatis dono, et bonorum angelorum;",
+   "why": "PASS2B PLATE s262 801 left col lower half, enlarged x3: prints 'dono, et bonorum angelorum;' (clear e,t). TEI 'ut' is wrong (flag F533: reprints et)."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0810C",
+   "find": "sicut citharaeodorum citharizantium",
+   "replace": "sicut citharaedorum citharizantium",
+   "why": "PASS2B 809R2 enlarged x3: plate prints citharaedorum (ae ligature, d), no o; lemma 810B is citharaedorum"
   }
  ]
 }

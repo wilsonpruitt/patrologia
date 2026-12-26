@@ -26,3 +26,8 @@
 | 815 (815A-816D) | both columns read; text agrees with TEI; CAPUT VIII head as TEI; 815D infinalitatem confirmed as printed (enlarged x4, fi ligature then nalitatem), kept. Flags OCR noise (13 DIFF, 10 F/G). |
 | 817 (817A-818D) | both columns read; text agrees with TEI; one plate fault to FLAGS2-B (817A "ultimis / bus": die dropped, cur reprint has diebus; F612). LIBER QUINTUS, DE VISIONE QUINTA, PROLOGUS heads as TEI. Flags OCR noise (18 DIFF, 8 F/G). |
 | 819 (819A-820D) | both columns read; text agrees with TEI; CAPUT PRIMUM head as TEI; one plate fault to FLAGS2-B (819B transitoris for transitoria, F621). Flags OCR noise (21 DIFF, 5 F/G). |
+| 821 (821A-822D) | both columns read; text agrees line by line; CAPUT II head as TEI. Flags OCR noise (14 DIFF, 8 F/G). |
+| 823 (823A-824D) | both columns read; text agrees with TEI; CAPUT III, IV heads as TEI; Judeae (823 right, 824A) confirmed as printed. One damaged letter to FLAGS2-B (823B debere/del ere). Flags OCR noise (19 DIFF, 9 F/G). |
+| 825 (825A-826D) | both columns read; text agrees with TEI; CAPUT V, VI, VII heads as TEI. One plate fault to FLAGS2-B (825C dumnasti; TEI damnasti). Flags OCR noise (15 DIFF, 11 F/G). |
+| 827 (827A-828D) | both columns read; text agrees with TEI; CAPUT VIII head as TEI. Two plate faults to FLAGS2-B (828C latosos, 828D fidelinm, both ink-filled u; TEI has the right word). Flags OCR noise (13 DIFF, 4 F/G). |
+| 829 (829A-830D) | both columns read (830 is agent C territory: read, no discrepancy); text agrees with TEI; CAPUT IX head as TEI; no patch. Flags OCR noise (18 DIFF, 8 F/G). Sheet 828B libertus was recorded under 827. |
