@@ -1274,6 +1274,41 @@
    "find": "solum possunt, comprehendi",
    "replace": "solum possunt comprehendi",
    "why": "S99 b54 and 1879: no comma (stint S99)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0186A",
+   "find": "אלה הדברים",
+   "replace": "אלה הדבים",
+   "why": "S89 b54 enlarged ten times: five letters, no resh (stint S89, coordinator); 1879 has the resh"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0187C",
+   "find": "sanctorum\nPatrum, qui ante vos",
+   "replace": "sanctorum\nPatrum qui ante vos",
+   "why": "S89 b54: no comma (S89)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0191D",
+   "find": "et positum est,\nut divideret",
+   "replace": "et positum est\nut divideret",
+   "why": "S89 b54, 1879: no comma (S89)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0192D",
+   "find": "Nam spiritualis natura,\n(cum simplex",
+   "replace": "Nam spiritualis natura\n(cum simplex",
+   "why": "S89 b54: no comma (S89)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0195D",
+   "find": "lucere sol justitiae,\nquia sic",
+   "replace": "lucere sol justitiae;\nquia sic",
+   "why": "S89 b54: semicolon (S89)"
   }
  ]
 }

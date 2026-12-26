@@ -7,5 +7,50 @@
   "chunk_find": "inter se, dicentes. *Quis est hic",
   "chunk_replace": "inter se, dicentes, *Quis est hic",
   "why": "b54 sheet 551, col 551B (left column, 3rd crop of the middle, enlarged x3): \"murmuraverunt inter se, dicentes, Quis est hic qui etiam\": the mark after dicentes has a tail, a comma, like the comma after \"inter se,\" on the same line; ours has a stop."
+ },
+ {
+  "col": "0563A",
+  "chunk": "0150",
+  "tei_find": "quam dileetio. Sic",
+  "tei_replace": "quam dilectio. Sic",
+  "chunk_find": "quam dileetio. Sic",
+  "chunk_replace": "quam dilectio. Sic",
+  "why": "b54 sheet 563, col 563A (left column, first third, enlarged x3.2): \"videtur prior esse remissio quam dilectio. Sic\": the letter after \"dile\" is a worn c (thin arc open to the right, hairline broken, no crossbar of an e), then t i o; the 1879 reprint prints dilectio; ours has \"dileetio\", a non-word."
+ },
+ {
+  "col": "0592D",
+  "chunk": "0163",
+  "tei_find": "<hi>VIRG. Aeneid. lib. VI, v. 740 et seq.</hi>",
+  "tei_replace": "VIRG. Aeneid. lib. VI, v. 740 et seq.",
+  "chunk_find": "*VIRG. Aeneid. lib. VI, v. 740 et seq.*",
+  "chunk_replace": "VIRG. Aeneid. lib. VI, v. 740 et seq.",
+  "why": "b54 sheet 591, col 592D (right column, last third, enlarged x3): the source line \"VIRG. Aeneid. lib. VI, v. 740 et seq.\" under the three verse lines is upright roman (VIRG. in small capitals, \"Aeneid. lib. vi, v. 740 et seq.\" upright, not slanted); only the three verse lines are italic. Ours wraps the source line in italics."
+ },
+ {
+  "col": "0594C",
+  "chunk": "0164",
+  "tei_find": "<hi>VIRG. Aeneid. lib. VI, V. 664.</hi>",
+  "tei_replace": "VIRG. Aeneid. lib. VI, v. 664.",
+  "chunk_find": "*VIRG. Aeneid. lib. VI, V. 664.*",
+  "chunk_replace": "VIRG. Aeneid. lib. VI, v. 664.",
+  "why": "b54 sheet 593, col 594C (right column, middle third): under the italic verse \"Quique sui memores alios fecere merendo,\" the source line \"VIRG. Aeneid. lib. vi, v. 664.\" is upright roman (VIRG. in small capitals, Aeneid upright), and the letter before 664 is a lower-case v, as in \"v. 740\" at 592D; ours has the line in italics and a capital V."
+ },
+ {
+  "col": "0595A",
+  "chunk": "0164",
+  "tei_find": "omnibus farere,",
+  "tei_replace": "omnibus facere,",
+  "chunk_find": "omnibus farere,",
+  "chunk_replace": "omnibus facere,",
+  "why": "b54 sheet 595, col 595A (left column, enlarged x3 and x4): the line ends \"regeneratis omnibus fa-\" and the next line opens \"cere, ut nullus\": the second part is c-e-r-e with a round c, not r-e-r-e; ours has \"farere\", a non-word (OCR r for c); reprint reads facere."
+ },
+ {
+  "col": "0598B",
+  "chunk": "0165",
+  "tei_find": "spiritu cris sui",
+  "tei_replace": "spiritu oris sui",
+  "chunk_find": "spiritu cris sui",
+  "chunk_replace": "spiritu oris sui",
+  "why": "b54 sheet 597, col 598B (right column, middle, enlarged x4): \"quem Dominus Jesus interficiet spiritu oris sui (II Thess. II)\": round o (closed bowl) before ris, not c; ours \"cris\" is a non-word, and the same quotation at 597B reads oris."
  }
 ]

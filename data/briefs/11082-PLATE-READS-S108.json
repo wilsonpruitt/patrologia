@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S108 (second pilot), Victorine C5, De sacramentis, chunks 0112-0117. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0461D",
+      "to": "0462D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0461",
+      "source": "b54 c0461.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0461.png at the marker sites only",
+      "found": "Lower half (Part 8 begins) letter for letter; 462D semetipse, last letter blotted, e. One difference: the stop after CAP in the head of ch. III, pending. No foot note."
+    },
+    {
+      "from": "0463A",
+      "to": "0464D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0463",
+      "source": "b54 c0463.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0463.png at the marker sites only",
+      "found": "Letter for letter. eamdam, mortalis non dabatur, Hoc ... dicta sint plain. No difference. No foot note."
+    },
+    {
+      "from": "0465A",
+      "to": "0466D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0465",
+      "source": "b54 c0465.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0465.png at the marker sites only",
+      "found": "Letter for letter. exterminator Deus, mortus, vero mortuus plain. No difference. No foot note."
+    },
+    {
+      "from": "0467A",
+      "to": "0468D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0467",
+      "source": "b54 c0467.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0467.png at the marker sites only",
+      "found": "Letter for letter. speciem illam velavit, in et substantiam plain; the patches of setup (in tertio, in nihilum, coepit) confirmed. No foot note."
+    },
+    {
+      "from": "0469A",
+      "to": "0470D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0469",
+      "source": "b54 c0469.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0469.png at the marker sites only",
+      "found": "Letter for letter. amplius moriturum without non, Quod sit contingat plain; head of ch. XIII without a stop. No foot note."
+    },
+    {
+      "from": "0471A",
+      "to": "0472D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0471",
+      "source": "b54 c0471.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0471.png at the marker sites only",
+      "found": "Letter for letter. ea, etiam ut si solet, Caetera aut plain; constet. with a stop. One difference: quaecunque (0472D), pending. No foot note."
+    },
+    {
+      "from": "0473A",
+      "to": "0474D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0473",
+      "source": "b54 c0473.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0473.png at the marker sites only",
+      "found": "Letter for letter. illaesiones, quo, recordatione et peccatorum plain. No difference. No foot note."
+    },
+    {
+      "from": "0475A",
+      "to": "0476D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0475",
+      "source": "b54 c0475.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0475.png at the marker sites only",
+      "found": "Letter for letter. frequentant without non, praeter omnia, populus, concludentes plain. One difference: eum (0475A), pending. No foot note."
+    },
+    {
+      "from": "0477A",
+      "to": "0478B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0477",
+      "source": "b54 c0477.png read by eye in three overlapping bands at native size, both columns, corners and last lines; u176 c0477.png not opened",
+      "found": "Upper half to the end of Part 9, letter for letter. No difference. Running head reads PARS X. No foot note."
+    }
+  ]
+}

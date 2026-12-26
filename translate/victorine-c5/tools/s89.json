@@ -1,0 +1,47 @@
+[
+ {
+  "col": "0186A",
+  "chunk": "0004",
+  "tei_find": "אלה הדברים",
+  "tei_replace": "אלה הדבים",
+  "chunk_find": "אלה הדברים",
+  "chunk_replace": "אלה הדבים",
+  "why": "b54 enlarged ten times: five letters, no resh (stint S89, coordinator); 1879 has the resh"
+ },
+ {
+  "col": "0187C",
+  "chunk": "0005",
+  "tei_find": "sanctorum\nPatrum, qui ante vos",
+  "tei_replace": "sanctorum\nPatrum qui ante vos",
+  "chunk_find": "sanctorum Patrum, qui ante vos",
+  "chunk_replace": "sanctorum Patrum qui ante vos",
+  "why": "b54: no comma (S89)"
+ },
+ {
+  "col": "0191D",
+  "chunk": "0006",
+  "tei_find": "et positum est,\nut divideret",
+  "tei_replace": "et positum est\nut divideret",
+  "chunk_find": "et positum est, ut divideret",
+  "chunk_replace": "et positum est ut divideret",
+  "why": "b54, 1879: no comma (S89)"
+ },
+ {
+  "col": "0192D",
+  "chunk": "0006",
+  "tei_find": "Nam spiritualis natura,\n(cum simplex",
+  "tei_replace": "Nam spiritualis natura\n(cum simplex",
+  "chunk_find": "Nam spiritualis natura, (cum simplex",
+  "chunk_replace": "Nam spiritualis natura (cum simplex",
+  "why": "b54: no comma (S89)"
+ },
+ {
+  "col": "0195D",
+  "chunk": "0008",
+  "tei_find": "lucere sol justitiae,\nquia sic",
+  "tei_replace": "lucere sol justitiae;\nquia sic",
+  "chunk_find": "lucere sol justitiae, quia sic",
+  "chunk_replace": "lucere sol justitiae; quia sic",
+  "why": "b54: semicolon (S89)"
+ }
+]

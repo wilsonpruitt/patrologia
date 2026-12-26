@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S89, Victorine C5, De sacramentis, chunks 0003-0008. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0183A",
+      "to": "0184C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0183",
+      "source": "b54 c0183.png read by eye in half-column crops at native size, corners and last lines; u176 at the doubtful places, by eye or OCR",
+      "found": "Letter for letter with our file. tractatio quae in two words. The full-width prologue read too. No foot note."
+    },
+    {
+      "from": "0185A",
+      "to": "0186D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0185",
+      "source": "b54 c0185.png read by eye in half-column crops at native size, corners and last lines; u176 at the doubtful places, by eye or OCR",
+      "found": "Letter for letter. Hebrew enlarged: 186A the last title lacks its resh on b54 (pending); ונקרא and קלורת as our file. No foot note."
+    },
+    {
+      "from": "0187A",
+      "to": "0188D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0187",
+      "source": "b54 c0187.png read by eye in half-column crops at native size, corners and last lines; u176 at the doubtful places, by eye or OCR",
+      "found": "One comma (187C, pending). adesse in one word. No foot note."
+    },
+    {
+      "from": "0189A",
+      "to": "0190D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0189",
+      "source": "b54 c0189.png read by eye in half-column crops at native size, corners and last lines; u176 at the doubtful places, by eye or OCR",
+      "found": "Letter for letter. coeperit, ut ergo, mobile, adesse plain. No foot note."
+    },
+    {
+      "from": "0191A",
+      "to": "0192D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0191",
+      "source": "b54 c0191.png read by eye in half-column crops at native size, corners and last lines; u176 at the doubtful places, by eye or OCR",
+      "found": "A comma at 191D and one at 192D that the plate does not have (pending). The three patches of setup confirmed. No foot note."
+    },
+    {
+      "from": "0193A",
+      "to": "0194D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0193",
+      "source": "b54 c0193.png read by eye in half-column crops at native size, corners and last lines; u176 at the doubtful places, by eye or OCR",
+      "found": "Letter for letter. No foot note."
+    },
+    {
+      "from": "0195A",
+      "to": "0196D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0195",
+      "source": "b54 c0195.png read by eye in half-column crops at native size, corners and last lines; u176 at the doubtful places, by eye or OCR",
+      "found": "A semicolon at 195D (pending). The four patches of setup confirmed. materiam plain. No foot note."
+    },
+    {
+      "from": "0197A",
+      "to": "0197B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0197",
+      "source": "b54 c0197.png read by eye in half-column crops at native size, corners and last lines; u176 at the doubtful places, by eye or OCR",
+      "found": "Left column to CAP. XIII, letter for letter. The rest is S90's. No foot note."
+    }
+  ]
+}

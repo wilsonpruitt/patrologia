@@ -56,3 +56,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S99 (coordinator, 2026-12-26)
 - **Tables 1-5 at the head of `src/english/11082/cruces-S99.md` bind** (faith; the degrees of certainty; the three eyes; who speaks). *cognitio* **cognition** everywhere, in heads too (I.3 *De cognitione divinitatis*); *scientia* knowledge; *notitia* acquaintance; *constare in* consist in; *approbare* approve of a side taken, prove of things not seen; *aestimatio* reckoning, *existimatio* supposition; *per speciem* by sight.
 - Markers CONFIRMED (331C *non* one too many: his own sentence before it; 337C kept). *velle* before a verb of saying or thinking, where will is not in question: "wish".
+
+## After S89 (coordinator, 2026-12-26)
+- **Tables 1-5 at the head of `src/english/11082/cruces-S89.md` bind** (the two works, word for word; the three senses; Genesis 1; matter and form; *simul* "at once" and nothing else so). *principium* **beginning** in this work (187A-B, a play on Gen 1:1), also where 11054 has "principle". *illustrare* enlighten, of the soul; light up, of bodies. Read 0003 and 0007 for the voice.
+- Markers CONFIRMED (196A *per materiam* / *munditiam* kept, the least sure). 186A: a third Hebrew slip of the print, *הדבים*, patched into the Latin and marked. 190D, 192D crux only. More wrong locators: 190A (Eccle. for Eccli.), 197A (Joan. for I Joan.).
