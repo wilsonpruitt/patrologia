@@ -1,9 +1,11 @@
 #!/usr/bin/env node
-// DRAFT (2026-12-26): prototype of the schools redesign. Writes ONLY to sketch/next/ -- never to site/.
+// DRAFT (2026-12-26): the schools redesign. Writes to sketch/next/. With --live (only after Wilson's OK) it writes to site/:
+// run it AFTER build-site.mjs, since it reworks the landing that build-landing.mjs has just written.
 // Preview: node scripts/preview-next.mjs  ->  http://127.0.0.1:8938/
 import fs from 'node:fs'; import path from 'node:path';
+import { EN, BIBLE, LADDER, CIRCLE, RANKS, FENCE, MEADOW, MAXG, MARGINS } from './lib/school-data.mjs';
 import { header, footer, head as baseHead, esc } from './lib/chrome.mjs';
-const ROOT = path.join(import.meta.dirname, '..'), OUT = path.join(ROOT, 'sketch/next');
+const ROOT = path.join(import.meta.dirname, '..'), LIVE = process.argv.includes('--live'), OUT = path.join(ROOT, LIVE ? 'site' : 'sketch/next');
 const J = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const V = J('data/schools.draft.json').victorines, bios = J('data/author-bios.json'), W = J('data/works.json').works;
 const live = [...J('site/resolver-data.json').works];
@@ -11,8 +13,8 @@ const live = [...J('site/resolver-data.json').works];
 const byId = {}; for (const w of live) { const h = fs.readFileSync(path.join(ROOT, 'site', w.path, 'index.html'), 'utf8').slice(0, 12000); const m = h.match(/name="migne-idno" content="(\d+)"/); if (m) byId[m[1]] = w; }
 const reg = {}; for (const w of W) for (const t of w.texts) reg[t.idno] = { ...t, author: w.author };
 const cite = w => `${w.series.toUpperCase()} ${w.vol}`;
-const NAVX = h => h.replace('<a href="/authors/"', '<a href="/schools/">Schools</a>\n    <a href="/authors/"');
-const page = (o, body) => baseHead(o).replace('</head>', '<link rel="stylesheet" href="/next.css">\n</head>') + `<body class="nx ${o.cls || ''}">\n` + NAVX(header(o.cur)) + body + footer() + `\n${o.js ? `<script>${o.js}</script>` : ''}</body></html>`;
+const NAVX = h => h.replace(/<a href="\/authors\/"[^>]*>Authors<\/a>/, '<a href="/schools/">Schools</a>');
+const page = (o, body) => baseHead(o).replace('</head>', `<link rel="stylesheet" href="/${LIVE ? 'schools' : 'next'}.css">\n</head>`) + `<body class="nx ${o.cls || ''}">\n` + NAVX(header(o.cur)) + body + footer() + `\n${o.js ? `<script>${o.js}</script>` : ''}</body></html>`;
 const write = (p, s) => { const f = path.join(OUT, p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
 
 // ---------- the figures: each school is drawn from an image in its own books. One stroke weight, one accent. ----------
@@ -28,17 +30,15 @@ const FIG = {
   meadow: S(`<path d="M14 172H186"/>${[[30, 96], [52, 60], [76, 108], [100, 44], [124, 88], [148, 58], [170, 104]].map(([x, y], i) => `<path d="M${x} 172V${y + 8}M${x} ${y + 50}q-10-2-11-13"/><circle cx="${x}" cy="${y}" r="7" ${i === 3 ? 'class="hot"' : ''}/>${[0, 72, 144, 216, 288].map(a => `<path transform="rotate(${a} ${x} ${y})" d="M${x} ${y - 7}v-7"/>`).join('')}`).join('')}`, 'A meadow in flower'),
 };
 
-// English titles for the plain pages (the Latin follows, small)
-const EN = { ambigua: 'The Ambigua: Hard Places in Gregory and Dionysius', 'quaestiones-ad-thalassium': 'Questions to Thalassius', 'quaestiones-et-dubia': 'Questions and Doubts', 'capita-alia': 'Other Chapters', 'capita-de-caritate': 'Chapters on Love', 'capita-theologica': 'Chapters on Theology and the Economy', 'diversa-capita': 'Various Chapters', 'liber-asceticus': 'The Ascetic Life', mystagogia: 'The Mystagogy', 'oratio-dominica': 'On the Lord’s Prayer', 'psalm-59': 'On Psalm 59', opuscula: 'Theological and Polemical Works', disputatio: 'The Dispute with Pyrrhus', epistulae: 'Letters', 'acta': 'The Acts of the Trial', 'epistula-ad-thalassium-commemoratio': 'From a Letter to Thalassius', 'computus-ecclesiasticus': 'On Reckoning Easter', 'ad-theopemptum': 'To Theopemptus' };
 const auth = n => live.filter(w => w.author === n), slug = r => live.filter(w => r.test(w.path));
 const SCH = [
   { k: 'victorines', fig: 'ark', n: 'The Victorines', p: 'Paris, twelfth century', who: 'Hugh, Richard, Adam, Walter, the abbots', src: 'Hugh drew Noah’s ark as a map of the Church.', works: live.filter(w => /of Saint Victor$|Hugone/.test(w.author)) },
-  { k: 'maximus', fig: 'five', n: 'Maximus the Confessor', p: 'Constantinople, Africa, exile; c. 580 – 662', who: 'Maximus, with the acts of his trial', src: 'Five divisions run through all things, and man was made to heal them.', works: auth('Maximus the Confessor') },
-  { k: 'dionysius', fig: 'triads', n: 'Dionysius and his readers', p: 'Syria, then everywhere', who: 'The Areopagite, Eriugena, Hugh', src: 'Nine orders of angels, in three threes.', works: slug(/dionysii|\/pg\/3\/|hierarchi/) },
-  { k: 'eriugena', fig: 'circle', n: 'John Scottus Eriugena', p: 'The court of Charles the Bald, ninth century', who: 'Eriugena and the books once given to him', src: 'Nature goes out from God in four forms, and returns.', works: live.filter(w => /Eriugena/.test(w.author)) },
+  { k: 'maximus', fig: 'five', n: 'Maximus the Confessor', p: 'Constantinople, Africa, exile; c. 580 – 662', who: 'Maximus, with the acts of his trial', src: 'Five divisions run through all things, and man was made to heal them.', works: MAXG.flatMap(g => g[1]).map(k => live.find(w => w.path === `/${k}/`)) },
+  { k: 'dionysius', fig: 'triads', n: 'Dionysius and his readers', p: 'Syria, then everywhere', who: 'The Areopagite, Eriugena, Hugh', src: 'Nine orders of angels, in three threes.', works: RANKS.flatMap(r => r.w).map(k => live.find(w => w.path === `/${k}/`)) },
+  { k: 'eriugena', fig: 'circle', n: 'John Scottus Eriugena', p: 'The court of Charles the Bald, ninth century', who: 'Eriugena and the books once given to him', src: 'Nature goes out from God in four forms, and returns.', works: live.filter(w => /Eriugena|Thomas Gale/.test(w.author)) },
   { k: 'boethius', fig: 'ladder', n: 'Boethius', p: 'Ravenna and Pavia, d. 524', who: 'The arts, the logic, the prison', src: 'Philosophy’s robe has a ladder woven into it.', works: auth('Boethius') },
-  { k: 'gloss', fig: 'gloss', n: 'The Ordinary Gloss', p: 'Laon, twelfth century', who: 'Anselm of Laon and his school, with Lyra', src: 'Scripture in the middle of the page, the Fathers around it.', works: live.filter(w => /^Anselm of Laon|Lyra|Burgos|Douai/.test(w.author)) },
-  { k: 'song', fig: 'garden', n: 'Readers of the Song of Songs', p: 'Six centuries', who: 'Justus, Alcuin, Haimo, Wolbero, Philip, and more', src: '“A garden enclosed, a fountain sealed.”', works: slug(/cantic[ao].*(cantic|contexta)|commentaria-in-cantica/) },
+  { k: 'gloss', fig: 'gloss', n: 'The Ordinary Gloss', p: 'Laon, twelfth century', who: 'Anselm of Laon and his school, with Lyra', src: 'Scripture in the middle of the page, the Fathers around it.', works: live.filter(w => /^Anselm of Laon|Lyra|Burgos|Douai/.test(w.author) || /pl\/114\/expositio/.test(w.path)) },
+  { k: 'song', fig: 'garden', n: 'Readers of the Song of Songs', p: 'Six centuries', who: 'Justus, Alcuin, Haimo, Wolbero, Philip, and more', src: '“A garden enclosed, a fountain sealed.”', works: FENCE.map(f => live.find(w => w.path === `/${f[0]}/`)) },
   { k: 'desert', fig: 'meadow', n: 'Palestine and the desert', p: 'Gaza, Mar Saba, Jerusalem; sixth and seventh centuries', who: 'Dorotheus, Moschus, Sophronius, Antiochus', src: 'John Moschus called his book of monks the Meadow.', works: live.filter(w => /Dorotheus|Moschus|Sophronius|Antiochus|Procopius/.test(w.author)) },
 ];
 
@@ -49,7 +49,7 @@ const latest = (L.slice(a, b).match(/<li>[\s\S]*?<\/li>/g) || []).slice(0, 3).ma
 const frieze = SCH.map(s => `<li><a href="/schools/${s.k}/">${FIG[s.fig]}<span class="n">${s.n}</span><span class="c">${s.works.length} works</span></a></li>`).join('\n');
 L = L.slice(0, a) + `<section class="frieze" aria-labelledby="fz"><div class="fz-head"><h2 id="fz">Or come in by a school</h2><p>Each one is drawn from an image in its own books.</p></div><ul>${frieze}</ul>
 <p class="fz-more"><a href="/schools/">All schools and figures</a><span class="latest">Newest in English: ${latest.join('; ')}. <a href="/browse/">All ${live.length} works</a></span></p></section>\n` + L.slice(b);
-L = NAVX(L.replace('</head>', '<link rel="stylesheet" href="/next.css">\n</head>')).replace('<body>', '<body class="nx">');
+L = NAVX(L.replace('</head>', `<link rel="stylesheet" href="/${LIVE ? 'schools' : 'next'}.css">\n</head>`)).replace('<body>', '<body class="nx">');
 write('index.html', L);
 
 // ---------- schools index ----------
@@ -59,23 +59,90 @@ write('schools/index.html', page({ title: 'Schools and Figures — Migne', descr
 <ol class="sx-l">${SCH.map(s => `<li><a class="f" href="/schools/${s.k}/" tabindex="-1" aria-hidden="true">${FIG[s.fig]}</a><div><h2><a href="/schools/${s.k}/">${s.n}</a></h2><p class="pl">${s.p}</p><p>${s.who}.</p><p class="im">${s.src}</p><p class="ct">${s.works.length} works in English</p></div></li>`).join('')}</ol>
 <section class="az"><h2>Every figure, A to Z</h2><ul>${Object.keys(names).sort((x, y) => x.localeCompare(y)).map(n => `<li><a href="/authors/">${esc(n)}</a> <span>${names[n].length}</span></li>`).join('')}</ul></section></main>`));
 
-// ---------- plain school page ----------
-const GROUPS = {
-  maximus: [['The great questions', /ambigua|thalassium\/$|quaestiones-et-dubia/], ['The ascetic life', /asceticus|caritate|theologica\/$|diversa|alia/], ['Prayer and liturgy', /mystagogia|oratio-dom|psalm-59/], ['The controversy and the trial', /opuscula|disputatio|acta|commemoratio|epistulae/], ['Smaller things', /./]],
-  boethius: [['The arts', /arithmetica|geometr|musica/], ['Philosophy in prison', /consolatione/], ['Logic', /topic|syllogis|analytic|sophistic|porphyrium|categorias|interpretatione|divisione|rhetor|diffinitione/], ['On God and Christ', /trinit|person|fidei|substantiae/], ['Printed as his', /./]],
-};
-const LEDE = { maximus: bios['Maximus Confessor'].bio.split(' In the Latin Patrology')[0], boethius: bios.Boetius?.bio, eriugena: bios['Joannes Scotus Erigena']?.bio };
-for (const s of SCH) if (s.k !== 'victorines') {
-  let left = [...s.works]; const gs = (GROUPS[s.k] || [[s.k === 'song' || s.k === 'gloss' ? 'The works' : 'The works', /./]]).map(([t, r]) => { const g = left.filter(w => r.test(w.path)); left = left.filter(w => !g.includes(w)); return [t, g]; }).filter(g => g[1].length);
-  const many = new Set(s.works.map(w => w.author)).size > 1;
-  write(`schools/${s.k}/index.html`, page({ title: `${s.n} — Migne`, description: `${s.n}: every work in English on this site.`, path: `/schools/${s.k}/`, cur: 'schools' }, `
-<main class="sc"><header class="sc-h">${FIG[s.fig]}<div><h1>${s.n}</h1><p class="pl">${s.p}</p>${LEDE[s.k] ? `<p class="ld">${LEDE[s.k]}</p>` : ''}<p class="im">The figure: ${s.src}</p></div></header>
-${gs.map(([t, g]) => `<section><h2>${t}</h2><ul>${g.map(w => `<li><a href="${w.path}">${s.k === 'maximus' && EN[w.slug] || esc(w.title)}</a>${s.k === 'maximus' && EN[w.slug] ? ` <span class="by"><i>${esc(w.title)}</i></span>` : ''}${many ? ` <span class="by">${esc(w.author)}</span>` : ''} <span class="ci">${cite(w)}</span></li>`).join('')}</ul></section>`).join('')}</main>`));
+// ---------- shared pieces ----------
+const KEY = w => w.path.slice(1, -1), byKey = Object.fromEntries(live.map(w => [KEY(w), w]));
+const VEN = Object.fromEntries(V.figures.flatMap(f => Object.values(f.rooms).flat()).concat(V.nests.map(n => [n.id, n.en]), [['11517', 'Letters'], ['11513', 'Letters'], ['11516', 'Letters'], ['11518', 'Letters']]).filter(x => byId[x[0]]).map(x => [KEY(byId[x[0]]), x[1]]));
+const en = w => EN[KEY(w)] || VEN[KEY(w)] || w.title;
+const A_ = (k, t) => { const w = byKey[k]; if (!w) throw new Error('not live: ' + k); return `<a href="${w.path}" title="${esc(w.title)}, ${cite(w)}">${t || en(w)}</a>`; };
+const NAME = { 'Auctor incertus': 'Anonymous', 'Auctor incertus (ex Hugone de S. Victore)': 'A Compiler from Hugh of Saint Victor', 'Gilbertus Foliot': 'Gilbert Foliot', 'Antiochus Monachus (Antiochus of the Laura of Saint Sabas)': 'Antiochus of Mar Saba' };
+// a biography written for one work's page may speak of “this piece”; that sentence is dropped where no piece is in view
+const life = t => t.split(/(?<=[.!?])\s+(?=[A-Z])/).filter(x => !/\b([Tt]his (piece|text|extract|commentary|compendious|translation|work|book|two-book|letter)|the present work|the dedication here)\b/.test(x) || /known of him beyond/.test(x)).join(' ');
+const dispName = n => NAME[n] || n.replace(/ \([^)]*\)$/, m => /\?|ex /.test(m) ? m : '');
+const fslug = n => dispName(n).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const BIO2 = { 'Angelomus of Luxeuil': { latin: 'Angelomus Luxovensis', dates: 'fl. c. 830s – 850s', bio: 'Benedictine monk of Luxeuil Abbey in Burgundy under the Carolingian emperor Lothair I, to whom his commentaries on the Song of Songs, on Genesis and on the Books of Kings are all dedicated. Little is known of his life outside these works.' }, 'Gilbert Foliot': { dates: 'd. 1187', bio: 'Bishop of Hereford and then of London, and the most formidable of Thomas Becket’s opponents: he argued the king’s case against him and was excommunicated for it.' }, 'Antiochus of Mar Saba': { bio: 'Monk of the Great Laura of Saint Sabas in the Judaean desert. Eustathius, an abbot in Galatia who had been driven from his home, asked him for an abridgement of Scripture that he could carry, and Antiochus wrote him the Pandectes.' }, 'A Compiler from Hugh of Saint Victor': { bio: 'Someone who copied out Hugh’s definitions and put them in a new order. When this was done is disputed.' } };
+const bioOf = n => BIO2[dispName(n)] || Object.values(bios).find(b => b && b.displayName === dispName(n) && b.bio && !/^DRAFT/.test(b.bio));
+const li = k => { const w = byKey[k]; return `<li>${A_(k)}<span class="la">${esc(w.title)}, ${cite(w)}</span></li>`; };
+const school = (s, o) => write(`schools/${s.k}/index.html`, page({ title: `${s.n} — Migne`, description: o.d, path: `/schools/${s.k}/`, cur: 'schools', cls: 'pg-' + s.k }, `
+<main class="mp"><header class="mh"><h1>${s.n}</h1><div class="ld">${o.lead}</div><p class="key"><b>The figure.</b> ${o.key}</p></header>
+${o.map}${o.after || ''}</main>`));
+const sch = Object.fromEntries(SCH.map(s => [s.k, s]));
+const cell = (k, x = '') => `<li>${A_(k)}${x}</li>`;
+
+// Maximus: the five divisions, labelled as he labels them
+const DIV = [['uncreated', 'created'], ['understood', 'sensed'], ['heaven', 'earth'], ['paradise', 'the inhabited world'], ['male', 'female']];
+school(sch.maximus, { d: 'Maximus the Confessor in English: the Ambigua, the Questions to Thalassius, the ascetic works, the controversy and the trial.', lead: `<p>${bios['Maximus Confessor'].bio.split(' In the Latin Patrology')[0]}</p>`,
+  key: `Everything that exists, Maximus says, is divided five times over. Man was brought in last “as a kind of most binding workshop of the wholes”, to join what is divided. <a href="/pg/91/ambigua/#c1305">Ambigua, PG 91, 1305</a>`,
+  map: `<div class="five">${DIV.reduceRight((inner, [l, r], i) => `<div class="dv d${i + 1}"><span>${l}</span>${inner}<span>${r}</span></div>`, '<b>man</b>')}</div>`,
+  after: `<div class="cols">${MAXG.map(([t, ks]) => `<section><h2>${t}</h2><ul class="wl">${ks.map(li).join('')}</ul></section>`).join('')}</div><p class="note">Printed with his works but later than he is: the anonymous Life, and three hymns by Maximus Margunius, a Cretan bishop who died in 1602.</p>` });
+
+// Boethius: the ladder on the robe, and the scraps torn off it
+school(sch.boethius, { d: 'Boethius in English: the Consolation, the arts, the logic, the theological tracts, and the works wrongly printed as his.', lead: `<p>${life(bios.Boetius.bio)}</p>`,
+  key: `Philosophy comes to him in prison in a robe she wove herself. Π is on the hem and Θ at the neck, practice and contemplation, with a ladder between. But “the hands of certain violent men had torn this same garment, and had carried off the little parts which each one could.” The works that are not his, or may not be, lie where the scraps fell. <a href="/pl/63/de-consolatione-philosophiae/#c589a">PL 63, 589A</a>`,
+  map: `<div class="ladder"><p class="gk">Θ</p><ol>${LADDER.rungs.map(r => `<li class="${r.big ? 'big' : ''}"><h2>${r.t}</h2><div><ul>${r.w.map(k => cell(k)).join('')}</ul><p>${r.n}</p></div></li>`).join('')}</ol><p class="gk">Π</p></div>
+<section class="scraps"><h2>The scraps</h2><p>Eight texts that Migne prints under his name.</p><ul>${LADDER.scraps.map(x => `<li><p class="tg">${x.tag}</p><h3>${A_(x.w)}</h3><p>${x.n}</p></li>`).join('')}</ul></section>` });
+
+// Eriugena: going out and coming back
+const qt = q => `<li class="q-${q.p}"><h2>${A_(q.w)}</h2><p class="f">${q.f}</p><p>${q.n}</p></li>`;
+school(sch.eriugena, { d: 'John Scottus Eriugena in English: the five books of the Periphyseon, the translations from Greek, the commentaries on John and Dionysius.', lead: `<p>${bios['Joannes Scotus Erigena'].bio}</p>`,
+  key: `His great book, the Periphyseon, divides nature into four and lets it travel: out from God, into its causes, into the world, and home. The five books stand at the points of that journey. ${A_(CIRCLE.quarters[0].w, 'It begins here')}.`,
+  map: `<div class="round"><svg viewBox="0 0 600 600" aria-hidden="true"><path d="M407.1 34.8A286 286 0 0 1 577.5 230.8M577.5 369.2A286 286 0 0 1 407.1 565.2M192.9 565.2A286 286 0 0 1 22.5 369.2M22.5 230.8A286 286 0 0 1 192.9 34.8M507.7 89.2L512.5 108.6M493.7 101.8L512.5 108.6M534.5 480.5L515.8 487.6M520.3 468.1L515.8 487.6M88.7 507.1L84.2 487.6M102.8 494.8L84.2 487.6M68.7 115.5L87.5 108.6M82.6 128.0L87.5 108.6"/></svg><ul>${CIRCLE.quarters.map(qt).join('')}<li class="q-c"><h2>${A_(CIRCLE.turn.w)}</h2><p>${CIRCLE.turn.n}</p></li></ul></div>`,
+  after: `<div class="cols">${CIRCLE.groups.map(([t, ks]) => `<section><h2>${t}</h2><ul class="wl">${ks.map(li).join('')}</ul></section>`).join('')}</div><p class="note">The commentary on the Mystical Theology rests on one fourteenth-century manuscript, whose title is the only witness that it is his.</p>` });
+
+// Dionysius: three ranks, the light handed down
+school(sch.dionysius, { d: 'The Areopagite in English with his interpreters: Maximus, Eriugena and Hugh of Saint Victor.', lead: `<p>${bios['Pseudo-Dionysius Areopagita']?.bio || Object.values(bios).find(b => b?.displayName === 'Pseudo-Dionysius the Areopagite').bio}</p>`,
+  key: `In his heaven nine orders of angels stand in three ranks, and each rank hands down to the next the light it has received. His books travelled the same way.`,
+  map: `<ol class="ranks">${RANKS.map(r => `<li><svg viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58Q500 -46 1000 58"/><path d="M0 58Q500 -24 1000 58"/><path d="M0 58Q500 -2 1000 58"/></svg><h2>${r.t}</h2><p>${r.n}</p><ul>${r.w.map(k => { const w = byKey[k]; return `<li>${A_(k)}${/^Pseudo-D/.test(w.author) ? '' : `<span class="la">${esc(dispName(w.author))}</span>`}</li>`; }).join('')}</ul></li>`).join('')}</ol>` });
+
+// The Gloss: its own page
+const ot = Object.keys(BIBLE), firstNT = ot.indexOf('evangelium-secundum-matthaeum'), gl = s => byKey['pl/113/' + s] ? 'pl/113/' + s : 'pl/114/' + s;
+const books = l => `<ul>${l.map(s => `<li>${A_(gl(s), BIBLE[s].replace(/^(\d) /, '$1\u00a0'))}</li>`).join('')}</ul>`, mg = m => m.map(([t, ks]) => `<section><h3>${t}</h3><ul>${ks.map(k => cell(k)).join('')}</ul></section>`).join('');
+school(sch.gloss, { d: 'The Glossa ordinaria in English, book by book, with the prologues of Nicholas of Lyra and Paul of Burgos.', lead: `<p>${Object.values(bios).find(b => b?.displayName === 'Anselm of Laon and his school').bio}</p>`,
+  key: `A page of the Gloss keeps Scripture in the middle, in large letters, and lets the commentators crowd the margins. So does this one.`,
+  map: `<div class="glp"><aside class="gl-l">${mg(MARGINS.left)}</aside><div class="gl-c"><h2>The Old Testament</h2>${books(ot.slice(0, firstNT))}<h2>The New Testament</h2>${books(ot.slice(firstNT))}</div><aside class="gl-r">${mg(MARGINS.right)}</aside></div>` });
+
+// The Song: an enclosed garden
+const fence = FENCE.map(([k, t, d]) => `<li><a href="${byKey[k].path}" title="${esc(byKey[k].title)}, ${cite(byKey[k])}"><b>${t}</b><span>${d}</span></a></li>`);
+school(sch.song, { d: 'Seventeen commentaries on the Song of Songs in English, from Ambrose to Gilbert Foliot.', lead: `<p>No book of the Bible was explained more eagerly. Bishops, abbots and schoolmasters read the same eight chapters and heard the Church, the soul, or Mary answering her bridegroom. Seventeen of their books are here, in the order they were written as nearly as we can tell.</p>`,
+  key: `“A garden enclosed, my sister, my bride, a garden enclosed, a fountain sealed.” The readers stand along the wall. Begin at the gate and walk around it.`,
+  map: `<div class="garden"><ol><li class="gate"><span>The gate</span></li>${fence.join('')}</ol><div class="font">${FIG.garden}<p>Song 4:12</p></div></div>` });
+
+// Palestine: the Meadow
+school(sch.desert, { d: 'Dorotheus of Gaza, John Moschus, Sophronius of Jerusalem and Antiochus of Mar Saba in English.', lead: `<p>In the century and a half before the Arab conquest the hills between Gaza and the Jordan were full of monks. They kept infirmaries, walked great distances to hear one sentence from an old man, and wrote it down.</p>`,
+  key: `John Moschus named his book after “the sight of meadows in spring”, where roses, lilies and violets each hold the passer-by in their own way.`,
+  map: `<ul class="meadow">${MEADOW.map(([k, t, d, n, h], i) => `<li style="--h:${h}"><div class="fl"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="9" ${i === 3 ? 'class="hot"' : ''}/>${[...Array(5 + i)].map((_, j) => `<ellipse cx="40" cy="17" rx="6.5" ry="13" transform="rotate(${360 / (5 + i) * j} 40 40)"/>`).join('')}</svg><i></i></div><h2>${A_(k)}</h2><p class="la">${t}${d ? `, ${d}` : ''}</p><p>${n}</p></li>`).join('')}</ul><p class="note">Sophronius was also the teacher and ally of <a href="/schools/maximus/">Maximus the Confessor</a>. Of the three pieces printed under Procopius, only the praise of Anastasius is his.</p>` });
+
+// ---------- one page for each figure ----------
+const about = J('data/work-about.json');
+const idOf = w => { const h = fs.readFileSync(path.join(ROOT, 'site', w.path, 'index.html'), 'utf8').slice(0, 12000); const m = h.match(/name="migne-(idno|pg-key)" content="([^"]+)"/); return m ? (m[1] === 'idno' ? m[2] : 'pg:' + m[2]) : ''; };
+const first = t => { const s = (t || '').replace(/<[^>]+>/g, '').trim(); if (!s || /^DRAFT/.test(s)) return ''; const m = s.match(/^.{25,260}?[.!?](?=\s|$)/); return m ? m[0] : ''; };
+const figs = new Map(); for (const w of live) { const n = dispName(w.author); if (!figs.has(n)) figs.set(n, []); figs.get(n).push(w); }
+for (const [n, ws] of figs) {
+  const b = bioOf(n), ss = SCH.filter(s => ws.some(w => s.works.includes(w)));
+  ws.sort((x, y) => x.series.localeCompare(y.series) || x.vol - y.vol || x.colFirst - y.colFirst);
+  write(`figures/${fslug(n)}/index.html`, page({ title: `${esc(n)} — Migne`, description: `${esc(n)}: life, and every work in English on this site.`, path: `/figures/${fslug(n)}/`, cur: 'schools' }, `
+<main class="fg"><header><h1>${esc(n)}</h1>${b?.latin && b.latin !== n && !/incertus/.test(b.latin) || b?.dates ? `<p class="pl">${[b.latin !== n && !/incertus/.test(b.latin || '') ? `<i>${esc(b.latin || '')}</i>` : '', b.dates].filter(Boolean).join(', ')}</p>` : ''}${b ? `<p class="ld">${life(b.bio)}</p>` : ''}
+${ss.length ? `<p class="co">Find ${/^(The|Various|Anonymous)/.test(n) ? 'these' : 'the works'} on the map: ${ss.map(s => `<a href="/schools/${s.k}/">${FIG[s.fig]}<span>${s.n}</span></a>`).join('')}</p>` : ''}</header>
+<ul>${ws.map(w => { const f = first(about[idOf(w)]); return `<li><h2><a href="${w.path}">${en(w)}</a></h2><p class="la"><i>${esc(w.title)}</i>, ${cite(w)}</p>${f ? `<p>${f}</p>` : ''}</li>`; }).join('')}</ul></main>`));
 }
+{ const f = path.join(OUT, 'schools/index.html'); let h = fs.readFileSync(f, 'utf8'); const i = h.indexOf('<section class="az">'), j = h.indexOf('</section>', i);
+  h = h.slice(0, i) + `<section class="az" id="figures"><h2>Every figure, A to Z</h2><ul>${[...figs.keys()].sort((x, y) => x.localeCompare(y)).map(n => `<li><a href="/figures/${fslug(n)}/">${esc(n)}</a> <span>${figs.get(n).length}</span></li>`).join('')}</ul>` + h.slice(j); fs.writeFileSync(f, h); }
+if (new Set([...figs.keys()].map(fslug)).size !== figs.size) throw new Error('two figures share a page');
+console.log('figures', figs.size, '| no biography:', [...figs.keys()].filter(n => !bioOf(n)));
+const noEn = live.filter(w => en(w) === w.title); if (noEn.length) console.log('no English title:', noEn.map(KEY));
 
 // ---------- the Victorines: the ark ----------
 const link = (id, en, sz) => { const w = byId[id], r = reg[id]; const la = r?.title.replace(/ \(Liber exc.*/, '') || ''; const lab = `<span class="en">${en}</span>`; const sub = `${la}${r ? ` · PL ${r.volume} · ${r.words.toLocaleString('en-US')} words` : ''}`; return w ? `<li class="z${sz}" data-w="${id}"><a href="${w.path}" title="${esc(sub)}">${lab}</a></li>` : `<li class="z${sz} no" data-w="${id}" title="${esc(sub)}">${lab}</li>`; };
-const chamber = f => { const rooms = Object.entries(f.rooms); return `<article class="ch ${f.side}${f.empty ? ' empty' : ''}" id="${f.id}" data-w="${f.id}"><header><h2>${f.name} <small>${f.of}</small></h2>${f.dates ? `<p class="dt">${f.dates}</p>` : ''}<p class="ln">${f.line}</p></header><div class="rooms r${rooms.length}">${rooms.map(([t, ws]) => `<section><h3>${t}</h3><ul>${ws.map(w => link(...w)).join('')}</ul></section>`).join('')}</div></article>`; };
+const chamber = f => { const rooms = Object.entries(f.rooms); return `<article class="ch ${f.side}${f.empty ? ' empty' : ''}" id="${f.id}" data-w="${f.id}"><header><h2>${f.empty ? f.name : `<a href="/figures/${f.name.toLowerCase()}-of-saint-victor/">${f.name}</a>`} <small>${f.of}</small></h2>${f.dates ? `<p class="dt">${f.dates}</p>` : ''}<p class="ln">${f.line}</p></header><div class="rooms r${rooms.length}">${rooms.map(([t, ws]) => `<section><h3>${t}</h3><ul>${ws.map(w => link(...w)).join('')}</ul></section>`).join('')}</div></article>`; };
 const nest = n => { const w = byId[n.id]; return `<li class="nest ${n.state}" data-w="${n.id}"><p class="tg">${n.tag}</p><h3>${w ? `<a href="${w.path}"><span class="en">${n.en}</span></a>` : `<span class="en">${n.en}</span>`}</h3><p>${n.now}</p>${w ? '' : `<p class="nt">Not yet in English here</p>`}</li>`; };
 const nests = (at, side) => `<ul class="nests ${side}" aria-label="Disputed texts printed near ${at}">${V.nests.filter(n => n.at === at && n.side === side).map(nest).join('')}</ul>`;
 const F = Object.fromEntries(V.figures.map(f => [f.id, f])), B = V.band.map(x => { const w = x.id && byId[x.id]; return `<li>${x.y ? `<b>${x.y}</b>` : ''}${w ? `<a href="${w.path}">${x.t}</a>` : x.t}</li>`; });
@@ -108,3 +175,11 @@ console.log('built sketch/next:', nWorks, 'Victorine works;', SCH.map(s => `${s.
 const placed = new Set(V.figures.flatMap(f => Object.values(f.rooms).flat().map(x => x[0])).concat(V.band.map(x => x.id), V.nests.map(x => x.id)));
 console.log('live but not on the map:', Object.entries(byId).filter(([i, w]) => /of Saint Victor$|Hugone/.test(w.author) && !placed.has(i)).map(([i, w]) => i + ' ' + w.title));
 console.log('on the map but not live:', [...placed].filter(i => i && !byId[i]));
+
+if (LIVE) {
+  fs.copyFileSync(path.join(ROOT, 'sketch/next/next.css'), path.join(OUT, 'schools.css'));
+  // the nav is baked into every page: "Authors" becomes "Schools"
+  let n = 0; const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) { if (!/^(node_modules|\.vercel|authors)$/.test(e.name)) walk(f); } else if (e.name.endsWith('.html')) { const h = fs.readFileSync(f, 'utf8'), k = h.replace(/<a href="\/authors\/"[^>]*>Authors<\/a>/, '<a href="/schools/">Schools</a>'); if (k !== h) { fs.writeFileSync(f, k); n++; } } } }; walk(OUT);
+  const vf = path.join(OUT, 'vercel.json'), v = J('site/vercel.json'); if (!v.redirects) { v.redirects = [{ source: '/authors', destination: '/schools/#figures', permanent: false }, { source: '/authors/', destination: '/schools/#figures', permanent: false }]; fs.writeFileSync(vf, JSON.stringify(v, null, 2) + '\n'); }
+  console.log('live: nav changed on', n, 'pages; /authors/ now leads to /schools/#figures');
+}
