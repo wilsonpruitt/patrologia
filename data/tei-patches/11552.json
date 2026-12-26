@@ -175,6 +175,20 @@
    "find": "sicut citharaeodorum citharizantium",
    "replace": "sicut citharaedorum citharizantium",
    "why": "PASS2B 809R2 enlarged x3: plate prints citharaedorum (ae ligature, d), no o; lemma 810B is citharaedorum"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0701A",
+   "find": "patienter sustineat, ei futura bona",
+   "replace": "patienter sustineat, et futura bona",
+   "why": "S77 s262 enlarged: et; 1880 et"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0705D",
+   "find": "et cum pro viribus communiter imitantur",
+   "replace": "et eum pro viribus communiter imitantur",
+   "why": "S77 s262 enlarged: eum; 1880 eum"
   }
  ]
 }

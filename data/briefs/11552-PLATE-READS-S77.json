@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S77, C4 In Apocalypsim Joannis, chunks 0005-0009. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and a word diff against our file; u0196 0705D by eye.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR; u0196 0705D by eye)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0699A",
+      "to": "0700D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0699",
+      "source": "s262 c0699.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "infidelitalis (0699D), in salvatione and electus electionem (0700C) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0701A",
+      "to": "0702D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0701",
+      "source": "s262 c0701.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "et futura bona (0701A), enlarged: our file has ei; patch filed. et ornatu ejus. De (0701B) with a full stop; mittentur, Ergo quoque plain. No foot note."
+    },
+    {
+      "from": "0703A",
+      "to": "0704D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0703",
+      "source": "s262 c0703.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "consensum regni, sortis tribulatione, small s in sed quoniam (0703C), comma after sanctitatis, visioni, sacrae dilectionis (0704A), aut quo plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0705A",
+      "to": "0706D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0705",
+      "source": "s262 c0705.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "et eum pro viribus (0705D), enlarged: our file has cum; patch filed. prohibeantur, substantiam et per plain. Signature 23, PATROL. CXCVI. No foot note."
+    },
+    {
+      "from": "0707A",
+      "to": "0708D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0707",
+      "source": "s262 c0707.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "quantum qui, incor-reptos over a line end, habent in manu (0708B), stop after scriptum est (0707D) and after praecepit (0708D) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0709A",
+      "to": "0710D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0709",
+      "source": "s262 c0709.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "visilibus (0709A), enlarged; question mark after mortuus (0709D); no stop between mortuus and Quod, humiliatione (0710B) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0711A",
+      "to": "0712C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0711 (0712C-D below CAPUT V is S78's)",
+      "source": "s262 c0711.png read whole by eye in enlarged quarters, both columns, corners read, against our file",
+      "found": "clavem / claves, sese illum, stop after fuisse mortui, supersedendum minime judicamus plain. Our file agrees. No foot note."
+    }
+  ]
+}

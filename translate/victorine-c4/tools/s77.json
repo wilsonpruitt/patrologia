@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0701A",
+  "chunk": "0006",
+  "tei_find": "patienter sustineat, ei futura bona",
+  "tei_replace": "patienter sustineat, et futura bona",
+  "chunk_find": "patienter sustineat, ei futura bona",
+  "chunk_replace": "patienter sustineat, et futura bona",
+  "why": "s262 enlarged: et; 1880 et"
+ },
+ {
+  "col": "0705D",
+  "chunk": "0008",
+  "tei_find": "et cum pro viribus communiter imitantur",
+  "tei_replace": "et eum pro viribus communiter imitantur",
+  "chunk_find": "et cum pro viribus communiter imitantur",
+  "chunk_replace": "et eum pro viribus communiter imitantur",
+  "why": "s262 enlarged: eum; 1880 eum"
+ }
+]

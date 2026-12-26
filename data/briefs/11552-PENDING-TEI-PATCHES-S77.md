@@ -1,0 +1,5 @@
+# 11552 *In Apocalypsim Joannis*: pending TEI patches, stint S77 (2026-12-25), cols 0699A-0712C
+1. **0701A** (chunk 0006) *patienter sustineat, ei futura bona* -> *patienter sustineat, et futura bona*. s262 c0701, left column, line 5, enlarged 2x: *et*; 1880 *et* in all three copies by OCR. *ei* does not construe. The English has *et*. (FLAGS F081 had passed our *ei* as the plate's.)
+2. **0705D** (chunk 0008) *et cum pro viribus communiter imitantur* -> *et eum pro viribus communiter imitantur*. s262 c0705, left column, enlarged 2x: *eum*; u0196 c0705 by eye *eum*. *imitantur* needs its object. The English has *eum*.
+
+**Migne's own type, not to be patched:** 0699D *infidelitalis* · 0700C *electus*, *salvatione* · 0702D *Ergo quoque* · 0703A *propterea* · 0703B *consensum* · 0703C *sortis* · 0703D *visioni* · 0704A *dilectionis* · 0707A *quantum* · 0707B *incorreptos* · 0708B *habent* · 0709A *visilibus* · 0709D *mortuus?* · 0710B *mortuus Quod*, *humiliatione* · 0711A *clavem* · 0711D *sese* · 0712B *supersedendum minime*.

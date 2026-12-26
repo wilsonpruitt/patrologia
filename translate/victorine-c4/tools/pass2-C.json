@@ -7,5 +7,41 @@
   "chunk_find": "per Christianismi professionem, vocati,",
   "chunk_replace": "per Christianismi professionem; vocati,",
   "why": "PLATE s262 sheet 835 right col, 836B line 5, enlarged 2.4x: 'per Christianismi professionem; vocati,' a clear semicolon; TEI has a comma. Matches the series 'vocati, per praedicationem, electi per ...'."
+ },
+ {
+  "col": "0841B",
+  "chunk": "0059",
+  "tei_find": "delectabiliter inhaerent.\ntantis nonnunquam",
+  "tei_replace": "delectabiliter inhaerent,\ntantis nonnunquam",
+  "chunk_find": "delectabiliter inhaerent. tantis nonnunquam",
+  "chunk_replace": "delectabiliter inhaerent, tantis nonnunquam",
+  "why": "PLATE s262 sheet 841 left col, 841B line 'haerent, tantis nonnunquam', enlarged 2.4x: the mark after inhaerent is a comma with a tail (not a period), and the next word is lower-case: the sentence 'Superbientes etenim ... qui mundanis delectabiliter inhaerent, tantis ... obcaecantur' runs on."
+ },
+ {
+  "col": "0850B",
+  "chunk": "0063",
+  "tei_find": "se nuntiavit. Fit\nexercitus qui sunt",
+  "tei_replace": "se nuntiavit. Et\nexercitus qui sunt",
+  "chunk_find": "se nuntiavit. Fit exercitus qui sunt",
+  "chunk_replace": "se nuntiavit. Et exercitus qui sunt",
+  "why": "PLATE s262 sheet 849 right col, 850B line 'mundo se nuntiavit. E' at the right margin, enlarged 4x: a single E (the t is not printed: plate fault, one sort short), next line begins 'exercitus qui sunt in coelo eum sequebantur'. TEI 'Fit' has no ground in the plate or the sense (it quotes et exercitus qui sunt in coelo, Apoc. XIX.14). Patch to Et; also logged in FLAGS2-C."
+ },
+ {
+  "col": "0857A",
+  "chunk": "0066",
+  "tei_find": "justorum qui in libro vitae scripti sunt damnabuntur.\nIn ipsis quippe",
+  "tei_replace": "justorum qui in libro vitae scripti sunt damnabuntur:\nIn ipsis quippe",
+  "chunk_find": "justorum qui in libro vitae scripti sunt damnabuntur. In ipsis quippe",
+  "chunk_replace": "justorum qui in libro vitae scripti sunt damnabuntur: In ipsis quippe",
+  "why": "PLATE s262 sheet 857 left col, 857A line 'tur: In ipsis quippe', enlarged 10x: two dots, a colon (upper dot at x-height, lower dot on the baseline); TEI has a full stop."
+ },
+ {
+  "col": "0860A",
+  "chunk": "0067",
+  "tei_find": "inditam innovationem, innovabitur itaque",
+  "tei_replace": "inditam innovationem. innovabitur itaque",
+  "chunk_find": "inditam innovationem, innovabitur itaque",
+  "chunk_replace": "inditam innovationem. innovabitur itaque",
+  "why": "PLATE s262 sheet 859 right col, first line of 860A, enlarged 5x: 'innovationem. innovabitur' a round full stop followed by a lower-case i (a comma would show a tail). Patched to the plate's stop, lower case kept as printed; the lower-case after a stop is a fault of the plate (FLAGS2-C), the sentence reads on."
  }
 ]

@@ -1,0 +1,5 @@
+chunk	col	what	reading	reprint_reading
+0060	0843A	s262 prints "et naturae," (clear at 4.5x: n a t u r ae) where the Apocalypse (XVIII.17) has nautae; commentary glosses "qui in mari operantur"	TEI "naturae" kept as printed	not checked
+0063	0850B	s262 prints a lone E at the line end where Et belongs (t dropped; "nuntiavit. E / exercitus qui sunt in coelo")	TEI patched Fit -> Et (pass2-C.json)	not checked
+0064	0852C	s262 prints "et eos suis machinis conantur." with no infinitive (conantur [opprimere/superare]?) and "adimadvertendum" (reprints animadvertendum); both clear on the plate	TEI as printed	not checked
+0067	0860A	s262 prints a full stop and then lower-case "innovationem. innovabitur itaque mundus" (round dot, no tail, at 5x); sense: Innovabitur starts a sentence or the stop is a comma set wrong	TEI patched to the plate stop, lower case kept (pass2-C.json)	not checked
