@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S107, Victorine C5, De sacramentis, chunks 0106-0111. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0447D",
+      "to": "0448D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0447",
+      "source": "b54 c0447.png read by eye word by word in overlapping bands at native size, both columns, corners and last lines; doubtful letters enlarged; u176 c0447.png opened whole at half size",
+      "found": "Lower left from CAP. III, right column whole. 448B: the e's of the line renatos hinc exeuntes are worn to c; 1879 exeuntes: patch. 448D formarent: Migne's. No foot note."
+    },
+    {
+      "from": "0449A",
+      "to": "0450D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0449",
+      "source": "b54 c0449.png read by eye word by word in overlapping bands at native size, both columns, corners and last lines; doubtful letters enlarged; u176 c0449.png opened whole at half size",
+      "found": "Letter for letter. cucurrerunt, praeter rem, admoneretur, quasi in statu suo, Christus vobis nihil prodest: Migne's. Pencil line under medium is not print. No foot note."
+    },
+    {
+      "from": "0451A",
+      "to": "0452D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0451",
+      "source": "b54 c0451.png read by eye word by word in overlapping bands at native size, both columns, corners and last lines; doubtful letters enlarged; u176 c0451.png opened whole at half size",
+      "found": "451C condemnatur, 452B Christi sanguine effuso sive, 452D sive qua: Migne's, both printings. No stop after percipitur (451C) in either: pending. 452A manifeste, 452B possit as ours. No foot note."
+    },
+    {
+      "from": "0453A",
+      "to": "0454D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0453",
+      "source": "b54 c0453.png read by eye word by word in overlapping bands at native size, both columns, corners and last lines; doubtful letters enlarged; u176 c0453.png opened whole at half size",
+      "found": "Letter for letter. 454A comparandam, comma after ipsam sententiam; 454B confessionem cordis: Migne's. 454D tamen (setup's patch) confirmed. No foot note."
+    },
+    {
+      "from": "0455A",
+      "to": "0456D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0455",
+      "source": "b54 c0455.png read by eye word by word in overlapping bands at native size, both columns, corners and last lines; doubtful letters enlarged; u176 c0455.png opened whole at half size",
+      "found": "455B quod quid ad agnitionem, 455C in hac vitae quae, 455D in fine credenda: Migne's. 1879 differs at 455D (in fide), 456A (quid qui). No foot note."
+    },
+    {
+      "from": "0457A",
+      "to": "0458D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0457",
+      "source": "b54 c0457.png read by eye word by word in overlapping bands at native size, both columns, corners and last lines; doubtful letters enlarged; u176 c0457.png opened whole at half size",
+      "found": "458A line ends lost: ho-, glorificen, Hanc, nuptia; 458D ve(l). 458C comma after infideli in both printings: pending. No foot note."
+    },
+    {
+      "from": "0459A",
+      "to": "0460D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0459",
+      "source": "b54 c0459.png read by eye word by word in overlapping bands at native size, both columns, corners and last lines; doubtful letters enlarged; u176 c0459.png opened whole at half size",
+      "found": "459D participerant: Migne's. 460C no comma after chrismatis in either printing: pending. No foot note."
+    },
+    {
+      "from": "0461A",
+      "to": "0462C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0461",
+      "source": "b54 c0461.png read by eye word by word in overlapping bands at native size, both columns, corners and last lines; doubtful letters enlarged; u176 c0461.png opened whole at half size",
+      "found": "Upper half, to the rule above PARS OCTAVA. 462A filii qui accipiunt, 462B quando tempore: Migne's. No foot note."
+    }
+  ]
+}

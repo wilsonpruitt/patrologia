@@ -1561,6 +1561,48 @@
    "find": "stans\nante altare. Deum sibi",
    "replace": "stans\nante altare Deum sibi",
    "why": "S106 b54: no stop (S106)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0448B",
+   "find": "renatos hinc excuntes statim",
+   "replace": "renatos hinc exeuntes statim",
+   "why": "S107 b54 worn e-bars; 1879 exeuntes (S107)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0451C",
+   "find": "percipitur. Joannes enim",
+   "replace": "percipitur Joannes enim",
+   "why": "S107 b54, 1879: no stop (S107)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0458C",
+   "find": "ab infideli cujuscunque",
+   "replace": "ab infideli, cujuscunque",
+   "why": "S107 b54, 1879: comma (S107)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0460C",
+   "find": "unctione chrismatis, per\nimpositionem",
+   "replace": "unctione chrismatis per\nimpositionem",
+   "why": "S107 b54, 1879: no comma (S107)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0458A",
+   "find": "et glorificen.",
+   "replace": "et glorificent",
+   "why": "S107 b54 has lost the ends of four lines (ho-, Hanc, glorificen, nuptia); Ivo glorificent (coordinator)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0458A",
+   "find": "ad nuptia\nintroibit",
+   "replace": "ad nuptias\nintroibit",
+   "why": "S107 b54 line end lost, as above (coordinator)"
   }
  ]
 }

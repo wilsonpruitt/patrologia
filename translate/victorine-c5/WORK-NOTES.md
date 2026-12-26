@@ -122,3 +122,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S106 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S106.md` bind** (vestments; dedication; baptism; who speaks). *vox* **voice** where Hugh proves the name of God is no *vox* (443C-444D), *verbum* word · "Sanctified be thy name" (444C) · *exhibere* perform (Part 5) · *pontifex* pontiff. Markers CONFIRMED (431D, 442B the least sure). Second witness for the vestments: Ivo's sermon, 10744 (0522B-0526A), Latin.
+
+## After S107 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S107.md` bind** (baptism: scrutiny, exorcism, sponsors; confirmation; who speaks in ch. VII). *consignare* seal · *condonare* grant (here) · *articulus necessitatis* strait of necessity. Markers CONFIRMED (454A, 462A the least sure). Second witness for II.6.VIII-XI, XV: Ivo, *Sermo* I (10744, 505C-512B), Latin.
+- **A letter lost at the end of a line in b54 is worn type, not a misprint:** restore it by a patch, no `[sic:]`.
