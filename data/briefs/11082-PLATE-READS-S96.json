@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S96, Victorine C5, De sacramentis, chunks 0039-0044. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0280C",
+      "to": "0280D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0279",
+      "source": "b54 c0279.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Right column from CAP. XXVII. 280C felicitatem: the semicolon is worn to a comma. Word for word. No foot note."
+    },
+    {
+      "from": "0281A",
+      "to": "0282D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0281",
+      "source": "b54 c0281.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. 281A agnoscimus and 281D præ-cepit utilitatem on b54 and 1879. No foot note."
+    },
+    {
+      "from": "0283A",
+      "to": "0284D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0283",
+      "source": "b54 c0283.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. 284C damnationem, both printings. No foot note."
+    },
+    {
+      "from": "0285A",
+      "to": "0286D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0285",
+      "source": "b54 c0285.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. 286B de aliquid in majus: worn on b54, clear in 1879. 285D sustinere, 286B simul, both printings. No foot note."
+    },
+    {
+      "from": "0287A",
+      "to": "0288D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0287",
+      "source": "b54 c0287.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word, the part above the rule and the two columns below it. 287D timenda, both printings. No foot note."
+    },
+    {
+      "from": "0289A",
+      "to": "0290D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0289",
+      "source": "b54 c0289.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. 289A per una, 289B in obedientiæ in two words, 289C de præcepto reatum disciplinæ inobedientiæ, 290C quidem: both printings. No foot note."
+    },
+    {
+      "from": "0291A",
+      "to": "0292D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0291",
+      "source": "b54 c0291.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. 291D effeetus on b54, effectus in 1879. 291A cogitavit: looks like a colon on b54, semicolon in 1879 and ours. 292A no stop after instituit. No foot note."
+    },
+    {
+      "from": "0293A",
+      "to": "0294D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0293",
+      "source": "b54 c0293.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word. 294D illam amisisse, both printings. No foot note."
+    },
+    {
+      "from": "0295A",
+      "to": "0296B",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0295",
+      "source": "b54 c0295.png read by eye in half-columns at native size, corners and last lines, against our Latin word by word; u176 in strips at the doubtful places",
+      "found": "Word for word, to the end of CAP. XX. 295A injustitiam, both printings. No foot note."
+    }
+  ]
+}

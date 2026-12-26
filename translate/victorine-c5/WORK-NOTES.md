@@ -91,3 +91,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S95 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S95.md` bind** (the two senses, the two goods, the two precepts; the state before sin). *praeceptum naturae · disciplinae* the precept of nature · of discipline; its three parts *praeceptio, prohibitio, concessio* **command, prohibition, concession** · *necessaria, noxia, media* necessary, harmful, **indifferent** · *custodia* **guard** · *in patria, in via* in the fatherland, on the way · *gratia creatrix, salvatrix* creating, saving grace · *genus humanum* the human race.
+
+## After S96 (coordinator, 2026-12-26)
+- **Table 1 at the head of `cruces-S96.md` binds** (the two appetites): *appetitus justi* the appetite for the just, *appetitus commodi* the appetite for the advantageous, *commodum* advantage, *appetere* reach for, *affectus / effectus* affection / effect, *necessitas concupiscendi* necessity of coveting · *fomentum* sustenance · *possibilitas* capability · *instructus* instructed (281B). *media* indifferent, *custodia* guard (over what S96's cruces say). Markers CONFIRMED (294D the least sure). 285B-C, 289C, 291B crux only.
