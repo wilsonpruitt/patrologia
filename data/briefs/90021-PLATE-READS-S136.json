@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S136, 90021, chunks 0033-0037. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in thirds of the whole width, word by word against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (by eye at 0730A, 0731A, 0731D, 0733A, 0736A, 0739D, 0740A, 0741C, 0742D, 0743D)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0729C",
+   "to": "0730D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0729",
+   "source": "g135 c0729.png",
+   "found": "0730A 'quam Ecclesiam'; 0730B praecepturi; 0730C Simon Magnus; 0730D promisssionis, stop after 'gaudent', head 'CAP. VIII.' with its stop. videri at 0730A as ours. Left column from CAP. VI only."
+  },
+  {
+   "from": "0731A",
+   "to": "0732D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0731",
+   "source": "g135 c0731.png",
+   "found": "0731A lacks 'et ad gaudia promissae haereditatis ejus induxit' (g37 too). 0731B pertiosis, 'qui in Ecclesia'. 0731D indignatione as ours. 0732 '(D Esdr. iv)' four times. Column ends with 'non'."
+  },
+  {
+   "from": "0733A",
+   "to": "0734D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0733",
+   "source": "g135 c0733.png",
+   "found": "0733A 'non solum' repeats the non of 0732D; Trinitatis as ours; 'CBP. XV'. 0734A santificata, 'Sed non hujusmodi'. 0734C jucunditates."
+  },
+  {
+   "from": "0735A",
+   "to": "0736D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0735",
+   "source": "g135 c0735.png",
+   "found": "0735B pulcha; 'substitueretur.' 0735D Nubuchodonosor, perentem. 0736A delicatas as ours. 0736B 'Curam salutis Esther'. 0736D Bagatham."
+  },
+  {
+   "from": "0737A",
+   "to": "0738D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0737",
+   "source": "g135 c0737.png",
+   "found": "0738C 'cum credentes' (ours patched so). 'Occiso rege, a filiis suis' as ours. Else as ours."
+  },
+  {
+   "from": "0739A",
+   "to": "0740D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0739",
+   "source": "g135 c0739.png",
+   "found": "0739A 'exurge a mortis', 'divae legis'. 0739D lacks 'et' before reducere (g37 too). 0740A lacks inquit (g37 too), 'Tobia vale'. 0740B 'ut gentibus'. 0740D picem."
+  },
+  {
+   "from": "0741A",
+   "to": "0742D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0741",
+   "source": "g135 c0741.png",
+   "found": "0741A decebant. 0741C 'in fidelibus tantum' as ours. 0742D offerens as ours."
+  },
+  {
+   "from": "0743A",
+   "to": "0744A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0743",
+   "source": "g135 c0743.png",
+   "found": "0743A caeci. 0743D silicet; 'fidem mundi' as ours. 744 only to the head of CAP. III."
+  }
+ ]
+}

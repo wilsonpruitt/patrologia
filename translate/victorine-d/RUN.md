@@ -34,3 +34,4 @@
 - **Spending 7.0M** (S133 cost .59). Projection: nine stints more 4.1, harmonise 1.1, blind .9, fixes .2 = 13.3M, and the coordinator about .8 = **14.1M: AT THE STOP LINE.** If by S138 it is not lower, ask Wilson for 1M more before the harmonising.
 - **S134 DONE** (.51M; 0022-0027; 5 `[cj:]`, 1 `[var:]`; patches wait: the row "0715A" of `data/tei-patches/90021.json` hit 0702C by mistake: when patching, delete it and add S134's no. 3). Coordinator read every marker. **S135, S136, S137 RUNNING.** Spending 7.5M; forecast 14.3M with the coordinator.
 - **S135 DONE** (0028-0032; 2 `[cj:]`; 4 patches wait; reader B's "OCR noise" was wrong at 0720D, 0728C, 0728D). Its five points: as it did, YES. **S136, S137, S138 RUNNING.**
+- **S137 DONE** (0038-0043; 3 `[cj:]`; no patch). Its points: as it did, YES. **S136, S138, S139 RUNNING.**

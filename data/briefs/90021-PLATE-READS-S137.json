@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S137, 90021, chunks 0038-0043. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in half-sheet crops at about 0.77 of the 300 dpi render, against our Latin; corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (its OCR in FLAGS2-B.tsv only)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0744A",
+   "to": "0744D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0743",
+   "source": "g135 c0743.png",
+   "found": "right column only; as ours. contra dixerunt two words in both."
+  },
+  {
+   "from": "0745A",
+   "to": "0746D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0745",
+   "source": "g135 c0745.png",
+   "found": "lactus for luctus, ejus saeculi, capiunt tales trahere (0746B). Editor's bracket [facimus] seen."
+  },
+  {
+   "from": "0747A",
+   "to": "0748D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0747",
+   "source": "g135 c0747.png",
+   "found": "worn, italic faint. Filii Dei 0747D, sine peremptio and famulatur 0748B; credentes, committit, quam in both."
+  },
+  {
+   "from": "0749A",
+   "to": "0750C",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0749",
+   "source": "g135 c0749.png",
+   "found": "illustris filius without comma. Isa. IV in both. Head and list of the nine books as ours."
+  },
+  {
+   "from": "0751",
+   "to": "0752A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0751",
+   "source": "g135 c0751.png",
+   "found": "capientes haurire; the rest as ours."
+  },
+  {
+   "from": "0753A",
+   "to": "0754D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0753",
+   "source": "g135 c0753.png",
+   "found": "dicat, quae si his in both; inposterum one word."
+  },
+  {
+   "from": "0755A",
+   "to": "0756D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0755",
+   "source": "g135 c0755.png",
+   "found": "transancta 0756C; colon after vestros."
+  },
+  {
+   "from": "0757A",
+   "to": "0758D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0757",
+   "source": "g135 c0757.png",
+   "found": "intrat 0758A; as ours."
+  },
+  {
+   "from": "0759A",
+   "to": "0760A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0759",
+   "source": "g135 c0759.png",
+   "found": "as ours; closing bracket of (Joan. VIII missing in the print."
+  }
+ ]
+}
