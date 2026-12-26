@@ -1053,3 +1053,30 @@ Counted in all 32 chunks. Names, one form each: the last table of `src/english/1
 | *liberare* of the prayer · of the demoniac | deliver · free | |
 | *contubernium · stabulum · villicus, coloni, agricolae* | companionship · stable · steward, tenants, husbandmen | |
 | *velle* of what men wish to see, get, be | wish | "will" where the will is argued |
+
+## R19. Settled by harmonise of D3, 2026-12-26 (90031 Hugh, *Miscellanea* I-II). New or changed rows only; § R19 over § R18
+It binds *Miscellanea* III-VII (11093), which work many of these pieces over. **The same Latin there takes the English here;** the places: `translate/victorine-d3/CENSUS-SHARED.tsv`. Detail: the tables at the head of `src/english/90031/cruces-S143.md` to `-S153.md`.
+
+**H1. God and the good, light, image, judgment, love (Book I to TIT. CLVII)**
+
+| Latin | English | limits |
+|---|---|---|
+| *TIT. · CAP.* · *De eo quod, Quod* in a head | TITLE · CHAP. · That | the numeral as printed, wrong ones too |
+| *bonum, malum ad* · *prodesse, nocere illi* · *prodesse, nocere ad illud* | good, evil toward · profit, harm it · profit, harm toward it | he defines them so, 0474A-C |
+| *non verum bonum, malum* | a good, an evil not true | never "no true good" |
+| *species* beside *lumen*, of the thing seen | sight | 0469D-0470D only; else appearance |
+| *splendor · ardor · clarescere* | splendor · ardor · shine clear; "grow bright" of the soul (0547B) | *claritas* brightness |
+| *theophania · apparitio · similitudo · imago* | theophany · apparition · likeness · image | *apparitio Christi* in a head: appearing (TIT. C) |
+| *rectus, rectitudo* of a rule and a judgment | right, rightness | "uprightness" of the will (0490A; § R16) |
+| *dijudicare · districtus* | judge · strict | |
+| *exemplar · exemplum* set against each other | exemplar · copy | else "example" |
+| *animus* | mind, where the Holy Spirit or *spiritus* is in the same title; else spirit | also "mind" where "a good spirit" would be heard of an angel (TIT. LXX) |
+| *pietas, pius* of God and men joined in one title | tenderness, tender, of both | XCIX, CXIII, CXVII, CXX; else § R1 |
+| *dilector · dilectus* | cherisher · beloved | |
+| *velle* of what a man wishes to be, have, flee | wish | § R18; "will" stays where good or evil will is meant (TIT. XXXIII, CXLI) and of God |
+| *venturam iram* | the anger to come | *vasa, filii irae* vessels, sons of wrath |
+| *fratres*, in address | brothers | not "brethren" |
+| *refectio, reficere* · *deficere* of one who hungers or travels | refreshment, refresh · faint | |
+| *gaudium iniquitatis, vanitatis, veritatis, felicitatis* | the joy of iniquity, of vanity, of truth, of happiness | with *dolor confusionis, exercitationis* the pain of confusion, of exercise |
+| *licitus* | lawful | |
+| *jejuni, pleni, mali*, of persons | those who fast, the full, the evil | never a form heard as a thing or an act |
