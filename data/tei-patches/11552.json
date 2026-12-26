@@ -266,6 +266,34 @@
    "find": "tutilant, quia",
    "replace": "rutilant, quia",
    "why": "S83 s262 enlarged: r with its arm worn; 1880 rutilant"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0786A",
+   "find": "quinti angeli continentur.",
+   "replace": "quinti angeli continetur.",
+   "why": "S82 s262 clear; 1880 the same; the subject is tribulatio"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0787D",
+   "find": "procedit\nignis et fumus et sulphur.",
+   "replace": "procedit\nignis et fumus, et sulphur.",
+   "why": "S82 s262: comma"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0826D",
+   "find": "linguas suas pro",
+   "replace": "linguas suas prae",
+   "why": "S82 s262: the ligature ae filled with ink; the gloss 0827B and the Clementine prae dolore"
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0812D",
+   "find": "eligit.",
+   "replace": "eligit, et ad regnum perducit.",
+   "why": "S84 s262: the last line of the column, 'et ad regnum perducit.', is missing from the TEI (seen by the coordinator); 1880 has it"
   }
  ]
 }

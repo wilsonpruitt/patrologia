@@ -1,0 +1,11 @@
+[
+ {
+  "col": "0812D",
+  "chunk": "0049",
+  "tei_find": "eligit.",
+  "tei_replace": "eligit, et ad regnum perducit.",
+  "chunk_find": "gratia ex omnibus eligit.",
+  "chunk_replace": "gratia ex omnibus eligit, et ad regnum perducit.",
+  "why": "s262: the last line of the column, 'et ad regnum perducit.', is missing from the TEI (seen by the coordinator); 1880 has it"
+ }
+]

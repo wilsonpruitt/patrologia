@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S82, C4 In Apocalypsim Joannis, chunks 0036-0041. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and script for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0778C",
+      "to": "0778D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0777 (right column, from the head of Chapter II)",
+      "source": "s262 c0777.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "Our file agrees. No foot note."
+    },
+    {
+      "from": "0779A",
+      "to": "0780D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0779",
+      "source": "s262 c0779.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "saeviens in credulitate, relinquendo Deum plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0781A",
+      "to": "0782D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0781",
+      "source": "s262 c0781.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "diversi figuris, haereticae tubae, imitatio, diei et nocte lucere, reverberatis plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0783A",
+      "to": "0784D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0783",
+      "source": "s262 c0783.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "in moribus, claritas, laedere perhibentur plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0785A",
+      "to": "0786D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0785",
+      "source": "s262 c0785.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "continetur where our file has continentur (0786A), a pending patch. Else our file agrees. No foot note."
+    },
+    {
+      "from": "0787A",
+      "to": "0788D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0787",
+      "source": "s262 c0787.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "prohibi, refrenatur, loricas ferreas, in cum vera fide plain; comma after fumus (0787D) not in our file. Else our file agrees. No foot note."
+    },
+    {
+      "from": "0789A",
+      "to": "0790D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0789",
+      "source": "s262 c0789.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "hic with a broken c (0790B); excercere plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0791A",
+      "to": "0792D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0791",
+      "source": "s262 c0791.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "librum aptum plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0793A",
+      "to": "0794C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0793 (left column, and right column to the head of Chapter VIII)",
+      "source": "s262 c0793.png read by eye at native size in half-column views, corners read, against our file",
+      "found": "cruxifixus plain. Our file agrees. No foot note."
+    }
+  ]
+}

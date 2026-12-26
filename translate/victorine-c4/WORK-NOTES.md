@@ -56,3 +56,7 @@ S76 title, prologues, Book I cap. 1-2 (four kinds of vision, greeting) · S77 I.
 
 ## After S81 (coordinator, 2026-12-25)
 - The tables at the head of `cruces-S81.md` bind (6:1-8:6; the four riders; the twelve tribes): *signare* seal, *signum* sign · *sessor* rider · *laedere* hurt, *nocere* harm · *interficere* kill (*occidere* slay) · *terraemotus* earthquake · *thuribulum* censer · *turba* multitude · *in terram mittere* send to the earth · *cupiditas* **cupidity** (§ R14).
+
+## After S82 and S84 (coordinator, 2026-12-25)
+- The tables at the head of `cruces-S84.md` bind S85 above all (the fixed phrases of the bowls, 14:6-16:11) and those of `cruces-S82.md` (8:7-11:14): *effudit phialam* poured out his bowl upon · *ultio, vindicta* vengeance · *consummari* be brought to its end · *factum est* (hail, thunder, earthquake) there came · *refrenare* bridle · *cecidit, cecidit Babylon* has fallen, has fallen (18:2 too) · *lacus* vat, *torcular* winepress, *stagnum* pool · *evangelizare* preach the good tidings · *calamus* reed, *virga* rod · *aemulatio* jealousy.
+- **Look at the foot of every column:** at 0812D our file had lost the last line.

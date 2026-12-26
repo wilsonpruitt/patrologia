@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S84, C4 In Apocalypsim Joannis, chunks 0049-0054. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR and script for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, single words)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0812A",
+      "to": "0812D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0811 (right column)",
+      "source": "s262 c0811.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "par, principallum plain. Our file lacks the last line of the column, 'et ad regnum perducit': pending patch. No foot note."
+    },
+    {
+      "from": "0813A",
+      "to": "0814D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0813",
+      "source": "s262 c0813.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "dolo-/lorem plain. Else our file agrees. No foot note."
+    },
+    {
+      "from": "0815A",
+      "to": "0816D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0815",
+      "source": "s262 c0815.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "'praedicantes , universi' with a comma where our file has a semicolon; infinalitatem, omni-/coetum plain; 'Angelus iste sanctorum perfectorum / diebus' as in our file. No foot note."
+    },
+    {
+      "from": "0817A",
+      "to": "0818D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0817",
+      "source": "s262 c0817.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "ultimis / bus, majore plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0818D",
+      "to": "0820D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0817 (foot), c0819",
+      "source": "s262 c0817.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "transitoris plain. Our file agrees. Prologue of Book V below the head, both columns. No foot note."
+    },
+    {
+      "from": "0821A",
+      "to": "0822D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0821",
+      "source": "s262 c0821.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "lapide in the lemma and twice in the gloss. Our file agrees. No foot note."
+    },
+    {
+      "from": "0823A",
+      "to": "0824D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0823",
+      "source": "s262 c0823.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "non puniuntur plain; del ere (b lost). No stop after Judaeorum, 0824B. Else our file agrees. No foot note."
+    },
+    {
+      "from": "0825A",
+      "to": "0826D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0825",
+      "source": "s262 c0825.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "dumnasti for our damnasti; at the foot of 826 'suas prae' for our 'pro': pending patch. No foot note."
+    },
+    {
+      "from": "0827A",
+      "to": "0827D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0827 (left column, to the head of Chapter VIII)",
+      "source": "s262 c0827.png read by eye at native size in quarter-page views, corners read, against our file",
+      "found": "suspiciunt, damnationi, magnum, novitatis plain. Our file agrees. No foot note."
+    }
+  ]
+}

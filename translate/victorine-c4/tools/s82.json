@@ -1,0 +1,29 @@
+[
+ {
+  "col": "0786A",
+  "chunk": "0038",
+  "chunk_find": "quinti angeli continentur.",
+  "chunk_replace": "quinti angeli continetur.",
+  "why": "s262 clear; 1880 the same; the subject is tribulatio",
+  "tei_find": "quinti angeli continentur.",
+  "tei_replace": "quinti angeli continetur."
+ },
+ {
+  "col": "0787D",
+  "chunk": "0039",
+  "chunk_find": "procedit ignis et fumus et sulphur.",
+  "chunk_replace": "procedit ignis et fumus, et sulphur.",
+  "why": "s262: comma",
+  "tei_find": "procedit\nignis et fumus et sulphur.",
+  "tei_replace": "procedit\nignis et fumus, et sulphur."
+ },
+ {
+  "col": "0826D",
+  "chunk": "0054",
+  "chunk_find": "linguas suas pro",
+  "chunk_replace": "linguas suas prae",
+  "why": "s262: the ligature ae filled with ink; the gloss 0827B and the Clementine prae dolore",
+  "tei_find": "linguas suas pro",
+  "tei_replace": "linguas suas prae"
+ }
+]
