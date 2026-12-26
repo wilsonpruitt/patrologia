@@ -1,4 +1,4 @@
-applied 207 TEI patch(es) from data/tei-patches/11082.json
+applied 233 TEI patch(es) from data/tei-patches/11082.json
 173 chunks → /Users/wilsonpruitt/patrologia/src/latin/11082
   0000    421w  0173–0175A  DE SACRAMENTIS CHRISTIANAE FIDEI. … TABULA PROLOGI. *In distinctione prologi capitula sunt haec.*
   0001   1554w  0175B–0179B  TABULA PRIORIS LIBRI.
@@ -48,7 +48,7 @@ applied 207 TEI patch(es) from data/tei-patches/11082.json
   0045   1258w  0296C–0299B  CAP. XXI. *Quod commodum et ordinatum appetendum est.* … CAP. XXIX. *Quomodo originale peccatum a patribus in filios transeat.*
   0046   1273w  0299C–0302B  CAP. XXX. *Quod anima non sit ex traduce.* … CAP. XXXI. *Quomodo per carnem peccatum transit ad animam.*
   0047    983w  0302C–0304D  CAP. XXXII. *Quomodo ignorantia vitium sit.* … CAP. XXXVII. *Quomodo a patribus justis peccatores filii nascuntur.*
-  0048    454w  0305A–0306B  CAP. XXXVIII. *Utrum omnia peccata praecedentium patrum ad filios transeant.*
+  0048    453w  0305A–0306B  CAP. XXXVIII. *Utrum omnia peccata praecedentium patrum ad filios transeant.*
   0049    723w  0305C–0307D  PARS OCTAVA. DE REPARATIONE HOMINIS. … CAP. III. *Quomodo dispositus est homo ad poenitentiam.*
   0050   1241w  0308A–0310D  CAP. IV. *De causa hominis adversus Deum et diabolum.* … CAP. VII. *Quid ad nos pertinuit passio Christi.*
   0051   1193w  0311A–0313C  CAP. VIII. *De justitia potestatis et aequitatis.* … CAP. XI. *Qua ratione instituta sunt sacramenta.*
@@ -174,7 +174,7 @@ applied 207 TEI patch(es) from data/tei-patches/11082.json
   0171   1309w  0614D–0617B  CAP. XVII. *Quid distet inter videre et credere.* … CAP. XXI. *In tribus constare beatitudinem veram.*
   0172    217w  0618A–0618B  CAP. XXII. *Quod sanctis in futuro non ad dolorem, sed ad gaudium proficiet praeteritorum memoria.*
 
-validation OK: 1763 column marks, 604 notes, 185430 words conserved
+validation OK: 1763 column marks, 604 notes, 185429 words conserved
 11082: 4 plate notes — 4 injected, 0 skipped
   · note 4 (col 0432B): excerpt began at the marker — placed after *De*
 ⚠ unrecognized tags stripped (text kept, tags logged): foreign

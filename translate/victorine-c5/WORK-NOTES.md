@@ -136,3 +136,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S111 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S111.md` bind** S112 (vows): *votum* vow · *commutatio* exchange · *recompensatio* compensation · *reddere* render · *spondere* pledge · *propositum* purpose · the degrees of kindred, the names of the side line in Latin. Markers CONFIRMED (520D the least sure). 510D, 511C, 512A, 515A crux only.
+
+## After S112 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S112.md` bind** (fears, vices, charity; who speaks in ch. VIII). ***praecipere* command** everywhere (not "instruct"), *praeceptum* precept, *mandatum* commandment · *acidia* sloth beside *tristitia* sadness · *propter* for the sake of, *pro* in place of, *gratis* freely. Markers CONFIRMED (524D the least sure). Where two witnesses differ from the print but the SENSE is the same (528C *emendet / mundet*): crux only.

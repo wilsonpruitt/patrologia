@@ -1,0 +1,73 @@
+{
+  "_note": "Stint S112, Victorine C5, De sacramentis, chunks 0134-0139. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0523C",
+      "to": "0524D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0523",
+      "source": "b54 c0523.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Lower half of 523 and all 524, letter for letter. ei vide, si habes, si istud potest plain. No difference. No foot note."
+    },
+    {
+      "from": "0525A",
+      "to": "0526D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0525",
+      "source": "b54 c0525.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. quantun, concuicatur, levitatem blandem, vera plain at x1.7; 1879 the same but quantum. No difference. No foot note."
+    },
+    {
+      "from": "0527A",
+      "to": "0528D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0527",
+      "source": "b54 c0527.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. referantur, effectus, et sufficit plain in both printings; no stop after ingrediuntur in 1854. No difference. No foot note."
+    },
+    {
+      "from": "0529A",
+      "to": "0530D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0529",
+      "source": "b54 c0529.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. ipsam, dotes, Quid idcirco plain. One difference: our file opens a paragraph at Isti ergo (530D), the plate does not. No foot note."
+    },
+    {
+      "from": "0531A",
+      "to": "0532D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0531",
+      "source": "b54 c0531.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. No difference. No foot note."
+    },
+    {
+      "from": "0533A",
+      "to": "0534D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0533",
+      "source": "b54 c0533.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "Letter for letter. in eo ipse, filius es; etiam si plain. No difference. No foot note."
+    },
+    {
+      "from": "0535A",
+      "to": "0536A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0535",
+      "source": "b54 c0535.png read by eye in overlapping half-columns, corners and last lines, and our whole Latin compared by script with the OCR of b54 and u176; u176 by eye at the marker sites only",
+      "found": "535 and 536 to the end of chapter IX, letter for letter. quantum potest, potes totum tuum ex toto plain in both printings. No difference. No foot note."
+    }
+  ]
+}

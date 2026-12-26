@@ -1624,6 +1624,13 @@
    "find": "separandos eos esse judicimus",
    "replace": "separandos eos esse judicamus",
    "why": "S111 b54: two vowels not printed, the second gap wide as an a; 1879 judicamus (S111)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0530D",
+   "find": "</hi>.</p>\n<p>Isti\nergo sunt alieni",
+   "replace": "</hi>. Isti ergo sunt alieni",
+   "why": "S112: b54 has no paragraph here"
   }
  ]
 }
