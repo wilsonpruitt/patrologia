@@ -10,7 +10,7 @@ Made from the notes of the translators and the reading of the whole. This half: 
 - **Joshua.** *Josue* is Joshua. *Jesus*, said of the same man, is "Jesus" only where he argues from the name (0671A, 0675A-B); else Joshua (0674C, 0675B).
 - *ecce* in Scripture is "Behold"; *scindere* of the kingdom "rend" (0691A, as in part one). *phase, pascha* Passover; *agnus paschalis* the paschal lamb.
 
-## The marks in the text, 0000-0032: 37
+## The marks in the text, 0000-0032: 36
 **His sentence says the wrong thing by a letter or a word** (`[cj:]`): 0637A *calet, claret* changed about · 0657A *proprius* for *propitius* · 0660D the first tablet, a clause lost (Hugh has it) · 0661D *non convenienter* for *non inconvenienter* · 0662D *vitium* for *initium* · 0664A *delicta* for *derelicta* · 0665A *nata* for *data* · 0668B *peccatorum* for *pecorum* · 0674C *sed promissionis* for *vel promissionis* · 0675D *omnino populus accedit* for *populus non occisus* · 0683B *parens* for *parcens* · 0690D *vilior* for *verior* · 0691B *primus* for *populus* · 0701D *separavit* for *superavit* · 0706A *recta* for *tecta* · 0710B *rapiuntur* for *reprimuntur* · 0710B *venturum praevidens judicium, clamabat* for *ventura praevidebat* · 0710C *offendebat* for *ostendebat* · 0726B *gemit* for *genuit* · 0728B *in fidelium* for *infidelium*. Found by the last reader: 0645D Abraham fallen out · 0669A *dejectum* for *desectum* · 0669C *crucis* for *cordis* · 0672A *Israel* fallen out · 0672B *Docet* for *Ducit* · 0675B *obsiti* for *positi* · 0699A *impetui* for *impetu* · 0708D *fide* for *fidei* · 0716C *vacua* fallen out · 0717B *viduae* strayed in · 0722B *qui* for *quae*.
 
 **A name that is another person's** (`[cj:]`): 0681B *Jeroboam* for *Jeroham*.
