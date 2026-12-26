@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S138, 90021, chunks 0044-0047. The scans are the 1879 reprint; our file follows another printing. Pages read by eye in halves, word by word against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (OCR only)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0760B",
+   "to": "0760D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0759",
+   "source": "g135 c0759.png",
+   "found": "0760B oculo, interpratatur."
+  },
+  {
+   "from": "0761A",
+   "to": "0762D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0761",
+   "source": "g135 c0761.png",
+   "found": "0761A humanitatem. fert; 0761B linquis; 0761D invenielis; 0762A volebant; 0762B traxit, rete; multipticatis."
+  },
+  {
+   "from": "0763A",
+   "to": "0764D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0763",
+   "source": "g135 c0763.png",
+   "found": "0763A sperius; 0763C etc, Alii; 0763D ab beatitudinis; 0764B fatue non lugent."
+  },
+  {
+   "from": "0765A",
+   "to": "0766D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0765",
+   "source": "g135 c0765.png",
+   "found": "0765A superfluitatem. tamen; 0766B luctum ; ad; 0766D estimari. propter persecutionem in both."
+  },
+  {
+   "from": "0767A",
+   "to": "0768D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0767",
+   "source": "g135 c0767.png",
+   "found": "0767D eam, as ours (the OCR of g37 has eum); a Deo parati in both."
+  },
+  {
+   "from": "0769A",
+   "to": "0770D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0769",
+   "source": "g135 c0769.png",
+   "found": "0770D concupiscunt : ore; de longe venientes, faciant ea in both."
+  },
+  {
+   "from": "0771A",
+   "to": "0772D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0771",
+   "source": "g135 c0771.png",
+   "found": "Worn sorts, all legible; no difference."
+  },
+  {
+   "from": "0773A",
+   "to": "0773C",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0773",
+   "source": "g135 c0773.png",
+   "found": "0773B prospera without per; 0773C ex modis."
+  }
+ ]
+}

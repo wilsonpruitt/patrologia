@@ -63,3 +63,7 @@ I read the chapter on obedience: right. 0690D *tanto sit vilior*: Gregory (PL 76
 
 ## After S134, coordinator's rulings
 0698D *impetui*: marker OUT, crux only. 0701D *separavit*: Gregory (PL 76) *superavit*, "overcame": `[cj:]` IN. 0701C, 0704D, 0709D: as printed, crux only. The rest of S134's markers stay.
+
+## After S138, coordinator's rulings
+I read the opening of 0046 and the open places: right. 0770C stays. 0768D *charitatem justitiae*: the other print of the text (11120) has *claritatem*, and the just are to be "made manifest to all" by it (Matt. 13:43): `[cj:]` *claritatem*, "brightness", IN. 0771C, 0764B, 0765D: crux only. *mites* gentle, *saturari* sated, *extranei* outsiders, *sanctificare* hallow in the first petition: YES.
+**The exposition of the Lord's Prayer (0767-0773) is word for word the *Expositio orationis dominicae* that Migne prints under Abelard's name (11120, PL 178).** Who had it from whom is not settled by us: write "printed under Abelard's name", never "Abelard's". For the About.
