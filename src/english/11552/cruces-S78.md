@@ -52,7 +52,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | 2:10 | *Nihil horum timeas, quae passurus es. Ecce missurus est ex vobis diabolus* (0720A *diabolus ex vobis*; Vulg. *aliquos ex vobis*) *in carcerem ut tentemini, et habebitis tribulationem diebus decem. Esto fidelis usque ad mortem, et dabo tibi coronam vitae* | *Fear none of these things, which thou art to suffer. Behold, the devil is about to send some of you into prison that you may be tempted, and you will have tribulation for ten days. Be faithful even unto death, and I will give thee the crown of life* |
 | 2:11 | *Qui vicerit non laedatur* (0721A-B in the gloss, and Vulg., *laedetur*) *a morte secunda* | *He who conquers, let him not be hurt* (gloss: will not be hurt) *by the second death* |
 | 2:12 | *Haec dicit qui habet romphaeam ex utraque parte acutam* | *These things says he who has the sword sharp on both sides* |
-| 2:13 | *Scio ubi habitas, ubi sedes est Satanae, et tenes nomen meum, et non negasti fidem meam, et in diebus illis Antipas testis meus fidelis qui occisus est apud vos ubi sedes est Satanae* (Vulg. *ubi Satanas habitat*) | *I know where thou dwellest, where the seat of Satan is, and thou holdest my name, and hast not denied my faith, and in those days Antipas my faithful witness who was killed among you where the seat of Satan is* |
+| 2:13 | *Scio ubi habitas, ubi sedes est Satanae, et tenes nomen meum, et non negasti fidem meam, et in diebus illis Antipas testis meus fidelis qui occisus est apud vos ubi sedes est Satanae* (Vulg. *ubi Satanas habitat*) | *I know where thou dwellest, where the seat of Satan is, and thou holdest my name, and hast not denied my faith, and in those days Antipas my faithful witness who was slain among you where the seat of Satan is* |
 | 2:14 | *Sed habeo adversus te pauca, quoniam habes illic tenentes doctrinam Balaam, qui docebat filios Israel edere et fornicari* (Vulg. *docebat Balac mittere scandalum coram filiis Israel*) | *But I have a few things against thee, since thou hast there those who hold the teaching of Balaam, who taught the sons of Israel to eat and to fornicate* |
 | 2:15 | ita habes et tu tenentes doctrinam Nicolaitarum | so hast thou also those who hold the teaching of the Nicolaitans |
 | 2:16 | *Similiter poenitentiam age, si quominus veniam tibi cito* · *Et pugnabo cum illis in gladio oris mei* | *Likewise do penitence, if otherwise I will come to thee quickly* · *And I will fight with them with the sword of my mouth* |
@@ -92,16 +92,16 @@ Each printed form was seen in s262; "1880 too" where the OCR of a reprint has it
 - **0715A** `[cj:]` *sed minus laudabile est quod sequitur*: what follows, the testing of the false apostles, is praised as highly (*Utrumque enim ... laudabiliter adimplevit*, 0715C). A *non* is lost. 1880 too.
 - **0716B** `[cj:]` *nec subjungit increpationem*: 1880 too. He has just upbraided. 0723B, in the same case, *Praemisit laudem, subjungit increpationem*. *nunc*.
 - **0716C** `[cj:]` *In gratia accepta minus secure vixerat*: 1880 too. The fault is carelessness (*quaedam negligenter egerat*): *nimis*. Or *minus* stands with *secure* for "with less care", against its sense.
-- **0718C** `[sic:]` *veroadjicit*: two words run together; 1880 *vero adjicit*.
+- **0718C** *veroadjicit*: two words run together; 1880 *vero adjicit*. Marker dropped at harmonise (R15).
 - **0719C** `[cj:]` *inter corporis bona*: 1880 too. He has just told of tribulation of body and want of goods; the *bona* are what he sets against them. *mala*.
 - **0720B** `[cj:]` *eo investigante*: 1880 too. The likeness of the king (*ipso praecipiente*) wants the devil as mover: *instigante*.
-- **0721B** `[cj:]` *paupertatem suam*: lemma *tuam*; so 1880.
-- **0721B** `[cj:]` *quia vicerit*: lemma *Qui vicerit*; so 1880.
+- **0721B** *paupertatem suam*: lemma *tuam*; so 1880. Marker dropped at harmonise (R15); "thy poverty", as the lemma.
+- **0721B** *quia vicerit*: lemma *Qui vicerit*; so 1880. Marker dropped at harmonise (R15); "he who conquers", as the lemma.
 - **0723B** `[cj:]` *de his te deprehendo*: 1880 too. It answers *reprehensibilis* and *laudo*; 0726A *Laudo ..., sed reprehendo*.
 - **0725C** `[cj:]` *credit charitate, cum diligit*: 1880 too. A clear *c* in s262, and a comma before it. The three members are *fide credit, charitate eum diligit, operibus servit*, as just above.
 - **0726A** `[cj:]` *idololatriae cultibus debitos*: 1880 too. *dedita erat* follows in the same matter.
 - **0727D** `[var:]` *verba mea*: he expounds *opera mea quae ego praecipio operari*.
-- **0728C** `[cj:]` *Ecce mitto eum in lectum*: clear in s262; 1880 too. Lemma *eam*, and *cum ea* follows.
+- **0728C** *Ecce mitto eum in lectum*: clear in s262; 1880 too. Lemma *eam*, and *cum ea* follows. Marker dropped at harmonise (R15); "her", as the lemma.
 
 ### Pending patches (our file against s262)
 - **0725B** *cum habere pedes*: s262 has a clear *eum*; 1880 too. English "that he has".
@@ -169,3 +169,7 @@ Latin / English by script: 0010 41/43 · 0011 37/37 · 0012 25/26 · 0013 48/42 
 | *fornicatio, turpitudo* | fornication, shamefulness | |
 
 Love words, § A: *diligere* 0717C, 0725C, 0727A; *amare* 0724C, 0727A, 0727C; *dilectio* 0714D, 0716C; *charitas* throughout; all kept apart.
+
+## HARMONISE R15 (H1, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+- *slay* for *occidere* (2:13, 0721C, 0723A) · *bridle* for *refrenare* (0714D, 0715D, 0722C: "curb") · *wicked deed* for *scelus* (0725A, 0726C: "crime") · *there is added* for *subditur* (0715A, 0715C, 0715D, 0719D, 0722C, 0723D) · *aptly* for *apte* (0715D, 0720A: "fitly") · *there is understood* for *subauditur* (0727D) · *as if he said* (0713C, 0717C) · *sacred Scripture* (0725B).

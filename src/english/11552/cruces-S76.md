@@ -86,7 +86,7 @@ Owned by S76 (1:1-1:6), and the openings of the seven visions as the first prolo
 - **0684D** `[sic:]` *Loadiciam*: s262 and 1880. Laodicea.
 - **0685C** `[cj:]` *cui ... incendit quasi lucernae lucenti in caliginoso loco*: s262 and 1880. After 2 Pet 1:19, *cui bene facitis attendentes quasi lucernae lucenti in caliginoso loco*: a verb of heeding with the dative. *intendit* is one letter away. *ignorantia* taken as ablative, the Church as subject.
 - **0687A** `[cj:]` *praeter radiatas illuminationes quando possibile est*: s262 and 1880. Hugh's Dionysius (11064, 0933B) *Patre traditas illuminationes, quantum possibile est, respiciemus*. CENSUS.md says that *praeter radiatas* stands in 11064: it does not.
-- **0688B** `[sic:]` *nube*: 1880 *nubes*.
+- **0688B** *nube*: 1880 *nubes*. Marker dropped at harmonise (R15): a bare wrong ending; the English has "the clouds".
 - **0688C** `[cj:]` *ad occulta discat penetrare bona quae videre consuevit*: s262 and 1880. What is hidden is not what the mind has been used to see; the *non* is lost. It could also be saved by taking *quae* with *assueta*, against the order of words.
 - **0688C** `[cj:]` *mediarum et infirmarum rerum*: he sets highest, middling, lowest, and goes on with *infima et minima* and *ex novissimis (id est infimis)*. *infimarum*.
 - **0688D** `[cj:]` *ut animum sancte orientem*: 11064 (0959D, 0985C-D) *in animum sancte orientem*, of the morning star; Hugh explains it so.
@@ -146,3 +146,8 @@ Every quotation collated with `clementine-flat.txt`. No `[var:]`: he argues from
 
 ## NEGATIVES
 Latin / English by script, on lists that do not match (*nisi* "but", *ne* "lest"): 0000 6/5 · 0001 32/34 · 0002 25/25 · 0003 28/30 · 0004 16/18. Each read again against the Latin: none lost, none added in sense, except the *non* proposed at 0688C.
+
+## HARMONISE R15 (H1, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+- *abiding place* for *mansio* (0693A, 0697C: "dwelling") · *resides* for *residet* (0696C: "sits") · *sacred Scripture* for *sacra Scriptura* (0688A, 0689B, 0691A: "Holy") · *subjoin* for *subjungere*, *adjoin* for *adjungere* (0685D, 0693C, 0695D, 0696A).
+- **0689B** reworded: "since what is just does not approve that divine and spiritual things are like to qualities of things so misshapen ... or that anything of these can be in those". The redundant negatives of the Latin (*non esse, nec posse*, after *non probante*) are now said once.

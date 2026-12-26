@@ -631,3 +631,115 @@ Psalm 2, Psalm 4 and how a verse is set: head of `src/english/11526/cruces-S67.m
 
 **Form.** A question that the print closes with a full stop has its mark; a statement that it closes with a question mark has a full stop (R11, B13). *Sion*.
 Shared Scripture, one wording at every return: Ps 42:3 "Send forth thy light, and thy truth"; Ps 43:6 "In thee we will toss our enemies with the horn, and in thy name we will scorn those who rise up against us"; Ps 43:22 "for thy sake we are mortified all the day"; Ps 76:3 "My soul has refused to be consoled"; Ps 88:16-17 "Blessed is the people that knows jubilation ... in the light of thy countenance they will walk, and in thy name they will exult all the day, and in thy justice they will be exalted"; Ps 90:7 "A thousand will fall at thy side, and ten thousand at thy right hand"; Ps 106:26 "They ascend even to the heavens, and descend even to the abysses"; Ps 111:4 "a light has risen in the darkness for the upright of heart"; Ps 118:37 "Turn away my eyes, that they may not see vanity"; Ps 121:1 "I was glad in the things which were said to me: We shall go into the house of the Lord"; Ps 134:6 "All things whatsoever the Lord willed, he has done, in heaven and on earth, in the sea and in all the abysses"; Ps 138:16 "Thy eyes have seen my imperfect one"; Ps 143:1 "Blessed is the Lord my God, who teaches my hands for battle, and my fingers for war"; Num 23:10 "Let my soul die the death of the just"; Luke 1:78 "the dayspring from on high has visited us"; Rom 8:28 "all things work together for good, for those who according to purpose have been called saints"; Rom 11:33 "O the depth of the riches of the wisdom and of the knowledge of God!"; Phil 4:7 "which surpasses all sense".
+
+## R15. Settled by harmonise of C4, 2026-12-25 (11552 Richard, *In Apocalypsim Joannis*). New or changed rows only; § R15 over § R14
+Written by H1 from chunks 0000-0041 and the head tables of all thirteen cruces files. **Carried out in 0000-0041; "H2" marks what still stands otherwise in 0042-0078.** H2 adds its own rows below the line at the end.
+
+**Where the verses stand:** openings of the visions, 1:1-6 `src/english/11552/cruces-S76.md` · 1:7-20, the seven visions in summary `-S77.md` · 2:1-28 and the shared phrases of the seven letters `-S78.md` · 3:1-21 `-S79.md` · 4-5 `-S80.md` · 6:1-8:6 `-S81.md` · 8:7-11:14 `-S82.md` · 11:15-14:5 `-S83.md` · 14:6-16:11 `-S84.md` · 16:12-18:20 `-S85.md` · 18:21-20:15 `-S86.md` · 21 `-S87.md` · 22 `-S88.md`. The verse at the chapter head is the master; what Richard repeats, italic or roman, has its words. Checked by script (runs of four Latin words, whole work): no verse of 1:1-11:14 now has two Englishes where the Latin is one.
+
+**Verses changed by the harmoniser**
+
+| Verse | English now | why |
+|---|---|---|
+| 2:13 | Antipas my faithful witness who was **slain** among you | *occidere* |
+| 6:12 | there **came** a great earthquake, and the sun **became** black as sackcloth of hair, and the whole moon **became** as blood | *factus est* |
+| 8:1 | there **came** silence in heaven, as it were for half an hour | |
+| 8:5 | And there **came** thunders, and voices, and lightnings, and a great earthquake | |
+| 8:8 | a great mountain burning with fire was **cast** into the sea | *mittere* |
+| 9:17-18 | sulfur | |
+| **H2** 12:10 | Now has come salvation, and **power**, and the kingdom of our God, and the **authority** of his Christ (0801D twice, and the gloss) | *virtus, potestas* |
+| **H2** 13:2 | And the dragon gave it his **power** and his **authority** (0804D; gloss: the power of doing miracles, the authority of bending others) | |
+| **H2** 14:6 | that he might **preach the good tidings to** those who sit upon the earth (0812A, 0812C) | *evangelizare*, as 10:7 |
+| **H2** 17:13 | and will deliver their **power**, and **authority**, to the beast (0835C, 0836A, and the gloss) | |
+| **H2** 21:8 | and **sorcerers** (0863A, 0863B, 0863D) ... and **sulfur** (0863A, 0863C twice); his gloss from *venenum* keeps "poison": show *venefici* once | coordinator |
+
+Shared Scripture: Matt 25:34 "Come, you blessed of my Father, receive the kingdom" · Matt 25:41 "Go, you accursed, into eternal fire" · 1 Cor 2:9 "What eye has not seen, nor ear heard, nor has it ascended into the heart of man" (0862D "nor have they ascended" is right: the antecedent there is plural) · Matt 13:43 "The just will shine as the sun in the kingdom of their Father" · Rom 12:1 "present your bodies a living victim, holy, pleasing to God" · Rom 6:9-10 "Christ, rising again from the dead, dies now no more, death will no longer be lord over him; for in that he lives, he lives to God" · Rom 8:28 as § R14.
+
+**Terms**
+
+| Latin | English | limits |
+|---|---|---|
+| *virtus · potestas · fortitudo · potentia* | power (virtue, by sense) · power · strength · might, power | *virtus* and *potestas* in one verse or list: **power and authority** (0758C, 0759C). Each alone is "power": 5:13, 9:3, 18:1. **H2** 12:10, 13:2, 17:13 |
+| *occidere, occisio · caedere · interficere* | slay, slaying · slain · kill | Scripture too: 2:13, Exod 20:13 (0730A). *interficere* 2:23, 6:4-11 |
+| *mittere* | cast, into the sea, the abyss, the pool of fire · send, else | 8:5 (censer), 8:7 (hail), 14:16-19 (sickle) stay "send": *missio apostolorum*. *projicere* cast down |
+| *factum est, facta sunt* | there came, of hail, voices, silence, thunders, earthquake, battle · became, of sun, moon, sea, kingdom | *amarae factae sunt* "were made bitter"; *Factum est* (16:17, 21:6) "It is done" |
+| *exhibitio, exhibere* | performance, perform, of a promise, a petition, an action · showing forth, show forth, of a work, a power · render, of praise, honor, thanks · give, of fruit | |
+| *scelus · crimen* | wicked deed · crime | **H2** "crime" for *scelus* 0825A, 0832C, 0840B, 0854A, 0863A, 0863B, 0881D |
+| *cupiditas* | cupidity | not "covetousness" |
+| *refrenare · effrenatus · cohibere* | bridle · unbridled · hold back, restrain | **H2** "curb" 0801C, 0802A, 0802C, 0822A; *coercere* stays "curb" (0801A) |
+| *comminatio, comminari · minae* | threat, threaten · menaces, threaten | never "threatening" as a noun |
+| *damnare, damnandi, damnatio · condemnare* | damn, those who are to be damned, damnation · condemn | |
+| *patria* | fatherland | **H2** "homeland" 0802C, 0809D, 0812C, 0847D |
+| *mansio* | abiding place; abiding, of the act | "mansions" only John 14:2. **H2** 0794D, 0858D ("mansions"), 0824A ("dwelling") |
+| *habitaculum, habitatio* | habitation; "dwelling" of *habitatio* | Zebulun *habitation of strength* |
+| *sacra Scriptura · sancta Scriptura* | sacred Scripture · Holy Scripture | **H2** 0867C, 0868D, 0869B have "Holy" for *sacra* |
+| *illustrare · illuminare* | enlighten · illuminate | |
+| *solitudo · desertum* | wilderness (12:6) · desert | |
+| *zelus · aemulatio, aemulus · aemulari* | zeal ("jealousy" 1 Cor 3:3) · jealousy, jealous (0778C, 0779C) · emulate (3:19 only) | at 3:19 he glosses *aemulando imitare* |
+| *stipendium · merces · praemium* | wages · wage · reward | **H2** "pay" 0800A twice, 0857D |
+| *platea* | broad street, of Jerusalem (he argues from the breadth) · streets, 11:8 | |
+| *minister · satelles* | minister · attendant | not "henchman" |
+| *dolor* | grief, of mourners (0701D, 0841D-0844B) · pain, else | |
+| *signare · signum · sigillare* | seal · sign · set a seal | *signare* "signify" where it is *significare* (0694D, 0791D) |
+| *veneficus, veneficium* | sorcerer, sorcery | |
+| *Judaea* | Judea | |
+| *gentes · gentiles · gentilitas* | nations · gentiles · the gentile world | |
+| *illicitus* | illicit | § R14; one word in this work |
+| *omnipotens* | omnipotent | |
+| *in saecula saeculorum* | for ages of ages | |
+
+**Fixed phrases**
+
+| Latin | English | limits |
+|---|---|---|
+| *Sequitur* · *Aliter* | There follows · Otherwise | |
+| *Et notandum quod* · *Notandum quod* | And it is to be noted that · It is to be noted that | |
+| *quasi diceret (dicat), ac si diceret (dicat)* | as if he said | **H2** 0880D "As if he says". *quasi dixerit* as if he had said; *patenter* openly |
+| *subauditur, subaudi* | there is understood | **H2** where he has *subauditur*: look at 0796C-D, 0809D, 0813D, 0814B, 0820B, 0820D, 0835D, 0841C, 0842B, 0876D, 0883B |
+| *subjungere · subdere (subditur) · adjungere · addere, adjicere · inferre* | subjoin · add (there is added) · adjoin · add · bring in | **H2** *subditur* is "there is subjoined" at 0801D, 0807C, 0808B, 0825B, 0844D, 0846D, 0848A, 0849C, 0854C, 0855D, 0857B, 0876B, 0878A, 0878D, 0880A twice, 0880B, 0881B, 0882C, 0883A |
+| *apte · recte · bene · congrue · merito* | aptly · rightly · well · fittingly · deservedly | *Merito ergo* "Rightly, then" only 0691D |
+| *id est · scilicet, videlicet* | that is · that is, namely | |
+| *Quid (rectius, aptius) accipimus per* | What do we more rightly, more aptly, take by | |
+| *apertio sigilli* · *effusio phialae* | the opening of the seal · the pouring out of the bowl | |
+| closing list of a chapter: *Primus ergo angelus, praedicatorum ordo primus; tuba prima, praedicatio prima* | The first angel, then, the first order of preachers; the first trumpet, the first preaching | image, comma, meaning, semicolon or stop; no verb, unless the Latin has *est* (0762B, 0766C). *ergo, igitur, itaque* "then"; "therefore" where it opens the clause |
+| "will", not "shall" | in every plain future | "shall" only Matt 2:6, Exod 20:24. **H2** 0840C, 0841B, 18:7 *non videbo* "I will not see mourning" |
+
+**Images** (columns of the first or clearest place)
+
+| image | stands for | where |
+|---|---|---|
+| lampstand, golden · stars · sword sharp on both sides | a Church · bishops, pastors · the word of God | 0705B, 0708A-B, 0708D |
+| long robe · golden girdle at the breasts | the humanity taken up · restraint of thoughts by charity | 0706A-B |
+| head · hairs · wool · snow · feet of fine brass | divinity · rational creature · human · angelic nature · the infirm faithful | 0706C-0707C |
+| many waters | the many Scriptures · **many peoples** (H2: 0811A, 0847A) | 0707D |
+| tree of life · paradise | Christ · holy Church | 0718A |
+| manna · shining white stone · new name | the concealed Divinity · the heavenly reward · knowledge of God | 0724B |
+| morning star, first robe · noonday sun | the soul's blessedness begun · the risen body | 0728A-B |
+| fiery gold · white garments · eye-salve | charity · clean works · the divine oracle, a spiritual gift, or the bitterness of penitence | 0740A-D |
+| heaven · open door · first voice | holy Church · sacred Scripture · prophetic teaching | 0744A-C |
+| jasper, green · sardine, red | promise of eternity · threat of damnation | 0746C |
+| lightnings · voices · thunders | miracles · admonitions · threats | 0748B, 0777C |
+| torches · sea of glass | gifts of the Spirit · baptism | 0748C-D |
+| lion, calf, man, eagle | Mark, resurrection · Luke, passion · Matthew, humanity · John, divinity | 0750A-0751C |
+| book within, without · seven seals | allegory and history, Old and New Testament · all obscurities | 0755B-C |
+| Lion · Lamb | Christ in the promise, by divinity · in the performance, by humanity | 0756D |
+| harps · bowls · perfumes | good works · hearts of the saints · prayers | 0757D |
+| horses: white · red · black · pale | the first elect · cruel princes · heretics · hypocrites; rider of the first Christ, of the rest the devil | 0761D, 0762D, 0765B, 0767C |
+| wheat · barley · denarius · wine · oil | Gospel · Old Testament · perfect faith · teachers who upbraid · who console | 0766A-B |
+| earthquake | a movement of men, to good or to evil | 0769B, 0777D, 0794A |
+| four winds | the four Gospels | 0770C-D |
+| 100 · 40 · 4 · 1,000 | blessedness (**perfection**, H2: 0869C) · Decalogue and Gospel · four principal virtues · perfect justice | 0771D |
+| censer · smoke · altar of earth, golden altar | apostles · prayers · Christ's humanity, Christ | 0776D-0777A |
+| hail · fire · blood | persecution · jealousy · slaying | 0778C-D |
+| great mountain · sea | the devil · the nations | 0780A |
+| star fallen, wormwood (8:10) · star fallen, key (9:1) | the heretics · the devil | 0781B · 0783B-C |
+| locusts · grass, green thing, tree | the evil · beginners, advanced, perfect | 0783D-0784A |
+| Euphrates | baptism | 0787A (H2: 0828A) |
+| reed like a rod · temple · altar · court | preaching · the active · the contemplative · false Christians | 0791D-0792A |
+| two witnesses · Sodom, Egypt | Elijah and Enoch · mute, dark | 0792B, 0793B |
+
+**One image, two meanings: his, not to be smoothed.** The seat of God: angels and perfect men (0746A), then "principally" the angels (0747C-D); he says so himself · rainbow: judgment (0746D), propitiation (0788D) · sun: Christ (0769C), human sense (0782A), H2 Antichrist (0826C) · earth: those who cherish earthly things (0769B), men who should bear fruit (0779A), H2 Judea (0823D) · green: eternity (0746C), faith (0784A), perseverance, and "the greenness of cruelty" (0779A-B) · fire: the Holy Spirit (0686C), jealousy or envy (0778C, 0780A), suggestion (0787D), spiritual knowledge (0792C) · altar: Christ (0768B), the contemplative (0791D) · many waters and the hundred, as above · the angel of 7:2, 8:3 and 10:1 is Christ; the angels with trumpets are the preachers; the four angels of 7:1 and 9:14 are the demons · the horse of 6:2 the elect, the horses of 9:17 depraved men.
+
+**Markers.** As C3: every non-word and every slip that makes another word keeps its marker; a bare wrong ending or a wrong pronoun in a lemma printed right a page before goes to the crux. Same fault, same treatment in H2 (*magum* 0804C, 0827B; *par* 0797C, 0812A).
+
+*Added by H2:*

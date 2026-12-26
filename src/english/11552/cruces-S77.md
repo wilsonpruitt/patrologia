@@ -145,3 +145,8 @@ Every quotation collated with `clementine-flat.txt`. Beside the verses above: Ma
 
 ## NEGATIVES
 Latin / English by script (*nisi* "but" and the like not counted on both sides): 0005 16/16 · 0006 3/3 · 0007 17/18 · 0008 19/25 · 0009 31/32. The surplus in 0008 is in what the script counts ("without" for *sine*, "but the"). Checked band by band in 0008 and 0009, and in the second reading in all. None lost, none added; the one doubtful *minime* is marked.
+
+## HARMONISE R15 (H1, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+- *threat* for *comminatio* (0707B, 0708A) · *menaces* for *minae* (0699A) · *enlighten* for *illustrare* (0707B) · *wrath* for *iratum* (0700D) · *fatherland* for *patria* (0703B) · *sacred Scripture* (0709D) · 0700B "whatsoever he wills".
+- **0704B** *quo angelus*: "or on the day on which".

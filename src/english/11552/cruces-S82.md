@@ -15,7 +15,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | Verse | Latin as printed | English |
 |---|---|---|
 | 8:7 | *Et primus angelus tuba cecinit, et facta est grando et ignis mista in sanguine, et missum est in terram* (gloss *in terra*), *et tertia pars terrae combusta est, et tertia pars arborum combusta* (Vulg. *concremata*) *est, et omne fenum viride combustum est* | *And the first angel sounded the trumpet, and there came hail and fire mingled in blood, and it was sent to* (gloss: on) *the earth, and the third part of the earth was burned up, and the third part of the trees was burned up, and all green grass was burned up* |
-| 8:8-9 | *Et secundus angelus tuba cecinit, et tanquam mons magnus igne ardens missus est in mare, et facta est tertia pars maris sanguis, et mortua est in eo tertia pars creaturae, quae habebat animas, in mari* (Vulg., and the gloss, *eorum quae habebant animas*); *et tertia pars navium interiit* | *And the second angel sounded the trumpet, and as it were a great mountain burning with fire was sent into the sea, and the third part of the sea became blood, and there died in it the third part of the creature that had souls, in the sea; and the third part of the ships perished* |
+| 8:8-9 | *Et secundus angelus tuba cecinit, et tanquam mons magnus igne ardens missus est in mare, et facta est tertia pars maris sanguis, et mortua est in eo tertia pars creaturae, quae habebat animas, in mari* (Vulg., and the gloss, *eorum quae habebant animas*); *et tertia pars navium interiit* | *And the second angel sounded the trumpet, and as it were a great mountain burning with fire was cast into the sea, and the third part of the sea became blood, and there died in it the third part of the creature that had souls, in the sea; and the third part of the ships perished* |
 | 8:10-11 | *Et tertius angelus tuba cecinit, et cecidit de coelo stella magna ardens tanquam facula, et cecidit in tertiam partem fluminum, et in fontes aquarum, et nomen stellae dicitur absynthium, et facta est tertia pars aquarum in absynthium* (gloss without *in*), *et multi homines* (Vulg. *hominum*) *mortui sunt de aquis, quia amarae factae sunt* | *And the third angel sounded the trumpet, and there fell from heaven a great star, burning like a firebrand, and it fell upon the third part of the rivers, and upon the fountains of waters, and the name of the star is called wormwood, and the third part of the waters was made into* (gloss without "into") *wormwood, and many men died of the waters, because they were made bitter* |
 | 8:12 | *Et quartus angelus tuba cecinit, et tertia pars solis percussa est, et tertia pars lunae, et tertia pars stellarum, ita ut obscuraretur tertia pars earum, et tertia pars diei non luceret, et noctis similiter* | *And the fourth angel sounded the trumpet, and the third part of the sun was struck, and the third part of the moon, and the third part of the stars, so that the third part of them was darkened, and the third part of the day did not shine, and of the night likewise* |
 | 8:13 | *Et vidi et audivi vocem unius aquilae volantis per medium coelum, dicentis voce magna: Vae, vae, vae habitantibus in terra!* De caeteris trium angelorum vocibus, qui erant tuba canentes (Vulg., and 0782D, *canituri*) | *And I saw, and I heard the voice of one eagle flying through the midst of heaven, saying with a great voice: Woe, woe, woe to those who dwell on the earth!* From the remaining voices of the three angels, who were sounding (0782D about to sound) the trumpet |
@@ -33,7 +33,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | 9:13-14 | *Et sextus angelus tuba cecinit, et audivi vocem unam ex quatuor cornibus altaris aurei, quod est ante oculos Domini* (Vulg. *Dei*), *dicentem sexto angelo qui habebat tubam: Solve quatuor angelos, qui alligati sunt in flumine magno Euphrate* | *And the sixth angel sounded the trumpet, and I heard one voice from the four horns of the golden altar, which is before the eyes of the Lord, saying to the sixth angel who had the trumpet: Loose the four angels, who are bound in the great river Euphrates* |
 | 9:15 | *Et soluti sunt quatuor angeli qui parati erant in horam, et diem, et mensem, et annum ut occiderent tertiam partem hominum* | *And the four angels were loosed who were prepared for the hour, and the day, and the month, and the year, that they might slay the third part of men* |
 | 9:16 | *Et numerus equestris exercitus vicesies millies dena millia, audivi numerum eorum* | *And the number of the army of horsemen was twenty thousand times ten thousand, I heard the number of them* |
-| 9:17 | *Et ita vidi equos in visione · Et qui sedebant super eos, habebant loricas ferreas* (Vulg., and the gloss, *igneas*), *et sulphureas, et hyacinthinas · Et capita equorum erant tanquam capita leonum, et de ore eorum procedit ignis et fumus et sulphur* | *And so I saw the horses in the vision · And they who sat upon them had breastplates of iron* (gloss: of fire), *and of sulphur, and of hyacinth · And the heads of the horses were as the heads of lions, and from their mouth proceeds fire and smoke and sulphur* |
+| 9:17 | *Et ita vidi equos in visione · Et qui sedebant super eos, habebant loricas ferreas* (Vulg., and the gloss, *igneas*), *et sulphureas, et hyacinthinas · Et capita equorum erant tanquam capita leonum, et de ore eorum procedit ignis et fumus et sulphur* | *And so I saw the horses in the vision · And they who sat upon them had breastplates of iron* (gloss: of fire), *and of sulfur, and of hyacinth · And the heads of the horses were as the heads of lions, and from their mouth proceeds fire and smoke and sulfur* |
 | 9:18 | *Ab his tribus plagis occisa est tertia pars hominum* · quae procedebant de ore ipsorum | *By these three plagues the third part of men was slain* · which proceeded from their mouth |
 | 9:19 | *Potestas enim equorum in ore eorum est, et in caudis eorum · Nam caudae eorum similes serpentibus, qui facie blandiuntur, et occulte venenum infundunt* (from *qui* not in Vulg., in italics in the print) · Habentes capita · Et in his nocent | *For the power of the horses is in their mouth, and in their tails · For their tails are like serpents, which soothe with the face, and secretly pour in venom* · Having heads · And in these they harm |
 | 9:20 | *Et caeteri homines · qui non sunt occisi in his plagis · neque poenitentiam egerunt de operibus manuum suarum, ut adorarent* (Vulg. *ut non adorarent*) *daemonia, et simulacra aurea, et argentea, et aerea, et lapidea, et lignea, quae neque videre possunt, neque audire, neque ambulare* | *And the rest of men · who were not slain in these plagues · neither did penitence from the works of their hands, that they should adore demons, and images of gold, and of silver, and of brass, and of stone, and of wood, which can neither see, nor hear, nor walk* |
@@ -80,7 +80,7 @@ Pronouns: the star of 9:1 *it*, the devil *who, he*; the beast of 11:7 *it*, Ant
 | altar, golden · four horns | Christ · the preachers with the four Gospels |
 | four angels · Euphrates · horses · riders | all the demons · baptism · depraved men · demons |
 | twenty · thousand · ten | the law kept in letter and spirit · perfect justice · the law kept to the letter |
-| fire · smoke · sulphur · hyacinth | suggestion · blinding · stench of vice and opinion · false show of heavenly justice |
+| fire · smoke · sulfur · hyacinth | suggestion · blinding · stench of vice and opinion · false show of heavenly justice |
 | the other angel, 10:1 · cloud · rainbow · feet | Christ · the humanity · propitiation · the preachers |
 | sea and earth · right foot, left | nations and Jews · election, damnation |
 | little book in the mouth, in the belly | knowledge preached, knowledge practiced |
@@ -94,8 +94,8 @@ Pronouns: the star of 9:1 *it*, the devil *who, he*; the beast of 11:7 *it*, Ant
 | Latin | English | limits |
 |---|---|---|
 | *puteus abyssi* | the pit of the abyss | ⚑ 20:1, 20:3 *abyssus* |
-| *facta est grando, factus est terraemotus* | there came | S83's word; ⚑ S81 "there was made" (6:12, 8:1, 8:5), kept where he quotes those verses |
-| *mittere* (8:7-8, 11:13) | send | as S81 |
+| *facta est grando, factus est terraemotus* | there came | S83's word; so 6:12, 8:1, 8:5 too (R15) |
+| *mittere* (8:7, 11:13) | send; "cast" into the sea (8:8) | R15 |
 | *facula* | firebrand | *lampas* is torch |
 | *absynthium* | wormwood | |
 | *fenum* | grass | |
@@ -139,7 +139,7 @@ Each printed form was seen in s262. "1880 too" where the OCR of a reprint could 
 - **0783D** `[cj:]` *Cujus potestatis claritas*: 1880 too. What follows tells of what kind the power is, that of scorpions. *qualitas*. Less sure than the rest.
 - **0784A** `[cj:]` *mali laedere perhibentur*: 1880 too. The verse forbids it, and the reason is *quia ... cohibentur*. *prohibentur*.
 - **0786D** `[sic:]` *prohibi*: 1880 too. *prohibiti*.
-- **0787C** `[cj:]` *loricas ferreas*, in the lemma: 1880 too. The gloss goes through *igneas, sulphureas, hyacinthinas*, and 9:18 has fire, smoke and sulphur. *igneas*; *ferreas* from 9:9.
+- **0787C** `[cj:]` *loricas ferreas*, in the lemma: 1880 too. The gloss goes through *igneas, sulphureas, hyacinthinas*, and 9:18 has fire, smoke and sulfur. *igneas*; *ferreas* from 9:9.
 - **0788D** `[cj:]` *in cum vera fide*: a clear *c* in both impressions of the sheet (SETUP2-B); 1880 *eum*.
 - **0790C** `[sic:]` *excercere*: 1880 *exercere*.
 - **0791A** `[cj:]` *librum aptum*, in the lemma: 1880 too. Vulg., and 0789A, *apertum*.
@@ -194,3 +194,7 @@ In the table. Elsewhere: Isa 30:26 *Erit claritas lunae sicut claritas solis, et
 Latin / English by script: 0036 4/5 · 0037 6/6 · 0038 33/27 · 0039 22/22 · 0040 26/27 · 0041 5/4. 0038: the double negative at 0784B, *nonnunquam* "sometimes", *ne* after *cohibentur* "held back from", *minime*, *ne ... non* at 0784B-C. Each read again against the Latin: none lost, none added. The *non* wanting at 0782B and the *perhibentur* of 0784A are marked.
 
 - **0788B, coordinator:** *ut adorarent* now has a `[var:]`: the lemma and the gloss both lack the *non* of Apoc. 9:20, and no reader can follow the English without it.
+
+## HARMONISE R15 (H1, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+- *cast* for *missus in mare* (8:8, 0779D-0780B) · *sulfur* · *Judea* · *spurn* for *respuere* (0780B: "spit out") · *attendants* for *satellites* (0786A, as S85) · *there is adjoined* (0792D) · 6:12 and 8:1 as now in S81 (0780D, 0781A).

@@ -117,7 +117,7 @@ Latin (with *ne, nequaquam, minime, nullatenus*) / English by script: 0016 45/50
 | *inquinare · contaminare · polluere* | defile · contaminate · pollute | |
 | *delere* | blot out | ⚑ 20:12-15 |
 | *praedestinatio · scriptio* | predestination · writing | |
-| *damnandi · salvandi* | those who are to be condemned · saved | |
+| *damnandi · salvandi* | those who are to be damned · saved | |
 | *modica virtus* | small strength | |
 | *ostium · janua* | door | |
 | *aperire · reserare · claudere* | open · unlock · close | |
@@ -147,3 +147,8 @@ Latin (with *ne, nequaquam, minime, nullatenus*) / English by script: 0016 45/50
 | *stylus* | pen | |
 
 Love words, § A: *diligere* 0729D, 0734A, 0735A; *amare* 0740D-0741A; *amor* 0742C; *dilectio* 0730A-B, 0732A, 0733D, 0735B, 0739A, 0740A, 0741B; *charitas* throughout; all kept apart.
+
+## HARMONISE R15 (H1, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+- *slay* (0730A, 0730C) · *damned* for *damnandi, damnantur* (0731D, 0732A) · *wicked deed* (0732A, 0737C) · *add* for *subdere* (0731C, 0735B, 0739B, 0739C) · *there is understood* (0737A) · *the gentile world* (0736A) · *Judea* · Matt 25:34 "Come, you blessed of my Father" (0732B).
+- **0738B** *In isto nullam justitiae laudem*: "In this man there is no praise of justice"; a verb is supplied.

@@ -75,7 +75,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | *solvere · resolvere* | loose · unloose, a seal; pay, a promise (*promissum, promissionem solvere*) | the play is lost; the Latin shown once, 0755D ⚑ |
 | *exhibere, exhibitio* | perform, performance, of a promise · give, of goods and the faith · render, of praise | |
 | *cithara · phiala · odoramentum* | harp · bowl · perfume | ⚑ 14:2, 15:2 · 15:7 · 18:13; *incensum* is free for "incense", 8:3 |
-| *virtus · potestas · fortitudo · potentia* | power · power · strength · might | *virtus* and *potestas* meet at 0758C and 5:12-13; no clash of sense |
+| *virtus · potestas · fortitudo · potentia* | power · power · strength · might | where *virtus* and *potestas* meet, "power" and "authority": 0758C, 0759C (R15); 5:13 has *potestas* alone, "power" |
 | *magisterium* | teaching office | |
 | *praeconium · decantatio* | proclamation · chanting | |
 | *praedicare* | preach, of the angels' praise too | |
@@ -148,3 +148,7 @@ Every quotation collated with `clementine-flat.txt`. Beside the table above: Sap
 Latin / English by script (*foris* "without", *ne* "lest", *sine*, *nonnisi* counted as they fall): 0022 4/4 · 0023 13/12 · 0024 6/9 · 0025 16/18 · 0026 16/18 · 0027 42/49 · 0028 8/9. 0023: *nec ... unquam* is "never"; 0024: *impraetermisse* "without omission", *nequaquam* and the like; 0027: "without" for *foris*. Each read again against the Latin: none lost, none added; 0745B above.
 
 - **0745B, coordinator:** *non quod jam non essent denegatur*: "it is not denied that they already were" (the second *non* repeats the denying), as *jam erant praeterita* shows.
+
+## HARMONISE R15 (H1, 2026-12-25)
+What § R15 of `translate/victorine-b1/GLOSSARY.md` changed in this stint's chunks; the tables above are brought into line where they were touched.
+- *authority* for *potestas* beside *virtus* (0758C, 0759C) · *comeliness* for *decor* (0748A) · *joyousness* for *jucunditas* (0752D) · *pious* for *pia* (0752C) · *menaces* (0748C) · *fatherland* (0752D, 0757D) · *bodily abiding* (0744A).
