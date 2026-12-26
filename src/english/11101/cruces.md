@@ -9,8 +9,8 @@ Made from the notes of the six translators and the reading of the whole. a54 = M
 - **Tense.** The Latin of Books VIII to X goes from the past into the present and back inside one sentence. The English stays in the past. The present is kept only in the short notices of a year (*Roma conditur*, "Rome is founded") and at the birth of Christ.
 - **Words in square brackets without a sign** (Octavian [Octavio], Brunhild [Brunechildem]) are the second readings of Migne's edition, in the case he gives them.
 
-## The marks in the text: 30
-**His sentence says the wrong thing by a letter or a word** (`[cj:]`): 0198B *semper*, the *non* lost · 0200B *matularum*, chamber-pots among the felts, for *mattularum*, small mats · 0202A *rhetoricam* for *theoricam* · 0204A *facta* for *fata* · 0217A *verbo* for *vero* · 0222B *fidelis* for *filius* · 0234A *Gallis, et Gallis* for *Gallis, et Galliis* · 0239A *malorum* for *majorum* (so Orosius) · 0260C *ipse aucturus* for *ipse acturus* (so Orosius) · 0260C *cum filio manu* for *consilio, manu* (so Orosius): the print gives Arbogast a son who is nowhere else · 0260D *in precum* for *in pretium* (so Orosius) · 0281C *sitis* for *situs*.
+## The marks in the text: 41
+**His sentence says the wrong thing by a letter or a word** (`[cj:]`): 0198B *semper*, the *non* lost · 0200B *matularum*, chamber-pots among the felts, for *mattularum*, small mats · 0202A *rhetoricam* for *theoricam* · 0204A *facta* for *fata* · 0217A *verbo* for *vero* · 0222B *fidelis* for *filius* · 0234A *Gallis, et Gallis* for *Gallis, et Galliis* · 0239A *malorum* for *majorum* (so Orosius) · 0260C *ipse aucturus* for *ipse acturus* (so Orosius) · 0260C *cum filio manu* for *consilio, manu* (so Orosius): the print gives Arbogast a son who is nowhere else · 0260D *in precum* for *in pretium* (so Orosius) · 0281C *sitis* for *situs*. And found by the last reader, each looked at on the page of 1854: 0197B *distracta* for *discreta* · 0205B *cognitionem* for *significationem* · 0207A *uno* for *imo* · 0209B twenty-four for twenty-two · 0224A *mortuus est* for *amotus est*, Menelaus · 0230B *murum* for *Taurum* · 0232C *Post hunc* for *Post haec* · 0250D *unus* for *septimus* · 0252D *a Ganno* for *Agauno* · 0271D *Renovavit* for *Removit* · 0284D *Aviano* for *Aniano*.
 
 **A name that is another person's or place's** (`[cj:]`): 0216C, 0221C *Joatham*, Jotham, for *Joachaz*, Jehoahaz · 0219A *Jonatha*, Jonathan, for *Joatham*, Jotham · 0220B *Achaz*, Ahaz, for *Achab*, Ahab · 0229C *Nechao*, Necho, for *Nectabo*, as he has it himself at 0233C · 0232D *Festus* for *Hephaestus*, the Vulcan of the Egyptian lists: Festus is the governor of 0243D · 0248A *Photinum* for *Pothinum*, *Gratianum* for *Gatianum*, first bishops of Lyons and Tours: Photinus is a heretic, Gratian an emperor · 0252B *Saturnum* for *Saturninum* (so Orosius) · 0256B *Constantinus* for *Constantius*, as he has said twelve lines before · 0262B *Constantino* for *Constantio*, husband of Placidia; it comes again at 0262C, not marked twice · 0270C *Caesarem* for *Caesaream* · 0272D *Pyrrhum* for *Cyrum* (so Paul); at 0273B the next emperor banishes Cyrus from this same see · 0277A *Childerici* for *Chilperici*: Childeric is the father of Clovis · 0280B *Carolus Magnus* for *Carolomannus* · 0284A *Gallus* for *Balbus*, the Stammerer.
 
@@ -27,7 +27,7 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 - **0196B** *Logica namque facundiae rectitudine veritatem, venustatem administrat* (both). To match *rectius, veracius, honestius* it should be *rectitudinem, veritatem, venustatem*. As printed.
 - **0196C** *in divina fuerit ratione. nulla*: the stop is a comma. *nihil minus continet* "contains nothing less", that is, lacks nothing.
 - **0197A** *physiologia naturalis*: comma supplied. *de visibilibus visibilium formis* "visible forms"; *Didascalicon* (809D) has "invisible". His next lines call abstract quantity *forma visibilis*. As printed.
-- **0197B** *aut contigua*: *Didascalicon* *continua*. "contiguous". *alia distracta ad aliquid* (both): three lines on he has *discreta ad aliquid*. "drawn apart".
+- **0197B** *aut contigua*: *Didascalicon* *continua*. "contiguous". *alia distracta ad aliquid* (both): three lines on he has *discreta ad aliquid*. `[cj:]`.
 - **0197B** Virgil, *Georg.* II, 479, then two lines not his. The *Didascalicon* has the second and third in other words.
 - **0199A** *cosmimetriam, Planimetria*: a stop. **0199B** *in complexionibus*: *Didascalicon* adds *corporum* ("joinings of bodies"); alone, the word is the physicians', "complexions". *variatur*: subject *astrologia*, as printed.
 - **0199C** *divitur* for *dividitur*, no word: the English has the true one. **0200A** *prudentiae* prudence (*Didascalicon*: *providentiae*).
@@ -39,14 +39,14 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 - **0204A** *Haruspicinam (aruspicinam)*, *hararum (ararum)*: the editor's second spellings, kept in Latin; *arae* are altars.
 - **0204C** *bonitatem* "goodness": *Didascalicon* *benignitatem*. *alto, Decor*, **0204D** *appetitibus: Rationalis*: stops.
 - **0205A** *levitas in corpore tactu* (both): *lēvitas*, "smoothness", as *On Scripture*, 21C; *Didascalicon* *lenitas* "softness".
-- **0205B** *Ad pronuntiationem simul et cognitionem* (both): *On the Sacraments* *significationem*. As printed.
+- **0205B** *Ad pronuntiationem simul et cognitionem* (both): *On the Sacraments* *significationem*. The knowledge of words has two parts, pronunciation and signification: `[cj:]`.
 - **0206A** *qualitatem dispositionis*: *On Scripture* *compositionis*. So two of the nine ways are "of arrangement", and only "quality" and "form" tell them apart. As printed.
 - **0206B-C** *infra subsistunt, secundum multitudinem* a semicolon. *exaggregationem* (both), a non-word for *exaggerationem* (*On Scripture*): out.
 - **0206C** *correptiones* "reproofs". *defectionem mundanam*: "the failing of the world". *ecclesiam* small in the print, "the Church" (Luke 10:34).
-- **0207A** *in uno trium* (both): "in one of the three"; perhaps *in imo*. **0207B** *per quam sol creditur gyrasse*: *creditur* belongs to the light; "by which the sun goes" is supplied by the sense. **0207C** *vocata dignoscitur*, singular with *quae*: no English.
+- **0207A** *in uno trium* (both): "in one of the three"; his next sentences argue that what is inmost is lowest, so *in imo*, `[cj:]`. **0207B** *per quam sol creditur gyrasse*: *creditur* belongs to the light; "by which the sun goes" is supplied by the sense. **0207C** *vocata dignoscitur*, singular with *quae*: no English.
 - **0208B** *debuit experiri*: "was to have experience", not "ought". **0208C** *diem secundum*: a semicolon. **0208D** *distinguitur, Vetus*: a stop.
 - **0209A** *Josue Hennum, id est filium, Num*: "that is, the son of Nun", without the second comma. Hebrew *ben*. *Maslot ... Graece Parabolae, Latine Proverbia*: the Greek name is kept beside the English one.
-- **0209B** *viginti quatuor* (both): his own count is five, eight and nine, and two lines on he says twenty-two. Kept. *liber Machabaeorum*: singular, as printed.
+- **0209B** *viginti quatuor* (both): his own count is five, eight and nine, and two lines on he says twenty-two. `[cj:]`. *liber Machabaeorum*: singular, as printed.
 
 ### Book III, the map, 210-216
 - **The print errs by a letter; the English has the true word:** 0211A *lignun* · *lignetes* (Isidore *lychnites*) · 0212C *nemen* · *Nadal eres* (Nadaberes) · 0213B *albestum* (asbestos) · 0213C *sertitem, ligurium* (Isidore *syrtitem, lyncurium*: "the syrtites, the ligure") · *Alpes coccias* (Cottian) · 0215C *ad abventu*.
@@ -66,7 +66,7 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 - **0214C** *Fortunatae Hesperidum Gorgades*: one group or two; a comma set before *Gorgades*.
 
 ### Book IV, from Adam to Herod, 216-226
-- **Names left as printed:** 0218D Cusamzachaim (Jdc 3:8 *Chusan Rasathaim*) · 0220A Asath (Asaph) · 0220B Jamri (Zimri), Johath (Jehoahaz), Cuseans (4 Reg 17:24, the men of Cutha) · 0222A Labosordac, Egesar. **Set right from the same sentence:** 0216C *Joran* · 0220D *Amasis, Joras* (Amaziah, Joash).
+- **Names left as printed:** 0218D Cusamzachaim (Jdc 3:8 *Chusan Rasathaim*) · 0220A Asath (Asaph) · 0220B Cuseans (4 Reg 17:24, the men of Cutha) · 0222A Labosordac, Egesar. **Set right from the same sentence:** 0216C *Joran* · 0220D *Amasis, Joras* (Amaziah, Joash).
 - **What differs from the Bible:** 0221A *centum octoginta millia*, 4 Reg 19:35 has 185,000 · 0216C the list of kings leaves out Jechonias, that of the pontiffs Jaddus, whom chap. XI has.
 - **0216C, head** *Reges qui*, with no verb: "The kings who were", as chap. III.
 - **0216D** *Genuit Abel, cujus posteri filii Dei sunt vocati*: Abel had no descendants, and five lines on the sons of God are "of the stock of Seth". Some words about Seth in Abel's place are lost. As printed, both; no mark, since no one word can be named.
@@ -75,14 +75,14 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 - **0218B** *Aaron et filium ejus*: singular, both. *Sub istius ducatu fecit*: "God" supplied from the sentences before; so the "he" that follows.
 - **0218D** *de stirpe Gemini*: *Jemini*, as the Vulgate has it (Jdc 3:15), the stock of Benjamin; the old books write the name with a G. "Jemini".
 - **0218D** *Jabim Asor*: "Jabin of Hazor". **0219A** *sociis cum reverteretur dimissis*. **0219D** *levius habebat* "he had relief".
-- **0220C** *Azarias*, four times and in the list 0216C: the Vulgate has *Ochozias* (4 Reg 8:25; 2 Par 22:6), Ahaziah. The name is his throughout, so "Azariah". *Athalia ... qui, videns*: *quae*. **0220B** *cor rectum*: upright.
+- **0220C** *Azarias*, four times and in the list 0216C: the Vulgate has *Ochozias* (4 Reg 8:25; 2 Par 22:6), Ahaziah. He means Ahaziah, and we write that; *Azarias* is the second name the Vulgate gives him. *Athalia ... qui, videns*: *quae*. **0220B** *cor rectum*: upright.
 - **0221C** *memoratus Nechar coepit eum*: *cepit*. **0221D** *regem Joachim, qui Jechonias nominatur*: Jehoiachin; the print has one form for father and son.
 - **0221D** *Dei sui*: "god" small, of Sennacherib and Nebuchadnezzar, where the print has a capital.
 - **0222A** *quibus prophetaverat*: "at which". *in libro Esdrae Prophetae* in italics, as printed; *dicens.*: a colon.
 - **0222C** *pecunias sacras* with *Aegypti*: Ezra brings them from Babylon (Esr 8:25-26). "of Egypt" as printed, both; perhaps *regis*. The Vulgate has *argenti talenta sexcenta quinquaginta* as here, *auri centum talenta* besides.
 - **0223B** *Alexandrini*: Alexander's men, "the Alexandrians", so named by him. *quod hoc ipse peteret*: *ipse, ille* turned into the two names, for else the sentence cannot be followed.
 - **0223D** *Onias (cui frater Jesus) qui et Jason*: *qui* belongs to Jesus (0216C); "this Jesus" says it.
-- **0224A** *Sed cum nec sic malis desisteret*: Menelaus, though his death has just been told.
+- **0224A** *Sed cum nec sic malis desisteret*: said of Menelaus, whose death the print has just told. The source, 2 Macc 4:29, has *amotus est a sacerdotio*, "was removed from the priesthood": `[cj:]`.
 - **0224B** *et prohibuit ... fieri holocausta, et Judaeos escis coinquinari immundis*: with *prohibuit* he would forbid the defilement, against the next chapter and 1 Mach 1:49-51 (*jussit coinquinari*). The infinitive is taken with *praecepit*; "commanded" repeated.
 - **0224B** *contriverunt. ut et templum*: the stop falls inside the clause. **0224C** *obtusum est os ejus*: 1 Macc. 9:55 *obturatum*; "stopped".
 - **0225A** *Pompeins*: a turned letter. **0225B** Pompey as consul: as he says.
@@ -102,15 +102,15 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 - **0229D** *Atses*; **0234A** *Arxes, Arxi, Arxis*: he prints *Arses* rightly at 0228B. *Mnenon* so too.
 - **0229D, 0230A** *Cranao*, then *Craneus*: one king (Caranus); "Craneus" both times, which also keeps him from Cranaus of Athens (0235B). *per reges triginta novem*: ten are named. *Argus* Argaeus, *Europus* Aeropus.
 - **0230A** *principia castrorum*: the headquarters. *in lacertis*: "in the strength of his arms", that weapons may not be heard.
-- **0230B** *in campis Adrasti*: as printed. **0230C** *sexaginta millia et unum*: as printed; the histories have sixty-one thousand.
+- **0230B** *in campis Adrasti*: as printed. **0230C** *sexaginta millia et unum*: sixty-one thousand. *montem Ciliciae murum illum* (both): no wall has been named; the mountain of Cilicia is Taurus, as he says himself at 0213D: `[cj:]`.
 - **0230D** *ejusdemque soror*: his sister, who was his wife; so the histories, and *capta est* singular. It could be a third woman: "and the sister of the same".
 - **0230D** ends without a stop, and the next paragraph opens the column: as printed.
 - **0231A** *fortissimo* taken with *rege*, not with *equo*. *occiso dejectus equo* one clause.
 - **0231B-C** the division, from Orosius (III, 23): *Laius Militenus* = Laomedon of Mitylene · *Acropatus* = Atropatus · **Sother** = *socer Perdiccae*, "the father-in-law of Perdiccas" · *Schynus* = Scynus · *Cassander* (Caria) = Cassander · *Eumenus* = Eumenes · *Traxiles* = Taxiles · *Phiton* = Python · *Oxiarches* = Oxyartes · *Subitores* = Sibyrtius · *Chedri* = Gedrosii · *Statanor* = Stasanor · *Dranchei* = Drangae · *Athriani* = Bactriani · *Sicheusita* = Scythaeus · *Canor* = Nicanor · *Arthous* = Archon · *Pelassi* = Pelasgi · *Archesilaus* = Archelaus. No form makes a known man into another one, but Sother comes near.
 - **0231D** *interfecto Persa*: ablative of *Perses*. *Cassandri fili*: *filii*.
-- **0231D** *Seleucus, Nicanor*: one king; comma dropped. *Antiochus iste relaxavit*, after Seleucus Cerannos: Antiochus the Great has fallen out of the list. As printed. *Cerannos*: he has *Ceraunos* rightly of Ptolemy, but it is another man; as printed.
+- **0231D** *Seleucus, Nicanor*: one king; comma dropped. *Antiochus iste relaxavit*, after Seleucus Cerannos: the stop has slipped by one word. Antiochus the Great is the last name of the list: "Seleucus Cerannos, Antiochus. He released". *Cerannos*: he has *Ceraunos* rightly of Ptolemy, but it is another man; as printed.
 - **0232B** *Cujus adventum comperto*: *adventu*. *cum venisset*: *On Scripture and Its Writers* has *crevisset*, "had grown up". *Triphon quidem parvum*: there *quidam Partium*. Here "Tryphon indeed slew the little son".
-- **0232C** *in Asiam*: *in Asia*. "over Asia". *Post hunc Demetrius Seleuco se tradidit*: the same Demetrius. As printed.
+- **0232C** *in Asiam*: *in Asia*. "over Asia". *Post hunc Demetrius Seleuco se tradidit*: the same Demetrius, so he cannot come after himself. `[cj:]` *Post haec*.
 - **0232D** see the marker. **0233A** *Mirtheorum*: unknown; "the Mirthei". *pastores octo*: "eight shepherds". *Diapolitanorum*: of Thebes, Diospolis.
 - **0233A** *tempore famis, sexto anno ejus*: *ejus* is the famine. **0233B** *Ebencres, hic submersus est*: the Pharaoh of the Red Sea.
 - **0233C** *Nechao Psammeticus*: two kings; comma supplied. *Aethiops* after *Tharacus* and *Merres*: "the Ethiopian", printed as a king's name; so kept.
@@ -149,18 +149,18 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 - **0247C** *Trajan usigitur* (a54): a misplaced space; g79 *Trajanus igitur*. *Plinius secundus*: "Pliny the second", small *s* as printed.
 - **0248A** *cum crudeliter populum in urbe Flaviarum, exercitum foris hostes caederent*: one verb for two subjects; it is said twice in English. *Flaviarum*: "of the Flaviae", feminine as printed; *Flaviorum* is likely.
 - **0248B** *geometra pictor*: g79 plain; a54 *cometra*, a broken sort. Comma supplied.
-- **0248C** *Minutium*: Minucius Fundanus. **0248D-0249B** *Antonius Pius*, *Marcus Aurelius Antonius* (both prints, six times): Antoninus. He never sets these two men right: as printed. **0250B** *post Antonium* is Bassianus, whom he calls *Antoninus* a line before: "Antoninus".
+- **0248C** *Minutium*: Minucius Fundanus. **0248D-0249B** *Antonius Pius*, *Marcus Aurelius Antonius* (both prints, six times): Antoninus. "Marcus Antonius" would be Antony to every reader: we write Antoninus. **0250B** *post Antonium* is Bassianus, whom he calls *Antoninus* a line before: "Antoninus".
 - **0249A** *Justinus martyr, et Justinus philosophus*: he makes two of one. Two also: Aquila the orator, Aquila the translator.
 - **0249C** *facta est quaestio ..., ut de celebrato concilio ... statutum fuit ut ... celebretur*: loose; "so that by a council ... it was established". *Commodus cunctis incommodus*: the play is kept, "incommodious". *in domo Vestali*: Orosius' source has *Vectiliana*; as printed. *Capitolium ... quod ... concremavit*: *quod* is the stroke of lightning.
 - **0249D** *Phesceninum*: Pescennius. As printed. **0250A** *Edissam*: Edessa.
 - **0250B** *Gabalus*: Heliogabalus. *Mammeas*: "of Mammaea", printed as his own name. *Xerxem* (so Ado): Artaxerxes. As printed.
 - **0250B-C** *a Maximo filio*: "by his son Maximus". Hardly right: the next chapter has Maximus Julius, no son. Perhaps *Maximino*. As printed.
 - **0250C** *Pupeienus ... cum ... usurparet, ambo ... caesi sunt*: the subject changes; "both were cut down". *Pupeienus*: Pupienus.
-- **0250D** *unus post Neronem* (both): Paul has *septimus post Neronem*; a numeral misread. "alone after Nero", against his own fourth and fifth persecutions. As printed.
+- **0250D** *unus post Neronem* (both): Paul has *septimus post Neronem*; a numeral misread. He has just told a fourth and a fifth persecution, and the eighth follows: `[cj:]`.
 - **0251B** *Galienum quemdam nomine*: "one Gallienus by name". *Posthumius, Posthumi*: one man, Postumus: he prints the right form elsewhere.
 - **0251D** *Quintilius*: Quintillus. **0252A** *Aurelius ... Aurelianus*: one man, and his head says so. *totam et receptam*: "the whole ..., and that recovered".
 - **0252C** *Sarmium*: Sirmium. *Eliandus*: Aelianus. *duo principia*: "principles", as is said of this heresy. The head of chap. XXIII has no stop.
-- **0252C** *Heduno loco Galliae a Ganno* (both): *Seduno, loco Acauno* (so the martyrology of Usuard, 22 September): the Theban legion suffered at Agaune, near Sion. *a Ganno* has become a man. As printed: "at Hedunum, a place of Gaul, by the hand of Gannus". The nominatives are ours.
+- **0252C** *Heduno loco Galliae a Ganno* (both): *Seduno, loco Acauno* (so the martyrology of Usuard, 22 September): the Theban legion suffered at Agaune, near Sion. *a Ganno* has become a man: `[cj:]` *Agauno*. The same place is *Aguinum* at 0278B. The nominatives are ours.
 - **0252C** Diocletian in 276; **0250D** Philip in 237: his numbers.
 - **0253A** *et haec persecutio eousque flagravit ... transiret*: as the commentary on the Apocalypse (PL 196), 0764A. *Quinquagentiani*: Quinquegentiani.
 - **0253B** *tertius victus* (both): *tertio*, as Orosius. "was conquered the third time". *aufugit sed*: a comma. *Alecti, Asclepiadotum*: Allectus, Asclepiodotus.
@@ -215,7 +215,7 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 - **0271A** *ad urbe*: *ab*. *Julianus papa*: Vitalian; no pope of this age is named Julian. As printed. *recedisset* (both), no form of *recedere*: *resedisset*, "had stayed". *inter quae basilicam ... discooperuit*: loose; "and among these things he stripped".
 - **0271B** *Mezentium*: Mizizius. *et imperialem purpuram ... et Mezentium*: "came ... and took".
 - **0271C** the Monothelites taught one will; he says one nature. As printed.
-- **0271D** *Renovavit etiam Marcianitarum exercitum*: "renewed", as printed. These are the Mardaites, whose raids from Lebanon held the Arabs off; in Paul Justinian agreed to remove them, and by that Romania suffered. *Removit*, "removed", is what the story asks for; as printed the sentence says the reverse. *Quibus repressis*: in Paul the Mardaites, here open. *Marcianitae* as printed. *pacem ... perturbans et ea*: "disturbing also".
+- **0271D** *Renovavit etiam Marcianitarum exercitum*: "renewed", as printed. These are the Mardaites, whose raids from Lebanon held the Arabs off; in Paul Justinian agreed to remove them, and by that Romania suffered. *Removit*, "removed", is what the story asks for; as printed the sentence says the reverse: `[cj:]`. *Quibus repressis*: in Paul the Mardaites, here open. *Marcianitae* as printed. *pacem ... perturbans et ea*: "disturbing also".
 - **0272A** *more pueri*: as a boy is scourged. *quorum plures milites erant cum eis, exivit*: the comma belongs before *cum eis*. *patriacha*: *patriarcha*.
 - **0272C** *opinionem*: report. *ad eum dirigere*: "to the king", for "him" would be heard of Justinian.
 - **0272D** *prorexit* (both): *provexit* (so Paul), "advanced". *Terebellum*: Tervel. *dromones, scilicet trieres*: the *scilicet* is his; "namely triremes, skiffs, chimaeras, and boats", *chimaeras* a kind of ship (so Paul). **0273A** *Chelandriam*: in Paul also the name of a ship (*usque ad Chelandia*); here a place. *Tuduinus*: a title, Tudun, made a name. *interfecerent*: "they killed".
@@ -241,13 +241,13 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 - **0282B** the year 784, and forty-seven years; the indiction was the seventh, not the fourth: as printed. **0282B-C** *pontificibus ... ut restaurarentur, adhibens curam per legatos imperavit, ut*: *imperavit* goes with *pontificibus*.
 - **0283B** *benegnissimo* a slip. *Privinnae*: Prüm (Ado, elsewhere, *Prumiae*). As printed. **0283C** *diem claudit extremam*: right. *Fontanidum*: Fontenoy. As printed. **0283D** *eodem die Palmarum*: "on the very day". *exordium. Gloria*: a colon.
 - **0284A** *priori gratia condonavit*: "pardoned him with his former grace". *Luiterus*: the emperor Lothair. **0284B** *infestassent; tandem egressi*: the semicolon is a comma. *egressi* twice, both kept.
-- **0284D** *cui successit, Lotharius*: comma dropped. *Aviano*: Saint Aignan, *Aniano*. As printed. The list ends with Philip Augustus, king from 1180.
+- **0284D** *cui successit, Lotharius*: comma dropped. *Aviano* (seen on the print): Saint Aignan of Orleans, *Aniano*: `[cj:]`. *socer ejus* of Antony at 0239D: Octavian's brother-in-law, not his father-in-law; as printed. The list ends with Philip Augustus, king from 1180.
 - **0285** The parenthesis is Migne's own.
 
 ## Garzoni's notes
 Thomas Garzoni of Bagnacavallo (sixteenth century) wrote the forty-eight notes, 5 to 47, five of them with a star. They stand in the English at the place of their numbers. He takes the author for Hugh of Saint Victor (notes 12 and 38). "Our *Piazza*" and "our *Palace*" are his own books.
 - 5: "to an image" for *ad imaginem*, as in the text; *in gratuitis* "in the gifts of grace". · 10: *nec ... nec ... nec datum, nec dari posse* piles up its negatives: "no good ... has been given ... or can be given". · 13: *Sap. x*: the verse is Wisd. 11:21. · 15: *ignatus*: *ignarus*, "ignorant". · 17: *affert idem concernentes*: the subject is the author. · 24: *nam cur, inquit ... est* has no question in it: "for why? says Marsilio Ficino". *in Platonis Georgiam*: the *Gorgias*. · 25: *sucurrit*: *succurrit*, "comes to thy mind".
-- 29 *Castaldi*: Giacomo Gastaldi. · 31 *Joan. Thomam Frigium*: Johann Thomas Freigius. · 33 *Gerama Frigius*: Gemma Frisius. *Multae urbes hodie insignes recitentur ... quia partim vetustiores enumerare voluit*: the reason he gives asks for *non recitentur*, "are not recited"; a *non* is lost. As printed. · 34 *Joannes Hunter*: Johannes Honter. *Rolxolanos*: as printed. · 36 *renita*: *reunita*, "reunited". · 40 *et uno reliquos*: a semicolon wanted. · 47 *in vitiis eorum* (a54), "in their vices": g79 *in vitis*, Plutarch's *Lives*; so the English.
+- 29 *Castaldi*: Giacomo Gastaldi. · 31 *Joan. Thomam Frigium*: Johann Thomas Freigius. · 33 *Gerama Frigius*: Gemma Frisius. *Multae urbes hodie insignes recitentur ... quia partim vetustiores enumerare voluit*: the reason he gives asks for *non recitentur*, "are not recited"; or *reticentur*, "are passed over in silence", one letter-change away; so the English. · 34 *Joannes Hunter*: Johannes Honter. *Rolxolanos*: as printed. · 36 *renita*: *reunita*, "reunited". · 40 *et uno reliquos*: a semicolon wanted. · 47 *in vitiis eorum* (a54), "in their vices": g79 *in vitis*, Plutarch's *Lives*; so the English.
 - 47\* *primaria perstante*: no noun is given; "with the primacy standing fast". *ad saecularem partem*: "to the secular side".
 
 ## Scripture
@@ -312,9 +312,9 @@ Forms marked "as printed" are explained in the notes by column.
 | *Sem, Cham, Japhet · Arphaxad · Sale · Heber · Phaleg · Reu (Ragau) · Sarug · Nachor · Thare* | Shem, Ham, Japheth · Arphaxad · Salah · Eber · Peleg · Reu or Ragau · Serug · Nahor · Terah |
 | *Abram, Abraham · Isaac · Jacob · Levi · Caath · Amram · Moyses · Aaron, Maria · Ur · Josue filius Num* | Abram, Abraham · Isaac · Jacob · Levi · Kohath · Amram · Moses · Aaron, Miriam · Hur · Joshua son of Nun |
 | *Othoniel · Aoth · Debora · Gedeon · Abimelech · Thola · Jair · Jephte · Abessam, Abessen · Ahialon · Abdon · Samson · Heli · Samuel* | Othniel · Ehud · Deborah · Gideon · Abimelech · Tola · Jair · Jephthah · Ibzan · Elon · Abdon · Samson · Eli · Samuel |
-| *Salomon · Roboam · Abia · Asa · Josaphat · Joram · Azarias · Athalia · Joas · Amasias · Ozias · Joathas* | Solomon · Rehoboam · Abijah · Asa · Jehoshaphat · Joram · Azariah · Athaliah · Joash · Amaziah · Uzziah · Jotham |
+| *Salomon · Roboam · Abia · Asa · Josaphat · Joram · Azarias · Athalia · Joas · Amasias · Ozias · Joathas* | Solomon · Rehoboam · Abijah · Asa · Jehoshaphat · Joram · Ahaziah · Athaliah · Joash · Amaziah · Uzziah · Jotham |
 | *Achas · Ezechias · Manasses · Amon · Josias · Eliachim, Joachim · Jechonias · Sedecias* | Ahaz · Hezekiah · Manasseh · Amon · Josiah · Eliakim, Jehoiakim · Jeconiah · Zedekiah |
-| kings of Israel: *Nadab, Baasa, Ela, Jamri, Amri, Acha, Ochozias, Hieu, Johath, Zacharias, Sellum, Manahen, Faceia, Facee, Ozee* | Nadab, Baasha, Elah, Jamri (as printed), Omri, Ahab, Ahaziah, Jehu, Johath (as printed), Zechariah, Shallum, Menahem, Pekahiah, Pekah, Hoshea |
+| kings of Israel: *Nadab, Baasa, Ela, Jamri, Amri, Acha, Ochozias, Hieu, Johath, Zacharias, Sellum, Manahen, Faceia, Facee, Ozee* | Nadab, Baasha, Elah, Zimri, Omri, Ahab, Ahaziah, Jehu, Jehoahaz, Zechariah, Shallum, Menahem, Pekahiah, Pekah, Hoshea |
 | *Nechar(o) · Nabuchodonosor · Evilmerodach · Labosordac · Egesar · Balthasar · Cyrus · Cambyses · Assuerus · Artaxerces · Darius · Xerxes* | Necho · Nebuchadnezzar · Evil-merodach · Labosordac · Egesar · Belshazzar · Cyrus · Cambyses · Ahasuerus · Artaxerxes · Darius · Xerxes |
 | *Josedech · Jesus (sacerdos magnus) · Joachim · Eliasib · Judas · Joannes · Jaddus* | Jehozadak · Jeshua · Joakim · Eliashib · Judas · John · Jaddus |
 | *Onias · Simon justus · Eleazarus · Manasses · Jesus qui et Jason · Menelaus · Lysimachus · Alchimus · Jonathas · Aristobolus · Alexander, Alexandra · Hircanus* | Onias · Simon the Just · Eleazar · Manasseh · Jesus who is also Jason · Menelaus · Lysimachus · Alcimus · Jonathan · Aristobulus · Alexander, Alexandra · Hyrcanus |
@@ -330,13 +330,13 @@ Forms marked "as printed" are explained in the notes by column.
 | *Janus · Saturnus · Picus · Faunus · Latinus · Aeneas · Romulus · Numa · Tarquinius superbus* | Janus · Saturn · Picus · Faunus · Latinus · Aeneas · Romulus · Numa · Tarquin the Proud |
 | *Pompeius · Julius Caesar · Crassus · Lucullus · Brutus · Cassius · Cato · Sylla · Cicero · Marius · Labienus · Octavianus, Octavius* | Pompey · Julius Caesar · Crassus · Lucullus · Brutus · Cassius · Cato · Sulla · Cicero · Marius · Labienus · Octavian, Octavius (as the print has it) |
 | *Antipater · Herodes · Mariannan (acc.) · Doside (abl.)* | Antipater · Herod · Marianne · Dosis |
-| *Tigranes · Nicanor · Heliodorus · Gabinus · Holofernes* | the same |
+| *Tigranes · Nicanor · Heliodorus · Gabinus* | the same |
 | *Aliattes · Giges · Tiphon · Egystus · Progne, Philomena · Amphiction · Ericthonius · Erictheus · Menesteus* | Alyattes · Gyges · Typhon · Aegisthus · Procne, Philomela · Amphictyon · Erichthonius · Erechtheus · Menestheus |
 | **Emperors to Constantius, and their times** | |
 | *Octavianus [Octavius]; Augustus* · *Antonius* (the triumvir) | Octavian [Octavius]; Augustus · Antony |
 | *Claudius Tiberius* (both men) · *Caius Caligula* · *Nero, Galba, Otho, Vitellius* | Claudius Tiberius · Caius Caligula · the same |
 | *Vespasianus, Titus, Domitianus, Nerva, Trajanus* · *Aelius Adrianus* | Vespasian, Titus, Domitian, Nerva, Trajan · Aelius Hadrian |
-| *Antonius Pius; Marcus Aurelius Antonius* | as printed |
+| *Antonius Pius; Marcus Aurelius Antonius* | Antoninus Pius; Marcus Aurelius Antoninus |
 | *Lucius Aurelius Commodus; Aelius Pertinax; Julianus; Severus* | the same; Julian |
 | *Aurelius Antoninus Bassianus; Macer Macrinus; Marcus Aurelius Antoninus Gabalus* | as printed |
 | *Alexander Mammeas; Mammea · Maximus Julius, Maximinus · Pupeienus, Balbinus* | as printed |
