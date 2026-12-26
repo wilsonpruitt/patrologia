@@ -14,7 +14,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | Verse | Latin as printed | English |
 |---|---|---|
 | 1:7 | *Ecce venit cum nubibus, et videbit eum omnis oculus, et qui eum pupugerunt, et plangent se super eum omnes tribus terrae, etiam amen.* (0699C without *se*) | *Behold, he comes with clouds, and every eye will see him, and they who pierced him, and all the tribes of the earth will bewail themselves over him, even so, amen.* |
-| 1:8 | *Ego sum alpha et omega, principium et finis, dicit Dominus Deus, qui est, et qui erat, et qui venturus est omnipotens.* | *I am alpha and omega, the beginning and the end, says the Lord God, who is, and who was, and who is to come, almighty.* |
+| 1:8 | *Ego sum alpha et omega, principium et finis, dicit Dominus Deus, qui est, et qui erat, et qui venturus est omnipotens.* | *I am alpha and omega, the beginning and the end, says the Lord God, who is, and who was, and who is to come, omnipotent.* |
 | 1:9-10a | as S76, but *in Christo Jesu*, *vocatur Patmos*, *in Spiritu in Dominica die* | as S76, but "in patience in Christ Jesus", "in the Spirit on the Lord's day"; in the running text (0702C) *in Jesu*, *spiritu* |
 | 1:10b | (*Et*) *audivi post me vocem magnam tanquam tubae* | (*And*) *I heard behind me a great voice as of a trumpet* |
 | 1:11 | *dicentis: Quod vides, scribe in libro, et mitte septem Ecclesiis quae sunt in Asia, Epheso, Smyrnae, et Pergamo, et Thyatirae, Sardini* (Vulg. *Sardis*), *Laodiciae, et Philadelphiae* (Vulg. Philadelphia before Laodicea). | *saying: What thou seest, write in a book, and send to the seven Churches which are in Asia, to Ephesus, to Smyrna, and to Pergamum, and to Thyatira, to Sardis, to Laodicea, and to Philadelphia.* |
@@ -41,7 +41,7 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprints u0196, g
 | *plagae novissimae; effusio phialarum iracundiae Dei* | the last plagues; the pouring out of the bowls of the wrath of God | S84 |
 | *mulier purpura circumdata, bestia coccinea* | the woman clothed about with purple, the scarlet beast | S85 |
 | *ruina, casus, interitus* (of Babylon) | ruin, fall, destruction | S86 |
-| *reget in virga ferrea; torcular vini furoris irae Dei omnipotentis; coena magna Dei; pseudopropheta* | will rule with a rod of iron; the winepress of the wine of the fury of the wrath of almighty God; the great supper of God; false prophet | S86 |
+| *reget in virga ferrea; torcular vini furoris irae Dei omnipotentis; coena magna Dei; pseudopropheta* | will rule with a rod of iron; the winepress of the wine of the fury of the wrath of omnipotent God; the great supper of God; false prophet | S86 |
 | *stagnum ignis · liber vitae · desaevire · seducere* | the pool of fire · the book of life · rage · seduce | S86 |
 | *nova faciet omnia · innovatio elementorum · Hierusalem civitas superna* | will make all things new · renewal of the elements · Jerusalem, the city above | S87 |
 
@@ -69,7 +69,7 @@ Four principal things: dress (*habitus*), form (*forma*), power (*potentia, pote
 | *claritas · fulgor · lucidus, lucere* | brightness · splendor · shining, shine (give light 0705C) | |
 | *poderis · zona · aurichalcum · caminus* | long robe (the Latin shown once) · girdle · fine brass · furnace | ⚑ S78, 2:18, 15:6 |
 | *vivus · vivens* | alive · living | 1:18 |
-| *omnipotens, omnipotentia* | almighty, almighty power | |
+| *omnipotens, omnipotentia* | omnipotent, omnipotent power | |
 | *plangere se* | bewail themselves | R5; ⚑ 18:9 |
 | *etiam amen* | even so, amen; "that is, truly" | |
 | *praelatio* | prelacy | beside *humilitas* |
@@ -112,7 +112,7 @@ Love words, § A: 0700C-D has *dilectio*, *diligere* and, once, *amare* ("love")
 - **0699A** *posset videri*: after a present; "may".
 - **0699B** *videbit eum omnis, quia*: *oculus* understood throughout, as *corporalis oculus* below.
 - **0700B** *omnis effectus potestatis creaturae subjicitur*: *potestatis* as printed, "not every effect of power is subject to the creature"; perhaps *potestati*. *quaecunque voluerit in glorificatione*: "he will do" is to be understood.
-- **0700C** *omnipotens tacuit*: "left almighty unsaid"; so *Tacuit ergo magister* 0702D.
+- **0700C** *omnipotens tacuit*: "left omnipotent unsaid"; so *Tacuit ergo magister* 0702D.
 - **0700D** *charissimi*: plural, though the work is written to one brother.
 - **0701B** *unde singulae visiones agant*: "what each treats of".
 - **0701B-C** *et ornatu ejus. De quatuor*: a stop inside the sentence; kept.
