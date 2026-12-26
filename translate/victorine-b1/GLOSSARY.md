@@ -1006,7 +1006,7 @@ Counted in all 32 chunks. Names, one form each: the last table of `src/english/1
 **E. Markers on names.** A spelling of the same name, however odd: none. A corrupt form he never sets right: crux. The name of another known person or place: `[cj:]`. A fact of his that is wrong (a father, a year, a number): crux, never a marker.
 
 ## R18. Settled by harmonise of D, part two, 2026-12-26 (90021 Richard, *Liber exceptionum*, part two). New or changed rows only; § R18 over § R17
-**Names with a meaning:** the table at the head of `src/english/90021/cruces.md` binds this part and later works that take the same name in the same sense. *Judaea* **Judea** (§ R15), never "Judaea".
+**Names with a meaning:** the last table of `src/english/90021/cruces.md` ("The names he interprets") binds this part and later works that take the same name in the same sense. *Judaea* **Judea** (§ R15), never "Judaea".
 
 **H1. The words of allegory (Genesis to Kings; the whole part)**
 
@@ -1017,3 +1017,15 @@ Counted in all 32 chunks. Names, one form each: the last table of `src/english/1
 | *X, qui interpretatur m* | X, who is interpreted *m* | never "as", "means" |
 | *Moralis sententia de · explicatio · expositio · moralitas de eodem* | A moral meaning of · explanation · exposition · reading of the same | |
 | *A igitur b, c d* (closing list) | "A, then, b, c d": image, comma, meaning; no verb unless he has *est* | |
+| *mare* · *navis* | sea = this **age** (0677C, 0684C, 0060) · ship = holy Church (0060); at 0677C ships = worldly actions | *saeculum* "age"; "world" where a man cleaves to it, uses it, leaves it |
+| *Josue* · *Jesus* of the same man | Joshua · Joshua too; "Jesus" only where he argues from the name (0671A, 0675A) | |
+| *ecce*, in Scripture and out of it | Behold | not "See" |
+| *scindere (regnum)* · *pascha, phase* | rend · Passover (*agnus paschalis* paschal lamb) | "tear" of clothes, of the cloak |
+| *evangelica praedicatio, doctrina* | the preaching, the teaching of the Gospel | adjective elsewhere "evangelical" |
+| *anagoge* | anagogy (§ R8) | |
+| *salvandi, damnandi, damnatio* | who are to be saved, damned; damnation (§ R14, § R15) | over § R17, which is for history |
+| *dolus* | wile (§ R17); "guile" only 1 Pet. 2:22 and John 1:47 | |
+| *expugnare* of the devil, of vices, of senses | overcome | a city: take by assault |
+| *diversus* · *illicitus* | diverse · unlawful | not "different", "illicit" |
+| *citius* with *ostendere, innotescere* | too soon | 0669B-C |
+| *Quod ... significat; Quod vero* opening a reason | But that ... signifies; "In that", where the main clause follows | |
