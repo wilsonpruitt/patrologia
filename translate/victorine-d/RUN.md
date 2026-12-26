@@ -23,3 +23,5 @@
 - **Spending so far (agents): D1 .14 · setup 1.55 · S120-S123 1.78 = 3.47M.** Projection: S124, S125 .9 · harmonise and blind of part one .85 · part two 13 stints 5.8, harmonise 1.1, blind .9 = **13.0M, and the coordinator about 1M: close to the stop line of 14M.** Said in the report after part one.
 - **S124 DONE** (0021-0025; 5 `[cj:]`; 3 patches wait). S130 RUNNING.
 - **S125 DONE: ALL OF PART ONE IS TRANSLATED** (.37M; 0026-0031; 6 `[cj:]`). Coordinator read Charles the Great and the end: right, Roncesvalles and Rollo clear. 11 patches of the stints applied, two doubtful ones (0211A, 0276A *vere*) left; verifier OK, 32 of 32. For the About: the list of kings ends "Louis the Younger, and Philip": Philip was crowned after Richard's death (1173), so the last name is later than he, or names the heir. **HARMONISE of part one RUNNING.**
+- **S130, PILOT OF PART TWO, DONE** (.47M; 90021 0000-0004; 1 `[cj:]`; five tables). Coordinator read half of 0000 and 0002: right, no negative lost. **S131, S132 RUNNING**, with the harmonising of part one.
+- Spending: 3.47 + S124 .40 + S125 .37 + S130 .47 = **4.71M.**

@@ -41,3 +41,13 @@ I read 0000, 0001 and 0003 against the Latin: right, plain, no negative lost. Th
 2. "Muhammad", "Charles Tudites", Brittany at 0281C and 0282A: YES. Migne's note at 0285 in `[nt:]`: YES.
 3. *debellare*: "subdue" (S122, S123), everywhere. *dolus* wile, *fraus* treachery. *dimidiatus*, "half".
 4. *sitis* (0281C): the printed word in this sentence can only be read as a slip; keep the marker.
+
+## PART TWO, after S130 (the pilot), coordinator's rulings
+I read half of 0000 and 0002 against the Latin: right, plain, no negative lost. The tables at the head of `src/english/90021/cruces-S130.md` bind S131-S142; table 2(b) is a proposal that each stint settles for its own columns against the plate.
+1. Titles as S130 has them: YES. *Moralitas de eodem*: "A moral reading of the same".
+2. Places and persons in their usual English Bible form (Ashdod, Zoar), whatever a live work has.
+3. 0639D, 0644B, 0645D, 0649C: as printed, crux only: YES.
+4. The closing lists: comma, no verb, as S130.
+5. A name interpreted: always the same English meaning, in all stints. A new one goes into the table at the head of YOUR cruces; before you fix it, `grep` the name in the cruces of the other stints.
+6. The editor's notes (51)-(53) have an `[nt: …]`.
+7. The same words again in another chapter get the same English: he repeats himself often. Quoted Scripture: follow the live Victorine wording where the verse is there.

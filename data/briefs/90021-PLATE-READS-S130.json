@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S130 (pilot of part two), 90021, chunks 0000-0004. The scans are the 1879 reprint; our file follows another printing. Pages read by eye at 0.5-1.0 of the 300 dpi render, word by word against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 175,
+ "scan": "raw/scans/victorine-d2/g135 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d2/g37 (by eye at 0638C only; else its OCR in FLAGS2-A.tsv)",
+ "page_map": "translate/victorine-d2/SETUP.md section 1",
+ "reads": [
+  {
+   "from": "0633",
+   "to": "0634",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0633",
+   "source": "g135 c0633.png",
+   "found": "Title, both prologues, first item of the list: word for word as ours. No foot note."
+  },
+  {
+   "from": "0635",
+   "to": "0636B",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0635",
+   "source": "g135 c0635.png",
+   "found": "As ours but for the stop after 'sub firmamento', which the print lacks. Note 51 read whole."
+  },
+  {
+   "from": "0637A",
+   "to": "0638D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0637",
+   "source": "g135 c0637.png",
+   "found": "0637B print redingrantur; 0638C locator print (Philipp. III), seen in g37 too; 'Eccesia' 0638C. Else as ours."
+  },
+  {
+   "from": "0639A",
+   "to": "0640D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0639",
+   "source": "g135 c0639.png",
+   "found": "As ours; points only (Evam. Christus)."
+  },
+  {
+   "from": "0641A",
+   "to": "0642D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0641",
+   "source": "g135 c0641.png",
+   "found": "0641C 'ad eis' (ours ab); 0642D print lacks 'esse'; points."
+  },
+  {
+   "from": "0643A",
+   "to": "0644D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0643",
+   "source": "g135 c0643.png",
+   "found": "0643A agentur; 0643C Vineam Barrabba. Else as ours."
+  },
+  {
+   "from": "0645A",
+   "to": "0646D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0645",
+   "source": "g135 c0645.png",
+   "found": "0645A processio; 0646D mentem. Else as ours."
+  },
+  {
+   "from": "0647A",
+   "to": "0648D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0647",
+   "source": "g135 c0647.png",
+   "found": "0648D impleverant and locator xxxvi. Else as ours."
+  },
+  {
+   "from": "0649A",
+   "to": "0650D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0649",
+   "source": "g135 c0649.png",
+   "found": "0649B cogitationem; 0649D locator xxiii; 0650A perfectione; 0650B lacks 'alii per allegoriam'."
+  },
+  {
+   "from": "0651A",
+   "to": "0651A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0651",
+   "source": "g135 c0651.png",
+   "found": "First five lines only: operebus."
+  }
+ ]
+}
