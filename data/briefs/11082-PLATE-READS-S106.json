@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S106, Victorine C5, De sacramentis, chunks 0099-0105. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0431C",
+      "to": "0432D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0431",
+      "source": "b54 c0431.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "Word for word with ours from ch. XVIII. exquirit, lege, quae quales, observaverint plain. Foot note (4), full width, keyed before 'De aetate' at 0432B: Vide concilium Tridentinum, sess. 23 in decreto de reformatione, capp. 12, 13 et 14."
+    },
+    {
+      "from": "0433A",
+      "to": "0434D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0433",
+      "source": "b54 c0433.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "Word for word. Greek podires clear. Luc. v plain. No foot note."
+    },
+    {
+      "from": "0435A",
+      "to": "0436D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0435",
+      "source": "b54 c0435.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "Word for word. 0435B inter textam, two words within the line. ingressuris plain. No foot note."
+    },
+    {
+      "from": "0437A",
+      "to": "0438D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0437",
+      "source": "b54 c0437.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "Word for word. 0438C Archiespiscopi; demergens, tangat plain; head of ch. XVII without a stop. No foot note."
+    },
+    {
+      "from": "0439A",
+      "to": "0440D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0439",
+      "source": "b54 c0439.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "0439B quodammode (enlarged). 0440B no stop after altare: pending patch. No foot note."
+    },
+    {
+      "from": "0441A",
+      "to": "0442D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0441",
+      "source": "b54 c0441.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "Word for word. damnatio, qua Scriptura, imponendo plain; quid si with a gap after si; no stop after BAPTISMI. No foot note."
+    },
+    {
+      "from": "0443A",
+      "to": "0444D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0443",
+      "source": "b54 c0443.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "Word for word. quaudo, ubemur; Spiri-|ritus at a line end 0444B. No foot note."
+    },
+    {
+      "from": "0445A",
+      "to": "0446D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0445",
+      "source": "b54 c0445.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "Word for word. An ne two words. No foot note."
+    },
+    {
+      "from": "0447A",
+      "to": "0447D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0447",
+      "source": "b54 c0447.png read by eye in four overlapping quarters at native size, corners and last lines; doubtful places enlarged; word lists of the b54 and u176 OCR compared with our file by script",
+      "found": "Left column to the end of ch. II, word for word; apostolis ait plain. No foot note."
+    }
+  ]
+}

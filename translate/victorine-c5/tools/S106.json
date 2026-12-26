@@ -1,0 +1,11 @@
+[
+ {
+  "col": "0440B",
+  "chunk": "0102",
+  "tei_find": "stans\nante altare. Deum sibi",
+  "tei_replace": "stans\nante altare Deum sibi",
+  "chunk_find": "stans ante altare. Deum sibi",
+  "chunk_replace": "stans ante altare Deum sibi",
+  "why": "b54: no stop (S106)"
+ }
+]

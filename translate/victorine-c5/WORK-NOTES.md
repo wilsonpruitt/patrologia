@@ -119,3 +119,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S105 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S105.md` bind** (two lives, two peoples, two powers; the orders of the Church). ***potestas* power** all through II.2-3, *auctoritas* authority (over the row above) · *praelati* those set over others (earthly), prelates (of the Church) · *instituere* institute · *patrocinium, obsequium* protection, service. Second witness: Ivo, *Sermo* II (10744, Latin). 426D (ibid.) is right after all. Markers CONFIRMED; 420C crux only.
+
+## After S106 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S106.md` bind** (vestments; dedication; baptism; who speaks). *vox* **voice** where Hugh proves the name of God is no *vox* (443C-444D), *verbum* word · "Sanctified be thy name" (444C) · *exhibere* perform (Part 5) · *pontifex* pontiff. Markers CONFIRMED (431D, 442B the least sure). Second witness for the vestments: Ivo's sermon, 10744 (0522B-0526A), Latin.
