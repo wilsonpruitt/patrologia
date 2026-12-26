@@ -1,3 +1,12 @@
 column	chunk	our_words	b54_ocr	reprint_ocr	werner	verdict
 0603A	0166	vel :: quique partus vel amplius vel minus aliquid	ve.	(absent)		PLATE: l of vel worn to a raised dot (ve.); ours vel
 0603D	0167	consil :: si hoc est in consil o Creatoris, ut in	=	=	A: his 'consilio' [differs]	PLATE: 'consil o' gap where i should be; ours has the same gap, kept as plate
+0594C		fecere				PLATE: worn c in 'fecere merendo' (fe:ere), ours fecere kept
+0599A		Joan.				PLATE: locator '(Joan. :iv.)' with a damaged sort before iv (as already in SCRIPTURE-PLATE.tsv, true numeral xiv); ours IV kept
+0601A		quo				PLATE: 'puncto quo. cum resurgentibus' a baseline stop printed after quo (x3.5), not in ours; no grammar for it, plate's own, ours kept without the stop
+0603D		consilio				PLATE: 'in consil o Creatoris' a gap where the i should be: plate prints 'consil' space 'o' (x3.5); ours has the same gap 'consil o' (kept as plate)
+0604C		inimicos				PLATE: 'patiemur inimicos' - no stop at the end of the sentence (ours none)
+0606A		corpora				PLATE: head CAP. XXI prints 'terrena corvora' (p worn to v, x3.5); ours corpora
+0605C		eo				PLATE: ink blot on e of 'in eo corporis modo'; ours eo
+0607B		incorruptibilem				PLATE: letters blotted in 'incorrupt?ionem'; ours incorruptibilem
+0609C		secunda				PLATE: head CAP. III prints 'zecunda' (s worn to z shape); ours secunda
