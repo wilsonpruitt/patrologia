@@ -69001,6 +69001,858 @@
      "found": "Roiloni, benegnissimo, extremam, Gallus printed. The note at 285 is in italics in the print, roman in ours."
     }
    ]
+  },
+  "90031": {
+   "series": "pl",
+   "volume": 177,
+   "scan": "raw/scans/victorine-d3/a54 (300 dpi)",
+   "second_witness": "raw/scans/victorine-d3/g79 (1879): 475-476 whole; crops at 0469D, 0470C, 0472A, 0477A, 0478B, 0479B-D, 0481D",
+   "page_map": "translate/victorine-d3/SETUP.md",
+   "reads": [
+    {
+     "from": "0469C",
+     "to": "0470D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0469",
+     "source": "a54 c0469.png; g79 at the doubtful places",
+     "found": "0469D invenit (both). 0470C 'vides;' where ours has a comma: patch."
+    },
+    {
+     "from": "0471A",
+     "to": "0472D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0471",
+     "source": "a54 c0471.png; g79 at the doubtful places",
+     "found": "0472A putaro in a54, putare in g79."
+    },
+    {
+     "from": "0473A",
+     "to": "0474D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0473",
+     "source": "a54 c0473.png; g79 at the doubtful places",
+     "found": "No difference. bona italic at 0474D as ours."
+    },
+    {
+     "from": "0475A",
+     "to": "0476D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0475",
+     "source": "a54 c0475.png; g79 at the doubtful places and whole page",
+     "found": "0475C verbo bono (both). 0475D 'Duo : fuerunt' a54, 'Duo fuerunt :' g79. 0475D vero malo: the patch in place is right."
+    },
+    {
+     "from": "0477A",
+     "to": "0478D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0477",
+     "source": "a54 c0477.png; g79 at the doubtful places",
+     "found": "0477A sive virtute (a54; g79 cut at the margin)."
+    },
+    {
+     "from": "0479A",
+     "to": "0480D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0479",
+     "source": "a54 c0479.png; g79 at the doubtful places",
+     "found": "0479B buytrum, 0479C demon-staret (g79 has both right). No stop after (Heb. v)."
+    },
+    {
+     "from": "0481A",
+     "to": "0482A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0481",
+     "source": "a54 c0481.png; g79 at the doubtful places",
+     "found": "0481D muttas, worn (g79 multas). Read to the head of TIT. VI."
+    },
+    {
+     "from": "0482A",
+     "to": "0482D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0481",
+     "source": "a54 c0481.png; g79 at the doubtful places",
+     "found": "Right column from the head of TIT. VI. 0482C quae animae est (both prints), ours animam: patch. 0482B 'pacatus sit totus, ut homo' (both)."
+    },
+    {
+     "from": "0483A",
+     "to": "0484D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0483",
+     "source": "a54 c0483.png; g79 at the doubtful places",
+     "found": "No difference. 0483A illi, 0483B simul fieri possunt, 0483C ad invisibilem actum: both prints. 0484C no stop after glorificentur (g79 has it)."
+    },
+    {
+     "from": "0485A",
+     "to": "0486D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0485",
+     "source": "a54 c0485.png; g79 at the doubtful places",
+     "found": "0486D 'vel peractum' one word, both prints."
+    },
+    {
+     "from": "0487A",
+     "to": "0488D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0487",
+     "source": "a54 c0487.png; g79 at the doubtful places",
+     "found": "0488A-B effectum twice, both prints."
+    },
+    {
+     "from": "0489A",
+     "to": "0490D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0489",
+     "source": "a54 c0489.png; g79 at the doubtful places",
+     "found": "No difference. Foot: printer's signature only."
+    },
+    {
+     "from": "0491A",
+     "to": "0492D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0491",
+     "source": "a54 c0491.png; g79 at the doubtful places",
+     "found": "No difference."
+    },
+    {
+     "from": "0493A",
+     "to": "0494D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0493",
+     "source": "a54 c0493.png; g79 at the doubtful places",
+     "found": "0493A 'excipiens. corda' (g79 comma). 0494B restitistis, both; dixistis (g79 dexistis twice). 0494C poenam habet charitas major, both."
+    },
+    {
+     "from": "0495A",
+     "to": "0496D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0495",
+     "source": "a54 c0495.png; g79 at the doubtful places",
+     "found": "No difference. Head of TIT. XLVI: no stop visible after homini in a54, g79 has it."
+    },
+    {
+     "from": "0497A",
+     "to": "0497D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0497",
+     "source": "a54 c0497.png; g79 at the doubtful places",
+     "found": "No difference to the end of TIT. XLVIII. Foot: note 48, as ours."
+    },
+    {
+     "from": "0498A",
+     "to": "0498D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0497",
+     "source": "a54 c0497.png read whole by eye in quarter crops, corners checked; not opened",
+     "found": "tranfusa (498A) plain. A blot after coeperit (498B). Foot: end of note 48."
+    },
+    {
+     "from": "0499A",
+     "to": "0500D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0499",
+     "source": "a54 c0499.png read whole by eye in quarter crops, corners checked; g79 col. 500 read by eye",
+     "found": "concludens (500D) plain. No foot note."
+    },
+    {
+     "from": "0501A",
+     "to": "0502D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0501",
+     "source": "a54 c0501.png read whole by eye in quarter crops, corners checked; g79 col. 502 read by eye",
+     "found": "Semicolon after rara sunt (502C): patch. Points at 501A as in our file. Foot: note 48*, disceptariut."
+    },
+    {
+     "from": "0503A",
+     "to": "0504D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0503",
+     "source": "a54 c0503.png read whole by eye in quarter crops, corners checked; g79 503-504 read by eye",
+     "found": "seperequitans, adversitate twice (504A). Foot: note 49, keyed before Ferculum."
+    },
+    {
+     "from": "0505A",
+     "to": "0506D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0505",
+     "source": "a54 c0505.png read whole by eye in quarter crops, corners checked; g79 col. 506 read by eye",
+     "found": "solum credere est fidei, non (505C); boni mali (506C); no stop after de fide. No foot note."
+    },
+    {
+     "from": "0507A",
+     "to": "0508D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0507",
+     "source": "a54 c0507.png read whole by eye in quarter crops, corners checked; g79 col. 508 read by eye",
+     "found": "alitur, non salvatur; Magnan ecessitate (508D). No foot note."
+    },
+    {
+     "from": "0509A",
+     "to": "0510D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0509",
+     "source": "a54 c0509.png read whole by eye in quarter crops, corners checked; g79 col. 510 read by eye",
+     "found": "parvulis; et qui (510D). No stop after cathedra. No foot note."
+    },
+    {
+     "from": "0511A",
+     "to": "0512D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0511",
+     "source": "a54 c0511.png read whole by eye in quarter crops, corners checked; not opened",
+     "found": "creaturae [Creatori] (512C). Foot: note 50."
+    },
+    {
+     "from": "0513A",
+     "to": "0513C",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0513",
+     "source": "a54 c0513.png read whole by eye in quarter crops, corners checked; g79 col. 513 read by eye",
+     "found": "nunquam vult, et nunquam potest (513C). No foot note."
+    },
+    {
+     "from": "0513D",
+     "to": "0514D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0513",
+     "source": "a54 c0513.png; g79 at the doubtful places",
+     "found": "0514B deficias: worn fi ligature in both prints, not delicias (patch to withdraw). 0513D au quando."
+    },
+    {
+     "from": "0515A",
+     "to": "0516D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0515",
+     "source": "a54 c0515.png; g79 at the doubtful places",
+     "found": "0515B Lassessentem, both. 0516B aescendentem, a worn d."
+    },
+    {
+     "from": "0517A",
+     "to": "0518D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0517",
+     "source": "a54 c0517.png; g79 at the doubtful places",
+     "found": "No difference. TIT. LXXXIII: ad materiam twice, both prints."
+    },
+    {
+     "from": "0519A",
+     "to": "0520D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0519",
+     "source": "a54 c0519.png; g79 at the doubtful places",
+     "found": "Foot: note 51, as ours. Head of LXXXIX: a point after Dei (worn comma). 0520C facta est. In ipso, both."
+    },
+    {
+     "from": "0521A",
+     "to": "0522D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0521",
+     "source": "a54 c0521.png; g79 at the doubtful places",
+     "found": "0521A poeniientia, 0522C emim (g79 right in both). 0522B doctrinam nostram, both. Foot: signature only."
+    },
+    {
+     "from": "0523A",
+     "to": "0524D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0523",
+     "source": "a54 c0523.png; g79 at the doubtful places",
+     "found": "0523B honorificatus, both; Creator is."
+    },
+    {
+     "from": "0525A",
+     "to": "0526D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0525",
+     "source": "a54 c0525.png; g79 at the doubtful places",
+     "found": "0525A negans eum, cognovit, both."
+    },
+    {
+     "from": "0527A",
+     "to": "0528D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0527",
+     "source": "a54 c0527.png; g79 at the doubtful places",
+     "found": "0528A delexit (g79 dilexit). 0528D plusquam, one word."
+    },
+    {
+     "from": "0529A",
+     "to": "0529A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0529",
+     "source": "a54 c0529.png; g79 at the doubtful places",
+     "found": "To the end of TIT. XCVIII. familior, effectum, diligebat: both."
+    },
+    {
+     "from": "0529A",
+     "to": "0530D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0529",
+     "source": "a54 c0529.png, four crops, word by word; g79 at the doubtful places",
+     "found": "0530B Hæe (g79 Hæc). 0530C a54 prints 'ut co-/gnoceres', without the s, enlarged; g79 cognosceres. 0530A-B, 'in qua Balac' in both."
+    },
+    {
+     "from": "0531A",
+     "to": "0532D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0531",
+     "source": "a54 c0531.png, four crops, word by word; g79 at the doubtful places",
+     "found": "Agrees with our file."
+    },
+    {
+     "from": "0533A",
+     "to": "0534D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0533",
+     "source": "a54 c0533.png, four crops, word by word; g79 at the doubtful places",
+     "found": "Agrees. 0533C quominus, one word; 0534C no stop after amorem, 0534D none after amant; 0534D amemus in both."
+    },
+    {
+     "from": "0535A",
+     "to": "0536D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0535",
+     "source": "a54 c0535.png, four crops, word by word; g79 at the doubtful places",
+     "found": "0535C haberem (both); 0535D promit it (a54), promitit (g79); a54 no stop after confert; 0536D abrenuntatione."
+    },
+    {
+     "from": "0537A",
+     "to": "0538D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0537",
+     "source": "a54 c0537.png, four crops, word by word; g79 at the doubtful places",
+     "found": "0537A habeat; 0537D coactas, tribula-/lationis. Agrees with our file."
+    },
+    {
+     "from": "0539A",
+     "to": "0540D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0539",
+     "source": "a54 c0539.png, four crops, word by word; g79 at the doubtful places",
+     "found": "0540A adoratur in both; 0540B Festa virginum."
+    },
+    {
+     "from": "0541A",
+     "to": "0542D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0541",
+     "source": "a54 c0541.png, four crops, word by word; g79 at the doubtful places",
+     "found": "0541D Providenter itaque ... dignatus, without a finite verb, in both."
+    },
+    {
+     "from": "0543A",
+     "to": "0544C",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0543",
+     "source": "a54 c0543.png, four crops, word by word; g79 at the doubtful places",
+     "found": "0543C glorificatur: (both), ours semicolon; 0543D quis dicat? (both), ours full stop; 0544A the locator in square brackets."
+    },
+    {
+     "from": "0544D",
+     "to": "0544D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0543",
+     "source": "a54 c0543.png, right column from TIT. CXIX, read by eye; g79 the same lines",
+     "found": "illuminare (544D) plain in both."
+    },
+    {
+     "from": "0545A",
+     "to": "0546D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0545",
+     "source": "a54 c0545.png read whole by eye in quarter crops, corners checked; g79 both columns read by eye (left edge of 545 cut off)",
+     "found": "a54 faint in places, made out with g79. lene ad tactum (546D) confirmed in g79."
+    },
+    {
+     "from": "0547A",
+     "to": "0548D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0547",
+     "source": "a54 c0547.png read whole by eye in quarter crops, corners checked; g79 col. 547 read by eye",
+     "found": "extrinsecus (547A), infusionem (547B) plain in both. verbum. Dei (547B): stop in g79, a54 blurred."
+    },
+    {
+     "from": "0549A",
+     "to": "0550D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0549",
+     "source": "a54 c0549.png read whole by eye in quarter crops, corners checked; g79 549B only",
+     "found": "Matth. XIV (549B), Si spiritus (549B) in both."
+    },
+    {
+     "from": "0551A",
+     "to": "0552D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0551",
+     "source": "a54 c0551.png read whole by eye in quarter crops, corners checked; g79 cols 551 and 552A-B read by eye",
+     "found": "laborarent (551A), in carne visibilium specie (552A), Revertente (552B) in both. No foot note."
+    },
+    {
+     "from": "0553A",
+     "to": "0554D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0553",
+     "source": "a54 c0553.png read whole by eye in quarter crops, corners checked; g79 col. 553 read by eye",
+     "found": "pugnaturus (553A) in both. ipso (554B) as patched. Foot: PATROL. CLXXVII, 18."
+    },
+    {
+     "from": "0555A",
+     "to": "0556D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0555",
+     "source": "g79 c0555.png read whole by eye in quarter crops, corners checked; a54 wants the sheet",
+     "found": "sapienta (555B), Sis (556B), simulitudinem (556C), Sapientio (556D): slips of g79. Prudentia sapientiam regit (556D) plain.",
+     "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+     "from": "0557A",
+     "to": "0558D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0557",
+     "source": "g79 c0557.png read whole by eye in quarter crops, corners checked; a54 wants the sheet",
+     "found": "Fili Dei (558A). Three alii clauses (558D).",
+     "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+     "from": "0559A",
+     "to": "0559A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0559",
+     "source": "a54 c0559.png, left column to TIT. CLXII, read by eye",
+     "found": "exercitatos (559A) as patched."
+    },
+    {
+     "from": "0559B",
+     "to": "0560D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0559",
+     "source": "a54 c0559.png",
+     "found": "0560C 'suis extrinsecus occasio'; foris belongs with viam aperiendo by the sense (0560B). Reader B's three patches of the sheet seen and right. Foot: nothing."
+    },
+    {
+     "from": "0561A",
+     "to": "0562D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0561",
+     "source": "a54 c0561.png",
+     "found": "No difference. 0561A 'Unum est illud', both prints. Foot: nothing."
+    },
+    {
+     "from": "0563A",
+     "to": "0564D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0563",
+     "source": "a54 c0563.png",
+     "found": "No difference. 0564A 'ut non dicam semper non'. Foot: nothing."
+    },
+    {
+     "from": "0565A",
+     "to": "0566D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0565",
+     "source": "a54 c0565.png",
+     "found": "0565A 'spir ali', two letters gone: spiritali. 0566B juste. 0566C 'justitiam; secunda' (ours a comma). Foot: nothing."
+    },
+    {
+     "from": "0567A",
+     "to": "0568D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0567",
+     "source": "a54 c0567.png",
+     "found": "0567A menti, 0568A excessus, 0568B 'seorsum, depascitur simul': as ours, both prints. 0567D commune (worn c). Foot: nothing."
+    },
+    {
+     "from": "0569A",
+     "to": "0570D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0569",
+     "source": "a54 c0569.png",
+     "found": "0569B (Luc. II), 0570C visa, as ours. Foot: nothing."
+    },
+    {
+     "from": "0571A",
+     "to": "0572A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0571",
+     "source": "a54 c0571.png",
+     "found": "0571C caliditatis, 0571D aperimur, both prints; the doubled words of 0571D stand once in the print. Read to the end of TIT. CLXXIII. Foot: nothing."
+    },
+    {
+     "from": "0572B",
+     "to": "0572D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0571",
+     "source": "a54 c0571.png, crops of quarter pages, word by word",
+     "found": "Right column from TIT. CLXXIV. sed, dum (comma); sap-/phiro. locum, corruptionum as our file (both prints)."
+    },
+    {
+     "from": "0573A",
+     "to": "0574D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0573",
+     "source": "a54 c0573.png, crops of quarter pages, word by word",
+     "found": "0573A vinae (g79 vivae). Foot note 52 agrees."
+    },
+    {
+     "from": "0575A",
+     "to": "0576D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0575",
+     "source": "a54 c0575.png, crops of quarter pages, word by word",
+     "found": "Agrees with our file."
+    },
+    {
+     "from": "0577A",
+     "to": "0578D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0577",
+     "source": "a54 c0577.png, crops of quarter pages, word by word",
+     "found": "0578B debitem, enlarged (g79 debitum). g79: effectus 0577A, in quo 0578B."
+    },
+    {
+     "from": "0579A",
+     "to": "0580D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0579",
+     "source": "a54 c0579.png, crops of quarter pages, word by word",
+     "found": "nisi, praemittenda in both. Foot note 53 agrees. No closing parenthesis at 0579D."
+    },
+    {
+     "from": "0581A",
+     "to": "0582D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0581",
+     "source": "a54 c0581.png, crops of quarter pages, word by word",
+     "found": "velanime; Greek as our file; sursum bonum; no sive ut fiant."
+    },
+    {
+     "from": "0583A",
+     "to": "0584D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0583",
+     "source": "a54 c0583.png, crops of quarter pages, word by word",
+     "found": "argumentum in both."
+    },
+    {
+     "from": "0585A",
+     "to": "0586D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0585",
+     "source": "a54 c0585.png, crops of quarter pages, word by word",
+     "found": "non clarescunt in both; ebumbrandis, first letter broken; TIT. CCXVI; licita; Corolla."
+    },
+    {
+     "from": "0587A",
+     "to": "0587A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0587",
+     "source": "a54 c0587.png, crops of quarter pages, word by word",
+     "found": "TIT. CXCVIII agrees."
+    },
+    {
+     "from": "0587B",
+     "to": "0588D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0587",
+     "source": "a54 c0587.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+     "found": "gloriosus (588B) and pondus solis (588A) plain in both prints; 588D pointer as our file."
+    },
+    {
+     "from": "0589A",
+     "to": "0590D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0589",
+     "source": "a54 c0589.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+     "found": "praedicandi (589B) plain in both prints; Quatuor sunt materiae (590A); perdit (590C)."
+    },
+    {
+     "from": "0591A",
+     "to": "0592D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0591",
+     "source": "a54 c0591.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+     "found": "habet (591B), invenit. Unde (591D), no comma after homine (592A) as our file."
+    },
+    {
+     "from": "0593A",
+     "to": "0594D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0593",
+     "source": "a54 c0593.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+     "found": "a54 est lupus (593A), g79 et lupus; cognoscendum (594B) in both, our file cognescendum; claudit, Oculi, inquit as patched."
+    },
+    {
+     "from": "0595A",
+     "to": "0596D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0595",
+     "source": "a54 c0595.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+     "found": "se ducunt (595D) two words in both; Ponamus (595D) as patched."
+    },
+    {
+     "from": "0597A",
+     "to": "0598D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0597",
+     "source": "a54 c0597.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+     "found": "te laudo (597B); animus (597C) as patched; no stop after deserit (597C) and confidimus (598A); sinistram maxillam (598A) plain."
+    },
+    {
+     "from": "0599A",
+     "to": "0600D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0599",
+     "source": "a54 c0599.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+     "found": "quia multum custoditur (600A) in both; Duas alas (600B) has its own indent."
+    },
+    {
+     "from": "0601A",
+     "to": "0602B",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0601",
+     "source": "a54 c0601.png read whole by eye in quarter crops against our Latin, corners checked; g79 by OCR comparison and enlarged where in doubt",
+     "found": "quia hujus mundi (601D) as patched; no stop after the locator at 602A in a54, g79 has it."
+    },
+    {
+     "from": "0602C",
+     "to": "0602D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0601",
+     "source": "a54 c0601.png, right column, read by eye, corner checked; g79 0602C-D the same lines",
+     "found": "mondum, vel te tenuiter plain in both."
+    },
+    {
+     "from": "0603A",
+     "to": "0604D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0603",
+     "source": "a54 c0603.png read whole by eye in quarter crops, corners checked; g79 0603A-B looked at",
+     "found": "inobedienter (603A) plain in both; virtu-tutum (604B)."
+    },
+    {
+     "from": "0605A",
+     "to": "0606D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0605",
+     "source": "a54 c0605.png read whole by eye in quarter crops, corners checked; g79 0606C looked at",
+     "found": "Terram, viventium (605B); sua se factione (606C) in both."
+    },
+    {
+     "from": "0607A",
+     "to": "0608D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0607",
+     "source": "a54 c0607.png read whole by eye in quarter crops, corners checked; g79 0608A-C looked at",
+     "found": "aeras (607A); adversarios armat (608B) in both."
+    },
+    {
+     "from": "0609A",
+     "to": "0610D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0609",
+     "source": "a54 c0609.png read whole by eye in quarter crops, corners checked; g79 0609A-B looked at",
+     "found": "Sed qui haec (609B) in both."
+    },
+    {
+     "from": "0611A",
+     "to": "0612D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0611",
+     "source": "g79 c0611.png read whole by eye in quarter crops, corners checked; a54 wants the sheet",
+     "found": "contempserat (612A); Domine, faci, Primun (612D): slips of g79.",
+     "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+     "from": "0613A",
+     "to": "0614D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0613",
+     "source": "g79 c0613.png read whole by eye in quarter crops, corners checked (left edge of col. 613 cut off); a54 wants the sheet",
+     "found": "importunat (613A); head cut off before VII.",
+     "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+     "from": "0615A",
+     "to": "0616D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0615",
+     "source": "g79 c0615.png read whole by eye in quarter crops, corners checked; a54 wants the sheet",
+     "found": "potest (615C), seccati (616A), non ipsius (616B), conformationem (616D).",
+     "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+     "from": "0617A",
+     "to": "0617C",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "c0617",
+     "source": "g79 c0617.png, left column, read by eye (left edge cut off); a54 wants the sheet",
+     "found": "nec ejusdem (617B).",
+     "scan": "raw/scans/victorine-d3/g79"
+    },
+    {
+     "from": "0617D",
+     "to": "0618D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "g79 c0617",
+     "source": "g79 c0617",
+     "found": "g79 alone (a54 lacks the sheet). Left edge of col. 617 cut. 0618A 'canticum ejus. Id est', 'Apud me oratio.': stops only; ours construes. Foot: nothing."
+    },
+    {
+     "from": "0619A",
+     "to": "0620D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "a54 c0619",
+     "source": "a54 c0619",
+     "found": "No difference. 0619C 'a vita tua' and 0620C 'per lucem; quae' as in our file. Foot: nothing."
+    },
+    {
+     "from": "0621A",
+     "to": "0622D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "a54 c0621; g79 c0621",
+     "source": "a54 c0621; g79 c0621",
+     "found": "0621A 'patratis' (broken a), ours 'patruelis': patch. 0622D the clause twice in a54, once in g79. 0621D 'complicari', 0621C 'facias', both. Foot: nothing."
+    },
+    {
+     "from": "0623A",
+     "to": "0624D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "a54 c0623; g79 col. 623 upper half",
+     "source": "a54 c0623; g79 col. 623 upper half",
+     "found": "No difference. 0623B three goods for four, both. 0624A 'necesse posse'. Foot: nothing."
+    },
+    {
+     "from": "0625A",
+     "to": "0626D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "a54 c0625; g79 625C-626D",
+     "source": "a54 c0625; g79 625C-626D",
+     "found": "0625A comma after 'concedente' (g79 clear): patch. 0625D a54 'bono', g79 'bona': patch. 0626D 'bona' with a worn b. Foot: nothing."
+    },
+    {
+     "from": "0627A",
+     "to": "0628D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "a54 c0627",
+     "source": "a54 c0627",
+     "found": "0627C comma after 'virtute', both: patch. 0628D ends without a stop. Foot: nothing."
+    },
+    {
+     "from": "0629A",
+     "to": "0630D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "a54 c0629; g79 col. 629",
+     "source": "a54 c0629; g79 col. 629",
+     "found": "0629B 'cum eo' (letter filled): patch. 0629C 'lacessunt', 0629D 'vitae et fuge', both. Foot: nothing."
+    },
+    {
+     "from": "0631A",
+     "to": "0632D",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "a54 c0631",
+     "source": "a54 c0631",
+     "found": "No difference. Foot: nothing."
+    },
+    {
+     "from": "0633A",
+     "to": "0634A",
+     "depth": "full",
+     "date": "2026-12-26",
+     "pages": "a54 c0633",
+     "source": "a54 c0633",
+     "found": "To the end of Book II. No difference. Foot: nothing."
+    }
+   ]
   }
  }
 }

@@ -1,0 +1,4717 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 90031,
+  "textIdno": 90031,
+  "title": "Miscellanea, libri I-II",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 177,
+  "colFirst": "469c",
+  "colLast": "634a",
+  "counts": {
+    "scripture": 450,
+    "fontes": 0,
+    "heads": 285,
+    "headnotes": 14,
+    "unparsed": 1
+  },
+  "scripture": [
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "469c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Exod.33",
+      "refDisplay": "Exod. XXXIII",
+      "column": "469d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Isa.5",
+      "refDisplay": "Isa. V",
+      "column": "472a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Eccl.3",
+      "refDisplay": "Eccle. III",
+      "column": "472b",
+      "chunk": 0
+    },
+    {
+      "refKey": "1Cor.8",
+      "refDisplay": "I Cor. VIII",
+      "column": "473a",
+      "chunk": 0
+    },
+    {
+      "refKey": "1Cor.8",
+      "refDisplay": "ibid.",
+      "antecedent": "I Cor. VIII",
+      "antecedentColumn": "473a",
+      "ibidResolved": true,
+      "column": "473b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Exod.7",
+      "refDisplay": "Exod. VII",
+      "column": "473b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Exod.5",
+      "refDisplay": "Exod. V",
+      "column": "473c",
+      "chunk": 0
+    },
+    {
+      "refKey": "1John.2",
+      "refDisplay": "I Joan. II",
+      "column": "473c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Amos.3",
+      "refDisplay": "Amos III",
+      "column": "475a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Rom.5",
+      "refDisplay": "Rom. V",
+      "column": "476c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Rom.3",
+      "refDisplay": "Rom. III",
+      "column": "476c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "477b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "Psal. I",
+      "column": "478a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. I",
+      "antecedentColumn": "478a",
+      "ibidResolved": true,
+      "column": "478a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. I",
+      "antecedentColumn": "478a",
+      "ibidResolved": true,
+      "column": "478b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. I",
+      "antecedentColumn": "478a",
+      "ibidResolved": true,
+      "column": "478b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "Joan. IV",
+      "column": "478d",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. IV",
+      "antecedentColumn": "478d",
+      "ibidResolved": true,
+      "column": "478d",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. IV",
+      "antecedentColumn": "478d",
+      "ibidResolved": true,
+      "column": "478d",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. IV",
+      "antecedentColumn": "478d",
+      "ibidResolved": true,
+      "column": "478d",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "479a",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. VIII",
+      "antecedentColumn": "479a",
+      "ibidResolved": true,
+      "column": "479a",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. VIII",
+      "antecedentColumn": "479a",
+      "ibidResolved": true,
+      "column": "479a",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. VIII",
+      "antecedentColumn": "479a",
+      "ibidResolved": true,
+      "column": "479a",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "479b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. X",
+      "antecedentColumn": "479b",
+      "ibidResolved": true,
+      "column": "479b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. X",
+      "antecedentColumn": "479b",
+      "ibidResolved": true,
+      "column": "479b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. X",
+      "antecedentColumn": "479b",
+      "ibidResolved": true,
+      "column": "479b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. X",
+      "antecedentColumn": "479b",
+      "ibidResolved": true,
+      "column": "479b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. X",
+      "antecedentColumn": "479b",
+      "ibidResolved": true,
+      "column": "479b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. X",
+      "antecedentColumn": "479b",
+      "ibidResolved": true,
+      "column": "479b",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.7",
+      "refDisplay": "Joan. VII",
+      "column": "479b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Luke.23",
+      "refDisplay": "Luc. XXIII",
+      "column": "479c",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.19",
+      "refDisplay": "Joan. XIX",
+      "column": "479d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.44",
+      "refDisplay": "Psal. XLIV",
+      "column": "480d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Heb.5",
+      "refDisplay": "Heb. V",
+      "column": "480d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Luke.24",
+      "refDisplay": "Luc. XXIV",
+      "column": "481a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Sir.27",
+      "refDisplay": "Eccli. XXVII",
+      "column": "481c",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Sam.1",
+      "refDisplay": "I Reg. I",
+      "column": "481d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Job.28",
+      "refDisplay": "Job XXVIII",
+      "column": "482d",
+      "chunk": 5
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "484a",
+      "chunk": 5
+    },
+    {
+      "refKey": "John.18",
+      "refDisplay": "Joan. XVIII",
+      "column": "484b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "484b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Matt.11",
+      "refDisplay": "Matth. XI; Luc. X.",
+      "column": "485c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Matth. XI; Luc. X.",
+      "column": "485c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. XI; Luc. X.",
+      "antecedentColumn": "485c",
+      "ibidResolved": true,
+      "column": "486a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Heb.11",
+      "refDisplay": "Hebr. XI",
+      "column": "486d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Job.1",
+      "refDisplay": "Job I",
+      "column": "487b",
+      "chunk": 6
+    },
+    {
+      "refKey": "1Cor.13",
+      "refDisplay": "I Cor. XIII",
+      "column": "488b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I",
+      "column": "491a",
+      "chunk": 7
+    },
+    {
+      "refKey": "Prov.8",
+      "refDisplay": "Prov. VIII",
+      "column": "491b",
+      "chunk": 7
+    },
+    {
+      "refKey": "1John.4",
+      "refDisplay": "I Joan. IV",
+      "column": "491b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Isa.13",
+      "refDisplay": "Isa. XIII",
+      "column": "491c",
+      "chunk": 8
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "491d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "492a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Exod.20",
+      "refDisplay": "Exod. XX",
+      "column": "493a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Eccl.4",
+      "refDisplay": "Eccles. IV",
+      "column": "493a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII",
+      "column": "494a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Luke.7",
+      "refDisplay": "Luc. VII; Matth. XI",
+      "column": "494b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.11",
+      "refDisplay": "Luc. VII; Matth. XI",
+      "column": "494b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "494b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.45",
+      "refDisplay": "Gen. XLV",
+      "column": "494c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "Sap. VII",
+      "column": "494d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "Sap. VII",
+      "column": "494d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "ibid.",
+      "antecedent": "Sap. VII",
+      "antecedentColumn": "494d",
+      "ibidResolved": true,
+      "column": "494d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "Sap. VII",
+      "column": "495a",
+      "chunk": 9
+    },
+    {
+      "refKey": "1Cor.3",
+      "refDisplay": "I Cor. III",
+      "column": "495a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Matt.8",
+      "refDisplay": "Matth. VIII",
+      "column": "496b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Matt.11",
+      "refDisplay": "Matth. XI",
+      "column": "496c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Mark.10",
+      "refDisplay": "Marc. X.",
+      "column": "496c",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "496c",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.6",
+      "refDisplay": "Joan. VI",
+      "column": "496c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Job.40",
+      "refDisplay": "Job XL",
+      "column": "497a",
+      "chunk": 9
+    },
+    {
+      "refKey": "1Sam.17",
+      "refDisplay": "I Reg. XVII",
+      "column": "497d",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "498a",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Sam.2",
+      "refDisplay": "I Reg. II",
+      "column": "498b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Luke.21",
+      "refDisplay": "Luc. XXI",
+      "column": "498c",
+      "chunk": 10
+    },
+    {
+      "refKey": "John.18",
+      "refDisplay": "Joan. XVIII",
+      "column": "498d",
+      "chunk": 10
+    },
+    {
+      "refKey": "2Kgs.6",
+      "refDisplay": "IV Reg. VI",
+      "column": "498d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "499a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Ps.105",
+      "refDisplay": "Psal. CV",
+      "column": "499a",
+      "chunk": 10
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "499b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II",
+      "column": "499c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Gal.6",
+      "refDisplay": "Gal. VI.",
+      "column": "499c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "500a",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Sam.4",
+      "refDisplay": "I Reg. IV",
+      "column": "500a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Luke.6",
+      "refDisplay": "Luc. VI.",
+      "column": "500a",
+      "chunk": 11
+    },
+    {
+      "refKey": "Eccl.4",
+      "refDisplay": "Eccles. IV",
+      "column": "500d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Matt.24",
+      "refDisplay": "Matth. XXIV",
+      "column": "501a",
+      "chunk": 11
+    },
+    {
+      "refKey": "1Sam.1",
+      "refDisplay": "I Reg. I.",
+      "column": "501b",
+      "chunk": 11
+    },
+    {
+      "refKey": "Sir.24",
+      "refDisplay": "Eccli. XXIV",
+      "column": "501b",
+      "chunk": 11
+    },
+    {
+      "refKey": "1Sam.21",
+      "refDisplay": "I Reg. XXI",
+      "column": "501d",
+      "chunk": 11
+    },
+    {
+      "refKey": "2Sam.13",
+      "refDisplay": "II Reg. XIII",
+      "column": "501d",
+      "chunk": 11
+    },
+    {
+      "refKey": "Song.3",
+      "refDisplay": "Cant. III",
+      "column": "503b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Song.3",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. III",
+      "antecedentColumn": "503b",
+      "ibidResolved": true,
+      "column": "503b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Song.3",
+      "refDisplay": "Cant. III",
+      "column": "503d",
+      "chunk": 12
+    },
+    {
+      "refKey": "Exod.3",
+      "refDisplay": "Exod. III",
+      "column": "505a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Exod.3",
+      "refDisplay": "ibid.",
+      "antecedent": "Exod. III",
+      "antecedentColumn": "505a",
+      "ibidResolved": true,
+      "column": "505a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Exod.3",
+      "refDisplay": "ibid.",
+      "antecedent": "Exod. III",
+      "antecedentColumn": "505a",
+      "ibidResolved": true,
+      "column": "505a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Deut.6",
+      "refDisplay": "Deut. VI",
+      "column": "505a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "505a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Sir.2",
+      "refDisplay": "Eccli. II",
+      "column": "506c",
+      "chunk": 13
+    },
+    {
+      "refKey": "Joel.2",
+      "refDisplay": "Joel, II",
+      "column": "507a",
+      "chunk": 13,
+      "inline": true
+    },
+    {
+      "refKey": "Rom.13",
+      "refDisplay": "Rom. XIII",
+      "column": "507b",
+      "chunk": 13
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "508c",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.18",
+      "refDisplay": "Psal. XVIII",
+      "column": "509c",
+      "chunk": 14
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "Psal. XXIV",
+      "column": "509c",
+      "chunk": 14
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "Psal. IV",
+      "column": "510b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Ps.76",
+      "refDisplay": "Psal. LXXVI",
+      "column": "510b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Wis.8",
+      "refDisplay": "Sap. VIII",
+      "column": "511a",
+      "chunk": 14
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "I Cor. I",
+      "column": "511b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "512d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Isa.21",
+      "refDisplay": "Isa. XXI",
+      "column": "513d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Matt.24",
+      "refDisplay": "Matth. XXIV",
+      "column": "514a",
+      "chunk": 16
+    },
+    {
+      "refKey": "Matt.4",
+      "refDisplay": "Matth. IV",
+      "column": "514c",
+      "chunk": 16
+    },
+    {
+      "refKey": "Ps.21",
+      "refDisplay": "Psal. XXI",
+      "column": "515d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II",
+      "column": "516a",
+      "chunk": 17
+    },
+    {
+      "refKey": "Rev.21",
+      "refDisplay": "Apoc. XXI",
+      "column": "516b",
+      "chunk": 17
+    },
+    {
+      "refKey": "Rom.13",
+      "refDisplay": "Rom. XIII",
+      "column": "516b",
+      "chunk": 17
+    },
+    {
+      "refKey": "2Cor.5",
+      "refDisplay": "II Cor. V",
+      "column": "516c",
+      "chunk": 17
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV",
+      "column": "516c",
+      "chunk": 17
+    },
+    {
+      "refKey": "Ps.95",
+      "refDisplay": "Psal. XCV",
+      "column": "517a",
+      "chunk": 17
+    },
+    {
+      "refKey": "Ps.60",
+      "refDisplay": "Psal. LX",
+      "column": "517b",
+      "chunk": 17
+    },
+    {
+      "refKey": "John.2",
+      "refDisplay": "Joan. II",
+      "column": "517b",
+      "chunk": 17
+    },
+    {
+      "refKey": "Ps.35",
+      "refDisplay": "Psal. XXXV",
+      "column": "518a",
+      "chunk": 17
+    },
+    {
+      "refKey": "Matt.26",
+      "refDisplay": "Matth. XXVI",
+      "column": "518d",
+      "chunk": 17
+    },
+    {
+      "refKey": "Matt.26",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. XXVI",
+      "antecedentColumn": "518d",
+      "ibidResolved": true,
+      "column": "518d",
+      "chunk": 17
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan V",
+      "column": "519c",
+      "chunk": 18
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "Matth. VI",
+      "column": "519d",
+      "chunk": 18
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "Gen. III",
+      "column": "520a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. III",
+      "antecedentColumn": "520a",
+      "ibidResolved": true,
+      "column": "520a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Gen.3",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. III",
+      "antecedentColumn": "520a",
+      "ibidResolved": true,
+      "column": "520a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Gen.6",
+      "refDisplay": "Gen. VI",
+      "column": "520b",
+      "chunk": 18
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "520d",
+      "chunk": 18
+    },
+    {
+      "refKey": "Gen.12",
+      "refDisplay": "Gen. XII",
+      "column": "521b",
+      "chunk": 19
+    },
+    {
+      "refKey": "2Cor.5",
+      "refDisplay": "II Cor. V",
+      "column": "521c",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.1",
+      "refDisplay": "Cant. I",
+      "column": "521c",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Cant. I",
+      "antecedentColumn": "521c",
+      "ibidResolved": true,
+      "column": "521d",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.1",
+      "refDisplay": "Cant. I",
+      "column": "522a",
+      "chunk": 19
+    },
+    {
+      "refKey": "1John.2",
+      "refDisplay": "I Joan. II",
+      "column": "522b",
+      "chunk": 19
+    },
+    {
+      "refKey": "Song.6",
+      "refDisplay": "Cant. VI",
+      "column": "522b",
+      "chunk": 19
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "523a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Mic.7",
+      "refDisplay": "Mich. VII",
+      "column": "523b",
+      "chunk": 19
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan X",
+      "column": "523c",
+      "chunk": 19
+    },
+    {
+      "refKey": "Ps.49",
+      "refDisplay": "Psal. XLIX",
+      "column": "524a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philip. II",
+      "column": "524a",
+      "chunk": 20
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "ibid.",
+      "antecedent": "Philip. II",
+      "antecedentColumn": "524a",
+      "ibidResolved": true,
+      "column": "524a",
+      "chunk": 20
+    },
+    {
+      "refKey": "Judg.1",
+      "refDisplay": "Judic. I",
+      "column": "524a",
+      "chunk": 20
+    },
+    {
+      "refKey": "Acts.1",
+      "refDisplay": "Act. I",
+      "column": "524b",
+      "chunk": 20
+    },
+    {
+      "refKey": "Ps.113",
+      "refDisplay": "Psal. CXIII",
+      "column": "524c",
+      "chunk": 20
+    },
+    {
+      "refKey": "Exod.5",
+      "refDisplay": "Exod. V",
+      "column": "525a",
+      "chunk": 20
+    },
+    {
+      "refKey": "John.20",
+      "refDisplay": "Joan. XX",
+      "column": "525c",
+      "chunk": 20
+    },
+    {
+      "refKey": "Rom.12",
+      "refDisplay": "Rom. XII",
+      "column": "525d",
+      "chunk": 20
+    },
+    {
+      "refKey": "John.20",
+      "refDisplay": "Joan. XX",
+      "column": "527a",
+      "chunk": 21
+    },
+    {
+      "refKey": "John.21",
+      "refDisplay": "Joan. XXI",
+      "column": "528a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "Matth. XX.",
+      "column": "528c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "Ibid.",
+      "antecedent": "Matth. XX.",
+      "antecedentColumn": "528c",
+      "ibidResolved": true,
+      "column": "528c",
+      "chunk": 21
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. XX.",
+      "antecedentColumn": "528c",
+      "ibidResolved": true,
+      "column": "528d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Matt.20",
+      "refDisplay": "Ibid.",
+      "antecedent": "Matth. XX.",
+      "antecedentColumn": "528c",
+      "ibidResolved": true,
+      "column": "528d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Mic.6",
+      "refDisplay": "Mich. VI",
+      "column": "529a",
+      "chunk": 22
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "529b",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.145",
+      "refDisplay": "Psal. CXLV",
+      "column": "529d",
+      "chunk": 22
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "530a",
+      "chunk": 22
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "530a",
+      "chunk": 22
+    },
+    {
+      "refKey": "Mic.6",
+      "refDisplay": "Mich. VI.",
+      "column": "530d",
+      "chunk": 22
+    },
+    {
+      "refKey": "Ps.115",
+      "refDisplay": "Psal. CXV.",
+      "column": "531a",
+      "chunk": 22
+    },
+    {
+      "refKey": "Mic.6",
+      "refDisplay": "Mich. VI",
+      "column": "531a",
+      "chunk": 22
+    },
+    {
+      "refKey": "Luke.24",
+      "refDisplay": "Luc. XXIV",
+      "column": "532b",
+      "chunk": 23
+    },
+    {
+      "refKey": "Isa.53",
+      "refDisplay": "Isa. LIII",
+      "column": "532d",
+      "chunk": 23
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "533b",
+      "chunk": 23
+    },
+    {
+      "refKey": "Wis.1",
+      "refDisplay": "Sap. I",
+      "column": "533c",
+      "chunk": 24
+    },
+    {
+      "refKey": "John.19",
+      "refDisplay": "Joan. XIX",
+      "column": "533d",
+      "chunk": 24
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "534c",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Cor.3",
+      "refDisplay": "I Cor. III",
+      "column": "534d",
+      "chunk": 24
+    },
+    {
+      "refKey": "1Cor.3",
+      "refDisplay": "ibid.",
+      "antecedent": "I Cor. III",
+      "antecedentColumn": "534d",
+      "ibidResolved": true,
+      "column": "534d",
+      "chunk": 24
+    },
+    {
+      "refKey": "1John.2",
+      "refDisplay": "I Joan. II",
+      "column": "535a",
+      "chunk": 24
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "535a",
+      "chunk": 24
+    },
+    {
+      "refKey": "Matt.3",
+      "refDisplay": "Matth. III",
+      "column": "536a",
+      "chunk": 24
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan VIII",
+      "column": "536b",
+      "chunk": 24
+    },
+    {
+      "refKey": "Mark.5",
+      "refDisplay": "Marc. V",
+      "column": "536b",
+      "chunk": 24
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "536b",
+      "chunk": 24
+    },
+    {
+      "refKey": "Job.31",
+      "refDisplay": "Job XXXI",
+      "column": "537a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "537a",
+      "chunk": 25
+    },
+    {
+      "refKey": "John.3",
+      "refDisplay": "Joan. III",
+      "column": "537a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "537a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Sir.31",
+      "refDisplay": "Eccli. XXXI",
+      "column": "537c",
+      "chunk": 25
+    },
+    {
+      "refKey": "Exod.12",
+      "refDisplay": "Exod. XII",
+      "column": "537d",
+      "chunk": 25
+    },
+    {
+      "refKey": "Luke.24",
+      "refDisplay": "Luc. XXIV",
+      "column": "537d",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "III Reg. XIX",
+      "column": "538a",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "Ibid.",
+      "antecedent": "III Reg. XIX",
+      "antecedentColumn": "538a",
+      "ibidResolved": true,
+      "column": "538a",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "ibid.",
+      "antecedent": "III Reg. XIX",
+      "antecedentColumn": "538a",
+      "ibidResolved": true,
+      "column": "538b",
+      "chunk": 25
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "ibid.",
+      "antecedent": "III Reg. XIX",
+      "antecedentColumn": "538a",
+      "ibidResolved": true,
+      "column": "538c",
+      "chunk": 25
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "539a",
+      "chunk": 25
+    },
+    {
+      "refKey": "Matt.3",
+      "refDisplay": "Matth. III",
+      "column": "539b",
+      "chunk": 25
+    },
+    {
+      "refKey": "Matt.11",
+      "refDisplay": "Matth. XI",
+      "column": "539b",
+      "chunk": 25
+    },
+    {
+      "refKey": "Matt.11",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. XI",
+      "antecedentColumn": "539b",
+      "ibidResolved": true,
+      "column": "539b",
+      "chunk": 25
+    },
+    {
+      "refKey": "Song.3",
+      "refDisplay": "Cant. III.",
+      "column": "539c",
+      "chunk": 26
+    },
+    {
+      "refKey": "Job.39",
+      "refDisplay": "Job XXXIX",
+      "column": "540a",
+      "chunk": 26,
+      "inline": true
+    },
+    {
+      "refKey": "Rom.10",
+      "refDisplay": "Rom. X",
+      "column": "541d",
+      "chunk": 27
+    },
+    {
+      "refKey": "1Pet.2",
+      "refDisplay": "I Petr. II",
+      "column": "542c",
+      "chunk": 27
+    },
+    {
+      "refKey": "Luke.22",
+      "refDisplay": "Luc. XXII",
+      "column": "542d",
+      "chunk": 27
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "543a",
+      "chunk": 27
+    },
+    {
+      "refKey": "Amos.4",
+      "refDisplay": "Amos. IV",
+      "column": "543b",
+      "chunk": 27
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "543b",
+      "chunk": 27
+    },
+    {
+      "refKey": "Song.3",
+      "refDisplay": "Cant. III",
+      "column": "543b",
+      "chunk": 27
+    },
+    {
+      "refKey": "Wis.10",
+      "refDisplay": "Sap. X",
+      "column": "544a",
+      "chunk": 27
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "544c",
+      "chunk": 28
+    },
+    {
+      "refKey": "John.18",
+      "refDisplay": "Joan. XVIII.",
+      "column": "548a",
+      "chunk": 29
+    },
+    {
+      "refKey": "Matt.14",
+      "refDisplay": "Matth. XIV; Marc. XIII",
+      "column": "549b",
+      "chunk": 29
+    },
+    {
+      "refKey": "Mark.13",
+      "refDisplay": "Matth. XIV; Marc. XIII",
+      "column": "549b",
+      "chunk": 29
+    },
+    {
+      "refKey": "1Cor.12",
+      "refDisplay": "I Cor. XII",
+      "column": "549b",
+      "chunk": 29
+    },
+    {
+      "refKey": "Ezek.1",
+      "refDisplay": "Ezech. I",
+      "column": "549b",
+      "chunk": 29
+    },
+    {
+      "refKey": "Song.1",
+      "refDisplay": "Cant. I",
+      "column": "549b",
+      "chunk": 29
+    },
+    {
+      "refKey": "Matt.11",
+      "refDisplay": "Matth. XI",
+      "column": "549c",
+      "chunk": 29
+    },
+    {
+      "refKey": "Eccl.11",
+      "refDisplay": "Eccle. XI",
+      "column": "550c",
+      "chunk": 29
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "Psal. XXXI",
+      "column": "551b",
+      "chunk": 30
+    },
+    {
+      "refKey": "Exod.3",
+      "refDisplay": "Exod. III",
+      "column": "551d",
+      "chunk": 30
+    },
+    {
+      "refKey": "Jer.17",
+      "refDisplay": "Jerem. XVII",
+      "column": "552b",
+      "chunk": 30
+    },
+    {
+      "refKey": "Jer.17",
+      "refDisplay": "ibid.",
+      "antecedent": "Jerem. XVII",
+      "antecedentColumn": "552b",
+      "ibidResolved": true,
+      "column": "552b",
+      "chunk": 30
+    },
+    {
+      "refKey": "Ps.51",
+      "refDisplay": "Psal. LI",
+      "column": "552b",
+      "chunk": 30
+    },
+    {
+      "refKey": "John.9",
+      "refDisplay": "Joan. IX",
+      "column": "554c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Job.17",
+      "refDisplay": "Job XVII.",
+      "column": "554c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Luke.11",
+      "refDisplay": "Luc. XI",
+      "column": "555a",
+      "chunk": 31
+    },
+    {
+      "refKey": "1Cor.7",
+      "refDisplay": "I Cor. VII",
+      "column": "555c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Luke.4",
+      "refDisplay": "Luc. IV",
+      "column": "555c",
+      "chunk": 31
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "555c",
+      "chunk": 31
+    },
+    {
+      "refKey": "Luke.22",
+      "refDisplay": "Luc. XXII",
+      "column": "556b",
+      "chunk": 31
+    },
+    {
+      "refKey": "John.21",
+      "refDisplay": "Joan. XXI",
+      "column": "556b",
+      "chunk": 31
+    },
+    {
+      "refKey": "Sir.42",
+      "refDisplay": "Eccli. XLII",
+      "column": "556b",
+      "chunk": 32
+    },
+    {
+      "refKey": "1Cor.11",
+      "refDisplay": "I Cor. XI; Ephes. V",
+      "column": "556d",
+      "chunk": 32
+    },
+    {
+      "refKey": "Eph.5",
+      "refDisplay": "I Cor. XI; Ephes. V",
+      "column": "556d",
+      "chunk": 32
+    },
+    {
+      "refKey": "Prov.7",
+      "refDisplay": "Prov. VII",
+      "column": "557a",
+      "chunk": 32
+    },
+    {
+      "refKey": "Prov.31",
+      "refDisplay": "Prov. XXXI",
+      "column": "557b",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ps.2",
+      "refDisplay": "Psal. II",
+      "column": "558a",
+      "chunk": 32
+    },
+    {
+      "refKey": "Gen.9",
+      "refDisplay": "Gen. IX",
+      "column": "558b",
+      "chunk": 32
+    },
+    {
+      "refKey": "Exod.12",
+      "refDisplay": "Exod. XII",
+      "column": "558b",
+      "chunk": 32
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "558b",
+      "chunk": 32
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "558c",
+      "chunk": 32
+    },
+    {
+      "refKey": "Ps.104",
+      "refDisplay": "Psal. CIV.",
+      "column": "560b",
+      "chunk": 33
+    },
+    {
+      "refKey": "Rev.22",
+      "refDisplay": "Apoc. XXII",
+      "column": "560c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Gal.5",
+      "refDisplay": "Gal. V",
+      "column": "560c",
+      "chunk": 33
+    },
+    {
+      "refKey": "Gal.6",
+      "refDisplay": "Gal. VI",
+      "column": "560d",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ps.50",
+      "refDisplay": "Psal. L",
+      "column": "561a",
+      "chunk": 33
+    },
+    {
+      "refKey": "Ps.50",
+      "refDisplay": "Ibid.",
+      "antecedent": "Psal. L",
+      "antecedentColumn": "561a",
+      "ibidResolved": true,
+      "column": "561a",
+      "chunk": 33
+    },
+    {
+      "refKey": "Rom.2",
+      "refDisplay": "Rom. II",
+      "column": "561b",
+      "chunk": 33
+    },
+    {
+      "refKey": "Eph.2",
+      "refDisplay": "Ephes. II",
+      "column": "561b",
+      "chunk": 33
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "561c",
+      "chunk": 34
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "561c",
+      "chunk": 34
+    },
+    {
+      "refKey": "Matt.16",
+      "refDisplay": "Matth. XVI",
+      "column": "562b",
+      "chunk": 34
+    },
+    {
+      "refKey": "Matt.16",
+      "refDisplay": "ibid.",
+      "antecedent": "Matth. XVI",
+      "antecedentColumn": "562b",
+      "ibidResolved": true,
+      "column": "562b",
+      "chunk": 34
+    },
+    {
+      "refKey": "Rom.14",
+      "refDisplay": "Rom. XIV",
+      "column": "562c",
+      "chunk": 34
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "562d",
+      "chunk": 34
+    },
+    {
+      "refKey": "John.12",
+      "refDisplay": "Joan. XII",
+      "column": "563a",
+      "chunk": 34
+    },
+    {
+      "refKey": "Matt.6",
+      "refDisplay": "Matth. VI",
+      "column": "563b",
+      "chunk": 34
+    },
+    {
+      "refKey": "Luke.18",
+      "refDisplay": "Luc. XVIII",
+      "column": "565d",
+      "chunk": 36
+    },
+    {
+      "refKey": "Ps.64",
+      "refDisplay": "Psal. LXIV",
+      "column": "566d",
+      "chunk": 36
+    },
+    {
+      "refKey": "Num.22",
+      "refDisplay": "Num. XXII",
+      "column": "567a",
+      "chunk": 36
+    },
+    {
+      "refKey": "Deut.4",
+      "refDisplay": "Deut. IV",
+      "column": "569a",
+      "chunk": 37
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II",
+      "column": "569b",
+      "chunk": 37
+    },
+    {
+      "refKey": "Job.40",
+      "refDisplay": "Job. XL",
+      "column": "569b",
+      "chunk": 37
+    },
+    {
+      "refKey": "1Tim.6",
+      "refDisplay": "I Tim. VI",
+      "column": "571a",
+      "chunk": 38
+    },
+    {
+      "refKey": "Luke.12",
+      "refDisplay": "Luc. XII",
+      "column": "571a",
+      "chunk": 38
+    },
+    {
+      "refKey": "Mic.9",
+      "refDisplay": "Mich. IX",
+      "column": "571a",
+      "chunk": 38
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "572b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Isa.22",
+      "refDisplay": "Isa. XXII",
+      "column": "572b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Mark.9",
+      "refDisplay": "Marc. IX",
+      "column": "572c",
+      "chunk": 39
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "573b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Isa.22",
+      "refDisplay": "Isa. XXII",
+      "column": "573b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Isa.22",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. XXII",
+      "antecedentColumn": "573b",
+      "ibidResolved": true,
+      "column": "573c",
+      "chunk": 39
+    },
+    {
+      "refKey": "Isa.22",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. XXII",
+      "antecedentColumn": "573b",
+      "ibidResolved": true,
+      "column": "573c",
+      "chunk": 39
+    },
+    {
+      "refKey": "Isa.22",
+      "refDisplay": "ibid.",
+      "antecedent": "Isa. XXII",
+      "antecedentColumn": "573b",
+      "ibidResolved": true,
+      "column": "573d",
+      "chunk": 39
+    },
+    {
+      "refKey": "Ps.105",
+      "refDisplay": "Psal. CV",
+      "column": "574b",
+      "chunk": 39
+    },
+    {
+      "refKey": "Judg.20",
+      "refDisplay": "Judic. XX",
+      "column": "574c",
+      "chunk": 39
+    },
+    {
+      "refKey": "Rev.14",
+      "refDisplay": "Apoc. XIV",
+      "column": "576d",
+      "chunk": 40
+    },
+    {
+      "refKey": "2Sam.12",
+      "refDisplay": "II Reg. XII",
+      "column": "577c",
+      "chunk": 41
+    },
+    {
+      "refKey": "John.11",
+      "refDisplay": "Joan. XI.",
+      "column": "578b",
+      "chunk": 41
+    },
+    {
+      "refKey": "Ps.101",
+      "refDisplay": "Psal. CI",
+      "column": "578d",
+      "chunk": 41
+    },
+    {
+      "refKey": "2Cor.5",
+      "refDisplay": "II Cor. V",
+      "column": "579a",
+      "chunk": 41
+    },
+    {
+      "refKey": "Rom.6",
+      "refDisplay": "Rom. VI",
+      "column": "579a",
+      "chunk": 41
+    },
+    {
+      "refKey": "Judg.7",
+      "refDisplay": "Judic. VII",
+      "column": "579a",
+      "chunk": 41
+    },
+    {
+      "refKey": "Rom.2",
+      "refDisplay": "Rom. II",
+      "column": "579c",
+      "chunk": 41
+    },
+    {
+      "refKey": "Rom.2",
+      "refDisplay": "ibid.",
+      "antecedent": "Rom. II",
+      "antecedentColumn": "579c",
+      "ibidResolved": true,
+      "column": "579c",
+      "chunk": 41
+    },
+    {
+      "refKey": "Gen.14",
+      "refDisplay": "Gen. XIV",
+      "column": "579c",
+      "chunk": 41
+    },
+    {
+      "refKey": "Luke.15",
+      "refDisplay": "Luc. XV",
+      "column": "579d",
+      "chunk": 41
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "I Cor. I",
+      "column": "580a",
+      "chunk": 41
+    },
+    {
+      "refKey": "Matt.15",
+      "refDisplay": "Matth. XV",
+      "column": "580a",
+      "chunk": 41
+    },
+    {
+      "refKey": "Judg.8",
+      "refDisplay": "Judic. VIII",
+      "column": "580a",
+      "chunk": 42
+    },
+    {
+      "refKey": "Prov.15",
+      "refDisplay": "Prov. XV",
+      "column": "581a",
+      "chunk": 42
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "581b",
+      "chunk": 42
+    },
+    {
+      "refKey": "Luke.10",
+      "refDisplay": "Luc. X.",
+      "column": "584a",
+      "chunk": 43
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "584c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Prov.15",
+      "refDisplay": "Prov. XV",
+      "column": "584c",
+      "chunk": 43
+    },
+    {
+      "refKey": "Ps.103",
+      "refDisplay": "Psal. CIII.",
+      "column": "584d",
+      "chunk": 43
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I.",
+      "column": "584d",
+      "chunk": 43
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Jac. I.",
+      "antecedentColumn": "584d",
+      "ibidResolved": true,
+      "column": "584d",
+      "chunk": 43
+    },
+    {
+      "refKey": "Prov.8",
+      "refDisplay": "Prov. VIII",
+      "column": "585a",
+      "chunk": 43
+    },
+    {
+      "refKey": "Ps.147",
+      "refDisplay": "Psal. CXLVII",
+      "column": "585c",
+      "chunk": 44
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "I Cor. I",
+      "column": "586a",
+      "chunk": 44
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "I Cor. I",
+      "column": "586d",
+      "chunk": 44
+    },
+    {
+      "refKey": "Ps.50",
+      "refDisplay": "Psal. L",
+      "column": "587b",
+      "chunk": 45
+    },
+    {
+      "refKey": "Acts.20",
+      "refDisplay": "Act. XX",
+      "column": "588a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "Psal. I",
+      "column": "589a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "Psal. I",
+      "column": "590a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "Psal. I",
+      "column": "590a",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.2",
+      "refDisplay": "Psal. II",
+      "column": "590b",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "Psal. IV",
+      "column": "590c",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. IV",
+      "antecedentColumn": "590c",
+      "ibidResolved": true,
+      "column": "590c",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.5",
+      "refDisplay": "Psal. V",
+      "column": "590c",
+      "chunk": 45
+    },
+    {
+      "refKey": "Ps.5",
+      "refDisplay": "Psal. V",
+      "column": "590d",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.49",
+      "refDisplay": "Psal. XLIX",
+      "column": "591a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.9",
+      "refDisplay": "Psal. IX",
+      "column": "591a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Isa.9",
+      "refDisplay": "Isa. IX.",
+      "column": "592a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II",
+      "column": "592b",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.9",
+      "refDisplay": "Psal. IX",
+      "column": "592d",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.9",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. IX",
+      "antecedentColumn": "592d",
+      "ibidResolved": true,
+      "column": "593a",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "593b",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.26",
+      "refDisplay": "Psal. XXVI",
+      "column": "593b",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.101",
+      "refDisplay": "Psal. CI",
+      "column": "593b",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.76",
+      "refDisplay": "Psal. LXXVI",
+      "column": "593b",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.11",
+      "refDisplay": "Psal. XI",
+      "column": "593c",
+      "chunk": 46
+    },
+    {
+      "refKey": "Ps.1",
+      "refDisplay": "Psal. I",
+      "column": "593d",
+      "chunk": 47
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "593d",
+      "chunk": 47
+    },
+    {
+      "refKey": "Eccl.7",
+      "refDisplay": "Eccle. VII",
+      "column": "593d",
+      "chunk": 47
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "594c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Ps.13",
+      "refDisplay": "Psal. XIII",
+      "column": "594d",
+      "chunk": 47
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "595b",
+      "chunk": 47,
+      "inline": true
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "595c",
+      "chunk": 47
+    },
+    {
+      "refKey": "Sir.2",
+      "refDisplay": "Eccli. II",
+      "column": "595d",
+      "chunk": 47
+    },
+    {
+      "refKey": "2Sam.4",
+      "refDisplay": "II Reg. IV",
+      "column": "596a",
+      "chunk": 47
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "596a",
+      "chunk": 48
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "596b",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "597b",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XV",
+      "antecedentColumn": "597b",
+      "ibidResolved": true,
+      "column": "597b",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.5",
+      "refDisplay": "Psal. V",
+      "column": "597c",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "597c",
+      "chunk": 48,
+      "inline": true
+    },
+    {
+      "refKey": "Ps.108",
+      "refDisplay": "Psal. CVIII",
+      "column": "597d",
+      "chunk": 48
+    },
+    {
+      "refKey": "Lam.1",
+      "refDisplay": "Thren. I",
+      "column": "598a",
+      "chunk": 48
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "598a",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "598a",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.15",
+      "refDisplay": "Psal. XV",
+      "column": "598b",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "598b",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "598d",
+      "chunk": 48
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "599a",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "599c",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "599d",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "600b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "600c",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "600c",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.16",
+      "refDisplay": "Psal. XVI",
+      "column": "601a",
+      "chunk": 49
+    },
+    {
+      "refKey": "Hos.13",
+      "refDisplay": "Ose. XIII",
+      "column": "601a",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "601b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "601d",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "602a",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "602b",
+      "chunk": 49
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "602b",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XVII",
+      "antecedentColumn": "602b",
+      "ibidResolved": true,
+      "column": "603c",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "603c",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.17",
+      "refDisplay": "Psal. XVII",
+      "column": "604a",
+      "chunk": 50
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "Psal. XXIV",
+      "column": "604d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "605a",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "605b",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "605c",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "605c",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "605d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "605d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "605d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "605d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXIV",
+      "antecedentColumn": "604d",
+      "ibidResolved": true,
+      "column": "606b",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.25",
+      "refDisplay": "Psal. XXV",
+      "column": "606b",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.25",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXV",
+      "antecedentColumn": "606b",
+      "ibidResolved": true,
+      "column": "606d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.25",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXV",
+      "antecedentColumn": "606b",
+      "ibidResolved": true,
+      "column": "606d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.26",
+      "refDisplay": "Psal. XXVI",
+      "column": "607a",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.26",
+      "refDisplay": "Psal. XXVI",
+      "column": "607a",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.30",
+      "refDisplay": "Psal. XXX",
+      "column": "607b",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.30",
+      "refDisplay": "Psal. XXX",
+      "column": "607c",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.32",
+      "refDisplay": "Psal. XXXII",
+      "column": "607d",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.34",
+      "refDisplay": "Psal. XXXIV",
+      "column": "608a",
+      "chunk": 51
+    },
+    {
+      "refKey": "Ps.34",
+      "refDisplay": "Psal. XXXIV",
+      "column": "608b",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.34",
+      "refDisplay": "Psal. XXXIV",
+      "column": "608c",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.34",
+      "refDisplay": "Psal. XXXIV",
+      "column": "609a",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.34",
+      "refDisplay": "Psal. XXXIV",
+      "column": "609b",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.126",
+      "refDisplay": "Psal. CXXVI",
+      "column": "609c",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.126",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. CXXVI",
+      "antecedentColumn": "609c",
+      "ibidResolved": true,
+      "column": "609c",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.34",
+      "refDisplay": "Psal. XXXIV",
+      "column": "609c",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "609d",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.39",
+      "refDisplay": "Psal. XXXIX",
+      "column": "610a",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.39",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. XXXIX",
+      "antecedentColumn": "610a",
+      "ibidResolved": true,
+      "column": "610b",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "Psal. XXIV",
+      "column": "610c",
+      "chunk": 52
+    },
+    {
+      "refKey": "Ps.37",
+      "refDisplay": "Psal. XXXVII",
+      "column": "610c",
+      "chunk": 53
+    },
+    {
+      "refKey": "1Cor.4",
+      "refDisplay": "I Cor. IV",
+      "column": "611b",
+      "chunk": 53
+    },
+    {
+      "refKey": "Sir.11",
+      "refDisplay": "Eccli. XI.",
+      "column": "612a",
+      "chunk": 53
+    },
+    {
+      "refKey": "Deut.32",
+      "refDisplay": "Deut. XXXII.",
+      "column": "612b",
+      "chunk": 53
+    },
+    {
+      "refKey": "Ps.43",
+      "refDisplay": "Psal. XLIII",
+      "column": "612d",
+      "chunk": 53
+    },
+    {
+      "refKey": "Ps.38",
+      "refDisplay": "Psal. XXXVIII",
+      "column": "613a",
+      "chunk": 53
+    },
+    {
+      "refKey": "Ps.38",
+      "refDisplay": "Psal. XXXVIII",
+      "column": "613b",
+      "chunk": 53
+    },
+    {
+      "refKey": "Ps.39",
+      "refDisplay": "Psal. XXXIX",
+      "column": "613c",
+      "chunk": 54
+    },
+    {
+      "refKey": "Ps.40",
+      "refDisplay": "Psal. XL",
+      "column": "613d",
+      "chunk": 54
+    },
+    {
+      "refKey": "Ps.41",
+      "refDisplay": "Psal. XLI",
+      "column": "614c",
+      "chunk": 55
+    },
+    {
+      "refKey": "Ps.62",
+      "refDisplay": "Psal. LXII",
+      "column": "618d",
+      "chunk": 56
+    },
+    {
+      "refKey": "Ps.43",
+      "refDisplay": "Psal. XLIII",
+      "column": "619c",
+      "chunk": 56
+    },
+    {
+      "refKey": "Ps.63",
+      "refDisplay": "Psal. LXIII",
+      "column": "619d",
+      "chunk": 56
+    },
+    {
+      "refKey": "Ps.64",
+      "refDisplay": "Psal. LXIV",
+      "column": "619d",
+      "chunk": 56
+    },
+    {
+      "refKey": "Ps.45",
+      "refDisplay": "Psal. XLV",
+      "column": "620a",
+      "chunk": 56
+    },
+    {
+      "refKey": "Ps.45",
+      "refDisplay": "Psal. XLV",
+      "column": "620b",
+      "chunk": 57
+    },
+    {
+      "refKey": "Hab.1",
+      "refDisplay": "Habac. I",
+      "column": "620c",
+      "chunk": 57
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "620d",
+      "chunk": 57
+    },
+    {
+      "refKey": "Isa.9",
+      "refDisplay": "Isai. IX",
+      "column": "620d",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.50",
+      "refDisplay": "Psal. L",
+      "column": "621a",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.142",
+      "refDisplay": "Psal. CXLII",
+      "column": "621b",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.131",
+      "refDisplay": "Psal. CXXXI",
+      "column": "621c",
+      "chunk": 57
+    },
+    {
+      "refKey": "Luke.15",
+      "refDisplay": "Luc. XV",
+      "column": "622a",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "Psal. LXVII",
+      "column": "622c",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.72",
+      "refDisplay": "Psal. LXXII",
+      "column": "622c",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.12",
+      "refDisplay": "Psal. XII.",
+      "column": "622d",
+      "chunk": 57
+    },
+    {
+      "refKey": "Eccl.2",
+      "refDisplay": "Eccle. II.",
+      "column": "622d",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.76",
+      "refDisplay": "Psal. LXXVI",
+      "column": "623a",
+      "chunk": 57
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV",
+      "column": "623b",
+      "chunk": 58
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV",
+      "column": "623c",
+      "chunk": 58
+    },
+    {
+      "refKey": "Ps.26",
+      "refDisplay": "Psal. XXVI",
+      "column": "624a",
+      "chunk": 58
+    },
+    {
+      "refKey": "Ps.24",
+      "refDisplay": "Psal. XXIV",
+      "column": "624d",
+      "chunk": 58
+    },
+    {
+      "refKey": "Ps.73",
+      "refDisplay": "Psal. LXXIII",
+      "column": "624d",
+      "chunk": 58
+    },
+    {
+      "refKey": "Ps.88",
+      "refDisplay": "Psal. LXXXVIII",
+      "column": "625b",
+      "chunk": 58
+    },
+    {
+      "refKey": "Ps.91",
+      "refDisplay": "Psal. XCI",
+      "column": "626a",
+      "chunk": 59
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "626b",
+      "chunk": 59
+    },
+    {
+      "refKey": "John.12",
+      "refDisplay": "Joan. XII",
+      "column": "626b",
+      "chunk": 59
+    },
+    {
+      "refKey": "1Cor.9",
+      "refDisplay": "I Cor. IX",
+      "column": "626b",
+      "chunk": 59
+    },
+    {
+      "refKey": "1Cor.9",
+      "refDisplay": "ibid.",
+      "antecedent": "I Cor. IX",
+      "antecedentColumn": "626b",
+      "ibidResolved": true,
+      "column": "626b",
+      "chunk": 59
+    },
+    {
+      "refKey": "Ps.91",
+      "refDisplay": "Psal. XCI",
+      "column": "626c",
+      "chunk": 59
+    },
+    {
+      "refKey": "Ps.111",
+      "refDisplay": "Psal. CXI",
+      "column": "627a",
+      "chunk": 59
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "627b",
+      "chunk": 59
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "628a",
+      "chunk": 59
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII.",
+      "column": "628b",
+      "chunk": 59
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "628c",
+      "chunk": 59
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "628d",
+      "chunk": 59
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "629a",
+      "chunk": 60
+    },
+    {
+      "refKey": "Ps.137",
+      "refDisplay": "Psal. CXXXVII",
+      "column": "629c",
+      "chunk": 60
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "629d",
+      "chunk": 60
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "630a",
+      "chunk": 60
+    },
+    {
+      "refKey": "Rom.2",
+      "refDisplay": "Rom. II",
+      "column": "630a",
+      "chunk": 60
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "630b",
+      "chunk": 60
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "630d",
+      "chunk": 60
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "631a",
+      "chunk": 60
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "631b",
+      "chunk": 61
+    },
+    {
+      "refKey": "Matt.4",
+      "refDisplay": "Matth. IV",
+      "column": "631b",
+      "chunk": 61
+    },
+    {
+      "refKey": "Rev.10",
+      "refDisplay": "Apoc. X",
+      "column": "632c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "632c",
+      "chunk": 61
+    },
+    {
+      "refKey": "Ps.132",
+      "refDisplay": "Psal. CXXXII",
+      "column": "632d",
+      "chunk": 61
+    },
+    {
+      "refKey": "Ps.132",
+      "refDisplay": "Psal. CXXXII",
+      "column": "632d",
+      "chunk": 61
+    },
+    {
+      "refKey": "1Sam.2",
+      "refDisplay": "I Reg. II",
+      "column": "634a",
+      "chunk": 61
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS. ELUCIDATIONES VARIAE IN SCRIPTURAM MORALITER. Quae miscellanea dicuntur, quod mistim et confuse procedunt; alii enim ista ab ipso Hugone collecta censent, ut ea, ubi commodum viderit, ad institutum suum applicet; alii non ab Hugone, sed ex operibus Hugonis, ut sententiarum flosculos excerpta existimant, eo quod plurima ejus scriptis inserta deprehenderunt: quae si impressa invenero, titulum duntaxat et locum signavero.",
+      "column": "469c",
+      "chunk": 0,
+      "en": "BOOK ONE. VARIOUS ELUCIDATIONS ON SCRIPTURE, MORALLY. These are called a miscellany, because they go forward mixedly and confusedly; for some hold that these things were collected by Hugh himself, that he might apply them to his purpose where he saw it convenient; others suppose that they were excerpted, as little flowers of sayings, not by Hugh, but from the works of Hugh, because they have found very many of them inserted in his writings: if I find any of these printed, I will mark only the title and the place."
+    },
+    {
+      "la": "TITULUS I. De eo quod spiritualis dijudicat omnia, et de judicio veri et boni.",
+      "column": "469c",
+      "chunk": 0,
+      "en": "TITLE I. That the spiritual man judges all things, and on the judgment of the true and the good."
+    },
+    {
+      "la": "TIT. II. De cibo Emmanuelis, de quo scriptum est: « Butyrum et mel comedet, » etc.",
+      "column": "477b",
+      "chunk": 3,
+      "en": "TITLE II. On the food of Emmanuel, of whom it is written: « He will eat butter and honey, » etc."
+    },
+    {
+      "la": "TIT. III. Apologus probans omne cor pronum esse ad commendationem sui et suorum.",
+      "column": "481b",
+      "chunk": 4,
+      "en": "TITLE III. A fable proving that every heart is prone to the commendation of itself and its own."
+    },
+    {
+      "la": "TIT. IV. De stulto qui ut « luna mutatur, » et de justo qui « vir unus » est.",
+      "column": "481c",
+      "chunk": 4,
+      "en": "TITLE IV. On the fool who as « the moon is changed, » and on the just man who is « one man. »"
+    },
+    {
+      "la": "TIT. V. Quod in sensu bonum hominis non est.",
+      "column": "481d",
+      "chunk": 4,
+      "en": "TITLE V. That the good of man is not in sense."
+    },
+    {
+      "la": "TIT. VI. De triplici pace.",
+      "column": "482a",
+      "chunk": 5,
+      "en": "TITLE VI. On threefold peace."
+    },
+    {
+      "la": "TIT. VII. De dignitate et libertate rationalis creaturae.",
+      "column": "482d",
+      "chunk": 5,
+      "en": "TITLE VII. On the dignity and liberty of the rational creature."
+    },
+    {
+      "la": "TIT. VIII. De triplici exercitatione, et quibus activa et contemplativa vitae figurantur nominibus.",
+      "column": "483a",
+      "chunk": 5,
+      "en": "TITLE VIII. On threefold exercise, and by what names the active and the contemplative life are figured."
+    },
+    {
+      "la": "TIT. IX. Quod elementum duobus modis dicitur.",
+      "column": "483c",
+      "chunk": 5,
+      "en": "TITLE IX. That element is said in two manners."
+    },
+    {
+      "la": "TIT. X. De trinitate universitatis.",
+      "column": "483c",
+      "chunk": 5,
+      "en": "TITLE X. On the trinity of the universe."
+    },
+    {
+      "la": "TIT. XI. Quod in originali peccato vitia tria, inobedientiae duae et peccatum unum fuerunt.",
+      "column": "483d",
+      "chunk": 5,
+      "en": "TITLE XI. That in the original sin there were three vices, two disobediences and one sin."
+    },
+    {
+      "la": "TIT. XII. Quod Christus et sapientia a diversis variis quaeruntur modis.",
+      "column": "484a",
+      "chunk": 5,
+      "en": "TITLE XII. That Christ and wisdom are sought by diverse men in various manners."
+    },
+    {
+      "la": "TIT. XIII. Quod Deus in Scriptura homini foris loquitur per praeceptiones, prohibitiones, promissiones et minationes.",
+      "column": "484c",
+      "chunk": 5,
+      "en": "TITLE XIII. That God in Scripture speaks to man outwardly through precepts, prohibitions, promises and menaces."
+    },
+    {
+      "la": "TIT. XIV. Quod Deus cum homine sit quatuor modis.",
+      "column": "485a",
+      "chunk": 5,
+      "en": "TITLE XIV. That God is with man in four manners."
+    },
+    {
+      "la": "TIT. XV. De progressionibus cognitionis.",
+      "column": "485b",
+      "chunk": 6,
+      "en": "TITLE XV. On the progressions of cognition."
+    },
+    {
+      "la": "TIT. XVI. Quod animus quatuor modis agenda tractat.",
+      "column": "485c",
+      "chunk": 6,
+      "en": "TITLE XVI. That the spirit deals with things to be done in four manners."
+    },
+    {
+      "la": "TIT. XVII. De dissimili operatione Dei.",
+      "column": "485c",
+      "chunk": 6,
+      "en": "TITLE XVII. On the unlike working of God."
+    },
+    {
+      "la": "TIT. XVIII. De fide, quid sit, et quae ad eam spectent.",
+      "column": "486c",
+      "chunk": 6,
+      "en": "TITLE XVIII. On faith, what it is, and what things regard it."
+    },
+    {
+      "la": "TIT. XIX. De Charitate, Fide et Spe.",
+      "column": "488a",
+      "chunk": 7,
+      "en": "TITLE XIX. On Charity, Faith and Hope."
+    },
+    {
+      "la": "TIT. XX. De quatuor debitoribus.",
+      "column": "488c",
+      "chunk": 7,
+      "en": "TITLE XX. On the four debtors."
+    },
+    {
+      "la": "TIT. XXI. De impedimento cognitionis.",
+      "column": "489b",
+      "chunk": 7,
+      "en": "TITLE XXI. On the hindrance of cognition."
+    },
+    {
+      "la": "TIT. XXII. De tribus motibus in homine.",
+      "column": "489c",
+      "chunk": 7,
+      "en": "TITLE XXII. On the three movements in man."
+    },
+    {
+      "la": "TIT. XXIII. De instrumentis cognitionis.",
+      "column": "490b",
+      "chunk": 7,
+      "en": "TITLE XXIII. On the instruments of cognition."
+    },
+    {
+      "la": "TIT. XXIV. De sensu hominis, carnali et spirituali.",
+      "column": "490c",
+      "chunk": 7,
+      "en": "TITLE XXIV. On the sense of man, carnal and spiritual."
+    },
+    {
+      "la": "TIT. XXV. De divinis luminibus.",
+      "column": "490d",
+      "chunk": 7,
+      "en": "TITLE XXV. On the divine lights."
+    },
+    {
+      "la": "TIT. XXVI. De conceptu et partu Sapientiae.",
+      "column": "491a",
+      "chunk": 7,
+      "en": "TITLE XXVI. On the conception and birth of Wisdom."
+    },
+    {
+      "la": "TIT. XXVII. De triplici genere aspirationum.",
+      "column": "491b",
+      "chunk": 8,
+      "en": "TITLE XXVII. On the threefold kind of inbreathings."
+    },
+    {
+      "la": "TIT. XXVIII. De quinque jugis.",
+      "column": "491b",
+      "chunk": 8,
+      "en": "TITLE XXVIII. On the five yokes."
+    },
+    {
+      "la": "TIT. XXIX. Quod Deo nihil inordinatum esse potest.",
+      "column": "491c",
+      "chunk": 8,
+      "en": "TITLE XXIX. That for God nothing can be unordered."
+    },
+    {
+      "la": "TIT. XXX. Quod Deus non transmutatur.",
+      "column": "491d",
+      "chunk": 8,
+      "en": "TITLE XXX. That God is not changed."
+    },
+    {
+      "la": "TIT. XXXI. De mysterio in forma coeli et terrae.",
+      "column": "491d",
+      "chunk": 8,
+      "en": "TITLE XXXI. On the mystery in the form of heaven and earth."
+    },
+    {
+      "la": "TIT. XXXII. De serie temporum et amandorum ratione.",
+      "column": "492a",
+      "chunk": 8,
+      "en": "TITLE XXXII. On the series of times and the reason of the things to be loved."
+    },
+    {
+      "la": "TIT. XXXIII. De fructu et desiderio justitiae.",
+      "column": "492a",
+      "chunk": 8,
+      "en": "TITLE XXXIII. On the fruit and desire of justice."
+    },
+    {
+      "la": "TIT. XXXIV. De sacramento corporis Christi.",
+      "column": "492c",
+      "chunk": 8,
+      "en": "TITLE XXXIV. On the sacrament of the body of Christ."
+    },
+    {
+      "la": "TIT. XXXV. De gloria et poena corporis humani.",
+      "column": "492c",
+      "chunk": 8,
+      "en": "TITLE XXXV. On the glory and punishment of the human body."
+    },
+    {
+      "la": "TIT. XXXVI. Quod Moyses typus fuit Christi, inter Deum et homines futuri Mediatoris.",
+      "column": "492d",
+      "chunk": 8,
+      "en": "TITLE XXXVI. That Moses was a type of Christ, who was to be Mediator between God and men."
+    },
+    {
+      "la": "TIT. XXXVII. Quod creatura non potest bene esse sine creatore.",
+      "column": "493a",
+      "chunk": 8,
+      "en": "TITLE XXXVII. That the creature cannot be well without the creator."
+    },
+    {
+      "la": "TIT. XXXVIII. De divisione per iniquitatem et unione per charitatem.",
+      "column": "493b",
+      "chunk": 8,
+      "en": "TITLE XXXVIII. On division through iniquity and union through charity."
+    },
+    {
+      "la": "TIT. XXXIX. De triplici operatione philosophiae.",
+      "column": "493c",
+      "chunk": 8,
+      "en": "TITLE XXXIX. On the threefold working of philosophy."
+    },
+    {
+      "la": "TIT. XL. De triplici eruditione et duplici operatione spiritus.",
+      "column": "493d",
+      "chunk": 8,
+      "en": "TITLE XL. On threefold instruction and the twofold working of the Spirit."
+    },
+    {
+      "la": "TIT. XLI. Quod prius pusillanimes fovendi sunt per consolationem ut surgant; postea terrore confirmandi per increpationem ne recidant.",
+      "column": "494b",
+      "chunk": 8,
+      "en": "TITLE XLI. That the fainthearted are first to be soothed through consolation that they may rise; afterwards to be confirmed by terror through upbraiding lest they fall back."
+    },
+    {
+      "la": "TIT. XLII. Quod pro temporalium abundantia non debet fraternitatis frangi concordia.",
+      "column": "494c",
+      "chunk": 8,
+      "en": "TITLE XLII. That for the abundance of temporal things the concord of brotherhood ought not to be broken."
+    },
+    {
+      "la": "TIT. XLIII. Quod virtus et veritas simul esse volunt.",
+      "column": "494c",
+      "chunk": 9,
+      "en": "TITLE XLIII. That virtue and truth wish to be together."
+    },
+    {
+      "la": "TIT. XLIV. De duplici amore et superaedificatione.",
+      "column": "495a",
+      "chunk": 9,
+      "en": "TITLE XLIV. On twofold love and the building upon."
+    },
+    {
+      "la": "TIT. XLV. De carne jumento et spiritu sessore.",
+      "column": "495b",
+      "chunk": 9,
+      "en": "TITLE XLV. On the flesh as beast of burden and the spirit as rider."
+    },
+    {
+      "la": "TIT. XLVI. De occultis et manifestis hominis et homini.",
+      "column": "495b",
+      "chunk": 9,
+      "en": "TITLE XLVI. On the hidden and the manifest things of man and for man."
+    },
+    {
+      "la": "TIT. XLVII. De vita et morte, gaudio et dolore duplicibus.",
+      "column": "495c",
+      "chunk": 9,
+      "en": "TITLE XLVII. On life and death, joy and pain, each twofold."
+    },
+    {
+      "la": "TIT. XLVIII. De duabus civitatibus et duobus populis et regibus.",
+      "column": "495d",
+      "chunk": 9,
+      "en": "TITLE XLVIII. On the two cities and the two peoples and kings."
+    },
+    {
+      "la": "TIT. XLIX. De officio et potestate praelatorum.",
+      "column": "497d",
+      "chunk": 10,
+      "en": "TITLE XLIX. On the office and power of prelates."
+    },
+    {
+      "la": "TIT. L. De tribus crucibus.",
+      "column": "499c",
+      "chunk": 10,
+      "en": "TITLE L. On the three crosses."
+    },
+    {
+      "la": "TIT. LI. De duplici oleo, scilicet Dei et mundi.",
+      "column": "499d",
+      "chunk": 10,
+      "en": "TITLE LI. On the twofold oil, namely of God and of the world."
+    },
+    {
+      "la": "TIT. LII. De falsitate consolationis mundanae.",
+      "column": "500a",
+      "chunk": 11,
+      "en": "TITLE LII. On the falsity of worldly consolation."
+    },
+    {
+      "la": "TIT. LIII. De quadruplici recordatione praeteritorum malorum.",
+      "column": "501b",
+      "chunk": 11,
+      "en": "TITLE LIII. On the fourfold recollection of past evils."
+    },
+    {
+      "la": "TIT. LIV. Unde vitium originem trahat?",
+      "column": "501c",
+      "chunk": 11,
+      "en": "TITLE LIV. Whence does vice draw its origin?"
+    },
+    {
+      "la": "TIT. LV. De variis viis hominis.",
+      "column": "501d",
+      "chunk": 11,
+      "en": "TITLE LV. On the various ways of man."
+    },
+    {
+      "la": "TIT. LVI. De duabus viis in Evangelio.",
+      "column": "502b",
+      "chunk": 11,
+      "en": "TITLE LVI. On the two ways in the Gospel."
+    },
+    {
+      "la": "TIT. LVII. De virtute et justitia.",
+      "column": "502c",
+      "chunk": 11,
+      "en": "TITLE LVII. On virtue and justice."
+    },
+    {
+      "la": "TIT. LVIII. De activa et passiva justitia.",
+      "column": "502d",
+      "chunk": 11,
+      "en": "TITLE LVIII. On active and passive justice."
+    },
+    {
+      "la": "TIT. LIX. De lectulo et ferculo Salomonis.",
+      "column": "503b",
+      "chunk": 12,
+      "en": "TITLE LIX. On the little bed and the litter of Solomon."
+    },
+    {
+      "la": "TIT. LX. De eisdem.",
+      "column": "503b",
+      "chunk": 12,
+      "en": "TITLE LX. On the same."
+    },
+    {
+      "la": "TIT. LXI. De ferculo, id est lectica seu vehiculo Salomonis, a ferendo dicto, et de curru Pharaonis.",
+      "column": "503c",
+      "chunk": 12,
+      "en": "TITLE LXI. On the litter, ferculum, that is, the sedan or vehicle of Solomon, so called from ferre, to carry, and on the chariot of Pharaoh."
+    },
+    {
+      "la": "TIT. LXII. De ferculo et lectulo Salomonis",
+      "column": "504b",
+      "chunk": 12,
+      "en": "TITLE LXII. On the litter and the little bed of Solomon"
+    },
+    {
+      "la": "TIT. LXIII. De quatuor modis quibus notitia Dei manifestatur homini, seu de natura gratia et Deo.",
+      "column": "504c",
+      "chunk": 12,
+      "en": "TITLE LXIII. On the four manners in which acquaintance with God is made manifest to man, or on nature, grace and God."
+    },
+    {
+      "la": "TIT. LXIV. De superbia et humilitate.",
+      "column": "505b",
+      "chunk": 12,
+      "en": "TITLE LXIV. On pride and humility."
+    },
+    {
+      "la": "TIT. LXV. De triplici contemplatione et eruditione.",
+      "column": "505b",
+      "chunk": 12,
+      "en": "TITLE LXV. On threefold contemplation and instruction."
+    },
+    {
+      "la": "TIT. LXVI. De tribus gradibus fidei.",
+      "column": "505c",
+      "chunk": 12,
+      "en": "TITLE LXVI. On the three degrees of faith."
+    },
+    {
+      "la": "TIT. LXVII. Quod charitas nunquam excidit.",
+      "column": "506b",
+      "chunk": 12,
+      "en": "TITLE LXVII. That charity never falls away."
+    },
+    {
+      "la": "TIT. LXVIII. Quare conscientiae hominum velatae sint.",
+      "column": "506b",
+      "chunk": 12,
+      "en": "TITLE LXVIII. Why the consciences of men have been veiled."
+    },
+    {
+      "la": "TIT. LXIX. De servitute et timore Dei.",
+      "column": "506c",
+      "chunk": 13,
+      "en": "TITLE LXIX. On the service and fear of God."
+    },
+    {
+      "la": "TIT. LXX. Quod bonus animus sit hortus voluptatis.",
+      "column": "506d",
+      "chunk": 13,
+      "en": "TITLE LXX. That a good mind is a garden of pleasure."
+    },
+    {
+      "la": "TIT. LXXI. De conformitate Christi induenda.",
+      "column": "507b",
+      "chunk": 13,
+      "en": "TITLE LXXI. On putting on the conformity of Christ."
+    },
+    {
+      "la": "TIT. LXXII. De cognitione veri, quam sit naturalis.",
+      "column": "507d",
+      "chunk": 13,
+      "en": "TITLE LXXII. On the cognition of the true, how natural it is."
+    },
+    {
+      "la": "TIT. LXXIII. Cur Filius Dei rogat Patrem.",
+      "column": "508c",
+      "chunk": 13,
+      "en": "TITLE LXXIII. Why the Son of God asks the Father."
+    },
+    {
+      "la": "TIT. LXXIV. De magna peccatoris respiratione, et dubiorum circa conscientiam decisione.",
+      "column": "508d",
+      "chunk": 14,
+      "en": "TITLE LXXIV. On the sinner's great taking of breath, and on the deciding of doubts about the conscience."
+    },
+    {
+      "la": "TIT. LXXV. Quod sacra Scriptura sit cathedra",
+      "column": "510b",
+      "chunk": 14,
+      "en": "TITLE LXXV. That sacred Scripture is a chair."
+    },
+    {
+      "la": "TIT. LXXVI. Quomodo sapientia vicit malitiam.",
+      "column": "511a",
+      "chunk": 14,
+      "en": "TITLE LXXVI. How wisdom conquered malice."
+    },
+    {
+      "la": "TIT. LXXVII. De quinque statibus humanis.",
+      "column": "511b",
+      "chunk": 14,
+      "en": "TITLE LXXVII. On the five states of man."
+    },
+    {
+      "la": "TIT. LXXVIII. De sex modis operandi.",
+      "column": "512a",
+      "chunk": 15,
+      "en": "TITLE LXXVIII. On the six manners of working."
+    },
+    {
+      "la": "TIT. LXXIX. De fuga a vitiis et eorum occasionibus.",
+      "column": "513c",
+      "chunk": 16,
+      "en": "TITLE LXXIX. On flight from vices and their occasions."
+    },
+    {
+      "la": "TIT. LXXX. Quod non solum corde tenenda, sed et ore confitenda sit fides Christiana, ad archiepiscopum Hispalensem, qui eam ore negaverat.",
+      "column": "516a",
+      "chunk": 16,
+      "en": "TITLE LXXX. That the Christian faith is to be held not only in the heart, but also confessed with the mouth, to the archbishop of Seville, who had denied it with his mouth."
+    },
+    {
+      "la": "TIT. LXXXI. De eo quod scriptum est: « Cum esset Jesus annorum duodecim » quomodo Verbum caro factum nobis remedium praestat et exemplum. De Jerusalem quae descendit de coelo; de confessione et veritate, quae de terra oritur, et quomodo prosit.",
+      "column": "516a",
+      "chunk": 17,
+      "en": "TITLE LXXXI. On that which is written: « When Jesus was twelve years old » how the Word made flesh furnishes us a remedy and an example. On Jerusalem which comes down from heaven; on confession and truth, which rises from the earth, and how it profits."
+    },
+    {
+      "la": "TIT. LXXXII. De nuptiis factis in Cana Galilaeae, et de hydriarum typo.",
+      "column": "517b",
+      "chunk": 17,
+      "en": "TITLE LXXXII. On the wedding made in Cana of Galilee, and on the type of the water-jars."
+    },
+    {
+      "la": "TIT. LXXXIII. De theophania multiplici, et in quibus est praecipua divina apparitio.",
+      "column": "518b",
+      "chunk": 17,
+      "en": "TITLE LXXXIII. On manifold theophany, and in what things the chief divine apparition is."
+    },
+    {
+      "la": "TIT. LXXXIV. De tribus voluntatibus in Christo.",
+      "column": "518c",
+      "chunk": 17,
+      "en": "TITLE LXXXIV. On the three wills in Christ."
+    },
+    {
+      "la": "TIT. LXXXV. Quod Christus se hominibus in humanitate exhibuit, qui ab eis in divinitate non poterat comprehendi.",
+      "column": "519a",
+      "chunk": 18,
+      "en": "TITLE LXXXV. That Christ showed himself to men in his humanity, who could not be comprehended by them in his divinity."
+    },
+    {
+      "la": "TIT. LXXXVI. Quomodo Christus dixit: « Pater meus.",
+      "column": "519c",
+      "chunk": 18,
+      "en": "TITLE LXXXVI. How Christ said: « My Father."
+    },
+    {
+      "la": "TIT. LXXXVII. Quare idem Deus, et homo.",
+      "column": "519d",
+      "chunk": 18,
+      "en": "TITLE LXXXVII. Why the same is God, and man."
+    },
+    {
+      "la": "TIT LXXXVIII. Mysterium de purificatione Mariae.",
+      "column": "520a",
+      "chunk": 18,
+      "en": "TITLE LXXXVIII. The mystery of the purification of Mary."
+    },
+    {
+      "la": "TIT. LXXXIX. De Dei, mulieris et diaboli, de mortis incurrenda assertione.",
+      "column": "520a",
+      "chunk": 18,
+      "en": "TITLE LXXXIX. On the assertion of God, of the woman and of the devil, about incurring death."
+    },
+    {
+      "la": "TIT. XC. De paenitentia Dei et amore ejus in creaturas vario.",
+      "column": "520b",
+      "chunk": 18,
+      "en": "TITLE XC. On the repenting of God and his various love toward creatures."
+    },
+    {
+      "la": "TIT. XCI. « Exi de terra tua et de cognatione tua. » Sermo ad fratres.",
+      "column": "521a",
+      "chunk": 19,
+      "en": "TITLE XCI. « Go forth from thy land and from thy kindred. » A sermon to the brothers."
+    },
+    {
+      "la": "TIT. XCII. De duplici vita animae.",
+      "column": "523c",
+      "chunk": 19,
+      "en": "TITLE XCII. On the twofold life of the soul."
+    },
+    {
+      "la": "TIT. XCIII. De conscientia et fama.",
+      "column": "524a",
+      "chunk": 20,
+      "en": "TITLE XCIII. On conscience and repute."
+    },
+    {
+      "la": "TIT. XCIV. De duplici vetustate",
+      "column": "524b",
+      "chunk": 20,
+      "en": "TITLE XCIV. On the twofold oldness"
+    },
+    {
+      "la": "TIT. XCV. De tribus locis filiorum Israel, Aegypto, deserto, et terra promissionis.",
+      "column": "524c",
+      "chunk": 20,
+      "en": "TITLE XCV. On the three places of the sons of Israel, Egypt, the desert, and the land of promise."
+    },
+    {
+      "la": "TIT. XCVI. De duobus discipulis currentibus ad monumentum Domini responsio epistolaris.",
+      "column": "525c",
+      "chunk": 20,
+      "en": "TITLE XCVI. On the two disciples running to the tomb of the Lord, a reply by letter."
+    },
+    {
+      "la": "TIT. XCVII. De duobus discipulis currentibus ad monumentum, altera epistola.",
+      "column": "526d",
+      "chunk": 21,
+      "en": "TITLE XCVII. On the two disciples running to the tomb, a second letter."
+    },
+    {
+      "la": "TIT. XCVIII. De Petri et Joannis dilectione.",
+      "column": "528a",
+      "chunk": 21,
+      "en": "TITLE XCVIII. On the dilection of Peter and of John."
+    },
+    {
+      "la": "TIT. XCIX. De gratitudine beneficiorum Dei, et de judicio de se et proximo faciendo.",
+      "column": "529a",
+      "chunk": 22,
+      "en": "TITLE XCIX. On gratitude for the benefits of God, and on the judgment to be done upon oneself and one's neighbor."
+    },
+    {
+      "la": "TIT. C. De apparitione Christi duobus discipulis euntibus in castellum quod dicitur Emmaus.",
+      "column": "532b",
+      "chunk": 23,
+      "en": "TITLE C. On the appearing of Christ to the two disciples going to the village which is called Emmaus."
+    },
+    {
+      "la": "TIT. CI. De Christo, ove et pastore bono.",
+      "column": "532d",
+      "chunk": 23,
+      "en": "TITLE CI. On Christ, the sheep and the good shepherd."
+    },
+    {
+      "la": "TIT. CII. De eo quod scriptum est: « Nisi ego abiero Paracletus non veniet. »",
+      "column": "533b",
+      "chunk": 23,
+      "en": "TITLE CII. On that which is written: « Unless I go away, the Paraclete will not come. »"
+    },
+    {
+      "la": "TIT. CIII. De Spiritu Dei et spiritu mundi per quem consummata sunt omnia.",
+      "column": "533c",
+      "chunk": 24,
+      "en": "TITLE CIII. On the Spirit of God and the spirit of the world, through whom all things were consummated."
+    },
+    {
+      "la": "TIT. CIV. De sacramento et re sacramenti poenitentiae.",
+      "column": "535c",
+      "chunk": 24,
+      "en": "TITLE CIV. On the sacrament and the thing of the sacrament of penitence."
+    },
+    {
+      "la": "TIT. CV. De virtute poenitentiae.",
+      "column": "535d",
+      "chunk": 24,
+      "en": "TITLE CV. On the power of penitence."
+    },
+    {
+      "la": "TIT. CVI. De tribus quae sunt in poenitentia.",
+      "column": "536a",
+      "chunk": 24,
+      "en": "TITLE CVI. On the three things which are in penitence."
+    },
+    {
+      "la": "TIT. CVII. De sapientia in faciendo bono, et de patientia in tolerando malo.",
+      "column": "536b",
+      "chunk": 25,
+      "en": "TITLE CVII. On wisdom in doing good, and on patience in bearing evil."
+    },
+    {
+      "la": "TIT. CVIII. Quomodo se debeat quisque Deo in cibum praeparare.",
+      "column": "537b",
+      "chunk": 25,
+      "en": "TITLE CVIII. How each ought to prepare himself as food for God."
+    },
+    {
+      "la": "TIT. CIX. De fuga Eliae a facie Jezabel.",
+      "column": "537d",
+      "chunk": 25,
+      "en": "TITLE CIX. On the flight of Elijah from the face of Jezebel."
+    },
+    {
+      "la": "TIT. CX. De duobus nuntiis ad nos missis.",
+      "column": "539a",
+      "chunk": 25,
+      "en": "TITLE CX. On the two messengers sent to us."
+    },
+    {
+      "la": "TIT. CXI. De deserto quod est cor hominis; de virgula fumi et de pigmentario et aromatibus.",
+      "column": "539b",
+      "chunk": 26,
+      "en": "TITLE CXI. On the desert which is the heart of man; on the little rod of smoke, and on the perfumer and the spices."
+    },
+    {
+      "la": "TIT. CXII. De tribus festis, virginum, confessorum et martyrum, et de bono confessionis.",
+      "column": "540b",
+      "chunk": 26,
+      "en": "TITLE CXII. On the three feasts, of virgins, confessors and martyrs, and on the good of confession."
+    },
+    {
+      "la": "TIT. CXIII. De festis sanctorum recolendis.",
+      "column": "540d",
+      "chunk": 26,
+      "en": "TITLE CXIII. On recalling the feasts of the saints."
+    },
+    {
+      "la": "TIT. CXIV. Quod finis legis Christus est, et de bono finis.",
+      "column": "541d",
+      "chunk": 27,
+      "en": "TITLE CXIV. That Christ is the end of the law, and on the good of the end."
+    },
+    {
+      "la": "TIT. CXV. De duplici quiete et inquietudine.",
+      "column": "542d",
+      "chunk": 27,
+      "en": "TITLE CXV. On twofold quiet and disquiet."
+    },
+    {
+      "la": "TIT. CXVI. De eo quod scriptum est: « Favus distillans labia mea. »",
+      "column": "543a",
+      "chunk": 27,
+      "en": "TITLE CXVI. On that which is written: « My lips are a dripping honeycomb. »"
+    },
+    {
+      "la": "TIT. CXVII. De duplici gloria veri Salomonis Christi, a patre et matre.",
+      "column": "543b",
+      "chunk": 27,
+      "en": "TITLE CXVII. On the twofold glory of the true Solomon, Christ, from his father and his mother."
+    },
+    {
+      "la": "TIT. CXVIII. Quod generalis praedicatio Deum deceat, particularis homines; atque ita quomodo Deus ubique est, et de argutiis dialecticis.",
+      "column": "543d",
+      "chunk": 27,
+      "en": "TITLE CXVIII. That a general predication becomes God, a particular one men; and so, how God is everywhere, and on the quibbles of dialectic."
+    },
+    {
+      "la": "TIT. CXIX. Quomodo debitores non sumus carni, etc.",
+      "column": "544c",
+      "chunk": 28,
+      "en": "TITLE CXIX. How we are not debtors to the flesh, etc."
+    },
+    {
+      "la": "TIT. CXX. De duplici et item triplici contemplatione Dei.",
+      "column": "545d",
+      "chunk": 28,
+      "en": "TITLE CXX. On the twofold and also threefold contemplation of God."
+    },
+    {
+      "la": "TIT. CXXI. Quod anima hominem excruciat et exercet in hac vita.",
+      "column": "546b",
+      "chunk": 28,
+      "en": "TITLE CXXI. That the soul torments and exercises a man in this life."
+    },
+    {
+      "la": "TIT. CXXII. Quod verbum Dei solum bonum est animae.",
+      "column": "546c",
+      "chunk": 28,
+      "en": "TITLE CXXII. That the Word of God alone is the good of the soul."
+    },
+    {
+      "la": "TIT. CXXIII. Quod scientia et cura dupliciter Deo attribuitur.",
+      "column": "547c",
+      "chunk": 28,
+      "en": "TITLE CXXIII. That knowledge and care are attributed to God in a twofold way."
+    },
+    {
+      "la": "TIT. CXXIV. De duabus partibus concupiscentiae mundanae.",
+      "column": "547d",
+      "chunk": 29,
+      "en": "TITLE CXXIV. On the two parts of worldly concupiscence."
+    },
+    {
+      "la": "TIT. CXXV. De tribus gradibus abstinentiae.",
+      "column": "547d",
+      "chunk": 29,
+      "en": "TITLE CXXV. On the three degrees of abstinence."
+    },
+    {
+      "la": "TIT. CXXVI. Quod multi sola curiositate veritatem quaerunt.",
+      "column": "548a",
+      "chunk": 29,
+      "en": "TITLE CXXVI. That many seek truth from curiosity alone."
+    },
+    {
+      "la": "TIT. CXXVII. De duplici superbia.",
+      "column": "548a",
+      "chunk": 29,
+      "en": "TITLE CXXVII. On twofold pride."
+    },
+    {
+      "la": "TIT. CXXVIII. De duplici humilitate.",
+      "column": "548c",
+      "chunk": 29,
+      "en": "TITLE CXXVIII. On twofold humility."
+    },
+    {
+      "la": "TIT. CXXIX. Quid vere sit homo.",
+      "column": "548d",
+      "chunk": 29,
+      "en": "TITLE CXXIX. What man truly is."
+    },
+    {
+      "la": "TIT. CXXX. De tribus spiritibus.",
+      "column": "549a",
+      "chunk": 29,
+      "en": "TITLE CXXX. On the three spirits."
+    },
+    {
+      "la": "TIT. CXXXI. De dilectore et dilecto duplici.",
+      "column": "549b",
+      "chunk": 29,
+      "en": "TITLE CXXXI. On the twofold cherisher and the twofold beloved."
+    },
+    {
+      "la": "TIT. CXXXII. « Venite ad me, omnes qui laboratis et onerati estis. »",
+      "column": "549c",
+      "chunk": 29,
+      "en": "TITLE CXXXII. « Come to me, all you who labor and are burdened. »"
+    },
+    {
+      "la": "TIT. CXXXIII. De mortis duabus portis.",
+      "column": "549d",
+      "chunk": 29,
+      "en": "TITLE CXXXIII. On the two gates of death."
+    },
+    {
+      "la": "TIT. CXXXIV. Quomodo malus bono vivat, et quod esse bonum et in eo perseverare non sit ab homine.",
+      "column": "550a",
+      "chunk": 29,
+      "en": "TITLE CXXXIV. How the evil man lives for the good man, and that to be good and to persevere in it is not from man."
+    },
+    {
+      "la": "TIT. CXXXV. De duplici fine et medio.",
+      "column": "550b",
+      "chunk": 29,
+      "en": "TITLE CXXXV. On the twofold end and the middle."
+    },
+    {
+      "la": "TIT. CXXXVI. De duplici judicio superborum.",
+      "column": "550c",
+      "chunk": 29,
+      "en": "TITLE CXXXVI. On the twofold judgment of the proud."
+    },
+    {
+      "la": "TIT. CXXXVII. Societatem vitae praesentis instabilem esse et separationem tristem.",
+      "column": "550c",
+      "chunk": 29,
+      "en": "TITLE CXXXVII. That the fellowship of the present life is unstable and its separation sad."
+    },
+    {
+      "la": "TIT. CXXXVIII. De laude compassionis.",
+      "column": "550d",
+      "chunk": 29,
+      "en": "TITLE CXXXVIII. On the praise of compassion."
+    },
+    {
+      "la": "TIT. CXXXIX. Quare bestiae crucientur quae culpam non habent.",
+      "column": "550d",
+      "chunk": 29,
+      "en": "TITLE CXXXIX. Why beasts are tormented which have no fault."
+    },
+    {
+      "la": "TIT. CXL. Quomodo homo a Deo et a se recessit et quomodo redit.",
+      "column": "551a",
+      "chunk": 30,
+      "en": "TITLE CXL. How man withdrew from God and from himself, and how he returns."
+    },
+    {
+      "la": "TIT. CXLI. Quod homo se et sua male diligit.",
+      "column": "551b",
+      "chunk": 30,
+      "en": "TITLE CXLI. That man cherishes himself and his own ill."
+    },
+    {
+      "la": "TIT. CXLII. De itinere trium dierum et trium noctium; et de accessu ad Deum et recessu ab eo.",
+      "column": "551d",
+      "chunk": 30,
+      "en": "TITLE CXLII. On the journey of three days and three nights; and on the approach to God and the withdrawal from him."
+    },
+    {
+      "la": "TIT. CXLIII. Quomodo Deus et cibus dicitur per cognitionem et potus per dilectionem.",
+      "column": "552c",
+      "chunk": 30,
+      "en": "TITLE CXLIII. How God is called both food through cognition and drink through dilection."
+    },
+    {
+      "la": "TIT. CXLIV. De trina refectione animae.",
+      "column": "552c",
+      "chunk": 30,
+      "en": "TITLE CXLIV. On the threefold refreshment of the soul."
+    },
+    {
+      "la": "TIT. CXLV. Quae Dei sunt incomparabilia esse",
+      "column": "552d",
+      "chunk": 30,
+      "en": "TITLE CXLV. That the things which are God's are incomparable."
+    },
+    {
+      "la": "TIT. CXLVI. Quod et sua et aliena ordinat Deus.",
+      "column": "552d",
+      "chunk": 30,
+      "en": "TITLE CXLVI. That God orders both his own things and those that are foreign to him."
+    },
+    {
+      "la": "TIT. CXLVII. Quod septem modis suscepit Deus homines.",
+      "column": "552d",
+      "chunk": 30,
+      "en": "TITLE CXLVII. That God took up men in seven ways."
+    },
+    {
+      "la": "TIT. CXLVIII. De exercitationibus et profectibus hominum.",
+      "column": "553b",
+      "chunk": 30,
+      "en": "TITLE CXLVIII. On the exercises and advances of men."
+    },
+    {
+      "la": "TIT. CXLIX. De triplici fructu lectionis.",
+      "column": "553c",
+      "chunk": 30,
+      "en": "TITLE CXLIX. On the threefold fruit of reading."
+    },
+    {
+      "la": "TIT. CL. De duplici fructu jejunii, laboris et orationis.",
+      "column": "553c",
+      "chunk": 30,
+      "en": "TITLE CL. On the twofold fruit of fasting, labor and prayer."
+    },
+    {
+      "la": "TIT. CLI. Quare damnentur qui non peccaverunt.",
+      "column": "553d",
+      "chunk": 31,
+      "en": "TITLE CLI. Why those are damned who have not sinned."
+    },
+    {
+      "la": "TIT. CLII. Quomodo sapientia vincit malitiam.",
+      "column": "555a",
+      "chunk": 31,
+      "en": "TITLE CLII. How wisdom conquers malice."
+    },
+    {
+      "la": "TIT. CLIII. De dispensatione.",
+      "column": "555b",
+      "chunk": 31,
+      "en": "TITLE CLIII. On dispensation."
+    },
+    {
+      "la": "TIT. CLIV. Quod Deus prius temporale esse dat, et postea aeternum.",
+      "column": "555d",
+      "chunk": 31,
+      "en": "TITLE CLIV. That God first gives temporal being, and afterwards eternal."
+    },
+    {
+      "la": "TIT. CLV. Quod Scriptura aliquando ostendit, et aliquando tribuit mores bonos et virtutem.",
+      "column": "555d",
+      "chunk": 31,
+      "en": "TITLE CLV. That Scripture sometimes shows, and sometimes bestows good conduct and virtue."
+    },
+    {
+      "la": "TIT. CLVI. De duplici perfectione charitatis.",
+      "column": "556a",
+      "chunk": 31,
+      "en": "TITLE CLVI. On the twofold perfection of charity."
+    },
+    {
+      "la": "TIT. CLVII. De terrore et blandimento Dei.",
+      "column": "556b",
+      "chunk": 31,
+      "en": "TITLE CLVII. On the terror and blandishment of God."
+    },
+    {
+      "la": "TIT. CLVIII. Quid significet quod scriptum est: « Melior est iniquitas viri quam mulier, etc. »",
+      "column": "556b",
+      "chunk": 32,
+      "en": "TITLE CLVIII. What is signified by that which is written: « Better is the iniquity of a man than a woman, etc. »"
+    },
+    {
+      "la": "TIT. CLIX. De Filii Dei generatione aeterna.",
+      "column": "558a",
+      "chunk": 32,
+      "en": "TITLE CLIX. On the eternal generation of the Son of God."
+    },
+    {
+      "la": "TIT. CLX. De tribus quae sunt in sermone Dei.",
+      "column": "558a",
+      "chunk": 32,
+      "en": "TITLE CLX. On the three things which are in the speech of God."
+    },
+    {
+      "la": "TIT. CLXI. De duplici cibo et potu Scripturarum.",
+      "column": "558c",
+      "chunk": 32,
+      "en": "TITLE CLXI. On the twofold food and drink of the Scriptures."
+    },
+    {
+      "la": "TIT. CLXII. De duplici sensu animae, de intelligentia et sapientia.",
+      "column": "559a",
+      "chunk": 33,
+      "en": "TITLE CLXII. On the twofold sense of the soul, on understanding and wisdom."
+    },
+    {
+      "la": "TIT. CLXIII. De duplici permissione et prohibitione divina.",
+      "column": "559c",
+      "chunk": 33,
+      "en": "TITLE CLXIII. On the twofold divine permission and prohibition."
+    },
+    {
+      "la": "TIT. CLXIV. Quod Deus tribus modis cor emollit.",
+      "column": "559d",
+      "chunk": 33,
+      "en": "TITLE CLXIV. That God softens the heart in three ways."
+    },
+    {
+      "la": "TIT. CLXV. De libertate et servitute charitatis.",
+      "column": "560c",
+      "chunk": 33,
+      "en": "TITLE CLXV. On the liberty and the servitude of charity."
+    },
+    {
+      "la": "TIT. CLXVI. De illo Pauli: « Per quem mihi mundus crucifixus est, et ego mundo. »",
+      "column": "560d",
+      "chunk": 33,
+      "en": "TITLE CLXVI. On that word of Paul: « Through whom the world is crucified to me, and I to the world. »"
+    },
+    {
+      "la": "TIT. CLXVII. De essentia et forma animae.",
+      "column": "561a",
+      "chunk": 33,
+      "en": "TITLE CLXVII. On the essence and the form of the soul."
+    },
+    {
+      "la": "TIT. CLXVIII. De triplici acceptione naturae.",
+      "column": "561a",
+      "chunk": 33,
+      "en": "TITLE CLXVIII. On the threefold acceptation of nature."
+    },
+    {
+      "la": "TIT. CLXIX. Quod Pater non judicat quemquam, sed omne judicium dedit Filio.",
+      "column": "561b",
+      "chunk": 34,
+      "en": "TITLE CLXIX. That the Father does not judge anyone, but has given all judgment to the Son."
+    },
+    {
+      "la": "TIT. CLXX. De eo quod scriptum est: « Dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris. »",
+      "column": "563b",
+      "chunk": 34,
+      "en": "TITLE CLXX. On that which is written: « Forgive us our debts, as we also forgive our debtors. »"
+    },
+    {
+      "la": "TIT. CLXXI. Quod amor Dei sit vita cordis.",
+      "column": "563d",
+      "chunk": 35,
+      "en": "TITLE CLXXI. That the love of God is the life of the heart."
+    },
+    {
+      "la": "TIT. CLXXII. Duobus modis humilitatem impugnari.",
+      "column": "565a",
+      "chunk": 36,
+      "en": "TITLE CLXXII. That humility is assailed in two ways."
+    },
+    {
+      "la": "TIT. CLXXIII. De naturis ignis et speciebus.",
+      "column": "567b",
+      "chunk": 37,
+      "en": "TITLE CLXXIII. On the natures and the species of fire."
+    },
+    {
+      "la": "TIT. CLXXIV. De ratione et sensualitate animae.",
+      "column": "572a",
+      "chunk": 39,
+      "en": "TITLE CLXXIV. On the reason and the sensuality of the soul."
+    },
+    {
+      "la": "TIT. CLXXV. Descriptiones temporis et liberi arbitrii.",
+      "column": "574a",
+      "chunk": 39,
+      "en": "TITLE CLXXV. Descriptions of time and of free choice."
+    },
+    {
+      "la": "TIT. CLXXVI. Quod is solus laudabiliter in alio peccatum ulciscitur qui ad consensum peccati non inclinatur.",
+      "column": "574b",
+      "chunk": 39,
+      "en": "TITLE CLXXVI. That he alone laudably avenges sin in another who is not inclined to the consent of sin."
+    },
+    {
+      "la": "TIT. CLXXVII. Mystica descriptio naturae cervae.",
+      "column": "574d",
+      "chunk": 40,
+      "en": "TITLE CLXXVII. A mystical description of the nature of the hind."
+    },
+    {
+      "la": "TIT. CLXXVIII. De quadruplici sanorum et aegretorum differentia.",
+      "column": "575c",
+      "chunk": 40,
+      "en": "TITLE CLXXVIII. On the fourfold difference of the healthy and the sick."
+    },
+    {
+      "la": "TIT. CLXXIX. De eo quod scriptum est: « Sequuntur Agnum quocunque ierit. »",
+      "column": "576c",
+      "chunk": 40,
+      "en": "TITLE CLXXIX. On that which is written: « They follow the Lamb wherever he goes. »"
+    },
+    {
+      "la": "TIT. CLXXX. De triplici compassione.",
+      "column": "577a",
+      "chunk": 41,
+      "en": "TITLE CLXXX. On threefold compassion."
+    },
+    {
+      "la": "TIT. CLXXXI. Mysterium de numero procedentium ad pugnam cum Gedeone.",
+      "column": "579a",
+      "chunk": 41,
+      "en": "TITLE CLXXXI. The mystery of the number of those who went forth to battle with Gideon."
+    },
+    {
+      "la": "TIT. CLXXXII. Quid est quod quieverit terra quadraginta annis post peccatum Gedeonis.",
+      "column": "580a",
+      "chunk": 42,
+      "en": "TITLE CLXXXII. How it is that the land was at rest for forty years after the sin of Gideon."
+    },
+    {
+      "la": "TIT. CLXXXIII. Quid propter praescientiam et praedestinationem Dei clamant quotidie perversi.",
+      "column": "580b",
+      "chunk": 42,
+      "en": "TITLE CLXXXIII. What the perverse cry daily on account of the foreknowledge and predestination of God."
+    },
+    {
+      "la": "TIT. CLXXXIV. De sapientia Dei et hominis, et quod sit duplex, superior et inferior.",
+      "column": "580d",
+      "chunk": 42,
+      "en": "TITLE CLXXXIV. On the wisdom of God and of man, and that it is twofold, the higher and the lower."
+    },
+    {
+      "la": "TIT. CLXXXV. De obedientia, quibus sit praestanda.",
+      "column": "581c",
+      "chunk": 42,
+      "en": "TITLE CLXXXV. On obedience, to what it is to be rendered."
+    },
+    {
+      "la": "TIT. CLXXXVI. De bono summo et non summo, et de multiplici malo, peccato et delicto.",
+      "column": "582b",
+      "chunk": 43,
+      "en": "TITLE CLXXXVI. On the highest good and that which is not highest, and on manifold evil, sin and offense."
+    },
+    {
+      "la": "TIT. CLXXXVII. De duobus denariis.",
+      "column": "584a",
+      "chunk": 43,
+      "en": "TITLE CLXXXVII. On the two denarii."
+    },
+    {
+      "la": "TIT. CLXXXVIII. De eo qui malum vel bonum male facit, et postea poenitentiam agit.",
+      "column": "584b",
+      "chunk": 43,
+      "en": "TITLE CLXXXVIII. On him who does evil, or good, ill, and afterward does penitence."
+    },
+    {
+      "la": "TIT. CLXXXIX. De naturae hominis comprobatione.",
+      "column": "584b",
+      "chunk": 43,
+      "en": "TITLE CLXXXIX. On the proving of the nature of man."
+    },
+    {
+      "la": "TIT. CXC. De egressu et regressu Sapientiae.",
+      "column": "584c",
+      "chunk": 43,
+      "en": "TITLE CXC. On the going forth and the return of Wisdom."
+    },
+    {
+      "la": "TIT. CXCI. Cur Deus dictus Pater luminum.",
+      "column": "584d",
+      "chunk": 43,
+      "en": "TITLE CXCI. Why God is called the Father of lights."
+    },
+    {
+      "la": "TIT. CXCII. Quomodo Sapientia parturiebatur.",
+      "column": "585a",
+      "chunk": 43,
+      "en": "TITLE CXCII. How Wisdom was being brought to birth."
+    },
+    {
+      "la": "TIT. CXCIII. De quatuor timoribus.",
+      "column": "585a",
+      "chunk": 43,
+      "en": "TITLE CXCIII. On the four fears."
+    },
+    {
+      "la": "TIT. CXCIV. De tribus generibus hominum circa conflictum cum vitiis",
+      "column": "585b",
+      "chunk": 44,
+      "en": "TITLE CXCIV. On the three kinds of men in the conflict with vices"
+    },
+    {
+      "la": "TIT. CXCV. De tribus tyrannis.",
+      "column": "585c",
+      "chunk": 44,
+      "en": "TITLE CXCV. On the three tyrants."
+    },
+    {
+      "la": "TIT. CCXVI. De corde et delectatione, et cogitationibus.",
+      "column": "585d",
+      "chunk": 44,
+      "en": "TITLE CCXVI. On the heart and delight, and on thoughts."
+    },
+    {
+      "la": "TIT. CXCVII. De sapientia Dei et mundi.",
+      "column": "586a",
+      "chunk": 44,
+      "en": "TITLE CXCVII. On the wisdom of God and of the world."
+    },
+    {
+      "la": "TIT. CXCVIII. De trina refectione animae.",
+      "column": "587a",
+      "chunk": 44,
+      "en": "TITLE CXCVIII. On the threefold refreshment of the soul."
+    },
+    {
+      "la": "TIT. CXCIX. De contemptu mundi inducendo.",
+      "column": "587a",
+      "chunk": 45,
+      "en": "TITLE CXCIX. On bringing about contempt of the world."
+    },
+    {
+      "la": "TIT. CC. De solutione quatuor quaestionum per Ranulphum de Mauriaco propositarum.",
+      "column": "588d",
+      "chunk": 45,
+      "en": "TITLE CC. On the solution of four questions put forward by Ranulph of Mauriac."
+    },
+    {
+      "la": "LIBER SECUNDUS. ADNOTATIONES ELUCIDATORIAE IN QUOSDAM PSALMOS DAVID.",
+      "column": "588d",
+      "chunk": 45,
+      "en": "BOOK TWO. ELUCIDATORY ANNOTATIONS ON CERTAIN PSALMS OF DAVID."
+    },
+    {
+      "la": "PROLOGUS.",
+      "column": "588d",
+      "chunk": 45,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAP. I. De fabrica cathedrae pestilentiae, et quae eam concernunt.",
+      "column": "589a",
+      "chunk": 45,
+      "en": "CHAP. I. On the fashioning of the chair of pestilence, and the things which concern it."
+    },
+    {
+      "la": "CAP. II. De habentibus legem in corde, non cor in lege.",
+      "column": "589d",
+      "chunk": 45,
+      "en": "CHAP. II. On those who have the law in the heart, not the heart in the law."
+    },
+    {
+      "la": "CAP. III. De quatuor generibus hominum judicio Dei obnoxiorum.",
+      "column": "590a",
+      "chunk": 45,
+      "en": "CHAP. III. On the four kinds of men beholden to the judgment of God."
+    },
+    {
+      "la": "CAP. IV. De aeterna Christi generatione.",
+      "column": "590b",
+      "chunk": 45,
+      "en": "CHAP. IV. On the eternal generation of Christ."
+    },
+    {
+      "la": "CAP. V. Quod ex natura homo ad imaginem Dei creatus sit: ex sola autem gratia in Domino laetari possit.",
+      "column": "590b",
+      "chunk": 45,
+      "en": "CHAP. V. That by nature man was created to the image of God: but by grace alone can he be glad in the Lord."
+    },
+    {
+      "la": "CAP. VI. Quod duobus modis Deus hominem perdit.",
+      "column": "590c",
+      "chunk": 45,
+      "en": "CHAP. VI. That in two manners God destroys man."
+    },
+    {
+      "la": "CAP. VII. Quod hic expelli debet peccatum per confessionem; ne in judicium compellatur ad confusionem.",
+      "column": "590c",
+      "chunk": 46,
+      "en": "CHAP. VII. That sin ought to be driven out here through confession; lest it be driven into judgment to its confusion."
+    },
+    {
+      "la": "CAP. VIII. De causa litis inter Deum hominem et diabolum.",
+      "column": "591a",
+      "chunk": 46,
+      "en": "CHAP. VIII. On the cause of the suit between God, man, and the devil."
+    },
+    {
+      "la": "CAP. IX. Quomodo Deus dextrum, et sinistrum oculos habere dicatur.",
+      "column": "592d",
+      "chunk": 46,
+      "en": "CHAP. IX. How God is said to have a right eye and a left."
+    },
+    {
+      "la": "CAP. X. Quod locutio sit in voce et opere; et quis vanitatem in corde habeat, quis loquatur; et quis loquatur eam ad proximum.",
+      "column": "593b",
+      "chunk": 46,
+      "en": "CHAP. X. That speech is in voice and in work; and who has vanity in his heart, who speaks it; and who speaks it to his neighbor."
+    },
+    {
+      "la": "CAP. XI. Qui sint timorem Dei habentes, et Christo credentes et quomodo via pacis Christus cognoscatur.",
+      "column": "593c",
+      "chunk": 47,
+      "en": "CHAP. XI. Who they are who have the fear of God, and believe Christ, and how Christ, the way of peace, is known."
+    },
+    {
+      "la": "CAP. XII. Quid Deus homo factus invenerit in mundo quod suum esset; et quid, quod diaboli; et quomodo uterque pro suo jure certaverit.",
+      "column": "596a",
+      "chunk": 48,
+      "en": "CHAP. XII. What God, made man, found in the world that was his own; and what, that was the devil's; and how each contended for his own right."
+    },
+    {
+      "la": "CAP. XIII. Quid sit providere Dominum in conspectu suo semper.",
+      "column": "597b",
+      "chunk": 48,
+      "en": "CHAP. XIII. What it is to foresee the Lord in one's sight always."
+    },
+    {
+      "la": "CAP. XIV. Quibus et quando Dominus et diabolus a dextris et a sinistris sint.",
+      "column": "597c",
+      "chunk": 48,
+      "en": "CHAP. XIV. To whom and when the Lord and the devil are at the right hand and at the left."
+    },
+    {
+      "la": "CAP. XV. Laetitia impleri ubi detur.",
+      "column": "598a",
+      "chunk": 48,
+      "en": "CHAP. XV. Where it is given to be filled with gladness."
+    },
+    {
+      "la": "CAP. XVI. Dextera et sinistra Dei quae sint, et ubi delectatio usque in finem.",
+      "column": "598a",
+      "chunk": 48,
+      "en": "CHAP. XVI. What the right hand and the left hand of God are, and where there is delight even to the end."
+    },
+    {
+      "la": "CAP. XVII. De tribus orantium generibus.",
+      "column": "598b",
+      "chunk": 48,
+      "en": "CHAP. XVII. On three kinds of those who pray."
+    },
+    {
+      "la": "CAP. XVIII. De examine bonorum et malorum, sed non mediocrium.",
+      "column": "598d",
+      "chunk": 48,
+      "en": "CHAP. XVIII. On the examining of the good and the evil, but not of the middling."
+    },
+    {
+      "la": "CAP. XIX. De viis duris hujus vitae, et qui eas custodiunt propter verba labiorum Dei.",
+      "column": "599a",
+      "chunk": 49,
+      "en": "CHAP. XIX. On the hard ways of this life, and who they are who keep them because of the words of the lips of God."
+    },
+    {
+      "la": "CAP. XX. De viis, et semitis Dei.",
+      "column": "599c",
+      "chunk": 49,
+      "en": "CHAP. XX. On the ways, and the paths of God."
+    },
+    {
+      "la": "CAP. XXI. Dextera Dei, quae sit et qui ei resistant: et quomodo ab eis custodiri cupiat justus.",
+      "column": "599d",
+      "chunk": 49,
+      "en": "CHAP. XXI. The right hand of God, what it is and who resist it: and how the just man longs to be guarded from them."
+    },
+    {
+      "la": "CAP. XXII. Quae sint alae Dei, sub quibus protegamur.",
+      "column": "600b",
+      "chunk": 49,
+      "en": "CHAP. XXII. What the wings of God are, under which we are protected."
+    },
+    {
+      "la": "CAP. XXIII. Faciem et latus currenti opponere, quid sit.",
+      "column": "600b",
+      "chunk": 49,
+      "en": "CHAP. XXIII. To set face and side against one who runs, what it is."
+    },
+    {
+      "la": "CAP. XXIV. Praevenire, et supplantare quid sint.",
+      "column": "600c",
+      "chunk": 49,
+      "en": "CHAP. XXIV. To outrun, and to trip up, what they are."
+    },
+    {
+      "la": "CAP. XXV. Quod framea sit Christi anima; quae partem ab inferno abscidit.",
+      "column": "600d",
+      "chunk": 49,
+      "en": "CHAP. XXV. That the blade is the soul of Christ; which cut off a part from hell."
+    },
+    {
+      "la": "CAP. XXVI. Quomodo Deus noster est liberator noster, refugium nostrum, firmamentum, fortitudo, Deus, adjutor, spes, protector, cornu salutis, susceptor, etc.",
+      "column": "601a",
+      "chunk": 49,
+      "en": "CHAP. XXVI. How our God is our liberator, our refuge, firmament, strength, God, helper, hope, protector, horn of salvation, upholder, etc."
+    },
+    {
+      "la": "CAP. XXVII. Dolores, et laquei mortis, et inferni, et torrentes iniquitatis, qui sint.",
+      "column": "601c",
+      "chunk": 49,
+      "en": "CHAP. XXVII. The pains, and the snares of death, and of hell, and the torrents of iniquity, what they are."
+    },
+    {
+      "la": "CAP. XXVIII. Salus humana et divina quomodo homini impertiatur.",
+      "column": "601d",
+      "chunk": 49,
+      "en": "CHAP. XXVIII. How human and divine salvation is imparted to man."
+    },
+    {
+      "la": "CAP. XXIX. Dextera et sinistra Dei quos suscipiat.",
+      "column": "602a",
+      "chunk": 49,
+      "en": "CHAP. XXIX. Whom the right hand and the left hand of God uphold."
+    },
+    {
+      "la": "CAP. XXX. De fine bono et malo, et de disciplina Domini in finem corrigente.",
+      "column": "602b",
+      "chunk": 50,
+      "en": "CHAP. XXX. On the good and the evil end, and on the discipline of the Lord correcting unto the end."
+    },
+    {
+      "la": "CAP. XXXI. Quid subtus, et quid supra nos; et cujus vestigia non infirmentur.",
+      "column": "603c",
+      "chunk": 50,
+      "en": "CHAP. XXXI. What is below, and what above us; and whose footsteps are not weakened."
+    },
+    {
+      "la": "CAP. XXXII. Quid sint inimici spirituales, et quomodo eos persequamur.",
+      "column": "604a",
+      "chunk": 50,
+      "en": "CHAP. XXXII. What the spiritual enemies are, and how we are to pursue them."
+    },
+    {
+      "la": "CAP. XXXIII. De timore servili et custodia legis divinae et delectatione vana. De terra, firmamento, oculo, et necessitate variis, deque humilitate.",
+      "column": "604d",
+      "chunk": 51,
+      "en": "CHAP. XXXIII. On servile fear, and the guarding of the divine law, and vain delight. On the land, the firmament, the eye, and various necessity, and on humility."
+    },
+    {
+      "la": "CAP. XXXIV. Misericordiam et veritatem Dei poenitentibus esse necessariam.",
+      "column": "606b",
+      "chunk": 51,
+      "en": "CHAP. XXXIV. That the mercy and the truth of God are necessary to the penitent."
+    },
+    {
+      "la": "CAP. XXXV. De agnitione, et dilectione veritatis.",
+      "column": "607a",
+      "chunk": 51,
+      "en": "CHAP. XXXV. On the recognition and the dilection of truth."
+    },
+    {
+      "la": "CAP. XXXVI. De tabernaculo Dei.",
+      "column": "607a",
+      "chunk": 51,
+      "en": "CHAP. XXXVI. On the tabernacle of God."
+    },
+    {
+      "la": "CAP. XXXVII. Deum fortitudinem, et refugium esse pugnantium.",
+      "column": "607b",
+      "chunk": 51,
+      "en": "CHAP. XXXVII. That God is the strength and the refuge of those who fight."
+    },
+    {
+      "la": "CAP. XXXVIII. De vanitate rerum temporalium.",
+      "column": "607b",
+      "chunk": 51,
+      "en": "CHAP. XXXVIII. On the vanity of temporal things."
+    },
+    {
+      "la": "CAP. XXXIX. Reprobatio luxuriae, avaritiae, et superbiae.",
+      "column": "607d",
+      "chunk": 51,
+      "en": "CHAP. XXXIX. The rejection of lust, avarice, and pride."
+    },
+    {
+      "la": "CAP. XL. Occultos justorum inimicos in judicium re servari, manifestos in hac vita etiam aliquando puniri.",
+      "column": "607d",
+      "chunk": 51,
+      "en": "CHAP. XL. That the hidden enemies of the just are kept for the judgment, the manifest sometimes punished even in this life."
+    },
+    {
+      "la": "CAP. XLI. De armis sapientiae et scuto patientiae.",
+      "column": "608b",
+      "chunk": 52,
+      "en": "CHAP. XLI. On the arms of wisdom and the shield of patience."
+    },
+    {
+      "la": "CAP. XLII. De manifestis et occultis diaboli insidiis.",
+      "column": "608b",
+      "chunk": 52,
+      "en": "CHAP. XLII. On the manifest and hidden snares of the devil."
+    },
+    {
+      "la": "CAP. XLIII. Quod temporalis malorum prosperitas, electis testimonium est aeternae felicitatis.",
+      "column": "609a",
+      "chunk": 52,
+      "en": "CHAP. XLIII. That the temporal prosperity of the evil is for the elect a testimony of eternal happiness."
+    },
+    {
+      "la": "CAP. XLIV. Quod occulta est interim bonorum justitia donec educatur judicanda de praemio.",
+      "column": "609b",
+      "chunk": 52,
+      "en": "CHAP. XLIV. That the justice of the good is meanwhile hidden, until it is brought forth to be judged concerning its reward."
+    },
+    {
+      "la": "CAP. XLV. De utili subjectione erga Deum, et ipsius recta exspectatione.",
+      "column": "609c",
+      "chunk": 52,
+      "en": "CHAP. XLV. On useful subjection toward God, and the right waiting for him."
+    },
+    {
+      "la": "CAP. XLVI. De quatuor hominum generibus, quantum ad vulnera, et cicatrices; de vera sapientia, et praeteritorum memoria",
+      "column": "610c",
+      "chunk": 53,
+      "en": "CHAP. XLVI. On four kinds of men, as regards wounds and scars; on true wisdom, and the memory of things past"
+    },
+    {
+      "la": "CAP. XVII. De duplici hominum vanitate.",
+      "column": "613a",
+      "chunk": 53,
+      "en": "CHAP. XVII. On the twofold vanity of men."
+    },
+    {
+      "la": "CAP. XLVIII. Quia dies hominis brevis, mala, et incerta est, quid dicendum Deo.",
+      "column": "613b",
+      "chunk": 53,
+      "en": "CHAP. XLVIII. Because the day of man is short, evil, and uncertain, what is to be said to God."
+    },
+    {
+      "la": "CAP. XLIX. De mirabilium Dei multitudine et profunditate.",
+      "column": "613c",
+      "chunk": 54,
+      "en": "CHAP. XLIX. On the multitude and the depth of the wonderful things of God."
+    },
+    {
+      "la": "CAP. L. De curiosi et suspiciosi malo.",
+      "column": "613d",
+      "chunk": 54,
+      "en": "CHAP. L. On the evil of the curious and suspicious man."
+    },
+    {
+      "la": "CAP. LI. Quod fontium nomine summum bonum significetur; idque maxime sit desiderabile, et quae toto psalmo tractentur.",
+      "column": "614b",
+      "chunk": 55,
+      "en": "CHAP. LI. That by the name of fountains the highest good is signified; and that it is above all to be desired, and what things are treated in the whole psalm."
+    },
+    {
+      "la": "CAP. LII. De judicio secundum causam, et secundum retributionem. De luce, et veritate Dei; de monte, et tabernaculo; et de laetificatione juventae nostrae.",
+      "column": "618d",
+      "chunk": 56,
+      "en": "CHAP. LII. On judgment according to cause, and according to recompense. On the light, and the truth of God; on the mountain, and the tabernacle; and on the gladdening of our youth."
+    },
+    {
+      "la": "CAP. LIII. Quas semitas declinaverit Dominus.",
+      "column": "619c",
+      "chunk": 56,
+      "en": "CHAP. LIII. What paths the Lord has turned aside."
+    },
+    {
+      "la": "CAP. LIV. De pulvere cogitationum, et terra desideriorum inutilium.",
+      "column": "619c",
+      "chunk": 56,
+      "en": "CHAP. LIV. On the dust of thoughts, and the earth of useless desires."
+    },
+    {
+      "la": "CAP. LV. De forma, gratia, et benedictione a Deo, ad hoc, et propter hoc, etc.",
+      "column": "619d",
+      "chunk": 56,
+      "en": "CHAP. LV. On form, grace, and blessing from God, for this, and on account of this, etc."
+    },
+    {
+      "la": "CAP. LVI. Quomodo Deus mentem beatam sibi per pacem, et amorem conjunctam adjuvet, et quando?",
+      "column": "620a",
+      "chunk": 56,
+      "en": "CHAP. LVI. How God helps the blessed mind joined to him through peace and love, and when?"
+    },
+    {
+      "la": "CAP. LVII. Quae sint opera Domini nobis videnda et prodigia quae posuit super terram.",
+      "column": "620b",
+      "chunk": 57,
+      "en": "CHAP. LVII. What are the works of the Lord that we must see, and the prodigies which he has set upon the earth."
+    },
+    {
+      "la": "CAP. LVIII. Qualiter orandum sit pro remissione peccatorum a Deo obtinenda, ad imitationem David.",
+      "column": "621a",
+      "chunk": 57,
+      "en": "CHAP. LVIII. In what manner one must pray to obtain from God the remission of sins, in imitation of David."
+    },
+    {
+      "la": "CAP. LIX. Quod Deus in sanctis, id est intus plus quam foris mirabilis est.",
+      "column": "622c",
+      "chunk": 57,
+      "en": "CHAP. LIX. That God is wonderful in the saints, that is, more within than outside."
+    },
+    {
+      "la": "CAP. LX. Quod adhaerere Deo, et ponere spem in eo semper bonum sit.",
+      "column": "622c",
+      "chunk": 57,
+      "en": "CHAP. LX. That to cleave to God, and to put one's hope in him, is always good."
+    },
+    {
+      "la": "CAP. LXI. De tribus malis, quibus homo affligitur, et quatuor bonis quibus consolatur.",
+      "column": "622d",
+      "chunk": 57,
+      "en": "CHAP. LXI. On the three evils by which man is afflicted, and the four goods by which he is consoled."
+    },
+    {
+      "la": "CAP. LXII. De quadruplici pace quam diversis loquitur Dominus.",
+      "column": "623b",
+      "chunk": 58,
+      "en": "CHAP. LXII. On the fourfold peace which the Lord speaks to diverse men."
+    },
+    {
+      "la": "CAP. LXIII. Misericordia, et veritas, qua disceptatione sibi mutuo obviam venerint, et justitia, et pax se osculatae sint.",
+      "column": "623c",
+      "chunk": 58,
+      "en": "CHAP. LXIII. By what dispute mercy and truth came to meet each other, and justice and peace kissed."
+    },
+    {
+      "la": "CAP. LXIV. De confessione duplici, et quod Dominus mitis est et suavis.",
+      "column": "625d",
+      "chunk": 59,
+      "en": "CHAP. LXIV. On the twofold confession, and that the Lord is gentle and pleasant."
+    },
+    {
+      "la": "CAP. LXV. De spirituali cithara.",
+      "column": "626c",
+      "chunk": 59,
+      "en": "CHAP. LXV. On the spiritual harp."
+    },
+    {
+      "la": "CAP. LXVI. De fide operatione, et retributione bonorum.",
+      "column": "627a",
+      "chunk": 59,
+      "en": "CHAP. LXVI. On faith, on working, and on the recompense of the good."
+    },
+    {
+      "la": "CAP. LXVII. De duabus scholis virtutis et veritatis, et duplici genere discentium; et quod omnes cupiant esse beati, et pauci studeant esse immaculati.",
+      "column": "627b",
+      "chunk": 59,
+      "en": "CHAP. LXVII. On the two schools of virtue and of truth, and the twofold kind of learners; and that all long to be blessed, and few endeavor to be unstained."
+    },
+    {
+      "la": "CAP. LXVIII. De nominibus praeceptorum Dei, contentis psalmo CXVIII, et de causis eorumdem.",
+      "column": "627d",
+      "chunk": 59,
+      "en": "CHAP. LXVIII. On the names of the precepts of God contained in psalm CXVIII, and on the causes of them."
+    },
+    {
+      "la": "CAP. LXIX. De tribus viis.",
+      "column": "628b",
+      "chunk": 59,
+      "en": "CHAP. LXIX. On the three ways."
+    },
+    {
+      "la": "CAP. LXX. Qui sint in lege Domini ambulantes, qui stantes, et qui ab ea declinantes.",
+      "column": "628c",
+      "chunk": 59,
+      "en": "CHAP. LXX. Who are they that walk in the law of the Lord, who they that stand, and who they that turn aside from it."
+    },
+    {
+      "la": "CAP. LXXI. De directione cordis humani.",
+      "column": "628c",
+      "chunk": 59,
+      "en": "CHAP. LXXI. On the directing of the human heart."
+    },
+    {
+      "la": "CAP. LXXII. Qui Deum ex toto corde exquirant et quid sit Deum exquirere et quomodo sit exquirendus. Et quomodo quis repellatur a mandatis Dei.",
+      "column": "628d",
+      "chunk": 60,
+      "en": "CHAP. LXXII. Who they are that seek God out with the whole heart and what it is to seek God out and how he is to be sought out. And how one is driven back from the commandments of God."
+    },
+    {
+      "la": "CAP. LXXIII. Abscondenda quomodo sint eloquia Domini.",
+      "column": "629d",
+      "chunk": 60,
+      "en": "CHAP. LXXIII. How the utterances of the Lord are to be hidden."
+    },
+    {
+      "la": "CAP. LXXIV. Quod justificationes fiant propter opera.",
+      "column": "630a",
+      "chunk": 60,
+      "en": "CHAP. LXXIV. That justifications come about on account of works."
+    },
+    {
+      "la": "CAP. LXXV. Loquendi quae sint impedimenta et quae judicia cordis et oris. Item de quatuor quibus judicia fiunt.",
+      "column": "630b",
+      "chunk": 60,
+      "en": "CHAP. LXXV. What are the hindrances to speaking and what are the judgments of the heart and of the mouth. Also on the four ways in which judgments are made."
+    },
+    {
+      "la": "CAP. LXXVI. Quis in mandatis Dei exerceatur.",
+      "column": "630d",
+      "chunk": 60,
+      "en": "CHAP. LXXVI. Who is exercised in the commandments of God."
+    },
+    {
+      "la": "CAP. LXXVII. De multiplici via Dei, et qui eam considerent.",
+      "column": "631a",
+      "chunk": 60,
+      "en": "CHAP. LXXVII. On the manifold way of God, and who they are that consider it."
+    },
+    {
+      "la": "CAP. LXXVIII. Quomodo dulcia dicat eloquia Domini faucibus suis, utrum ea manducando, et si sic cibus sunt, qualis ergo cibus.",
+      "column": "631a",
+      "chunk": 61,
+      "en": "CHAP. LXXVIII. How he calls the utterances of the Lord sweet to his throat, whether by eating them, and if so they are food, of what kind then the food is."
+    },
+    {
+      "la": "CAP. LXXIX. Quomodo Christus sit nobis lucerna.",
+      "column": "632c",
+      "chunk": 61,
+      "en": "CHAP. LXXIX. How Christ is a lamp to us."
+    },
+    {
+      "la": "CAP. LXXX. Oculi bonorum quomodo sint ad Dominum, etc.",
+      "column": "632d",
+      "chunk": 61,
+      "en": "CHAP. LXXX. How the eyes of the good are toward the Lord, etc."
+    },
+    {
+      "la": "CAP. LXXXI. Bonum, et jucundum simul quod sit.",
+      "column": "632d",
+      "chunk": 61,
+      "en": "CHAP. LXXXI. What it is that is good and joyous at once."
+    },
+    {
+      "la": "CAP. LXXXII. Quare Dominus judicium suum in finem servavit.",
+      "column": "633a",
+      "chunk": 61,
+      "en": "CHAP. LXXXII. Why the Lord has kept his judgment to the end."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "TIT. II. *De cibo Emmanuelis, de quo scriptum est",
+      "en": "TITLE II. *On the food of Emmanuel, of whom it is written",
+      "column": "477b",
+      "chunk": 3
+    },
+    {
+      "la": "TIT. II. *De cibo Emmanuelis, de quo scriptum est",
+      "en": "TITLE II. *On the food of Emmanuel, of whom it is written",
+      "column": "479d",
+      "chunk": 4
+    },
+    {
+      "la": "TIT. IV. *De stulto qui ut",
+      "en": "TITLE IV. *On the fool who as",
+      "column": "481c",
+      "chunk": 4
+    },
+    {
+      "la": "et de justo qui",
+      "en": "and on the just man who is",
+      "column": "481c",
+      "chunk": 4
+    },
+    {
+      "la": "TIT. LXXXI. *De eo quod scriptum est",
+      "en": "TITLE LXXXI. *On that which is written",
+      "column": "516a",
+      "chunk": 17
+    },
+    {
+      "la": "TIT. LXXXVI. *Quomodo Christus dixit",
+      "en": "TITLE LXXXVI. *How Christ said",
+      "column": "519c",
+      "chunk": 18
+    },
+    {
+      "la": "TIT. XCI",
+      "en": "TITLE XCI",
+      "column": "521a",
+      "chunk": 19
+    },
+    {
+      "la": "TIT. CII. *De eo quod scriptum est",
+      "en": "TITLE CII. *On that which is written",
+      "column": "533b",
+      "chunk": 23
+    },
+    {
+      "la": "TIT. CXVI. *De eo quod scriptum est",
+      "en": "TITLE CXVI. *On that which is written",
+      "column": "543a",
+      "chunk": 27
+    },
+    {
+      "la": "TIT. CXXXII",
+      "en": "TITLE CXXXII",
+      "column": "549c",
+      "chunk": 29
+    },
+    {
+      "la": "TIT. CLVIII. *Quid significet quod scriptum est",
+      "en": "TITLE CLVIII. *What is signified by that which is written",
+      "column": "556b",
+      "chunk": 32
+    },
+    {
+      "la": "TIT. CLXVI. *De illo Pauli",
+      "en": "TITLE CLXVI. *On that word of Paul",
+      "column": "560d",
+      "chunk": 33
+    },
+    {
+      "la": "TIT. CLXX. *De eo quod scriptum est",
+      "en": "TITLE CLXX. *On that which is written",
+      "column": "563b",
+      "chunk": 34
+    },
+    {
+      "la": "TIT. CLXXIX. *De eo quod scriptum est",
+      "en": "TITLE CLXXIX. *On that which is written",
+      "column": "576c",
+      "chunk": 40
+    }
+  ],
+  "unparsed": [
+    {
+      "raw": "(Ger. III)",
+      "reason": "unknown-book",
+      "column": "595a",
+      "chunk": 47
+    }
+  ],
+  "proseNotes": []
+}
