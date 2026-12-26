@@ -182,3 +182,8 @@ Conjecture: **'non ex tali sexu TALITER afficitur, sed in tali sexu ex tali natu
 
 The sentence exists to deny that the SEX is what affects love, and to assign the effect to nature; 'aliter' makes it deny instead that love is affected OTHERWISE by such a sex, i.e. it concedes the point being denied. The immediately following sentence prints the word the antithesis requires: 'extra talem sexum TALITER affici non potest' — 'taliter', not 'aliter', is the operative adverb. The same denial is stated two sentences earlier: 'amor conjugalis non propter sexum dissimilem sacramentum est, sed propter naturam differentem.'
 
+
+## CORRECTIONS, 2026-12-26 (found while 11082 *De sacramentis* was translated)
+- **Whole work: *dilectio* "dilection", *diligere* "cherish"** (Wilson's ruling of 2026-12-24, later than this page); "love" now only for *amor, amare*. Every place counted by script, Latin against English.
+- **0871B** *aut non carnem gignere caro?*: "or flesh beget that which is not flesh?" (was "or flesh not beget flesh?", which lost the puzzle).
+- **0871D** *a sola muliere formandum concipitur*: conceived by the woman alone, sown by both (was "is conceived" by nobody).

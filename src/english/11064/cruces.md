@@ -514,3 +514,6 @@ Conjecture: **sive insigne (for printed 'sine insigne')**
 
 The causal clause immediately following asserts the opposite of the printed phrase: the human figure's erectness 'affords a more evident and more comely aspect' — i.e. the figure precisely HAS the distinguishing mark, which is why 'luculentum' is predicated of it. 'Sive insigne' completes the standard gloss-triplet ('clarum et evidens, sive insigne') that Hugh uses throughout this passage. Grammar corroborates: 'insigne' is neuter nominative/accusative and cannot govern 'sine', which requires the ablative 'insigni'.
 
+
+## CORRECTIONS, 2026-12-26 (found while 11082 *De sacramentis* was translated)
+- **0952B** *Nec ... corpus et sanguinem tantum significari*: "Nor are the body and blood only signified" (the "only" stood on the wrong words).

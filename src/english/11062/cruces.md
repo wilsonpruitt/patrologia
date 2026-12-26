@@ -56,3 +56,7 @@ Conjecture: **confidentes for confitentes ('humbly confessing their sins'); the 
 
 The clause is the antithesis of the Jews in the same sentence, 'qui ... in sua justitia praesumebant' and 'humilem Christi adventum superbe contempserunt.' To be 'confident in one's sins' is presumption, the very posture for which the Jews are here cast off; the contrasting term must be confession, as 'humiliter' and 'Deique justitiam praeferentes' both require.
 
+
+## CORRECTIONS, 2026-12-26 (found while 11082 *De sacramentis* was translated)
+- **0425B** `[cj:]` *quidquid est praevisum, esse constat*: 11082 (0214D) has *quidquid fit provisum esse constat*, the converse he needs. Read on the reprint of PL 175 (pdf 297).
+- **0425D** `[cj:]` *hominum creduli*: 11082 (0215A) *omnino creduli*. Read on the same page.

@@ -29,3 +29,6 @@ Conjecture: **his exceptis in quibus Dei Patris dilectio offenditur (delete non)
 
 As printed, the exception clause carves out the cases where God is NOT offended, i.e. it commands obedience to parents precisely in what offends God — the reverse of the rule the same work has just laid down. Chunk 0000 @0010B: 'qui cavet sollicite ne in sua servitute, vel pro timore hominis contra Deum quid faciat' ('who carefully takes heed lest in his service he do anything against God for fear of man'), and @0010A-C the whole argument that human honour is a lesser thing subordinated to latria owed God alone. The immediately preceding sentence in this same chunk (@0013A) states the governing principle: 'Deus diligendus est propter seipsum, et homo propter Deum' — man is loved for God's sake, so obedience to man cannot be commanded in the very cases where God is offended.
 
+
+## CORRECTIONS, 2026-12-26 (found while 11082 *De sacramentis* was translated)
+- **0013D** "to harm neither his own nor another's life". **0014B** *summam ... perfectionem* "the highest perfection" (as 11082, 0360B).

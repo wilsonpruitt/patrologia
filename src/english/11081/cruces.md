@@ -175,3 +175,8 @@ Conjecture: **Quare de faciendis unum tantum praeceptum datum est, et de non fac
 
 The sentence immediately before it has just counted them the other way: 'Primum erat: Honora patrem tuum et matrem tuam ... secundum: Non occides; tertium: Non maechaberis ... Primum secundum praeceptionem factum est; SEX ALIA secundum prohibitionem' — one positive precept (things to be done), six prohibitions (things not to be done). The Master's answer then confirms the same distribution: 'ideo in malis cavendis ... SINGULATIM instruendus erat, ad bona vero agenda ad obedientiam SOLUMMODO revocandus' ('therefore in guarding against evils he had to be instructed one by one, but for doing good things he had only to be recalled to obedience'). As printed the question asks the reverse of both its neighbours.
 
+
+## CORRECTIONS, 2026-12-26 (found while 11082 *De sacramentis* was translated)
+- **0032B** a full stop for the comma before "Men of the written law".
+- **0038D** *quem ... adipiscitur*: man is the subject: "which he obtains in the sacrament itself and through it" (11082, 0346C).
+- **0039D-0040A** *in mandatis suis* is God's commandments (11082, 0348C: *qui Deum aliquando in praeceptis suis contempsit*); obedience and honor are what he shows to the man set above him.
