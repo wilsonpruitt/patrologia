@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S75, C3 Adnotationes mysticae in Psalmos, chunks 0043-0048. s262 = the 1855 printing, which our file follows; 1880 by OCR (u0196, g104, cur), nemine (0399B) by eye in u0196.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c3/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c3/u0196, g104, cur",
+  "page_map": "translate/victorine-c3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0387C",
+      "to": "0388D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0387",
+      "source": "s262 c0387.png read by eye, whole text of the range, both columns, against our file; corners taken from the page map; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "Below the head ADNOTATIO IN PSALMUM XC. only; above it is S74's. nocturno. A sagitta (0387C), satis imprudenter (0388D) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0389A",
+      "to": "0390D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0389",
+      "source": "s262 c0389.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "Three verses set as verse (0389B-C); the third, Gutta cavat, also on its own line, run on in our file. (Job xvii), (Jer. iv) plain. et quartam (0390D) plain. The whole of 0390D is on this sheet. Our file agrees. No foot note."
+    },
+    {
+      "from": "0391A",
+      "to": "0392D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0391",
+      "source": "s262 c0391.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "in Dei judicio (0392D) plain, enlarged, a blot before Dei. Right margin worn in 0392A-D; nothing lost. Our file agrees. No foot note."
+    },
+    {
+      "from": "0393A",
+      "to": "0394D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0393",
+      "source": "s262 c0393.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "quando occultius (0393D) plain, enlarged; emittit (0393B) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0395A",
+      "to": "0396D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0395",
+      "source": "s262 c0395.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "singularibus, quas circa ... circa (0395B) plain; (I Paral. x) plain. Right margin inked; nothing lost. Our file agrees. No foot note."
+    },
+    {
+      "from": "0397A",
+      "to": "0398D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0397",
+      "source": "s262 c0397.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "contentio (0397B), fideliter twice (0397A-B), (Psal. lviii) twice plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0399A",
+      "to": "0400D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0399",
+      "source": "s262 c0399.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "nomine persequente (0399B): second letter filled with ink, enlarged, looks like o; u0196 seen beside it has nemine. in tentatione (0400C) plain, two words. Our file agrees. No foot note."
+    },
+    {
+      "from": "0401A",
+      "to": "0402D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0401",
+      "source": "s262 c0401.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "Head EXPOSITIO CANTICI HABACUC. across both columns. (Job 30) arabic; triginta, vel quadraginta quinque (0401B), (Luc. vi) plain. saepe (0402D) worn. Our file agrees. No foot note."
+    },
+    {
+      "from": "0403A",
+      "to": "0404D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0403",
+      "source": "s262 c0403.png read by eye, whole text of the range, both columns, corners read, against our file; doubtful words enlarged; stops compared a second time by script with the OCR of s262",
+      "found": "de hoc dicit (0403C), voluit; tibi (0403C), eripitur? nisi (0404D) plain. Right margin worn; nothing lost. Ends 0404D erigitur. with nothing printed below; c0405 opens In Cantica canticorum explicatio. Our file agrees. No foot note."
+    }
+  ]
+}

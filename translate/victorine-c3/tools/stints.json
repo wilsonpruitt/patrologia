@@ -79,5 +79,14 @@
   "chunk_find": "in excelso locuti sunt; hoc pertinet",
   "chunk_replace": "in excelso locuti sunt, hoc pertinet",
   "why": "s262: comma"
+ },
+ {
+  "col": "0399B",
+  "chunk": "0046",
+  "tei_find": "nomine persequente",
+  "tei_replace": "nemine persequente",
+  "chunk_find": "nomine persequente",
+  "chunk_replace": "nemine persequente",
+  "why": "s262 enlarged: second letter filled with ink, e or o; the 1880 prints nemine, and so the verse (Prov. 28:1)"
  }
 ]
