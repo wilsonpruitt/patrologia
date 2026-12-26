@@ -1080,3 +1080,27 @@ It binds *Miscellanea* III-VII (11093), which work many of these pieces over. **
 | *gaudium iniquitatis, vanitatis, veritatis, felicitatis* | the joy of iniquity, of vanity, of truth, of happiness | with *dolor confusionis, exercitationis* the pain of confusion, of exercise |
 | *licitus* | lawful | |
 | *jejuni, pleni, mali*, of persons | those who fast, the full, the evil | never a form heard as a thing or an act |
+
+**H2. The Psalms, vices, temptation, fire, the soul's powers (TIT. CLVIII to the end; Book II)**
+
+| Latin | English | limits |
+|---|---|---|
+| a verse and its note | the verse so worded that each word he argues from can be taken out of it; the note repeats the same English word | *Domine* "Lord", *Deus* "O God", in verse and prayer |
+| Ps. 1:1 · 9:5 · 15:6 · 15:8 | has not gone in the counsel · thou hast made judgment, and my cause · The cords have fallen to me in excellent places · I foresaw the Lord in my sight always | 0589A · 0591A · 0596A · 0597C |
+| Ps. 16:4 · 16:13 · 17:2-3 · 17:36-37 | I have kept hard ways · outrun him, and trip him up, thy blade (*framea*) · my firmament, my refuge, my upholder · thy discipline has corrected me unto the end; thou hast enlarged my steps below me | 0599A · 0600C-0601A · 0601B · 0602B-0603C |
+| Ps. 26:9 · 24:15 · 50:3 · 84:11-12 | Do not turn aside in anger from thy servant · he will pluck my feet out of the snare · Have mercy on me, O God, according to thy great mercy · Mercy and truth have met each other ... Truth has sprung from the earth, and justice has looked forth from heaven | 0593B, 0629C · 0605C · 0621A · 0623C |
+| Ps. 37:6 · 41:2, 8 · 45:11 · 118:1-2 | My scars have rotted, and been corrupted, from the face of my foolishness · As the stag desires the fountains of waters; abyss calls upon abyss · Be at leisure, and see · Blessed are the unstained in the way | 0610C · 0614C, 0616D · 0621A · 0627B |
+| Isa. 9:6 | A child has been born to us, and a son has been given to us ... Wonderful, strong God, Father of the age to come, prince of peace | 0592A, 0620D |
+| *via, lex, testimonia, mandata, justificationes, judicia, sermones, eloquia, mirabilia, aequitas, verba, veritas, justitia* | way, law, testimonies, commandments, justifications, judgments, discourses, utterances, wonderful things, equity, words, truth, justice | the names in Ps. 118, 0628A |
+| *susceptor · suscipere* | upholder · uphold | "taken up" to glory, 0618B |
+| *nasci · pasci · depasci* of fire | be born · be fed · eat away | "feed upon" of wolves, 0499B |
+| *sanativus · sanus · aegrotativus · aegrotus* | hale · healthy · sickly · sick | 0575C-0576C |
+| *tentatio, tentamentum · instantia · incursus* | temptation · pressing · onset | *experiri* of God: try |
+| *profundum peccatorum* | the depth of sins | Prov. 18:3; 0602B-C |
+| *inspiratio · aspiratio · occasio* | inspiration · inbreathing · occasion | the three softenings of the heart, 0559D |
+| *vis, virtus animae* · *ratio · sensualitas · animalitas* | force, power of the soul · reason · sensuality · animality | |
+| *obedientia ex ratione, secundum rationem, praeter rationem* | out of reason, according to reason, beside reason | *licite* lawfully; *media* indifferent |
+| *generatio* of the Son · *genitura* | generation · begetting | 0558A, 0590B |
+| *confabulatio, colloquium mulieris* | talk, conversation with a woman | never "of" |
+| *occulte, latenter* | secretly, covertly | not "hiddenly" |
+| *aequanimiter* | with an even mind | |
