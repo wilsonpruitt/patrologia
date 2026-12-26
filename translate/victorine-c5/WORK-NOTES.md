@@ -1,0 +1,43 @@
+# C5 = 11082, Hugh of Saint Victor, *De sacramentis Christianae fidei*: notes that bind S89-S119 (coordinator, 2026-12-26)
+**What this work is:** the whole of the faith told in order, from the first day to the last: Book I to the written Law, Book II from the Incarnation to the life to come. Not a schoolbook of extracts like the *Summa sententiarum* (C2): a teacher thinks aloud, builds a point by short balanced clauses, answers someone who objects, warms as he goes, and stops to pray or to marvel. Long rhythmical periods beside sentences of three words. Keep both. Where the Latin repeats a word four times to carry the argument, so does the English.
+Voice: Hugh in English here: `src/english/11084/0004.md`, `src/english/11090/0001.md`, `src/english/11072/0010.md`; for doctrine `src/english/11081/0001.md`, `src/english/11091/0032.md`.
+**He reused his own drafts and says so in the preface.** `F/SHARED-ENGLISH.tsv` gives the live English of every stretch that stands in another work of his. Same Latin, same English, unless a later GLOSSARY section overrules it; where he changed the Latin, the change must show. Never edit the live works; an error found there goes in your report.
+
+## Terms (GLOSSARY §§ A, R1-R15 bind, later over earlier; for doctrine § R13 first)
+| Latin | English | limits |
+|---|---|---|
+| *sacramentum* | **sacrament, always** (Wilson, by the plan): of the Incarnation, the old Law, a holy sign, a holy oil | *mysterium* mystery |
+| *res sacramenti · virtus sacramenti · res et virtus* | the thing of the sacrament · the power of the sacrament · thing and power | "thing" always |
+| **the definition (317D)** | "A sacrament is a bodily or material element set forth outwardly to the senses, representing by likeness, signifying by institution, and containing by sanctification, some invisible and spiritual grace." | the pilot tries it on the Latin and fixes it word for word; then it never varies |
+| *similitudo · institutio · sanctificatio* | likeness · institution · sanctification | |
+| *repraesentare · significare · continere · conferre* | represent · signify · contain · confer | |
+| *opus conditionis · opus restaurationis · conditio · creatio · reparatio, reparare* | work of creation · work of restoration · creation (condition, of a state) · creating · reparation, restore | 183B: "the work of creation is the creating of the world" |
+| *causae primordiales* | primordial causes | |
+| *voluntas · beneplacitum · signum beneplaciti · operatio, permissio, praeceptio, prohibitio* | will · good pleasure · sign of the good pleasure · working, permission, precept, prohibition | *velle* will, *velle esse* will to be, *nolle* will not, *non velle* not will |
+| *potentia, sapientia, bonitas (benignitas) · potestas* | power, wisdom, goodness (kindness) · authority beside *potentia*, else power | 0216, 0228 settle: say how |
+| *oculus carnis, rationis, contemplationis* | eye of the flesh, of reason, of contemplation | |
+| *cognitio · fides · credulitas* | knowledge · faith · belief | |
+| *appetitus justi, commodi* | appetite for the just, for the advantageous | *commodum* advantage |
+| *liberum arbitrium · concupiscentia · ignorantia · vitium · culpa · poena · reatus* | free choice · concupiscence · ignorance · flaw (vice, of a habit) · fault · punishment · guilt | R13 |
+| *dispensatio, dispensator · remedium · observantia · clausula* | ⚑ dispensation, dispenser · remedy · observance · section | the pilot settles |
+| *assumere hominem · homo assumptus · persona, natura, substantia* | assume man · the man assumed · person, nature, substance | never "humanity" for *homo* |
+| *corpus Christi, participatio, communicare* | body of Christ, participation, communicate | *spiritualis participationis Jesu* (467B): with the live 11064 |
+| *conjugium · matrimonium · nuptiae · connubium · societas, consensus* | marriage · matrimony · wedlock · wedded union · fellowship, consent | R13; cruces-S65 of 11091 |
+| *poenitentia, compunctio, confessio, satisfactio, claves, dimittere, remittere* | penitence, compunction, confession, satisfaction, keys, forgive, remit | R2; live 11540 |
+| *amor · dilectio · charitas · diligere* | love · dilection · charity · cherish | § A, no exemption |
+| *primus homo · parens · posteri · traducere, ex traduce* | the first man · parent · descendants · transmit, by transmission | |
+
+## Rules
+- **Title** "ON THE SACRAMENTS OF THE CHRISTIAN FAITH." "BOOK ONE BEGINS." as printed · "PART ONE. THE SIX DAYS, ON THE WORKS OF CREATION." · "CHAP. I. *That there is one beginning, by which all things were made out of nothing.*" The lists and tables are translated LAST (S119), from the finished heads; where the print of the list differs from the head (`F/LIST-VS-HEADS.tsv`), so does the English. Put your heads in a table in your cruces.
+- **Who speaks.** *Quidam dicunt, quaerunt, dicis, fortassis dicis, respondeo*: the objector is often "you". No quotation marks of ours; order the English so that no reader takes the objection for Hugh's answer. List the turns in your cruces, as S57 did for 11091.
+- **The Fathers:** II.1 and II.16-18 are in great part Augustine and Gregory, sometimes named in the head only. `F/FATHERS.tsv` gives source and bounds. Translate the Latin Hugh prints.
+- **Second witnesses:** Werner of St Blasien, `sources/pl/tei/10602.xml` (`F/WERNER.tsv`), Ivo, Lombard and the Fathers, all in LATIN. Look before a `[cj:]` and say in the crux what each has. A witness decides a `[cj:]`, never a patch.
+- **Negatives.** God's will (I.4), the being able to sin (I.5-7), the keys and the return of sins (II.14), marriage (II.11): one *non* reverses the teaching. Test each definition against the place where he repeats it. In C1-C4 one small wrong word of the print turned the sense about once in 1,000 words: expect it.
+- Compare every page of your range with b54 (1854) word by word, `raw/scans/victorine-c5/b54/`; depth "full"; last line of each column too. `SETUP2-*.md` lists what the second checkers found.
+- What he says of Jews, women, unbaptized infants and the damned is translated as he says it, no softer and no harder.
+- "Will" in plain futures of the running text; "shall" for command, promise and threat in Scripture. "Omnipotent". Wrong locators as printed; list them.
+- Very long paragraphs (0089 has 3,178 words) stay one paragraph.
+- ⛔ A complete English translation exists in copyright, and partial ones. Never consult, recall or quote one; nor a modern critical text.
+
+## Who owns what
+`STINTS.tsv`, last column. The pilot = S98 (I.8-9) and S108 (II.8-9); S89 may run beside them for the voice. All later stints read the pilot's tables.
