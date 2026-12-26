@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S120 (pilot), 11101, chunks 0000-0004. a54 = the 1854 printing, which our file follows; g79 = the 1879 reprint, opened only at the doubtful places named here and in the cruces.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d0/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d0/g79 (doubtful places only)",
+ "page_map": "translate/victorine-d0/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0191",
+   "to": "0192D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0191",
+   "source": "a54 c0191.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Prologue word for word as our file. No foot note."
+  },
+  {
+   "from": "0193A",
+   "to": "0194D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0193",
+   "source": "a54 c0193.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. Note 5: two points in our copy that neither print has (comparata; and gratuitis,), patches 4-5."
+  },
+  {
+   "from": "0195A",
+   "to": "0196D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0195",
+   "source": "a54 c0195.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. Stop after ratione (0196C) is printed. Notes 6-9 and the opening of 10 agree."
+  },
+  {
+   "from": "0197A",
+   "to": "0198D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0197",
+   "source": "a54 c0197.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. In numero semper (0198B) plain in both prints, non lacking. Notes 10-14 agree."
+  },
+  {
+   "from": "0199A",
+   "to": "0200D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0199",
+   "source": "a54 c0199.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "divitur (0199C) printed; solitariam as patched. Notes 15-20 agree."
+  },
+  {
+   "from": "0201A",
+   "to": "0202D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0201",
+   "source": "a54 c0201.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "per anum (0201B), our file annum: patch 1. ad rhetoricam (0202A) printed. Notes 21, 21*, 22, 22*, 23, 23*, 24 agree."
+  },
+  {
+   "from": "0203A",
+   "to": "0204D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0203",
+   "source": "a54 c0203.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "First letters of facta (0204A) broken in a54, plain in g79. Letters C and D stand once in the gutter below the head of Book II, C beside CAP. I, D beside the end of the head of CAP. II, as our anchors 0203C-D and 0204C-D. Notes 24*, 25: patefiet, sucurrit, patches 2-3."
+  },
+  {
+   "from": "0205A",
+   "to": "0206D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0205",
+   "source": "a54 c0205.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Letter for letter with our file. exaggregationem (0206C) printed in both. No foot note."
+  },
+  {
+   "from": "0207A",
+   "to": "0208D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0207",
+   "source": "a54 c0207.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "Terra die (0207D) and pro nunquam (0208A) plain in both prints; perpetuus Maius as patched. No foot note."
+  },
+  {
+   "from": "0209A",
+   "to": "0210A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0209",
+   "source": "a54 c0209.png read by eye in half-columns, word by word against our Latin, corners checked",
+   "found": "viginti quatuor (0209B) plain in both. Letters A-C stand above the head of Book III, D below it beside CAP. I. Chapter X and the lower half are S121's; note 26 not compared."
+  }
+ ]
+}

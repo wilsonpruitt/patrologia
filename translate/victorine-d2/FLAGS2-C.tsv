@@ -1,0 +1,542 @@
+chunk	column	our_word	g135_ocr	g37_ocr	type	context	verdict
+0044	0760B	nec	nee	=	negative	nulli licet operari ut nec ardenti diviti licuit; sed	OK: OCR noise, print = ours (read by eye)
+0044	0760B	Abiit	Abüit	Abit	both-copies-differ(readings differ)	Siloe (quod interpretatur missus). Abiit ergo, et lavit: et	OK: print = ours (read by eye); OCR noise
+0044	0760C	mendicabat?	=	=	nonword(both OCR agree)	est, qui sedebat, et mendicabat? Saliva est divinitas; terra,	OK: correct in print (read by eye); wordlist miss
+0044	0760C	linitio	=	=	nonword(both OCR agree)	peccatum; lutum, incarnationis sacramentum; linitio et lavatio, fides cum	OK: correct in print (read by eye); wordlist miss
+0044	0760C	lavatio,	=	=	nonword(both OCR agree)	incarnationis sacramentum; linitio et lavatio, fides cum baptismo; receptio	OK: correct in print (read by eye); wordlist miss
+0044	0760C	receptio	=	=	nonword(both OCR agree)	lavatio, fides cum baptismo; receptio luminis contemplatio supernae claritatis.	OK: correct in print (read by eye); wordlist miss
+0044	0760D	humectetur	=	=	nonword(both OCR agree)	id est humore terrae humectetur et tale quale prius	OK: correct in print (read by eye); wordlist miss
+0044	0760D	alterationem	=	=	nonword(both OCR agree)	esse desinat, et per alterationem vegetationis aliud fiat, solum	OK: correct in print (read by eye); wordlist miss
+0044	0760D	putrefactum,	=	=	nonword(both OCR agree)	pinguedine et humiditate terrae putrefactum, statim herbam germinat, stipulam	OK: correct in print (read by eye); wordlist miss
+0044	0761A	electae	electee	electi	both-copies-differ(readings differ)	confessores, virgines et omnes electae animae, quotquot fuerunt ab	OK: print = ours (read by eye); OCR noise
+0044	0761B	Et	vir).Et	vi).Et	both-copies-differ(readings differ)	filiorum Israel (Apoc. VII) Et deinceps: Posthaec vidi turbam	OK: print = ours (read by eye); OCR noise
+0044	0761B	Posthaec	Posthac	Post	both-copies-differ(readings differ)	(Apoc. VII) Et deinceps: Posthaec vidi turbam magnam, quam	OK: print = ours (read by eye); OCR noise
+0044	0761B	praecedent	precedentia	priecedeutia	both-copies-differ(readings differ)	ante adventum Redemptoris per praecedent a sacramenta redemptionis ad	PATCH (pass2-C.json): g135 sheet 761: print 'per praecedentia sacramenta'; ours splits praecedentia into 'praecedent a' (a non-word and a stray 'a').
+0044	0761C	justificabantur	=	=	nonword(both OCR agree)	qui ante adventum Christi justificabantur ad comparationem eorum, qui	OK: correct in print (read by eye); wordlist miss
+0044	0761C	jubilant	=	=	nonword(both OCR agree)	omnes gentes plaudunt manibus, jubilant Deo in voce exsultationis	OK: correct in print (read by eye); wordlist miss
+0044	0761D	quae	qu:	qui»	both-copies-differ(readings differ)	jubetur, praesentem Ecclesiam designavit, quae bonos et malos simul	OK: print = ours (read by eye); OCR noise
+0044	0762A	facta,	=	faeta,	one-copy-differs(ours a word)	piscatio post Domini resurrectionem facta, in solam dexteram missa	OK: print = ours (read by eye); OCR noise
+0044	0762A	pertinget,	=	=	nonword(both OCR agree)	gloriam, sola electorum Ecclesia pertinget, quae de sinistro opere	OK: correct in print (read by eye); wordlist miss
+0044	0762A	scindant.	=	=	nonword(both OCR agree)	ipsam quoque Ecclesiam haeresibus scindant. In ista vero piscatione	OK: correct in print (read by eye); wordlist miss
+0044	0762A	dissentionibus	=	=	nonword(both OCR agree)	pace requiescens, nullis jam dissentionibus dilaniatur. Miserunt ergo retia,	OK: correct in print (read by eye); wordlist miss
+0044	0762A	dilaniatur.	=	=	nonword(both OCR agree)	requiescens, nullis jam dissentionibus dilaniatur. Miserunt ergo retia, et	OK: correct in print (read by eye); wordlist miss
+0044	0762A	valebant	volebant	volebant	both-copies-differ(same reading)	retia, et jam non valebant trahere prae multitudine piscium.	VARIANT: ours valebant, print volebant (g135 and g37, e/o read at the plate). Both construe; ours = Vulgate Jn 21:6 non valebant; keep ours.
+0044	0762A	prendidistis	=	=	nonword(both OCR agree)	Afferte de piscibus quos prendidistis nunc. Ascendit Simon Petrus,	OK: correct in print (read by eye); wordlist miss
+0044	0762A	nunc.	+p	+p	plate-has-words-TEI-lacks	piscibus quos prendidistis nunc. Ascendit Simon Petrus, et	OK: no word missing from ours (read by eye); OCR noise
+0044	0762B	operationem	operatioc	operatio(	both-copies-differ(readings differ)	ille in hoc spiritu operationem percipit, qui fidem Trinitatis	OK: print = ours (read by eye); OCR noise
+0044	0762C	trigonum	=	=	nonword(both OCR agree)	comprehendi. Ducamus igitur per trigonum decem et septem, et	OK: correct in print (read by eye); wordlist miss
+0044	0762C	trigonum	=	=	nonword(both OCR agree)	est: ducamus ergo per trigonum quinquaginta et unum, fiunt	OK: correct in print (read by eye); wordlist miss
+0044	0763A	non	(absent)	(absent)	negative	dicit, plenum magnis piscibus] non est scissum rete, id	OK: OCR noise, print = ours (read by eye)
+0044	0764A	non	(absent)	(absent)	negative	sed infer eos haereses non erant. LIBER SECUNDUS. IN	OK: OCR noise, print = ours (read by eye)
+0044	0764A	SECUNDUS.	(absent)	(absent)	tei-extra-word(absent in both)	haereses non erant. LIBER SECUNDUS. IN MATTHAEUM. CAP. I.	OK: print sets LIBER SECUNDUS / IN MATTHAEUM as a full-width head at sheet 763; order matches ours.
+0045	0763B	non	nonin	=	negative	non in valle pravitatis, non in campo effrenatae dissolutionis	OK: OCR noise, print = ours (read by eye)
+0045	0763D	satir.	=	=	nonword(both OCR agree)	(HORAT., Satir. lib. I, satir. I, 106.) quia sicut	OK: correct in print (read by eye); wordlist miss
+0045	0763D	asperitatis,	=	=	nonword(both OCR agree)	non debet esse nimiae asperitatis, sic non debet esse	OK: correct in print (read by eye); wordlist miss
+0045	0763D	est	+p	+p	plate-has-words-TEI-lacks	talis lenitas non est multum laudanda, quia patitur	OK: no word missing from ours (read by eye); OCR noise
+0045	0764C	internae	interni	intern:	both-copies-differ(readings differ)	humilitatis; lugeat iracundus amissionem internae tranquillitatis, lugeat avarus amissionem	OK: print = ours (read by eye); OCR noise
+0045	0764C	gratiae	grati:	gratise	both-copies-differ(readings differ)	alii lugent ex suavitate gratiae divinitus sibi collatae; alii	OK: print = ours (read by eye); OCR noise
+0045	0764C	collatae;	collati	=	one-copy-differs(ours a word)	suavitate gratiae divinitus sibi collatae; alii ampliori fervore accensi,	OK: print = ours (read by eye); OCR noise
+0045	0764D	recubitus	=	=	nonword(both OCR agree)	in foro, et primos recubitus in coenis, et cathedras	OK: correct in print (read by eye); wordlist miss
+0045	0765A	non	(absent)	(absent)	negative	possunt fieri beati, quia non possunt saturari. Totus enim	OK: OCR noise, print = ours (read by eye)
+0045	0765A	aeternae	sterne	wmterne	both-copies-differ(readings differ)	justitiae, perveniemus ad satietatem aeternae gloriae. Beati misericordes, quoniam	OK: print = ours (read by eye); OCR noise
+0045	0765B	dimittemini.	=	=	nonword(both OCR agree)	exhibe. Dimittite, inquit, et dimittemini. Secundum enim mensuram, qua	OK: correct in print (read by eye); wordlist miss
+0045	0765B	nec	=	nee	negative	corde sunt illi, qui nec pulvere inutilis cogitationis, nec	OK: OCR noise, print = ours (read by eye)
+0045	0765C	submergunt	=	=	nonword(both OCR agree)	erigunt, qui vitia adversantia submergunt et exstinguunt, et quidquid	OK: correct in print (read by eye); wordlist miss
+0045	0765C	operisve	=	=	nonword(both OCR agree)	se perversae cogitationis, locutionis operisve deprehendunt, prudenter et potenter	OK: correct in print (read by eye); wordlist miss
+0045	0765C	nec	=	nee	negative	prudenter et potenter expellunt, nec aliquid turbationis in regno	OK: OCR noise, print = ours (read by eye)
+0045	0766A	vexemur,	=	=	nonword(both OCR agree)	murmuremus, si in paucis vexemur, quia in multis bene	OK: correct in print (read by eye); wordlist miss
+0045	0766A	disponemur	=	=	nonword(both OCR agree)	quia in multis bene disponemur (Sap. III) Igitur per	OK: correct in print (read by eye); wordlist miss
+0045	0766B	aeternam;	«wternam	:ternam	both-copies-differ(readings differ)	temporaliter factam, ad misericordiam aeternam; per cordis munditiam, ad	OK: print = ours (read by eye); OCR noise
+0045	0766B	filiationem;	=	=	nonword(both OCR agree)	per pacem, ad Dei filiationem; per praesentem persecutionem, ad	OK: correct in print (read by eye); wordlist miss
+0045	0766B	apostropham	=	=	nonword(both OCR agree)	est omnibus electis. Modo apostropham facit ad apostolos, quamvis	OK: correct in print (read by eye); wordlist miss
+0045	0766C	impresserant,	=	=	nonword(both OCR agree)	verba ista cordibus suis impresserant, qui ibant gaudentes a	OK: correct in print (read by eye); wordlist miss
+0045	0766C	si	Etsi	Etsi	both-copies-differ(same reading)	habet hoc meritum. Et si propter causam et culpam	OK: print has two words Et si; the flag is OCR glue.
+0046	0767A	nec	nee	=	negative	apud Deum non recipitur nec noster animus exauditur. Qui	OK: OCR noise, print = ours (read by eye)
+0046	0767A	suae	sus	sume.	both-copies-differ(readings differ)	misericorditer providens, inter caetera suae sacratissimae doctrinae verba, formam	OK: print = ours (read by eye); OCR noise
+0046	0767A	sacratissimae	=	sacratissimi	one-copy-differs(ours a word)	providens, inter caetera suae sacratissimae doctrinae verba, formam orationis	OK: print = ours (read by eye); OCR noise
+0046	0767B	oraveritis,	=	=	nonword(both OCR agree)	debeamus, edocuit, dicens: Cum oraveritis, non eritis sicut hypocritae,	OK: correct in print (read by eye); wordlist miss
+0046	0767B	dinoscuntur.	=	=	nonword(both OCR agree)	Dominica septem petitiones esse dinoscuntur. Prima petitio est: Pater	OK: correct in print (read by eye); wordlist miss
+0046	0767B	ne	(absent)	(absent)	negative	debitoribus nostris; sexta: Et ne nos inducas in tentationem;	OK: OCR noise, print = ours (read by eye)
+0046	0767C	expandunt,	=	=	nonword(both OCR agree)	flectunt, pectora tundunt, manus expandunt, ora aperiunt, preces fundunt,	OK: correct in print (read by eye); wordlist miss
+0046	0767C	exaudiuntur.	=	=	nonword(both OCR agree)	Dei ingrediuntur; et pauci exaudiuntur. Multi Deum vocant Patrem	OK: correct in print (read by eye); wordlist miss
+0046	0767D	eam	eum	eum	both-copies-differ(same reading)	vident mulierem ad concupiscendum eam (Matth. V) et quicunque,	PLATE: print eum (both copies) does not construe with sacratissimae (fem.); keep ours eam.
+0046	0768A	captat	=	=	nonword(both OCR agree)	coelis. Qui dicit, Pater, captat benevolentiam; qui dicit, noster,	OK: correct in print (read by eye); wordlist miss
+0046	0768A	captat	=	=	nonword(both OCR agree)	reverentiam. Qui dicit, Pater, captat benevolentiam, quia pium clamat.	OK: correct in print (read by eye); wordlist miss
+0046	0768A	arrogat	=	arroget	one-copy-differs(ours a word)	excludit: quia non sibi arrogat proprium aut specialem, sed	OK: print = ours (read by eye); OCR noise
+0046	0768A	tu	+p	+p	plate-has-words-TEI-lacks	tui notitia. Sed tu inquis, nomen Dei non	OK: no word missing from ours (read by eye); OCR noise
+0046	0768D	regenerentur	=	=	nonword(both OCR agree)	et per gratiam baptismi regenerentur et fiant justi; et	OK: correct in print (read by eye); wordlist miss
+0046	0769A	colubris,	=	=	nonword(both OCR agree)	a paleis, pisces a colubris, agni ab hoedis, frumentum	OK: correct in print (read by eye); wordlist miss
+0046	0769B	per	+p	+p	plate-has-words-TEI-lacks	per ignorantiam vel per fragilitatem humanam delinquat, cum	OK: no word missing from ours (read by eye); OCR noise
+0046	0769D	animae	anima	=	one-copy-differs(ours a word)	confessores, virgines et omnes animae electae a vinculis corporum	OK: print = ours (read by eye); OCR noise
+0046	0770A	coelo	ccelo	collo	both-copies-differ(readings differ)	voluntas tua, sicut in coelo et in terra, id	OK: print = ours (read by eye); OCR noise
+0047	0770D	quadriviis	=	=	nonword(both OCR agree)	pravis moribus corrupto, in quadriviis sedere; verba inutilia, vel	OK: correct in print (read by eye); wordlist miss
+0047	0770D	commessationibus	=	=	nonword(both OCR agree)	manu recipiunt. Quidam autem commessationibus et compotationibus intendunt; cubilibus,	OK: correct in print (read by eye); wordlist miss
+0047	0770D	compotationibus	=	=	nonword(both OCR agree)	Quidam autem commessationibus et compotationibus intendunt; cubilibus, et impudicitiis	OK: correct in print (read by eye); wordlist miss
+0047	0770D	lacteque	=	=	nonword(both OCR agree)	Lanis Dominici gregis vestiuntur lacteque pascuntur, et oves prae	OK: correct in print (read by eye); wordlist miss
+0047	0771A	ore	VICTORE	=	one-copy-differs(ours a word)	de ore eorum egreditur, quo grex	OK: print = ours (read by eye); OCR noise
+0047	0771A	erudiatur,	Eua	=	one-copy-differs(ours a word)	quo grex illis commissus erudiatur, de malo corripiatur, ad	OK: print = ours (read by eye); OCR noise
+0047	0771A	tamen	amdyenses,	famen	both-copies-differ(readings differ)	in ipso confirmetur; quotidie tamen se obsequium praestare Deo	OK: print = ours (read by eye); OCR noise
+0047	0771A	intuentes,	intuens,	=	one-copy-differs(ours a word)	sibilant, et audientes, et intuentes, sono vocis et motu	OK: print = ours (read by eye); OCR noise
+0047	0771A	motu	Iota	=	one-copy-differs(ours a word)	intuentes, sono vocis et motu corporis scandalizant, non aedificant.	OK: print = ours (read by eye); OCR noise
+0047	0771A	ipse	pre	=	one-copy-differs(ours a word)	igitur, Domine, pasce tu ipse oves tuas. Unctio tua	OK: print = ours (read by eye); OCR noise
+0047	0771B	non	"""on"	=	negative	scriptum est: Canes muti, non valentes latrare (Isa. LVI)	OK: OCR noise, print = ours (read by eye)
+0047	0771C	inspires	=	=	nonword(both OCR agree)	consummare; panem spiritualem, ut inspires praelatis et doctoribus Ecclesiae	OK: correct in print (read by eye); wordlist miss
+0047	0771C	tuae,	ture,	tute,	both-copies-differ(readings differ)	praelatis et doctoribus Ecclesiae tuae, ut doctrinam suam sibi	OK: print = ours (read by eye); OCR noise
+0047	0771C	fraudamur	=	=	nonword(both OCR agree)	capiamus panem, quo foris fraudamur per illorum taciturnitatem. Panem	OK: correct in print (read by eye); wordlist miss
+0047	0771D	nec	neo	=	negative	omnibus modis laedere concupiscunt, nec pro timore Dei; nec	OK: OCR noise, print = ours (read by eye)
+0047	0772B	allevet.	=	=	nonword(both OCR agree)	oculis judicis aggravat quam allevet. Quamvis vero imperfectis concedatur	OK: correct in print (read by eye); wordlist miss
+0047	0772D	non	utnon	utnon	negative	eis diligamus naturam, ut non diligamus culpam; ut sic	OK: OCR noise, print = ours (read by eye)
+0047	0773A	probemur,	=	=	nonword(both OCR agree)	da ut per tentationes probemur, nec reprobemur. Multum prosunt	OK: correct in print (read by eye); wordlist miss
+0047	0773A	reprobemur.	=	=	nonword(both OCR agree)	per tentationes probemur, nec reprobemur. Multum prosunt tentationes electis,	OK: correct in print (read by eye); wordlist miss
+0047	0773A	vestrae	=	vestro	one-copy-differs(ours a word)	scientes quod probatio fidei vestrae (quae per tentationes fit)	OK: print = ours (read by eye); OCR noise
+0047	0773A	(quae	(qua	(quie	both-copies-differ(readings differ)	quod probatio fidei vestrae (quae per tentationes fit) patientiam	OK: print = ours (read by eye); OCR noise
+0047	0773B	per	(absent)	(absent)	tei-extra-word(absent in both)	luxuriam; mundus tentat nos per prospera et adversa: per	PRINT OMITS: print (both copies) lacks per (nos per prospera); keep ours; listed for the translator.
+0047	0773B	Ne	(absent)	(absent)	negative	sustinere (I Cor. X) Ne nos ergo inducas in	OK: OCR noise, print = ours (read by eye)
+0048	0774A	continuare,	=	=	nonword(both OCR agree)	horas decantare, prolixas orationes continuare, cum ore Domino loquuntur,	OK: correct in print (read by eye); wordlist miss
+0048	0774A	quae	qua	qua	both-copies-differ(same reading)	septem peccatis mortalibus, contra quae valent Orationis Dominicae petitiones.	OK: print = ours (read by eye); OCR noise
+0048	0774A	Dominicae	Dominica	Dominica	both-copies-differ(same reading)	contra quae valent Orationis Dominicae petitiones. Septem vitia principalia,	OK: print = ours (read by eye); OCR noise
+0048	0774B	excellentiae.	=	excellentis,	one-copy-differs(ours a word)	Superbia est amor propriae excellentiae. Invidia est livor alienae	OK: print = ours (read by eye); OCR noise
+0048	0774C	Spiritalis	Spiritualis	Spiritualis	both-copies-differ(same reading)	corruptio ingrediens, laedit sanitatem. Spiritalis autem naturae integritas in	VARIANT: print Spiritualis; orthographic, both construe; keep ours.
+0048	0775A	excellentiae,	excellen-	excellentis,	both-copies-differ(readings differ)	id est amor propriae excellentiae, quae ipsum affectum deformat,	OK: print = ours (read by eye); OCR noise
+0048	0775A	perverse	ver»e	=	one-copy-differs(ours a word)	aliquo bono delectatur, dum perverse partem eligit, juste totum	OK: print = ours (read by eye); OCR noise
+0048	0775A	praecidens,	=	=	nonword(both OCR agree)	quasi partem a toto praecidens, rationali affectui tollit pulchritudinem;	OK: correct in print (read by eye); wordlist miss
+0048	0775A	vitia	(absent)	(absent)	tei-extra-word(absent in both)	pulchritudinem; caetera vero obsequentia vitia ingerunt dolorem. In omnibus	PRINT OMITS: print (both copies) lacks vitia (obsequentia vitia ingerunt dolorem); keep ours; listed.
+0048	0775B	excellentiae	excellente	excellenti	both-copies-differ(readings differ)	proprietatem amat, amor propriae excellentiae vocatur. In eo enim	OK: print = ours (read by eye); OCR noise
+0048	0775B	concupieras	=	=	nonword(both OCR agree)	vel esse gaudebas, vel concupieras ut esses. In superbia	OK: correct in print (read by eye); wordlist miss
+0048	0775C	laesio	=	=	nonword(both OCR agree)	quod alius est. Propterea laesio superbiae tanto perniciosius corrumpit,	OK: correct in print (read by eye); wordlist miss
+0048	0775C	quo	quod	quod	both-copies-differ(same reading)	illius sentiri potest, et quo suavius intrat, eo profundius	VARIANT: ours et quo suavius intrat, eo profundius; print quod suavius (g37 enlarged); ours construes correlatively; keep ours.
+0048	0775C	hanc	hoc	hoc	both-copies-differ(same reading)	agit, juste punitur. Post hanc sequitur ira, hoc est	VARIANT: ours Post hanc (vitam), print Post hoc (g37); both construe; keep ours.
+0048	0776A	ista,	ita,	=	one-copy-differs(ours a word)	quia alii bonum contulit; ista, quia sibi malum intulit.	OK: print = ours (read by eye); OCR noise
+0048	0776A	deserit.	de-erit.	=	one-copy-differs(ours a word)	est, mens rationalis perverse deserit. Per superbiam, introrsum ab	OK: print = ours (read by eye); OCR noise
+0048	0776A	propellens.	=	=	nonword(both OCR agree)	illius a recordatione sui propellens. CAP. V. Quod reliqua	OK: correct in print (read by eye); wordlist miss
+0049	0776A	illatae	ülatp	lati	both-copies-differ(readings differ)	injuriae Deo a nobis illatae sunt ultricia. Deinde sequuntur	OK: print = ours (read by eye); OCR noise
+0049	0776C	effervet,	=	=	nonword(both OCR agree)	crapulam, continuo ad libidinem effervet, in qua similiter turpitudo	OK: correct in print (read by eye); wordlist miss
+0049	0777C	abjecit,	adjecit,	adjecit,	both-copies-differ(same reading)	quia homo ingratus haec abjecit, dignum est ut secunda	VARIANT: ours abjecit, print adjecit (g135 clear); both construe, sense differs (cast off / added); keep ours, translator decides.
+0049	0777C	Hae	Hec	Hec	both-copies-differ(same reading)	ejus, quod voluntas requirit. Hae autem septem petitiones in	VARIANT: ours Hae, print Haec (g135 clear); orthographic/grammatical, both construe; keep ours.
+0049	0777C	opponendae.	=	=	nonword(both OCR agree)	continentur, singulae singulis vitiis opponendae. Contra superbiam opponitur prima	OK: correct in print (read by eye); wordlist miss
+0049	0777D	captatione	=	=	nonword(both OCR agree)	malo. CAP. VII. De captatione benevolentiae in principio orationis	OK: correct in print (read by eye); wordlist miss
+0049	0777D	Dominicae.	=	Dominica.	one-copy-differs(ours a word)	benevolentiae in principio orationis Dominicae. Sed notandum est quod	OK: print = ours (read by eye); OCR noise
+0049	0777D	hac	(absent)	(absent)	tei-extra-word(absent in both)	notandum est quod in hac Dominica oratione ante ipsas	OK: word present in print (read by eye); OCR miss
+0049	0777D	es	est	est	both-copies-differ(same reading)	dicitur: Pater noster, qui es in coelis. Captat namque	VARIANT: ours qui es in coelis (Pater noster, Vulgate), print qui est; keep ours.
+0049	0777D	da	+y)	+y	plate-has-words-TEI-lacks	Panem nostrum quotidianum da nobis hodie. Contra avaritiam	OK: no word missing from ours (read by eye); OCR noise
+0049	0778B	neque	(absent)	(absent)	negative	intelligas quod fratres habes, neque solus es in hoc	OK: OCR noise, print = ours (read by eye)
+0049	0778D	captationis	=	=	nonword(both OCR agree)	nos. Haec pro commendatione captationis benevolentiae dicta sunt. CAP.	OK: correct in print (read by eye); wordlist miss
+0050	0779B	quo	quod	quod	both-copies-differ(same reading)	nobis? Hoc est nomen, quo nominatur, et innotescit Deus:	VARIANT: ours quo nominatur, print quod nominatur; both construe; keep ours.
+0050	0779B	magnae	magnree	magni	both-copies-differ(readings differ)	in populo; magni nominis, magnae famae. Notus in Judaea	OK: print = ours (read by eye); OCR noise
+0050	0779B	Judaea	Judtea	Juda	both-copies-differ(readings differ)	magnae famae. Notus in Judaea Deus, in Israel magnum	OK: print = ours (read by eye); OCR noise
+0050	0779B	audivisti	=	=	nonword(both OCR agree)	modo cum intrasti Ecclesiam, audivisti Scripturam clamantem: In principio	OK: correct in print (read by eye); wordlist miss
+0050	0779B	iis,	=	tis,	one-copy-differs(ours a word)	Quam bonus Israel Deus iis, qui recto sunt corde	OK: print = ours (read by eye); OCR noise
+0050	0779C	quae	quee	qu	both-copies-differ(readings differ)	terram, mare et omnia quae in eis sunt (Psal.	OK: print = ours (read by eye); OCR noise
+0050	0780A	dici	=	diei	one-copy-differs(ours a word)	semper. Quidquid de illo dici potest, totum sanctum est;	OK: print = ours (read by eye); OCR noise
+0050	0780A	revereris.	=	=	nonword(both OCR agree)	non diligis, si non revereris. Nam in tua existimatione	OK: correct in print (read by eye); wordlist miss
+0050	0780A	obfirmas	=	=	nonword(both OCR agree)	resistis quantum potes, et obfirmas animam tuam, ut non	OK: correct in print (read by eye); wordlist miss
+0050	0780A	effugis	=	=	nonword(both OCR agree)	suscipis bonitatem, non tamen effugis potestatem. Ergo ora illum	OK: correct in print (read by eye); wordlist miss
+0050	0780A	cui	sui	sui	both-copies-differ(same reading)	ora illum ut ad cui reverentiam cor tuum inclinet;	PATCH (pass2-C.json): print ut ad sui reverentiam; ours cui does not construe.
+0050	0780B	terrae	terrz	terra:	both-copies-differ(readings differ)	tua usque in fines terrae (Psal. XLVII) Sic ergo	OK: print = ours (read by eye); OCR noise
+0050	0780B	Non	=	ANon	negative	ergo sanctificetur nomen tuum. Non nobis, inquit, Domine, non	OK: OCR noise, print = ours (read by eye)
+0050	0780C	Haec	Hic	=	one-copy-differs(ours a word)	invidiam. Adveniat regnum tuum. Haec est secunda petitio, quae	OK: print = ours (read by eye); OCR noise
+0050	0780C	Non	=	Nom.	negative	Dei, nisi salus hominum? Non enim regnum hic illud	OK: OCR noise, print = ours (read by eye)
+0050	0780C	potentiae	=	potentis	one-copy-differs(ours a word)	potestate praesidet, et nutu potentiae suae universa ad arbitrium	OK: print = ours (read by eye); OCR noise
+0050	0780C	suae	sui	sure	both-copies-differ(readings differ)	praesidet, et nutu potentiae suae universa ad arbitrium suae	OK: print = ours (read by eye); OCR noise
+0050	0780C	aeterna	=	alterna	one-copy-differs(ours a word)	est; nec minui, quia aeterna est. Illud vero regnum,	OK: print = ours (read by eye); OCR noise
+0050	0780C	quantum	quanp	tum	both-copies-differ(readings differ)	subjectis praesidet, tantum advenit, quantum salus hominum crescit. In	OK: print = ours (read by eye); OCR noise
+0050	0780D	aeternae	=	sterne	one-copy-differs(ours a word)	omni contradictione ad pacem aeternae tranquillitatis componens. Regnum ergo	OK: print = ours (read by eye); OCR noise
+0050	0781A	invidiam.	=	liam.	one-copy-differs(ours a word)	contra superbiam, hoc contra invidiam. Ibi nos per humilitatem	OK: print = ours (read by eye); OCR noise
+0051	0781B	tranquilletur,	=	=	nonword(both OCR agree)	quoque ad consensum veritatis tranquilletur, exoptat, dicens: Fiat voluntas	OK: correct in print (read by eye); wordlist miss
+0051	0781B	conformata;	=	=	nonword(both OCR agree)	per amorem justitiae coelestibus conformata; in nullo contra Dei	OK: correct in print (read by eye); wordlist miss
+0051	0781B	effluat,	=	=	nonword(both OCR agree)	vigorem ejusdem justitiae ne effluat, moderatur, sicut scriptum est:	OK: correct in print (read by eye); wordlist miss
+0051	0781C	voluntas	=	vos	one-copy-differs(ours a word)	Nostra enim voluntas, est voluntas carnis nostrae, quae sive	OK: print = ours (read by eye); OCR noise
+0051	0781D	cohibendum	=	=	nonword(both OCR agree)	est quia oritur, et cohibendum ne perficiatur, ut fiat	OK: correct in print (read by eye); wordlist miss
+0051	0782A	reluctamur;	=	=	nonword(both OCR agree)	resistimus, non renitimur, non reluctamur; nos quidem hactenus aliud	OK: correct in print (read by eye); wordlist miss
+0051	0782B	corrigemur,	=	=	nonword(both OCR agree)	illam, aut potestate tua corrigemur, ne quod male volumus,	OK: correct in print (read by eye); wordlist miss
+0051	0782B	remuneres	=	=	nonword(both OCR agree)	Ideo adjungimus voluntatem, ut remuneres pietatem, quia laudamus et	OK: correct in print (read by eye); wordlist miss
+0051	0782C	tantum	Intantum	=	one-copy-differs(ours a word)	et in terra. In tantum enim jam de bonitate	OK: print = ours (read by eye); OCR noise
+0052	0782C	nobis	pis	bis	both-copies-differ(readings differ)	Panem nostrum quotidianum da nobis hodie; panem nostrum, panem	OK: print = ours (read by eye); OCR noise
+0052	0783A	nos	mos	=	one-copy-differs(ours a word)	hodie. Nolumus ut apud nos manna tuum putrescat. Colligimus	OK: print = ours (read by eye); OCR noise
+0052	0783A	putrescat.	=	=	nonword(both OCR agree)	apud nos manna tuum putrescat. Colligimus quantum sufficit, et	OK: correct in print (read by eye); wordlist miss
+0052	0783A	illuminasti,	=	=	nonword(both OCR agree)	illuminationem, praebe refectionem. Quantum illuminasti, tantum refice; quantum dedisti	OK: correct in print (read by eye); wordlist miss
+0052	0783B	facerent.	rent.	íacerent.	both-copies-differ(readings differ)	ut non intelligerent quid facerent. Propter hoc panem nostrum	OK: print = ours (read by eye); OCR noise
+0052	0783B	(Matth.	(Mat(h.	=	one-copy-differs(ours a word)	procedit de ore Dei (Matth. IV) Ergo pascit verbum,	OK: print = ours (read by eye); OCR noise
+0052	0783B	qui	+p	+p	plate-has-words-TEI-lacks	Nocte comederunt cibum, qui non nisi in die	OK: no word missing from ours (read by eye); OCR noise
+0052	0783D	obscuraretur;	=	=	nonword(both OCR agree)	veritatis in ea nunquam obscuraretur; si ergo stetisset in	OK: correct in print (read by eye); wordlist miss
+0052	0784A	fastidiens,	=	=	nonword(both OCR agree)	dicitur, in qua non fastidiens, sed esuriens et desiderans	OK: correct in print (read by eye); wordlist miss
+0052	0784B	nunquam	=	nunquar	negative	desiderium boni excitata esset, nunquam ad persequendum malum suum	OK: OCR noise, print = ours (read by eye)
+0052	0784B	continentiae	continenti	continentite	both-copies-differ(readings differ)	accendimur; contra gulam supplicantes, continentiae appetitu inflammamur. Postremo nisi	OK: print = ours (read by eye); OCR noise
+0052	0784C	non	=	no	negative	supplicamus. Quomodo futura eveniant, non nostrum est quaerere sed	OK: OCR noise, print = ours (read by eye)
+0053	0785B	Dimittimus	=	Dimittit	one-copy-differs(ours a word)	dimittere, parati sumus indulgere. Dimittimus ut non repetamus; dimittimus,	OK: print = ours (read by eye); OCR noise
+0053	0785B	tu	=	tum	one-copy-differs(ours a word)	ex corde dimittimus, quia tu gratum non haberes quidquid	OK: print = ours (read by eye); OCR noise
+0053	0785C	congratuito	=	=	nonword(both OCR agree)	tua, qua te nobis congratuito obligare voluisti; quia vitam	OK: correct in print (read by eye); wordlist miss
+0053	0785C	exigebaris)	=	=	nonword(both OCR agree)	(ad quod nullo debito exigebaris) dimissurum te debita nostra,	OK: correct in print (read by eye); wordlist miss
+0053	0785C	dimissurum	=	=	nonword(both OCR agree)	quod nullo debito exigebaris) dimissurum te debita nostra, si	OK: correct in print (read by eye); wordlist miss
+0053	0785C	nos	non	non	both-copies-differ(same reading)	non essemus. Propterea, Domine, nos viscera misericordiae tuae affluentia	VARIANT: ours nos viscera, print non viscera; both construe; keep ours (translator decides).
+0053	0785C	tuae	tu:	tuee.	both-copies-differ(readings differ)	Domine, nos viscera misericordiae tuae affluentia considerantes; non audemus	OK: print = ours (read by eye); OCR noise
+0053	0785D	spondes	=	=	nonword(both OCR agree)	gratuita bonitate, qua indulgentibus spondes veniam, hinc debita indignatione,	OK: correct in print (read by eye); wordlist miss
+0053	0785D	exacerbatur,	=	=	nonword(both OCR agree)	pietas ipsa laeditur, bonitas exacerbatur, haec major est iniquitas.	OK: correct in print (read by eye); wordlist miss
+0053	0786A	provoces	=	=	nonword(both OCR agree)	majora dimittis; ut nos provoces ad dimittendum minora, nec	OK: correct in print (read by eye); wordlist miss
+0053	0786B	convalescunt	=	=	nonword(both OCR agree)	quousque desinat morbus, non convalescunt aegroti tui. Idcirco, Domine,	OK: correct in print (read by eye); wordlist miss
+0053	0786C	sempiternum	sempiternam	sempiternam	both-copies-differ(same reading)	quotidianum ut aegrotis, quem sempiternum praebiturus es sanis; modo	VARIANT: ours quem sempiternum, print sempiternam; both construe; keep ours.
+0053	0786C	repletionem;	=	=	nonword(both OCR agree)	postea daturus jugiter ad repletionem; modo da ad medicinam,	OK: correct in print (read by eye); wordlist miss
+0054	0786D	ne	(absent)	(absent)	negative	petitione contra gulam. Et ne nos inducas in tentationem.	OK: OCR noise, print = ours (read by eye)
+0054	0786D	impulsionem	=	=	nonword(both OCR agree)	conatibus praemissis, ante violentam impulsionem probare, quid existimari possit	OK: correct in print (read by eye); wordlist miss
+0054	0786D	indissimulata	=	=	nonword(both OCR agree)	dubium est. Ubi ergo indissimulata violentia	OK: correct in print (read by eye); wordlist miss
+0054	0787C	duc	=	due	one-copy-differs(ours a word)	dux noster es tu, duc bene, quia veritas es,	OK: print = ours (read by eye); OCR noise
+0054	0787C	seducamur,	=	=	nonword(both OCR agree)	tuum est dirigere, ne seducamur, sicut tuum est defendere,	OK: correct in print (read by eye); wordlist miss
+0054	0787C	opprimamur.	=	=	nonword(both OCR agree)	tuum est defendere, ne opprimamur. Vide ergo, Domine, ut	OK: correct in print (read by eye); wordlist miss
+0054	0787C	spopondisti	=	=	nonword(both OCR agree)	tuum est. Tu ducatum spopondisti currentibus ad te. Duc	OK: correct in print (read by eye); wordlist miss
+0054	0787D	imputabimus,	=	=	nonword(both OCR agree)	in tentationem; tibi enim imputabimus, si fieri permiseris. Habemus	OK: correct in print (read by eye); wordlist miss
+0054	0787D	permiseris.	=	=	nonword(both OCR agree)	enim imputabimus, si fieri permiseris. Habemus hic aliquid, quod	OK: correct in print (read by eye); wordlist miss
+0054	0787D	derelinquimur	=	=	nonword(both OCR agree)	opponamus adversum te; si derelinquimur a te. Idcirco hic	OK: correct in print (read by eye); wordlist miss
+0054	0787D	illo	ille	ille	both-copies-differ(same reading)	fecisti nos, ut sine illo vivere non possimus, cum	PLATE: print sine ille vivere (both copies), does not construe; keep ours illo.
+0054	0788C	extirpatur:	=	=	nonword(both OCR agree)	Domine, difficilius vincitur tardius extirpatur: quia nostris desideriis adversum	OK: correct in print (read by eye); wordlist miss
+0054	0788C	voluntatem	=	volui	one-copy-differs(ours a word)	blandiente dulcedine ipsam etiam voluntatem penetrat, et ut post	OK: print = ours (read by eye); OCR noise
+0054	0789A	libera	Jibera	Ubera	both-copies-differ(readings differ)	confitentes, et adjuva impotentiam, libera nos a malo CAP.	OK: print = ours (read by eye); OCR noise
+0054	0789A	Omnis,	=	iis,	one-copy-differs(ours a word)	et audiente verbum Dei. Omnis, qui audit verba mea,	OK: print = ours (read by eye); OCR noise
+0054	0789A	virtutum	=	viret	one-copy-differs(ours a word)	aedificat super firmitatem fidei, virtutum et bonorum operum structuram.	OK: print = ours (read by eye); OCR noise
+0054	0789B	fulmina,	flumina,	veflumina,	both-copies-differ(readings differ)	aeriae tempestatis impugnatio: veniunt fulmina, id est humana potentia,	VARIANT: ours fulmina, print flumina (Vulgate: flumina); both construe; keep ours, note for the translator.
+0054	0789B	flant	=	=	nonword(both OCR agree)	potentia, et persecutio: et flant venti, id est daemonum	OK: correct in print (read by eye); wordlist miss
+0054	0789B	deliberationem,	liberationem,	detionem,	both-copies-differ(readings differ)	delectationem, de delectatione in deliberationem, de deliberatione in operationem,	OK: print = ours (read by eye); OCR noise
+0054	0789D	quaedam	=	quadam	one-copy-differs(ours a word)	Sunt alii, qui amant quaedam contra Deum: et in	OK: print = ours (read by eye); OCR noise
+0055	0789D	secutae	secuta	secuta	both-copies-differ(same reading)	descendisset Jesus de monte, secutae sunt eum turbae, et	OK: print = ours (read by eye); OCR noise
+0055	0789D	turbae,	turba,	turba,	both-copies-differ(same reading)	monte, secutae sunt eum turbae, et ecce leprosus veniens	OK: print = ours (read by eye); OCR noise
+0055	0790B	(quae	(qui	(quie	both-copies-differ(readings differ)	Dei, id est Hierusalem (quae sursum est mater nostra)	OK: print = ours (read by eye); OCR noise
+0055	0790B	suae	=	sur?	one-copy-differs(ours a word)	leprosum curavit et civem suae civitatis fecit Hoc idem	OK: print = ours (read by eye); OCR noise
+0055	0790B	concubinarii,	=	=	nonword(both OCR agree)	Omnes enim immundi fornicarii, concubinarii, incestuosi, adulteri, avari, feneratores,	OK: correct in print (read by eye); wordlist miss
+0055	0790C	damnabilia,	=	=	nonword(both OCR agree)	autem per lepram peccata damnabilia, sic per scabiem peccata	OK: correct in print (read by eye); wordlist miss
+0055	0790D	segregandus	=	=	nonword(both OCR agree)	pellitur, nemo a civibus segregandus judicatur: quia et si	OK: correct in print (read by eye); wordlist miss
+0055	0791A	dum	dem.	=	one-copy-differs(ours a word)	Augustinus. Nullum peccatum criminale dum displicet; nullum veniale dum	OK: print = ours (read by eye); OCR noise
+0055	0791A	magna,	a.ne	=	one-copy-differs(ours a word)	Studeamus igitur non solum magna, sed et minima vitare	OK: print = ours (read by eye); OCR noise
+0055	0791A	vitare	item.	=	one-copy-differs(ours a word)	magna, sed et minima vitare peccata: ne si minima	OK: print = ours (read by eye); OCR noise
+0055	0791B	sacra	saera	=	one-copy-differs(ours a word)	Per sata ambulant, quia sacra eloquia investigant. Esuriunt, dum	OK: print = ours (read by eye); OCR noise
+0055	0791B	fricant:	=	=	nonword(both OCR agree)	utiliora videntur, colligunt. Collectas fricant: dum sub paleis litterae	OK: correct in print (read by eye); wordlist miss
+0055	0791B	intelligentiae.	intelli;entie.	intelligenti.	both-copies-differ(readings differ)	litterae requirunt grana spiritualis intelligentiae. Grana vero manducant; dum	OK: print = ours (read by eye); OCR noise
+0055	0791B	manducant;	maneant:	=	one-copy-differs(ours a word)	spiritualis intelligentiae. Grana vero manducant; dum per spiritualem intelligentiam,	OK: print = ours (read by eye); OCR noise
+0055	0791C	diabolus	abel	=	one-copy-differs(ours a word)	(Matth. XII) Spiritus immundus, diabolus est. Spiritus, per naturam;	OK: print = ours (read by eye); OCR noise
+0055	0791D	palliatam.	=	=	nonword(both OCR agree)	id est simulatis virtutibus palliatam. Tunc vadit, et assumit	OK: correct in print (read by eye); wordlist miss
+0055	0792A	palliatam,	=	=	nonword(both OCR agree)	opere otiosam, simulatis virtutibus palliatam, per culpam iterum intrat.	OK: correct in print (read by eye); wordlist miss
+0055	0792A	ablatam,	tuam.	=	one-copy-differs(ours a word)	animam per baptismum sibi ablatam, et per culpam recuperatam,	OK: print = ours (read by eye); OCR noise
+0055	0792A	retentare,	=	=	nonword(both OCR agree)	nequius quam, ante baptismum retentare, et gravioribus sceleribus foedare	OK: correct in print (read by eye); wordlist miss
+0055	0792A	pejora	per	=	one-copy-differs(ours a word)	sunt novissima hominis illius pejora prioribus; quia per contemptum	OK: print = ours (read by eye); OCR noise
+0055	0792A	gratiae,	gratos.	=	one-copy-differs(ours a word)	prioribus; quia per contemptum gratiae, quam de se male	OK: print = ours (read by eye); OCR noise
+0055	0792B	Nemo	"""Nono"	ANemo	both-copies-differ(readings differ)	forti et vasis ejus. Nemo potest vasa fortis ingressus	OK: print = ours (read by eye); OCR noise
+0055	0792B	fortis	factis	=	one-copy-differs(ours a word)	ejus. Nemo potest vasa fortis ingressus domum ejus diripere,	OK: print = ours (read by eye); OCR noise
+0055	0792B	nisi	nose	=	negative	ingressus domum ejus diripere, nisi prius fortem alliget (Matth.	OK: OCR noise, print = ours (read by eye)
+0055	0792B	ejus	eris	=	one-copy-differs(ours a word)	venientium. Fortior fortem, domum ejus intrans, alligavit, et vasa	OK: print = ours (read by eye); OCR noise
+0055	0792C	arefactum,	=	=	nonword(both OCR agree)	cogitationum transitu attritum, et arefactum, ne verbi semen possit	OK: correct in print (read by eye); wordlist miss
+0055	0792C	verae	verte	verre	both-copies-differ(readings differ)	et durum, nullo vomere verae fidei penetratum; in quo	OK: print = ours (read by eye); OCR noise
+0055	0792C	divitiae,	divitis,	divitite,	both-copies-differ(readings differ)	perseverantia virtutis. Spinae, sunt divitiae, quae per multas curas	OK: print = ours (read by eye); OCR noise
+0055	0792C	quae	=	qui	one-copy-differs(ours a word)	virtutis. Spinae, sunt divitiae, quae per multas curas cor	OK: print = ours (read by eye); OCR noise
+0055	0792D	vere	+p	+p	plate-has-words-TEI-lacks	et docile; quod vere fructum facit; cum in	OK: no word missing from ours (read by eye); OCR noise
+0056	0792D	superseminavit	=	=	nonword(both OCR agree)	venit inimicus ejus, et superseminavit zizania (Matth. XIII) In	OK: correct in print (read by eye); wordlist miss
+0056	0793A	superseminavit	=	=	nonword(both OCR agree)	homines, venit inimicus et superseminavit zizania. Dormitio hominum, mortem	OK: correct in print (read by eye); wordlist miss
+0056	0793A	malarum	malorum	malorum	both-copies-differ(same reading)	bonorum corda jaciunt semina malarum cogitationum vel suggestionum. Super	VARIANT: ours malarum cogitationum, print malorum (both copies); ours is the grammatical form (cogitationum is fem.); keep ours.
+0056	0793A	injiciunt.	=	=	nonword(both OCR agree)	diversa peccatorum semina diversis injiciunt. Et ex malis seminibus,	OK: correct in print (read by eye); wordlist miss
+0056	0793A	eradicetis	=	=	nonword(both OCR agree)	ne forte colligentes zizania, eradicetis et triticum; spirituales viri	OK: correct in print (read by eye); wordlist miss
+0056	0793B	quosque	quoque	quoque	both-copies-differ(same reading)	videntes haereticos, sive perversos quosque in agro Dominico germinasse	VARIANT: ours quosque (perversos quosque), print quoque; both construe; keep ours.
+0056	0793B	germinasse	=	=	nonword(both OCR agree)	quosque in agro Dominico germinasse et crevisse; si scirent	OK: correct in print (read by eye); wordlist miss
+0056	0793B	facere	=	favere	one-copy-differs(ours a word)	divina justitia, an hoc facere debeant, et an Deus	OK: print = ours (read by eye); OCR noise
+0056	0793B	nosse	esse	esse	both-copies-differ(same reading)	de terra; animadvertunt non nosse hominem in hac vita	PLATE-type: print non esse hominem (both copies) vs ours non nosse hominem; ours construes (animadvertunt non nosse), keep ours; listed.
+0056	0793C	ligabunt	=	=	nonword(both OCR agree)	resurrectionis, quando messores angeli ligabunt fasciculos de malis ad	OK: correct in print (read by eye); wordlist miss
+0056	0793C	suo	sto	=	one-copy-differs(ours a word)	homo seminavit in agro suo (Matth. XIII) Homo iste	OK: print = ours (read by eye); OCR noise
+0056	0793D	erectus	electus	electus	both-copies-differ(same reading)	coelestium bonorum. Sic et erectus quisque granum sinapis seminat	VARIANT: ours erectus quisque, print electus; both construe; print electus fits the context (elect / chosen) as well; keep ours, translator decides.
+0056	0793D	Quae	Quse	Qui	both-copies-differ(readings differ)	recondit in corde suo. Quae crescit in arborem magnam,	OK: print = ours (read by eye); OCR noise
+0056	0794A	farinae.	farinz.,	farina.	both-copies-differ(readings differ)	abscondito in tribus satis farinae. Simile est regnum coelorum	OK: print = ours (read by eye); OCR noise
+0056	0794A	fermentabitur,	=	=	nonword(both OCR agree)	charitatem recondit; totum autem fermentabitur, dum numerus electorum in	OK: correct in print (read by eye); wordlist miss
+0056	0794A	hominum	+p	+p	plate-has-words-TEI-lacks	corda trium generum hominum charitatem recondit; totum autem	OK: no word missing from ours (read by eye); OCR noise
+0056	0794C	quae	qua	=	one-copy-differs(ours a word)	vadit, et vendit universa quae habet, et emit agrum	OK: print = ours (read by eye); OCR noise
+0056	0794C	absconsio	=	=	nonword(both OCR agree)	inventio thesauri, revelatio boni; absconsio thesauri, occultatio boni a	OK: correct in print (read by eye); wordlist miss
+0056	0794C	occultatio	=	=	nonword(both OCR agree)	revelatio boni; absconsio thesauri, occultatio boni a notitia diaboli	OK: correct in print (read by eye); wordlist miss
+0057	0795A	evangelicae.	evangelicee.	evangelicis.	both-copies-differ(readings differ)	Impletio sagenae consummatio praedicationis evangelicae. Congregat ex omni genere	OK: print = ours (read by eye); OCR noise
+0057	0795B	quas	quos	quos	both-copies-differ(same reading)	ex aliis nationibus, ad quas sive per apostolos, sive	VARIANT: ours ad quas, print ad quos; both construe; keep ours.
+0057	0795C	secernendorum	=	=	nonword(both OCR agree)	fuerit; tunc judicium verum secernendorum bonorum et malorum patebit,	OK: correct in print (read by eye); wordlist miss
+0057	0795D	quo	quod	quod	both-copies-differ(same reading)	essemus. Judicium secundum causam, quo judicamur ex quo boni	VARIANT: ours quo judicati/judicamur/recipimus, print quod (x4 in the passage); both construe; keep ours.
+0057	0795D	quo	quod	quod	both-copies-differ(same reading)	sumus. Judicium secundum operationem, quo judicamur per manifestam actionem	VARIANT: ours quo judicati/judicamur/recipimus, print quod (x4 in the passage); both construe; keep ours.
+0057	0796B	procidisse	=	=	nonword(both OCR agree)	atque ad pedes ejus procidisse dicitur ut ex utroque	OK: correct in print (read by eye); wordlist miss
+0057	0796B	Non	=	INon	negative	pia sese devotione transferunt. Non est bonum sumere panem	OK: OCR noise, print = ours (read by eye)
+0057	0796C	lunatico	=	=	nonword(both OCR agree)	sanitatis. CAP. XXVIII. De lunatico a daemone liberato. Accessit	OK: correct in print (read by eye); wordlist miss
+0057	0796D	eliditur;	=	=	nonword(both OCR agree)	puer ad Dominum accedit eliditur; quia conversi, ad Dominum	OK: correct in print (read by eye); wordlist miss
+0057	0797A	non	quinon	quinon	negative	decem legalia praecepta, qui non habet unde reddat, quia	OK: OCR noise, print = ours (read by eye)
+0057	0797B	retrudit;	=	=	nonword(both OCR agree)	centum denariis in carcerem retrudit; dum alium, qui verbo	OK: correct in print (read by eye); wordlist miss
+0057	0797B	non	sinon	sinon	negative	coelestis faciet vobis, si non remiseritis unusquisque fratri suo	OK: OCR noise, print = ours (read by eye)
+0057	0797C	operariis	operaris	=	one-copy-differs(ours a word)	malitiam. CAP. XXX. De operariis in vinea. Simile est	OK: print = ours (read by eye); OCR noise
+0057	0797C	vesper,	=	=	nonword(both OCR agree)	horae diei aetates hominis; vesper, finis vitae. Retributio, aeterna	OK: correct in print (read by eye); wordlist miss
+0057	0797D	versificator	=	=	nonword(both OCR agree)	cultoribus et retributione quidam versificator ait. Vinea culta fuit,	OK: correct in print (read by eye); wordlist miss
+0058	0798A	submisit.	=	=	nonword(both OCR agree)	apostolis, servitio Dei colla submisit. Et prior filius, quod	OK: correct in print (read by eye); wordlist miss
+0058	0798A	filio	filo	=	one-copy-differs(ours a word)	rege, qui fecit nuptias filio suo. Simile factum est	OK: print = ours (read by eye); OCR noise
+0058	0798A	regum	regnum	regnum	both-copies-differ(same reading)	suo. Simile factum est regum coelorum homini regi qui	PATCH (pass2-C.json): print regnum coelorum (Matth. 13); ours regum.
+0058	0798A	qui	+p	+p	plate-has-words-TEI-lacks	est Deus Pater qui omnia regit. Nuptiae filii,	OK: no word missing from ours (read by eye); OCR noise
+0058	0798B	altilia	=	=	nonword(both OCR agree)	apostoli. Tauri mei et altilia occisa sunt, et omnia	OK: correct in print (read by eye); wordlist miss
+0058	0798B	altilia;	=	=	nonword(both OCR agree)	requie posita. Tauri et altilia; quia et prius prophetae,	OK: correct in print (read by eye); wordlist miss
+0058	0798B	Illi	Jii	Iii	both-copies-differ(same reading)	exemplum quid nobis credendum. Illi autem negligentes abierunt; alius	OK: print = ours (read by eye); OCR noise
+0058	0798C	viae	vise	=	one-copy-differs(ours a word)	spem, charitatem, quae sunt viae ad patriam ducentes. Et	OK: print = ours (read by eye); OCR noise
+0058	0798D	Judaea	Judeea	Juda	both-copies-differ(readings differ)	id est apostoli de Judaea in vias, id est	OK: print = ours (read by eye); OCR noise
+0058	0798D	impletae	impletzsuntnuptiz	impleta	both-copies-differ(readings differ)	id est electos; et impletae sunt nuptiae discumbentium, id	OK: print = ours (read by eye); OCR noise
+0058	0798D	non	(absent)	(absent)	negative	Et vidit ibi hominem non vestitum veste nuptiali. Vestis	OK: OCR noise, print = ours (read by eye)
+0058	0799A	vagantium,	=	=	nonword(both OCR agree)	in vanitate mundi modo vagantium, et stridor dentium, in	OK: correct in print (read by eye); wordlist miss
+0058	0799A	edacitate	=	=	nonword(both OCR agree)	et stridor dentium, in edacitate modo gaudentium. Multi sunt	OK: correct in print (read by eye); wordlist miss
+0058	0799B	illustrabit.	=	=	nonword(both OCR agree)	die judicii praesentia sua illustrabit. Sed dum aedificatur arca,	OK: correct in print (read by eye); wordlist miss
+0058	0799B	luxuriantur;	=	=	nonword(both OCR agree)	dum aedificatur arca, iniqui luxuriantur; et dum intratur, aeterna	OK: correct in print (read by eye); wordlist miss
+0058	0799C	sponsae	sponsa	=	one-copy-differs(ours a word)	exierunt obviam sponso et sponsae (Matth. XXV) Decem virgines,	OK: print = ours (read by eye); OCR noise
+0058	0799C	fatuae	fatum	fatu:	both-copies-differ(readings differ)	sive bona conscientia. Quinque fatuae virgines, significant illos, qui	OK: print = ours (read by eye); OCR noise
+0058	0799C	dormitio	=	=	nonword(both OCR agree)	Mora sponsi, dilatio judicii, dormitio virginum, mors hominum; medium	OK: correct in print (read by eye); wordlist miss
+0058	0799D	seram	=	=	nonword(both OCR agree)	Domine, aperi nobis. Post seram poenitentiam, post infructuosas lacrymas,	OK: correct in print (read by eye); wordlist miss
+0058	0800A	promereamus	=	=	nonword(both OCR agree)	evadamus deserendo culpam, bona promereamus sectando justitiam. CAP. XXXV.	OK: correct in print (read by eye); wordlist miss
+0059	0800B	multiplicatio	=	=	nonword(both OCR agree)	unum talentum, intellectus tantum; multiplicatio talentorum, exercitatio virtutum et	OK: correct in print (read by eye); wordlist miss
+0059	0800C	infructuositate	=	=	nonword(both OCR agree)	nil gratiae tribui, pro infructuositate et sterilitate condemno. Serve	OK: correct in print (read by eye); wordlist miss
+0059	0800C	male,	ale,	»iale,	both-copies-differ(readings differ)	debuisses operando, et praedicando; male, malum faciendo; piger, a	OK: print = ours (read by eye); OCR noise
+0059	0800C	lucrifecisses.	=	=	nonword(both OCR agree)	tuo, et verbo mihi lucrifecisses. Sed quia per pigritiam	OK: correct in print (read by eye); wordlist miss
+0059	0800D	arguo	arguoet	arguoet	both-copies-differ(same reading)	pigritia tua te juste arguo et condemno. Tollite ab	OK: print = ours (read by eye); OCR noise
+0059	0800D	nudabitur	=	=	nonword(both OCR agree)	veritate, sic tunc foris nudabitur exteriori obumbratione. Provideat itaque	OK: correct in print (read by eye); wordlist miss
+0059	0801B	spectabiliora	=	=	nonword(both OCR agree)	qui his in omnibus spectabiliora considerant semper, et his	OK: correct in print (read by eye); wordlist miss
+0060	0802C	ligabatur,	=	=	nonword(both OCR agree)	Catenae vel compedes, quibus ligabatur, quasque frangebat, naturalis legis	OK: correct in print (read by eye); wordlist miss
+0060	0802C	frangebat,	=	=	nonword(both OCR agree)	compedes, quibus ligabatur, quasque frangebat, naturalis legis praecepta sive	OK: correct in print (read by eye); wordlist miss
+0060	0802C	frangebat;	=	=	nonword(both OCR agree)	et compedes daemoniacus ligatus frangebat; quia gentilis populus, quanto	OK: correct in print (read by eye); wordlist miss
+0060	0802C	ligabatur	=	=	nonword(both OCR agree)	his aut illis praeceptis ligabatur per malorum prohibitionem, tanto	OK: correct in print (read by eye); wordlist miss
+0060	0802C	furiosius	=	=	nonword(both OCR agree)	per malorum prohibitionem, tanto furiosius ea rumpebat per transgressionem.	OK: correct in print (read by eye); wordlist miss
+0060	0802D	ruptione	=	=	nonword(both OCR agree)	fetidis operibus. De hac ruptione catenarum, et compedum hoc	OK: correct in print (read by eye); wordlist miss
+0060	0803A	sensum,	=	sensui,	one-copy-differs(ours a word)	illos Deus in reprobum sensum, ut faciant ea quae	OK: print = ours (read by eye); OCR noise
+0060	0803A	quae	=	qua	one-copy-differs(ours a word)	sensum, ut faciant ea quae non conveniunt, repletos omni	OK: print = ours (read by eye); OCR noise
+0060	0803A	susurrones,	=	=	nonword(both OCR agree)	homicidio, contentione, dolo, malignitate; susurrones, detractores, Deo odibiles, contumeliosos,	OK: correct in print (read by eye); wordlist miss
+0060	0803A	(Rom.	(fom.	(Hom.	both-copies-differ(readings differ)	absque foedere, sine misericordia (Rom. I) Ecce quomodo legio	OK: print = ours (read by eye); OCR noise
+0060	0803A	conscidisse	=	=	nonword(both OCR agree)	clamasse, et lapidibus se conscidisse dicitur; quia et in	OK: correct in print (read by eye); wordlist miss
+0060	0803A	propalabat,	=	=	nonword(both OCR agree)	actione impudenter se esse propalabat, et lapideorum deorum cultura	OK: correct in print (read by eye); wordlist miss
+0060	0803B	immergunt;	=	=	nonword(both OCR agree)	solis transitoriis bestialiter se immergunt; et dum se inquinamento	OK: correct in print (read by eye); wordlist miss
+0060	0803B	imitantium!	=	=	nonword(both OCR agree)	totum bonum suum quaerunt, imitantium! Ut enim de Judaeis	OK: correct in print (read by eye); wordlist miss
+0060	0803B	Judaeis	=	Judicis	one-copy-differs(ours a word)	imitantium! Ut enim de Judaeis et paganis taceamus, quis	OK: print = ours (read by eye); OCR noise
+0060	0803D	sanae	sang	=	one-copy-differs(ours a word)	pedes Jesu, vestitum et sanae mentis, et timuerunt. Sessio	OK: print = ours (read by eye); OCR noise
+0060	0804A	vestitum,	vestium,	=	one-copy-differs(ours a word)	an habeant victum sive vestitum, domos, agros, equos, greges,	OK: print = ours (read by eye); OCR noise
+0060	0804A	relapsi	=	=	nonword(both OCR agree)	tales ad antiqua vitia relapsi sint, et quod ipsi	OK: correct in print (read by eye); wordlist miss
+0060	0804C	requiescentibus	=	=	nonword(both OCR agree)	CAP. III. De discipulis requiescentibus in deserto. Dixit Jesus	OK: correct in print (read by eye); wordlist miss
+0060	0804C	Quae	Qus	Qu:	both-copies-differ(readings differ)	ad secretum contemplationis transeamus. Quae contemplatio recte desertum dicitur,	OK: print = ours (read by eye); OCR noise
+0060	0805A	remigando,	=	=	nonword(both OCR agree)	scientiam; labor discipulorum in remigando, laborem justorum in bene	OK: correct in print (read by eye); wordlist miss
+0060	0805B	stuperent,	=	=	nonword(both OCR agree)	plus liberationis suae miraculum stuperent, et liberatori suo majorem	OK: correct in print (read by eye); wordlist miss
+0060	0805C	quaelibet	quilibet	=	one-copy-differs(ours a word)	gratiam intrans, fideles contra quaelibet adversa munit. CAP. V.	OK: print = ours (read by eye); OCR noise
+0061	0805D	demis	=	=	nonword(both OCR agree)	perdidit. Incurvatur, dum summis demis derelictis ad ima flectitur.	OK: correct in print (read by eye); wordlist miss
+0061	0805D	hydropisi,	=	=	nonword(both OCR agree)	ad ima flectitur. Infunditur hydropisi, dum exteriorum bonorum cupiditate	OK: correct in print (read by eye); wordlist miss
+0061	0805D	Judaeam,	=	Judam,	one-copy-differs(ours a word)	interpretatur angustia et significat Judaeam, cui Dominus per prophetam	OK: print = ours (read by eye); OCR noise
+0061	0806A	derelicturus	derelictus	derelietus	both-copies-differ(readings differ)	innuens quod eam esset derelicturus Coangustatum est stratum, ita	VARIANT/PLATE-type: ours derelicturus, print derelictus (both copies); both can construe; keep ours.
+0061	0806A	transmigratio	=	=	nonword(both OCR agree)	Mare Galilaeae quae interpretatur transmigratio facta, fluctuosam volubilitatem nationum	OK: correct in print (read by eye); wordlist miss
+0061	0806A	fluctuosam	=	=	nonword(both OCR agree)	quae interpretatur transmigratio facta, fluctuosam volubilitatem nationum quae de	OK: correct in print (read by eye); wordlist miss
+0061	0806A	transmigraverant,	=	=	nonword(both OCR agree)	per idololatriae desertionem perfecte transmigraverant, designat. Jesus ergo de	OK: correct in print (read by eye); wordlist miss
+0061	0806A	comprimens	=	=	nonword(both OCR agree)	Judaeae deserens, ferocitatem gentium comprimens et fluctuositatem sedans in	OK: correct in print (read by eye); wordlist miss
+0061	0806A	fluctuositatem	=	=	nonword(both OCR agree)	ferocitatem gentium comprimens et fluctuositatem sedans in praedicatione Decalogi,	OK: correct in print (read by eye); wordlist miss
+0061	0806A	sedans	=	=	nonword(both OCR agree)	gentium comprimens et fluctuositatem sedans in praedicatione Decalogi, noxiam	OK: correct in print (read by eye); wordlist miss
+0061	0806A	surditatem	=	=	nonword(both OCR agree)	Decalogi, noxiam taciturnitatem et surditatem curavit generis humani. Manumque	OK: correct in print (read by eye); wordlist miss
+0061	0806C	hominum	hominium	=	one-copy-differs(ours a word)	pisciculis, et quatuor millibus hominum satiatis. Legimus in Evangelio	OK: print = ours (read by eye); OCR noise
+0061	0807A	dimisero	=	=	nonword(both OCR agree)	longinquo veniunt. Et si dimisero eos jejunos deficient in	OK: correct in print (read by eye); wordlist miss
+0061	0807A	vitae	viue	=	one-copy-differs(ours a word)	namque peccatores in praesentis vitae via deficiunt; si in	OK: print = ours (read by eye); OCR noise
+0061	0807C	vagatione	=	=	nonword(both OCR agree)	in motu corporis, et vagatione delectantur: civitates, castella, oppida.	OK: correct in print (read by eye); wordlist miss
+0061	0807C	cursore	=	=	nonword(both OCR agree)	valentes. Unde de tali cursore quidam versificator ait. Dum	OK: correct in print (read by eye); wordlist miss
+0061	0807C	versificator	=	=	nonword(both OCR agree)	de tali cursore quidam versificator ait. Dum fuit in	OK: correct in print (read by eye); wordlist miss
+0061	0807D	pervolant,	=	=	nonword(both OCR agree)	solius causa curiositatis regiones pervolant, quid nisi per hunc	OK: correct in print (read by eye); wordlist miss
+0061	0807D	quae	=	qui	one-copy-differs(ours a word)	est, per hanc vagationem, quae multum placet, quid, inquam,	OK: print = ours (read by eye); OCR noise
+0061	0808A	commiscentes,	=	=	nonword(both OCR agree)	vitam, quam bona malis commiscentes, quasi duas manus, duos	OK: correct in print (read by eye); wordlist miss
+0061	0808B	quae	=	qui	one-copy-differs(ours a word)	sacrae Scripturae designat. Turba, quae paralyticum introduci non sinebat,	OK: print = ours (read by eye); OCR noise
+0061	0808B	animae	animre	animi	both-copies-differ(readings differ)	inutilium cogitationum figurat, quae animae peccatrici aspectum Dei negat.	OK: print = ours (read by eye); OCR noise
+0061	0808B	negat.	+c	+c	plate-has-words-TEI-lacks	peccatrici aspectum Dei negat. Sed tectum nudatur: dum	OK: no word missing from ours (read by eye); OCR noise
+0061	0808D	aeternae	ceterne	zeternee	both-copies-differ(readings differ)	Dei (ibid.) aut initium aeternae damnationis, ut Herodes. LIBER	OK: print = ours (read by eye); OCR noise
+0061	0809A	Legimus	=	ius	one-copy-differs(ours a word)	Legimus in Evangelio quod Dominus	OK: print = ours (read by eye); OCR noise
+0061	0809A	continentiae	continentite	continenti	both-copies-differ(readings differ)	a concupiscentiae fervore per continentiae praecepta frenatam. Et mulier	OK: print = ours (read by eye); OCR noise
+0061	0809A	servierant	=	=	nonword(both OCR agree)	membra carnis, quae prius servierant immunditiae, justitiae famulantur. CAP.	OK: correct in print (read by eye); wordlist miss
+0061	0809A	commissura,	=	=	nonword(both OCR agree)	famulantur. CAP. III. De commissura, et vestimento novo, et	OK: correct in print (read by eye); wordlist miss
+0062	0809A	commissuram	=	=	nonword(both OCR agree)	utribus et vino. Nemo commissuram a vestimento novo immittit	OK: correct in print (read by eye); wordlist miss
+0062	0809B	non	=	on	negative	novum rumpit, et veteri non convenit commissura a novo	OK: OCR noise, print = ours (read by eye)
+0062	0809B	commissura	=	=	nonword(both OCR agree)	et veteri non convenit commissura a novo (Luc. V)	OK: correct in print (read by eye); wordlist miss
+0062	0810A	convocarent.	=	=	nonword(both OCR agree)	ad supernae beatitudinis gloriam convocarent. CAP. V. De arbore	OK: correct in print (read by eye); wordlist miss
+0062	0810A	Non	4von	=	negative	arbore et ejus fructu. Non est arbor bona, quae	OK: OCR noise, print = ours (read by eye)
+0062	0810A	bona,	bona,que	bona,que	both-copies-differ(same reading)	fructu. Non est arbor bona, quae facit fructus malos;	OK: print = ours (read by eye); OCR noise
+0062	0810A	neque	que	=	negative	quae facit fructus malos; neque arbor mala faciens bonos	OK: OCR noise, print = ours (read by eye)
+0062	0810C	intercedentium;	=	=	nonword(both OCR agree)	conversorum pro justificatione gentium intercedentium; accessus et humiliatio centurionis,	OK: correct in print (read by eye); wordlist miss
+0062	0810D	extersio,	=	=	nonword(both OCR agree)	effusio lacrymarum, confessio criminum; extersio, satisfactio; unguentum, boni operis	OK: correct in print (read by eye); wordlist miss
+0062	0811C	Domino	Domine	=	one-copy-differs(ours a word)	languore consternata. Sed, pergente Domino ad filiam archisynagogi, morbosa	OK: print = ours (read by eye); OCR noise
+0062	0811C	morbosa	=	=	nonword(both OCR agree)	Domino ad filiam archisynagogi, morbosa mulier patiens fluxum sanguinis	OK: correct in print (read by eye); wordlist miss
+0062	0811C	praeripit	=	=	nonword(both OCR agree)	mulier patiens fluxum sanguinis praeripit salutem, quia sic dispensata	OK: correct in print (read by eye); wordlist miss
+0062	0811C	sanguinaria	=	=	nonword(both OCR agree)	(Rom. XI) Mulier ergo sanguinaria a Deo curata Ecclesia	OK: correct in print (read by eye); wordlist miss
+0062	0811C	delectationum	delectationem	delectationem	both-copies-differ(same reading)	de gentibus ingenti carnalium delectationum fluxu polluta, et a	PLATE: print carnalium delectationem (both copies) does not construe; keep ours delectationum.
+0062	0811C	Judaeam	Judiam	Judam	both-copies-differ(readings differ)	segregata: haec cum Christus Judaeam salvare decerneret, ad jam	OK: print = ours (read by eye); OCR noise
+0062	0811C	expenderat	=	=	nonword(both OCR agree)	certa praevenit, et multa expenderat in medicis, id est	OK: correct in print (read by eye); wordlist miss
+0062	0811D	expendebant,	=	=	nonword(both OCR agree)	magis naturalis industriae vires expendebant, tanto minus sanari poterant.	OK: correct in print (read by eye); wordlist miss
+0062	0812A	perfidiae	fidiee	fidis	both-copies-differ(readings differ)	exuta, continuo Synagoga est perfidiae invidiaeque letho resoluta: perfidiae	OK: print = ours (read by eye); OCR noise
+0062	0812B	invidiae	=	invidis	one-copy-differs(ours a word)	in Christum credere noluit; invidiae vero, quia Ecclesiam credere	OK: print = ours (read by eye); OCR noise
+0062	0812B	irrisoribus	=	=	nonword(both OCR agree)	revelanda mysteria divina, nec irrisoribus miracula divina. Secundum moralem	OK: correct in print (read by eye); wordlist miss
+0062	0812B	vitiis	=	vilis	one-copy-differs(ours a word)	sanat, cum animam diversis vitiis corruptam per gratiam curat.	OK: print = ours (read by eye); OCR noise
+0063	0812C	sensuum	sensum	sensum	both-copies-differ(same reading)	per consensum conceptam in sensuum propatulo per operationem demonstrant.	VARIANT: ours in sensuum propatulo, print in sensum; keep ours.
+0063	0812D	suscitasse	=	=	nonword(both OCR agree)	domo jacentem recenter mortuam suscitasse legitur. Resuscitando vero Lazarum	OK: correct in print (read by eye); wordlist miss
+0063	0812D	fremuisse,	=	=	nonword(both OCR agree)	Lazarum in monumento quatriduanum, fremuisse, turbatus fuisse, lacrymasse, et	OK: correct in print (read by eye); wordlist miss
+0063	0812D	presbyterorum	presbytero-	presbyteroi	both-copies-differ(readings differ)	duobus discipulis forma est presbyterorum	OK: print = ours (read by eye); OCR noise
+0063	0813A	destinentur	=	=	nonword(both OCR agree)	hi propter caeteras gentes destinentur imbuendas. Per hoc quod	OK: correct in print (read by eye); wordlist miss
+0063	0813A	imbuendas.	=	=	nonword(both OCR agree)	propter caeteras gentes destinentur imbuendas. Per hoc quod binos	OK: correct in print (read by eye); wordlist miss
+0063	0813B	suae	sum	=	one-copy-differs(ours a word)	explorans, sic haereticus nocte suae tentationis fideles decipere conatur,	OK: print = ours (read by eye); OCR noise
+0063	0813B	non	=	innon	negative	decipere conatur, Ecclesiam incaute non intrans, et pastores vel	OK: OCR noise, print = ours (read by eye)
+0063	0813C	revocari.	=	üri.	one-copy-differs(ours a word)	non solet ab errore revocari. Unde Apostolus: Haereticum hominem	OK: print = ours (read by eye); OCR noise
+0063	0813D	desituros	=	=	nonword(both OCR agree)	provideat sibi, tamen non desituros certissime sciat, ne, dum	OK: correct in print (read by eye); wordlist miss
+0064	0814A	Jerico	Jericho	Jericho	both-copies-differ(same reading)	qui de Jerusalem in Jerico descendit et in latrones	VARIANT: ours Jerico, print Jericho (both copies, g135 enlarged; line break Je-|richo). Ours construes (volume ruling: keep). Note: ours spells Jericho in the italic quotation six words earlier and in 0825.
+0064	0814A	innocentiae	innocentiee	innocentis	both-copies-differ(readings differ)	fraudulentiam veste immortalitatis et innocentiae est spoliatum, et originalis	OK: print = ours (read by eye); OCR noise
+0064	0814B	eum	cum	cum.	both-copies-differ(same reading)	Dei secundum rationem, vulneravit eum per ignorantiam boni. In	PLATE: print vulneravit cum per ignorantiam boni (both copies, g135 clear); does not construe; keep ours eum (parallel clause below reads eum).
+0064	0814C	nihil	nihi!	nibil	negative	malitia possit affici ut nihil diligat boni, non tamen	OK: OCR noise, print = ours (read by eye)
+0064	0814C	primordialia	=	=	nonword(both OCR agree)	relictus; quia, etsi propter primordialia peccata, magna ex parte	OK: correct in print (read by eye); wordlist miss
+0064	0814C	eo	eos	eos	both-copies-differ(same reading)	est penitus caecatus. In eo namque etiam post vulnera	PLATE: print In eos namque etiam post vulnera vixit (read at 3x on g135); ours In eo construes; keep ours.
+0064	0814C	scintillula	=	=	nonword(both OCR agree)	vixit, quo ipsi qualiscunque scintillula sensus remansit. Hostilis ergo	OK: correct in print (read by eye); wordlist miss
+0064	0814D	postulavit	(absent)	(absent)	tei-extra-word(absent in both)	spiritum vero rectum innovari postulavit convenienter insinuavit, et divinam	PRINT OMITS: print innovari convenienter insinuavit (both copies) lacks postulavit; keep ours; listed. (Same column: print also lacks diligat in ut nihil diligat boni, ut nihil boni.)
+0064	0815A	sanaverunt.	=	=	nonword(both OCR agree)	per culpam vulneratum minime sanaverunt. Samaritanus pertransit, dum Christus	OK: correct in print (read by eye); wordlist miss
+0064	0815C	excogitatas,	=	=	nonword(both OCR agree)	nostrum studium et laborem excogitatas, vel saltem ab aliis	OK: correct in print (read by eye); wordlist miss
+0064	0815D	quaedam,	quadam,	quadam,	both-copies-differ(same reading)	quoddam castellum: et mulier quaedam, Martha nomine, excepit illum	OK: print = ours (read by eye); OCR noise
+0064	0816A	vitae	viue	vit	both-copies-differ(readings differ)	duas sorores, duae significantur vitae spirituales. Per Martham, operis	OK: print = ours (read by eye); OCR noise
+0064	0816B	pacatis	=	=	nonword(both OCR agree)	Maria sedet, quia contemplativa, pacatis vitiorum tumultibus, interna jam	OK: correct in print (read by eye); wordlist miss
+0064	0816B	beneplacitum,	plaeitum,	placitum,	both-copies-differ(readings differ)	fraternae dilectionis opus, Deo beneplacitum, ducunt: Ideoque cunctos, qui	OK: print = ours (read by eye); OCR noise
+0064	0816C	profectuosum	=	=	nonword(both OCR agree)	esse velint, huic mancipari profectuosum esse autumant. Martha, Martha.	OK: correct in print (read by eye); wordlist miss
+0064	0816C	intentiones,	intentionis,	intentionis,	both-copies-differ(same reading)	dilectionis, vel forte movendae intentiones, ut audiret attentius. Non	PATCH (pass2-C.json): print movendae intentionis; ours nominative does not construe.
+0064	0816C	Mariae	=	Maii	one-copy-differs(ours a word)	ipsa bona, sed pars Mariae laudatur. Quae quare sit	OK: print = ours (read by eye); OCR noise
+0064	0816C	Quae	Qua	Quz	both-copies-differ(readings differ)	quare sit optima, subinfertur: Quae non auferetur ab ea.	OK: print = ours (read by eye); OCR noise
+0064	0816C	ignescet.	=	=	nonword(both OCR agree)	viderit, in amorem amplius ignescet. Non ergo contemplativa auferetur:	OK: correct in print (read by eye); wordlist miss
+0064	0816C	aeterna	ceterna	ieterna	both-copies-differ(readings differ)	corpore deficit; quia in aeterna patria panem non porriget	OK: print = ours (read by eye); OCR noise
+0064	0816C	porriget	=	=	nonword(both OCR agree)	aeterna patria panem non porriget esurienti, quia nemo esuriet;	OK: correct in print (read by eye); wordlist miss
+0064	0816C	qui	quia	quia	both-copies-differ(same reading)	caetera misericordiae aget opera, qui non erunt necessaria. Cum	OK: print = ours (read by eye); OCR noise
+0065	0816D	lucernae	lucerna	=	one-copy-differs(ours a word)	lumbi vestri praecincti, et lucernae ardentes in manibus vestris	OK: print = ours (read by eye); OCR noise
+0065	0817A	praecinget	=	=	nonword(both OCR agree)	Amen dico vobis, quod praecinget se, praeparans se ad	OK: correct in print (read by eye); wordlist miss
+0065	0817A	suae	sus&&	suse	both-copies-differ(readings differ)	ministrabit illis, quia divinitatis suae contemplatione eos satiabit. Et	OK: print = ours (read by eye); OCR noise
+0065	0817A	satiabit.	=	=	nonword(both OCR agree)	divinitatis suae contemplatione eos satiabit. Et si venerit in	OK: correct in print (read by eye); wordlist miss
+0065	0817B	excubantium	=	=	nonword(both OCR agree)	Vigilias vocat ad similitudinem excubantium in nocte, quia in	OK: correct in print (read by eye); wordlist miss
+0065	0817B	perfodi	=	=	nonword(both OCR agree)	utique, et non sineret perfodi domum suam. Nesciente patrefamilias	OK: correct in print (read by eye); wordlist miss
+0065	0817C	irrumpit,	=	=	nonword(both OCR agree)	improvisa mors carnis habitaculum irrumpit, et ad supplicia trahit.	OK: correct in print (read by eye); wordlist miss
+0065	0817C	eunte	=	=	nonword(both OCR agree)	nescimus. CAP. XV. De eunte in via cum adversario.	OK: correct in print (read by eye); wordlist miss
+0065	0817D	retrudet	=	=	nonword(both OCR agree)	et ipse exactor eam retrudet in gehennam. Dico tibi,	OK: correct in print (read by eye); wordlist miss
+0065	0818A	Synagogae.	Synagoga.	Synagogie.	both-copies-differ(readings differ)	peccatorum. Excisio ficulneae, dejectio Synagogae. Secundum moralem sensum, arbor	OK: print = ours (read by eye); OCR noise
+0065	0818A	unaquaeque	unaqueeque	unaquaque	both-copies-differ(readings differ)	moralem sensum, arbor ista unaquaeque anima infructuosa, per simulationem,	OK: print = ours (read by eye); OCR noise
+0065	0818A	fossorio	=	=	nonword(both OCR agree)	extractionem significat terrenae cupiditatis fossorio praedicationis. Stercora exprimunt carnis	OK: correct in print (read by eye); wordlist miss
+0065	0818B	quae	=	qua	one-copy-differs(ours a word)	octo annis. Ecce mulier, quae habebat spiritum infirmitatis annis	OK: print = ours (read by eye); OCR noise
+0065	0818D	hydor,	=	=	nonword(both OCR agree)	ante illum (Luc. XIV) hydor, aqua; inde hydropisis, morbus	OK: letters agree with print; see 0818D Greek note (breathing mark and accent on the Upsilon not resolvable at 6x; letters Y-d-o-r agree).
+0065	0818D	hydropisis,	=	=	nonword(both OCR agree)	XIV) hydor, aqua; inde hydropisis, morbus aquosus, subtercutaneus, de	OK: correct in print (read by eye); wordlist miss
+0065	0818D	aquosus,	=	=	nonword(both OCR agree)	aqua; inde hydropisis, morbus aquosus, subtercutaneus, de vitio vesicae	OK: correct in print (read by eye); wordlist miss
+0065	0818D	subtercutaneus,	=	=	nonword(both OCR agree)	inde hydropisis, morbus aquosus, subtercutaneus, de vitio vesicae natus	OK: correct in print (read by eye); wordlist miss
+0065	0818D	turgente,	=	=	nonword(both OCR agree)	vesicae natus cum inflatione turgente, et anhelitu fetido. Et	OK: correct in print (read by eye); wordlist miss
+0065	0819A	tanto	quanto	quanto	both-copies-differ(same reading)	quanto plus bibit, tanto plus sitiat. Vitium autem,	OK: print = ours (read by eye); OCR noise
+0065	0819A	aggreganda	=	=	nonword(both OCR agree)	tanto magis ad ampliora aggreganda per cupiditatem succensus anhelat.	OK: correct in print (read by eye); wordlist miss
+0065	0819B	recumbat	=	=	nonword(both OCR agree)	Invitatus ad nuptias non recumbat in primo loco. Cum	OK: correct in print (read by eye); wordlist miss
+0065	0819B	recumbas	=	=	nonword(both OCR agree)	fueris ad nuptias, non recumbas in primo loco (Luc.	OK: correct in print (read by eye); wordlist miss
+0065	0819D	Exi	Eri	Eri	both-copies-differ(same reading)	in utroque sexu, geminantur. Exi cito in plateas, et	OK: print = ours (read by eye); OCR noise
+0065	0819D	viae;	vise	vis	both-copies-differ(readings differ)	sunt late patentis iniquitatis viae; vici civitatis, contubernia inhonestae	OK: print = ours (read by eye); OCR noise
+0066	0820A	centesimae	centesimo	=	one-copy-differs(ours a word)	centesima, humana natura; ovis centesimae requisitio, divina incarnatio; ovis	OK: print = ours (read by eye); OCR noise
+0066	0820A	requisitio,	=	=	nonword(both OCR agree)	humana natura; ovis centesimae requisitio, divina incarnatio; ovis relatio,	OK: correct in print (read by eye); wordlist miss
+0066	0820B	congratulatio,	=	=	nonword(both OCR agree)	vicinorum de inventione ovis congratulatio, angelorum de humana salute	OK: correct in print (read by eye); wordlist miss
+0066	0820C	quae	quz	qua	both-copies-differ(readings differ)	da mihi portionem substantiae, quae me contingit (Luc. XV)	OK: print = ours (read by eye); OCR noise
+0066	0820C	stirpium	=	=	nonword(both OCR agree)	est et auctor duarum stirpium generis humani, id est	OK: correct in print (read by eye); wordlist miss
+0066	0820C	quae	qua	qua	both-copies-differ(same reading)	est: Erat lux vera, quae illuminat omnem hominem venientem	OK: print = ours (read by eye); OCR noise
+0066	0821A	baptismo	=	imo	one-copy-differs(ours a word)	dum gratiam, quam in baptismo acceperat et per culpam	OK: print = ours (read by eye); OCR noise
+0066	0821C	immundae	immüunde	inde	both-copies-differ(readings differ)	nonnunquam inveniuntur per subreptionem immundae cogitationis. Qui et ipsi	OK: print = ours (read by eye); OCR noise
+0066	0821C	pet	(absent)	(absent)	tei-extra-word(absent in both)	Caveat villicus, ne dissipet pet bona ejus. Dissipatio bonorum,	PATCH (pass2-C.json): stray word; print ne dissipet bona ejus.
+0066	0822A	relaxatio,	=	=	nonword(both OCR agree)	debiti, consideratio peccati; debiti relaxatio, dimissio peccati. Timeat ergo	OK: correct in print (read by eye); wordlist miss
+0066	0822A	allevet,	=	=	nonword(both OCR agree)	per poenitentiam interim prudenter allevet, ut eum Dominus in	OK: correct in print (read by eye); wordlist miss
+0066	0822A	eum	=	cum	one-copy-differs(ours a word)	interim prudenter allevet, ut eum Dominus in fine sine	VARIANT: ours ut eum Dominus ... laudet, print ut cum Dominus (g135 read at 2x, g37 OCR cum); ours fits better (object of laudet); keep ours, listed.
+0066	0822A	relaxati,	=	=	nonword(both OCR agree)	Debitores quoque a debito relaxati, villicum post villicationem in	OK: correct in print (read by eye); wordlist miss
+0066	0822A	allevati	=	=	nonword(both OCR agree)	per poenitentiam et remissionem allevati et coelestibus praemiis ditati,	OK: correct in print (read by eye); wordlist miss
+0067	0822A	epulone,	=	=	nonword(both OCR agree)	CAP. XXIV. De divite epulone, et Lazaro mendico. Homo	OK: correct in print (read by eye); wordlist miss
+0067	0822C	defluebant	=	=	nonword(both OCR agree)	et quia ei verba defluebant de scientia, quasi micae	OK: correct in print (read by eye); wordlist miss
+0067	0822C	lingit.	=	=	nonword(both OCR agree)	carnis vulnera curat dum lingit. Unde Lazarus interpretatur bene	OK: correct in print (read by eye); wordlist miss
+0067	0822C	immisericordes	=	=	nonword(both OCR agree)	hanc vitam superbos, et immisericordes vorat. Elevans autem oculos	OK: correct in print (read by eye); wordlist miss
+0067	0822D	vorat.	=	=	nonword(both OCR agree)	vitam superbos, et immisericordes vorat. Elevans autem oculos suos,	OK: correct in print (read by eye); wordlist miss
+0067	0822D	attingunt.	=	=	nonword(both OCR agree)	illuc per merita non attingunt. Pater Abraham, miserere mei,	OK: correct in print (read by eye); wordlist miss
+0067	0822D	intingat	=	=	nonword(both OCR agree)	et mitte Lazarum ut intingat extremum digiti sui in	OK: correct in print (read by eye); wordlist miss
+0067	0823B	quis	siquis	=	one-copy-differs(ours a word)	non audiunt, neque si quis ex mortuis resurrexerit, credent.	OK: print = ours (read by eye); OCR noise
+0067	0823C	mediam	=	inediam.	one-copy-differs(ours a word)	in Hierusalem, transibat per mediam Galilaeam et Samariam. Et	OK: print = ours (read by eye); OCR noise
+0067	0823C	Dixi:	Dizi	Dii	both-copies-differ(readings differ)	iniquitatis, sicut scriptum est: Dixi: Confitebor adversum me injustitiam	OK: print = ours (read by eye); OCR noise
+0067	0824A	feminino	=	=	nonword(both OCR agree)	curam gerunt: qui recte feminino genere designantur, eo quod	OK: correct in print (read by eye); wordlist miss
+0067	0824A	arduitatem	=	=	nonword(both OCR agree)	infirmitate et fragilitate sua arduitatem vitae contemplativae ascendere non	OK: correct in print (read by eye); wordlist miss
+0067	0824A	actionibus	+p	+p	plate-has-words-TEI-lacks	accipere, qui ab actionibus exterioribus quiescentes solis factis	OK: no word missing from ours (read by eye); OCR noise
+0067	0824D	lamentando	=	=	nonword(both OCR agree)	positus peccata confitetur, et lamentando propinquat Deo, et exaltatur.	OK: correct in print (read by eye); wordlist miss
+0068	0825A	luna	/uaa	(una	both-copies-differ(readings differ)	propinquante Jericho, curatur. Jericho, luna interpretatur, per quam defectus	OK: print = ours (read by eye); OCR noise
+0068	0825A	nostrae	nostrre	nostri	both-copies-differ(readings differ)	interpretatur, per quam defectus nostrae mortalitatis intelligitur. Dum ergo	OK: print = ours (read by eye); OCR noise
+0068	0825B	Qui	Quid	Quid	both-copies-differ(same reading)	increpabant eum, ut taceret. Qui Jesum praeeunt, significant tumultus	PLATE: print Quid Jesum praeeunt (both copies, g135 and g37 read at 2x); does not construe; keep ours Qui.
+0068	0825C	non	=	mon	negative	videre quis esset: et non poterat prae turba, quia	OK: OCR noise, print = ours (read by eye)
+0068	0825C	prae	prz	pro	both-copies-differ(readings differ)	esset: et non poterat prae turba, quia statura pusillus	OK: print = ours (read by eye); OCR noise
+0068	0825C	clamando	=	=	nonword(both OCR agree)	Sed, sicut caecus amplius clamando turbam vicit, ita pusillus	OK: correct in print (read by eye); wordlist miss
+0068	0826A	inhabitans	=	=	nonword(both OCR agree)	quemlibet fidelem per spiritum inhabitans bonis ejus operibus satiatur.	OK: correct in print (read by eye); wordlist miss
+0068	0826A	defraudatione	=	=	nonword(both OCR agree)	erogat. Quadruplum denique pro defraudatione reddit, cum pro qualibet	OK: correct in print (read by eye); wordlist miss
+0068	0826B	praeviderent,	=	=	nonword(both OCR agree)	Qui si damnationem sui praeviderent, seipsos cum electorum lacrymis	OK: correct in print (read by eye); wordlist miss
+0068	0826B	trabentes	=	=	nonword(both OCR agree)	daemones inimici circumdabunt vallo, trabentes eas ad societatem suae	OK: correct in print (read by eye); wordlist miss
+0068	0826B	circumdabunt	=	=	nonword(both OCR agree)	suae damnationis. Et undique circumdabunt et coangustabunt, quando non	OK: correct in print (read by eye); wordlist miss
+0068	0826B	replicabunt.	=	=	nonword(both OCR agree)	iniquitates ante oculos eorum replicabunt. Et ad terram prosternentur,	OK: correct in print (read by eye); wordlist miss
+0068	0826B	redigetur.	=	=	nonword(both OCR agree)	cum caro in pulverem redigetur. Filii etiam cadent, cum	OK: correct in print (read by eye); wordlist miss
+0068	0826C	Quae	Qux	Qu:	both-copies-differ(readings differ)	cogitationes eorum (Psal. CXLV) Quae cogitationes etiam per lapides	OK: print = ours (read by eye); OCR noise
+0068	0826C	perversae	perversi	=	one-copy-differs(ours a word)	Perversa enim anima, cum perversae cogitationi perversiorem addit, quasi	OK: print = ours (read by eye); OCR noise
+0068	0826C	perversiorem	=	=	nonword(both OCR agree)	anima, cum perversae cogitationi perversiorem addit, quasi lapidem super	OK: correct in print (read by eye); wordlist miss
+0068	0826C	struit.	=	=	nonword(both OCR agree)	quasi lapidem super lapidem struit. Sed cum anima ad	OK: correct in print (read by eye); wordlist miss
+0068	0826C	suae.	sure.	sur.	both-copies-differ(readings differ)	non cognovit tempus visitationis suae. Perversam enim animam Deus	OK: print = ours (read by eye); OCR noise
+0068	0826C	superbiens	=	=	nonword(both OCR agree)	aliquando miraculo. Sed quia superbiens contemnit, nec de malis	OK: correct in print (read by eye); wordlist miss
+0068	0826D	vinitoribus	=	=	nonword(both OCR agree)	ubique praesens est, cum vinitoribus liberum arbitrium dereliquit. Primus	OK: correct in print (read by eye); wordlist miss
+0068	0827A	corrigebant,	=	=	nonword(both OCR agree)	chorus prophetarum, qui populum corrigebant, et mala quae cultoribus	OK: correct in print (read by eye); wordlist miss
+0068	0827A	quae	qui	quie	both-copies-differ(readings differ)	populum corrigebant, et mala quae cultoribus vineae imminebant praedicebant.	OK: print = ours (read by eye); OCR noise
+0068	0827B	(Jor.	=	=	nonword(both OCR agree)	ut nostra sit haereditas (Jor. II) Sic Judaei Ecclesiae	OK: correct in print (read by eye); wordlist miss
+0068	0828A	Occiderant,	Occiderunt,	Occiderunt,	both-copies-differ(same reading)	mutat hunc ordinem, dicens: Occiderant, et ejecerunt eum extra	VARIANT: ours Occiderant, print Occiderunt (both copies); Vulgate Marc 12:8 occiderunt; ours construes; keep ours, translator decides.
+	0760B	oculos	oculo		reader-added		VARIANT: ours super oculos (Vulgate), print oculo (g135); keep ours.
+	0760B	interpretatur	interpratatur		reader-added		PLATE: print fault, ours right.
+	0761D	invenietis	invenielis		reader-added		PLATE: print fault (g135), ours right.
+	0762B	multiplicatis	multipticatis		reader-added		PLATE: print fault, ours right.
+	0763A	superius	sperius		reader-added		PLATE: print fault, both copies (u dropped); ours right.
+	0763D	ad beatitudinis	ab beatitudinis		reader-added		PLATE: print fault, ours right.
+	0766D	aestimari	estimari		reader-added		VARIANT (orthographic): print estimari (g135 2x, no a); keep ours.
+	0773C	sex modis	ex modis		reader-added		VARIANT: ours sex modis, print ex modis; both construe; keep ours (translator decides).
+	0773D	qui es in coelis	qui est		reader-added		VARIANT: print qui est; ours Vulgate qui es; keep ours.
+	0774B	Ira est	(absent)		reader-added		PRINT OMITS: print lacks Ira est; keep ours; listed.
+	0774B	Septem vitia principalia ... manat.	[ ... ] in g135 only		reader-added		NOTE: g135 prints a bracket pair [Septem vitia principalia ... corruptio manat.]; g37 prints none; not patched (the two scans differ; ours leaves it unbracketed).
+	0775C	tu es	tu et		reader-added		PLATE: print (g37 3x) reads quod tu et; g135 blotted; ours es construes; keep ours.
+	0777C	in coelo et in terra	in coelo in terra		reader-added		PRINT OMITS: print lacks et; keep ours; listed.
+0049	0778B	solus es	solus est		reader-added		VARIANT: keep ours (Vulgate-style address); translator decides.
+	0778D	solvimus	salvimus		reader-added		VARIANT: both construe; keep ours; translator decides.
+	0779B	(Psal. CLXXV)	(Psal. clxx?		reader-added		PLATE locator: last numeral worn in both copies; ours kept, not patched; locator needs a witness outside the reprint.
+	0782C	acediam	accediam		reader-added		PLATE: print head CAP. XI ... contra accediam; ours acediam (correct form).
+	0784C	de praeterito gratias	de praeteritis		reader-added		VARIANT: both construe; keep ours.
+	0785B	id etiam	si etiam		reader-added		VARIANT: ours id etiam conscientia non approbaret, print si etiam; both construe; keep ours.
+	0786B	e vicino	et vicino		reader-added		VARIANT: both construe; keep ours.
+	0786B	panem nostrum	panem noetrum		reader-added		PLATE: print fault; ours right.
+	0788B	qui solus potest	qui solus potes		reader-added		VARIANT: both construe; keep ours.
+	0791C	per loca arida	per loc arida		reader-added		PLATE: print fault (g37); ours right.
+0056	0793C	sedes (end)	sedes.		reader-added		PATCH (pass2-C.json): stop added before CAP. XXII.
+	0794A	sublimitatem	sublimatem		reader-added		PLATE: print fault, both copies; ours right.
+	0794C	abscondit	adscondit		reader-added		PLATE: print adscondit in the italic quotation, both copies; ours abscondit = Vulgate.
+	0794D	margarita	marqarita		reader-added		PLATE: print fault; ours right.
+	0796B	nondum	nundum		reader-added		PLATE: print fault, both copies; ours right.
+	0797D	accedens	acccedens		reader-added		PLATE: print fault; ours right.
+	0799A	sanctitatem. (end)	sanctitatem (no stop)		reader-added		PRINT OMITS: print lacks the final stop before CAP. XXXIII; keep ours; listed.
+	0801A	sexum, aetatem	sexum. aetatem		reader-added		PLATE: print stop for comma; ours right (not a change of agent).
+	0807D	vagationem	vegationem		reader-added		PLATE: print fault, both copies; ours right.
+	0811B	haemorroissa (head)	hæmoroissa		reader-added		VARIANT (spelling): keep ours.
+	0812D	satisfactione	satifactione		reader-added		PLATE: print fault; ours right.
+	0813D	Christo / vocis	Chisto / voeis		reader-added		PLATE: print faults; ours right.
+0064	0815C	quid de nobis erit	quid de nobis (ours ne)		reader-added		PATCH (pass2-C.json): ours ne does not construe.
+0065	0817B	plus inde	plus inde (ours index)		reader-added		PATCH (pass2-C.json): ours index does not construe.
+	0818D	῍Υδορ (Greek)	῾Υδορ		reader-added		NOTE: letters agree (Y-d-o-r); print breathing mark/accent on Upsilon blobbed in both copies; ours carries U+1FCD (psili+varia); mark not resolvable, translator may normalise to rough breathing.
+	0819B	de longae conversationis	de longe conversationis		reader-added		VARIANT: both construe; keep ours.
+	0822A	dimissio	dimissi		reader-added		PLATE: print dimissi peccati, both copies; ours right.
+	0823B	forsitan	forstitan		reader-added		PLATE: print fault; ours right.
+	0826D	locavit	locuvit		reader-added		PLATE: print fault; ours right.
+0044	0762C	et operatio. per decem et septem	et operatio, per decem et septem		reader-added		PATCH (pass2-C.json): g135 sheet 761/762: print has a comma after operatio, 'per decem et septem' continues the sentence; ours has a stop.
+0044	0764A	infer eos haereses non erant	inter eos haereses non erant		reader-added		PATCH (pass2-C.json): g135 sheet 763/764: print 'inter eos haereses non erant'; ours 'infer' is a non-word.
+0045	0764D	aurum, argentum. vestes pretiosas	aurum, argentum, vestes pretiosas		reader-added		PATCH (pass2-C.json): g135 sheet 763/764: print is a list 'aurum, argentum, vestes pretiosas'; ours has a stop after argentum.
+0046	0767A	## CAP II. *De Oratione Dominica secundu	## CAP. II. *De Oratione Dominica secund		reader-added		PATCH (pass2-C.json): g135 sheet 767: print head 'CAP. II.' with the stop; ours 'CAP II.' (chunks 0047/0048 carry '(cont.)' copies of this head and the heads: front matter; the chunker regenerates those from the TEI).
+0046	0767B	septima. *Libera nos a malo	septima: *Libera nos a malo		reader-added		PATCH (pass2-C.json): g135 sheet 767: print has a colon before the italic Libera nos a malo; ours a stop.
+0046	0769D	ad ad bonum conversi	ad bonum conversi		reader-added		PATCH (pass2-C.json): g135 sheet 769: print has one 'ad'; ours doubles it.
+0046	0770A	germinationis [0770A] Fiat denique	germinationis. [0770A] Fiat denique		reader-added		PATCH (pass2-C.json): g135 sheet 769/770: print stops after germinationis and begins 'Fiat denique'; ours has no stop.
+0047	0771A	non dispensat Cogitare debent	non dispensat. Cogitare debent		reader-added		PATCH (pass2-C.json): g135/g37 sheet 771: print stops after dispensat; ours runs the next sentence on.
+0049	0778A	petitur, Igitur qui dicit	petitur. Igitur qui dicit		reader-added		PATCH (pass2-C.json): g135 sheet 777/778: print stop after petitur; ours comma before a capital.
+0049	0778B	pater meus Ubi enim Deus fuit	pater meus. Ubi enim Deus fuit		reader-added		PATCH (pass2-C.json): g135 sheet 777/778: print stop after pater meus; ours has none before the capital.
+0050	0780A	ut ad cui reverentiam	ut ad sui reverentiam		reader-added		PATCH (pass2-C.json): g135 sheet 779/780: print 'ut ad sui reverentiam'; ours 'cui' does not construe.
+0053	0784D	## CAP XII. *De quinta	## CAP. XII. *De quinta		reader-added		PATCH (pass2-C.json): g135 sheet 783/784: print head 'CAP. XII.' with the stop (every other head in the file has it).
+0053	0786C	renevemur ad remissionem	renovemur ad remissionem		reader-added		PATCH (pass2-C.json): g135 sheet 785/786: print renovemur; ours renevemur is a non-word.
+0054	0788A	omnium nos subiecisti	omnium nos subjecisti		reader-added		PATCH (pass2-C.json): g135 sheet 787/788: print subjecisti (j); ours i. Orthography; matches the rest of the file (subjecti etc.).
+0054	0789C	In ligno, peccatum illicit operis	In ligno, peccatum illiciti operis		reader-added		PATCH (pass2-C.json): g135 sheet 789: print 'illiciti operis' (genitive after peccatum); ours illicit does not construe.
+0055	0790B	quodx, quandiu	quod, quandiu		reader-added		PATCH (pass2-C.json): g135 sheet 789/790: print 'quod, quandiu'; ours 'quodx' is a stray-letter non-word.
+0055	0791A	de fluamus	defluamus		reader-added		PATCH (pass2-C.json): g37 sheet 791 (g135 too worn): print defluamus, one word; ours splits it.
+0056	0793A	mali homines, *Vis,* inquiunt servi	mali homines. *Vis,* inquiunt servi		reader-added		PATCH (pass2-C.json): g135 sheet 793: print stop after homines before the italic Vis, inquiunt servi.
+0057	0795B	incestuosos feneratores	incestuosos, feneratores		reader-added		PATCH (pass2-C.json): g135 sheet 795: print has a comma in the list incestuosos, feneratores.
+0058	0798A	Simile factum est regum coelorum	Simile factum est regnum coelorum		reader-added		PATCH (pass2-C.json): g135 sheet 797/798: print 'regnum coelorum' (Matth. 13); ours regum changes the sense.
+0059	0801B	semper, ubique. masculis, feminis	semper, ubique, masculis, feminis		reader-added		PATCH (pass2-C.json): g135 sheet 801: print comma after ubique, list continues masculis, feminis; ours stop.
+0060	0803D	et nuntia illis. quanta Dominus tibi fec	et nuntia illis quanta Dominus tibi fece		reader-added		PATCH (pass2-C.json): g135 sheet 803: print no stop after illis; the quotation 'nuntia illis quanta Dominus tibi fecerit' is one sentence.
+0061	0807C	(Prov. IX)]*. quia delectantur	(Prov. IX)]*, quia delectantur		reader-added		PATCH (pass2-C.json): g135 sheet 807: print comma before quia delectantur; ours stop before a lower-case word.
+0062	0809C	efficiuntur - et gratia eis aufertur	efficiuntur: et gratia eis aufertur		reader-added		PATCH (pass2-C.json): g135 sheet 809: print colon after efficiuntur; ours has a spaced hyphen.
+0062	0810C	multi et gentibus fidem illius	multi ex gentibus fidem illius		reader-added		PATCH (pass2-C.json): g135 sheet 809/810: print 'multi ex gentibus'; ours 'et gentibus' does not construe.
+0063	0812C	[n: (Luc. VII)]. Lazarum in monumento	[n: (Luc. VII)], Lazarum in monumento		reader-added		PATCH (pass2-C.json): g135 sheet 811/812: print comma after the locator, list continues; ours a stop.
+0064	0816C	movendae intentiones, ut audiret	movendae intentionis, ut audiret		reader-added		PATCH (pass2-C.json): g135 sheet 815/816: print 'movendae intentionis' (genitive, 'sign of love or perhaps of a purpose to be stirred'); ours nominative plural does not construe.
+0065	0819D	debiles caeci, et claudi	debiles, caeci, et claudi		reader-added		PATCH (pass2-C.json): g135 sheet 819: print comma after debiles; four classes (pauperes, debiles, caeci, claudi).
+0066	0821C	dissipet pet bona ejus	dissipet bona ejus		reader-added		PATCH (pass2-C.json): g135 sheet 821: print 'ne dissipet bona ejus'; ours has a stray extra word pet.
+0067	0824C	## CAP. XXVII. *De Pharisae et	## CAP. XXVII. *De Pharisaeo et		reader-added		PATCH (pass2-C.json): g135 sheet 823/824: print head 'De Pharisaeo et publicano orantibus'; ours 'De Pharisae' does not construe with et publicano.
+0068	0826C	lapidem,* Perversa	lapidem.* Perversa		reader-added		PATCH (pass2-C.json): g135 sheet 825: print full stop after the italic ... super lapidem; ours comma runs the next sentence on.

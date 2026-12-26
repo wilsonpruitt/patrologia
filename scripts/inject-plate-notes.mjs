@@ -109,7 +109,7 @@ const MARKER_FN = /\s*\(([a-z])\)/;
 // anchor's marker is looked up by that exact key; single-letter and '*' keys keep MARKER_FN, so every
 // earlier work takes the identical path. Two rows may share a key on one page (n597 prints vv twice):
 // placement is by anchor phrase, not by key, so they do not collide.
-const markerFnFor = key => /^(?:[a-z]{2,}|[0-9]+)$/.test(key) ? new RegExp('\\s*\\((' + key + ')\\)') : MARKER_FN;
+const markerFnFor = key => /^(?:[a-z]{2,}|[0-9]+\*?)$/.test(key) ? new RegExp('\\s*\\((' + key.replace('*', '\\*') + ')\\)') : MARKER_FN;
 
 // ── normalisation for MATCHING ONLY. The plate reader transcribes Migne's ligatures
 // (præsentiæ); the TEI spells them out (praesentiae). Neither is wrong and neither is
@@ -160,7 +160,7 @@ for (const [i, line] of lines.slice(1).entries()) {
   else if (layer === 'cl' && !CL_KEY.test(note_no)) layerErrors.push(`line ${i + 2}: a [cl:] key is <prosa roman>:<VERS. key as printed> (XVII:58, XI:38-39, XIII:end), not "${note_no}"`);
   else if (layer === 'cl' && !/\|/.test(anchor_words || '')) layerErrors.push(`line ${i + 2}: a [cl:] anchor is "<lemma> | <last words of its line>", not "${anchor_words}"`);
   else if ((layer === 'vl' || layer === 'vl-prose') && !/^(?:[0-9]+\*?|[a-z]|†)$/.test(note_no)) layerErrors.push(`line ${i + 2}: a [vl:] key is Floss's raised number (optionally starred, e.g. 14*: outside any sequence), or a raised letter / dagger (Glareanus in 7748), not "${note_no}"`);
-  else if (layer === 'fn' && !/^(?:[a-z]+|[0-9]+|\*)$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter(s) (or a lone * outside any sequence), not "${note_no}"`);
+  else if (layer === 'fn' && !/^(?:[a-z]+|[0-9]+\*?|\*)$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter(s) (or a lone * outside any sequence), not "${note_no}"`);
   rows.push({ line: i + 2, page, col, note_no, note_text, anchor: anchor_words || '', found: (anchor_in_our_latin || '').trim(), layer });
 }
 if (layerErrors.length) { for (const e of layerErrors) console.error(`  ⛔ ${e}`); process.exit(1); }

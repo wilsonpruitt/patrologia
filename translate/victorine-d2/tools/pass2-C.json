@@ -1,0 +1,380 @@
+[
+ {
+  "col": "0761B",
+  "chunk": "0044",
+  "tei_find": "per praecedent\na sacramenta",
+  "tei_replace": "per praecedentia sacramenta",
+  "chunk_find": "per praecedent a sacramenta",
+  "chunk_replace": "per praecedentia sacramenta",
+  "why": "g135 sheet 761: print 'per praecedentia sacramenta'; ours splits praecedentia into 'praecedent a' (a non-word and a stray 'a')."
+ },
+ {
+  "col": "0762C",
+  "chunk": "0044",
+  "tei_find": "et operatio.\nper decem et septem",
+  "tei_replace": "et operatio,\nper decem et septem",
+  "chunk_find": "et operatio. per decem et septem",
+  "chunk_replace": "et operatio, per decem et septem",
+  "why": "g135 sheet 761/762: print has a comma after operatio, 'per decem et septem' continues the sentence; ours has a stop."
+ },
+ {
+  "col": "0764A",
+  "chunk": "0044",
+  "tei_find": "infer eos haereses\nnon erant",
+  "tei_replace": "inter eos haereses\nnon erant",
+  "chunk_find": "infer eos haereses non erant",
+  "chunk_replace": "inter eos haereses non erant",
+  "why": "g135 sheet 763/764: print 'inter eos haereses non erant'; ours 'infer' is a non-word."
+ },
+ {
+  "col": "0764D",
+  "chunk": "0045",
+  "tei_find": "aurum, argentum.\nvestes pretiosas",
+  "tei_replace": "aurum, argentum,\nvestes pretiosas",
+  "chunk_find": "aurum, argentum. vestes pretiosas",
+  "chunk_replace": "aurum, argentum, vestes pretiosas",
+  "why": "g135 sheet 763/764: print is a list 'aurum, argentum, vestes pretiosas'; ours has a stop after argentum."
+ },
+ {
+  "col": "0767A",
+  "chunk": "0046",
+  "tei_find": "CAP II. <hi>De Oratione",
+  "tei_replace": "CAP. II. <hi>De Oratione",
+  "chunk_find": "## CAP II. *De Oratione Dominica secundum Matthaeum et de septem petitionibus in ea contentis.*\n",
+  "chunk_replace": "## CAP. II. *De Oratione Dominica secundum Matthaeum et de septem petitionibus in ea contentis.*\n",
+  "why": "g135 sheet 767: print head 'CAP. II.' with the stop; ours 'CAP II.' (chunks 0047/0048 carry '(cont.)' copies of this head and the heads: front matter; the chunker regenerates those from the TEI)."
+ },
+ {
+  "col": "0767B",
+  "chunk": "0046",
+  "tei_find": "septima. <hi>Libera nos a malo",
+  "tei_replace": "septima: <hi>Libera nos a malo",
+  "chunk_find": "septima. *Libera nos a malo",
+  "chunk_replace": "septima: *Libera nos a malo",
+  "why": "g135 sheet 767: print has a colon before the italic Libera nos a malo; ours a stop."
+ },
+ {
+  "col": "0769D",
+  "chunk": "0046",
+  "tei_find": "ad\nad bonum conversi",
+  "tei_replace": "ad bonum conversi",
+  "chunk_find": "ad ad bonum conversi",
+  "chunk_replace": "ad bonum conversi",
+  "why": "g135 sheet 769: print has one 'ad'; ours doubles it."
+ },
+ {
+  "col": "0770A",
+  "chunk": "0046",
+  "tei_find": "per vegetationem germinationis\n<pb n=\"0770A\"/>",
+  "tei_replace": "per vegetationem germinationis.\n<pb n=\"0770A\"/>",
+  "chunk_find": "germinationis [0770A] Fiat denique",
+  "chunk_replace": "germinationis. [0770A] Fiat denique",
+  "why": "g135 sheet 769/770: print stops after germinationis and begins 'Fiat denique'; ours has no stop."
+ },
+ {
+  "col": "0770A",
+  "chunk": "0046",
+  "tei_find": "modo sed tibi placito",
+  "tei_replace": "modo, sed tibi placito",
+  "chunk_find": "modo sed tibi placito",
+  "chunk_replace": "modo, sed tibi placito",
+  "why": "g135 sheet 770: print 'modo, sed tibi placito'."
+ },
+ {
+  "col": "0771A",
+  "chunk": "0047",
+  "tei_find": "non dispensat Cogitare debent",
+  "tei_replace": "non dispensat. Cogitare debent",
+  "chunk_find": "non dispensat Cogitare debent",
+  "chunk_replace": "non dispensat. Cogitare debent",
+  "why": "g135/g37 sheet 771: print stops after dispensat; ours runs the next sentence on."
+ },
+ {
+  "col": "0778A",
+  "chunk": "0049",
+  "tei_find": "petitur, Igitur qui dicit",
+  "tei_replace": "petitur. Igitur qui dicit",
+  "chunk_find": "petitur, Igitur qui dicit",
+  "chunk_replace": "petitur. Igitur qui dicit",
+  "why": "g135 sheet 777/778: print stop after petitur; ours comma before a capital."
+ },
+ {
+  "col": "0778B",
+  "chunk": "0049",
+  "tei_find": "pater meus Ubi enim Deus\nfuit",
+  "tei_replace": "pater meus. Ubi enim Deus\nfuit",
+  "chunk_find": "pater meus Ubi enim Deus fuit",
+  "chunk_replace": "pater meus. Ubi enim Deus fuit",
+  "why": "g135 sheet 777/778: print stop after pater meus; ours has none before the capital."
+ },
+ {
+  "col": "0780A",
+  "chunk": "0050",
+  "tei_find": "ut ad cui reverentiam",
+  "tei_replace": "ut ad sui reverentiam",
+  "chunk_find": "ut ad cui reverentiam",
+  "chunk_replace": "ut ad sui reverentiam",
+  "why": "g135 sheet 779/780: print 'ut ad sui reverentiam'; ours 'cui' does not construe."
+ },
+ {
+  "col": "0784D",
+  "chunk": "0053",
+  "tei_find": "CAP XII. <hi>De quinta",
+  "tei_replace": "CAP. XII. <hi>De quinta",
+  "chunk_find": "## CAP XII. *De quinta",
+  "chunk_replace": "## CAP. XII. *De quinta",
+  "why": "g135 sheet 783/784: print head 'CAP. XII.' with the stop (every other head in the file has it)."
+ },
+ {
+  "col": "0786C",
+  "chunk": "0053",
+  "tei_find": "renevemur\nad remissionem",
+  "tei_replace": "renovemur\nad remissionem",
+  "chunk_find": "renevemur ad remissionem",
+  "chunk_replace": "renovemur ad remissionem",
+  "why": "g135 sheet 785/786: print renovemur; ours renevemur is a non-word."
+ },
+ {
+  "col": "0788A",
+  "chunk": "0054",
+  "tei_find": "omnium nos subiecisti",
+  "tei_replace": "omnium nos subjecisti",
+  "chunk_find": "omnium nos subiecisti",
+  "chunk_replace": "omnium nos subjecisti",
+  "why": "g135 sheet 787/788: print subjecisti (j); ours i. Orthography; matches the rest of the file (subjecti etc.)."
+ },
+ {
+  "col": "0788A",
+  "chunk": "0054",
+  "tei_find": "CAP XIV. <hi>De septima",
+  "tei_replace": "CAP. XIV. <hi>De septima",
+  "chunk_find": "## CAP XIV. *De septima",
+  "chunk_replace": "## CAP. XIV. *De septima",
+  "why": "g135 sheet 787/788: print head 'CAP. XIV.' with the stop."
+ },
+ {
+  "col": "0789C",
+  "chunk": "0054",
+  "tei_find": "In ligno, peccatum illicit operis",
+  "tei_replace": "In ligno, peccatum illiciti operis",
+  "chunk_find": "In ligno, peccatum illicit operis",
+  "chunk_replace": "In ligno, peccatum illiciti operis",
+  "why": "g135 sheet 789: print 'illiciti operis' (genitive after peccatum); ours illicit does not construe."
+ },
+ {
+  "col": "0790B",
+  "chunk": "0055",
+  "tei_find": "quodx,\nquandiu",
+  "tei_replace": "quod,\nquandiu",
+  "chunk_find": "quodx, quandiu",
+  "chunk_replace": "quod, quandiu",
+  "why": "g135 sheet 789/790: print 'quod, quandiu'; ours 'quodx' is a stray-letter non-word."
+ },
+ {
+  "col": "0790B",
+  "chunk": "0055",
+  "tei_find": "civem suae\ncivitatis fecit Hoc idem",
+  "tei_replace": "civem suae\ncivitatis fecit. Hoc idem",
+  "chunk_find": "civem suae civitatis fecit Hoc idem",
+  "chunk_replace": "civem suae civitatis fecit. Hoc idem",
+  "why": "g135 sheet 790: print stop after fecit; ours runs on."
+ },
+ {
+  "col": "0791A",
+  "chunk": "0055",
+  "tei_find": "de\nfluamus",
+  "tei_replace": "defluamus",
+  "chunk_find": "de fluamus",
+  "chunk_replace": "defluamus",
+  "why": "g37 sheet 791 (g135 too worn): print defluamus, one word; ours splits it."
+ },
+ {
+  "col": "0791A",
+  "chunk": "0055",
+  "tei_find": "dum per ambularet Jesus",
+  "tei_replace": "dum perambularet Jesus",
+  "chunk_find": "dum per ambularet Jesus",
+  "chunk_replace": "dum perambularet Jesus",
+  "why": "g37 sheet 791: print perambularet, one word; ours splits it."
+ },
+ {
+  "col": "0793A",
+  "chunk": "0056",
+  "tei_find": "mali homines, <hi>Vis,</hi> inquiunt\nservi",
+  "tei_replace": "mali homines. <hi>Vis,</hi> inquiunt\nservi",
+  "chunk_find": "mali homines, *Vis,* inquiunt servi",
+  "chunk_replace": "mali homines. *Vis,* inquiunt servi",
+  "why": "g135 sheet 793: print stop after homines before the italic Vis, inquiunt servi."
+ },
+ {
+  "col": "0793C",
+  "chunk": "0056",
+  "tei_find": "mansionum coelestium sedes</p>",
+  "tei_replace": "mansionum coelestium sedes.</p>",
+  "chunk_find": "mansionum coelestium sedes\n\n## CAP. XXII.",
+  "chunk_replace": "mansionum coelestium sedes.\n\n## CAP. XXII.",
+  "why": "g135 sheet 793/794: print ends the chapter 'beatas mansionum coelestium sedes.' with a full stop; ours has none before the CAP. XXII head."
+ },
+ {
+  "col": "0795B",
+  "chunk": "0057",
+  "tei_find": "incestuosos\nfeneratores",
+  "tei_replace": "incestuosos,\nfeneratores",
+  "chunk_find": "incestuosos feneratores",
+  "chunk_replace": "incestuosos, feneratores",
+  "why": "g135 sheet 795: print has a comma in the list incestuosos, feneratores."
+ },
+ {
+  "col": "0795B",
+  "chunk": "0057",
+  "tei_find": "Et ex omnibus cungregat",
+  "tei_replace": "Et ex omnibus congregat",
+  "chunk_find": "Et ex omnibus cungregat",
+  "chunk_replace": "Et ex omnibus congregat",
+  "why": "g135 sheet 795: print congregat; ours cungregat is a non-word."
+ },
+ {
+  "col": "0798A",
+  "chunk": "0058",
+  "tei_find": "Simile factum est regum coelorum",
+  "tei_replace": "Simile factum est regnum coelorum",
+  "chunk_find": "Simile factum est regum coelorum",
+  "chunk_replace": "Simile factum est regnum coelorum",
+  "why": "g135 sheet 797/798: print 'regnum coelorum' (Matth. 13); ours regum changes the sense."
+ },
+ {
+  "col": "0801B",
+  "chunk": "0059",
+  "tei_find": "semper, ubique.\nmasculis, feminis",
+  "tei_replace": "semper, ubique,\nmasculis, feminis",
+  "chunk_find": "semper, ubique. masculis, feminis",
+  "chunk_replace": "semper, ubique, masculis, feminis",
+  "why": "g135 sheet 801: print comma after ubique, list continues masculis, feminis; ours stop."
+ },
+ {
+  "col": "0801B",
+  "chunk": "0059",
+  "tei_find": "in mari in omnibus semper\nubique bonum",
+  "tei_replace": "in mari, in omnibus semper\nubique bonum",
+  "chunk_find": "in mari in omnibus semper ubique bonum",
+  "chunk_replace": "in mari, in omnibus semper ubique bonum",
+  "why": "g135 sheet 801: print comma after in mari."
+ },
+ {
+  "col": "0803D",
+  "chunk": "0060",
+  "tei_find": "et nuntia illis.\nquanta Dominus tibi fecerit",
+  "tei_replace": "et nuntia illis\nquanta Dominus tibi fecerit",
+  "chunk_find": "et nuntia illis. quanta Dominus tibi fecerit",
+  "chunk_replace": "et nuntia illis quanta Dominus tibi fecerit",
+  "why": "g135 sheet 803: print no stop after illis; the quotation 'nuntia illis quanta Dominus tibi fecerit' is one sentence."
+ },
+ {
+  "col": "0807C",
+  "chunk": "0061",
+  "tei_find": "</hi>. quia delectantur",
+  "tei_replace": "</hi>, quia delectantur",
+  "chunk_find": "(Prov. IX)]*. quia delectantur",
+  "chunk_replace": "(Prov. IX)]*, quia delectantur",
+  "why": "g135 sheet 807: print comma before quia delectantur; ours stop before a lower-case word."
+ },
+ {
+  "col": "0807C",
+  "chunk": "0061",
+  "tei_find": "castella, oppida.\nvicos peragrant",
+  "tei_replace": "castella, oppida:\nvicos peragrant",
+  "chunk_find": "castella, oppida. vicos peragrant",
+  "chunk_replace": "castella, oppida: vicos peragrant",
+  "why": "g135 sheet 807: print colon after oppida; ours stop."
+ },
+ {
+  "col": "0809C",
+  "chunk": "0062",
+  "tei_find": "efficiuntur\n- et gratia eis aufertur",
+  "tei_replace": "efficiuntur: et gratia eis aufertur",
+  "chunk_find": "efficiuntur - et gratia eis aufertur",
+  "chunk_replace": "efficiuntur: et gratia eis aufertur",
+  "why": "g135 sheet 809: print colon after efficiuntur; ours has a spaced hyphen."
+ },
+ {
+  "col": "0810C",
+  "chunk": "0062",
+  "tei_find": "multi et gentibus fidem illius",
+  "tei_replace": "multi ex gentibus fidem illius",
+  "chunk_find": "multi et gentibus fidem illius",
+  "chunk_replace": "multi ex gentibus fidem illius",
+  "why": "g135 sheet 809/810: print 'multi ex gentibus'; ours 'et gentibus' does not construe."
+ },
+ {
+  "col": "0812C",
+  "chunk": "0063",
+  "tei_find": "juvenem in agro <note>(Luc. VII)</note>. Lazarum in monumento",
+  "tei_replace": "juvenem in agro <note>(Luc. VII)</note>, Lazarum in monumento",
+  "chunk_find": "[n: (Luc. VII)]. Lazarum in monumento",
+  "chunk_replace": "[n: (Luc. VII)], Lazarum in monumento",
+  "why": "g135 sheet 811/812: print comma after the locator, list continues; ours a stop."
+ },
+ {
+  "col": "0815C",
+  "chunk": "0064",
+  "tei_find": "quid ne nobis erit",
+  "tei_replace": "quid de nobis erit",
+  "chunk_find": "quid ne nobis erit",
+  "chunk_replace": "quid de nobis erit",
+  "why": "g135 sheet 815: print 'quid de nobis erit'; ours 'ne' does not construe."
+ },
+ {
+  "col": "0816C",
+  "chunk": "0064",
+  "tei_find": "movendae\nintentiones, ut audiret",
+  "tei_replace": "movendae\nintentionis, ut audiret",
+  "chunk_find": "movendae intentiones, ut audiret",
+  "chunk_replace": "movendae intentionis, ut audiret",
+  "why": "g135 sheet 815/816: print 'movendae intentionis' (genitive, 'sign of love or perhaps of a purpose to be stirred'); ours nominative plural does not construe."
+ },
+ {
+  "col": "0817B",
+  "chunk": "0065",
+  "tei_find": "quia plus index moras",
+  "tei_replace": "quia plus inde moras",
+  "chunk_find": "quia plus index moras",
+  "chunk_replace": "quia plus inde moras",
+  "why": "g135 sheet 817: print 'plus inde moras nostras'; ours index does not construe."
+ },
+ {
+  "col": "0819D",
+  "chunk": "0065",
+  "tei_find": "debiles caeci,\net claudi",
+  "tei_replace": "debiles, caeci,\net claudi",
+  "chunk_find": "debiles caeci, et claudi",
+  "chunk_replace": "debiles, caeci, et claudi",
+  "why": "g135 sheet 819: print comma after debiles; four classes (pauperes, debiles, caeci, claudi)."
+ },
+ {
+  "col": "0821C",
+  "chunk": "0066",
+  "tei_find": "dissipet\npet bona ejus",
+  "tei_replace": "dissipet bona ejus",
+  "chunk_find": "dissipet pet bona ejus",
+  "chunk_replace": "dissipet bona ejus",
+  "why": "g135 sheet 821: print 'ne dissipet bona ejus'; ours has a stray extra word pet."
+ },
+ {
+  "col": "0824C",
+  "chunk": "0067",
+  "tei_find": "CAP. XXVII. <hi>De Pharisae et",
+  "tei_replace": "CAP. XXVII. <hi>De Pharisaeo et",
+  "chunk_find": "## CAP. XXVII. *De Pharisae et",
+  "chunk_replace": "## CAP. XXVII. *De Pharisaeo et",
+  "why": "g135 sheet 823/824: print head 'De Pharisaeo et publicano orantibus'; ours 'De Pharisae' does not construe with et publicano."
+ },
+ {
+  "col": "0826C",
+  "chunk": "0068",
+  "tei_find": "lapidem,</hi> \nPerversa",
+  "tei_replace": "lapidem.</hi> \nPerversa",
+  "chunk_find": "lapidem,* Perversa",
+  "chunk_replace": "lapidem.* Perversa",
+  "why": "g135 sheet 825: print full stop after the italic ... super lapidem; ours comma runs the next sentence on."
+ }
+]

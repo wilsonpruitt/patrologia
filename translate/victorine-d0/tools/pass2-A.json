@@ -1,0 +1,119 @@
+[
+ {
+  "col": "0201B",
+  "chunk": 2,
+  "tei_find": "intromittuntur per os,\nper annum, ad excitandas",
+  "tei_replace": "intromittuntur per os,\nper anum, ad excitandas",
+  "chunk_find": "intromittuntur per os, per annum, ad excitandas",
+  "chunk_replace": "intromittuntur per os, per anum, ad excitandas",
+  "why": "a54 c0201 left col, line 'per anum, ad excitandas sternutationes, vomi-' (enlarged x2): letters a n u m, four letters ('anum'), not annum (five); first line above ends 'per os,'. Ours had annum."
+ },
+ {
+  "col": "0205A",
+  "chunk": 3,
+  "tei_find": "<head>CAP III. <hi>De Scripturae",
+  "tei_replace": "<head>CAP. III. <hi>De Scripturae",
+  "chunk_find": "## CAP III. *De Scripturae",
+  "chunk_replace": "## CAP. III. *De Scripturae",
+  "why": "a54 c0205 left col, head 'CAP. III. De Scripturae divinae triplici modo tractandi.' printed with a stop after CAP (as CAP. V and VI); ours lacked it (chunk front-matter heads: list also carries the old string, coordinator regenerates)."
+ },
+ {
+  "col": "0205C",
+  "chunk": 3,
+  "tei_find": "<head>CAP IV. <hi>Quod scriptura",
+  "tei_replace": "<head>CAP. IV. <hi>Quod scriptura",
+  "chunk_find": "## CAP IV. *Quod scriptura",
+  "chunk_replace": "## CAP. IV. *Quod scriptura",
+  "why": "a54 c0205 left col, head 'CAP. IV. Quod scriptura mundana subserviat divinae.' printed with stop after CAP; ours lacked it (same as CAP. III above)."
+ },
+ {
+  "col": "0213A",
+  "chunk": 6,
+  "tei_find": "Gothi, Alani, Gepidae, Rugi,",
+  "tei_replace": "Gothi, Alani. Gepidae, Rugi,",
+  "chunk_find": "Gothi, Alani, Gepidae, Rugi,",
+  "chunk_replace": "Gothi, Alani. Gepidae, Rugi,",
+  "why": "a54 c0213 left col line 2 'Scythae inferiores, Daci, Gothi, Alani. Gepidae, Rugi,' (enlarged x2): after Alani a round dot at the baseline with no tail, unlike the commas after Daci, Gothi, Rugi in the same line. Ours had a comma. Print followed (the stop is the plate's, it is a printer's slip for a comma)."
+ },
+ {
+  "col": "0214B",
+  "chunk": 6,
+  "tei_find": "Tyle, Scotia, Brittania,\n<pb n=\"0214C\"/>",
+  "tei_replace": "Tyle, Scotia, Britannia,\n<pb n=\"0214C\"/>",
+  "chunk_find": "Tyle, Scotia, Brittania,",
+  "chunk_replace": "Tyle, Scotia, Britannia,",
+  "why": "a54 c0213 right col, line 'ria, Northmannia, Orcades, Tyle, Scotia, Britannia,' enlarged x3: letters B-r-i-t-a-n-n-i(-a): two n, one t. Ours had Brittania. (a54 and g79 OCR also Britannia.)"
+ },
+ {
+  "col": "0217C",
+  "chunk": 7,
+  "tei_find": "Ahraham autem genuit Isaac",
+  "tei_replace": "Abraham autem genuit Isaac",
+  "chunk_find": "Ahraham autem genuit Isaac",
+  "chunk_replace": "Abraham autem genuit Isaac",
+  "why": "a54 c0217 left col line 'Abraham autem genuit Isaac, qui duxit uxorem' enlarged x3: second letter has the full ascender and bowl of b (A-b-r-a-h-a-m); ours had Ahraham (h). g79 also Abraham."
+ },
+ {
+  "col": "0226A",
+  "chunk": 11,
+  "tei_find": "abjecta\nuxore Deside, quam",
+  "tei_replace": "abjecta\nuxore Doside, quam",
+  "chunk_find": "abjecta uxore Deside, quam",
+  "chunk_replace": "abjecta uxore Doside, quam",
+  "why": "a54 c0225 right col line 'uxore Doside, quam privatus acceperat,' enlarged x3: second letter is a round o (D-o-s-i-d-e), not e; ours had Deside (Doris meant, print Doside kept)."
+ },
+ {
+  "col": "0236C",
+  "chunk": 14,
+  "tei_find": "Reges Numidiae, sunt Gala:",
+  "tei_replace": "Reges Numidiae. sunt Gala:",
+  "chunk_find": "Reges Numidiae, sunt Gala:",
+  "chunk_replace": "Reges Numidiae. sunt Gala:",
+  "why": "a54 c0235 right col line 'Reges Numidiae. sunt Gala : Masinissa, Mycipsa,' enlarged x3: after Numidiae a round full stop at the baseline with no tail; ours had a comma. Print followed (printer's stop; sense wants a comma or colon)."
+ },
+ {
+  "col": "0242A",
+  "chunk": 16,
+  "tei_find": "fecit eum decoliari\napud",
+  "tei_replace": "fecit eum decollari\napud",
+  "chunk_find": "fecit eum decoliari apud",
+  "chunk_replace": "fecit eum decollari apud",
+  "why": "a54 c0241 right col line 2 'trusitque in carcerem, ac demum fecit eum decollari', enlarged x8: after o two tall strokes l-l (no dot on the second), then a-r-i with dotted i; ours had decoliari (l-i)."
+ },
+ {
+  "col": "0253D",
+  "chunk": 21,
+  "tei_find": "\nsibi assitentes, et dicentes",
+  "tei_replace": "\nsibi assistentes, et dicentes",
+  "chunk_find": "sibi assitentes, et dicentes",
+  "chunk_replace": "sibi assistentes, et dicentes",
+  "why": "a54 c0253 left col line 3 of the lower block, enlarged x4: a-s-s-i-s-t-e-n-t-e-s (second s then i then s then t); g79 also assistentes; ours had assitentes."
+ },
+ {
+  "col": "0256A",
+  "chunk": 21,
+  "tei_find": "tres filit sui, Constantinus",
+  "tei_replace": "tres filii sui, Constantinus",
+  "chunk_find": "tres filit sui, Constantinus",
+  "chunk_replace": "tres filii sui, Constantinus",
+  "why": "a54 c0255 right col line 'ditabatur. Cui successerunt tres filii sui', x6: fi (joined), l, dotted i, then a bare stem with its dot lost, no cross-bar (so not t); g79 reads filii; ours had filit."
+ },
+ {
+  "col": "0257A",
+  "chunk": 22,
+  "tei_find": "maluerunt. Peridem tempus",
+  "tei_replace": "maluerunt. Per idem tempus",
+  "chunk_find": "maluerunt. Peridem tempus",
+  "chunk_replace": "maluerunt. Per idem tempus",
+  "why": "a54 c0257 left col line 2, x5: after P-e-r there is a gap (about 40 px at x5, against 10-15 px between letters of a word and about 70 px for the full word spaces on that line) then i-d-e-m; a narrow justified word space; Latin per idem tempus; ours had Peridem."
+ },
+ {
+  "col": "0259A",
+  "chunk": 22,
+  "tei_find": "in exsilium\ncum mittere decrevit",
+  "tei_replace": "in exsilium\neum mittere decrevit",
+  "chunk_find": "in exsilium cum mittere decrevit",
+  "chunk_replace": "in exsilium eum mittere decrevit",
+  "why": "a54 c0259 left col, line 'eum mittere decrevit', x5: first letter has a closed bowl with a cross-bar (e), unlike the open c of 'cum cum' on the line above; ours had cum (the doubled 'Sed cum cum' on the line above is printed so and is kept)."
+ }
+]

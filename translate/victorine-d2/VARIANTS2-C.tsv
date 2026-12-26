@@ -1,0 +1,44 @@
+column	ours	print	verdict
+0814A	Jerico	Jericho	VARIANT: ours Jerico, print Jericho (both copies, g135 enlarged; line break Je-|richo). Ours construes (volume ruling: keep). Note: ours spells Jericho in the italic quotation six words earlier and in 0825.
+0763A	superius	sperius	PLATE: ours superius construes; print sperius (u dropped, both copies, enlarged). Keep ours (volume ruling).
+0762A	valebant	volebant	VARIANT: ours valebant, print volebant (g135 and g37, e/o read at the plate). Both construe; ours = Vulgate Jn 21:6 non valebant; keep ours.
+0766C	si	Etsi	OK: no difference; print Et si, the flag is OCR glue.
+0767D	eam	eum	PLATE: print eum (both copies) does not construe with sacratissimae (fem.); keep ours eam.
+0774A	quae	qua	OK: no difference (OCR noise; print quae).
+0774A	Dominicae	Dominica	OK: no difference (OCR noise; print Dominicae).
+0774C	Spiritalis	Spiritualis	VARIANT: print Spiritualis; orthographic, both construe; keep ours.
+0775C	quo	quod	VARIANT: ours et quo suavius intrat, eo profundius; print quod suavius (g37 enlarged); ours construes correlatively; keep ours.
+0775C	hanc	hoc	VARIANT: ours Post hanc (vitam), print Post hoc (g37); both construe; keep ours.
+0777C	abjecit,	adjecit,	VARIANT: ours abjecit, print adjecit (g135 clear); both construe, sense differs (cast off / added); keep ours, translator decides.
+0777C	Hae	Hec	VARIANT: ours Hae, print Haec (g135 clear); orthographic/grammatical, both construe; keep ours.
+0777D	es	est	VARIANT: ours qui es in coelis (Pater noster, Vulgate), print qui est; keep ours.
+0779B	quo	quod	VARIANT: ours quo nominatur, print quod nominatur; both construe; keep ours.
+0780A	cui	sui	PATCH (pass2-C.json): print sui (g135 clear); ours cui does not construe.
+0785C	nos	non	VARIANT: ours nos viscera, print non viscera; both construe; keep ours (translator decides).
+0786C	sempiternum	sempiternam	VARIANT: ours quem sempiternum, print sempiternam; both construe; keep ours.
+0787D	illo	ille	PLATE: print sine ille vivere (both copies), does not construe; keep ours illo.
+0789D	secutae	secuta	OK: no difference (OCR noise).
+0789D	turbae,	turba,	OK: no difference (OCR noise).
+0793A	malarum	malorum	VARIANT: ours malarum, print malorum (both copies); ours is the grammatical form (cogitationum is fem.); keep ours.
+0793B	quosque	quoque	VARIANT: ours quosque (perversos quosque), print quoque; both construe; keep ours.
+0793B	nosse	esse	PLATE-type: print non esse hominem (both copies) vs ours non nosse hominem; ours construes (animadvertunt non nosse), keep ours; listed.
+0793D	erectus	electus	VARIANT: ours erectus quisque, print electus; both construe; print electus fits the context (elect / chosen) as well; keep ours, translator decides.
+0795B	quas	quos	VARIANT: ours ad quas, print ad quos; both construe; keep ours.
+0795D	quo	quod	VARIANT: ours quo judicati/judicamur/recipimus, print quod (x4 in the passage); both construe; keep ours.
+0795D	quo	quod	VARIANT: ours quo judicati/judicamur/recipimus, print quod (x4 in the passage); both construe; keep ours.
+0798A	regum	regnum	PATCH (pass2-C.json): print regnum coelorum (Matth. 13); ours regum.
+0798B	Illi	Jii	OK: no difference; print Illi (flag Jii is OCR).
+0800D	arguo	arguoet	OK: print reads arguo et (two words); ours the same.
+0810A	bona,	bona,que	OK: print bona, que... read as ours; no difference.
+0811C	delectationum	delectationem	PLATE: print carnalium delectationem (both copies) does not construe; keep ours delectationum.
+0812C	sensuum	sensum	VARIANT: ours in sensuum propatulo, print in sensum; keep ours.
+0814B	eum	cum	PLATE: print vulneravit cum per ignorantiam boni (both copies, g135 clear); does not construe; keep ours eum (parallel clause below reads eum).
+0814C	eo	eos	PLATE: print In eos namque etiam post vulnera vixit (read at 3x on g135); ours In eo construes; keep ours.
+0815D	quaedam,	quadam,	OK: print quaedam (italic, quœdam); no difference.
+0816C	intentiones,	intentionis,	PATCH (pass2-C.json): print movendae intentionis; ours nominative does not construe.
+0816C	qui	quia	OK: print qui (amoris ignis, qui ardere); no difference.
+0819A	tanto	quanto	OK: print quanto plus bibit, tanto plus sitiat; ours the same (flag read the neighbouring word).
+0819D	Exi	Eri	OK: print Exi cito; no difference.
+0820C	quae	qua	OK: print quae me contingit; no difference.
+0825B	Qui	Quid	PLATE: print Quid Jesum praeeunt (both copies, g135 and g37 read at 2x); does not construe; keep ours Qui.
+0828A	Occiderant,	Occiderunt,	VARIANT: ours Occiderant, print Occiderunt (both copies); Vulgate Marc 12:8 occiderunt; ours construes; keep ours, translator decides.

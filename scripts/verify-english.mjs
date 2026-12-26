@@ -220,7 +220,7 @@ for (const c of manifest.chunks) {
   for (const m of [...lat.body.matchAll(vlRe)])
     if (!/^(?:[0-9]+\*?|[a-z]|†)\+? \| \S/.test(m[1])) errs.push(`${name}: [vl: ${m[1]}] is malformed — the form is [vl: <Floss's raised number>[+ if prose] | <his note>]`);
   for (const m of [...lat.body.matchAll(fnRe)])
-    if (!/^(?:[a-z]+|[0-9]+|\*) \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter, or * outside any sequence> | <his note>]`);
+    if (!/^(?:[a-z]+|[0-9]+\*?|\*) \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter, or * outside any sequence> | <his note>]`);
   // 9b′. Clichtove's commentary (A7): [cl: <prosa roman>:<VERS. key as printed> | …], LATIN-ONLY; its English is [nt:].
   const clRe = /\[cl: ([^\]]*)\]/g;
   if (/\[cl: /.test(eng.body))

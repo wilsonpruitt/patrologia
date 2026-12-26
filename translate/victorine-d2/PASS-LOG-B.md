@@ -1,0 +1,124 @@
+# PASS-LOG-B (reader B, idno 90021, cols 0698B-0760A)
+
+Sheets read by eye, every line: c0697 through c0759 (pages 697-760; 698 and 760A are the package ends; 697A/759-760 beyond the package read only as context). Image copy: g135, with g37 for sheets 747/748 (g135 broken there) and doubtful letters.
+
+## Patches (tools/pass2-B.json, every find tested once in patched.xml and once in the chunk)
+
+- 0708B (chunk 0025): `## CAP. IX. *De reaedeficatione` -> `## CAP. IX. *De reaedificatione`. print reaedificatione (2.2x); ours reaedeficatione is a non-word
+- 0708B (chunk 0025): `"CAP. IX. *De reaedeficatione` -> `"CAP. IX. *De reaedificatione`. same word in the chunk's heads: list
+- 0714B (chunk 0028): `dixitque ei-Per pedissequos` -> `dixitque ei. Per pedissequos`. print has a full stop (3x), ours a hyphen
+- 0715A (chunk 0028): `*Deus* enim est, qui *operatur` -> `Deus enim est, qui *operatur`. print sets 'Deus enim est, qui' upright and only 'operatur... perficere' italic; ours italicised Deus (chunk) / the whole clause (TEI)
+- 0717B (chunk 0029): `nemo, nisi per illum` -> `nemo, nisi qui per illum`. print has 'nemo, nisi qui per illum'; ours lacks qui (line the print has and ours lacks)
+- 0720B (chunk 0030): `, loco septies restituta caro` -> `, tota septies restituta caro`. print tota (2.2x); ours loco
+- 0720A (chunk 0030): `Jordane septies lavaret. renatus` -> `Jordane septies lavaret, renatus`. print comma after lavaret; ours full stop makes renatus a stranded fragment
+- 0733C (chunk 0035): `*omnis potestas in coelo et` -> `*omnis potestas et in coelo et`. print has 'et' after potestas (2.2x); ours lacks
+- 0734C (chunk 0035): `istud perducat Septem dies` -> `istud perducat. Septem dies`. print full stop after perducat
+- 0736D (chunk 0035): `Bagathan et Thares eunuchorum. regem` -> `Bagathan et Thares eunuchorum, regem`. print comma; ours full stop before lower-case regem
+- 0737C (chunk 0035): `caltum reputabitur` -> `saltum reputabitur`. print saltum (2.2x); caltum is a non-word (Is 29:17 in saltum)
+- 0738C (chunk 0036): `eum credentes Judaeos` -> `cum credentes Judaeos`. print 'Reddent feneratori cum credentes Judaeos'
+- 0741C (chunk 0037): `ut fodederent` -> `ut foderent`. print foderent (1x); fodederent is a non-word
+- 0748A (chunk 0039): `Cinis. memoriam` -> `Cinis, memoriam`. comma on both g37 and g135
+- 0749B (chunk 0039): `sibi praputia,` -> `sibi praeputia,`. print praeputia (ae ligature); praputia is a non-word
+- 0753D (chunk 0041): `Prima. ab Adam` -> `Prima, ab Adam`. print comma, as with secunda, tertia
+- 0756B (chunk 0042): `ad eum* Sic propter` -> `ad eum.* Sic propter`. print has a stop after the quotation; ours has none
+- 0756C (chunk 0042): `Utro que` -> `Utroque`. print Utro-|que, a line-end hyphen; ours split the word
+- 0757A (chunk 0042): `patrum.. Domine` -> `patrum. Domine`. print one stop; ours doubled
+- 0757B (chunk 0042): `modo regulos pro` -> `modo regulus pro`. print regulus (2.2x); regulos is a non-word
+- 0757D (chunk 0043): `argentum vestes pretiosas` -> `argentum, vestes pretiosas`. print comma after argentum in a list of three
+- 0758A (chunk 0043): `intra porticus hujus ambitu` -> `intrat porticus hujus ambitu`. print intrat; ours intra does not construe with ambitu
+
+## Per-column notes (PLATE = both copies and ours share a printing fault, ours kept; VARIANT = both construe, ours kept, translator decides)
+
+- 0698D [furroris] PLATE: print sets "furroris" (rr) in "Qui in eodem furroris impetu" (g135 sheet 697, enlarged view); ours furoris construes. Print misprint.
+- 0698C [conjugium] PLATE: third word of "quae interpretatur congugium vel visio sempiterna" printed "congugium" (n for j; first occurrence on same page reads conjugium); ours conjugium construes.
+- 0699B [nudiusterius] PLATE: print has "nudiusterius" (ours same); Vulgate nudiustertius. Both same fault.
+- 0699C [cum] VARIANT: ours "relicto errore confusionis cum auctore suo diabolo"; print "confusio-|nis auctore suo diabolo": NO cum (line-end read at 3x). Both construe (ablative absolute without cum: error born of confusion, with the devil its author; with cum: leaving the error together with its author). Fits the sense either way; Isboseth/Abner context. Translator decides.
+- 0700C [Sion. Ibi] VARIANT: ours "habitatio ejus in Sion. Ibi confregit" (Ps 75:3 stop); print "in Sion, Ibi confregit" comma before capital Ibi. Both construe; stop of the Vulgate favours ours; print's comma runs verse into verse.
+- 0704B [obseurat] PLATE: print sets "obseurat" (e for c; 3x zoom, letter has the cross-bar of e) both ours and print the same non-word; read obscurat.
+- 0706A [est] VARIANT: ours "Mensa aurea, est sacra Scriptura"; print "Mensa aurea, et sacra Scriptura" (3x). "et" scarcely construes; ours kept; likely printer's misprint for est.
+- 0706D [habebat] VARIANT: ours "qui habebat sex gradus" (Vulgate 3 Reg 10:19); print "qui habeat sex gradus" (italic, 3x, clear). Both construe; Vulgate and the narrative past favour ours.
+- 0707A [Hanc,] STOP: print "Hanc id est Ecclesiam" no comma after Hanc; ours has comma. harmless.
+- 0707B [solatia] PLATE: print sets "salatia" (a for o, 3x zoom) in "significant salatia divinae gratiae"; ours solatia construes.
+- 0707B [potest.] VARIANT: ours "non potest. Per leones"; print "non potest, Per leones" (comma, capital Per). Both construe; stop of ours cleaner.
+- 0707C [obtemperat] PLATE: print sets "octemperat" (c for b, 3x zoom); ours obtemperat construes.
+- 0707D [est] VARIANT: ours "cujus rex est nobilis" (Vulgate Eccle 10:17); print "rex et nobilis" (1x, short two-letter word, read twice). Both just construe; Vulgate favours ours.
+- 0708A [dometam Basaa] PLATE: italic text, g135 sheet 707, 2.2x: "Ecce, ego dometam posteriora Basaa" (o for e, Basaa for Baasa); head of the chapter prints Demetam/Baasa; ours demetam, Baasa construe (Vulgate).
+- 0708B [Quicunque] VARIANT: print Quicumque (m); ours Quicunque; same word, orthographic.
+- 0708D [siccatus] PLATE: italic Vulgate quote "aliquantos sicatus est torrens" (single c, 2.2x); ours siccatus construes; the paraphrase later prints siccatus.
+- 0708D [gustavit] PLATE: print "gaestavit" (ae for u, line end of "mortalitatis nostrae gaestavit"); ours gustavit construes.
+- 0709D [subter] VARIANT: ours "posuit subter ligna"; print "posuit super ligna" (both copies, read at 1x clear; Vulgate 3 Reg 18:33 "posuit super ligna"). Both construe; print and Vulgate agree against ours; translator to prefer super.
+- 0710C [manu] PLATE: print "de mauu Dei mortem petiit" (n for u); ours manu construes.
+- 0710C [Jezabel] VARIANT: print "Jesabel postmodum quamvis reginam" (s); ours Jezabel (as everywhere else on the page). Spelling only.
+- 0712A [subjectae] PLATE: print "animae sibi sujectae" (b dropped; 1x); ours subjectae construes.
+- 0712B [comedit et bibit] PLATE: print "excitatus comedit  bibit" with a blank word-gap where et should stand (3x, g135 only); ours has et (Vulgate 3 Reg 19:6 comedit et bibit); a dropped sort, not a different reading.
+- 0712B [admonitionem] PLATE: print "post primam amonitionem" (d dropped, 3x); ours admonitionem construes.
+- 0711C [diem, a] STOP: print "per diem a negotio" no comma; ours has comma (as Vulgate). harmless.
+- 0713A [in circumscriptae] VARIANT: ours "saporem in circumscriptae veritatis"; print (3x) "saporem incircumscriptae veritatis" ONE word, no space. Ours construes (in + ... contemplatione) but reverses the sense; the source (FATHERS row, Gregorius I Moralia 21427, whole stretch) and the sense (God's truth is uncircumscribed) favour the print's incircumscriptae. Recommend: treat as incircumscriptae.
+- 0714B [Benadab] PLATE: italic Vulgate quote: print "Benadad, rex Syriae" (d for b); ours Benadab as in the gloss and head.
+- 0714B [dixit] PLATE: italic quote: print "propheta unus dixid ad Achab" (d for t, 3x); ours dixit construes.
+- 0714B [sumni] PLATE: print "hi apti militiae sumni regis" (mn for mm, 3x); ours summi construes.
+- 0715C [ad quos] PLATE: print "convenit eis at quos Dominus dixit" (at for ad, 2.2x); ours ad construes.
+- 0716C [peccati] PLATE: print "quasi quemdam nummum peocati a creditore" (o for c, 2.2x); ours peccati.
+- 0716D [Sunamitis] PLATE: head and quote both print "Sumanitis" (m for n; head "Sumanitis et vir ejus Eliseo", quote "Dixit Sumanitis ad virum", 2.2x); ours Sunamitis (Hebrew Shunammite) construes.
+- 0717C [Coenaculum] PLATE: print "Cœnaculnm eo quod elevatur" (n for u, 2.2x); ours Coenaculum construes.
+- 0717D [aliis] PLATE: print "didicit, alis per doctrinam tribuat" (i dropped, 1x); ours aliis construes.
+- 0718B [circumspectionem] PLATE: print "per circumspectisnem mentis" (sn for on, 2.2x); ours circumspectionem construes.
+- 0718B [Christo] PLATE: print "quia Chisto semper debet" (r dropped, 2.2x); ours Christo.
+- 0718C [Dominum] VARIANT: ours "in patribus Dominum oravit"; print "Domino oravit" (both copies, 1x). Both construe (orare + acc. or dat.); sense same.
+- 0718C [quasi] VARIANT: ours "dum per Moysem legem dedit, quasi per puerum virgam misit"; print "legem dedit per puerum virgam misit" with NO quasi (1x). Both construe; print is plainer, ours adds an interpretive quasi.
+- 0719A [coquens] PLATE: print "Et in olla cordis conquens tale pulmentum" (n for blank/q: "conquens", 2.2x); ours coquens construes.
+- 0720A [existimantes,] VARIANT: print "existimantes. scindebant vestimenta" full stop and lower-case s; ours comma. harmless; ours reads better.
+- 0720B [participationi] VARIANT: print "corporis participatione confirmari" (ablative, 1x, ends -one); ours participationi (dative). Ablative of means fits "confirmari" and the sense better; recommend the print.
+- 0721A [futuro] VARIANT: ours "id est tempore futuro tranquillitatem"; print "id est tempore tranquillitatem" without futuro (1x, line "dabit Dominus cras, id est tempore tranquillita-|tem"). Both construe; the print's tempore alone reads "in due time".
+- 0721C [Jezabel] VARIANT: print "Jesabel" (italic quote, IV Reg. vi); ours Jezabel. Spelling only.
+- 0721C [Dominus] VARIANT: print "Quem dominus destinavit" lower-case d; ours capital. Case only.
+- 0722B [CAP. XXXIII.] STOP: print heads this chapter "CAP. XXXIII. — De scriba..." with an em dash after the number; no other head in the sheet has it; ours has none. Typographic only, not patched.
+- 0722D [homo Dei] STOP: print "Tu autem homo, Dei, haec fuge" (comma after homo, 1x); ours "homo Dei" (Vulgate o homo Dei). Print's comma is a printer's slip; ours kept.
+- 0723B [de virtutibus] PLATE: print "id est ne virtutibus et operibus bonis transfert" (ne for de, 1x); ours de construes.
+- 0723B [dissimilitudinis] PLATE: print "dissimilitidinis" (i for u, 1x); ours dissimilitudinis.
+- 0723C [immunditias] PLATE: italic quote: print "omnes immunatias" (a for d-i, 1x); ours immunditias (Vulgate).
+- 0723D [inquinamento] PLATE: print "ab omni iniquitamento peccatorum" (1x); ours inquinamento construes.
+- 0723D [Domino] VARIANT: print "domino phase celebrasse legitur" lower-case d; ours capital. Case only.
+- 0724A [offerretur] VARIANT: ours "ut Pharaoni offerretur"; print (italic, 2.2x) "ut Pharaoni afferetur" (aff-, one r). Both construe; difference ad-/ob-ferre, sense the same (be brought to Pharaoh / offered).
+- 0724A [(IV Reg. XXIII)] PLATE: locator: print "(IV Reg. xxxiii)" three x's then iii (2.2x); ours XXIII (= 4 Reg 23:35, the true reference). Print's locator is itself wrong; ours kept.
+- 0724B [obsideret] PLATE: italic quote: print "ut obsiret Hierusalem" (2.2x); ours obsideret construes.
+- 0724D [exercitium] PLATE: print "per hujus exertium resistendi" (2.2x); ours exercitium construes.
+- 0724D [resistendum] PLATE: print "ad restitendum vitiis exhortando" (2.2x); ours resistendum construes.
+- 0725C [expendatur] VARIANT: print "cum non ex-|pendantur libere panis doctrinae" (plural -ntur, 1x); ours expendatur agrees with singular panis. Ours kept; print's plural does not agree with its subject.
+- 0725B [Hierusalem, et fame] STOP: head CAP. XL: print "Hierusalem et fame" (no comma); ours has comma. Trivial.
+- 0726B [bona opera] VARIANT: print "quia saepe sic bona opere interficit" (ablative, 1x, both copies); ours opera (object of interficit) construes and fits. Keep ours; print likely printer's slip.
+- 0726C [(IV Reg. XXV)] PLATE: locator: print "(V Reg. xxv)" in the italic quote of CAP. XLII (1x); ours IV. Print's V is a slip (4 Reg 25:9). Ours kept.
+- 0728B [eamdam] PLATE: print eamdam (both copies, clear); non-word in ours too; read eandem.
+- 0730B [percepturi] VARIANT: print "regnum aeternum praecepturi sunt" (2.2x, clearly prae-); ours percepturi ("about to receive"). Both construe; percepturi fits the sense (receive the kingdom, cf. Matth. xxv), praecepturi is the print's likely slip.
+- 0730D [promissionis] PLATE: print "promisssionis" (three s, 1x); ours promissionis.
+- 0730A [Ecclesia] VARIANT: print "[quam Ecclesiam per fidem rectam, et operationem dignam offert]" (2.2x) accusative; ours Ecclesia (nominative subject of offert). Print's reading has no subject for offert; ours fits.
+- 0731B [pretiosis] PLATE: print "vasis pertiosis" (1x, readable); ours pretiosis.
+- 0731B [quia in Ecclesia] VARIANT: print "qui legem Dei noscerent, qui in Ecclesia [quae flumine ..." (2.2x, qui, no a); ours "quia in Ecclesia". Ours gives the sentence a verb-reason ("because he set apostles in the Church"); print's relative qui leaves posuit dangling. Keep ours.
+- 0732B [(II Esdr. IV)] PLATE: locator: print sets "(D Esdr. iv)" (D for II, italic) at 0732B, twice at 0732C and at 0732D; ours II Esdr. IV (right). Printer's slip, repeated; ours kept.
+- 0734A [nos] VARIANT: print "Sed non hujusmodi mercatum ... vitare debemus" (2.2x, non); ours nos. Ours fits ("we must avoid such a market"); print's non contradicts debemus. Keep ours.
+- 0734A [sanctificata] PLATE: print "in die santificata" (1x); ours construes.
+- 0734C [jucunditatem] VARIANT: print "ad futurae gloriae jucunditates justificamur" (2.2x, plural); ours jucunditatem. Both construe; ours matches the singular used elsewhere in this work.
+- 0735D [Nabuchodonosor] PLATE: italic quote: print "Nubuchodonosor rex Babylonis" (1x); ours Nabuchodonosor.
+- 0735D [parentem] PLATE: italic quote: print "et utrumque perentem amiserat" (1x); ours parentem (Vulgate).
+- 0736B [saluti] VARIANT: print "Curam salutis Esther egit Mardochaeus, et curam salutis Ecclesiae agit" (1x, salutis); ours "Curam saluti Esther egit". Ours is a dative and construes; print's genitive parallels the next clause. Recommend print (translator decides).
+- 0740B [et gentibus] VARIANT: print "per apostolos Judaeis contribulibus suis, ut gentibus gaudia supernae salutis et pacis praedicavit" (2.2x, ut); ours "et gentibus". Ours gives the natural pair (to Jews and to Gentiles); print's ut leaves praedicavit with a purpose clause that has no verb. Keep ours, likely print slip et/ut.
+- 0740A [Tobias vale] VARIANT: italic quote: print "Tobia vale patri suo et matri dixit" (2.2x, Tobia); ours Tobias (Vulgate Tobias vale dixit). Printer's slip; ours kept.
+- 0740D [piscem] PLATE: italic quote: print "Tobias picem exenteravit" (1x, picem); ours piscem.
+- 0741A [dicebant] PLATE: print 'de aeterna nihil decebant certum' (1x, partly cut by gutter strip at 2.2x but d-e-c-e-b-a-n-t); ours dicebant construes.
+- 0741A [chunk head (cont.)] STOP: ours has '## CAP. II ... (cont.)' at the chunk break 0036/0037; the page has no such head (text runs on after 'perirent.' with a blank line only). Chunker device, not print.
+- 0745A [luctus] PLATE: italic gloss: print "Cilicia, coetus vel lactus" (2.2x, lactus); ours luctus.
+- 0745A [hujus saeculi] VARIANT: italic quote: print "Qui vult amicus ejus saeculi esse" (1x, ejus); ours hujus (Vulgate Jac 4:4 hujus saeculi). Keep ours.
+- 0747A [(page)] STOP: sheet c0747 in g135 is badly broken (consonants dropped, 'Isti signant carnales' lines half-printed); read the whole sheet from g37 (clean, same layout, same text as ours). Lines 0747A-D match ours; no differences found there.
+- 0748B [famulantur] VARIANT: g37 and g135 both: 'adolescentulas figurat quae famulatur Ecclesiae sanctae' (singular verb after plural antecedent); ours famulantur. Print's slip; ours kept.
+- 0749 [(Non est Excerptionum compilatoris.)] STOP: print sets this parenthesis upright inside the italic Quintus line (g135, 1x); ours has it inside the italic run as an [n:] note. Italics bound only; not patched.
+- 0751 [(Galat. IV)] STOP: prologue: print sets 'Cum autem venisset ... misit Deus Filium suum (Galat. iv)' upright with the parenthesis upright and italics resuming at 'in terras'; ours opens the italic run before the [n:] so the locator sits inside italics. Italic edge only, not patched.
+- 0751 [cupientes] VARIANT: prologue italic: print 'quasdam guttas capientes haurire' (2.2x, capientes); ours cupientes (desiring to draw). Both construe; cupientes + infinitive is the natural phrase, capientes haurire is redundant. Keep ours.
+
+## Not done / limits
+- Page 698 left edges were clipped in my first crop and read partly from context; not re-viewed.
+- g37 used only for sheets 747/748 and a few doubtful letters; all other sheets g135 only.
+- VARIANTS rows with no note were judged at ordinary enlargement in the line-by-line read, not zoomed.
+- Anchor displacements of 1-2 words at page starts are printing differences; not patched. `(cont.)` chapter heads at chunk breaks 0036/0037 and 0038/0039 are chunker devices, not on the page.
+- Commas/stops that do not change who does what (e.g. 0756C vestros:, 0759B lapidare. Tu, '(Joan. VIII' paren) not patched.
+- No paragraph splits proposed; indents at 711 and 718 already breaks in ours.
+

@@ -364,7 +364,7 @@ function inlineHtml(s, { anchorIds, state }) {
       `<span class="${noteCls(note, 'floss')}" title="${esc(`Floss's note (${n.replace(/\*/g, '\u2217')}) at the foot of this page — the editor's, not Migne's`)}"><span class="floss-label">Floss, notae</span> ${ital(note)}</span>`)
     // [fn: 28 | …]: a NUMBERED editor's note at the foot of the page (Victorine tier A, 2026-12-14: notes Migne reprints
     // from his source editions, Martène / d'Achery). Not Floss's, and not Migne's own Forte conjectures ([cn:]).
-    .replace(/\[fn: ([0-9]+) \| ([^\]]*)\]/g, (_, n, note) =>
+    .replace(/\[fn: ([0-9]+\*?) \| ([^\]]*)\]/g, (_, n, note) =>
       `<span class="${noteCls(note, 'floss')}" title="${esc(`Editor's note (${n}) at the foot of this page, reprinted from the source edition, not Migne's own`)}"><span class="floss-label">(${n}) Ed. note</span> ${ital(note)}</span>`)
     // [cl: XVII:58 | …] (Latin) and its labelled English twin [ntcl: XVII:58 | …]: Clichtove's commentary (A7). A
     // block under the verse line it keys; see clLabel above. Not Migne's voice: the hover says whose.

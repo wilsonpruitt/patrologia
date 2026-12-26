@@ -1,0 +1,200 @@
+[
+ {
+  "col": "0708B",
+  "chunk": "0025",
+  "tei_find": "De reaedeficatione Jericho.</hi>",
+  "tei_replace": "De reaedificatione Jericho.</hi>",
+  "chunk_find": "## CAP. IX. *De reaedeficatione",
+  "chunk_replace": "## CAP. IX. *De reaedificatione",
+  "why": "print reaedificatione (2.2x); ours reaedeficatione is a non-word"
+ },
+ {
+  "col": "0708B",
+  "chunk": "0025",
+  "tei_find": null,
+  "tei_replace": null,
+  "chunk_find": "\"CAP. IX. *De reaedeficatione",
+  "chunk_replace": "\"CAP. IX. *De reaedificatione",
+  "why": "same word in the chunk's heads: list"
+ },
+ {
+  "col": "0714B",
+  "chunk": "0028",
+  "tei_find": "dixitque ei-Per pedissequos",
+  "tei_replace": "dixitque ei. Per pedissequos",
+  "chunk_find": "dixitque ei-Per pedissequos",
+  "chunk_replace": "dixitque ei. Per pedissequos",
+  "why": "print has a full stop (3x), ours a hyphen"
+ },
+ {
+  "col": "0715A",
+  "chunk": "0028",
+  "tei_find": "<hi>Deus enim est, qui operatur in\nnobis",
+  "tei_replace": "Deus enim est, qui <hi>operatur in\nnobis",
+  "chunk_find": "*Deus* enim est, qui *operatur",
+  "chunk_replace": "Deus enim est, qui *operatur",
+  "why": "print sets 'Deus enim est, qui' upright and only 'operatur... perficere' italic; ours italicised Deus (chunk) / the whole clause (TEI)"
+ },
+ {
+  "col": "0717B",
+  "chunk": "0029",
+  "tei_find": "nemo, nisi per illum",
+  "tei_replace": "nemo, nisi qui per illum",
+  "chunk_find": "nemo, nisi per illum",
+  "chunk_replace": "nemo, nisi qui per illum",
+  "why": "print has 'nemo, nisi qui per illum'; ours lacks qui (line the print has and ours lacks)"
+ },
+ {
+  "col": "0720B",
+  "chunk": "0030",
+  "tei_find": ", loco septies restituta caro",
+  "tei_replace": ", tota septies restituta caro",
+  "chunk_find": ", loco septies restituta caro",
+  "chunk_replace": ", tota septies restituta caro",
+  "why": "print tota (2.2x); ours loco"
+ },
+ {
+  "col": "0720A",
+  "chunk": "0030",
+  "tei_find": "Jordane septies lavaret. renatus",
+  "tei_replace": "Jordane septies lavaret, renatus",
+  "chunk_find": "Jordane septies lavaret. renatus",
+  "chunk_replace": "Jordane septies lavaret, renatus",
+  "why": "print comma after lavaret; ours full stop makes renatus a stranded fragment"
+ },
+ {
+  "col": "0733C",
+  "chunk": "0035",
+  "tei_find": "<hi>omnis potestas in coelo et",
+  "tei_replace": "<hi>omnis potestas et in coelo et",
+  "chunk_find": "*omnis potestas in coelo et",
+  "chunk_replace": "*omnis potestas et in coelo et",
+  "why": "print has 'et' after potestas (2.2x); ours lacks"
+ },
+ {
+  "col": "0734C",
+  "chunk": "0035",
+  "tei_find": "istud perducat\nSeptem dies",
+  "tei_replace": "istud perducat. Septem dies",
+  "chunk_find": "istud perducat Septem dies",
+  "chunk_replace": "istud perducat. Septem dies",
+  "why": "print full stop after perducat"
+ },
+ {
+  "col": "0736D",
+  "chunk": "0035",
+  "tei_find": "Bagathan et Thares eunuchorum.\nregem",
+  "tei_replace": "Bagathan et Thares eunuchorum, regem",
+  "chunk_find": "Bagathan et Thares eunuchorum. regem",
+  "chunk_replace": "Bagathan et Thares eunuchorum, regem",
+  "why": "print comma; ours full stop before lower-case regem"
+ },
+ {
+  "col": "0737C",
+  "chunk": "0035",
+  "tei_find": "caltum reputabitur",
+  "tei_replace": "saltum reputabitur",
+  "chunk_find": "caltum reputabitur",
+  "chunk_replace": "saltum reputabitur",
+  "why": "print saltum (2.2x); caltum is a non-word (Is 29:17 in saltum)"
+ },
+ {
+  "col": "0738C",
+  "chunk": "0036",
+  "tei_find": "eum credentes Judaeos",
+  "tei_replace": "cum credentes Judaeos",
+  "chunk_find": "eum credentes Judaeos",
+  "chunk_replace": "cum credentes Judaeos",
+  "why": "print 'Reddent feneratori cum credentes Judaeos'"
+ },
+ {
+  "col": "0741C",
+  "chunk": "0037",
+  "tei_find": "ut fodederent",
+  "tei_replace": "ut foderent",
+  "chunk_find": "ut fodederent",
+  "chunk_replace": "ut foderent",
+  "why": "print foderent (1x); fodederent is a non-word"
+ },
+ {
+  "col": "0748A",
+  "chunk": "0039",
+  "tei_find": "Cinis. memoriam",
+  "tei_replace": "Cinis, memoriam",
+  "chunk_find": "Cinis. memoriam",
+  "chunk_replace": "Cinis, memoriam",
+  "why": "comma on both g37 and g135"
+ },
+ {
+  "col": "0749B",
+  "chunk": "0039",
+  "tei_find": "sibi praputia,",
+  "tei_replace": "sibi praeputia,",
+  "chunk_find": "sibi praputia,",
+  "chunk_replace": "sibi praeputia,",
+  "why": "print praeputia (ae ligature); praputia is a non-word"
+ },
+ {
+  "col": "0753D",
+  "chunk": "0041",
+  "tei_find": "Prima. ab Adam",
+  "tei_replace": "Prima, ab Adam",
+  "chunk_find": "Prima. ab Adam",
+  "chunk_replace": "Prima, ab Adam",
+  "why": "print comma, as with secunda, tertia"
+ },
+ {
+  "col": "0756B",
+  "chunk": "0042",
+  "tei_find": "ad eum</hi> Sic propter",
+  "tei_replace": "ad eum.</hi> Sic propter",
+  "chunk_find": "ad eum* Sic propter",
+  "chunk_replace": "ad eum.* Sic propter",
+  "why": "print has a stop after the quotation; ours has none"
+ },
+ {
+  "col": "0756C",
+  "chunk": "0042",
+  "tei_find": "Utro que",
+  "tei_replace": "Utroque",
+  "chunk_find": "Utro que",
+  "chunk_replace": "Utroque",
+  "why": "print Utro-|que, a line-end hyphen; ours split the word"
+ },
+ {
+  "col": "0757A",
+  "chunk": "0042",
+  "tei_find": "patrum.. Domine",
+  "tei_replace": "patrum. Domine",
+  "chunk_find": "patrum.. Domine",
+  "chunk_replace": "patrum. Domine",
+  "why": "print one stop; ours doubled"
+ },
+ {
+  "col": "0757B",
+  "chunk": "0042",
+  "tei_find": "modo regulos pro",
+  "tei_replace": "modo regulus pro",
+  "chunk_find": "modo regulos pro",
+  "chunk_replace": "modo regulus pro",
+  "why": "print regulus (2.2x); regulos is a non-word"
+ },
+ {
+  "col": "0757D",
+  "chunk": "0043",
+  "tei_find": "argentum vestes pretiosas",
+  "tei_replace": "argentum, vestes pretiosas",
+  "chunk_find": "argentum vestes pretiosas",
+  "chunk_replace": "argentum, vestes pretiosas",
+  "why": "print comma after argentum in a list of three"
+ },
+ {
+  "col": "0758A",
+  "chunk": "0043",
+  "tei_find": "intra porticus hujus ambitu",
+  "tei_replace": "intrat porticus hujus ambitu",
+  "chunk_find": "intra porticus hujus ambitu",
+  "chunk_replace": "intrat porticus hujus ambitu",
+  "why": "print intrat; ours intra does not construe with ambitu"
+ }
+]

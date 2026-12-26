@@ -1,0 +1,14 @@
+candidates from sweep: 3141
+by type: {'nonword(both OCR agree)': 1406, 'both-copies-differ(readings differ)': 285, 'nonword': 356, 'one-copy-differs(ours a word)': 532, 'both-copies-differ(same reading)': 422, 'tei-extra-word(absent in both)': 32, 'negative': 69, 'plate-has-words-TEI-lacks': 31, 'nonword(a copy reads a word)': 8}
+rules (rows dropped):
+    614  R9 ours is a non-word of the vocabulary list but an inflection of a stem the list holds; both OCRs agree
+    281  R2 plate OCR token is a non-word and the other copy gives no real alternative
+    266  R1 head / chapter numeral (CAP., PARS, roman numerals): OCR garbles them systematically
+    256  R5 OCR token is a prefix or suffix fragment of ours (line break)
+    139  R10 capitalised form (a proper name or heading word) that both OCRs agree with ours; names are listed in NAMES.tsv
+     98  R4 OCR token of one or two letters (a fragment)
+     77  R2 both OCR tokens are non-words (noise), neither offers a real alternative
+     75  R3 one copy missed the word, the other agrees with ours
+     16  R7 the differing token is a non-word (OCR noise), the other copy agrees
+dropped total 1822
+FLAGS.tsv rows: 1319

@@ -1,0 +1,243 @@
+{
+ "note": "11101 setup (Sonnet, 2026-12-26): title, plate-checked letters. See translate/victorine-d0/SETUP.md.",
+ "patches": [
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>PROLOGUS.</head>\n<p>\n          <pb n=\"0191\"/>Accipe,",
+   "replace": "<div1>\n<head>EXCERPTIONUM ALLEGORICARUM LIBRI XXIV</head>\n<head type=\"book-title\">Cum scholiis domini Thomae Garzonii a Bagnacaballo coenobii S. Victoris Parisiensis theologi</head>\n<p><pb n=\"0191\"/></p>\n</div1>\n\n<div1>\n        <head>PROLOGUS.</head>\n<p>\n          Accipe,",
+   "why": "TITLE MISSING FROM OUR FILE. PLATE a54 PDF p101 (corners 191/192; enlarged): below the running head APPENDIX AD HUGONIS OPERA DOGMATICA and a rule, large caps EXCERPTIONUM ALLEGORICARUM / LIBRI XXIV (two lines), then in small bold 'Cum scholiis domini Thomae Garzonii a Bagnacaballo coenobii S. Victoris Parisiensis theologi' (printed Garzonii, Thomae with ae ligature), a short rule, then PROLOGUS. Our TEI opened at PROLOGUS and dropped the title. Main title = plain head in a section of its own; subtitle line as head type=book-title; col mark 0191 moved into the title section."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0199C",
+   "find": "Practica divitur in solitarium, privatam",
+   "replace": "Practica divitur in solitariam, privatam",
+   "why": "LETTERS SEEN enlarged: a54 and g79 both read 'solitariam,' (final -iam, i-a-m clear, not -ium); TEI 'solitarium'. Agrees with privatam, publicam (feminine)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0204B",
+   "find": "Praestigia Mercutius.",
+   "replace": "Praestigia Mercurius.",
+   "why": "LETTERS SEEN: g79 clear 'Mercurius' with r; a54 'Mercu:ius' (r broken, no t-crossbar anywhere in the word); TEI 'Mercutius' is a misreading of r as t."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0208A",
+   "find": "perpetuus Marius,\nvernalisque",
+   "replace": "perpetuus Maius,\nvernalisque",
+   "why": "LETTERS SEEN enlarged a54: line ends 'Ma-' and the next line begins 'ius, vernalisque jucunditas' (perpetuus Maius, vernalis jucunditas; the month). TEI 'Marius' read the broken hyphenation as r. The second 'Marius' in the file (the emperor) is untouched."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0243D",
+   "find": "in libera custodia redactur.",
+   "replace": "in libera custodia retinetur.",
+   "why": "LETTERS SEEN enlarged in BOTH copies (a54 and g79): 'in libera custodia retinetur.' (retin-etur, 9 letters, ending -etur); TEI 'redactur'."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0253B",
+   "find": "Galerius hino cum Narseo",
+   "replace": "Galerius bino cum Narseo",
+   "why": "LETTERS SEEN: g79 clear 'bino cum Narseo' (b with ascender and bowl); a54 same shape; TEI 'hino' misreads b as h. Reading: bino (twice) with congressu habito."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0255D",
+   "find": "Ecclesiae\ncontifex consecratur",
+   "replace": "Ecclesiae\npontifex consecratur",
+   "why": "LETTERS SEEN: g79 clear 'pontifex'; a54 p blotted. TEI 'contifex' is not a word; context eligeretur, designatus, consecratur."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0223B",
+   "find": "et convoca o clero et populo",
+   "replace": "et convocato clero et populo",
+   "why": "LETTERS SEEN: g79 and a54 'convocato clero' (t-o ligatured visually, one word); TEI has a stray space and drops the t."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0195D",
+   "find": "propter invemendam\n<pb n=\"0196A\"/>",
+   "replace": "propter inveniendam\n<pb n=\"0196A\"/>",
+   "why": "LETTERS SEEN enlarged: the print breaks 'inve-' / 'niendam' across the line; 'ni' read as 'm' in TEI. Reading inveniendam (cf. 'inventa est theorica' just before)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0270D",
+   "find": "in Monotheiitarum haeresim",
+   "replace": "in Monothelitarum haeresim",
+   "why": "LETTERS SEEN: g79 clear 'Monothelitarum' (th-e-l-i-t); a54 the l is broken. TEI 'Monotheiitarum' is a non-word (l misread as i)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER SECUNDUS. Qui tractat de materia mundanae scripturae atque divinae; et quod mundana divinae subserviat, cum adjectione quorumdam continens decem capitula.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER SECUNDUS. Qui tractat de materia mundanae scripturae atque divinae; et quod mundana divinae subserviat, cum adjectione quorumdam continens decem capitula.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER TERTIUS. De situ terrarum. Cum Adnotationibus domini Thomae Garzonii, theologi. Octo continet capitula.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER TERTIUS. De situ terrarum. Cum Adnotationibus domini Thomae Garzonii, theologi. Octo continet capitula.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER QUARTUS. Tractat de historia ab Adam usque ad Christum; continet tredecim capitula.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER QUARTUS. Tractat de historia ab Adam usque ad Christum; continet tredecim capitula.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER QUINTUS. Tractat de regnis mundi a tempore quo post diluvium exorta sunt, usquequo in potestatem Romanorum devenerunt, continens capita 21 adnotatiunculis domini Thomae Garzonii, theologi.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER QUINTUS. Tractat de regnis mundi a tempore quo post diluvium exorta sunt, usquequo in potestatem Romanorum devenerunt, continens capita 21 adnotatiunculis domini Thomae Garzonii, theologi.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER SEXTUS. Tractat de imperatoribus Romanis, a nativitate Christi, id est ab Octavio, usque ad Trajanum; continet capita tredecim.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER SEXTUS. Tractat de imperatoribus Romanis, a nativitate Christi, id est ab Octavio, usque ad Trajanum; continet capita tredecim.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER SEPTIMUS. Tractat de imperatoribus a Trajano usque ad Constantinum Magnum; continet capitula viginti tria.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER SEPTIMUS. Tractat de imperatoribus a Trajano usque ad Constantinum Magnum; continet capitula viginti tria.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER OCTAVUS Tractat de imperatoribus a Constantino Magno usque ad Zenonem; continet capitula XIV.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER OCTAVUS Tractat de imperatoribus a Constantino Magno usque ad Zenonem; continet capitula XIV.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER NONUS. Tractat de imperatoribus a Zenone usque ad Carolum Magnum; continens capitula viginti tria.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER NONUS. Tractat de imperatoribus a Zenone usque ad Carolum Magnum; continens capitula viginti tria.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": null,
+   "find": "<div1>\n        <head>LIBER DECIMUS. Tractat de gente et regibus Francorum ab origine Francorum usque ad Carolum magnum; et post a Carolo Magno usque ad Caroli Simplicis successores; continet capitula decem.</head>\n<div2>\n          <head>CAP. I.",
+   "replace": "<div1>\n<div2>\n        <head>LIBER DECIMUS. Tractat de gente et regibus Francorum ab origine Francorum usque ad Carolum magnum; et post a Carolo Magno usque ad Caroli Simplicis successores; continet capitula decem.</head>\n          <head>CAP. I.",
+   "why": "STRUCTURE: the chunker leaves a book head with no text of its own at the end of the preceding chunk whenever the next chapter overflows the target (seen at 'LIBER OCTAVUS'; 'a chapter head must not end a chunk'). The book head is made the first head of the div that holds chapter I, so it travels with it. Text and column marks unchanged; the print sets the book head full-width directly above CAP. I."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0204C",
+   "find": "in his tribus consistunt omnes, per haec tria",
+   "replace": "in his tribus consistunt omnia, per haec tria",
+   "why": "LOST-LINES CHECK, line seen on the print at the foot of sheet 203 (a54 and g79 both, enlarged): 'omnia, in his tribus consistunt omnia, per hæc tria'. TEI 'omnes' is not on the plate in either copy. (Foot line of col 203/204, before 0204C.)"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0265C",
+   "find": "qui dialecticam arithmeticam, atque\nmusicam",
+   "replace": "qui dialecticam, arithmeticam, atque\nmusicam",
+   "why": "LOST-LINES CHECK, foot of sheet 265 (a54 enlarged): 'qui dialecticam, arithmeticam, atque musicam' with a comma after dialecticam; TEI has none. Punctuation only."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0201B",
+   "find": "intromittuntur per os,\nper annum, ad excitandas",
+   "replace": "intromittuntur per os,\nper anum, ad excitandas",
+   "why": "[line-by-line A] a54 c0201 left col, line 'per anum, ad excitandas sternutationes, vomi-' (enlarged x2): letters a n u m, four letters ('anum'), not annum (five); first line above ends 'per os,'. Ours had annum."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0205A",
+   "find": "<head>CAP III. <hi>De Scripturae",
+   "replace": "<head>CAP. III. <hi>De Scripturae",
+   "why": "[line-by-line A] a54 c0205 left col, head 'CAP. III. De Scripturae divinae triplici modo tractandi.' printed with a stop after CAP (as CAP. V and VI); ours lacked it (chunk front-matter heads: list also carries the old string, coordinator regenerates)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0205C",
+   "find": "<head>CAP IV. <hi>Quod scriptura",
+   "replace": "<head>CAP. IV. <hi>Quod scriptura",
+   "why": "[line-by-line A] a54 c0205 left col, head 'CAP. IV. Quod scriptura mundana subserviat divinae.' printed with stop after CAP; ours lacked it (same as CAP. III above)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0213A",
+   "find": "Gothi, Alani, Gepidae, Rugi,",
+   "replace": "Gothi, Alani. Gepidae, Rugi,",
+   "why": "[line-by-line A] a54 c0213 left col line 2 'Scythae inferiores, Daci, Gothi, Alani. Gepidae, Rugi,' (enlarged x2): after Alani a round dot at the baseline with no tail, unlike the commas after Daci, Gothi, Rugi in the same line. Ours had a comma. Print followed (the stop is the plate's, it is a printer's slip for a comma)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0214B",
+   "find": "Tyle, Scotia, Brittania,\n<pb n=\"0214C\"/>",
+   "replace": "Tyle, Scotia, Britannia,\n<pb n=\"0214C\"/>",
+   "why": "[line-by-line A] a54 c0213 right col, line 'ria, Northmannia, Orcades, Tyle, Scotia, Britannia,' enlarged x3: letters B-r-i-t-a-n-n-i(-a): two n, one t. Ours had Brittania. (a54 and g79 OCR also Britannia.)"
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0217C",
+   "find": "Ahraham autem genuit Isaac",
+   "replace": "Abraham autem genuit Isaac",
+   "why": "[line-by-line A] a54 c0217 left col line 'Abraham autem genuit Isaac, qui duxit uxorem' enlarged x3: second letter has the full ascender and bowl of b (A-b-r-a-h-a-m); ours had Ahraham (h). g79 also Abraham."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0226A",
+   "find": "abjecta\nuxore Deside, quam",
+   "replace": "abjecta\nuxore Doside, quam",
+   "why": "[line-by-line A] a54 c0225 right col line 'uxore Doside, quam privatus acceperat,' enlarged x3: second letter is a round o (D-o-s-i-d-e), not e; ours had Deside (Doris meant, print Doside kept)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0236C",
+   "find": "Reges Numidiae, sunt Gala:",
+   "replace": "Reges Numidiae. sunt Gala:",
+   "why": "[line-by-line A] a54 c0235 right col line 'Reges Numidiae. sunt Gala : Masinissa, Mycipsa,' enlarged x3: after Numidiae a round full stop at the baseline with no tail; ours had a comma. Print followed (printer's stop; sense wants a comma or colon)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0242A",
+   "find": "fecit eum decoliari\napud",
+   "replace": "fecit eum decollari\napud",
+   "why": "[line-by-line A] a54 c0241 right col line 2 'trusitque in carcerem, ac demum fecit eum decollari', enlarged x8: after o two tall strokes l-l (no dot on the second), then a-r-i with dotted i; ours had decoliari (l-i)."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0253D",
+   "find": "\nsibi assitentes, et dicentes",
+   "replace": "\nsibi assistentes, et dicentes",
+   "why": "[line-by-line A] a54 c0253 left col line 3 of the lower block, enlarged x4: a-s-s-i-s-t-e-n-t-e-s (second s then i then s then t); g79 also assistentes; ours had assitentes."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0256A",
+   "find": "tres filit sui, Constantinus",
+   "replace": "tres filii sui, Constantinus",
+   "why": "[line-by-line A] a54 c0255 right col line 'ditabatur. Cui successerunt tres filii sui', x6: fi (joined), l, dotted i, then a bare stem with its dot lost, no cross-bar (so not t); g79 reads filii; ours had filit."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0257A",
+   "find": "maluerunt. Peridem tempus",
+   "replace": "maluerunt. Per idem tempus",
+   "why": "[line-by-line A] a54 c0257 left col line 2, x5: after P-e-r there is a gap (about 40 px at x5, against 10-15 px between letters of a word and about 70 px for the full word spaces on that line) then i-d-e-m; a narrow justified word space; Latin per idem tempus; ours had Peridem."
+  },
+  {
+   "work": "11101 Richard of St Victor, Excerptiones allegoricae part one (PL 177.191-285)",
+   "col": "0259A",
+   "find": "in exsilium\ncum mittere decrevit",
+   "replace": "in exsilium\neum mittere decrevit",
+   "why": "[line-by-line A] a54 c0259 left col, line 'eum mittere decrevit', x5: first letter has a closed bowl with a cross-bar (e), unlike the open c of 'cum cum' on the line above; ours had cum (the doubled 'Sed cum cum' on the line above is printed so and is kept)."
+  }
+ ]
+}

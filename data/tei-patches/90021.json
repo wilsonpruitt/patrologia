@@ -1,0 +1,929 @@
+{
+ "note": "D2 setup 2026-12-26 (Sonnet): structure, notes, plate-checked letters of 90021 (applied to the slice). See translate/victorine-d2/SETUP.md.",
+ "patches": [
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0633",
+   "find": "<div1>\n        <head>PROLOGUS.</head>",
+   "replace": "<div1>\n<head type=\"book-title\">APPENDIX.</head>\n<head type=\"book-title\">EXEGETICA DUBIA IN SCRIPTURAM SACRAM.</head>\n<head>POSTERIORUM EXCERPTIONUM LIBRI TREDECIM CONTINENTES UTRIUSQUE TESTAMENTI ALLEGORIAS.</head>\n<p><pb n=\"0633\"/><hi>(Priorum excerptionum libri exstant infra in appendice ad opera dogmatica.)</hi></p>\n</div1>\n\n<div1>\n        <head>PROLOGUS.</head>",
+   "why": "PLATE g135 and g37, sheet 633/634 (corners read, enlarged x2): below the end of the preceding work and a heavy rule stand, full width and in this order, APPENDIX. / EXEGETICA DUBIA IN SCRIPTURAM SACRAM. / POSTERIORUM EXCERPTIONUM LIBRI TREDECIM / (small) CONTINENTES / UTRIUSQUE TESTAMENTI ALLEGORIAS. / (italic) (Priorum excerptionum libri exstant infra in appendice ad opera dogmatica.), then PROLOGUS. The TEI had none of it and its first anchor stood at 0635. The first two lines are book-title lines above the head (as 11060), the main title a plain head of a section of its own, the italic line its one paragraph, with the 0633 anchor."
+  },
+  {
+   "work": "90021",
+   "col": "0643D",
+   "find": "</head>\n<pb n=\"0643D\"/>\n<p> <hi>Egredere de terra tua",
+   "replace": "</head>\n<p> <hi>Egredere de terra tua",
+   "why": "STRAY ANCHOR (rule of C4 R2, as C5): PLATE g135 sheet 643/644 (gutter enlarged): the band letter D is printed ABOVE the head LIBER SECUNDUS (beside 'salvos fecit'), none below it, so the D marks after the head are not printed there. The 0643D before the text under the head removed; the text keeps the D of the lines above."
+  },
+  {
+   "work": "90021",
+   "col": "0644D",
+   "find": "et dabo eam tibi,\n<pb n=\"0644D\"/>\net semini tuo.",
+   "replace": "et dabo eam tibi,\net semini tuo.",
+   "why": "STRAY ANCHOR: as 0643D above (sheet 643/644, no letter printed below the head LIBER SECUNDUS); the second 0644D, in the right column under the head, removed."
+  },
+  {
+   "work": "90021",
+   "col": "0669D",
+   "find": "<head>PROLOGUS.</head>\n<pb n=\"0669D\"/>\n<p>His breviter",
+   "replace": "<head>PROLOGUS.</head>\n<p>His breviter",
+   "why": "STRAY ANCHOR: PLATE g135 sheet 669/670 (gutter enlarged): the letter D is printed above the head LIBER QUARTUS, none below it; the 0669D after the head removed."
+  },
+  {
+   "work": "90021",
+   "col": "0670D",
+   "find": "competenter\n<pb n=\"0670D\"/>\npraelibatis",
+   "replace": "competenter\npraelibatis",
+   "why": "STRAY ANCHOR: as 0669D; the second 0670D (right column under the head LIBER QUARTUS) removed."
+  },
+  {
+   "work": "90021",
+   "col": "0751",
+   "find": "<pb n=\"0751\"/> <hi>Primi parentes",
+   "replace": "<hi>Primi parentes",
+   "why": "DOUBLE ANCHOR: PLATE g135 and g37, sheet 751/752: col 751 is one column and opens with the two italic lines Octavus explicat, Nonus continet (anchor 0751 kept there), then a rule, the title and the Prologue, full width. The second bare 0751, in front of the Prologue, removed."
+  },
+  {
+   "work": "90021",
+   "col": "0751",
+   "find": "<head>ALLEGORIAE IN EVANGELIA ET EPISTOLAS PAULI.</head>",
+   "replace": "<head>ALLEGORIAE IN EVANGELIA.</head>",
+   "why": "PLATE g135 and g37, sheet 751/752 (enlarged x2): the title reads ALLEGORIAE IN EVANGELIA. (large capitals, ending with a full stop) and then PROLOGUS; the words ET EPISTOLAS PAULI are not printed there (they are not in either copy). Our piece ends with Luke."
+  },
+  {
+   "work": "90021",
+   "col": "0750C",
+   "find": "<head>ALLEGORIAE IN NOVUM TESTAMENTUM LIBROS NOVEM COMPLECTENTES Quorum quatuor totidem Evangeliorum explicant allegorias; quinque reliqui litterae ipsius elucidationes aut dubiorum circa eamdem decisiones.</head>",
+   "replace": "<head>ALLEGORIAE IN NOVUM TESTAMENTUM</head>\n<head>LIBROS NOVEM COMPLECTENTES</head>\n<p>Quorum quatuor totidem Evangeliorum explicant allegorias; quinque reliqui litterae ipsius elucidationes aut dubiorum circa eamdem decisiones.</p>",
+   "why": "PLATE g135 sheet 749/750 (below the end of Book IX and a heavy rule, enlarged): three lines, ALLEGORIAE IN NOVUM TESTAMENTUM (large capitals), LIBROS NOVEM COMPLECTENTES (small capitals), then in roman type the sentence Quorum quatuor ... decisiones. The TEI ran all three into one head; now two heads and the sentence as a paragraph. Not a word changed."
+  },
+  {
+   "work": "90021",
+   "col": "0774D",
+   "find": "Propterea\nmajus vitium est non amare bonum",
+   "replace": "Propterea\n[majus vitium est non amare bonum",
+   "why": "PLATE g135 sheet 773/774 (enlarged x3, right column, in the exposition of the fifth petition): the opening square bracket [ stands before 'majus vitium'; the TEI dropped it. (The editor's other brackets in the piece, [Octaviani], [diversas], [lotionem], [ facimus ], [depositas], are in our file.)"
+  },
+  {
+   "work": "90021",
+   "col": "0774D",
+   "find": "inveniri\npotest.</p>",
+   "replace": "inveniri\npotest. ]</p>",
+   "why": "PLATE g135 sheet 773/774, right column: the closing bracket ] stands after 'potest.' at the end of the paragraph (with a space before it); the TEI dropped it. See the opening bracket at 'majus vitium'."
+  },
+  {
+   "work": "90021",
+   "col": "0789A",
+   "find": "impotentiam. <hi>libera nos a malo</hi>,</p>",
+   "replace": "impotentiam, <hi>libera nos a malo</hi>.</p>",
+   "why": "PLATE g135 sheet 789/790, top of the left column (enlarged): 'adjuva impotentiam, libera nos a malo (52).': comma after impotentiam, full stop after the note key (52); the TEI has them the other way round. Punctuation only; the note (52) is recovered separately."
+  },
+  {
+   "work": "90021",
+   "col": "0642A",
+   "find": "coelestia comtemplamur vel speculamur",
+   "replace": "coelestia contemplamur vel speculamur",
+   "why": "PLATE g135 sheet 641 enlarged: the print reads 'contemplamur' (letters n-t-e-m-p-l); our file has 'comtemplamur', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0644B",
+   "find": "maledictio\nChanaam filii Cham",
+   "replace": "maledictio\nChanaan filii Cham",
+   "why": "PLATE g135 sheet 643 enlarged: the print reads 'Chanaan' (letters last letter n); our file has 'Chanaam', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0668A",
+   "find": "per universa vitia animium supplantat",
+   "replace": "per universa vitia animum supplantat",
+   "why": "PLATE g135 sheet 667 enlarged: the print reads 'animum' (letters a-n-i-m-u-m); our file has 'animium', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0687C",
+   "find": "tria millia hommum de Israel",
+   "replace": "tria millia hominum de Israel",
+   "why": "PLATE g135 sheet 687 enlarged: the print reads 'hominum' (letters h-o-m-i-n-u-m); our file has 'hommum', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0687D",
+   "find": "persuasione congregrata. Viri",
+   "replace": "persuasione congregata. Viri",
+   "why": "PLATE g135 sheet 687 enlarged: the print reads 'congregata.' (letters c-o-n-g-r-e-g); our file has 'congregrata.', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0711D",
+   "find": "pungere\napprobatar. Ad hanc",
+   "replace": "pungere\napprobatur. Ad hanc",
+   "why": "PLATE g135 sheet 711 enlarged: the print reads 'approbatur.' (letters last syllable -tur); our file has 'approbatar.', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0719D",
+   "find": "per nogotiatores gentium",
+   "replace": "per negotiatores gentium",
+   "why": "PLATE g135 sheet 719 enlarged: the print reads 'negotiatores' (letters n-e-g-o); our file has 'nogotiatores', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0724A",
+   "find": "in nequitor\npraelatis",
+   "replace": "in nequiter\npraelatis",
+   "why": "PLATE g135 sheet 723 enlarged: the print reads 'nequiter' (letters last syllable -ter); our file has 'nequitor', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0729D",
+   "find": "accedentes ad Zorababel, et ad",
+   "replace": "accedentes ad Zorobabel, et ad",
+   "why": "PLATE g135 sheet 729 enlarged: the print reads 'Zorobabel,' (letters Z-o-r-o-b); our file has 'Zorababel,', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0736D",
+   "find": "Assuerum ingulare cupientium",
+   "replace": "Assuerum jugulare cupientium",
+   "why": "PLATE g135 sheet 735 enlarged: the print reads 'jugulare' (letters j-u-g-u); our file has 'ingulare', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0743D",
+   "find": "levitatem\nenimi non deserit",
+   "replace": "levitatem\nanimi non deserit",
+   "why": "PLATE g135 sheet 743 enlarged: the print reads 'animi' (letters initial a); our file has 'enimi', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0753C",
+   "find": "vero, qnando fletibus",
+   "replace": "vero, quando fletibus",
+   "why": "PLATE g135 sheet 753 enlarged: the print reads 'quando' (letters q-u-a); our file has 'qnando', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0766B",
+   "find": "per mansuetndinem sive",
+   "replace": "per mansuetudinem sive",
+   "why": "PLATE g135 sheet 765 enlarged: the print reads 'mansuetudinem' (letters t-u-d); our file has 'mansuetndinem', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0769B",
+   "find": "et\nsimilitudinen insinuat",
+   "replace": "et\nsimilitudinem insinuat",
+   "why": "PLATE g135 sheet 769 enlarged: the print reads 'similitudinem' (letters final m); our file has 'similitudinen', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0780C",
+   "find": "in qua desisiderium\nfraternae",
+   "replace": "in qua desiderium\nfraternae",
+   "why": "PLATE g135 sheet 779 enlarged: the print reads 'desiderium' (letters d-e-s-i-d); our file has 'desisiderium', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0782B",
+   "find": "sinemur, ut\npercamus. Idcirco",
+   "replace": "sinemur, ut\npereamus. Idcirco",
+   "why": "PLATE g135 sheet 781 enlarged: the print reads 'pereamus.' (letters p-e-r-e-a); our file has 'percamus.', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0786A",
+   "find": "debita nostra, scut et nos",
+   "replace": "debita nostra, sicut et nos",
+   "why": "PLATE g135 sheet 785 enlarged: the print reads 'sicut' (letters s-i-c-u-t); our file has 'scut', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0788D",
+   "find": "propterea\ndiseat malum",
+   "replace": "propterea\ndiscat malum",
+   "why": "PLATE g135 sheet 787 enlarged: the print reads 'discat' (letters d-i-s-c); our file has 'diseat', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0797C",
+   "find": "oportet ut\natroque modo",
+   "replace": "oportet ut\nutroque modo",
+   "why": "PLATE g135 sheet 797 enlarged: the print reads 'utroque' (letters initial u); our file has 'atroque', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0804C",
+   "find": "requiescentibus in aeserto.",
+   "replace": "requiescentibus in deserto.",
+   "why": "PLATE g135 sheet 803 enlarged: the print reads 'deserto.' (letters initial d); our file has 'aeserto.', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0806B",
+   "find": "communitate iufidelium, et",
+   "replace": "communitate infidelium, et",
+   "why": "PLATE g135 sheet 805 enlarged: the print reads 'infidelium,' (letters i-n-f-i); our file has 'iufidelium,', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0811D",
+   "find": "foedari idolalatria coeperunt",
+   "replace": "foedari idololatria coeperunt",
+   "why": "PLATE g135 sheet 811 enlarged: the print reads 'idololatria' (letters i-d-o-l-o-l); our file has 'idolalatria', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0814A",
+   "find": "supernam civitatem descrens,",
+   "replace": "supernam civitatem deserens,",
+   "why": "PLATE g135 sheet 813 enlarged: the print reads 'deserens,' (letters d-e-s-e-r (line break dese-|rens)); our file has 'descrens,', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0815A",
+   "find": "per laetitiam,\ndivinem similitudinem",
+   "replace": "per laetitiam,\ndivinam similitudinem",
+   "why": "PLATE g135 sheet 815 enlarged: the print reads 'divinam' (letters last syllable -nam); our file has 'divinem', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0816C",
+   "find": "Activa cum\ncorpore defici; quia",
+   "replace": "Activa cum\ncorpore deficit; quia",
+   "why": "PLATE g135 sheet 815 enlarged: the print reads 'deficit;' (letters final t); our file has 'defici;', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0827B",
+   "find": "ut no tra sit haereditas",
+   "replace": "ut nostra sit haereditas",
+   "why": "PLATE g135 sheet 827 enlarged: the print reads 'nostra' (letters n-o-s-t-r-a); our file has 'no tra', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0688A",
+   "find": "Diabelus\nnamque per paganos",
+   "replace": "Diabolus\nnamque per paganos",
+   "why": "PLATE g135 sheet 687 enlarged: the print reads 'Diabolus' (letters b-o-l-u-s (line break Dia-|bolus)); our file has 'Diabelus', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0687C",
+   "find": "remisit, enumquemque in\ntabernacula",
+   "replace": "remisit, unumquemque in\ntabernacula",
+   "why": "PLATE g135 sheet 687 enlarged: the print reads 'unumquemque' (letters u-n-u-m (line break unum-|quemque)); our file has 'enumquemque', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0674A",
+   "find": "construxit osue.</hi>",
+   "replace": "construxit Josue.</hi>",
+   "why": "PLATE g135 sheet 673 enlarged (x1.5 crop of the 300 dpi render, word boxed): the print reads 'Josue.' (letters initial J); our file has 'osue.', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0685C",
+   "find": "Bethsames, intrepretatur <hi>",
+   "replace": "Bethsames, interpretatur <hi>",
+   "why": "PLATE g135 sheet 685 enlarged (x1.5 crop of the 300 dpi render, word boxed): the print reads 'interpretatur' (letters i-n-t-e-r-p); our file has 'intrepretatur', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0690A",
+   "find": "idololatriae nollo\n<pb",
+   "replace": "idololatriae nolle\n<pb",
+   "why": "PLATE g135 sheet 689 enlarged (x1.5 crop of the 300 dpi render, word boxed): the print reads 'nolle' (letters last letter e); our file has 'nollo', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0720D",
+   "find": "<hi>Gras modius",
+   "replace": "<hi>Cras modius",
+   "why": "PLATE g135 sheet 719 enlarged (x1.5 crop of the 300 dpi render, word boxed): the print reads 'Cras' (letters initial C); our file has 'Gras', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0794B",
+   "find": "vetus fermenmentum <note>",
+   "replace": "vetus fermentum <note>",
+   "why": "PLATE g135 sheet 793 enlarged (x1.5 crop of the 300 dpi render, word boxed): the print reads 'fermentum' (letters f-e-r-m-e-n-t); our file has 'fermenmentum', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0730D",
+   "find": "peccatoribus gauden</p>",
+   "replace": "peccatoribus gaudent</p>",
+   "why": "PLATE g135 sheet 729 enlarged (x1.5 crop of the 300 dpi render, word boxed): the print reads 'gaudent' (letters gau-|dent); our file has 'gauden', not a word; g37 OCR gives the same reading as g135. Single word replaced, nothing else changed."
+  },
+  {
+   "work": "90021",
+   "col": "0702D",
+   "find": "Quod mutti ab\nOriente",
+   "replace": "Quod multi ab\nOriente",
+   "why": "PLATE g135 sheet 701 enlarged (x1.5 crop of the 300 dpi render): the print reads 'multi' (letters m-u-l-t-i, italic); our file has 'mutti', not a word; both OCR copies read the real word. Single word replaced."
+  },
+  {
+   "work": "90021",
+   "col": "0782D",
+   "find": "nisi comedanius.\nDa ergo",
+   "replace": "nisi comedamus.\nDa ergo",
+   "why": "PLATE g135 sheet 781 enlarged (x1.5 crop of the 300 dpi render): the print reads 'comedamus.' (letters c-o-m-e-d-a-m-u-s); our file has 'comedanius.', not a word; both OCR copies read the real word. Single word replaced."
+  },
+  {
+   "work": "90021",
+   "col": "0729C",
+   "find": "laudis\n(quam Ecclesia per",
+   "replace": "laudis\n[quam Ecclesia per",
+   "why": "PLATE g135 sheet 729/730 (enlarged x1.5, right column): the print sets '[quam Ecclesiam per fidem rectam, et operationem dignam offert],' in SQUARE brackets (the editor's insertion, like the other bracket pairs of this piece); our file has round parentheses. Bracket shape only; the word Ecclesia (print: Ecclesiam) is NOT changed because ours construes (listed in VARIANTS.tsv)."
+  },
+  {
+   "work": "90021",
+   "col": "0729C",
+   "find": "dignam offert), et Benjamin",
+   "replace": "dignam offert], et Benjamin",
+   "why": "PLATE g135 sheet 729/730: closing square bracket after 'offert' (see the opening bracket at 'quam Ecclesia'); ours has a round parenthesis."
+  },
+  {
+   "work": "90021",
+   "col": "0731C",
+   "find": "quia in Ecclesia (quae flumine",
+   "replace": "quia in Ecclesia [quae flumine",
+   "why": "PLATE g135 sheet 731/732 (enlarged x1.5): the print sets '[quae flumine baptismatis abluta est, ... fidei sinceritate transcendit]' in SQUARE brackets; ours has round parentheses. Bracket shape only. (Print 'qui in Ecclesia', ours 'quia in Ecclesia': not patched, both construe, listed in VARIANTS.tsv.)"
+  },
+  {
+   "work": "90021",
+   "col": "0731D",
+   "find": "fidei sinceritate transcendit)\napostolos",
+   "replace": "fidei sinceritate transcendit]\napostolos",
+   "why": "PLATE g135 sheet 731/732: closing square bracket after 'transcendit'; ours has a round parenthesis."
+  },
+  {
+   "work": "90021",
+   "col": "0763A",
+   "find": "\n(Sicut superius dicit, plenum magnis piscibus) <hi>non",
+   "replace": "\n[Sicut superius dicit, plenum magnis piscibus] <hi>non",
+   "why": "PLATE g135 sheet 763/764 (enlarged x1.5, top of the left column of 763): '[Sicut sperius dicit, plenum magnis piscibus]' in SQUARE brackets (the editor's); ours has round parentheses. Bracket shape only. The print's 'sperius' (the u worn or dropped, whether Migne's or the plate's cannot be settled from this copy) is NOT copied; ours reads superius."
+  },
+  {
+   "work": "90021",
+   "col": "0658C",
+   "find": "columna, Chritus;\npetra",
+   "replace": "columna, Christus;\npetra",
+   "why": "PLATE g135 sheet 657 enlarged (x1.5 crop, word boxed): the print reads 'Christus' (letters C-h-r-i-s-t-u-s); our file has 'Chritus', not a word; both OCR copies read the real word. Single word replaced."
+  },
+  {
+   "work": "90021",
+   "col": "0661B",
+   "find": "in gaudio Spritus sancti",
+   "replace": "in gaudio Spiritus sancti",
+   "why": "PLATE g135 sheet 661 enlarged (x1.5 crop, word boxed): the print reads 'Spiritus' (letters S-p-i-r-i-t-u-s); our file has 'Spritus', not a word; both OCR copies read the real word. Single word replaced."
+  },
+  {
+   "work": "90021",
+   "col": "0658C",
+   "find": "<p>Aegypus, quae interpretatur",
+   "replace": "<p>Aegyptus, quae interpretatur",
+   "why": "PLATE g135 sheet 657/658 (enlarged x1.5, line opening the paragraph under CAP. III): the print reads 'Ægyptus, quae interpretatur tenebrae' (letters Æ-g-y-p-t-u-s; the ligature Æ is spelled Ae in our file as everywhere); our file has 'Aegypus', not a word. Single word replaced."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0635",
+   "find": "ad Helcanam patrem",
+   "replace": "ad Helcanam, patrem",
+   "why": "[line-by-line] g135 sheet 635/636, list head Quartus: print 'ad Helcanam,patrem Samuelis' with a comma after Helcanam. Trivial punctuation."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0643B",
+   "find": "Sem e</hi> t <hi>Japhet",
+   "replace": "Sem et Japhet",
+   "why": "[line-by-line] g135 sheet 643/644: print sets 'sed Sem et Japhet cooperuerunt patrem' with no break in the italic; ours splits et into 'e' + 't' with stray italic markers (a non-word 'e' and 't')."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0655C",
+   "find": "et principium illius",
+   "replace": "et principum illius",
+   "why": "[line-by-line] g135 sheet 655/656 (zoom): print reads p-r-i-n-c-i-p-u-m. 'a potestate diaboli et principium illius' does not construe; principum (genitive plural, devil and his princes) parallels 'principes ejus'."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0655C",
+   "find": "armamur -\ncastitatem",
+   "replace": "armamur:\ncastitatem",
+   "why": "[line-by-line] g135 sheet 655/656: print has a colon after armamur introducing the list of virtues; ours has a spaced hyphen."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0656D",
+   "find": "sic in.\nChristo",
+   "replace": "sic in\nChristo",
+   "why": "[line-by-line] g135 sheet 655/656: print 'sic in Christo sunt omnes thesauri', no stop after in; ours has a stray stop (reads as a sentence end)."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0659C",
+   "find": "et qui diligit, servit.\nqui parum",
+   "replace": "et qui diligit servit;\nqui parum",
+   "why": "[line-by-line] g135 sheet 659/660: print has no comma after diligit and a semicolon after servit (worn sheet, enlarged); ours has a stop and a lower-case qui, which cuts the antithesis in two."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0660A",
+   "find": "nec <hi>oculis vidit",
+   "replace": "nec <hi>oculus vidit",
+   "why": "[line-by-line] g135 sheet 659/660: print italic reads o-c-u-l-u-s; I Cor 2:9 Vulgate has oculus (nominative, subject of vidit); ours oculis does not construe with vidit."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0664D",
+   "find": "Primus die\nlucet",
+   "replace": "Primus dies\nlucet",
+   "why": "[line-by-line] g135 sheet 663/664: print reads d-i-e-s; 'Primus die' does not construe; parallels 'unus dies, fides; unus dies, charitas' just before."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0666A",
+   "find": "Loquere ad Aaron\nHomo de semine",
+   "replace": "Loquere ad Aaron.\nHomo de semine",
+   "why": "[line-by-line] g135 sheet 665/666: print 'Loquere ad Aaron. Homo de semine tuo' with a stop after Aaron (Lev 21:17); ours runs the two on, so Aaron seems to be the subject of Homo."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0682B",
+   "find": "quia eum eam,",
+   "replace": "quia cum eam,",
+   "why": "[line-by-line] g135 sheet 681/682 (zoom, c-u-m): print 'quia cum eam, prout est, nullus penetrare valeat'; ours 'eum eam' does not construe."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0682B",
+   "find": "nullus quod id\nea sentit",
+   "replace": "nullus quod in\nea sentit",
+   "why": "[line-by-line] g135 sheet 681/682 (zoom): print 'nullus quod in ea | senti praedicare sufficiat'; ours 'id ea' is a non-construing word pair. Ours sentit kept (print breaks 'senti' at the line end, tail of the word not seen)."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0682D",
+   "find": "confessionis genuit\n<pb n=\"0682D\"/>",
+   "replace": "confessionis genuit.\n<pb n=\"0682D\"/>",
+   "why": "[line-by-line] g135 sheet 681/682 (zoom): print 'ore confessionis genuit. Samuel, nomen ejus nominatus Deo'; the stop ends the sentence on Ecclesia and opens the gloss on Samuel; ours runs Samuel on as object of genuit."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0683B",
+   "find": "Heli <note>(I Reg. II)</note>. interpretatur",
+   "replace": "Heli <note>(I Reg. II)</note> interpretatur",
+   "why": "[line-by-line] g135 sheet 683/684: print 'Heli (I Reg. ii) interpretatur extraneus', no stop after the locator."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0695A",
+   "find": "de nece tractaverunt.\nquando",
+   "replace": "de nece tractaverunt,\nquando",
+   "why": "[line-by-line] g135 sheet 695/696: print 'de nece tractaverunt, quando Christum per discipulum suum proditum apprehenderunt'; ours has a stop and a lower-case quando."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0708B",
+   "find": "De reaedeficatione Jericho.</hi>",
+   "replace": "De reaedificatione Jericho.</hi>",
+   "why": "[line-by-line] print reaedificatione (2.2x); ours reaedeficatione is a non-word"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0714B",
+   "find": "dixitque ei-Per pedissequos",
+   "replace": "dixitque ei. Per pedissequos",
+   "why": "[line-by-line] print has a full stop (3x), ours a hyphen"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0715A",
+   "find": "<hi>Deus enim est, qui operatur in\nnobis",
+   "replace": "Deus enim est, qui <hi>operatur in\nnobis",
+   "why": "[line-by-line] print sets 'Deus enim est, qui' upright and only 'operatur... perficere' italic; ours italicised Deus (chunk) / the whole clause (TEI)"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0717B",
+   "find": "nemo, nisi per illum",
+   "replace": "nemo, nisi qui per illum",
+   "why": "[line-by-line] print has 'nemo, nisi qui per illum'; ours lacks qui (line the print has and ours lacks)"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0720B",
+   "find": ", loco septies restituta caro",
+   "replace": ", tota septies restituta caro",
+   "why": "[line-by-line] print tota (2.2x); ours loco"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0720A",
+   "find": "Jordane septies lavaret. renatus",
+   "replace": "Jordane septies lavaret, renatus",
+   "why": "[line-by-line] print comma after lavaret; ours full stop makes renatus a stranded fragment"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0733C",
+   "find": "<hi>omnis potestas in coelo et",
+   "replace": "<hi>omnis potestas et in coelo et",
+   "why": "[line-by-line] print has 'et' after potestas (2.2x); ours lacks"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0734C",
+   "find": "istud perducat\nSeptem dies",
+   "replace": "istud perducat. Septem dies",
+   "why": "[line-by-line] print full stop after perducat"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0736D",
+   "find": "Bagathan et Thares eunuchorum.\nregem",
+   "replace": "Bagathan et Thares eunuchorum, regem",
+   "why": "[line-by-line] print comma; ours full stop before lower-case regem"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0737C",
+   "find": "caltum reputabitur",
+   "replace": "saltum reputabitur",
+   "why": "[line-by-line] print saltum (2.2x); caltum is a non-word (Is 29:17 in saltum)"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0738C",
+   "find": "eum credentes Judaeos",
+   "replace": "cum credentes Judaeos",
+   "why": "[line-by-line] print 'Reddent feneratori cum credentes Judaeos'"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0741C",
+   "find": "ut fodederent",
+   "replace": "ut foderent",
+   "why": "[line-by-line] print foderent (1x); fodederent is a non-word"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0748A",
+   "find": "Cinis. memoriam",
+   "replace": "Cinis, memoriam",
+   "why": "[line-by-line] comma on both g37 and g135"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0749B",
+   "find": "sibi praputia,",
+   "replace": "sibi praeputia,",
+   "why": "[line-by-line] print praeputia (ae ligature); praputia is a non-word"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0753D",
+   "find": "Prima. ab Adam",
+   "replace": "Prima, ab Adam",
+   "why": "[line-by-line] print comma, as with secunda, tertia"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0756B",
+   "find": "ad eum</hi> Sic propter",
+   "replace": "ad eum.</hi> Sic propter",
+   "why": "[line-by-line] print has a stop after the quotation; ours has none"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0756C",
+   "find": "Utro que",
+   "replace": "Utroque",
+   "why": "[line-by-line] print Utro-|que, a line-end hyphen; ours split the word"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0757A",
+   "find": "patrum.. Domine",
+   "replace": "patrum. Domine",
+   "why": "[line-by-line] print one stop; ours doubled"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0757B",
+   "find": "modo regulos pro",
+   "replace": "modo regulus pro",
+   "why": "[line-by-line] print regulus (2.2x); regulos is a non-word"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0757D",
+   "find": "argentum vestes pretiosas",
+   "replace": "argentum, vestes pretiosas",
+   "why": "[line-by-line] print comma after argentum in a list of three"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0758A",
+   "find": "intra porticus hujus ambitu",
+   "replace": "intrat porticus hujus ambitu",
+   "why": "[line-by-line] print intrat; ours intra does not construe with ambitu"
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0761B",
+   "find": "per praecedent\na sacramenta",
+   "replace": "per praecedentia sacramenta",
+   "why": "[line-by-line] g135 sheet 761: print 'per praecedentia sacramenta'; ours splits praecedentia into 'praecedent a' (a non-word and a stray 'a')."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0762C",
+   "find": "et operatio.\nper decem et septem",
+   "replace": "et operatio,\nper decem et septem",
+   "why": "[line-by-line] g135 sheet 761/762: print has a comma after operatio, 'per decem et septem' continues the sentence; ours has a stop."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0764A",
+   "find": "infer eos haereses\nnon erant",
+   "replace": "inter eos haereses\nnon erant",
+   "why": "[line-by-line] g135 sheet 763/764: print 'inter eos haereses non erant'; ours 'infer' is a non-word."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0764D",
+   "find": "aurum, argentum.\nvestes pretiosas",
+   "replace": "aurum, argentum,\nvestes pretiosas",
+   "why": "[line-by-line] g135 sheet 763/764: print is a list 'aurum, argentum, vestes pretiosas'; ours has a stop after argentum."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0767A",
+   "find": "CAP II. <hi>De Oratione",
+   "replace": "CAP. II. <hi>De Oratione",
+   "why": "[line-by-line] g135 sheet 767: print head 'CAP. II.' with the stop; ours 'CAP II.' (chunks 0047/0048 carry '(cont.)' copies of this head and the heads: front matter; the chunker regenerates those from the TEI)."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0767B",
+   "find": "septima. <hi>Libera nos a malo",
+   "replace": "septima: <hi>Libera nos a malo",
+   "why": "[line-by-line] g135 sheet 767: print has a colon before the italic Libera nos a malo; ours a stop."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0769D",
+   "find": "ad\nad bonum conversi",
+   "replace": "ad bonum conversi",
+   "why": "[line-by-line] g135 sheet 769: print has one 'ad'; ours doubles it."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0770A",
+   "find": "per vegetationem germinationis\n<pb n=\"0770A\"/>",
+   "replace": "per vegetationem germinationis.\n<pb n=\"0770A\"/>",
+   "why": "[line-by-line] g135 sheet 769/770: print stops after germinationis and begins 'Fiat denique'; ours has no stop."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0770A",
+   "find": "modo sed tibi placito",
+   "replace": "modo, sed tibi placito",
+   "why": "[line-by-line] g135 sheet 770: print 'modo, sed tibi placito'."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0771A",
+   "find": "non dispensat Cogitare debent",
+   "replace": "non dispensat. Cogitare debent",
+   "why": "[line-by-line] g135/g37 sheet 771: print stops after dispensat; ours runs the next sentence on."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0778A",
+   "find": "petitur, Igitur qui dicit",
+   "replace": "petitur. Igitur qui dicit",
+   "why": "[line-by-line] g135 sheet 777/778: print stop after petitur; ours comma before a capital."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0778B",
+   "find": "pater meus Ubi enim Deus\nfuit",
+   "replace": "pater meus. Ubi enim Deus\nfuit",
+   "why": "[line-by-line] g135 sheet 777/778: print stop after pater meus; ours has none before the capital."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0780A",
+   "find": "ut ad cui reverentiam",
+   "replace": "ut ad sui reverentiam",
+   "why": "[line-by-line] g135 sheet 779/780: print 'ut ad sui reverentiam'; ours 'cui' does not construe."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0784D",
+   "find": "CAP XII. <hi>De quinta",
+   "replace": "CAP. XII. <hi>De quinta",
+   "why": "[line-by-line] g135 sheet 783/784: print head 'CAP. XII.' with the stop (every other head in the file has it)."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0786C",
+   "find": "renevemur\nad remissionem",
+   "replace": "renovemur\nad remissionem",
+   "why": "[line-by-line] g135 sheet 785/786: print renovemur; ours renevemur is a non-word."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0788A",
+   "find": "omnium nos subiecisti",
+   "replace": "omnium nos subjecisti",
+   "why": "[line-by-line] g135 sheet 787/788: print subjecisti (j); ours i. Orthography; matches the rest of the file (subjecti etc.)."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0788A",
+   "find": "CAP XIV. <hi>De septima",
+   "replace": "CAP. XIV. <hi>De septima",
+   "why": "[line-by-line] g135 sheet 787/788: print head 'CAP. XIV.' with the stop."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0789C",
+   "find": "In ligno, peccatum illicit operis",
+   "replace": "In ligno, peccatum illiciti operis",
+   "why": "[line-by-line] g135 sheet 789: print 'illiciti operis' (genitive after peccatum); ours illicit does not construe."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0790B",
+   "find": "quodx,\nquandiu",
+   "replace": "quod,\nquandiu",
+   "why": "[line-by-line] g135 sheet 789/790: print 'quod, quandiu'; ours 'quodx' is a stray-letter non-word."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0790B",
+   "find": "civem suae\ncivitatis fecit Hoc idem",
+   "replace": "civem suae\ncivitatis fecit. Hoc idem",
+   "why": "[line-by-line] g135 sheet 790: print stop after fecit; ours runs on."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0791A",
+   "find": "de\nfluamus",
+   "replace": "defluamus",
+   "why": "[line-by-line] g37 sheet 791 (g135 too worn): print defluamus, one word; ours splits it."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0791A",
+   "find": "dum per ambularet Jesus",
+   "replace": "dum perambularet Jesus",
+   "why": "[line-by-line] g37 sheet 791: print perambularet, one word; ours splits it."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0793A",
+   "find": "mali homines, <hi>Vis,</hi> inquiunt\nservi",
+   "replace": "mali homines. <hi>Vis,</hi> inquiunt\nservi",
+   "why": "[line-by-line] g135 sheet 793: print stop after homines before the italic Vis, inquiunt servi."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0793C",
+   "find": "mansionum coelestium sedes</p>",
+   "replace": "mansionum coelestium sedes.</p>",
+   "why": "[line-by-line] g135 sheet 793/794: print ends the chapter 'beatas mansionum coelestium sedes.' with a full stop; ours has none before the CAP. XXII head."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0795B",
+   "find": "incestuosos\nfeneratores",
+   "replace": "incestuosos,\nfeneratores",
+   "why": "[line-by-line] g135 sheet 795: print has a comma in the list incestuosos, feneratores."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0795B",
+   "find": "Et ex omnibus cungregat",
+   "replace": "Et ex omnibus congregat",
+   "why": "[line-by-line] g135 sheet 795: print congregat; ours cungregat is a non-word."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0798A",
+   "find": "Simile factum est regum coelorum",
+   "replace": "Simile factum est regnum coelorum",
+   "why": "[line-by-line] g135 sheet 797/798: print 'regnum coelorum' (Matth. 13); ours regum changes the sense."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0801B",
+   "find": "semper, ubique.\nmasculis, feminis",
+   "replace": "semper, ubique,\nmasculis, feminis",
+   "why": "[line-by-line] g135 sheet 801: print comma after ubique, list continues masculis, feminis; ours stop."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0801B",
+   "find": "in mari in omnibus semper\nubique bonum",
+   "replace": "in mari, in omnibus semper\nubique bonum",
+   "why": "[line-by-line] g135 sheet 801: print comma after in mari."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0803D",
+   "find": "et nuntia illis.\nquanta Dominus tibi fecerit",
+   "replace": "et nuntia illis\nquanta Dominus tibi fecerit",
+   "why": "[line-by-line] g135 sheet 803: print no stop after illis; the quotation 'nuntia illis quanta Dominus tibi fecerit' is one sentence."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0807C",
+   "find": "</hi>. quia delectantur",
+   "replace": "</hi>, quia delectantur",
+   "why": "[line-by-line] g135 sheet 807: print comma before quia delectantur; ours stop before a lower-case word."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0807C",
+   "find": "castella, oppida.\nvicos peragrant",
+   "replace": "castella, oppida:\nvicos peragrant",
+   "why": "[line-by-line] g135 sheet 807: print colon after oppida; ours stop."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0809C",
+   "find": "efficiuntur\n- et gratia eis aufertur",
+   "replace": "efficiuntur: et gratia eis aufertur",
+   "why": "[line-by-line] g135 sheet 809: print colon after efficiuntur; ours has a spaced hyphen."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0810C",
+   "find": "multi et gentibus fidem illius",
+   "replace": "multi ex gentibus fidem illius",
+   "why": "[line-by-line] g135 sheet 809/810: print 'multi ex gentibus'; ours 'et gentibus' does not construe."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0812C",
+   "find": "juvenem in agro <note>(Luc. VII)</note>. Lazarum in monumento",
+   "replace": "juvenem in agro <note>(Luc. VII)</note>, Lazarum in monumento",
+   "why": "[line-by-line] g135 sheet 811/812: print comma after the locator, list continues; ours a stop."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0815C",
+   "find": "quid ne nobis erit",
+   "replace": "quid de nobis erit",
+   "why": "[line-by-line] g135 sheet 815: print 'quid de nobis erit'; ours 'ne' does not construe."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0816C",
+   "find": "movendae\nintentiones, ut audiret",
+   "replace": "movendae\nintentionis, ut audiret",
+   "why": "[line-by-line] g135 sheet 815/816: print 'movendae intentionis' (genitive, 'sign of love or perhaps of a purpose to be stirred'); ours nominative plural does not construe."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0817B",
+   "find": "quia plus index moras",
+   "replace": "quia plus inde moras",
+   "why": "[line-by-line] g135 sheet 817: print 'plus inde moras nostras'; ours index does not construe."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0819D",
+   "find": "debiles caeci,\net claudi",
+   "replace": "debiles, caeci,\net claudi",
+   "why": "[line-by-line] g135 sheet 819: print comma after debiles; four classes (pauperes, debiles, caeci, claudi)."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0821C",
+   "find": "dissipet\npet bona ejus",
+   "replace": "dissipet bona ejus",
+   "why": "[line-by-line] g135 sheet 821: print 'ne dissipet bona ejus'; ours has a stray extra word pet."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0824C",
+   "find": "CAP. XXVII. <hi>De Pharisae et",
+   "replace": "CAP. XXVII. <hi>De Pharisaeo et",
+   "why": "[line-by-line] g135 sheet 823/824: print head 'De Pharisaeo et publicano orantibus'; ours 'De Pharisae' does not construe with et publicano."
+  },
+  {
+   "work": "90021 Richard of St Victor, Liber exceptionum part two (PL 175.633-827)",
+   "col": "0826C",
+   "find": "lapidem,</hi> \nPerversa",
+   "replace": "lapidem.</hi> \nPerversa",
+   "why": "[line-by-line] g135 sheet 825: print full stop after the italic ... super lapidem; ours comma runs the next sentence on."
+  }
+ ]
+}

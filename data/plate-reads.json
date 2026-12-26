@@ -8,6 +8,158 @@
   "source": "scan identifier + page map + the calibration actually performed. A page map asserted but not calibrated against printed corner numbers is not a source."
  },
  "works": {
+    "90021": {
+      "series": "pl",
+      "volume": 175,
+      "scan": "raw/scans/pl175/patrologiaecurs135migngoog.pdf (g135, 1879 Garnier reprint; there is no 1854 copy for this part); second copy patrologiaecurs37unkngoog.pdf (g37)",
+      "page_map": "g135: PDF page = (odd column + 159)/2; g37: (odd column + 171)/2; calibrated 2026-12-26 by header OCR of the printed corner numbers on every page of both copies (translate/victorine-d2/SETUP.md section 1)",
+      "reads": [
+        {
+          "from": "0633",
+          "to": "0634D",
+          "depth": "full",
+          "date": "2026-12-26",
+          "pages": "p396",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; title block and both Prologues read whole at 300 dpi",
+          "found": "Word for word as our Latin after the title patch (APPENDIX. / EXEGETICA DUBIA ... / Priorum excerptionum ... line restored)."
+        },
+        {
+          "from": "0635",
+          "to": "0636D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p397",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet and the head of Book I",
+          "found": "Foot note (51) printed, not in our file: recovered. Key before 'In principio creavit'."
+        },
+        {
+          "from": "0643",
+          "to": "0644D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p402",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; gutter band and the head LIBER SECUNDUS",
+          "found": "Band letter D printed above the head only; the two stray 0643D/0644D anchors below it removed."
+        },
+        {
+          "from": "0653",
+          "to": "0654D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p406",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER TERTIUS",
+          "found": "As above: stray 0653D/0654C anchors."
+        },
+        {
+          "from": "0669",
+          "to": "0670D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p414",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER QUARTUS",
+          "found": "Stray 0669D/0670D anchors removed."
+        },
+        {
+          "from": "0703",
+          "to": "0704D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p431",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER SEPTIMUS",
+          "found": "Anchor checked."
+        },
+        {
+          "from": "0727",
+          "to": "0728D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p443",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER OCTAVUS and the line quadringenti/quadraginti",
+          "found": "Print reads quadraginti decem; ours quadringenti kept (variant listed)."
+        },
+        {
+          "from": "0729",
+          "to": "0732D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p444-p445",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; lines with the editor's brackets",
+          "found": "Round parentheses in our file where the print has square brackets (729, 731): patched."
+        },
+        {
+          "from": "0749",
+          "to": "0752D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p454-p455",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; whole sheet 749/750 and the title and prologue of 751",
+          "found": "NT title block: three lines, the third a roman sentence; ours ran them into one head: patched. Title reads ALLEGORIAE IN EVANGELIA."
+        },
+        {
+          "from": "0763",
+          "to": "0764D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p461",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; top of the sheet",
+          "found": "Editor's square brackets [Sicut ... piscibus]: patched."
+        },
+        {
+          "from": "0773",
+          "to": "0774D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p466",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; right column",
+          "found": "Square brackets [majus vitium ... potest. ] missing: patched."
+        },
+        {
+          "from": "0789",
+          "to": "0790D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p474",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet and the top of the left column",
+          "found": "Foot note (52) printed, not in our file: recovered; punctuation around the key patched."
+        },
+        {
+          "from": "0801",
+          "to": "0802D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p480",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; head LIBER TERTIUS",
+          "found": "Anchor checked."
+        },
+        {
+          "from": "0807",
+          "to": "0808D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p483",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; foot of the sheet",
+          "found": "Foot note (53) printed, not in our file: recovered."
+        },
+        {
+          "from": "0817",
+          "to": "0818D",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p488",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; the Greek word hydor",
+          "found": "Greek 'Υδορ in the running text, in our file as <foreign>."
+        },
+        {
+          "from": "0633",
+          "to": "0828B",
+          "depth": "read",
+          "date": "2026-12-26",
+          "pages": "p396-p493",
+          "source": "g135 (archive.org patrologiaecurs135migngoog), corner numbers first; g37 second copy; the bottom quarter of every one of the 98 sheets (foot notes and signatures) plus about 100 word-level crops of flagged words (see VARIANTS.tsv, tei-patches/90021.json)",
+          "found": "Foot notes found: (51)-(53) only. 39 word-level patches from letters seen enlarged; NOT a column-by-column collation: the running text of most columns was compared by OCR only (two copies), not read."
+        }
+      ]
+    },
   "90001": {
    "series": "pl",
    "volume": 129,
@@ -67327,6 +67479,68 @@
      "pages": "p440",
      "source": "b54 read whole at 300 dpi in quarter-page crops, corners first",
      "found": "Letter for letter as our Latin."
+    }
+   ]
+  },
+  "11101": {
+   "series": "pl",
+   "volume": 177,
+   "scan": "raw/scans/pl177/patrologiaecurs105unkngoog.pdf (a54, 1854); second raw/scans/pl177/patrologiaecurs28unkngoog.pdf (g79, 1879)",
+   "page_map": "a54: PDF page = (odd column + K)/2, K=11 for 191-193, 195/197 repeated (PDF 103-104 earlier, 105-106 later, K=15), K=15 for 199-277, 279/281 repeated (PDF 147-148 earlier, 149-150 later, K=19), K=19 for 283-285; g79: K=11 throughout; corners read at every shift (translate/victorine-d0/PAGE-MAP.tsv)",
+   "reads": [
+    {
+     "from": "0191",
+     "to": "0192D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p101",
+     "source": "a54 (patrologiaecurs105unkngoog) read enlarged, corner numbers checked first via header-strip montage",
+     "found": "Whole sheet seen: title page and PROLOGUS; the title (EXCERPTIONUM ALLEGORICARUM LIBRI XXIV + Garzoni line) is missing from our TEI (patched)."
+    },
+    {
+     "from": "0193A",
+     "to": "0194D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p102",
+     "source": "a54 (patrologiaecurs105unkngoog) read enlarged, corner numbers checked first via header-strip montage",
+     "found": "Whole sheet seen; PARS PRIMA/LIBER PRIMUS heads as ours; foot note (5) recovered."
+    },
+    {
+     "from": "0195A",
+     "to": "0196D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p105",
+     "source": "a54 (patrologiaecurs105unkngoog) read enlarged, corner numbers checked first via header-strip montage",
+     "found": "Whole sheet seen (later of two copies, p103 earlier); inveniendam patched; notes (6)-(10) recovered."
+    },
+    {
+     "from": "0197A",
+     "to": "0198D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p106",
+     "source": "a54 (patrologiaecurs105unkngoog) read enlarged, corner numbers checked first via header-strip montage",
+     "found": "Whole sheet seen (later of two copies, p104 earlier); notes (11)-(14) recovered."
+    },
+    {
+     "from": "0201A",
+     "to": "0202D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p108",
+     "source": "a54 (patrologiaecurs105unkngoog) read enlarged, corner numbers checked first via header-strip montage",
+     "found": "Whole sheet seen; notes 21-24 recovered."
+    },
+    {
+     "from": "0203A",
+     "to": "0204D",
+     "depth": "read",
+     "date": "2026-12-26",
+     "pages": "p109",
+     "source": "a54 (patrologiaecurs105unkngoog) read enlarged, corner numbers checked first via header-strip montage",
+     "found": "Whole sheet seen; notes (24*),(25), the LIBER SECUNDUS head; Mercurius and 'omnia' patched."
     }
    ]
   }

@@ -1,0 +1,381 @@
+chunk	column	our_word	g135_ocr	g37_ocr	type	context	verdict
+0022	0698A	duae	duz	dux	both-copies-differ(readings differ)	David in Hebron, et duae uxores ejus. Sed et	OK: read on the plate as ours (print agrees)
+0022	0698B	Judaei	Juda	Juda	both-copies-differ(same reading)	Non est ibi distinctio Judaei et Graeci (Rom. X)	OK: read on the plate as ours (print agrees)
+0022	0698B	(Rom.	(tom	(Atom	both-copies-differ(readings differ)	distinctio Judaei et Graeci (Rom. X) Fuit numerus dierum	OK: read on the plate as ours (print agrees)
+0022	0698C	vitae	viti»	=	one-copy-differs(ours a word)	per omne tempus hujus vitae (quod septenario dierum numero	OK: read on the plate as ours (print agrees) | same column, see: conjugium PLATE
+0022	0698C	compellar	=	=	nonword(both OCR agree)	noli me sequi, ne compellar confodere te in terram.	OK: read on the plate as ours (print agrees) | same column, see: conjugium PLATE
+0022	0699A	commotae	commoti	commotze	both-copies-differ(readings differ)	autem protinus occumbit, quia commotae mentes dum et parci	OK: read on the plate as ours (print agrees)
+0022	0699A	tranquilitate	tranquillitate	tranquillitate	both-copies-differ(same reading)	ratione in intimis sub tranquilitate tanguntur, ab eo, quo	OK: read on the plate as ours (print agrees)
+0022	0699A	domum	donum	=	one-copy-differs(ours a word)	De longa concertatione inter domum David et domum Saul.	OK: read on the plate as ours (print agrees)
+0022	0699B	nudiusterius	=	=	nonword(both OCR agree)	dicens: Tam heri quam nudiusterius quaerebatis David ut regnaret	"PLATE: print has ""nudiusterius"" (ours same); Vulgate nudiustertius. Both same fault."
+0022	0699C	cum	(absent)	(absent)	tei-extra-word(absent in both)	et relicto errore confusionis cum auctore suo diabolo, ad	"VARIANT: ours ""relicto errore confusionis cum auctore suo diabolo""; print ""confusio-|nis auctore suo diabolo"": NO cum (line-end read at 3x). Both construe (ablative absolute without cum: error born of confusion, with the devil its author; with cum: leaving the error together with its author). Fits the sense either way; Isboseth/Abner context. Translator decides."
+0022	0700A	deputasset:	=	=	nonword(both OCR agree)	mentis aditum mollem custodiam deputasset: fortis namque, vigilque sensus,	OK: read on the plate as ours (print agrees)
+0022	0700A	vigilque	=	=	nonword(both OCR agree)	custodiam deputasset: fortis namque, vigilque sensus, praeponi cordis foribus	OK: read on the plate as ours (print agrees)
+0022	0700A	nec	nee	=	negative	cordis foribus debet, quem nec negligentiae somnus opprimat, nec	OK: read on the plate as ours (print agrees)
+0022	0700B	subintrantia	=	=	nonword(both OCR agree)	virtutes se agere existimat, subintrantia vitia nescientem necant. Tota	OK: read on the plate as ours (print agrees)
+0022	0700B	aditus	=	aditis	one-copy-differs(ours a word)	ergo virtute muniendus est aditus mentis, ne eam hostes	OK: read on the plate as ours (print agrees)
+0022	0700B	ne	nc	nc	negative	muniendus est aditus mentis, ne eam hostes penetrent foramine	OK: read on the plate as ours (print agrees)
+0022	0700B	ejicientem,	=	=	nonword(both OCR agree)	potestates de fidelium cordibus ejicientem, et ibidem manentem. Jebusaeus	OK: read on the plate as ours (print agrees)
+0023	0700D	filia	fila	=	one-copy-differs(ours a word)	humilitate David. Egressa Michol filia Saul in occursum David,	OK: read on the plate as ours (print agrees)
+0023	0700D	discooperiens	=	=	nonword(both OCR agree)	est hodie rex Israel, discooperiens se ante ancillas servorum	OK: read on the plate as ours (print agrees)
+0023	0701B	discooperiens	=	=	nonword(both OCR agree)	fuit hodie rex Israel discooperiens se ante ancillas servorum	OK: read on the plate as ours (print agrees)
+0023	0701C	favillamque	=	=	nonword(both OCR agree)	se esse nisi pulverem favillamque perpendunt. Sed tamen coram	OK: read on the plate as ours (print agrees)
+0023	0701C	perpendunt.	=	=	nonword(both OCR agree)	esse nisi pulverem favillamque perpendunt. Sed tamen coram hominibus	OK: read on the plate as ours (print agrees)
+0023	0701C	palliantur.	=	=	nonword(both OCR agree)	quasi rigida exterius venustate palliantur. Et sunt nonnulli qui	OK: read on the plate as ours (print agrees)
+0023	0701C	intumescunt,	=	=	nonword(both OCR agree)	ipso merito ostensae vilitatis intumescunt, et tanto magis in	OK: read on the plate as ours (print agrees)
+0023	0701D	rasitque	=	=	nonword(both OCR agree)	Tulit Hanon servos David, rasitque dimidiam partem barbae eorum,	OK: read on the plate as ours (print agrees)
+0023	0702A	angustiare	=	=	nonword(both OCR agree)	constituti, qui comprimere vel angustiare homines desiderat. Radit ergo	OK: read on the plate as ours (print agrees)
+0023	0702A	corrumpendo	=	=	nonword(both OCR agree)	praedicatorum sermonem, vel actionem corrumpendo maculat, praecidit tunicas usque	OK: read on the plate as ours (print agrees)
+0023	0702A	inguen,	=	=	nonword(both OCR agree)	praecidit tunicas usque ad inguen, cum turpia facta quae	OK: read on the plate as ours (print agrees)
+0023	0702B	suae	sus	suene	both-copies-differ(readings differ)	Jericho, donec crescant barbae suae ne sint opprobrium et	OK: read on the plate as ours (print agrees)
+0023	0702B	nec	=	neo	negative	congregato, suorum injuriam vindicat; nec solum adversarios suos nunc	OK: read on the plate as ours (print agrees)
+0023	0702C	dimicasset	=	=	nonword(both OCR agree)	meo ascribatur victoria. Cumque dimicasset contra eam David, cepit	OK: read on the plate as ours (print agrees)
+0023	0702D	quae	=	qui	one-copy-differs(ours a word)	est civitas regni Ammon, quae nunc Philadelphia vocatur, et	OK: read on the plate as ours (print agrees)
+0024	0703B	superbiens,	=	=	nonword(both OCR agree)	ipse scilicet sua voluntate superbiens, a culpa alienus non	OK: read on the plate as ours (print agrees)
+0024	0703B	Neque	(absent)	(absent)	negative	temere vitam judicare regentium. Neque enim frustra per semetipsum	OK: read on the plate as ours (print agrees)
+0024	0704A	superbiae	super-	superbire	both-copies-differ(readings differ)	reprehendat. Contra hunc tumorem superbiae subditorum mens a custodia	OK: read on the plate as ours (print agrees)
+0024	0704B	obseurat,	=	=	nonword(both OCR agree)	oculos ipsa nebula elationis obseurat, et nonnunquam is, qui	"PLATE: print sets ""obseurat"" (e for c; 3x zoom, letter has the cross-bar of e) both ours and print the same non-word; read obscurat."
+0024	0704B	quae	qui	=	one-copy-differs(ours a word)	pro eo quod illa, quae judicaverat, perpetrat, saltem quia	OK: read on the plate as ours (print agrees) | same column, see: obseurat PLATE
+0024	0704B	sapientiae	sapienti:	sapientice	both-copies-differ(readings differ)	eorum corda existimatione singularis sapientiae locus superior extollat, ita	OK: read on the plate as ours (print agrees) | same column, see: obseurat PLATE
+0024	0704D	currilium,	=	=	nonword(both OCR agree)	quadraginta millia praesepio equorum currilium, et duodecim millia equestrium,	OK: read on the plate as ours (print agrees)
+0024	0704D	equestrium,	=	=	nonword(both OCR agree)	currilium, et duodecim millia equestrium, etc. Equi Salomonis, praedicatores	OK: read on the plate as ours (print agrees)
+0024	0705A	sapientiae	=	sapientia	one-copy-differs(ours a word)	Christo sunt omnes thesauri sapientiae et scientiae absconditi (Coloss.	OK: read on the plate as ours (print agrees)
+0024	0705A	multiformiter	=	=	nonword(both OCR agree)	et rerum cunctarum rationes multiformiter nobis exposuit. Duodecim praefecti	OK: read on the plate as ours (print agrees)
+0024	0705C	Reg.	leg.	lieg.	both-copies-differ(readings differ)	domo Domini ponerentur (III Reg. V) quia conversa gentilitas	OK: read on the plate as ours (print agrees)
+0024	0705D	superbiae	superbis	superbia	both-copies-differ(readings differ)	securi increpationis de monte superbiae ejectos et humiliatos, quia	OK: read on the plate as ours (print agrees)
+0024	0705D	gratiae.	gratis.	=	one-copy-differs(ours a word)	quibus exspectat dona coelestis gratiae. Misit autem Salomoni Hiram	OK: read on the plate as ours (print agrees)
+0024	0706B	reformamur,	=	=	nonword(both OCR agree)	per tribulationes ad justitiam reformamur, in patria coelesti secundum	OK: read on the plate as ours (print agrees)
+0024	0706B	remuneramur.	=	=	nonword(both OCR agree)	secundum merita tranquille praemiis remuneramur. CAP. IV. De libertate	OK: read on the plate as ours (print agrees)
+0025	0706C	dimicent,	=	=	nonword(both OCR agree)	fidei et gladio spiritus dimicent, et ministros suos fieri,	OK: read on the plate as ours (print agrees)
+0025	0706D	habebat	habeat	habent	both-copies-differ(readings differ)	fulvo auro nimis: qui habebat sex gradus; et summitas	"VARIANT: ours ""qui habebat sex gradus"" (Vulgate 3 Reg 10:19); print ""qui habeat sex gradus"" (italic, 3x, clear). Both construe; Vulgate and the narrative past favour ours."
+0025	0706D	leonculi	=	=	nonword(both OCR agree)	manus singulas, et duodecim leonculi stantes super gradus hinc	OK: read on the plate as ours (print agrees) | same column, see: habebat VARIANT
+0025	0707A	suae,	=	sus,	one-copy-differs(ours a word)	et temperanter miscetur feminae suae, et conjuge gravida non	OK: read on the plate as ours (print agrees)
+0025	0707B	deputaverunt.	=	=	nonword(both OCR agree)	non sibi, sed Deo deputaverunt. Unde: Non nobis Domine,	OK: read on the plate as ours (print agrees) | same column, see: solatia PLATE; potest. VARIANT
+0025	0707B	leonculos	=	=	nonword(both OCR agree)	gloriam (Psal. CXIII) Per leonculos praedicatorum ordo signatur, apostolicam	OK: read on the plate as ours (print agrees) | same column, see: solatia PLATE; potest. VARIANT
+0025	0707B	divinae	+p	+p	plate-has-words-TEI-lacks	sedile, significant solatia divinae gratiae, quae Ecclesiam ad	OK: read on the plate as ours (print agrees) | same column, see: solatia PLATE; potest. VARIANT
+0025	0707D	iniquis	+p	+p	plate-has-words-TEI-lacks	desideriis mancipati, laudibus iniquis et adulationibus gravant. Quibus	OK: read on the plate as ours (print agrees) | same column, see: est VARIANT
+0025	0708B	Quicunque	Quicumque	Quicumque	both-copies-differ(same reading)	ejus aeternis cruciatibus damnat. Quicunque ergo usque in finem	VARIANT: print Quicumque (m); ours Quicunque; same word, orthographic.
+0025	0708B	demetuntur,	=	=	nonword(both OCR agree)	operibus perseverat, posteriora illius demetuntur, quia de terra viventium	OK: read on the plate as ours (print agrees) | same column, see: Quicunque VARIANT
+0025	0708B	succidetur.	=	=	nonword(both OCR agree)	quia de terra viventium succidetur. CAP. IX. De reaedeficatione	OK: read on the plate as ours (print agrees) | same column, see: Quicunque VARIANT
+0025	0708C	anathematizaverat	=	=	nonword(both OCR agree)	donaverat et quas prius anathematizaverat diaboli pompas, luxuriose repetit.	OK: read on the plate as ours (print agrees)
+0025	0708D	gustavit.	grstavit.	gestavit.	both-copies-differ(readings differ)	de torrente mortalitatis nostrae gustavit. Corvi pascebant Eliam deferentes	"PLATE: print ""gaestavit"" (ae for u, line end of ""mortalitatis nostrae gaestavit""); ours gustavit construes."
+0025	0708D	vitae,	vit»,	vitm,	both-copies-differ(readings differ)	quia consummato cursu praesentis vitae, absorpta erit mors in	OK: read on the plate as ours (print agrees) | same column, see: siccatus PLATE; gustavit PLATE
+0025	0709A	quae	qua	quie	both-copies-differ(readings differ)	Sareptana sanctam designat Ecclesiam, quae quasi vidua erat, quandiu	OK: read on the plate as ours (print agrees)
+0025	0709B	reficit.	+p	+p	plate-has-words-TEI-lacks	et bonis operibus reficit. Tres anni famis significant	OK: read on the plate as ours (print agrees)
+0026	0709C	producendo	=	=	nonword(both OCR agree)	et humiliato spiritu, flumina producendo lacrymarum, pro timore gehennae	OK: read on the plate as ours (print agrees)
+0026	0709D	desideratione	=	=	nonword(both OCR agree)	pro timore gehennae et desideratione vitae aeternae. Ibi etiam	OK: read on the plate as ours (print agrees) | same column, see: subter VARIANT
+0026	0709D	subter	super	super	both-copies-differ(same reading)	membra bovem, et posuit subter ligna, cum omnes actus	"VARIANT: ours ""posuit subter ligna""; print ""posuit super ligna"" (both copies, read at 1x clear; Vulgate 3 Reg 18:33 ""posuit super ligna""). Both construe; print and Vulgate agree against ours; translator to prefer super."
+0026	0709D	fossae	=	fossa	one-copy-differs(ours a word)	non prius cessare, quam fossae aquaeductus repleantur, id est	OK: read on the plate as ours (print agrees) | same column, see: subter VARIANT
+0027	0710C	inimicatur.	=	=	nonword(both OCR agree)	persequitur et ejus actibus inimicatur. Cujus minis Elias, id	OK: read on the plate as ours (print agrees) | same column, see: manu PLATE; Jezabel VARIANT
+0027	0710D	claruerat:	=	=	nonword(both OCR agree)	multis bonis operibus prius claruerat: prophetas enim delevit Baal,	OK: read on the plate as ours (print agrees)
+0027	0710D	incolitur.	=	=	nonword(both OCR agree)	deseritur, et a paucis incolitur. Dimisit autem Elias puerum,	OK: read on the plate as ours (print agrees)
+0027	0711A	nec	=	nece	negative	nec bibendo, nec loquendo, nec aliis actibus suis quidquam	OK: read on the plate as ours (print agrees)
+0027	0711A	asperitatis	=	=	nonword(both OCR agree)	ordinis, sicut juniperus, quosdam asperitatis aculeos habere, qui videlicet	OK: read on the plate as ours (print agrees)
+0027	0711C	perambulante	=	=	nonword(both OCR agree)	per diem, a negotio perambulante in tenebris, ab incursu	OK: read on the plate as ours (print agrees)
+0027	0711D	perambulans	=	=	nonword(both OCR agree)	gravis et occulta negotium perambulans in tenebris est. Tentatio	OK: read on the plate as ours (print agrees)
+0027	0712A	excitator	=	=	nonword(both OCR agree)	Angelus autem custos et excitator Eliae, est praelatus custos	OK: read on the plate as ours (print agrees) | same column, see: subjectae PLATE
+0027	0712A	exhortator	=	=	nonword(both OCR agree)	est praelatus custos et exhortator fidelis animae sibi subjectae.	OK: read on the plate as ours (print agrees) | same column, see: subjectae PLATE
+0027	0712A	potat;	=	=	nonword(both OCR agree)	statim excitat, pascit et potat; dum eum ad meliora	OK: read on the plate as ours (print agrees) | same column, see: subjectae PLATE
+0027	0712A	quae	quie	qua	both-copies-differ(readings differ)	per pastum, et faciliora quae figurantur per potum docet.	OK: read on the plate as ours (print agrees) | same column, see: subjectae PLATE
+0027	0712B	palliatum	=	=	nonword(both OCR agree)	humanis solummodo habitum religionis palliatum exhibere; stude per virtutes	OK: read on the plate as ours (print agrees) | same column, see: comedit et bibit PLATE; admonitionem PLATE
+0027	0712D	aurae	aura	aura	both-copies-differ(same reading)	et post ignem sibilus aurae tenuis (III Reg. XIX)	OK: read on the plate as ours (print agrees)
+0027	0713A	aurae	=	auri	one-copy-differs(ours a word)	in ostio speluncae. Post aurae tenuis sibilum vultum suum	OK: read on the plate as ours (print agrees) | same column, see: in circumscriptae VARIANT
+0027	0713B	captamus.	=	=	nonword(both OCR agree)	aliquid de libertatis aura captamus. In ingressu ergo speluncae	OK: read on the plate as ours (print agrees)
+0028	0713C	prophetae	prophetee	prophetie	both-copies-differ(readings differ)	(I Reg. XIX) Tanto prophetae quid difficile fuit agnoscere,	OK: read on the plate as ours (print agrees)
+0028	0713C	facta	faeta	=	one-copy-differs(ours a word)	ea quae ipse fecit facta foris et ab aliis	OK: read on the plate as ours (print agrees)
+0028	0713C	superbiae	=	superbis	one-copy-differs(ours a word)	singularitate intus erumpere nititur, superbiae tumorem premit. Hinc est	OK: read on the plate as ours (print agrees)
+0028	0713D	abdicaret.	=	=	nonword(both OCR agree)	quae de singularitate surgebat, abdicaret. CAP. XVII. De eo	OK: read on the plate as ours (print agrees)
+0028	0713D	arantibus	=	=	nonword(both OCR agree)	ipse in duodecim jugis arantibus unus erat. Cumque venisset	OK: read on the plate as ours (print agrees)
+0028	0714B	militiae	militis	=	one-copy-differs(ours a word)	charitate conservant, hi apti militiae summi regis esse comprobantur;	OK: read on the plate as ours (print agrees) | same column, see: Benadab PLATE; dixit PLATE; sumni PLATE
+0028	0714C	superbiae	=	superbire	one-copy-differs(ours a word)	sublimes sunt: in equo superbiae suae confidens, cum equitibus	OK: read on the plate as ours (print agrees)
+0028	0714C	Syriae:	Syriz	Syria:	both-copies-differ(readings differ)	est a servis regis Syriae: Dii montium, sunt dii	OK: read on the plate as ours (print agrees)
+0028	0714D	Eliae.	Elia.	Eliz.	both-copies-differ(readings differ)	De Eliseo, et pallio Eliae. Stetit Eliseus super ripam	OK: read on the plate as ours (print agrees)
+0028	0715A	dirupit,	=	=	nonword(both OCR agree)	per quam lethi fluvium dirupit, nobisque transitum ad vitam	OK: read on the plate as ours (print agrees)
+0028	0715A	vitae	viue	=	one-copy-differs(ours a word)	Christi, per quam praesentis vitae fluctus transire satagit. Sed,	OK: read on the plate as ours (print agrees)
+0028	0715A	nisi	fisi	=	negative	aquas divisit, ita Ecclesia nisi per invocationem nominis Christi,	OK: read on the plate as ours (print agrees)
+0028	0715B	illudebant	=	=	nonword(both OCR agree)	sunt de civitate, et illudebant ei dicentes: Ascende calve,	OK: read on the plate as ours (print agrees)
+0028	0715B	laceraverunt	=	=	nonword(both OCR agree)	ursi de saltu, et laceraverunt ex eis quadraginta duos	OK: read on the plate as ours (print agrees)
+0028	0715C	Haec	Hac	H«c	both-copies-differ(readings differ)	hujus fossas et fossas. Haec enim dicit Dominus: Non	OK: read on the plate as ours (print agrees) | same column, see: ad quos PLATE
+0028	0715D	vestrae	vestra	vestra	both-copies-differ(same reading)	bibetis vos, et familiae vestrae et jumenta vestra. Fossas	OK: read on the plate as ours (print agrees)
+0028	0715D	investigatoribus	=	=	nonword(both OCR agree)	solatio, sapientiam confert suis investigatoribus potentia divina, unde Joannes	OK: read on the plate as ours (print agrees)
+0028	0716A	succidetis:	=	=	nonword(both OCR agree)	praedicatores subvertuntur. Lignum fructiferum succidetis: lignum scilicet quod non	OK: read on the plate as ours (print agrees)
+0029	0716B	quae	quz	qu:	both-copies-differ(readings differ)	CAP. XXIII. De muliere, quae clamavit ad Eliseum. Mulier	OK: read on the plate as ours (print agrees)
+0029	0716B	ungar.	=	=	nonword(both OCR agree)	nisi parum olei quo ungar. Cui ait: Vade, et	OK: read on the plate as ours (print agrees)
+0029	0716B	haec,	hac:	=	one-copy-differs(ours a word)	inde in omnia vasa haec, et cum plena fuerint,	OK: read on the plate as ours (print agrees)
+0029	0716C	vacuae	vacuse	vacui	both-copies-differ(readings differ)	de amore Trinitatis multorum vacuae mentes hauriunt, exuberante gratia	OK: read on the plate as ours (print agrees) | same column, see: peccati PLATE
+0029	0716C	jam	etjam	etjam	both-copies-differ(same reading)	ad summum replentur; et jam nunc multorum corda, quae	OK: read on the plate as ours (print agrees) | same column, see: peccati PLATE
+0029	0717A	Eliseus	=	Elie	one-copy-differs(ours a word)	diaboli sanguine suo redemit. Eliseus saepe venit ad Sunamitidem	OK: read on the plate as ours (print agrees)
+0029	0717A	comminando;	=	=	nonword(both OCR agree)	per prosperitatem; venit mala comminando; venit bona promittendo; venit	OK: read on the plate as ours (print agrees)
+0029	0717A	hospitatus	=	=	nonword(both OCR agree)	animam spiritualiter, eam visitando, hospitatus apud eam, illam certificando;	OK: read on the plate as ours (print agrees)
+0029	0717A	certificando;	=	=	nonword(both OCR agree)	hospitatus apud eam, illam certificando; aliquando transit, illi gratiam	OK: read on the plate as ours (print agrees)
+0029	0717B	nimis	=	nimia	one-copy-differs(ours a word)	mens, quae de se nimis sublimia sentit; sed iterum	OK: read on the plate as ours (print agrees)
+0029	0717B	gratiam,	gratam,	graime	both-copies-differ(readings differ)	naturam vel collatis per gratiam, animae debet praeesse, consulere,	OK: read on the plate as ours (print agrees)
+0029	0717B	nisi	+qui	+qui	plate-has-words-TEI-lacks	est, et nemo, nisi per illum, sanctus est.	PATCH: print has 'nemo, nisi qui per illum'; ours lacks qui (line the print has and ours lacks)
+0029	0717C	Paulus	=	Paule	one-copy-differs(ours a word)	coenaculum istud huic Eliseo Paulus qui de se, sibique	OK: read on the plate as ours (print agrees) | same column, see: Coenaculum PLATE
+0029	0717D	aliis	alis	alis	both-copies-differ(same reading)	audiendo vel legendo didicit, aliis per doctrinam tribuat bonum	"PLATE: print ""didicit, alis per doctrinam tribuat"" (i dropped, 1x); ours aliis construes."
+0029	0717D	sphaerulam	=	=	nonword(both OCR agree)	per circuitum, et super sphaerulam acumen, cui imponitur luminare.	OK: read on the plate as ours (print agrees) | same column, see: aliis PLATE
+0029	0718A	distantiae.	distantis.	=	nonword(a copy reads a word)	formae, unius inter se distantiae. Significat ergo fidem sanctae	OK: read on the plate as ours (print agrees)
+0029	0718A	sanae	sans	sanse	both-copies-differ(readings differ)	sibi circumfertur. Superius acumen sanae rationis significat subtilitatem; luminare	OK: read on the plate as ours (print agrees)
+0029	0718B	sphaerulam,	=	=	nonword(both OCR agree)	et erectionem bonae intentionis; sphaerulam, per circumspectionem mentis; acumen,	OK: read on the plate as ours (print agrees) | same column, see: circumspectionem PLATE; Christo PLATE
+0029	0718B	quae	quie	qui	both-copies-differ(readings differ)	acumen, per subtilitatem rationis, quae debet semper luminari inesse,	OK: read on the plate as ours (print agrees) | same column, see: circumspectionem PLATE; Christo PLATE
+0029	0718C	Dominum	Domino	Domino	both-copies-differ(same reading)	Ecclesia humiliter in patribus Dominum oravit pro redemptione humani	"VARIANT: ours ""in patribus Dominum oravit""; print ""Domino oravit"" (both copies, 1x). Both construe (orare + acc. or dat.); sense same."
+0029	0718C	quasi	(absent)	(absent)	tei-extra-word(absent in both)	per Moysem legem dedit, quasi per puerum virgam misit;	"VARIANT: ours ""dum per Moysem legem dedit, quasi per puerum virgam misit""; print ""legem dedit per puerum virgam misit"" with NO quasi (1x). Both construe; print is plainer, ours adds an interpretive quasi."
+0029	0718D	filii	Alii	Alii	both-copies-differ(same reading)	valida in terra, et filii prophetarum habitabant coram Eliseo.	OK: read on the plate as ours (print agrees)
+0029	0718D	coque	=	=	nonword(both OCR agree)	Pone ollam grandem, et coque pulmentum filiis prophetarum. Et	OK: read on the plate as ours (print agrees)
+0029	0718D	invenitque	=	=	nonword(both OCR agree)	ut colligeret herbas agrestes invenitque quasi vitem silvestrem, et	OK: read on the plate as ours (print agrees)
+0029	0718D	colocynthidas:	=	=	nonword(both OCR agree)	et collegit ex ea colocynthidas: et implevit pallium suum,	OK: read on the plate as ours (print agrees)
+0029	0719A	colocynthidas,	=	=	nonword(both OCR agree)	Collegit autem in ollam colocynthidas, id est agrestes concurbitas,	OK: read on the plate as ours (print agrees) | same column, see: coquens PLATE
+0029	0719A	intermiscet	=	=	nonword(both OCR agree)	mortiferum de philosophis sumens intermiscet evangelicae veritati. Et in	OK: read on the plate as ours (print agrees) | same column, see: coquens PLATE
+0029	0719A	intromittitur,	=	=	nonword(both OCR agree)	spiritualis in tale condimentum intromittitur, ut exclusa multitudine amaritudinis	OK: read on the plate as ours (print agrees) | same column, see: coquens PLATE
+0029	0719A	saluber.	=	=	nonword(both OCR agree)	multitudine amaritudinis pastus fiat saluber. CAP. XXVII. De eo	OK: read on the plate as ours (print agrees) | same column, see: coquens PLATE
+0030	0719B	ternarium	=	marium	one-copy-differs(ours a word)	de Baalsalisa est, quia ternarium in confessione Trinitatis servat,	OK: read on the plate as ours (print agrees)
+0030	0719C	quae	qua	qua	both-copies-differ(same reading)	de terra Israel puellam, quae erat in obsequio uxoris	OK: read on the plate as ours (print agrees)
+0030	0719C	vagabantur.	=	=	nonword(both OCR agree)	gentiles per totam terram vagabantur. Hi de terra Israel	OK: read on the plate as ours (print agrees)
+0030	0719D	Judaeam,	Judam,	Jud:ieam,	both-copies-differ(readings differ)	praevidens, legationem mittit in Judaeam, ut per apostolicam doctrinam	OK: read on the plate as ours (print agrees)
+0030	0720A	scindebant	=	=	nonword(both OCR agree)	convenire, quasi blasphemiam existimantes, scindebant vestimenta, sicut in Evangelio	OK: read on the plate as ours (print agrees) | same column, see: existimantes, VARIANT
+0030	0720B	quae	qua	=	one-copy-differs(ours a word)	homo non percipit ea, quae sunt spiritus Dei (I	OK: read on the plate as ours (print agrees) | same column, see: participationi VARIANT
+0030	0720B	loco	(absent)	(absent)	tei-extra-word(absent in both)	non est (Act. X) loco septies restituta caro est	PATCH: print tota (2.2x); ours loco
+0030	0720B	participationi	participatione	participatione	both-copies-differ(same reading)	baptizatos oportet Dominici corporis participationi confirmari. CAP. XXIX. De	"VARIANT: print ""corporis participatione confirmari"" (ablative, 1x, ends -one); ours participationi (dative). Ablative of means fits ""confirmari"" and the sense better; recommend the print."
+0030	0720C	desilivit	=	=	nonword(both OCR agree)	illum currentem ad se, desilivit in occursum ejus de	OK: read on the plate as ours (print agrees)
+0030	0720C	Samariae.	Samaria.	=	one-copy-differs(ours a word)	De obsidione, et fame Samariae. Congregavit Benadad rex Syriae	OK: read on the plate as ours (print agrees)
+0030	0720D	obsidebat	obtinebat	obtinebat.	both-copies-differ(same reading)	suum, et ascendit, et obsidebat Samariam. Facta est fames	OK: read on the plate as ours (print agrees)
+0030	0721A	Samariae,	Samarite,	=	one-copy-differs(ours a word)	fide catholica, in porta Samariae, id est praedicatione apostolica	OK: read on the plate as ours (print agrees) | same column, see: futuro VARIANT
+0030	0721A	futuro	(absent)	(absent)	tei-extra-word(absent in both)	cras, id est tempore futuro tranquillitatem, ut praedicatio perfecte	"VARIANT: ours ""id est tempore futuro tranquillitatem""; print ""id est tempore tranquillitatem"" without futuro (1x, line ""dabit Dominus cras, id est tempore tranquillita-|tem""). Both construe; the print's tempore alone reads ""in due time""."
+0030	0721A	transfugiamus	=	=	nonword(both OCR agree)	dixerunt ad invicem: Venite transfugiamus ad castra Syriae. Fecerat	OK: read on the plate as ours (print agrees) | same column, see: futuro VARIANT
+0030	0721B	fuerant,	=	ierant	one-copy-differs(ours a word)	his, qui cum illo fuerant, lugentibus. Leprosi in castra	OK: read on the plate as ours (print agrees)
+0030	0721C	Dixit	Dirit	it	both-copies-differ(readings differ)	CAP. XXXI. De Jehu. Dixit puer Elisei ad Jehu:	OK: read on the plate as ours (print agrees) | same column, see: Jezabel VARIANT; Dominus VARIANT
+0030	0721D	sartatecta.	=	=	nonword(both OCR agree)	XXXII. Quomodo Joas instauravit sartatecta. Dixit Joas sacerdotibus: Omnem	OK: read on the plate as ours (print agrees)
+0030	0721D	quae	=	qua	one-copy-differs(ours a word)	Joas sacerdotibus: Omnem pecuniam, quae illata fuerit in templum	OK: read on the plate as ours (print agrees)
+0030	0721D	animae	anima	=	one-copy-differs(ours a word)	quae offertur pro pretio animae et quam sponte et	OK: read on the plate as ours (print agrees)
+0030	0722A	sartatecta	=	=	nonword(both OCR agree)	ordinem suum, et instaurent sartatecta domus, si quid necessarium	OK: read on the plate as ours (print agrees)
+0030	0722A	quae	qua	quz	both-copies-differ(readings differ)	effundebant, et numerabant pecuniam, quae inveniebatur in domo Domini,	OK: read on the plate as ours (print agrees)
+0030	0722B	sartatecta	=	=	nonword(both OCR agree)	Domini parare studebant. Alii sartatecta templi faciebant, quando illa,	OK: read on the plate as ours (print agrees)
+0030	0722B	instauratio	=	=	nonword(both OCR agree)	increpabant, ita ut impleretur instauratio domus Domini in universis,	OK: read on the plate as ours (print agrees)
+0031	0722D	aeternam	:wternam	:ternam	both-copies-differ(readings differ)	fidem, per pietatem, ad aeternam requiem perducere, quod significat	OK: read on the plate as ours (print agrees)
+0031	0722D	haec	hac	=	one-copy-differs(ours a word)	Tu autem, homo Dei, haec fuge: sectare vero justitiam,	OK: read on the plate as ours (print agrees)
+0031	0723A	nisi	(absent)	(absent)	negative	vicibus terram jaculo percutere, nisi Trinitatis fidem carnalibus insinuare?	OK: read on the plate as ours (print agrees)
+0031	0723A	nec	nee	=	negative	numerum exprimuntur) studium impendere, nec non et scientiam spiritualem	OK: read on the plate as ours (print agrees)
+0031	0723D	non	son	=	negative	gratum phase Domino celebremus, non in fermento malitiae et	OK: read on the plate as ours (print agrees) | same column, see: inquinamento PLATE; Domino VARIANT
+0031	0723D	malitiae	malitia	malitia	both-copies-differ(same reading)	celebremus, non in fermento malitiae et nequitiae, sed in	OK: read on the plate as ours (print agrees) | same column, see: inquinamento PLATE; Domino VARIANT
+0031	0723D	nequitiae,	nequitia,	nequitia,	both-copies-differ(same reading)	in fermento malitiae et nequitiae, sed in azymis sinceritatis	OK: read on the plate as ours (print agrees) | same column, see: inquinamento PLATE; Domino VARIANT
+0031	0724A	tam	=	tum	one-copy-differs(ours a word)	populo carnali expetit, ut tam sensu quam eloquio ejus	OK: read on the plate as ours (print agrees) | same column, see: offerretur VARIANT; (IV Reg. XXIII) PLATE
+0031	0724A	quae	qua	qua	both-copies-differ(same reading)	et tulit vasa aurea, quae fecerat rex Salomon in	OK: read on the plate as ours (print agrees) | same column, see: offerretur VARIANT; (IV Reg. XXIII) PLATE
+0031	0724B	inclusores	=	=	nonword(both OCR agree)	fortes, et artifices, et inclusores de Hierusalem in Babylonem	OK: read on the plate as ours (print agrees) | same column, see: obsideret PLATE
+0031	0724D	inclusorem	=	=	nonword(both OCR agree)	Transferunt omnem artificem, et inclusorem de Hierusalem in Babylonem,	OK: read on the plate as ours (print agrees) | same column, see: exercitium PLATE; resistendum PLATE
+0031	0724D	eruptiones	=	=	nonword(both OCR agree)	et civitatem Dei contra eruptiones tentationum munire solebant a	OK: read on the plate as ours (print agrees) | same column, see: exercitium PLATE; resistendum PLATE
+0031	0724D	inclusores	=	=	nonword(both OCR agree)	dispensare compellunt. Quod si inclusores non ostiorum sive murorum,	OK: read on the plate as ours (print agrees) | same column, see: exercitium PLATE; resistendum PLATE
+0031	0725A	inclusorem	=	=	nonword(both OCR agree)	Et quia artificem et inclusorem ab Hierosolymis Babyloniam transmigrari,	OK: read on the plate as ours (print agrees)
+0031	0725A	defodi;	=	=	nonword(both OCR agree)	coelitus acceptum in terra defodi; id est scientiam spiritualem	OK: read on the plate as ours (print agrees)
+0031	0725C	excessionem	=	=	nonword(both OCR agree)	numerus, qui denarium supergreditur, excessionem Decalogi significat. Novenarius autem	OK: read on the plate as ours (print agrees) | same column, see: expendatur VARIANT
+0031	0725C	vallando	=	=	nonword(both OCR agree)	ac vitiorum constructa claudat, vallando civitatem; sicque fames verbi	OK: read on the plate as ours (print agrees) | same column, see: expendatur VARIANT
+0032	0725D	quae	=	qua	one-copy-differs(ours a word)	fugerunt per viam portae, quae est inter duplicem murum	OK: read on the plate as ours (print agrees)
+0032	0726A	eum.	=	cum.	one-copy-differs(ours a word)	dispersi sunt, et reliquerunt eum. Cum enim virtutes hominem	OK: read on the plate as ours (print agrees)
+0032	0726B	opera	opere	opere	both-copies-differ(same reading)	quia saepe sic bona opera interficit, ut se amittere	"VARIANT: print ""quia saepe sic bona opere interficit"" (ablative, 1x, both copies); ours opera (object of interficit) construes and fits. Keep ours; print likely printer's slip."
+0032	0726B	suae	sus	sus	both-copies-differ(same reading)	animus, et tamen carnis suae delectationibus victus, bona quae	OK: read on the plate as ours (print agrees) | same column, see: bona opera VARIANT
+0032	0726B	quae	quie	qui	both-copies-differ(readings differ)	suae delectationibus victus, bona quae gemit amans perdit: ea	OK: read on the plate as ours (print agrees) | same column, see: bona opera VARIANT
+0032	0726B	nec	(absent)	(absent)	negative	quae patitur damna considerat, nec tamen virtutis brachium contra	OK: read on the plate as ours (print agrees) | same column, see: bona opera VARIANT
+0032	0726B	hoc	hoec	=	one-copy-differs(ours a word)	nequitiae perpetratione percutitur, ad hoc quando peccati usu perducitur,	OK: read on the plate as ours (print agrees) | same column, see: bona opera VARIANT
+0032	0726C	regis	(absent)	(absent)	tei-extra-word(absent in both)	Nabuzardan princeps exercitus, servus regis Babylonis in Hierusalem, et	OK: read on the plate as ours (print agrees) | same column, see: (IV Reg. XXV) PLATE
+0032	0726D	veniae	venis	=	one-copy-differs(ours a word)	dissolvit, ne per spem veniae ad divina currant auxilia,	OK: read on the plate as ours (print agrees)
+0032	0727B	Haec	Hac	Hac	both-copies-differ(same reading)	etiam per Scripturam, dicens: Haec dicit Cyrus rex Persarum:	OK: read on the plate as ours (print agrees)
+0032	0727B	Judaea.	Juda.	Juda.	both-copies-differ(same reading)	Hierusalem, quae est in Judaea. Quis est in nobis	OK: read on the plate as ours (print agrees)
+0032	0727B	Judaea,	Judcea,	Jude,	both-copies-differ(readings differ)	Hierusalem, quae est in Judaea, et aedificet domum Domini	OK: read on the plate as ours (print agrees)
+0032	0727D	diligentiumque	=	=	nonword(both OCR agree)	se credentium, et sperantium, diligentiumque habitare consuevit. Unde scriptum	OK: read on the plate as ours (print agrees)
+0032	0727D	eum,	=	cum,	one-copy-differs(ours a word)	et Pater meus diligit eum, et ad eum veniemus,	OK: read on the plate as ours (print agrees)
+0032	0727D	Dei,	=	regis	one-copy-differs(ours a word)	annos liberantur, et domum Dei, et civitatem sanctam reaedificant	OK: read on the plate as ours (print agrees)
+0032	0728A	non	(absent)	(absent)	negative	perpetuae, ubi vermis eorum non morietur, et ignis eorum	OK: read on the plate as ours (print agrees)
+0032	0728A	non	(absent)	(absent)	negative	morietur, et ignis eorum non exstinguetur. Nobis autem liceat	OK: read on the plate as ours (print agrees)
+0032	0728A	Esdrae.	Esdra.	=	one-copy-differs(ours a word)	restauratione templi. In primum Esdrae. In anno primo Cyri	OK: read on the plate as ours (print agrees)
+0032	0728B	quae	qua	qua	both-copies-differ(same reading)	III. De numero vasorum, quae relata sunt de Babylone.	OK: read on the plate as ours (print agrees) | same column, see: eamdam PLATE
+0032	0728B	argenteae	argentea	argentze	both-copies-differ(readings differ)	Phialae aureae triginta. Phialae argenteae mille. Cultri viginti novem.	OK: read on the plate as ours (print agrees) | same column, see: eamdam PLATE
+0032	0728C	quae	qui	quie	both-copies-differ(readings differ)	cogitationis habent, sed ea, quae in corde tenent, pura	OK: read on the plate as ours (print agrees)
+0032	0728C	incidendos	=	=	nonword(both OCR agree)	proferunt lingua. Cultri ad incidendos vel dividendos ratione congrua	OK: read on the plate as ours (print agrees)
+0032	0728C	excedentia	=	=	nonword(both OCR agree)	quae humanae conditionis modum excedentia igni Spiritus sancti tribuenda.	OK: read on the plate as ours (print agrees)
+0032	0728D	revertentium	=	=	nonword(both OCR agree)	CAP. IV. De numero revertentium de Babylone. Numeratus est	OK: read on the plate as ours (print agrees)
+0032	0728D	admoneremur	=	=	nonword(both OCR agree)	redierunt, ut ex eo admoneremur quanta certitudine Dominus summam	OK: read on the plate as ours (print agrees)
+0032	0728D	conscribat,	=	=	nonword(both OCR agree)	suorum in libro vitae conscribat, et velut in alio	OK: read on the plate as ours (print agrees)
+0032	0728D	alio	albo	albo	both-copies-differ(same reading)	conscribat, et velut in alio coeli consignet, quot animas	OK: read on the plate as ours (print agrees)
+0032	0729A	adjuvabantur,	=	=	nonword(both OCR agree)	ascenderunt, etiam animalia quibus adjuvabantur, describuntur, et eorum sicut	OK: read on the plate as ours (print agrees)
+0033	0729C	aedificatione	sedificatione	edifica-	both-copies-differ(readings differ)	(I Esdr. III) In aedificatione templi spiritualis fletus simul	OK: read on the plate as ours (print agrees)
+0033	0729D	resurrexerunt.	=	=	nonword(both OCR agree)	poenitendo a morte animae resurrexerunt. Lugent, quia peccando perierunt.	OK: read on the plate as ours (print agrees)
+0033	0729D	transmigrasse.	=	=	nonword(both OCR agree)	in confusionem praesentis exsilii, transmigrasse. Sed quia crescentibus bonorum	OK: read on the plate as ours (print agrees)
+0033	0729D	Judae	Judz	Juda	both-copies-differ(readings differ)	et Benjamin. Audierunt hostes Judae et Benjamin quia filii	OK: read on the plate as ours (print agrees)
+0033	0730A	abominabantur,	=	=	nonword(both OCR agree)	qui videri Dei cultores abominabantur, pollicentur auxilium operis, ut	OK: read on the plate as ours (print agrees) | same column, see: Ecclesia VARIANT
+0033	0730A	Ecclesia	Ecclesiam	Ecclesiam	both-copies-differ(same reading)	confessionis et laudis [quam Ecclesia per fidem rectam, et	"VARIANT: print ""[quam Ecclesiam per fidem rectam, et operationem dignam offert]"" (2.2x) accusative; ours Ecclesia (nominative subject of offert). Print's reading has no subject for offert; ours fits."
+0033	0730A	dexterae,	dexteree,	dexter,	both-copies-differ(readings differ)	Benjamin id est, filii dexterae, dum eos qui se	OK: read on the plate as ours (print agrees) | same column, see: Ecclesia VARIANT
+0033	0730A	a	+p	+p	plate-has-words-TEI-lacks	se audiunt, separant a fidelibus, qui ad dextram	"VARIANT: print ""[quam Ecclesiam per fidem rectam, et operationem dignam offert]"" (2.2x) accusative; ours Ecclesia (nominative subject of offert). Print's reading has no subject for offert; ours fits."
+0033	0730B	spermologos,	=	=	nonword(both OCR agree)	seminis, a quo Paulus spermologos, id est, seminiverbius agnominatus	OK: read on the plate as ours (print agrees) | same column, see: percepturi VARIANT
+0033	0730B	seminiverbius	=	=	nonword(both OCR agree)	Paulus spermologos, id est, seminiverbius agnominatus est (Act. XVII)	OK: read on the plate as ours (print agrees) | same column, see: percepturi VARIANT
+0033	0730B	agnominatus	=	=	nonword(both OCR agree)	spermologos, id est, seminiverbius agnominatus est (Act. XVII) zizaniam	OK: read on the plate as ours (print agrees) | same column, see: percepturi VARIANT
+0033	0730B	interserant.	=	=	nonword(both OCR agree)	est (Act. XVII) zizaniam interserant. Intraverunt enim terram filiorum	OK: read on the plate as ours (print agrees) | same column, see: percepturi VARIANT
+0033	0730C	Magus	Magnus	Magnus	both-copies-differ(same reading)	fines introeunt, sicut Simon Magus baptismum in Ecclesia non	OK: read on the plate as ours (print agrees)
+0033	0730C	Levitae,	Levita,	Levit,	both-copies-differ(readings differ)	filii Israel sacerdotes, et Levitae, et reliqui filiorum transmigrationis,	OK: read on the plate as ours (print agrees)
+0033	0730D	transmigraverunt.	=	=	nonword(both OCR agree)	promissionis, mente et opere transmigraverunt. Sacerdotes, et Levitae, et	OK: read on the plate as ours (print agrees) | same column, see: promissionis PLATE
+0033	0730D	duces,	duces,et	du^	both-copies-differ(readings differ)	majoribus donis sublimavit, et duces, et praesides trans flumen	OK: read on the plate as ours (print agrees) | same column, see: promissionis PLATE
+0033	0731B	fluctualis	=	=	nonword(both OCR agree)	id est, perturbationem saeculi fluctualis fidei sinceritate transcendit] apostolos,	OK: read on the plate as ours (print agrees) | same column, see: pretiosis PLATE; quia in Ecclesia VARIANT
+0033	0731C	ne	(absent)	(absent)	negative	matres de coetu transmigrationis, ne forte adulti perfidiam sequerentur	OK: read on the plate as ours (print agrees)
+0033	0731D	pervagatur,	=	=	nonword(both OCR agree)	destructae urbis loca lustrando pervagatur, et singula quomodo debeant	OK: read on the plate as ours (print agrees)
+0033	0731D	sordidata	=	=	nonword(both OCR agree)	vitiorum sordibus, et bellis sordidata et dejecta sunt, corrigant,	OK: read on the plate as ours (print agrees)
+0033	0732A	utraeque	utraque	=	one-copy-differs(ours a word)	autem iste, et portae utraeque reaedificantur, quando per solertiam	OK: read on the plate as ours (print agrees)
+0033	0732A	quae	qua	qute	both-copies-differ(readings differ)	vel aedificationibus mystice disserere, quae per se etiam peritus	OK: read on the plate as ours (print agrees)
+0033	0732B	architectos	=	=	nonword(both OCR agree)	hodie, quasi per magnos architectos Ecclesiae, aedificata fides catholica	OK: read on the plate as ours (print agrees) | same column, see: (II Esdr. IV) PLATE
+0034	0732B	verba	+c	+c	plate-has-words-TEI-lacks	est, haec sunt verba eorum, qui se Samaritanos	OK: read on the plate as ours (print agrees) | same column, see: (II Esdr. IV) PLATE
+0034	0732C	(Philip.	(PAilipp.	(Philipp.	both-copies-differ(readings differ)	ventrem suum deum habeant (Philip. III) et aut avaritiam	OK: read on the plate as ours (print agrees)
+0034	0732D	aedificantium.	=	=	nonword(both OCR agree)	CAP. XIV. De cautela aedificantium. Media pars juvenum faciebat	OK: read on the plate as ours (print agrees)
+0034	0732D	imponentium,	=	=	nonword(both OCR agree)	et portantium onera et imponentium, una manu faciebat opus,	OK: read on the plate as ours (print agrees)
+0034	0732D	non	(absent)	(absent)	negative	gladio erat accinctus renes, non	OK: read on the plate as ours (print agrees)
+0034	0733A	accingunt	=	=	nonword(both OCR agree)	stare. Aedificantes enim gladio accingunt renes, cum ii qui	OK: read on the plate as ours (print agrees)
+0034	0733A	venalia,	=	=	nonword(both OCR agree)	Populi terrae, qui important venalia, et ad usum omnia	OK: read on the plate as ours (print agrees)
+0034	0733A	non	(absent)	(absent)	negative	diem Sabbati ut vendant, non accipiemus ab eis in	OK: read on the plate as ours (print agrees)
+0034	0733B	feriandum	=	=	nonword(both OCR agree)	id est a peccato feriandum est; semper vacandum et	OK: read on the plate as ours (print agrees)
+0034	0734B	NONUS.	(absent)	(absent)	tei-extra-word(absent in both)	inter angelica agmina. LIBER NONUS. IN LIBROS ESTHER, TOBIAE,	OK: read on the plate as ours (print agrees)
+0035	0734B	quae	qua	=	one-copy-differs(ours a word)	CAP. I. De mysteriis quae continentur in libro Esther.	OK: read on the plate as ours (print agrees)
+0035	0734D	recidens	=	=	nonword(both OCR agree)	anceps transeat. Sic superbiam recidens auferat, ut non augeat	OK: read on the plate as ours (print agrees)
+0035	0734D	timiditatem;	=	=	nonword(both OCR agree)	auferat, ut non augeat timiditatem; sic otiosis et torpentibus	OK: read on the plate as ours (print agrees)
+0035	0735A	paverat,	=	=	nonword(both OCR agree)	mysteria, quibus ante fideles paverat, abundantiori gratia manifestavit. Tunc	OK: read on the plate as ours (print agrees)
+0035	0735B	quaesitae	qua&sitt?	quaesita	both-copies-differ(readings differ)	(Act. XIII) Repudiata Vasthi, quaesitae sunt puellae speciosae regi,	OK: read on the plate as ours (print agrees)
+0035	0735C	regiae	regir	regis	both-copies-differ(readings differ)	partibus mundi ad societatem regiae dignitatis per praedicatores adducuntur,	OK: read on the plate as ours (print agrees)
+0035	0735D	transtulerat:	=	=	nonword(both OCR agree)	Juda Nabuchodonosor rex Babylonis transtulerat: qui fuit nutritius filiae	OK: read on the plate as ours (print agrees) | same column, see: Nabuchodonosor PLATE; parentem PLATE
+0035	0735D	quae	qua	quz	both-copies-differ(readings differ)	filiae fratris sui Edissae, quae altero nomine Esther vocabatur,	OK: read on the plate as ours (print agrees) | same column, see: Nabuchodonosor PLATE; parentem PLATE
+0035	0735D	quae	=	qui»	one-copy-differs(ours a word)	autem est gentium Ecclesia, quae in abscondito cordis nutriens	OK: read on the plate as ours (print agrees) | same column, see: Nabuchodonosor PLATE; parentem PLATE
+0035	0736A	speciosissimas,	=	=	nonword(both OCR agree)	obsequium suum septem puellas speciosissimas, et Ecclesia fideles animas	OK: read on the plate as ours (print agrees)
+0035	0736B	saluti	salutis	salutis	both-copies-differ(same reading)	Deo culpam antiquam. Curam saluti Esther egit Mardochaeus, et	"VARIANT: print ""Curam salutis Esther egit Mardochaeus, et curam salutis Ecclesiae agit"" (1x, salutis); ours ""Curam saluti Esther egit"". Ours is a dative and construes; print's genitive parallels the next clause. Recommend print (translator decides)."
+0035	0736D	ventum	centum.	=	one-copy-differs(ours a word)	cum, illo praesente, legerentur, ventum est ad eum locum,	OK: read on the plate as ours (print agrees)
+0035	0736D	eum	cum	cum	both-copies-differ(same reading)	legerentur, ventum est ad eum locum, ubi scriptum erat,	OK: read on the plate as ours (print agrees)
+0035	0737A	non	(absent)	(absent)	negative	rex duxit insomnem, quia non dormitabit, neque dormiet qui	OK: read on the plate as ours (print agrees)
+0035	0737B	tuae	tuz	tu	both-copies-differ(readings differ)	equos tuos, et quadrigae tuae salvatio (Habac. III) His	OK: read on the plate as ours (print agrees)
+0035	0737B	Haec	Hzc	Hac	both-copies-differ(readings differ)	suam lugens cooperto capite. Haec mutatio dexterae Excelsi (Psal.	OK: read on the plate as ours (print agrees)
+0035	0737B	dignitatis;	+p	+p	plate-has-words-TEI-lacks	honorantur diademate regiae dignitatis; tanquam membra summi regis	OK: read on the plate as ours (print agrees)
+0035	0737C	caltum	(absent)	saltum	nonword(a copy reads a word)	charmel, et charmel in caltum reputabitur (Isai. XXIX) Sic	PATCH: print saltum (2.2x); caltum is a non-word (Is 29:17 in saltum)
+0035	0737C	Synagogae	Synagoga:	=	one-copy-differs(ours a word)	reputabitur (Isai. XXIX) Sic Synagogae superbia est oppressa, et	OK: read on the plate as ours (print agrees)
+0036	0737D	quae	qua	qua	both-copies-differ(same reading)	CAP. II. De mysteriis quae continentur in libro Tobiae.	OK: read on the plate as ours (print agrees)
+0036	0738A	Annam	Annum	=	one-copy-differs(ours a word)	esset vir, accepit uxorem Annam de tribu sua, et	OK: read on the plate as ours (print agrees)
+0036	0738A	amplificatus	=	=	nonword(both OCR agree)	I) Sic populus Israel amplificatus est in Aegypto, et	OK: read on the plate as ours (print agrees)
+0036	0738A	gignendum.	=	=	nonword(both OCR agree)	cognovit ex genere suo gignendum. Unde scriptum est: Prophetam	OK: read on the plate as ours (print agrees)
+0036	0738C	eum	cum	cum	both-copies-differ(same reading)	intellectum requirunt. Reddent feneratori eum credentes Judaeos in fine	PATCH: print 'Reddent feneratori cum credentes Judaeos'
+0036	0738C	committent,	=	=	nonword(both OCR agree)	et salvandis Christi sacramenta committent, et Scripturae arcana pandent.	OK: read on the plate as ours (print agrees)
+0036	0738C	sepeliebat	=	=	nonword(both OCR agree)	ex filiis Israel, Tobias sepeliebat corpora eorum. At ubi	OK: read on the plate as ours (print agrees)
+0036	0738D	alternationibus	=	=	nonword(both OCR agree)	populo Dei, quibus adhuc alternationibus Ecclesiae statum fluctuare videmus.	OK: read on the plate as ours (print agrees)
+0036	0739A	exsurge	exurge	ezurge	both-copies-differ(readings differ)	Surge qui dormis, et exsurge a mortuis (Ephes. V)	OK: read on the plate as ours (print agrees)
+0036	0739A	mortuis	mortis	mortis	both-copies-differ(same reading)	dormis, et exsurge a mortuis (Ephes. V) Hirundines, propter	OK: read on the plate as ours (print agrees)
+0036	0739A	superbiamque	=	=	nonword(both OCR agree)	propter levem volatum, levitatem superbiamque designant, quarum immunditia eos,	OK: read on the plate as ours (print agrees)
+0036	0739A	divinae	dive	dive	both-copies-differ(same reading)	servitutis jugo laboraret, et divinae legis praecepta male vivendo	OK: read on the plate as ours (print agrees)
+0036	0739A	filia	Alía	=	one-copy-differs(ours a word)	violaret. Contigit ut Sara filia Raguelis in civitate Medorum,	OK: read on the plate as ours (print agrees)
+0036	0739A	vitam	+p	+p	plate-has-words-TEI-lacks	cujus doctores cuncti vitam tantum hujus saeculi (quae	OK: read on the plate as ours (print agrees)
+0036	0739C	Sarae,	Sara,	Sara,	both-copies-differ(same reading)	orationes amborum Tobiae et Sarae, in conspectu gloriae summi	OK: read on the plate as ours (print agrees)
+0036	0739D	quae	quie	qui	both-copies-differ(readings differ)	et Dominus per miracula, quae in carne fecit, populo	OK: read on the plate as ours (print agrees)
+0036	0739D	vitae	vit:	vitz	both-copies-differ(readings differ)	tenebris, sed habebit lumen vitae (Joan. VIII) Promittit angelus	OK: read on the plate as ours (print agrees)
+0036	0739D	suae	sure	sus	both-copies-differ(readings differ)	sunt caecati) quod incarnationis suae sacramenta gentibus aperiat, et	OK: read on the plate as ours (print agrees)
+0036	0740A	inquit,	(absent)	(absent)	tei-extra-word(absent in both)	unde esset. Ego sum, inquit, Azarias, Ananiae magni filius.	OK: read on the plate as ours (print agrees) | same column, see: Tobias vale VARIANT
+0036	0740A	quae	quz	qua	both-copies-differ(readings differ)	(Joan. I) Paratis omnibus, quae erant in via portanda	OK: read on the plate as ours (print agrees) | same column, see: Tobias vale VARIANT
+0036	0740D	piscem	picem	picem	both-copies-differ(same reading)	et tenet ligatum. Tobias piscem exenteravit; et Christus occultam	"PLATE: italic quote: print ""Tobias picem exenteravit"" (1x, picem); ours piscem."
+0036	0740D	assavit;	=	=	nonword(both OCR agree)	quidquid de pisce sumpsit assavit; et Christus electos, quos	OK: read on the plate as ours (print agrees) | same column, see: piscem PLATE
+0036	0740D	non	(absent)	(absent)	negative	Raguelem: Hic ego hodie non manducabo,	OK: read on the plate as ours (print agrees) | same column, see: piscem PLATE
+0036	0741A	exploratione	=	=	nonword(both OCR agree)	non sine timore vel exploratione potuit novae fidei jura	OK: read on the plate as ours (print agrees) | same column, see: dicebant PLATE
+0037	0741B	cassidili	=	=	nonword(both OCR agree)	ad cubiculum protulit de cassidili suo partem jecoris posuitque	OK: read on the plate as ours (print agrees)
+0037	0741C	cohibitum	=	=	nonword(both OCR agree)	in deserto ligavit, quia cohibitum diabolum a fidelibus, qui	OK: read on the plate as ours (print agrees)
+0037	0741C	evenisset	=	=	nonword(both OCR agree)	Timebat enim, ne similiter evenisset ei, quod caeteris aliis	OK: read on the plate as ours (print agrees)
+0037	0741C	parassent	=	=	nonword(both OCR agree)	sunt ad eam. Cumque parassent fossam, reversus Raguel ad	OK: read on the plate as ours (print agrees)
+0037	0742B	substantiae	substantia	substantiz	both-copies-differ(readings differ)	et dimidiam partem omnis substantiae suae, in pueris, in	OK: read on the plate as ours (print agrees)
+0037	0742B	ditandam,	=	=	nonword(both OCR agree)	illustrandam bonorum operum substantiam ditandam, in Judaeorum gentem, ex	OK: read on the plate as ours (print agrees)
+0037	0742C	caudae	cauda	=	one-copy-differs(ours a word)	et quasi blandimento suae caudae gaudebat. Sic gaudent doctores	OK: read on the plate as ours (print agrees)
+0037	0742C	recolligendam	=	=	nonword(both OCR agree)	cum Judaeam a Domino recolligendam intelligunt. Gaudent de praemio	OK: read on the plate as ours (print agrees)
+0037	0742D	exhilaranda	=	=	nonword(both OCR agree)	electis eodem praemio corda exhilaranda praedicant et statim adventuram	OK: read on the plate as ours (print agrees)
+0037	0742D	coepit	capit	capit	both-copies-differ(same reading)	ostendunt. Exsurgens caecus pater coepit offerens pedibus currere. Sic,	OK: read on the plate as ours (print agrees)
+0037	0742D	albugo	=	=	nonword(both OCR agree)	horam sustinuit, et coepit albugo ex oculis ejus quasi	OK: read on the plate as ours (print agrees)
+0037	0743A	ignorantiae	ignoranti	ignorantiwe	both-copies-differ(readings differ)	non est. Et qui ignorantiae conscii, dicunt: Domine Deus,	OK: read on the plate as ours (print agrees)
+0037	0743B	regressurus	=	=	nonword(both OCR agree)	quare venerit, et quo regressurus sit, exponit; Christus eidem	OK: read on the plate as ours (print agrees)
+0037	0743C	repletusque	=	=	nonword(both OCR agree)	praedicare, et flagella timere, repletusque spiritu prophetiae de superna	OK: read on the plate as ours (print agrees)
+0037	0743D	incurvi.	=	=	nonword(both OCR agree)	venerandi, sed peccatorum mole incurvi. Unde Isaias: Puer centum	OK: read on the plate as ours (print agrees)
+0038	0744A	ardescit	=	=	nonword(both OCR agree)	permissioni, et eo magis ardescit ad plurimorum perditorum destructionem,	OK: read on the plate as ours (print agrees)
+0038	0744B	Aethiopiae.	;Ethiopia.	JEthiopie.	both-copies-differ(readings differ)	quousque perveniatur ad montes Aethiopiae. Diabolus per diversas provincias	OK: read on the plate as ours (print agrees)
+0038	0744C	escae	esca	=	one-copy-differs(ours a word)	in os suum, et escae ejus electae (Job. XL)	OK: read on the plate as ours (print agrees)
+0038	0744D	potentiam	potentium	=	one-copy-differs(ours a word)	Apocalypsim, draco virtutem et potentiam suam dabit (Apoc. XIII)	OK: read on the plate as ours (print agrees)
+0038	0745A	facimus	[facinus)	[facinus]	both-copies-differ(same reading)	servitutis nostrae damna patiamur facimus (Judith. III) Mesopotamia interpretatur	OK: read on the plate as ours (print agrees) | same column, see: luctus PLATE; hujus saeculi VARIANT
+0038	0745A	luctus.	(actus.	lactus.	both-copies-differ(readings differ)	intrantes; Cilicia, caetus vel luctus. Principes igitur regionum illarum,	"PLATE: italic gloss: print ""Cilicia, coetus vel lactus"" (2.2x, lactus); ours luctus."
+0038	0745A	hujus	ejus	ejus	both-copies-differ(same reading)	dicitur: Qui vult amicus hujus saeculi esse, inimicus Dei	"VARIANT: italic quote: print ""Qui vult amicus ejus saeculi esse"" (1x, ejus); ours hujus (Vulgate Jac 4:4 hujus saeculi). Keep ours."
+0038	0745B	luentium	=	=	nonword(both OCR agree)	vel luxuriae suae poenas luentium in inferno sociabuntur, ubi	OK: read on the plate as ours (print agrees)
+0038	0745B	sociabuntur,	=	=	nonword(both OCR agree)	poenas luentium in inferno sociabuntur, ubi ad calorem nimium,	OK: read on the plate as ours (print agrees)
+0038	0745B	haec	hac	=	one-copy-differs(ours a word)	(Isa. LXVI) Tunc audientes haec filii Israel, qui habitabant	OK: read on the plate as ours (print agrees)
+0038	0745D	arduitatem	=	=	nonword(both OCR agree)	ascensus montium, id est arduitatem virtutum, et angustum iter	OK: read on the plate as ours (print agrees)
+0038	0745D	constantiae	=	constantis	one-copy-differs(ours a word)	invicem, qui sunt tantae constantiae fideles, qui sibi verbo	OK: read on the plate as ours (print agrees)
+0038	0746A	quae	=	qua	one-copy-differs(ours a word)	sua multa vera praedicant, quae fidei nostrae concordant. Hi	OK: read on the plate as ours (print agrees)
+0038	0746A	nostrae	nostri	=	one-copy-differs(ours a word)	vera praedicant, quae fidei nostrae concordant. Hi contra Ecclesiam	OK: read on the plate as ours (print agrees)
+0038	0746B	cupiunt	capiunt	capiunt	both-copies-differ(same reading)	vadunt per campestria, quia cupiunt tales trahere per illicita	OK: read on the plate as ours (print agrees)
+0038	0746B	quae	qui	quz	both-copies-differ(readings differ)	desideria, in viam latam, quae ducit ad mortem. Contra	OK: read on the plate as ours (print agrees)
+0038	0746B	arduitate	=	=	nonword(both OCR agree)	montanis, id est in arduitate viae, quae ducit ad	OK: read on the plate as ours (print agrees)
+0038	0746C	nec	nee	=	negative	catechumenos suos, nec persecutorem, nec mortem timere docent; quasi	OK: read on the plate as ours (print agrees)
+0038	0746C	confortantes	=	=	nonword(both OCR agree)	et Charmi principum, qui confortantes Achior, preces devotas cum	OK: read on the plate as ours (print agrees)
+0038	0746C	commendaverint,	=	=	nonword(both OCR agree)	suos devotis precibus Domino commendaverint, ut ejus dono habeant,	OK: read on the plate as ours (print agrees)
+0038	0746D	circuiret	=	=	nonword(both OCR agree)	neophyti. Porro, dum Holophernes circuiret per gyrum reperit quod	OK: read on the plate as ours (print agrees)
+0038	0746D	reperit	regerit	gerit	both-copies-differ(readings differ)	Holophernes circuiret per gyrum reperit quod fons, qui influebat,	OK: read on the plate as ours (print agrees)
+0038	0746D	influebat,	=	=	nonword(both OCR agree)	reperit quod fons, qui influebat, aquaeductum illorum a parte	OK: read on the plate as ours (print agrees)
+0038	0747B	Domino	Doii-	Domi-	both-copies-differ(readings differ)	quinque dies exspectamus a Domino misericordiam. Sic quinque sensus	OK: read on the plate as ours (print agrees)
+0039	0747C	obliviosus	=	=	nonword(both OCR agree)	bene Manasses, id est obliviosus vel qui oblitus est,	OK: read on the plate as ours (print agrees)
+0039	0747D	iste	date	=	one-copy-differs(ours a word)	tentatis Dominum? non est iste sermo qui misericordiam provocet;	OK: read on the plate as ours (print agrees)
+0039	0747D	sermo	=	serio	one-copy-differs(ours a word)	Dominum? non est iste sermo qui misericordiam provocet; sed	OK: read on the plate as ours (print agrees)
+0039	0747D	Fili	Filii	Filii	both-copies-differ(same reading)	in oratione dixisse legitur: Fili Dei, sicut vis, et	OK: read on the plate as ours (print agrees)
+0039	0748A	aeterna	«terna	reterna	both-copies-differ(readings differ)	res temporalis in itinere, aeterna desideretur in perventione. Oratorium	OK: read on the plate as ours (print agrees)
+0039	0748B	sive	sine	sine	both-copies-differ(same reading)	celebrabit cum angelis. Fugatio sive peremptio hostium destructionem et	OK: read on the plate as ours (print agrees) | same column, see: famulantur VARIANT
+0039	0748B	peremptio	=	=	nonword(both OCR agree)	cum angelis. Fugatio sive peremptio hostium destructionem et damnationem	OK: read on the plate as ours (print agrees) | same column, see: famulantur VARIANT
+0039	0748B	famulantur	famulatur	famulatur	both-copies-differ(same reading)	fideles adolescentulas figurat quae famulantur Ecclesiae sanctae. Benedictus Dominus,	VARIANT: g37 and g135 both: 'adolescentulas figurat quae famulatur Ecclesiae sanctae' (singular verb after plural antecedent); ours famulantur. Print's slip; ours kept.
+0039	0748D	quae	qux	qua	both-copies-differ(readings differ)	CAP. IV. De mysteriis quae continentur in libro Machabaeorum.	OK: read on the plate as ours (print agrees)
+0039	0748D	terrae	terra	=	one-copy-differs(ours a word)	munitiones et interfecit reges terrae et pertransiit usque ad	OK: read on the plate as ours (print agrees)
+0039	0748D	terrae,	terra,et	terra,et	both-copies-differ(same reading)	pertransiit usque ad fines terrae, et accepit spolia multitudinis	OK: read on the plate as ours (print agrees)
+0039	0749A	haec	hac	hac	both-copies-differ(same reading)	Et post haec decidit in lectum, et	OK: read on the plate as ours (print agrees)
+0039	0749A	Romae:	Roma	Roma	both-copies-differ(same reading)	regis, qui fuerat obses Romae: regnavit in anno centesimo	OK: read on the plate as ours (print agrees)
+0039	0749B	destinaverunt	=	=	nonword(both OCR agree)	in oculis eorum. Et destinaverunt aliqui de populo; et	OK: read on the plate as ours (print agrees)
+0039	0749C	superbientium,	=	=	nonword(both OCR agree)	et multitudines angelorum secum superbientium, et progeniem humani generis	OK: read on the plate as ours (print agrees)
+0039	0750B	quae	=	qui	one-copy-differs(ours a word)	habent, et lanceam orationis, quae sursum ad Dominum erigitur,	OK: read on the plate as ours (print agrees)
+0039	0750B	deambulationem;	=	=	nonword(both OCR agree)	ocreas per diversorum locorum deambulationem; arcum et sagittas per	OK: read on the plate as ours (print agrees)
+0040	0749	divinissimi	=	=	nonword(both OCR agree)	mysteriis contentis in Evangelio divinissimi Joannis, quia, ut in	OK: read on the plate as ours (print agrees)
+0040	0749	addititiis.	=	=	nonword(both OCR agree)	Evangelio Matthaei, cum quibusdam addititiis. Tertius liber est de	OK: read on the plate as ours (print agrees)
+0040	0750C	litterae	litterze	littera:	both-copies-differ(readings differ)	explicant allegorias; quinque reliqui litterae ipsius elucidationes aut dubiorum	OK: read on the plate as ours (print agrees)
+0040	0751	(Isa.	(absent)	(absent)	tei-extra-word(absent in both)	facite semitas Dei nostri (Isa. XL) sicut dicit Isaias	OK: read on the plate as ours (print agrees) | same column, see: cupientes VARIANT
+0040	0751	non	(absent)	(absent)	negative	apostolis tristis fuit. Aquila, non juxta, sed supra describitur;	OK: read on the plate as ours (print agrees) | same column, see: cupientes VARIANT
+0040	0751	cupientes	captentes	capientes.	both-copies-differ(readings differ)	Evangeliorum plenitudine, quasdam guttas cupientes haurire, ibi incipimus expositionem,	VARIANT: prologue italic: print 'quasdam guttas capientes haurire' (2.2x, capientes); ours cupientes (desiring to draw). Both construe; cupientes + infinitive is the natural phrase, capientes haurire is redundant. Keep ours.
+0040	0752A	transmigrabimus	=	=	nonword(both OCR agree)	conversatione honesta, postponentes transitoria, transmigrabimus ad aeterna. In Cana	OK: read on the plate as ours (print agrees)
+0040	0753A	calefaciunt,	=	=	nonword(both OCR agree)	foris alios potant, et calefaciunt, et inebriant per doctrinam.	OK: read on the plate as ours (print agrees)
+0040	0753B	indurati	=	=	nonword(both OCR agree)	sed etiam ut glacies indurati per cordis duritiam. Qui	OK: read on the plate as ours (print agrees)
+0040	0753B	lapideae,	lapides,	lapides,	both-copies-differ(same reading)	Sed et hydriae dicuntur lapideae, quia sensus nostri ante	OK: read on the plate as ours (print agrees)
+0040	0753B	non	quinon	=	negative	veri confessores Christi, qui non tantum confitentur eum voce	OK: read on the plate as ours (print agrees)
+0041	0753D	transmigrans	=	=	nonword(both OCR agree)	ergo praesens Galilaea est, transmigrans de praesentibus ad futura.	OK: read on the plate as ours (print agrees)
+0041	0754A	cohibitionem	=	=	nonword(both OCR agree)	est adolescentia, primum per cohibitionem disciplinae circumciditur; deinde praeceptis	OK: read on the plate as ours (print agrees)
+0041	0754C	dulcescunt;	=	=	nonword(both OCR agree)	saporis conferunt, proficientibus amplius dulcescunt; quia tunc in vinum	OK: read on the plate as ours (print agrees)
+0041	0754C	oves	=	ores	one-copy-differs(ours a word)	omnes ejecit de templo, oves quoque, et boves; et	OK: read on the plate as ours (print agrees)
+0041	0754C	aes,	ces,	&s,	both-copies-differ(readings differ)	boves; et nummulariorum effudit aes, et mensas subvertit, et	OK: read on the plate as ours (print agrees)
+0041	0754D	arant,	=	=	nonword(both OCR agree)	faciunt. Per boves qui arant, praedicatores coelestis doctrinae significantur.	OK: read on the plate as ours (print agrees)
+0041	0754D	vestiendis	=	=	nonword(both OCR agree)	Oves innocentes, sua vellera vestiendis praebent, per has significantur	OK: read on the plate as ours (print agrees)
+0041	0755A	incorrecti	=	=	nonword(both OCR agree)	flagellat ad correctionem, quibus incorrecti in fine ligabuntur. Oves	OK: read on the plate as ours (print agrees)
+0042	0755A	quae	qua	qua	both-copies-differ(same reading)	Venit Jesus in civitatem, quae dicitur Sichar (Joan. IV)	OK: read on the plate as ours (print agrees)
+0042	0756B	aeternae	=	sterne	one-copy-differs(ours a word)	qui consortes sunt futuri aeternae beatitudinis. Discant filii Ecclesiae	OK: read on the plate as ours (print agrees)
+0042	0756C	Utro	Utroque	Utroque	both-copies-differ(same reading)	gaudeat, et qui metit. Utro que opus erat, et	PATCH: print Utro-|que, a line-end hyphen; ours split the word
+0042	0756C	non	=	hon	negative	prophetas non audirent apostolos: non enim crederetur apostolis, nisi	OK: read on the plate as ours (print agrees)
+0042	0756D	laborastis.	=	=	nonword(both OCR agree)	vos metere, quod non laborastis. Alii laboraverunt, et vos	OK: read on the plate as ours (print agrees)
+0042	0756D	seminationis	=	=	nonword(both OCR agree)	multi passi sunt quasi seminationis frigore. Quasi diceret: Vos	OK: read on the plate as ours (print agrees)
+0042	0756D	seminabunt.	=	=	nonword(both OCR agree)	exeuntes in toto mundo seminabunt. Unde alia messis quasi	OK: read on the plate as ours (print agrees)
+0042	0757A	prophetae,	=	prophetie,	one-copy-differs(ours a word)	nomine designantur patriarchae et prophetae, quia non solum se	OK: read on the plate as ours (print agrees)
+0042	0757A	tuae	tum	=	one-copy-differs(ours a word)	iniquitatem, salves per mortis tuae passionem. Et sicut fides	OK: read on the plate as ours (print agrees)
+0042	0757B	regulos	regulus	regulus	both-copies-differ(same reading)	gratia divina. Simili modo regulos pro infirmo filio sanando	PATCH: print regulus (2.2x); regulos is a non-word
+0042	0757C	probatica	=	=	nonword(both OCR agree)	revocatur. CAP. VI. De probatica piscina. Ascendit Jesus Hierosolymam.	OK: read on the plate as ours (print agrees)
+0043	0757C	probatica	=	=	nonword(both OCR agree)	Hierosolymam. Est autem Hierosolymis probatica piscina, quae cognominatur Hebraice	OK: read on the plate as ours (print agrees)
+0043	0757C	probatica,	=	=	nonword(both OCR agree)	habens (Joan. V) Piscina probatica, id est ovilis, in	OK: read on the plate as ours (print agrees)
+0043	0757D	odorando;	=	=	nonword(both OCR agree)	avide comedendo; odoratus, vana odorando; tactus, lubrica operando. Qui	OK: read on the plate as ours (print agrees)
+0043	0757D	illegitime	=	=	nonword(both OCR agree)	caetera talia, et visa illegitime concupiscit, multitudinem languentium habet	OK: read on the plate as ours (print agrees)
+0043	0758A	intra	intrat	intrat	both-copies-differ(same reading)	sui et gulae satisfacit, intra porticus hujus ambitu multitudinem	PATCH: print intrat; ours intra does not construe with ambitu
+0043	0758A	olfactui	=	=	nonword(both OCR agree)	et diversorum aromatum fragrantiis olfactui satisfacere contendunt. Alii diversarum	OK: read on the plate as ours (print agrees)
+0043	0758A	appetituum	=	=	nonword(both OCR agree)	tot servat languentes, quot appetituum patitur corruptiones. Aqua, in	OK: read on the plate as ours (print agrees)
+0043	0758C	languerat,	=	=	nonword(both OCR agree)	tuum, et vade. Qui languerat, grabatum domum reportat, cum	OK: read on the plate as ours (print agrees)
+0043	0758C	sublevasset	=	=	nonword(both OCR agree)	et duobus piscibus. Cum sublevasset oculos, et vidisset quod	OK: read on the plate as ours (print agrees)
+0043	0758C	ememus	=	=	nonword(both OCR agree)	dixit ad Philippum: Unde ememus panes, ut manducent hi?	OK: read on the plate as ours (print agrees)
+0043	0759B	non	=	son	negative	rudibus capi nequeunt. Quae non sunt negligenter relinquenda, sed	OK: read on the plate as ours (print agrees)
+0043	0759B	scientiae	scientite	scienti:	both-copies-differ(readings differ)	nos acceptum panem divinae scientiae per praedicationem aliis apponere,	OK: read on the plate as ours (print agrees)
+0043	0759B	modo	»nodo	odo	both-copies-differ(readings differ)	ei: Magister haec mulier modo deprehensa est in adulterio.	OK: read on the plate as ours (print agrees)
+0043	0759B	lapidare.	=	=	nonword(both OCR agree)	Moyses mandavit nobis hujusmodi lapidare. Tu ergo quid dicis?	OK: read on the plate as ours (print agrees)
+0043	0759C	lapidari,	=	=	nonword(both OCR agree)	violatam: hanc Judaei volunt lapidari, quia volunt eam damnari,	OK: read on the plate as ours (print agrees)
+0043	0759C	lapidandam,	=	=	nonword(both OCR agree)	si secundum legem diceret lapidandam, deriderent eum, quasi non	OK: read on the plate as ours (print agrees)
+0043	0759C	deriderent	=	=	nonword(both OCR agree)	secundum legem diceret lapidandam, deriderent eum, quasi non habentem	OK: read on the plate as ours (print agrees)
+0043	0759C	verae	vers	verz	both-copies-differ(readings differ)	mansuetudine respondit, quod est verae justitiae: Qui sine peccato	OK: read on the plate as ours (print agrees)
+0043	0759D	ream	=	=	nonword(both OCR agree)	Prius sitis justi, postea ream puniatis. Sic enim jubet	OK: read on the plate as ours (print agrees)
+0043	0759D	ream	=	=	nonword(both OCR agree)	puniat. Illi ergo vel ream dimittant, vel cum ea	OK: read on the plate as ours (print agrees)
+0043	0760A	interrogaturos.	=	=	nonword(both OCR agree)	citius exituros quam plura interrogaturos. Docet autem nos sicut	OK: read on the plate as ours (print agrees)

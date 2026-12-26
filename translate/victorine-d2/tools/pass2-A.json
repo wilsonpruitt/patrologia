@@ -1,0 +1,128 @@
+[
+ {
+  "col": "0635",
+  "chunk": "0000",
+  "tei_find": "ad Helcanam patrem",
+  "tei_replace": "ad Helcanam, patrem",
+  "chunk_find": "ad Helcanam patrem",
+  "chunk_replace": "ad Helcanam, patrem",
+  "why": "g135 sheet 635/636, list head Quartus: print 'ad Helcanam,patrem Samuelis' with a comma after Helcanam. Trivial punctuation."
+ },
+ {
+  "col": "0643B",
+  "chunk": "0002",
+  "tei_find": "Sem e</hi> t <hi>Japhet",
+  "tei_replace": "Sem et Japhet",
+  "chunk_find": "Sem e* t *Japhet",
+  "chunk_replace": "Sem et Japhet",
+  "why": "g135 sheet 643/644: print sets 'sed Sem et Japhet cooperuerunt patrem' with no break in the italic; ours splits et into 'e' + 't' with stray italic markers (a non-word 'e' and 't')."
+ },
+ {
+  "col": "0655C",
+  "chunk": "0006",
+  "tei_find": "et principium illius",
+  "tei_replace": "et principum illius",
+  "chunk_find": "et principium illius",
+  "chunk_replace": "et principum illius",
+  "why": "g135 sheet 655/656 (zoom): print reads p-r-i-n-c-i-p-u-m. 'a potestate diaboli et principium illius' does not construe; principum (genitive plural, devil and his princes) parallels 'principes ejus'."
+ },
+ {
+  "col": "0655C",
+  "chunk": "0006",
+  "tei_find": "armamur -\ncastitatem",
+  "tei_replace": "armamur:\ncastitatem",
+  "chunk_find": "armamur - castitatem",
+  "chunk_replace": "armamur: castitatem",
+  "why": "g135 sheet 655/656: print has a colon after armamur introducing the list of virtues; ours has a spaced hyphen."
+ },
+ {
+  "col": "0656D",
+  "chunk": "0007",
+  "tei_find": "sic in.\nChristo",
+  "tei_replace": "sic in\nChristo",
+  "chunk_find": "sic in. Christo",
+  "chunk_replace": "sic in Christo",
+  "why": "g135 sheet 655/656: print 'sic in Christo sunt omnes thesauri', no stop after in; ours has a stray stop (reads as a sentence end)."
+ },
+ {
+  "col": "0659C",
+  "chunk": "0008",
+  "tei_find": "et qui diligit, servit.\nqui parum",
+  "tei_replace": "et qui diligit servit;\nqui parum",
+  "chunk_find": "et qui diligit, servit. qui parum",
+  "chunk_replace": "et qui diligit servit; qui parum",
+  "why": "g135 sheet 659/660: print has no comma after diligit and a semicolon after servit (worn sheet, enlarged); ours has a stop and a lower-case qui, which cuts the antithesis in two."
+ },
+ {
+  "col": "0660A",
+  "chunk": "0008",
+  "tei_find": "nec <hi>oculis vidit",
+  "tei_replace": "nec <hi>oculus vidit",
+  "chunk_find": "nec *oculis vidit",
+  "chunk_replace": "nec *oculus vidit",
+  "why": "g135 sheet 659/660: print italic reads o-c-u-l-u-s; I Cor 2:9 Vulgate has oculus (nominative, subject of vidit); ours oculis does not construe with vidit."
+ },
+ {
+  "col": "0664D",
+  "chunk": "0009",
+  "tei_find": "Primus die\nlucet",
+  "tei_replace": "Primus dies\nlucet",
+  "chunk_find": "Primus die lucet",
+  "chunk_replace": "Primus dies lucet",
+  "why": "g135 sheet 663/664: print reads d-i-e-s; 'Primus die' does not construe; parallels 'unus dies, fides; unus dies, charitas' just before."
+ },
+ {
+  "col": "0666A",
+  "chunk": "0010",
+  "tei_find": "Loquere ad Aaron\nHomo de semine",
+  "tei_replace": "Loquere ad Aaron.\nHomo de semine",
+  "chunk_find": "Loquere ad Aaron Homo de semine",
+  "chunk_replace": "Loquere ad Aaron. Homo de semine",
+  "why": "g135 sheet 665/666: print 'Loquere ad Aaron. Homo de semine tuo' with a stop after Aaron (Lev 21:17); ours runs the two on, so Aaron seems to be the subject of Homo."
+ },
+ {
+  "col": "0682B",
+  "chunk": "0016",
+  "tei_find": "quia eum eam,",
+  "tei_replace": "quia cum eam,",
+  "chunk_find": "quia eum eam, prout",
+  "chunk_replace": "quia cum eam, prout",
+  "why": "g135 sheet 681/682 (zoom, c-u-m): print 'quia cum eam, prout est, nullus penetrare valeat'; ours 'eum eam' does not construe."
+ },
+ {
+  "col": "0682B",
+  "chunk": "0016",
+  "tei_find": "nullus quod id\nea sentit",
+  "tei_replace": "nullus quod in\nea sentit",
+  "chunk_find": "nullus quod id ea sentit",
+  "chunk_replace": "nullus quod in ea sentit",
+  "why": "g135 sheet 681/682 (zoom): print 'nullus quod in ea | senti praedicare sufficiat'; ours 'id ea' is a non-construing word pair. Ours sentit kept (print breaks 'senti' at the line end, tail of the word not seen)."
+ },
+ {
+  "col": "0682D",
+  "chunk": "0016",
+  "tei_find": "confessionis genuit\n<pb n=\"0682D\"/>",
+  "tei_replace": "confessionis genuit.\n<pb n=\"0682D\"/>",
+  "chunk_find": "ore confessionis genuit [0682D]",
+  "chunk_replace": "ore confessionis genuit. [0682D]",
+  "why": "g135 sheet 681/682 (zoom): print 'ore confessionis genuit. Samuel, nomen ejus nominatus Deo'; the stop ends the sentence on Ecclesia and opens the gloss on Samuel; ours runs Samuel on as object of genuit."
+ },
+ {
+  "col": "0683B",
+  "chunk": "0016",
+  "tei_find": "Heli <note>(I Reg. II)</note>. interpretatur",
+  "tei_replace": "Heli <note>(I Reg. II)</note> interpretatur",
+  "chunk_find": "Heli [n: (I Reg. II)]. interpretatur",
+  "chunk_replace": "Heli [n: (I Reg. II)] interpretatur",
+  "why": "g135 sheet 683/684: print 'Heli (I Reg. ii) interpretatur extraneus', no stop after the locator."
+ },
+ {
+  "col": "0695A",
+  "chunk": "0020",
+  "tei_find": "de nece tractaverunt.\nquando",
+  "tei_replace": "de nece tractaverunt,\nquando",
+  "chunk_find": "de nece tractaverunt. quando",
+  "chunk_replace": "de nece tractaverunt, quando",
+  "why": "g135 sheet 695/696: print 'de nece tractaverunt, quando Christum per discipulum suum proditum apprehenderunt'; ours has a stop and a lower-case quando."
+ }
+]

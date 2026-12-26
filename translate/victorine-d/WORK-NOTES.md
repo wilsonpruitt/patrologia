@@ -10,3 +10,15 @@
 9. *amor* love, *dilectio* dilection, *charitas* charity, *diligere* cherish (Wilson's ruling).
 10. **Allegory against Jews and heretics** is rendered as it stands, neither softened nor sharpened. *Judaei* Jews; *Synagoga* Synagogue.
 11. The work is given to Richard by modern study; the print does not name him. The author is "he"; no note of ours names him inside the text.
+
+## After S120 (the pilot), coordinator's rulings, 2026-12-26. They bind over the above
+I read 0000, 0001 and 0003 against the Latin: right, plain, no negative lost. The tables at the head of `cruces-S120.md` bind every stint.
+1. **Garzoni's notes: ALL 48 now have an English twin** (over note 6 above). They are prose, so they stand in the Latin as `[fn: n | …]` and each needs `[nt: …]` at the same place in the English, in number order, the starred ones too. Without the key. His Latin titles in italics; his « » kept as « »; Greek kept. Plain sixteenth-century learned prose; where he quotes an author, the author's usual English name. A note that is only a reference stays short. Part two: the editor's notes (51)-(53) the same.
+2. "Dom" for *dominus* before Garzoni: YES. *situs terrarum* "position of the lands": YES.
+3. **Corrupt names:** as printed, without a mark, with a crux: YES. But where the printed form is the name of ANOTHER known person or place, or a common word: `[cj:]`.
+4. The two `[sic:]` (0207D, 0208A): stay. 0204A *facta*: `[cj:]` stays. 0196B *rectitudine*: crux only. 0209B "twenty-four": as printed, crux only.
+5. *Subjectum dicimus animum* (0195C): "By the subject we mean the spirit". So everywhere *A dicimus B* that defines.
+6. "then" for *itaque, igitur, ergo*: good, but not three sentences running; "therefore", "and so" too.
+7. `SHARED-ENGLISH.tsv`: its columns are right, its quoted sentences often are not: open the live chunk.
+8. **History (Books IV-X):** *imperator* emperor; *imperium* empire, rule; *regnum* kingdom, reign (by sense); *consul* consul; *dux* leader, duke (of the Franks and after); *patricius* patrician; *caesar* Caesar as a title; *persecutio* persecution; *haeresis* heresy; *synodus, concilium* synod, council; *major domus* mayor of the palace; *Franci* Franks, *Galli* Gauls, *Northmanni* Northmen, *Hunni, Gothi, Vandali, Langobardi* Huns, Goths, Vandals, Lombards; *anno ab Urbe condita* from the founding of the City; *anno Domini / ab incarnatione Domini* in the year of the Lord / from the Incarnation of the Lord. Regnal lists keep their form: "X reigned N years."
+9. Both halves were read line by line on the print and patched; chunk numbers are unchanged. The patch at 0252D: the print has the letter C twice there; nothing to do.

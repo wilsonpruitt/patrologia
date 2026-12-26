@@ -1,0 +1,42 @@
+[
+ {
+  "note_no": 5,
+  "page": "p102",
+  "col": "0194A",
+  "find": "studio comparata; de qua D. Ambrosius",
+  "replace": "studio comparata de qua D. Ambrosius",
+  "why": "a54 193/194 note (5) right column, enlarged 1.4x: after comparata there is a space and no punctuation mark, then de qua D.; the TSV has a semicolon (g79 not checked)"
+ },
+ {
+  "note_no": "25",
+  "page": "p109",
+  "col": "0204B",
+  "find": "hoc omne in isto volumine patebit",
+  "replace": "hoc omne in isto volumine patefiet",
+  "why": "a54 203/204 right foot note (25), enlarged x2: \"volu-/mine patefiet\" (p-a-t-e-f-i-e-t), not patebit"
+ },
+ {
+  "note_no": "25",
+  "page": "p109",
+  "col": "0204B",
+  "find": "et cum tibi succurrit, experiaris",
+  "replace": "et cum tibi sucurrit, experiaris",
+  "why": "a54 203/204 note (25), enlarged x2: \"tibi sucurrit,\" one c, as printed"
+ },
+ {
+  "note_no": "35",
+  "page": "p121",
+  "col": "0227D",
+  "find": "Regnum Chaldæorum, sive Assyriorum",
+  "replace": "Regnum Chaldeorum, sive Assyriorum",
+  "why": "a54 227/228 right foot note (35), enlarged x4: \"Regnum Chaldeorum, sive\" (C-h-a-l-d-e-o-r-u-m, plain e, no ligature; the ligature is plain in 'ædifica-' on the next line). Later 'Chaldæus' in the same note shows the ligature."
+ },
+ {
+  "note_no": "37",
+  "page": "p123",
+  "col": "0231D",
+  "find": "ex Joanne Lucido, libro Chronicorum quarto",
+  "replace": "ex Joanne Lucido. libro Chronicorum quarto",
+  "why": "a54 231/232 left foot note (37), enlarged x2: 'Joanne Lucido. libro' - a round full stop at the baseline with no tail (the comma after 'quarto,' on the same line has the tail); TSV has a comma. Print followed (printer's slip)."
+ }
+]
