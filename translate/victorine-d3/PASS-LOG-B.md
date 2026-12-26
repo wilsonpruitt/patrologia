@@ -1,0 +1,48 @@
+# PASS-LOG-B (reader B, 90031, cols 544D-634A, sheets 543-633; a54 control, g79 where a54 is absent or doubtful)
+
+- 543: read (544D only; belongs to B; rest of sheet is package A). foot: nothing.
+- 545: read. foot: nothing.
+- 547: read. foot: nothing. VARIANT 0547B 'reficitur;' (a54, ours) / 'reficitur,' (g79).
+- 549: read. foot: nothing.
+- 551: read. foot: nothing. PATCH 0551A TIT. CXL heading 'a Deo et a se recessit' (ours lacks 'a'; chunk 0030 front-matter heads[] line carries the same heading).
+- 553: read. foot: nothing (signatures 'PATROL. CLXXVII' and '18' only). PATCH 0554B ipse>ipso (both prints ipso; sense).
+- 555: g79 only (a54 lacks it). foot: nothing. VARIANT/PLATE? list: 0555A no comma after superveniens, 0555B 'sapienta', 0555C '(I Cor. vii). quod'.
+- 557: g79 only. foot: nothing. PATCH 0556B heading 'etc. »', 0557D colon outside italics. PLATE? 0556B 'Sis', 0556C 'simulitudinem', 0558A 'Fili'; VARIANT 0558C; VARIANT-SENSE 0558D (g79 has three 'alii' clauses, ours four, kept).
+- 559: read. foot: nothing. PATCH 0559A exercitatus>exercitatos (sense), 0560C 'libertatem. Tunc', 0560D 'est, ipsi'.
+- 561: read. foot: nothing. No difference.
+- 563: read. foot: nothing. No difference.
+- 565: read. foot: nothing. 0566B juste already patched by setup.
+- 567: read. foot: nothing. PATCH 0567D eommune>commune.
+- 569: read. foot: nothing. PATCH 0569D praehentis>praebentis.
+- 571: read. foot: nothing. PATCH 0571D dittography deleted ('et duo opera exire videmus: duo opera diaboli,' printed once; sense).
+- 573: read. foot: note (52) 'De septem peccatis mortalibus, et de effectibus eorumdem, vide tomum primum in Matthaeum, De Oratione Dominica.'; mark (52) after 'possit culpare' 0574D; ours [fn: 52|...] present and matches. PATCH 0573A vinae>vivae (g79; a54 slip).
+- 575: read. foot: nothing. PATCH 0575C heading 'quadruplici' (g79; a54 blurred; body heading, chunk 0040 front-matter heads[] carries the same).
+- 577: read. foot: nothing. PATCH 0578B 'voluit. Scriptum'. PLATE 0578B 'debitem' (a54) / 'debitum' (g79), expect debitam.
+- 579: read. foot: note (53) 'De duabus scholis vide tom. primum circa principium.- Quod praecepta Dei multis nominibus significantur. Ibid.- De his qui in lege ambulant vel stant vel declinant. Ibid.- De tribus viis. Ibid.'; mark (53) after 'novissime factum est' 0580B; ours [fn: 53|...] present. PATCH 0579D Salvatoricum>Salvator cum (sense).
+- 581: read. foot: nothing. PATCH 0581D 'ex rationem'>'ex ratione' (sense). VARIANT 0581A velanime (a54, ours) / velamine (g79). Greek 0581C checked: peri agathou kai nou, noyn, to agato in Greek letters; print sets no spaces inside the square brackets (ours has; trivial).
+- 583: read. foot: nothing. No difference.
+- 585: read. foot: nothing (signatures 'PATROL. CLXXVII', '19'). PLATE 0585D title number printed TIT. CCXVI (sequence needs CXCVI); ours same.
+- 587: read (first copy of the repeated sheet). foot: nothing. No difference. Book I ends 0588D (TIT. CC).
+- 589: read (Liber II opening, half-page title; hand crops). foot: nothing. Book II head and PROLOGUS match.
+- 591: read. foot: nothing. No difference.
+- 593: read. foot: nothing. PATCH 0593A claudit, Oculi.
+- 595: read. foot: nothing. PATCH 0595D Donamus>Ponamus (sense).
+- 597: read. foot: nothing. 0597C animus already patched by setup; print animus.
+- 599: read. foot: nothing. PARAGRAPH 0600B 'Duas alas habet Deus': ours breaks, the print does not indent.
+- 601: read. foot: nothing. PLATE 0602D 'mondum' (both prints).
+- 603: read. foot: nothing. PATCH 0604C tumeus>tumens (g79; a54 slip). PLATE 0604B 'virtututum' (both prints).
+- 605: read. foot: nothing. No difference.
+- 607: read. foot: nothing. PATCH 0607A 'agnoscere; visitare'.
+- 609: read. foot: nothing. No difference.
+- 611: g79 only (a54 lacks it). foot: nothing. PATCH 0611A 'permanserunt. Qui', 0611B 'et si' (g79 two words), 0611C 'erat; et', 'meae,* Prius', 0612A 'gratia quam' (comma out).
+- 613: g79 only. foot: nothing. PATCH 0614C 'exoptat, Sed', 'quando veniam*' (comma out). PLATE? 0613A 'importunat' (extra t); heading 'CAP. XVII' printed clipped '(VII.' (probably XLVII), ours XVII kept.
+- 615: g79 only. foot: nothing. PATCH 0615C potes>potest (sense). PLATE? 0616B 'non ipsius' (nos), 0616A 'seccati'; VARIANT 0615C '!' for '?'.
+- 617: g79 only. foot: nothing (signature 'PATROL. CLXXVII' at foot of left col). PATCH 0617A 'cognovimus, *In voce'.
+- 619: read. foot: nothing. No difference.
+- 621: read (a54, g79 for 0621D/0622D). foot: nothing. PATCH 0621D magi>magis (a54 slip, g79). VARIANT-SENSE 0622D: a54 prints the 'aliis in prosperitate' clause twice, g79 once; ours = a54.
+- 623: read. foot: nothing. PATCH 0624D factu>factus (a54 slip, g79). Note: heading CAP. LXI stands at the top of col. 623 in print; TEI puts the head before pb 0623A (anchor mismatch, systematic head-before-pb; not patched).
+- 625: read. foot: nothing. VARIANT 0626D 'ad Dona' (a54) / bona (g79); PLATE? 0625A 'concedente„ Deus' (two low marks; ours full stop).
+- 627: read. foot: nothing. No difference.
+- 629: read. foot: nothing. PATCH 0629A 'a Deo. A seipso'. PLATE 0629D 'vitae et fuge lutosa' (both prints).
+- 631: read. foot: nothing. No difference.
+- 633: read top half only (to 634A, ends CAP. LXXXII); the lower half is LIBER TERTIUS, not ours. foot: nothing. Head CAP. LXXXII stands at the top of 634A in print, before pb in TEI (same as above).

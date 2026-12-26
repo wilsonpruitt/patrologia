@@ -252,6 +252,244 @@
    "find": "Erat emim tunc",
    "replace": "Erat enim tunc",
    "why": "reader A: a54: worn n (reads like m, e-m-i-m with the second stem fused), g79 enim clearly; ours emim is a non-word"
+  },
+  {
+   "work": "90031",
+   "col": "0551A",
+   "find": "<hi>Quomodo homo a Deo et se recessit",
+   "replace": "<hi>Quomodo homo a Deo et a se recessit",
+   "why": "reader B: a54 sheet 551 enlarged (and g79): the heading reads 'a Deo et a se recessit'; ours lacks 'a' (flag F0512). Note the chunk front-matter heads[] list carries the same heading."
+  },
+  {
+   "work": "90031",
+   "col": "0554B",
+   "find": "ut ex eo ipse intelligat homo",
+   "replace": "ut ex eo ipso intelligat homo",
+   "why": "reader B: a54 sheet 553 enlarged and g79 both print 'ipso' (ex eo ipso intelligat); ours ipse (flag F0539)"
+  },
+  {
+   "work": "90031",
+   "col": "0556B",
+   "find": "quam mulier,</hi> etc » </head>",
+   "replace": "quam mulier,</hi> etc. » </head>",
+   "why": "reader B: g79 (a54 sheet absent) prints 'etc. »' with the stop, enlarged; ours lacks the stop"
+  },
+  {
+   "work": "90031",
+   "col": "0557D",
+   "find": "benefaciens\nmulier:</hi>",
+   "replace": "benefaciens\nmulier</hi>:",
+   "why": "reader B: g79 only (a54 sheet absent), enlarged: the colon after the italic 'mulier' is roman, set apart; ours has it inside the italics"
+  },
+  {
+   "work": "90031",
+   "col": "0559A",
+   "find": "qui exercitatus\nhabent sensus",
+   "replace": "qui exercitatos\nhabent sensus",
+   "why": "reader B: a54 enlarged (o, not u) and g79 OCR: 'qui exercitatos habent sensus' (Hebr. 5:14, accusative); ours exercitatus (flag F0551)"
+  },
+  {
+   "work": "90031",
+   "col": "0560C",
+   "find": "et libertatem,\nTunc quasi libera",
+   "replace": "et libertatem.\nTunc quasi libera",
+   "why": "reader B: a54 enlarged: stop after 'liber-|tatem.' then capital Tunc; ours has a comma"
+  },
+  {
+   "work": "90031",
+   "col": "0560D",
+   "find": "quibus mundus crucifixus est.\nipsi vero",
+   "replace": "quibus mundus crucifixus est,\nipsi vero",
+   "why": "reader B: a54 enlarged: comma after 'crucifixus est', then lowercase ipsi; ours has a full stop"
+  },
+  {
+   "work": "90031",
+   "col": "0567D",
+   "find": "habent eommune non\npasci",
+   "replace": "habent commune non\npasci",
+   "why": "reader B: a54 prints broken sorts 'eomniune' (worn c and mm); g79 reads 'commune'; evident slip, ours eommune is a non-word (flag F0598)"
+  },
+  {
+   "work": "90031",
+   "col": "0569D",
+   "find": "concupiscendi praehentis",
+   "replace": "concupiscendi praebentis",
+   "why": "reader B: a54 enlarged: 'praebentis' (b); ours praehentis is a non-word"
+  },
+  {
+   "work": "90031",
+   "col": "0571D",
+   "find": "quatuor inde opera exire videmus: duo opera diaboli,\net duo opera exire videmus: duo opera diaboli,\net duo opera Spiritus sancti",
+   "replace": "quatuor inde opera exire videmus: duo opera diaboli,\net duo opera Spiritus sancti",
+   "why": "reader B: a54 sheet 571 enlarged reads the sentence once: 'quatuor inde opera exire videmus : duo opera diaboli, et duo opera Spiritus sancti'; ours repeats 'et duo opera exire videmus: duo opera diaboli,' (dittography in the TEI)"
+  },
+  {
+   "work": "90031",
+   "col": "0573A",
+   "find": "aquae vinae spiritualium",
+   "replace": "aquae vivae spiritualium",
+   "why": "reader B: a54 prints 'vinae' (n for v, evident slip of the 1854 sort); g79 enlarged prints 'vivae'; sense is 'aquae vivae'. VARIANT, listed"
+  },
+  {
+   "work": "90031",
+   "col": "0575C",
+   "find": "TIT. CLXXVIII. <hi>De quadruptici sanorum",
+   "replace": "TIT. CLXXVIII. <hi>De quadruplici sanorum",
+   "why": "reader B: g79 enlarged prints 'quadruplici'; a54 heading blurred (l/t sort unclear, no t-crossbar visible); ours 'quadruptici' is a non-word. F0660"
+  },
+  {
+   "work": "90031",
+   "col": "0578B",
+   "find": "utrumque voluit, Scriptum est enim",
+   "replace": "utrumque voluit. Scriptum est enim",
+   "why": "reader B: a54 enlarged: stop after 'voluit' (F0677)"
+  },
+  {
+   "work": "90031",
+   "col": "0579D",
+   "find": "quam curvam Salvatoricum invenisset",
+   "replace": "quam curvam Salvator cum invenisset",
+   "why": "reader B: g79 enlarged 'Salvator cum'; a54 'Salvator' + spaced 'cum' (spaced, smudged); ours fuses and adds -i- (F0691). Sense: Salvator (nominative) + cum"
+  },
+  {
+   "work": "90031",
+   "col": "0581D",
+   "find": "quaedam\nex rationem praecipiuntur",
+   "replace": "quaedam\nex ratione praecipiuntur",
+   "why": "reader B: a54 enlarged: 'ex ratione' (parallel 'Ex ratione praecipiuntur' follows); ours 'rationem'"
+  },
+  {
+   "work": "90031",
+   "col": "0593A",
+   "find": "quasi palpebras clandit quia",
+   "replace": "quasi palpebras claudit quia",
+   "why": "reader B: a54 enlarged and g79 both 'claudit'; ours 'clandit' (F0782)"
+  },
+  {
+   "work": "90031",
+   "col": "0593A",
+   "find": "Item: <hi>Ocuti ejus in pauperem",
+   "replace": "Item: <hi>Oculi ejus in pauperem",
+   "why": "reader B: g79 'Oculi'; a54 italic l is worn short (reads like t, Ocuti); ours Ocuti is a non-word, same verse as the preceding 'Oculi ejus' (F0783)"
+  },
+  {
+   "work": "90031",
+   "col": "0595D",
+   "find": "Donamus ergo custodem optimum",
+   "replace": "Ponamus ergo custodem optimum",
+   "why": "reader B: g79 enlarged 'Ponamus' (clear); a54 initial P worn to a bowl-less stem (l'onamus); ours 'Donamus' is wrong letter. SENSE: 'let us set (ponamus) a guard'"
+  },
+  {
+   "work": "90031",
+   "col": "0604C",
+   "find": "per impatientiae vitium tumeus, totum",
+   "replace": "per impatientiae vitium tumens, totum",
+   "why": "reader B: a54 prints 'tumeus' (u for n, the sort inverted); g79 enlarged 'tumens'; ours 'tumeus' is a non-word (F0845). VARIANT, g79 followed as evident a54 slip"
+  },
+  {
+   "work": "90031",
+   "col": "0607A",
+   "find": "veritatem agnoscere visitare templum",
+   "replace": "veritatem agnoscere; visitare templum",
+   "why": "reader B: g79 enlarged prints a semicolon; a54 shows the upper dot of it (raised dot, comma part worn); ours has no stop"
+  },
+  {
+   "work": "90031",
+   "col": "0611A",
+   "find": "signa vulnerum\npermanserunt, Qui autem",
+   "replace": "signa vulnerum\npermanserunt. Qui autem",
+   "why": "reader B: g79 only (a54 lacks 611): stop is a period, ours comma+capital"
+  },
+  {
+   "work": "90031",
+   "col": "0611B",
+   "find": "ii qui, etsi vitam sine peccato",
+   "replace": "ii qui, et si vitam sine peccato",
+   "why": "reader B: g79 only: 'et si' printed as two words (enlarged); ours 'etsi'. SENSE: concessive 'even if' vs 'and if'"
+  },
+  {
+   "work": "90031",
+   "col": "0611C",
+   "find": "plene sanatus erat, et priusquam",
+   "replace": "plene sanatus erat; et priusquam",
+   "why": "reader B: g79 only: semicolon"
+  },
+  {
+   "work": "90031",
+   "col": "0611C",
+   "find": "cicatrices meae.</hi> Prius enim prava",
+   "replace": "cicatrices meae,</hi> Prius enim prava",
+   "why": "reader B: g79 only enlarged: comma then capital Prius (print's own punctuation); ours period"
+  },
+  {
+   "work": "90031",
+   "col": "0612A",
+   "find": "stricte tenenda fuerat gratia, quam\ntempore",
+   "replace": "stricte tenenda fuerat gratia quam\ntempore",
+   "why": "reader B: g79 only, enlarged: no comma after 'gratia' (word space only); ours has a comma"
+  },
+  {
+   "work": "90031",
+   "col": "0614C",
+   "find": "reparare exoptat.\nSed differtur",
+   "replace": "reparare exoptat,\nSed differtur",
+   "why": "reader B: g79 only, enlarged: comma then capital Sed (print's own stop); ours period"
+  },
+  {
+   "work": "90031",
+   "col": "0614C",
+   "find": "<hi>quando veniam,</hi>",
+   "replace": "<hi>quando veniam</hi>",
+   "why": "reader B: g79 only enlarged: no comma after 'quando veniam'; ours has comma inside the italics"
+  },
+  {
+   "work": "90031",
+   "col": "0615C",
+   "find": "quod non potes retinere?",
+   "replace": "quod non potest retinere?",
+   "why": "reader B: g79 only: 'potest' printed (enlarged); ours 'potes'. SENSE (person)"
+  },
+  {
+   "work": "90031",
+   "col": "0617A",
+   "find": "totum cognovimus. <hi>In voce cataractarum",
+   "replace": "totum cognovimus, <hi>In voce cataractarum",
+   "why": "reader B: g79 only: comma, then italic capital In (print's own stop); ours period"
+  },
+  {
+   "work": "90031",
+   "col": "0621D",
+   "find": "et me magi reum demonstrarem",
+   "replace": "et me magis reum demonstrarem",
+   "why": "reader B: a54 prints non-word 'magi' (cut); g79 'magis'; evident slip, g79 followed; ours matched the slip. VARIANT"
+  },
+  {
+   "work": "90031",
+   "col": "0624D",
+   "find": " <hi>In pace factu est locus ejus",
+   "replace": " <hi>In pace factus est locus ejus",
+   "why": "reader B: a54 'factu' (s lost/blurred, enlarged); g79 'factus'; Vulgate; g79 followed. VARIANT"
+  },
+  {
+   "work": "90031",
+   "col": "0629A",
+   "find": "aliquando a Deo, A seipso repellitur",
+   "replace": "aliquando a Deo. A seipso repellitur",
+   "why": "reader B: a54: full stop before 'A scipso' (capital); ours comma+capital"
+  },
+  {
+   "work": "90031",
+   "col": "0470C",
+   "find": "ipsum vides,\nnon tamen totum confert",
+   "replace": "ipsum vides;\nnon tamen totum confert",
+   "why": "S143: both prints have a semicolon after vides"
+  },
+  {
+   "work": "90031",
+   "col": "0482C",
+   "find": "quae animam est ad",
+   "replace": "quae animae est ad",
+   "why": "S144: both prints \"quae animae est ad mundum\""
   }
  ]
 }

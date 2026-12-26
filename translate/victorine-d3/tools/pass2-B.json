@@ -1,0 +1,290 @@
+[
+ {
+  "col": "0551A",
+  "chunk": "0030",
+  "tei_find": "<hi>Quomodo homo a Deo et se recessit",
+  "tei_replace": "<hi>Quomodo homo a Deo et a se recessit",
+  "chunk_find": "## TIT. CXL. *Quomodo homo a Deo et se recessit",
+  "chunk_replace": "## TIT. CXL. *Quomodo homo a Deo et a se recessit",
+  "why": "a54 sheet 551 enlarged (and g79): the heading reads 'a Deo et a se recessit'; ours lacks 'a' (flag F0512). Note the chunk front-matter heads[] list carries the same heading."
+ },
+ {
+  "col": "0554B",
+  "chunk": "0031",
+  "tei_find": "ut ex eo ipse intelligat homo",
+  "tei_replace": "ut ex eo ipso intelligat homo",
+  "chunk_find": "ex eo ipse intelligat homo",
+  "chunk_replace": "ex eo ipso intelligat homo",
+  "why": "a54 sheet 553 enlarged and g79 both print 'ipso' (ex eo ipso intelligat); ours ipse (flag F0539)"
+ },
+ {
+  "col": "0556B",
+  "chunk": "0032",
+  "tei_find": "quam mulier,</hi> etc » </head>",
+  "tei_replace": "quam mulier,</hi> etc. » </head>",
+  "chunk_find": "## TIT. CLVIII. *Quid significet quod scriptum est: « Melior est iniquitas viri quam mulier,* etc »",
+  "chunk_replace": "## TIT. CLVIII. *Quid significet quod scriptum est: « Melior est iniquitas viri quam mulier,* etc. »",
+  "why": "g79 (a54 sheet absent) prints 'etc. »' with the stop, enlarged; ours lacks the stop"
+ },
+ {
+  "col": "0557D",
+  "chunk": "0032",
+  "tei_find": "benefaciens\nmulier:</hi>",
+  "tei_replace": "benefaciens\nmulier</hi>:",
+  "chunk_find": "quam benefaciens mulier:* quia melior",
+  "chunk_replace": "quam benefaciens mulier*: quia melior",
+  "why": "g79 only (a54 sheet absent), enlarged: the colon after the italic 'mulier' is roman, set apart; ours has it inside the italics"
+ },
+ {
+  "col": "0559A",
+  "chunk": "0032",
+  "tei_find": "qui exercitatus\nhabent sensus",
+  "tei_replace": "qui exercitatos\nhabent sensus",
+  "chunk_find": "qui exercitatus habent sensus",
+  "chunk_replace": "qui exercitatos habent sensus",
+  "why": "a54 enlarged (o, not u) and g79 OCR: 'qui exercitatos habent sensus' (Hebr. 5:14, accusative); ours exercitatus (flag F0551)"
+ },
+ {
+  "col": "0560C",
+  "chunk": "0033",
+  "tei_find": "et libertatem,\nTunc quasi libera",
+  "tei_replace": "et libertatem.\nTunc quasi libera",
+  "chunk_find": "et libertatem, Tunc quasi libera",
+  "chunk_replace": "et libertatem. Tunc quasi libera",
+  "why": "a54 enlarged: stop after 'liber-|tatem.' then capital Tunc; ours has a comma"
+ },
+ {
+  "col": "0560D",
+  "chunk": "0033",
+  "tei_find": "quibus mundus crucifixus est.\nipsi vero",
+  "tei_replace": "quibus mundus crucifixus est,\nipsi vero",
+  "chunk_find": "quibus mundus crucifixus est. ipsi vero",
+  "chunk_replace": "quibus mundus crucifixus est, ipsi vero",
+  "why": "a54 enlarged: comma after 'crucifixus est', then lowercase ipsi; ours has a full stop"
+ },
+ {
+  "col": "0567D",
+  "chunk": "0037",
+  "tei_find": "habent eommune non\npasci",
+  "tei_replace": "habent commune non\npasci",
+  "chunk_find": "habent eommune non pasci",
+  "chunk_replace": "habent commune non pasci",
+  "why": "a54 prints broken sorts 'eomniune' (worn c and mm); g79 reads 'commune'; evident slip, ours eommune is a non-word (flag F0598)"
+ },
+ {
+  "col": "0569D",
+  "chunk": "0037",
+  "tei_find": "concupiscendi praehentis",
+  "tei_replace": "concupiscendi praebentis",
+  "chunk_find": "concupiscendi praehentis",
+  "chunk_replace": "concupiscendi praebentis",
+  "why": "a54 enlarged: 'praebentis' (b); ours praehentis is a non-word"
+ },
+ {
+  "col": "0571D",
+  "chunk": "0038",
+  "tei_find": "quatuor inde opera exire videmus: duo opera diaboli,\net duo opera exire videmus: duo opera diaboli,\net duo opera Spiritus sancti",
+  "tei_replace": "quatuor inde opera exire videmus: duo opera diaboli,\net duo opera Spiritus sancti",
+  "chunk_find": "quatuor inde opera exire videmus: duo opera diaboli, et duo opera exire videmus: duo opera diaboli, et duo opera Spiritus sancti",
+  "chunk_replace": "quatuor inde opera exire videmus: duo opera diaboli, et duo opera Spiritus sancti",
+  "why": "a54 sheet 571 enlarged reads the sentence once: 'quatuor inde opera exire videmus : duo opera diaboli, et duo opera Spiritus sancti'; ours repeats 'et duo opera exire videmus: duo opera diaboli,' (dittography in the TEI)"
+ },
+ {
+  "col": "0573A",
+  "chunk": "0039",
+  "tei_find": "aquae vinae spiritualium",
+  "tei_replace": "aquae vivae spiritualium",
+  "chunk_find": "aquae vinae spiritualium",
+  "chunk_replace": "aquae vivae spiritualium",
+  "why": "a54 prints 'vinae' (n for v, evident slip of the 1854 sort); g79 enlarged prints 'vivae'; sense is 'aquae vivae'. VARIANT, listed"
+ },
+ {
+  "col": "0575C",
+  "chunk": "0040",
+  "tei_find": "TIT. CLXXVIII. <hi>De quadruptici sanorum",
+  "tei_replace": "TIT. CLXXVIII. <hi>De quadruplici sanorum",
+  "chunk_find": "## TIT. CLXXVIII. *De quadruptici sanorum",
+  "chunk_replace": "## TIT. CLXXVIII. *De quadruplici sanorum",
+  "why": "g79 enlarged prints 'quadruplici'; a54 heading blurred (l/t sort unclear, no t-crossbar visible); ours 'quadruptici' is a non-word. F0660"
+ },
+ {
+  "col": "0578B",
+  "chunk": "0041",
+  "tei_find": "utrumque voluit, Scriptum est enim",
+  "tei_replace": "utrumque voluit. Scriptum est enim",
+  "chunk_find": "utrumque voluit, Scriptum est enim",
+  "chunk_replace": "utrumque voluit. Scriptum est enim",
+  "why": "a54 enlarged: stop after 'voluit' (F0677)"
+ },
+ {
+  "col": "0579D",
+  "chunk": "0041",
+  "tei_find": "quam curvam Salvatoricum invenisset",
+  "tei_replace": "quam curvam Salvator cum invenisset",
+  "chunk_find": "quam curvam Salvatoricum invenisset",
+  "chunk_replace": "quam curvam Salvator cum invenisset",
+  "why": "g79 enlarged 'Salvator cum'; a54 'Salvator' + spaced 'cum' (spaced, smudged); ours fuses and adds -i- (F0691). Sense: Salvator (nominative) + cum"
+ },
+ {
+  "col": "0581D",
+  "chunk": "0042",
+  "tei_find": "quaedam\nex rationem praecipiuntur",
+  "tei_replace": "quaedam\nex ratione praecipiuntur",
+  "chunk_find": "quaedam ex rationem praecipiuntur",
+  "chunk_replace": "quaedam ex ratione praecipiuntur",
+  "why": "a54 enlarged: 'ex ratione' (parallel 'Ex ratione praecipiuntur' follows); ours 'rationem'"
+ },
+ {
+  "col": "0593A",
+  "chunk": "0046",
+  "tei_find": "quasi palpebras clandit quia",
+  "tei_replace": "quasi palpebras claudit quia",
+  "chunk_find": "quasi palpebras clandit quia",
+  "chunk_replace": "quasi palpebras claudit quia",
+  "why": "a54 enlarged and g79 both 'claudit'; ours 'clandit' (F0782)"
+ },
+ {
+  "col": "0593A",
+  "chunk": "0046",
+  "tei_find": "Item: <hi>Ocuti ejus in pauperem",
+  "tei_replace": "Item: <hi>Oculi ejus in pauperem",
+  "chunk_find": "Item: *Ocuti ejus in pauperem",
+  "chunk_replace": "Item: *Oculi ejus in pauperem",
+  "why": "g79 'Oculi'; a54 italic l is worn short (reads like t, Ocuti); ours Ocuti is a non-word, same verse as the preceding 'Oculi ejus' (F0783)"
+ },
+ {
+  "col": "0595D",
+  "chunk": "0047",
+  "tei_find": "Donamus ergo custodem optimum",
+  "tei_replace": "Ponamus ergo custodem optimum",
+  "chunk_find": "Donamus ergo custodem optimum",
+  "chunk_replace": "Ponamus ergo custodem optimum",
+  "why": "g79 enlarged 'Ponamus' (clear); a54 initial P worn to a bowl-less stem (l'onamus); ours 'Donamus' is wrong letter. SENSE: 'let us set (ponamus) a guard'"
+ },
+ {
+  "col": "0604C",
+  "chunk": "0050",
+  "tei_find": "per impatientiae vitium tumeus, totum",
+  "tei_replace": "per impatientiae vitium tumens, totum",
+  "chunk_find": "per impatientiae vitium tumeus, totum",
+  "chunk_replace": "per impatientiae vitium tumens, totum",
+  "why": "a54 prints 'tumeus' (u for n, the sort inverted); g79 enlarged 'tumens'; ours 'tumeus' is a non-word (F0845). VARIANT, g79 followed as evident a54 slip"
+ },
+ {
+  "col": "0607A",
+  "chunk": "0051",
+  "tei_find": "veritatem agnoscere visitare templum",
+  "tei_replace": "veritatem agnoscere; visitare templum",
+  "chunk_find": "veritatem agnoscere visitare templum",
+  "chunk_replace": "veritatem agnoscere; visitare templum",
+  "why": "g79 enlarged prints a semicolon; a54 shows the upper dot of it (raised dot, comma part worn); ours has no stop"
+ },
+ {
+  "col": "0611A",
+  "chunk": "0053",
+  "tei_find": "signa vulnerum\npermanserunt, Qui autem",
+  "tei_replace": "signa vulnerum\npermanserunt. Qui autem",
+  "chunk_find": "signa vulnerum permanserunt, Qui autem",
+  "chunk_replace": "signa vulnerum permanserunt. Qui autem",
+  "why": "g79 only (a54 lacks 611): stop is a period, ours comma+capital"
+ },
+ {
+  "col": "0611B",
+  "chunk": "0053",
+  "tei_find": "ii qui, etsi vitam sine peccato",
+  "tei_replace": "ii qui, et si vitam sine peccato",
+  "chunk_find": "ii qui, etsi vitam sine peccato",
+  "chunk_replace": "ii qui, et si vitam sine peccato",
+  "why": "g79 only: 'et si' printed as two words (enlarged); ours 'etsi'. SENSE: concessive 'even if' vs 'and if'"
+ },
+ {
+  "col": "0611C",
+  "chunk": "0053",
+  "tei_find": "plene sanatus erat, et priusquam",
+  "tei_replace": "plene sanatus erat; et priusquam",
+  "chunk_find": "plene sanatus erat, et priusquam",
+  "chunk_replace": "plene sanatus erat; et priusquam",
+  "why": "g79 only: semicolon"
+ },
+ {
+  "col": "0611C",
+  "chunk": "0053",
+  "tei_find": "cicatrices meae.</hi> Prius enim prava",
+  "tei_replace": "cicatrices meae,</hi> Prius enim prava",
+  "chunk_find": "cicatrices meae.* Prius enim prava",
+  "chunk_replace": "cicatrices meae,* Prius enim prava",
+  "why": "g79 only enlarged: comma then capital Prius (print's own punctuation); ours period"
+ },
+ {
+  "col": "0612A",
+  "chunk": "0053",
+  "tei_find": "stricte tenenda fuerat gratia, quam\ntempore",
+  "tei_replace": "stricte tenenda fuerat gratia quam\ntempore",
+  "chunk_find": "stricte tenenda fuerat gratia, quam tempore",
+  "chunk_replace": "stricte tenenda fuerat gratia quam tempore",
+  "why": "g79 only, enlarged: no comma after 'gratia' (word space only); ours has a comma"
+ },
+ {
+  "col": "0614C",
+  "chunk": "0055",
+  "tei_find": "reparare exoptat.\nSed differtur",
+  "tei_replace": "reparare exoptat,\nSed differtur",
+  "chunk_find": "reparare exoptat. Sed differtur",
+  "chunk_replace": "reparare exoptat, Sed differtur",
+  "why": "g79 only, enlarged: comma then capital Sed (print's own stop); ours period"
+ },
+ {
+  "col": "0614C",
+  "chunk": "0055",
+  "tei_find": "<hi>quando veniam,</hi>",
+  "tei_replace": "<hi>quando veniam</hi>",
+  "chunk_find": "*quando veniam,* [0614D] quando perveniam",
+  "chunk_replace": "*quando veniam* [0614D] quando perveniam",
+  "why": "g79 only enlarged: no comma after 'quando veniam'; ours has comma inside the italics"
+ },
+ {
+  "col": "0615C",
+  "chunk": "0055",
+  "tei_find": "quod non potes retinere?",
+  "tei_replace": "quod non potest retinere?",
+  "chunk_find": "quod non potes retinere?",
+  "chunk_replace": "quod non potest retinere?",
+  "why": "g79 only: 'potest' printed (enlarged); ours 'potes'. SENSE (person)"
+ },
+ {
+  "col": "0617A",
+  "chunk": "0055",
+  "tei_find": "totum cognovimus. <hi>In voce cataractarum",
+  "tei_replace": "totum cognovimus, <hi>In voce cataractarum",
+  "chunk_find": "totum cognovimus. *In voce cataractarum",
+  "chunk_replace": "totum cognovimus, *In voce cataractarum",
+  "why": "g79 only: comma, then italic capital In (print's own stop); ours period"
+ },
+ {
+  "col": "0621D",
+  "chunk": "0057",
+  "tei_find": "et me magi reum demonstrarem",
+  "tei_replace": "et me magis reum demonstrarem",
+  "chunk_find": "et me magi reum demonstrarem",
+  "chunk_replace": "et me magis reum demonstrarem",
+  "why": "a54 prints non-word 'magi' (cut); g79 'magis'; evident slip, g79 followed; ours matched the slip. VARIANT"
+ },
+ {
+  "col": "0624D",
+  "chunk": "0058",
+  "tei_find": " <hi>In pace factu est locus ejus",
+  "tei_replace": " <hi>In pace factus est locus ejus",
+  "chunk_find": "*In pace factu est locus ejus",
+  "chunk_replace": "*In pace factus est locus ejus",
+  "why": "a54 'factu' (s lost/blurred, enlarged); g79 'factus'; Vulgate; g79 followed. VARIANT"
+ },
+ {
+  "col": "0629A",
+  "chunk": "0060",
+  "tei_find": "aliquando a Deo, A seipso repellitur",
+  "tei_replace": "aliquando a Deo. A seipso repellitur",
+  "chunk_find": "aliquando a Deo, A seipso repellitur",
+  "chunk_replace": "aliquando a Deo. A seipso repellitur",
+  "why": "a54: full stop before 'A scipso' (capital); ours comma+capital"
+ }
+]
