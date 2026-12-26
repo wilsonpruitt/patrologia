@@ -65,7 +65,7 @@ B10 and B16 (the Ark) may carry Hugh's diagram; the A8 figure machinery is ready
 | C2 | 11091 | *Summa sententiarum* | 176.43–174A | 55,163 | Migne prints under Hugh; usually not his (?) |
 | C3 | 11526 | Richard, *Adnotationes mysticae in Psalmos* | 196.265D–404D | 55,686 | |
 | C4 | 11552 | Richard, *In Apocalypsim* | 196.683B–888B | 82,169 | |
-| C5 | 11082 | Hugh, *De sacramentis christianae fidei* | 176.173–618B | 183,424 | multi-session; plan in its own brief |
+| C5 | 11082 | Hugh, *De sacramentis christianae fidei* | 176.173–618B | 183,424 | plan written 2026-12-26: `translate/victorine-c5/PLAN.md` (about 18.4M; stop line 21M); needs its own go |
 
 ## Tier D — printed as doubtful Hugh (289,395 words, ≈ 32–43M)
 | # | idno | work | PL col. | words |
