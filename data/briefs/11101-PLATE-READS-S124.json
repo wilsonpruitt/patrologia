@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S124, 11101, chunks 0021-0025. a54 = the 1854 printing, which our file follows; g79 = the 1879 reprint, opened only at 0255A, 0259A, 0261A, 0267A-B.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d0/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d0/g79 (doubtful places only)",
+ "page_map": "translate/victorine-d0/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0253C",
+   "to": "0254D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0253",
+   "source": "a54 c0253.png read by eye in half-columns against our Latin, corners checked",
+   "found": "From LIBER OCTAVUS to the foot. Agrees."
+  },
+  {
+   "from": "0255A",
+   "to": "0256D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0255",
+   "source": "a54 c0255.png read by eye in half-columns against our Latin, corners checked",
+   "found": "0255A a54 and g79 'ipse ei ostenderet', ours 'et': patch. Else agrees."
+  },
+  {
+   "from": "0257A",
+   "to": "0258D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0257",
+   "source": "a54 c0257.png read by eye in half-columns against our Latin, corners checked",
+   "found": "Agrees."
+  },
+  {
+   "from": "0259A",
+   "to": "0260D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0259",
+   "source": "a54 c0259.png read by eye in half-columns against our Latin, corners checked",
+   "found": "0259A second 'cum' not decidable in a54, g79 'eum': patch. Else agrees."
+  },
+  {
+   "from": "0261A",
+   "to": "0262D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0261",
+   "source": "a54 c0261.png read by eye in half-columns against our Latin, corners checked",
+   "found": "'per acrem' in both prints. Agrees."
+  },
+  {
+   "from": "0263A",
+   "to": "0264D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0263",
+   "source": "a54 c0263.png read by eye in half-columns against our Latin, corners checked",
+   "found": "'Zenon gitur', a lost i. Agrees."
+  },
+  {
+   "from": "0265A",
+   "to": "0266D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0265",
+   "source": "a54 c0265.png read by eye in half-columns against our Latin, corners checked",
+   "found": "'imporavit' 0266B. Agrees."
+  },
+  {
+   "from": "0267A",
+   "to": "0268C",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0267",
+   "source": "a54 c0267.png read by eye in half-columns against our Latin, corners checked",
+   "found": "0267B 'misit eum', ours 'cum': patch. Head of chap. VI with the numeral L. Agrees; below chap. VII is S125's."
+  }
+ ]
+}
