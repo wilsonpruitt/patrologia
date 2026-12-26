@@ -181,5 +181,6 @@ if (LIVE) {
   // the nav is baked into every page: "Authors" becomes "Schools"
   let n = 0; const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) { if (!/^(node_modules|\.vercel|authors)$/.test(e.name)) walk(f); } else if (e.name.endsWith('.html')) { const h = fs.readFileSync(f, 'utf8'), k = h.replace(/<a href="\/authors\/"[^>]*>Authors<\/a>/, '<a href="/schools/">Schools</a>'); if (k !== h) { fs.writeFileSync(f, k); n++; } } } }; walk(OUT);
   const vf = path.join(OUT, 'vercel.json'), v = J('site/vercel.json'); if (!v.redirects) { v.redirects = [{ source: '/authors', destination: '/schools/#figures', permanent: false }, { source: '/authors/', destination: '/schools/#figures', permanent: false }]; fs.writeFileSync(vf, JSON.stringify(v, null, 2) + '\n'); }
+  const now = new Date(); fs.utimesSync(path.join(OUT, 'authors/index.html'), now, now); // kept on disk, reached only through the redirect
   console.log('live: nav changed on', n, 'pages; /authors/ now leads to /schools/#figures');
 }
