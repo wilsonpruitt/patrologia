@@ -67,7 +67,8 @@ B10 and B16 (the Ark) may carry Hugh's diagram; the A8 figure machinery is ready
 | C4 | 11552 | Richard, *In Apocalypsim* | 196.683B–888B | 82,169 | |
 | C5 | 11082 | Hugh, *De sacramentis christianae fidei* | 176.173–618B | 183,424 | plan written 2026-12-26: `translate/victorine-c5/PLAN.md` ; ✅ LIVE, ours 2026-12-26 (about 21M): `translate/victorine-c5/RUN.md` |
 
-## Tier D — printed as doubtful Hugh (289,395 words, ≈ 32–43M)
+## Tier D — printed as doubtful Hugh (289,395 words, ≈ 25–32M)
+**PLAN: `translate/victorine-d/PLAN.md` (2026-12-26). It divides the tier by author and adds 11101 (Richard, 32K).**
 | # | idno | work | PL col. | words |
 |---|---|---|---|---|
 | D1 | 11068 | *De modo dicendi et meditandi* | 176.877–880D | 1,361 |
