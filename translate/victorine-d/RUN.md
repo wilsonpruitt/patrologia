@@ -8,6 +8,6 @@
 
 - PL 177: `patrologiaecurs105unkngoog` = **1854, first printing** (title page seen); `...28unkngoog` = 1879. PL 175: reprints only (Gallica 403 to scripts; Google captcha).
 - 90021 registered as a piece of 11052 (`data/pl-pieces.json`): ends before "LIBER QUINTUS. IN JOANNEM". 11101 has `workStatus: none`: the badge would say "First"; a partial English is recorded (VTT 3 has parts of the *Liber exceptionum*): set `badgeNew` + `badgeNote` before it is built.
-- **D1 (11068) TRANSLATED** by the coordinator, both sheets read whole on the 1854 print; one foot note recovered; `[cj:]` 3, `[sic:]` 1. Integrated. DRAFT About. Blind read RUNNING.
+- **D1 (11068) TRANSLATED** by the coordinator, both sheets read whole on the 1854 print; one foot note recovered; `[cj:]` 3, `[sic:]` 1. Integrated. DRAFT About. Blind read DONE: no error of sense; five wordings mended, three statements in the cruces corrected.
 - **Setup of 11101 and of 90021 RUNNING** (Sonnet).
 - Listed, not changed: live 11065 0002 "disordered love" for *dilectionem* (before the ruling).
