@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S103, Victorine C5, De sacramentis, chunks 0083-0087. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0387B",
+      "to": "0388D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0387",
+      "source": "b54 c0387.png read by eye in half-column crops at native size, corners and last lines; u176 c0387.png in strips at the doubtful places only, and by OCR",
+      "found": "From *Sed dicunt* to the foot of both columns. 387D no comma after *obediens* (patch). 388B *irc* for *ire*, the c without a bar, beside *ire* in the next line. The rest of the page is S102's. No foot note."
+    },
+    {
+      "from": "0389A",
+      "to": "0390D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0389",
+      "source": "b54 c0389.png read by eye in half-column crops at native size, corners and last lines; u176 c0389.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. 389B *perfeetum* (the bar plain beside *perfectum* 15 lines above); 390A *sci licet* split; 390B *mori non poterat* plain, both printings. No foot note."
+    },
+    {
+      "from": "0391A",
+      "to": "0392D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0391",
+      "source": "b54 c0391.png read by eye in half-column crops at native size, corners and last lines; u176 c0391.png in strips at the doubtful places only, and by OCR",
+      "found": "391C *eum ipsa*, not *cum* (patch; 1879 has *cum*). Rest letter for letter. No foot note."
+    },
+    {
+      "from": "0393A",
+      "to": "0394D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0393",
+      "source": "b54 c0393.png read by eye in half-column crops at native size, corners and last lines; u176 c0393.png in strips at the doubtful places only, and by OCR",
+      "found": "Left edge of the page damaged at 393A, all words legible. 393D *uteretur* plain, both printings. 394C a broken comma after the second *Verum est*, not filed. No foot note."
+    },
+    {
+      "from": "0395A",
+      "to": "0396D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0395",
+      "source": "b54 c0395.png read by eye in half-column crops at native size, corners and last lines; u176 c0395.png in strips at the doubtful places only, and by OCR",
+      "found": "395C *dicatur* worn, as reader C says; 1879 clear. 396D *Vera parvam* plain, both printings. No foot note."
+    },
+    {
+      "from": "0397A",
+      "to": "0398D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0397",
+      "source": "b54 c0397.png read by eye in half-column crops at native size, corners and last lines; u176 c0397.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. 398D no stop between *Jesus* and *Christus autem*; *Chistus* plain. No foot note."
+    },
+    {
+      "from": "0399A",
+      "to": "0400D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0399",
+      "source": "b54 c0399.png read by eye in half-column crops at native size, corners and last lines; u176 c0399.png in strips at the doubtful places only, and by OCR",
+      "found": "Letter for letter. 400B *mercenarii,* with a comma, both printings. No foot note."
+    },
+    {
+      "from": "0401A",
+      "to": "0401A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0401",
+      "source": "b54 c0401.png read by eye in half-column crops at native size, corners and last lines; u176 c0401.png in strips at the doubtful places only, and by OCR",
+      "found": "To the end of CAP. X, letter for letter. The rest of the page is S104's. No foot note."
+    }
+  ]
+}

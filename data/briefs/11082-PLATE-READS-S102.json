@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S102, Victorine C5, De sacramentis, chunks 0077-0082. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-c5/u176",
+ "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0371C",
+   "to": "0372D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0371",
+   "source": "b54 c0371.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0371.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "From CAP. PRIMUM to the foot. mitti non habet: the non is on b54, clogged but plain (our file already patched). Head of the book INCARTIONE in both printings. No difference from our file."
+  },
+  {
+   "from": "0373A",
+   "to": "0374D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0373",
+   "source": "b54 c0373.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0373.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "No difference. 374D duerum, the third letter an e with its bar; 1879 duorum. A reader's oblique stroke after facere 374D."
+  },
+  {
+   "from": "0375A",
+   "to": "0376D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0375",
+   "source": "b54 c0375.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0375.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "No difference. quae 375A with a broken e. Reader's pencil underlines at the names of the Fathers."
+  },
+  {
+   "from": "0377A",
+   "to": "0378D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0377",
+   "source": "b54 c0377.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0377.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "No difference. 377A tamem plain; 1879 tamen. substantiae 377A, the b not printed. 378A (I Cor. x?i): the second sign is worn, x or v; 1879 xxi; our XXI stands. singularitatem voluit plain in both."
+  },
+  {
+   "from": "0379A",
+   "to": "0380D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0379",
+   "source": "b54 c0379.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0379.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "No difference. non potestatis 379D plain in both printings. No stop after ex pleno plenus 379D. Stop after Sabellius dicit 380B in both."
+  },
+  {
+   "from": "0381A",
+   "to": "0382D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0381",
+   "source": "b54 c0381.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0381.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "One difference, doubtful: 381D a quo, the last letter broken; our file a que (pending). gratiae aequale 381B plain in both. Stop and small letter after (Hebr. vii). in; 1879 comma. 382B liberatam plain; 1879 liberam, its own fault."
+  },
+  {
+   "from": "0383A",
+   "to": "0384D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0383",
+   "source": "b54 c0383.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0383.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "No difference. culpae obnoxia non fuit 383A plain in both printings. (Luc. iii) as our file. A pen stroke between provocavit. and De merito 384B is a reader's: no paragraph."
+  },
+  {
+   "from": "0385A",
+   "to": "0386D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0385",
+   "source": "b54 c0385.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0385.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "No difference. in excellentiam Deitatis 386A plain in both. Migne's bracket [nomen tuum] 386C."
+  },
+  {
+   "from": "0387A",
+   "to": "0387B",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0387",
+   "source": "b54 c0387.png read by eye in half-column crops at native size, corners and last lines, and its OCR compared with our Latin; u176 c0387.png by OCR, and by eye in strips at the doubtful places only",
+   "found": "Left column to CAP. VI (cont.), the paragraph Sed dicunt. No difference. congruum 387B plain."
+  }
+ ]
+}
