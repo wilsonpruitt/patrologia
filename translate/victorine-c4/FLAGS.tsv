@@ -1,0 +1,1080 @@
+id	col	chunk	stint	type	tei	reprints_alt	s262_ocr	viewed	verdict	note
+F001	0683B	0000	S76	letters	LIBRI	LIBR!	LIBRI (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "LIBR!"
+G001	0683B	0000	S76	nonword-vote	dilatatae	dilatatee		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+M01	0683B	0000	S76	hand	title			YES	patched	no main title in TEI; plate: IN APOCALYPSIM JOANNIS / LIBRI SEPTEM. (large caps) above PRIMUS PROLOGUS -- patched (11552.json title section)
+F006	0683D	0000	S76	letters	civitates:	tes	tes	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "tes"
+M02	0683D	0000	S76	hand	bare			YES	patched	stray <pb n="0683"/> with no band letter before 0683D -- patched (removed)
+F002	0684B	0000	S76	del	Et		Et. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F003	0684C	0000	S76	letters	prudentiae	prudenti	prudentie (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "prudenti"
+F004	0684C	0000	S76	del	PROLOGUS		(absent)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F005	0684C	0000	S76	nonword	stringens		(absent)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F007	0684D	0000	S76	insert	audita	hae	audita (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "hae"
+G002	0684D	0000	S76	nonword-vote	Smyrnam,	Symrnam,		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+G003	0684D	0000	S76	nonword-vote	Philadelphiam,	Philadelpham,		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F008	0685B	0000	S76	letters	ad	ab	ad (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "ab"
+M03	0685B	0000	S76	hand	anchor			YES	patched	duplicate 0685A and 0686A after the Book I head: plate has the band letter once, upper half -- patched (removed)
+F009	0685C	0000	S76	nonword	illuminandam	adilminandam / adilluminandam	illuminandam (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "adilminandam / adilluminandam"
+F011	0686C	0001	S76	insert	gratia,	p	gratia, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "p"
+F010	0686D	0001	S76	del	ad		ad (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F012	0687A	0001	S76	letters	suaviter	VICTORIS	suaviter (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "VICTORIS"
+G004	0687A	0001	S76	nonword-vote	sacratissimorum	saeratissimorum		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F013	0687B	0001	S76	letters	est	et	esi	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "et"
+F014	0687C	0001	S76	letters	primis	primus	primis (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "primus"
+F015	0687C	0001	S76	del	in		in (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+G005	0687C	0001	S76	nonword-vote	Palmos	Patmos		YES	Y	CRUX-RULING: TEI Palmos (687C), elsewhere Patmos x4. s262 enlarged shows a stem without visible crossbar (1-bit scan); the reprints show Patmos with a bar, but the reprints are a different casting (they also print habent for babent), so they are not proof of what the plate carries. NOT patched (SETUP RULING R8).
+F016	0688A	0001	S76	letters	quae	qui	quie.	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qui"
+F017	0688A	0001	S76	letters	quasdam	quadam	quasdam (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "quadam"
+G006	0688A	0001	S76	nonword-vote	formativae	formativie		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F018	0688B	0001	S76	letters	quae	qui:	qua	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qui:"
+F019	0688B	0001	S76	letters	quae	qua	qua	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qua"
+F020	0688B	0001	S76	letters	nube,	nubes	nube, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "nubes"
+F021	0688B	0001	S76	letters	immaterialem	materialem	immaterialem (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "materialem"
+F022	0688C	0001	S76	letters	sacris	saeris	sacris (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "saeris"
+F025	0688C	0001	S76	insert	(Gen.	1).	(Gen. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "1)."
+F023	0688D	0001	S76	letters	Aliquando,	quando,	Aliquando, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "quando,"
+F024	0688D	0001	S76	nonword	fluminaque		fluminaque (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+G007	0688D	0001	S76	nonword-vote	circumponunt,	cireumponunt,		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F026	0689A	0001	S76	letters	et	est	et (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "est"
+F027	0689A	0001	S76	nonword	circumformantem	cireumformantem / nformantem / eireumformanten	circumformantem (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "cireumformantem / nformantem / eireumfor"
+G008	0689B	0002	S76	nonword-vote	seduceretur	sedueeretur		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F028	0689D	0002	S76	letters	deditus,	debitus,	deditus, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "debitus,"
+F029	0690A	0002	S76	letters	qui	quia	qui (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "quia"
+F030	0690B	0002	S76	letters	significationem,	significatio"^	significationem, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "significatio"^"
+G009	0690B	0002	S76	nonword-vote	fluctuet,	fluetuet,		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F032	0690C	0002	S76	insert	eum	hoe	eum (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "hoe"
+F031	0690D	0002	S76	del	ergo		ergo (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F041	0691A	0002	S76	insert	(Sap.	1).	(Sap. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "1)."
+F033	0691B	0002	S76	letters	fontem	frontem	fontem (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "frontem"
+F034	0691C	0002	S76	letters	inferiora.	interiora.	inferiora. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "interiora."
+F035	0691D	0002	S76	letters	tuis	(uis	(uis	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "(uis"
+F042	0691D	0002	S76	insert	noster,	et	noster, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "et"
+F036	0692A	0002	S76	letters	datur	tur	datur (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "tur"
+F037	0692A	0002	S76	letters	quidem	dem	quidem (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "dem"
+F043	0692A	0002	S76	insert	(Joan.	1).	(Joan. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "1)."
+F044	0692A	0002	S76	insert	Unicuique	da	Unicuique (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "da"
+F045	0692A	0002	S76	insert	sancto,	p	sancto, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "p"
+F038	0692C	0002	S76	letters	accipere,	pere,	accipere, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "pere,"
+F039	0692C	0002	S76	letters	utrosque	utroque	utro:	YES	Y	CRUX-RULING: s262 (enlarged 3x) prints "utro:que", a stacked pair of specks where TEI has "s", not a letter; the three 1880 reprints print "utroque". TEI "utrosque" is on no witness. NOT patched (s262 specks); ruling needed (SETUP RULING R7).
+M08	0692C	0002	S76	hand	indent			YES	NOTE	plate starts a new indented paragraph after "Sequitur :" before an italic lemma (692C, 693D, 710D ...); TEI keeps the lemma in the same <p>; layout only, no text change -- NOTE
+F040	0692D	0003	S76	letters	a	ad	a (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "ad"
+G010	0692D	0003	S76	nonword-vote	essentiarum	esssentiarum		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F046	0693A	0003	S76	letters	divinae	divin:	divinx	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "divin:"
+F050	0693B	0003	S76	insert	Ad	hoe	Ad (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "hoe"
+F047	0693C	0003	S76	letters	demonstratur	monstratur	demonstratur (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "monstratur"
+F051	0693C	0003	S76	insert	debeat,	de|	debeat, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "de|"
+F048	0693D	0003	S76	letters	caecam	cam	c:ecam (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "cam"
+F052	0694A	0003	S76	insert	citius	ae	citius (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "ae"
+F049	0694C	0003	S76	letters	sanctae	sanct	sancte. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "sanct"
+F053	0694D	0003	S76	insert	(Joan.	1)	(Joan. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "1)"
+F054	0695A	0003	S76	letters	oculis	lis	oculís (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "lis"
+F055	0695A	0003	S76	letters	prophetiae	prophetia	prophetie (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "prophetia"
+F058	0696B	0004	S76	insert	quod	p	quod (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "p"
+G011	0696B	0004	S76	nonword-vote	incomputabilitatem	ineomputabilitatem		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F056	0696D	0004	S76	letters	ex	er	ex (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "er"
+F057	0696D	0004	S76	letters	Filii,	Fili,	Filii, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "Fili,"
+F059	0696D	0004	S76	insert	completur.	SeD	coinpletur.	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "SeD"
+G012	0696D	0004	S76	nonword-vote	excluserimus,	exeluserimus,		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F060	0697A	0004	S76	letters	Christo	Christi	Christo (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "Christi"
+F061	0697A	0004	S76	letters	ipso	ipsa	ipso (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "ipsa"
+F062	0697B	0004	S76	letters	fidele	fide	fidele (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "fide"
+F063	0697B	0004	S76	del	et		et (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F069	0697B	0004	S76	insert	leguntur	in	leguntur (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "in"
+F064	0697C	0004	S76	del	sua		sua (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F065	0697D	0004	S76	letters	quia	qui	quia (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qui"
+F066	0697D	0004	S76	letters	babent	habent	babent (=)	YES	Y	CRUX: s262 prints b for h (closed bowl, enlarged 2.6x): Migne's type, not patched. The 1880 reprints print habent (a different, lighter casting).
+F067	0697D	0004	S76	letters	praeliis	prediis	przliis	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "prediis"
+F068	0698B	0004	S76	del	et		et (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F070	0698C	0004	S76	insert	in	hoe,	in (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "hoe,"
+F071	0699A	0005	S77	letters	terrae,	terra,	terre, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "terra,"
+F072	0699B	0005	S77	letters	ut	et	UL	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "et"
+F073	0699B	0005	S77	letters	sic	si^	sic (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "si^"
+F074	0699C	0005	S77	neg1	ne	me	ne. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "me"
+F075	0699D	0005	S77	letters	terrae,	terra,	terre, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "terra,"
+F076	0699D	0005	S77	nonword	infidelitalis,	infidelitalis,sive / infidelilalis,sive	in(idelitalis,	YES	Y	CRUX: s262 and the reprints (hyphen "infideli-/talis") print infidelitalis for infidelitatis: Migne's misprint; not patched.
+F079	0700A	0005	S77	insert	declaratio	p	declaratio (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "p"
+F077	0700B	0005	S77	letters	quaecunque	quicunque	quecunque (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "quicunque"
+F080	0700B	0005	S77	insert	creaturae	c;	creaturz	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "c;"
+F078	0700D	0005	S77	letters	sacris.	saeris.	sacris. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "saeris."
+F081	0701A	0006	S77	letters	ei	et	el	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "et"
+F082	0701A	0006	S77	del	ac		ac (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F093	0701A	0006	S77	insert	suo,	ae	$uo,	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "ae"
+F083	0701B	0006	S77	letters	intramus,	intra-	intramus, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "intra-"
+F084	0701B	0006	S77	letters	angelum	angulum	angelum (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "angulum"
+F085	0701B	0006	S77	del	et		et (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F086	0701B	0006	S77	nonword	vincentibus.	vineentibus. / ibus. / incentibus.	vincentibus, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "vineentibus. / ibus. / incentibus."
+F087	0701C	0006	S77	letters	aliis	alis	aliis (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "alis"
+F088	0701D	0006	S77	nonword	calcabit	ealeabit / lcabit / ealcahit	calcabit (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "ealeabit / lcabit / ealcahit"
+F089	0702B	0006	S77	letters	quae	qua	quz	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qua"
+F090	0702B	0006	S77	letters	vocatur	vocamus	vocatur (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "vocamus"
+F091	0702C	0007	S77	letters	primae	primo	prima	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "primo"
+F092	0702C	0007	S77	letters	quae	qui	qua	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qui"
+F094	0702C	0007	S77	insert	(Apoc.	1.	(Apoc. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "1."
+F095	0703A	0007	S77	letters	est,	idest,	est, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "idest,"
+F096	0703B	0007	S77	letters	mundo	modo	mundo (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "modo"
+F097	0703C	0007	S77	letters	arca	area	arca (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "area"
+F098	0703D	0007	S77	nonword	patiorque	patrorque / patriorque	patiorque (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "patrorque / patriorque"
+F099	0704A	0007	S77	letters	vidit	dit	vidit (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "dit"
+F100	0704A	0007	S77	letters	divinae	divin:	divinz	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "divin:"
+F101	0704B	0007	S77	letters	quae	qui	quze	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qui"
+F103	0704B	0007	S77	insert	ei	os	ei (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "os"
+G013	0704B	0007	S77	nonword-vote	Philadelphiae.	Philadelphi».		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F102	0704C	0007	S77	letters	praemittit	promittit	praemittit (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "promittit"
+F104	0704C	0007	S77	insert	in	hae	in (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "hae"
+F105	0704D	0007	S77	insert	reducitur,	ae	reducitur, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "ae"
+F106	0705B	0007	S77	neg1	non	n	non (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "n"
+F107	0705B	0007	S77	letters	quae	qua	qua	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qua"
+F108	0705B	0007	S77	nonword	inhaerebam	inhsrebam / inh»rebam / inhzrebam	inhzrebam	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "inhsrebam / inh»rebam / inhzrebam"
+G014	0705B	0007	S77	nonword-vote	postposueram.	postposueram.Conversus		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F109	0705D	0008	S77	letters	XVIII)	xvii).	xvni).	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "xvii)."
+F110	0706A	0008	S77	letters	mamillas	mammillas	mamillas (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "mammillas"
+G015	0706A	0008	S77	nonword-vote	cohibitionem	bitionem		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F111	0706B	0008	S77	letters	Joanni	Joannis	Joanni (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "Joannis"
+F112	0706B	0008	S77	letters	mammillas,	mamillas,	mammillas, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "mamillas,"
+F114	0706B	0008	S77	insert	dixit	c	dixit (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "c"
+G016	0706B	0008	S77	nonword-vote	vitiositatis,	visiositatis,		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F113	0706D	0008	S77	nonword	candeat,		can23	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+M06	0706D	0008	S77	hand	locator			YES	CRUX	(I Cor. XII) printed so on s262; "Caput Christi Deus" is 1 Cor 11:3 -- CRUX (wrong locator as printed)
+F115	0707A	0008	S77	letters	differentiam	differentia	differentiam (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "differentia"
+F116	0707B	0008	S77	letters	omnimoda	omnimodo	omnimoda (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "omnimodo"
+F117	0707C	0008	S77	letters	quosque,	quoque,	quosque, (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "quoque,"
+F118	0707D	0008	S77	letters	infirmi	infirmis	infirmi (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "infirmis"
+M07	0708A	0008	S77	hand	locator			YES	CRUX	(Psal. XIX) printed so on s262; "In omnem terram exivit sonus" is Ps 18:5 in the Vulgate numbering the work otherwise uses -- CRUX (wrong locator as printed)
+F119	0708B	0008	S77	neg1	non	n	non (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "n"
+F120	0708B	0008	S77	letters	debebant	debeant	debebant (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "debeant"
+F121	0708B	0008	S77	letters	namque	que	namque (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "que"
+G017	0708C	0008	S77	nonword-vote	pullulaverant,	pullullaverant,		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+F122	0708D	0008	S77	letters	praesumere	sumere	przesumere	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "sumere"
+F123	0708D	0008	S77	del	IV)		(absent)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+G018	0708D	0008	S77	nonword-vote	emendarent.	emendarent.Quod		YES	N	viewed on s262: TEI = plate; reprint OCR noise
+M04	0709A	0008	S77	hand	visilibus			YES	CRUX	s262 prints "visilibus" (for visibilibus), enlarged 2.3x: Migne's type; not patched -- CRUX
+F124	0709B	0009	S77	letters	tam	sitam	tam (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "sitam"
+F125	0709C	0009	S77	neg1	nullae	nulli / lle	nulle (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "nulli / lle"
+F126	0709C	0009	S77	letters	manifestatae	manifeste	manifestata	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "manifeste"
+F127	0709C	0009	S77	letters	visibilis	visibilia	visibilis (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "visibilia"
+F128	0709D	0009	S77	letters	forma,	formas,	forma (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "formas,"
+M05	0709D	0009	S77	hand	locator			YES	CRUX	(Sap. XXXI; Matth. XIII) printed so on s262; Sap has 19 chapters; the lemma Fulgebunt justi is Sap 3:7 -- CRUX (wrong locator as printed)
+F129	0710D	0009	S77	letters	vel	ve	vel (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "ve"
+F130	0711A	0009	S77	del	A		À (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise
+F139	0711B	0009	S77	insert	In	p	In (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "p"
+F131	0711C	0009	S77	letters	demonstrandam	demonstrandum	demonstrandam (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "demonstrandum"
+F132	0711C	0009	S77	neg1	nisi	misi	nisi (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "misi"
+F133	0711D	0009	S77	letters	et	e.	et (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "e."
+F134	0712A	0009	S77	letters	quae	qua	qua	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qua"
+F135	0712B	0009	S77	letters	consequenter	sequenter	consequenter (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "sequenter"
+F136	0712D	0010	S78	neg1	non	mon	mon	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "mon"
+F137	0712D	0010	S78	letters	quae	qua-	quz	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "qua-"
+F138	0712D	0010	S78	letters	referuntur.	feruntur,	referuntur. (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "feruntur,"
+F140	0712D	0010	S78	insert	pluraliter	re«	pluraliter (=)	YES	N	viewed on s262 crop (flag sheet, 0.7x) and in the line-by-line pass: TEI = plate; reprint/OCR noise; reprints read "re«"
+F141	0713A	0010	S78	letters	praelatione	prolatione	przelatione	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F142	0713A	0010	S78	letters	sacra	saera	sacra (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F145	0713A	0010	S78	insert	(Marc.	xu).	(Marc. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F143	0714A	0010	S78	del	Hoc		Hoc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F146	0714A	0010	S78	insert	curamus.	Hoe	curamus. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F144	0714D	0010	S78	del	hac		hac (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F147	0714D	0010	S78	insert	(Galat.	1).	(Galat. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F148	0714D	0010	S78	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F149	0714D	0010	S78	insert	(Matth.	xu	(Matth. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F150	0715B	0010	S78	letters	nonnunquam	nunquam	nonnunquam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F158	0715C	0010	S78	insert	recte	ae	recte (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F151	0716A	0011	S78	letters	et	e£	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F152	0716A	0011	S78	del	hoc		hoc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F159	0716A	0011	S78	insert	passus	hoe	passus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F153	0716B	0011	S78	letters	namque	que	namque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F154	0716C	0011	S78	letters	bonum	num	bonum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F155	0716C	0011	S78	letters	to	te	te	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F156	0716C	0011	S78	neg1	Non	Nou	Non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F157	0716C	0011	S78	nonword	evacuatus.	ovaeuatus. / evacua / evaceuatus.	evacuatus., (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F160	0717B	0011	S78	letters	Hortamur	Hor-	Horlamur	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F168	0717B	0011	S78	insert	fecit.	Hoe	fecit. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F161	0717C	0011	S78	letters	facta	faeta	facta (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F169	0717C	0011	S78	insert	diligendi	ae	diligendi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F162	0717D	0011	S78	letters	unam	unum	unam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F163	0718C	0011	S78	letters	veroadjicit:	adjicit:	veroadjieit	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F164	0718C	0011	S78	letters	facta	faeta	facta (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F170	0718C	0011	S78	insert	ubi	vero	ubi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F165	0718D	0011	S78	letters	Smyrnae.	Smyrna.	Snyrne.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F166	0718D	0011	S78	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F167	0718D	0011	S78	letters	vitae	vita	vite (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F171	0718D	0011	S78	insert	(Apoc.	1).	(Apoc. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F172	0719A	0012	S78	letters	sermonem	sermo-	sermonem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F173	0719A	0012	S78	letters	subvenire;	venire	subvenire (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F177	0719A	0012	S78	insert	sermonem	nem	sermonem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F178	0719A	0012	S78	insert	posse	sub-	posse (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F174	0720A	0012	S78	letters	nonnunquam	nonnumquam	nonnunquam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F175	0720A	0012	S78	nonword	praemuniens,	premuniens,et / prtemuniens,et / prademuniens,et	praemuniens, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F179	0720A	0012	S78	insert	corroborans	ad	corroborons	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F180	0720B	0012	S78	insert	patienter	ae	patienter (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F176	0720C	0012	S78	letters	eum	cum	cum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F181	0720C	0012	S78	insert	non	hoe	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G019	0720C	0012	S78	nonword-vote	probemini	bemini		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "bemini" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F182	0721B	0012	S78	letters	suam,	tuam,	suam, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F183	0721B	0012	S78	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F184	0721C	0013	S78	letters	Haec	Hoc.	Hacc	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F185	0721C	0013	S78	nonword	romphaeam	romphoam / romphaam / romphaoam	rompheam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F186	0721C	0013	S78	letters	Satanae	Satana	Salane	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F188	0721C	0013	S78	insert	(Apoc.	n).	(Apoc. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G020	0721D	0013	S78	nonword-vote	resecaret.	corrigiresecaret.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "corrigiresecaret." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F187	0722A	0013	S78	nonword	Romphaeam	homphieam / Romphream / Romphieam	Romplieam	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F189	0722D	0013	S78	insert	meum,	hoe	meum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F194	0723A	0013	S78	insert	utroque	ci-	utroque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F195	0723B	0013	S78	insert	exemplo	per- p	exemplo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F190	0723C	0013	S78	del	hoc		hoc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F196	0723C	0013	S78	insert	in	hoe	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F191	0723D	0013	S78	letters	si	etsi	si (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F197	0723D	0013	S78	insert	praelatorum	rum	prelatorum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F192	0724A	0013	S78	letters	Ite,	//e,	Ite, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F193	0724B	0013	S78	neg1	nisi	iust	nisi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F198	0724B	0013	S78	insert	Cor.	n),	Cor. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F199	0724C	0013	S78	insert	in	hoe	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F203	0725B	0014	S78	insert	aurichalco,	per- p	aurichalco, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F200	0725C	0014	S78	letters	verborum	verbo-	verborum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F204	0725C	0014	S78	insert	verborum	rum	verborum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F201	0725D	0014	S78	nonword	idolothytis.	idolothytis.Postquam / idolot / deidolothytis.Postquam	idolothytis, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F202	0726D	0014	S78	letters	aeterna	terna	zlerna	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F205	0727A	0014	S78	letters	VII)	vi),	vii), (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F209	0727A	0014	S78	insert	in	hae	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F206	0727B	0014	S78	nonword	Thyatirae	Thyatime / Thyatirie / Thyalirce	Thyatirze	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F210	0727D	0015	S78	insert	et	de	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F207	0728A	0015	S78	letters	secuti	seculi	seculi	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F211	0728A	0015	S78	insert	promittit,	hoe	promittit, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F212	0728A	0015	S78	insert	accepit.	Hoe	accepit. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F208	0728D	0016	S79	letters	apparebat,	appare.	appare-	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F213	0729A	0016	S79	letters	oculto	occulto	oculto (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F215	0729A	0016	S79	insert	veritate	jus-	veritate (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F216	0729B	0016	S79	insert	ad	p	ad (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G021	0729B	0016	S79	nonword-vote	absconsione	abseonsione		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "abseonsione" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F214	0729D	0016	S79	letters	ea	a	ea (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F217	0730A	0016	S79	insert	in	hoe	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F218	0730D	0016	S79	insert	exemplo	cum	exewplo	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F219	0731C	0016	S79	nonword	circumdantur,	cireumda:stur, / cireumda:.tur, / circumdatur,	circumdantur, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F220	0732C	0017	S79	letters	recta	recte	recta (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F221	0732D	0017	S79	nonword	Philadelphiae.	Philadelphia. / Philadelphiw. / Philadelphüc.	Philadelphice.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F222	0732D	0017	S79	neg1	nemo	nem	nemo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F223	0732D	0017	S79	neg1	nec	nee / ne	nec (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F224	0733A	0018	S79	letters	suae	sum	sux	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F225	0733A	0018	S79	letters	divinae	divin:	divina	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F226	0733C	0018	S79	del	Hoc		Hoc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F227	0733C	0018	S79	del	ac		ac (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F235	0733C	0018	S79	insert	significavit.	Hoe	significavit. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F236	0733C	0018	S79	insert	David,	ae	David, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F228	0733D	0018	S79	letters	quae	qui	quz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F229	0734A	0018	S79	letters	despexerit.	despexit.	despexerit. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F230	0734A	0018	S79	del	tua.		tua. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F231	0734A	0018	S79	neg1	ne	no	ne (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F232	0734A	0018	S79	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F233	0734B	0018	S79	nonword	collocamus.		collocamus. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F234	0734D	0018	S79	del	eum		eum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F237	0734D	0018	S79	insert	suum	cam	Buum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F238	0735A	0018	S79	letters	ut	«t	ut (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F239	0735A	0018	S79	letters	tuos.	(uos.	tuos, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F240	0735D	0018	S79	letters	finem	fidem	finem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F245	0735D	0018	S79	insert	proficeret.	Hoe	proficeret. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F241	0736A	0019	S79	letters	reliquit	relinquit	reliquit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F242	0736B	0019	S79	letters	donum	domum	donum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F243	0736B	0019	S79	nonword	aeneae	«nece / onec / ceneze	ines	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F244	0736C	0019	S79	neg1	non	nom	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G022	0736C	0019	S79	nonword-vote	apprehensibile,	apprehensibile,sed		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "apprehensibile,sed" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F246	0737A	0019	S79	letters	continentur	continenter	continentur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F249	0737B	0019	S79	insert	dixit:	p	dixit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F247	0737C	0020	S79	letters	creaturae	creatura	creatura	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F248	0737C	0020	S79	neg1	neque	'ue	neque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F250	0739A	0020	S79	letters	diceret:	deceret	diceret (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F265	0739A	0020	S79	insert	nudus;	ae	rudus	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F251	0739B	0020	S79	letters	satus	salus	safus	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F252	0739C	0020	S79	del	per		per (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F253	0739C	0020	S79	letters	etsi	si	etsi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F266	0739C	0020	S79	insert	in	imper-	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G023	0739C	0020	S79	nonword-vote	imperfecto	fecto		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "fecto" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F254	0739D	0020	S79	letters	tuae,	tua,	tue (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F255	0739D	0020	S79	letters	haec	hac	hasc	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F256	0739D	0020	S79	letters	caecum	cum	caecum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G024	0739D	0020	S79	nonword-vote	induaris,	albisinduaris,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "albisinduaris," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F257	0740A	0021	S79	letters	suadeo	deo	suadeo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G025	0740A	0021	S79	nonword-vote	inungere,	oculosinungere,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "oculosinungere," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G026	0740A	0021	S79	nonword-vote	orneris,	orneris,et,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "orneris,et," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F258	0740B	0021	S79	letters	quisquis	quisque	quisquis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F259	0740B	0021	S79	neg1	non	mon	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F267	0740C	0021	S79	insert	Domini	p	Domini (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F260	0740D	0021	S79	letters	sensus	sensu:	sensus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F261	0740D	0021	S79	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F262	0740D	0021	S79	letters	quos	quo:	quos (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F263	0740D	0021	S79	letters	divino	vino	divino (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F264	0740D	0021	S79	letters	quos	quo:	quos (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F268	0740D	0021	S79	insert	Aliter.	Col	Aliter. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F269	0740D	0021	S79	insert	ad	su	ad (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F270	0740D	0021	S79	insert	oculos	car.	oculos (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F271	0741C	0021	S79	letters	consessum	concessum	consessum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F272	0741C	0021	S79	letters	Qui	Quid	Qui (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F273	0741D	0021	S79	del	hoc		hioc	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F274	0741D	0021	S79	neg1	neque	eque	neque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F277	0741D	0021	S79	insert	in	hoe	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F275	0742A	0021	S79	nonword	Laodiceae	Laodicec / Laodicece / Laodicecx	Laediceze	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F278	0742A	0021	S79	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G027	0742A	0021	S79	nonword-vote	Thyatirae.	Thyatirz.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "Thyatirz." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F276	0742C	0021	S79	letters	episcopo,	scopo,	episcopo, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F279	0743A	0022	S80	del	A		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F280	0743B	0022	S80	neg1	non	nou	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G028	0743B	0022	S80	nonword-vote	perpulchre	perpulehre		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "perpulehre" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F281	0743C	0022	S80	letters	Istae	Ista	Iste (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F282	0743C	0022	S80	letters	quae	qua	quz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F283	0743C	0022	S80	del	IV)		wv).	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F284	0744B	0023	S80	letters	clare	clara	clare (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F285	0744C	0023	S80	letters	mecum,	cum,	meeum,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F293	0745A	0023	S80	insert	est	pro&	est (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G029	0745B	0023	S80	nonword-vote	theologo	logo		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "logo" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F286	0745C	0023	S80	nonword	smaragdinae.	smaragdind.]n / smara. / smavragd'we.	amaragdina.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F287	0745C	0023	S80	letters	quae	qui	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F294	0745C	0023	S80	insert	permansura.	Se|	permansura. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G030	0745C	0023	S80	nonword-vote	verisimilius	versimilius		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "versimilius" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F288	0745D	0023	S80	letters	dono	domo	dono (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F289	0745D	0023	S80	del	In		Jn (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F290	0745D	0023	S80	letters	mirabilia	mira-	bilia	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F295	0745D	0023	S80	insert	prius.	lu	prius. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F291	0746A	0023	S80	letters	et	SEPTEM.	et. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F296	0746C	0023	S80	insert	firmum	ae	firmum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F292	0746D	0023	S80	letters	sacro	saero	sacro (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G031	0746D	0023	S80	nonword-vote	smaragdinae.	smaragdinie,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "smaragdinie," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F297	0747B	0024	S80	letters	coronae	corona	corone (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F303	0748B	0024	S80	insert	describitur,	ae	describitur, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F298	0748C	0024	S80	letters	memorantur,	morantur,	memorantur, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F299	0748C	0024	S80	letters	ut	v	ut (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F300	0748C	0024	S80	letters	XII)	xi).	xir).	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F301	0748C	0024	S80	letters	miseratione	ratione	miseratioue	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F302	0748D	0024	S80	letters	illuminat	illuminet	illuminat (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G032	0748D	0024	S80	nonword-vote	septempliciter	ptempliciter		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "ptempliciter" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G033	0748D	0024	S80	nonword-vote	crystallo.	erystallo.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "erystallo." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G034	0748D	0024	S80	nonword-vote	crystallo	erystallo		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "erystallo" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G035	0749A	0024	S80	nonword-vote	sardini,	sardinij		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "sardinij" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F304	0749C	0025	S80	nonword	multiformiter	multüformiter / pulehritudiulüformiter / mulüformiter	multiforibiler	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F305	0749D	0025	S80	nonword	praesignari,	prosienari, / priesignari, / preesignari,	przsignari,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G036	0750A	0025	S80	nonword-vote	volanti.	volanti.Primum		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "volanti.Primum" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F307	0750B	0025	S80	insert	mysterium	re«	mysterium (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F306	0750C	0025	S80	letters	bovis	bonis	bovis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F308	0750D	0025	S80	insert	(Matth.	1),	(Matth. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F309	0750D	0025	S80	insert	typum	si,	typum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F310	0751A	0025	S80	letters	XIII.)	xui).	xin.)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F311	0751B	0025	S80	letters	semen	men	semen (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F319	0751B	0025	S80	insert	bonum	se- p	honum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F312	0751C	0025	S80	letters	humanitatem	humani-	humanitatem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F313	0751C	0025	S80	letters	desuper	super	desuper (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F320	0751C	0025	S80	insert	secundum	hoe	secundum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F321	0751C	0025	S80	insert	etiam	de	etiam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F314	0752A	0025	S80	letters	aperuit	operuit	aperuit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F315	0752C	0026	S80	neg1	nunquam	nun	nunquam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F316	0752D	0026	S80	letters	praesentis	sentis	presentis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F317	0752D	0026	S80	letters	Trinitas	Trinitatis	Trinitas (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F318	0752D	0026	S80	letters	Dominus	minus	Dominus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F322	0752D	0026	S80	insert	justitia,	Do-	justitia, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F325	0754A	0026	S80	insert	in	p	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F323	0754C	0026	S80	letters	Vere	Vero	Vere (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F324	0754D	0026	S80	letters	quae	qua	qui	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F326	0754D	0026	S80	insert	in	hoe	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F327	0755A	0027	S80	del	et		et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F328	0755D	0027	S80	letters	quae	qua	quee	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F329	0755D	0027	S80	letters	prophetae	propheta	prophet	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F330	0755D	0027	S80	letters	quae	qua	quee	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F331	0755D	0027	S80	letters	quae	qua	quee	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F332	0755D	0027	S80	neg1	neque	ne	neque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F333	0756A	0027	S80	letters	genus	nus	genus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F334	0756A	0027	S80	letters	operationem,	rationem,	operationem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F335	0756A	0027	S80	insert	respicere,	re,	respicere, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F336	0756C	0027	S80	insert	promissionem,	nem,	promissionem, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F337	0757C	0027	S80	letters	humittando	humiliando	luminando	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F339	0757C	0027	S80	insert	promissum	sum	promissum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F338	0757D	0027	S80	letters	quae	qua	que (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F340	0759A	0028	S80	letters	divinornm)	divinorum)	divinornm) (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F341	0759A	0028	S80	nonword	commensurationi.	comumensurationi. / cominensuralioni. / commensuraloni.	commensurationi. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F348	0759A	0028	S80	insert	Dignum,	in-	Dignum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F349	0759B	0028	S80	insert	congratulatio	p latio	congratulatio (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G037	0759B	0028	S80	nonword-vote	congratulatio	congratu-		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "congratu-" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F342	0759C	0028	S80	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F343	0759C	0028	S80	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F344	0759D	0028	S80	letters	andivi	audivi	audivi	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F350	0760A	0028	S80	insert	impensa.	Qua	impeusa.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F345	0760C	0028	S80	letters	praecedentibus	cedentibus	praxcedentibus	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F346	0760D	0029	S81	letters	sacramentum	mentum	sacramentum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F347	0760D	0029	S81	letters	Quae	Qui	Quz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F351	0761A	0029	S81	del	per		per (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F352	0761A	0029	S81	letters	paternae	paterni	paternz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F353	0761B	0029	S81	del	hac		hac (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F354	0761B	0029	S81	letters	locutum	locatum	locutum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F356	0761B	0029	S81	insert	unum,	p	unuin,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F357	0761B	0029	S81	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G038	0761C	0029	S81	nonword-vote	coruscantibus	coruseantibus		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "coruseantibus" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F355	0762C	0029	S81	del	elegit		elegit. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G039	0762D	0030	S81	nonword-vote	rubentes.	rubentes.Et		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "rubentes.Et" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F358	0763C	0030	S81	letters	ibi	ubi	ibi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F359	0763D	0030	S81	letters	sed	sedet	sed (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F360	0764A	0030	S81	letters	tantam	tantum	tantam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F361	0764A	0030	S81	del	fidelium		fidelium (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F362	0764D	0031	S81	letters	haereticorum	haereticum	herelicorum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F363	0764D	0031	S81	del	tertium		tertium (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F364	0764D	0031	S81	insert	et	ser»	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G040	0764D	0031	S81	nonword-vote	palliatam,	palliatam,et		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "palliatam,et" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G041	0764D	0031	S81	nonword-vote	obfuscatam.	obfuseatam.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "obfuseatam." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F365	0765A	0031	S81	del	hac		hac (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F369	0765A	0031	S81	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G042	0765C	0031	S81	nonword-vote	occultationem.	oecultationem.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "oecultationem." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F366	0765D	0031	S81	letters	evangelistarum,	evangelista,	evangelistarum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F367	0765D	0031	S81	letters	bordei	hordei	bordei (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G043	0765D	0031	S81	nonword-vote	bilibres	tresbilibres		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "tresbilibres" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G044	0766A	0031	S81	nonword-vote	haeriticis	heeriticis		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "heeriticis" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F368	0766C	0031	S81	del	et		et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F375	0767B	0032	S81	insert	magis	ae	magis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F370	0767D	0032	S81	letters	terrae,	terree,	terre, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F371	0768B	0032	S81	letters	singulae	singula	singule (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F372	0768B	0032	S81	letters	albae,	alba,	albe, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F373	0768B	0032	S81	letters	donec	nec	donec (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F374	0768C	0032	S81	letters	Sanctus	tus	Sanctus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F376	0769B	0033	S81	letters	stellae	stella.	stell	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F377	0769B	0033	S81	nonword	saeviet	scviet / seeviet / sceviet	seviet (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F386	0769B	0033	S81	insert	furor	cru-	furor (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F378	0769C	0033	S81	nonword	cilicinus,	cilieinus,quia / ilicinus,quia	cilicinua,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F379	0769D	0033	S81	del	coelorum		celorum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F380	0769D	0033	S81	letters	insulae	insula	insule (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F381	0769D	0033	S81	letters	terrae,	terra,et	terra,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F382	0769D	0033	S81	del	Coelum,		Coelum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F387	0770A	0033	S81	insert	sedentis	p	sedentis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F383	0770B	0033	S81	letters	et	e£.	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F384	0770C	0033	S81	letters	miserabilem	mirabilem	miserabileimn	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F385	0770C	0033	S81	letters	angelos	angulos.	angelos (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F388	0771A	0033	S81	letters	terrae	ter-	terre (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F389	0771A	0033	S81	letters	terrae,	terra,	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F390	0771A	0033	S81	neg1	neque	meque	neque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F400	0771A	0033	S81	insert	per	hoe	per (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F401	0771A	0033	S81	insert	refrenabit.	hoe	refrenabit, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G045	0771A	0033	S81	nonword-vote	refrenabit.	refrenabit.Per		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "refrenabit.Per" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F391	0771B	0033	S81	letters	terrae	terree	terrz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F392	0771B	0033	S81	letters	terrae,	terra	terre, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F393	0771C	0033	S81	letters	ex	ea	ex (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G046	0771C	0033	S81	nonword-vote	signationem	sigaationem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "sigaationem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F394	0772B	0034	S81	letters	praetermittitur,	premittitur,	'prztermittiter,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F395	0772B	0034	S81	neg1	non	not	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F396	0772C	0034	S81	letters	fructum	tum	fructum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F397	0772C	0034	S81	letters	et	ex	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F398	0772C	0034	S81	letters	praesentis	sentis	presentis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F399	0772D	0034	S81	letters	exauditio.	ditio.	exauditio, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F402	0772D	0034	S81	insert	per	hoe.	per (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F403	0773A	0034	S81	letters	interpretatur	interpretatus	interpretatur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F404	0773A	0034	S81	letters	judicis	judiciis	judicis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F405	0773A	0034	S81	letters	tuae	tus	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F406	0773B	0034	S81	letters	Quorum	Quo-	Quorum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F407	0773B	0034	S81	letters	eum	cum	eum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F408	0774A	0034	S81	del	Hi		Hi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F409	0775A	0034	S81	letters	completio	comple-	completio (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F410	0775B	0035	S81	del	est		est (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F411	0775B	0035	S81	del	VIII)		vim).	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F412	0775B	0035	S81	letters	sacra	saera	sacra (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F413	0776A	0035	S81	letters	ultima.	ultimo.	ultima. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F414	0776A	0035	S81	del	hac		hac (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F417	0776A	0035	S81	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F415	0776C	0035	S81	letters	datae	data	date (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F416	0776D	0035	S81	letters	remotus.	motus.	remotus. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F418	0777A	0035	S81	letters	mundo	modo	mundo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F419	0777C	0035	S81	letters	Et	£t	Et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F420	0777D	0035	S81	letters	fidem	dem	fidem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F421	0778A	0035	S81	letters	quaedam	quidam	quzdam	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F426	0778B	0035	S81	insert	CAPUT	11.	CAPUT (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F422	0778C	0036	S82	del	et		et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F423	0778C	0036	S82	letters	facta	faeta	facta (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F424	0778D	0036	S82	letters	terrae	terree	terr:	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F425	0778D	0036	S82	letters	Istas	Ista	Istas (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F427	0779A	0036	S82	del	partibus		partibus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G047	0779D	0036	S82	nonword-vote	excitaverat,	exeitaverat,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "exeitaverat," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F428	0780A	0036	S82	letters	est	idest	est (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F429	0780A	0036	S82	letters	et	e£	eL	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F430	0780A	0036	S82	letters	tanquam	quam	tanquam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F431	0780B	0036	S82	letters	Duae	Duce	Duze	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G048	0780B	0036	S82	nonword-vote	concitanda	citanda		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "citanda" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F432	0780C	0036	S82	letters	amarae	amara	amáree	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F433	0780C	0036	S82	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G049	0781B	0037	S82	nonword-vote	recreatur.	reereatur.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "reereatur." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G050	0781C	0037	S82	nonword-vote	seducitur,	sedueitur,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "sedueitur," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F434	0781D	0037	S82	nonword	deserentibus,	rentibus, / dese / entibus,	deserentibus, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F435	0782B	0037	S82	nonword	illaesae	illeesce / illesse / illesce	jlliesx	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F436	0782B	0037	S82	letters	dici	diei	diei	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F437	0782D	0037	S82	letters	Vae,	Vie,	Vze,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F438	0782D	0037	S82	letters	vae	vie.	ve (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F439	0782D	0037	S82	letters	quae	eaque	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F440	0782D	0037	S82	letters	Vae	Vie	Vae (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F441	0783A	0037	S82	letters	Vae	Vie	V2	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F442	0783B	0038	S82	letters	locustae	locusta	locusta	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F443	0783C	0038	S82	letters	sol	solet	sol (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F444	0783D	0038	S82	nonword	excaecantur.	eceecantur, / egcantur. / excccantur.	exczcantur,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F445	0783D	0038	S82	letters	Et	E(	Et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G051	0783D	0038	S82	nonword-vote	saliunt	saliuntper		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "saliuntper" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F446	0784A	0038	S82	letters	per	PARS	per (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F447	0784B	0038	S82	del	A		À (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G052	0784B	0038	S82	nonword-vote	cruciarent	eruciarent		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "eruciarent" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F448	0784C	0038	S82	letters	quinque	que	quinque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F449	0784C	0038	S82	letters	nonnunquam	nunquam	nonnunquam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F450	0784C	0038	S82	letters	occultam	tam	occultom	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F451	0784C	0038	S82	letters	videlicet	licet	videlicet (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F452	0784D	0038	S82	letters	impedimentum	mentum	impedimentum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F453	0784D	0038	S82	neg1	non	n«	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F454	0785C	0038	S82	letters	alae,	alie,	alie,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F455	0785C	0038	S82	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F456	0786A	0038	S82	letters	Vae	Vie	V2	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F457	0786A	0038	S82	letters	vae.	vie,	v.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F458	0786A	0038	S82	letters	continentur.	continetur,	continetur.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F463	0786A	0038	S82	insert	et	p	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F459	0786B	0038	S82	letters	vae	vse	va	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F460	0786B	0038	S82	letters	sexto	serto	sexto (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F461	0786C	0039	S82	del	hoc		hoc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F464	0786C	0039	S82	insert	in	hoe	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F462	0786D	0039	S82	letters	Solve	Solus	Solve (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F465	0787B	0039	S82	letters	numerus	numeris	numerus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F473	0787B	0039	S82	insert	exercitus	g	exercilus	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F466	0787C	0039	S82	del	per		per (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F467	0787D	0039	S82	nonword	excaecationis,	excccationis, / excszecationis, / exceecationis,	excecationis, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F468	0787D	0039	S82	nonword	excaecationis,	exerecationis / exctecationis / exciecationis	excecationis, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G053	0787D	0039	S82	nonword-vote	vitiositatis	vitiosatis		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "vitiosatis" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F469	0788A	0039	S82	letters	caudae	cauda	caude (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F470	0788B	0039	S82	neg1	neque	seque	neque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F471	0788B	0039	S82	letters	quae	qua	que (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F472	0788B	0039	S82	neg1	non	ion	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F474	0789A	0039	S82	letters	circumferunt	circum	cireum.ferunt	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F486	0789A	0039	S82	insert	totum	|A	totum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G054	0789B	0039	S82	nonword-vote	clamationem	elamationem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "elamationem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F475	0789C	0039	S82	letters	quae	qua	que (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F476	0789C	0039	S82	letters	quae	quà	que (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F477	0789D	0040	S82	letters	justitiae	justitia	justitie (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F478	0790A	0040	S82	letters	succedet	succedat	succedet (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F479	0790B	0040	S82	letters	XXXVIII)	xxxvi).	xxxvi).	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F480	0790B	0040	S82	letters	hic	hi	hi:	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F487	0790B	0040	S82	insert	(Eccle.	1).	(Eccle. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F481	0790C	0040	S82	letters	excercere	exercere	excercere (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F482	0790D	0040	S82	letters	liberabuntur	liberantur	liberabuntur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F483	0790D	0040	S82	letters	liberabitur	liberatur	Jiberabiur	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F484	0790D	0040	S82	del	in		in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F485	0790D	0040	S82	letters	praedicare,	prae-	pradi-	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F494	0791C	0040	S82	insert	amaricavit,	hoe	amaricavit, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F488	0791D	0040	S82	letters	praecepit	precipit	precepit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F495	0791D	0040	S82	insert	altare,	hoe	altare, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F489	0792B	0040	S82	letters	ostendant	ostendat	ostendant (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F490	0792C	0040	S82	del	Hi		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F491	0792C	0040	S82	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F492	0792C	0040	S82	letters	Quantam	Quantum	Quantam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F493	0792D	0040	S82	letters	quae	qua	quae (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F496	0793A	0041	S82	letters	quae	qua	que (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F497	0793A	0041	S82	nonword	cruxifixus	erizifixus / ixus / eruxifizus	cruxifizus	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F498	0793A	0041	S82	letters	vitae	vita:	vite (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F503	0793A	0041	S82	insert	dicta	p	dicta (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G055	0793A	0041	S82	nonword-vote	cruciaverunt	eruciaverunt		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "eruciaverunt" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F499	0793B	0041	S82	nonword	saeviet,	sceviet, / seeviet,	steviet,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G056	0793B	0041	S82	nonword-vote	tenebrositate	tenebrosilate		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "tenebrosilate" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F500	0793D	0041	S82	del	huc,		huc, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F501	0793D	0041	S82	letters	scilicet	licet	scilicet (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F502	0794C	0041	S82	letters	magnae,	magna,	magna	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F504	0794D	0042	S83	insert	spiritu	oris sui. in-	spiritu (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F505	0795A	0042	S83	letters	oris	VICTORIS	oris (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G057	0795A	0042	S83	nonword-vote	dimidiae	dimidis		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "dimidis" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F512	0795B	0042	S83	insert	(Joan.	1)	(Joan. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F513	0795B	0042	S83	insert	(Joan.	w).	(Joan. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F506	0795C	0042	S83	letters	quae	qua	qua:	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F507	0795D	0042	S83	nonword	desaeviunt,	desseviunt, / desemvtunt, / desiviunt,	deszviunt,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F508	0796B	0042	S83	del	et		et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F509	0796B	0042	S83	letters	quae	qui	qux»	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F510	0796C	0042	S83	letters	cui	qui	cui (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F511	0796D	0042	S83	letters	mortuos	tuos	mortuos (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F514	0797A	0042	S83	letters	vae	vie	vie	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F518	0797C	0043	S83	nonword	aenigmatibus	cenigmatibus / cnigmatibus	aenigmatibus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F519	0797C	0043	S83	del	in		in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F520	0797D	0043	S83	letters	progreditur.	progredi	progreditur. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F515	0798A	0042	S83	nonword	succedenter	suceedenter	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F516	0798A	0042	S83	nonword	succedenter	suecedenter	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F517	0798A	0042	S83	nonword	percurrendum	percucrendum	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F521	0798C	0043	S83	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F530	0799B	0043	S83	insert	et	p	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F522	0799C	0043	S83	letters	parem	partem	partem	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F523	0799D	0043	S83	del	principium		principium (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F524	0799D	0043	S83	del	per		per (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F525	0800A	0043	S83	del	et		et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F526	0800A	0043	S83	letters	istis	isti	istis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F527	0800C	0043	S83	nonword	praelibantur	ejuspreliabantur / prliabantur / ejuspraliabantur	praeliabantur	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F531	0800C	0043	S83	insert	isto	quanto	isto (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F528	0800D	0044	S83	letters	videntis	dentis	videntis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F529	0800D	0044	S83	nonword	praeliabantur	przelianbantur / prielianbàntur / przllanbantur	preliabantur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F532	0800D	0044	S83	insert	sanctorum	rum	sanctorum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G058	0801A	0044	S83	nonword-vote	coercendo.	coercendo.Et		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "coercendo.Et" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G059	0801B	0044	S83	nonword-vote	detineant.	detineant.Magis		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "detineant.Magis" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F533	0801C	0044	S83	letters	ut	et	et	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F534	0802A	0044	S83	letters	facta	faeta	facta (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F543	0802A	0044	S83	insert	qui	hap	qui (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F535	0802B	0044	S83	letters	projectione	protectione	deprójectione	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F536	0802B	0044	S83	letters	quos	quod	quos (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F537	0802B	0044	S83	nonword	seducuntur,	seducuntur,cternse / seducuntur,eternee / seducuntur,eternz	seducuntur, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G060	0802C	0044	S83	nonword-vote	projectio	projeetio		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "projeetio" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F538	0802D	0045	S83	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F539	0802D	0045	S83	letters	duae	du»	dug	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F540	0802D	0045	S83	letters	alae	al»	ale (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F541	0802D	0045	S83	letters	magnae,	magna,	magne, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F542	0802D	0045	S83	letters	XII)	xi).	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F544	0802D	0045	S83	insert	Sed	26	Sed (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G061	0803A	0045	S83	nonword-vote	volaret	velaretin		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "velaretin" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F550	0803B	0045	S83	insert	persequentis.	p tis.	persequentis. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F551	0803C	0045	S83	insert	aperiendo,	do,	 aperiendo, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F552	0803C	0045	S83	insert	orat,	quasi	orat, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F545	0803D	0045	S83	del	apertam		apertam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F553	0803D	0045	S83	insert	infideles	ad	infideles (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F546	0804A	0045	S83	letters	saevitia	vitia	szvitia	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F554	0804B	0046	S83	insert	fructibus	bus	fructibus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G062	0804B	0046	S83	nonword-vote	intermissionem	termissionem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "termissionem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F547	0804C	0046	S83	letters	Bestia	Bestiam	Bestia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F548	0804C	0046	S83	letters	namque	que	namque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F549	0804C	0046	S83	letters	Cujus	jus	Cujus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F555	0804D	0046	S83	insert	incantationem,	nem,	incantationem, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F556	0805D	0046	S83	letters	terrena	terram	terrena (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F557	0806A	0046	S83	letters	Qui	Quia	Qui (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F558	0806A	0046	S83	insert	corporaliter	ter	corporaliter (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F559	0806B	0046	S83	insert	CAPUT	Y.	UAPUT	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F560	0806D	0047	S83	insert	nonnunquam	quam	nonnunquam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F561	0806D	0047	S83	insert	habere	pro	habere (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G063	0806D	0047	S83	nonword-vote	fluctuant;	fluetuant		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "fluetuant" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G064	0807A	0047	S83	nonword-vote	crudelitates	erudelitates		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "erudelitates" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F562	0807B	0047	S83	letters	placita	placite	placita (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F574	0807B	0047	S83	insert	impiam	sua- p	impiam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F563	0807C	0047	S83	letters	subdit,	subditur,	subdit, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F564	0807C	0047	S83	del	se		se (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F565	0807C	0047	S83	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F566	0807C	0047	S83	letters	quicunque	quicumque	quicunque. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F567	0807D	0047	S83	letters	characterem	charitatem	characterem. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F568	0808A	0047	S83	letters	conformando	mando	conformanilo	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G065	0808A	0047	S83	nonword-vote	praeponentes	preeponentes		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "preeponentes" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G066	0808A	0047	S83	nonword-vote	descensionem,	sionem,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "sionem," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G067	0808A	0047	S83	nonword-vote	antichristianae,	antichristianze,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "antichristianze," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F569	0808B	0047	S83	letters	faciet	facient	faciet (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F570	0808B	0047	S83	letters	imaginem,	nem,	imagi«	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F571	0808B	0047	S83	del	hoc?		hoc? (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F575	0808B	0047	S83	insert	Quare	hoe	Quare (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G068	0808C	0047	S83	nonword-vote	respuet	puet		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "puet" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F572	0808D	0047	S83	letters	traditionem	ditionem	traditionem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F573	0808D	0047	S83	letters	secundum	dum	secundum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F576	0808D	0047	S83	insert	In	hoe	In (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F582	0809A	0047	S83	insert	hujusmodi	in-	hujusmodi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G069	0809B	0047	S83	nonword-vote	crescentia	erescentia		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "erescentia" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F577	0809C	0048	S83	letters	gentibus	genti.	gentibus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F578	0809D	0048	S83	letters	tutilant,	rutilant,	rutilant,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F579	0809D	0048	S83	del	quocunque		quoeunque	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F580	0809D	0048	S83	letters	Quae	Qui	Qux	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F581	0810B	0048	S83	nonword	praedicatam	preedieatam / predieatam / pridieatam	predicatam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F583	0810C	0048	S83	insert	(Galat.	w).	(Galat. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G070	0810C	0048	S83	nonword-vote	citharaeodorum	citharcedorum		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "citharcedorum" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G071	0811A	0048	S83	nonword-vote	citharoedorum,	cithareedorum,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "cithareedorum," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F584	0811B	0048	S83	letters	enlm	enim	enlin	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F585	0811C	0048	S83	letters	utroque	utrumque	utroque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F586	0811C	0048	S83	letters	non	mon	won	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F587	0812A	0049	S84	letters	honorem,	rem,	honorem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F588	0812B	0049	S84	letters	virtutum,	tutum,	virtutum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F589	0812B	0049	S84	letters	dividit	dit	dividit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F590	0812B	0049	S84	letters	salutis	tis	salutis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F591	0812B	0049	S84	letters	adoremus	mus	adoremus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F592	0812C	0049	S84	letters	quantum	tum	quantum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F595	0812C	0049	S84	insert	administrationem,	nem,	administrationem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G072	0812C	0049	S84	nonword-vote	celeritatem	tatem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "tatem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F593	0812D	0049	S84	letters	suaviter	ter	suaviter (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F594	0812D	0049	S84	letters	omnibus	bus	omnibus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F596	0813A	0049	S84	letters	datum	da-	da-	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F597	0813B	0049	S84	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F598	0813B	0049	S84	letters	futurum	futurorum	futurun	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F601	0813B	0049	S84	insert	est	p	est (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F602	0814A	0049	S84	insert	Dei,	hoe	Dei, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F599	0814B	0049	S84	letters	dololorem	dolorem	dololorem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G073	0814B	0049	S84	nonword-vote	characterem	racterem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "racterem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F600	0814D	0049	S84	letters	ad	ab	ad (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F603	0814D	0049	S84	insert	Domino	hoe	Domino (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G074	0814D	0049	S84	nonword-vote	attingetis	atlingetis		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "atlingetis" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F611	0815B	0049	S84	insert	fidem	p	fidem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G075	0815B	0049	S84	nonword-vote	praecipuarum	priecipuaram		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "priecipuaram" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G076	0815B	0049	S84	nonword-vote	cruciatio,	erucjatio,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "erucjatio," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F604	0815D	0050	S84	nonword	infinalitatem,	infidelitatem, / infidelita* / infidelitaiem,	infinalitatein,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F605	0815D	0050	S84	nonword	metatur,		metatur, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G077	0816A	0050	S84	nonword-vote	eminebit.	eminebit.Quietiam		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "eminebit.Quietiam" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F606	0816D	0050	S84	letters	terrae	terra	terre (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F607	0816D	0050	S84	letters	maturae	matura	mature (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F608	0816D	0050	S84	letters	uvae	uva	uve (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F609	0816D	0050	S84	letters	VIII)	vi).	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F610	0816D	0050	S84	letters	omnicoetum	omnibus	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F612	0817A	0050	S84	letters	bus,	diebus,	bus, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F613	0817B	0050	S84	letters	terrae,	terree,	terre, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F614	0817B	0050	S84	letters	etenim	enim	etenim (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F617	0817B	0050	S84	insert	Hic	et	Hic (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G078	0817C	0050	S84	nonword-vote	calcabuntur.	caleabuntur.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "caleabuntur." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G079	0817C	0050	S84	nonword-vote	cruciabit	eruciabit		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "eruciabit" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G080	0818A	0050	S84	nonword-vote	cruciatio.	eruciatio.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "eruciatio." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F618	0818B	0050	S84	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F619	0818B	0050	S84	insert	de	Mi(;	de (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G081	0818C	0050	S84	nonword-vote	annuntiantibus.	annuntiantibus.In		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "annuntiantibus.In" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F615	0818D	0050	S84	del	hac		hac (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F616	0818D	0050	S84	letters	DE	NE	NE	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F620	0818D	0050	S84	insert	in	hae	?n	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F621	0819B	0051	S84	letters	transitoris,	transitoria,	transitoris, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F622	0819B	0051	S84	letters	quae	qui	qui	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F625	0819B	0051	S84	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F623	0819D	0051	S84	nonword	praenuntiant	pranuntiant / przenuntiant	prenuntiant. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F624	0820B	0051	S84	neg1	non	mon	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F626	0821A	0051	S84	letters	est,	idest,	est, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F627	0821B	0051	S84	letters	iterum	rum	iterum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F632	0821B	0051	S84	insert	demonstravit,	ite-	demonstravit, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F628	0822A	0052	S84	nonword	praecinguntur	priecinguntur / preecinguntur / preeinguntur	przcinguntur	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F629	0822C	0052	S84	letters	summus	sumus	summus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F630	0822C	0052	S84	letters	plagae	plaga	plage (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F631	0822D	0052	S84	del	Dei		Dei (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F633	0822D	0052	S84	insert	temporis	quod septem	temporis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F634	0823A	0052	S84	neg1	non	o	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F635	0823D	0053	S84	letters	pessimum	potissimum	pessimum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F636	0823D	0053	S84	letters	primus	mus	primus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F637	0824A	0053	S84	letters	pessimum	potissimum	pessimum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F638	0824A	0053	S84	letters	percussione	persecutione	percussione (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F639	0824B	0053	S84	letters	characterem	charitatem	characterem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G082	0824B	0053	S84	nonword-vote	conformant.	conformant.Primus		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "conformant.Primus" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F641	0824C	0053	S84	insert	per	hoe	per (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F640	0824D	0053	S84	nonword	phiala		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F642	0825A	0053	S84	letters	factus	facetus.	factus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F643	0825A	0053	S84	del	hoc		boc	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F644	0825A	0053	S84	letters	sacrae	saere	sacre (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F651	0825A	0053	S84	insert	in	hoe	in. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F652	0825B	0053	S84	insert	quando	p	quando (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F645	0825C	0053	S84	nonword	praesidendo,	pressidendo, / omesidendo, / preesidendo,	prosidendo,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F653	0825D	0053	S84	insert	sanguinem	nem	sanguinem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F646	0826A	0053	S84	nonword	haereticarum	heereticarum / heretiearum / hiretiearum	hzreticarum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F647	0826B	0053	S84	letters	aestu	astu	«stu.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F648	0826B	0053	S84	letters	quae	qua&	quz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F649	0826B	0053	S84	letters	quae	qui	quz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F650	0826D	0053	S84	letters	In	(n	In (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F654	0827B	0054	S84	nonword	excaecandas	magisexesecandas / magisexemcandas / magisexescandas	exccandas	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G083	0827B	0054	S84	nonword-vote	excaecatum.	exczecatum.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "exczecatum." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F655	0827C	0054	S84	nonword	excaecantis	exoscantis / execantis / exczecantis	exczecantis	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F656	0828C	0055	S85	letters	omnipotentis.	potentis.	omnipotentis. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F657	0829A	0055	S85	letters	diuturnae	diuturna	diuturn:e (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G084	0829C	0055	S85	nonword-vote	siccatio	siecatio		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "siecatio" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F658	0830A	0055	S85	letters	tota	tria	tota (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G085	0830A	0055	S85	nonword-vote	praedicaturus,	predieaturus,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "predieaturus," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F659	0830B	0056	S85	letters	quanto	quando	quanto (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F660	0830B	0056	S85	letters	Quae	Qui	Quz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F663	0830C	0056	S85	insert	quantitas	evi)	quantitas (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G086	0830C	0056	S85	nonword-vote	obdurationem	obduralionem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "obduralionem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F661	0830D	0056	S85	letters	Quae	Qui	Quse	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F662	0830D	0056	S85	letters	Dividitur	Dividetur	Dividitur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F664	0831B	0056	S85	letters	fide	fine	fide (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F665	0831D	0056	S85	letters	magnae	magna	magne (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F666	0832A	0056	S85	nonword	exercentium	exercenlium / exerces: / exerceniium	exercentium (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F667	0832A	0056	S85	letters	Babyloniae,	Babylonis,	Babylonis,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F668	0832B	0056	S85	letters	terrae,	terree,	terra,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F672	0832B	0056	S85	insert	fornicantibus,	quo(	fornicautibus,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F669	0832D	0056	S85	nonword	excaecantur	exescantur / exceeantur / exemceantur	exezecantur	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F670	0832D	0056	S85	letters	plenam	nam	plenam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F671	0832D	0056	S85	letters	terrae.	terra.	terre. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F673	0833A	0056	S85	letters	est,	idest,	est, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F674	0833B	0056	S85	letters	exercet	exerceret	exercet (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F675	0833B	0056	S85	letters	nefandae	nefanda	nefandz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F676	0833C	0056	S85	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F677	0833C	0056	S85	del	A		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F678	0833D	0057	S85	letters	quique	quippe	quique (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F679	0834A	0057	S85	letters	quae	qua	quz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F680	0834A	0057	S85	letters	quae	qua	quz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F681	0834D	0057	S85	insert	septem	ca.	septem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F682	0835C	0057	S85	letters	quae	qua	que (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F688	0835C	0057	S85	insert	aeternum	pe--	zeternum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F683	0835D	0057	S85	letters	persequendi,	sequendi,	quendi,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F684	0836A	0057	S85	letters	regum.	regnum.	regum. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F685	0836B	0057	S85	letters	labilitate	habilitate	labilitate (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F686	0836D	0057	S85	letters	praepararent.	pararent,	przpararent.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F687	0836D	0057	S85	nonword	concremabunt,		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F689	0836D	0057	S85	insert	igni	con-	igni (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F690	0838B	0058	S85	letters	reprobatam,	reprobatum,	reprobatam, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F694	0838B	0058	S85	insert	In	hae.	In (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F691	0838D	0058	S85	del	LIBER		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F692	0838D	0058	S85	letters	DE	NE	NE	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F693	0838D	0058	S85	letters	ista	isto	ista (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F695	0839A	0058	S85	letters	Satanae	Satan:	Satan»	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F696	0839C	0059	S85	letters	terrae	terree	terra	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F697	0839C	0059	S85	del	XVIII)		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G087	0839C	0059	S85	nonword-vote	succedenter	succedentcr		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "succedentcr" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F698	0839D	0059	S85	letters	volucris	volueris	volucris (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F699	0840A	0059	S85	letters	terrae	terree	terre (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F700	0840B	0059	S85	letters	recordatus	cordatus	recordatus. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F701	0840B	0059	S85	letters	miscete	cete	miscete. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F702	0840C	0059	S85	letters	plagae	plaga	plage (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F706	0840C	0059	S85	insert	admonemur	iur	admonemur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F703	0840D	0059	S85	letters	recordatus	cordatus	recordatus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F704	0840D	0059	S85	letters	est,	idest,	est, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F705	0840D	0059	S85	nonword	impoenitentiam,	perimponnitentiam,et / perimpoenitentiam,et / perimpeenitentiam,et	impoenitentiam, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F707	0840D	0059	S85	insert	contemptum	tum	contempunn	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F708	0841C	0059	S85	letters	subditur:	subdi-	subditur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F709	0841C	0059	S85	letters	VI)	v).	vi). (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F717	0841C	0059	S85	insert	subditur:	tur	subditur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F710	0841D	0059	S85	letters	prosperitas	prosperi-	prosperitas (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F711	0842A	0060	S85	letters	Vae	Vie	Và	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F712	0842A	0060	S85	letters	Et	E(	Et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F713	0842A	0060	S85	letters	terrae	terra	terre (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F714	0842B	0060	S85	nonword	serici,	scirici, / scirici,et / scirici,el	serici, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F715	0842C	0060	S85	letters	animae	anima	anime (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F718	0842C	0060	S85	insert	In	hoe	In (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F716	0842D	0060	S85	letters	vae	v&	vs	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F719	0843A	0060	S85	letters	destitutae	destituta	degiitute	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F720	0843A	0060	S85	letters	magnae?	magna	magne (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F721	0843D	0060	S85	letters	prophetae,	propheta,	propheie,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F722	0843D	0060	S85	letters	percipiendam	percipiendum	percipiendam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F723	0844A	0060	S85	letters	quae	qua	que (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F724	0844A	0060	S85	letters	ipsa	ista	ipsa (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F725	0844A	0060	S85	del	et		et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F730	0844A	0060	S85	insert	liberatos	ad	liberatos (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F731	0844A	0060	S85	insert	impiorum	rum	impiorum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F726	0844C	0061	S86	nonword	impoenitentiam,	impenitentiam,duram / imponitentiam,duram / impoenitentiam,durai	impenitentiam, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F732	0844C	0061	S86	insert	humiliabitur	tur	humiliabitur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F727	0844D	0061	S86	nonword	citharaedorum,	cithara / citharzdorum,et / citharzdorum,	citharedorum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F728	0844D	0061	S86	letters	Et	E/	Et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F729	0844D	0061	S86	letters	sponsae,	sponsa,	sponse, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G088	0844D	0061	S86	nonword-vote	spoliabitur,	spoliabitur,bene		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "spoliabitur,bene" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F733	0845A	0061	S86	neg1	non	on	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F734	0845A	0061	S86	letters	veneficiis	beneficiis	veneficiis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F743	0845A	0061	S86	insert	inventus	tus	inventus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F735	0845B	0061	S86	letters	tubarum	tuba«	tuba«	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F744	0845B	0061	S86	insert	tubarum	rum	tuba«	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F745	0845B	0061	S86	insert	de	mere«	de (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G089	0845B	0061	S86	nonword-vote	citharoedorum	citharcedorum		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "citharcedorum" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F736	0845C	0062	S86	letters	quae	qu:	qu»	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F737	0845C	0062	S86	letters	suorum	rum	rum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F738	0845C	0062	S86	letters	Alleluia.	Alle«	luia.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F746	0845C	0062	S86	insert	servorum	suo«	servorum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F739	0845D	0062	S86	letters	prudentiae	prudentis	prudenti:	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G090	0846A	0062	S86	nonword-vote	depravando,	depravando,in		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "depravando,in" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F740	0846B	0062	S86	letters	minorum	minorem	minorum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F741	0846C	0062	S86	del	de		de (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F742	0846D	0062	S86	letters	magnae,	magna,	magna,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F747	0846D	0062	S86	insert	modo	per-	modo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F748	0847A	0062	S86	letters	modo	"nodo	modo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F749	0847A	0062	S86	letters	ista	ita	ista (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F761	0847A	0062	S86	insert	in	hoe	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F750	0847B	0062	S86	letters	est	et	est (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F751	0848A	0062	S86	del	hac		hac (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F752	0848A	0062	S86	letters	nunc	non	nunc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F753	0848A	0062	S86	letters	perveniret	perveni:	perveniret (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F762	0848A	0062	S86	insert	de	hae	de (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F754	0848B	0062	S86	neg1	non	n	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F755	0848B	0062	S86	letters	Byssinum	sinum	Dyssinum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F756	0848C	0062	S86	letters	praedestinati	destinati	przdestinati	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F757	0848C	0062	S86	letters	accendant,	accedant	accendant, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F758	0848C	0062	S86	letters	reprobi	probi	reprobi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F759	0848D	0063	S86	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F760	0848D	0063	S86	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F763	0848D	0063	S86	insert	de	hae	de (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G091	0849A	0063	S86	nonword-vote	discreparet.	disereparet.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "disereparet." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F764	0849D	0063	S86	letters	novit	vit	novit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F765	0849D	0063	S86	del	eum		eum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F766	0849D	0063	S86	del	hoc		hoc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F769	0849D	0063	S86	insert	nemo	no«	nemo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F770	0849D	0063	S86	insert	In	hoe	In (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F767	0850B	0063	S86	letters	eum	cum	eum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G092	0850B	0063	S86	nonword-vote	diademata	diadementa		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "diadementa" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F768	0850C	0063	S86	del	ut		ut (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F771	0851A	0063	S86	letters	quae	qui	qus»	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F772	0851A	0063	S86	letters	invitante	invitantes	invitante (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F773	0851B	0064	S86	letters	quae	qua	qux	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F774	0851B	0064	S86	letters	congregamini	congrega«	congregamini (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F778	0851B	0064	S86	insert	carnes	re«	carnes (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F775	0852A	0064	S86	letters	Babyloniae,	Babylonis,	Babyloniz,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F776	0852A	0064	S86	letters	pseudopropheta,	propheta,	paeudopropheta,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F779	0852A	0064	S86	insert	illa	pseudo«	illa (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F780	0852A	0064	S86	insert	characterem	p	characterem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G093	0852A	0064	S86	nonword-vote	characterem	cbaracterem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "cbaracterem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F781	0852B	0064	S86	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G094	0852C	0064	S86	nonword-vote	adimadvertendum	animadverlendum		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "animadverlendum" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G095	0852C	0064	S86	nonword-vote	apprehendetur	apprehendentur		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "apprehendentur" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F777	0852D	0064	S86	letters	fecit	facit	fecit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F782	0853A	0064	S86	nonword	saturatio	satu.atio / satun / saturalio	saturatio (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F783	0853B	0065	S86	insert	ligavit	vit	ligavit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F784	0853B	0065	S86	insert	abyssum,	sum,	abyssum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F785	0853B	0065	S86	insert	seducat	cat	seducat (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F786	0853B	0065	S86	insert	describendo	do	describendo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G096	0853B	0065	S86	nonword-vote	describendo	describen-		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "describen-" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F787	0854B	0065	S86	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F788	0854D	0065	S86	insert	vivunt;	hoe	vivunt; (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G097	0854D	0065	S86	nonword-vote	retrusi	retrusimortem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "retrusimortem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F789	0855A	0065	S86	letters	corporibus	corpori-	corporibus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F790	0855A	0065	S86	letters	Iterum	Merum	lerum	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F799	0855A	0065	S86	insert	corporibus	bus	corporibus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G098	0855B	0065	S86	nonword-vote	poenalitatem	ponalitatem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "ponalitatem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F791	0855C	0065	S86	letters	quae	qua	que (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F792	0855C	0065	S86	letters	terrae,	terra,	terre, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F793	0855C	0065	S86	nonword	Gog		Gog (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F794	0856A	0065	S86	neg1	Non	No	Non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F795	0856C	0065	S86	letters	sedentem	dentem	dentem	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F800	0856C	0065	S86	insert	et	se«	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F796	0856D	0066	S86	letters	quae	qu:	qux	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F797	0856D	0066	S86	letters	qui	qu	qui (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F798	0856D	0066	S86	letters	significant,	signi-	sigui-	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F801	0856D	0066	S86	insert	inventus	tus	inventus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F802	0857A	0066	S86	letters	apertus	aper-	aper-	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F807	0857B	0066	S86	insert	certa	p	certa (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F804	0857D	0066	S86	nonword	subversae		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F805	0857D	0066	S86	nonword	submersae		(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F803	0858A	0066	S86	letters	vero	vera	vero (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F806	0858D	0066	S86	letters	verborum	ver-	ver«	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F808	0859A	0066	S86	letters	qui	quia	qui (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F809	0859A	0066	S86	letters	suae	sus	sux	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G099	0859A	0066	S86	nonword-vote	attenderet,	attenderet,unde		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "attenderet,unde" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F810	0859B	0066	S86	letters	primum	mum	primum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F813	0859C	0067	S87	insert	factum,	ae	factum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G100	0859C	0067	S87	nonword-vote	conticuisse	contieuisse		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "contieuisse" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F811	0859D	0067	S87	letters	utraque	utra-	utraque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F814	0859D	0067	S87	insert	utraque	que	utraque (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F812	0860A	0067	S87	letters	quae	qui	quie	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G101	0860A	0067	S87	nonword-vote	praevolamus,	preevolàmus,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "preevolàmus," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F815	0860D	0068	S87	insert	pie	ae	pie (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F816	0860D	0068	S87	insert	manifestum	divi«	manifestum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F817	0860D	0068	S87	insert	patria	so»	patria (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F818	0860D	0068	S87	insert	societatis	ae	societatis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G102	0860D	0068	S87	nonword-vote	sociabit.	ciabit.		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "ciabit." (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F819	0861A	0068	S87	nonword	glorificatis	glortfieatis / catis / glortficatis	glorificatis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F820	0861B	0068	S87	nonword	permisceantur,	permiseeantur, / sceantur, / ermisceantur,	permisceantur, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F821	0861C	0068	S87	neg1	nulla	ulla	nulla (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F822	0861C	0068	S87	neg1	non	on	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F823	0862A	0068	S87	letters	factum	faetum	factum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F824	0862A	0068	S87	letters	haec	hac	hac	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G103	0862B	0068	S87	nonword-vote	restare	restari		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "restari" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F825	0862D	0068	S87	letters	(Isa.	(/sa.	(1sa.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F826	0862D	0068	S87	letters	grandia	gaudia	grandia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F827	0862D	0068	S87	insert	mihi	erit	mibi	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F828	0863A	0068	S87	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F829	0863B	0068	S87	neg1	non	nou	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F835	0863B	0068	S87	insert	sunt,	p	sunt, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F830	0864A	0069	S87	letters	malis	lis	malis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F836	0864A	0069	S87	insert	locutus	tus	locutus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F831	0864B	0069	S87	nonword	praenuntiant	preenun- / tiant / pronuntiant	prznuntiant	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F832	0864D	0069	S87	letters	universam	versam	universam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F833	0864D	0069	S87	del	A		À (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F834	0864D	0069	S87	letters	ita	ista	ita (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G104	0864D	0069	S87	nonword-vote	clarescet	rescet		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "rescet" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F837	0865A	0069	S87	letters	glorificatur.	gloriatur.	glorificatur. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F838	0865B	0069	S87	letters	similabitur	labitur	similabitur (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F839	0865C	0069	S87	letters	mortuis	tuis	mortuis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F847	0865C	0069	S87	insert	ex	mor-	ex (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F840	0865D	0070	S87	nonword	incursores	ineurso-yes / incursoones, / incursoes	incursores (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F848	0865D	0070	S87	insert	gloriosior	de.	gloriosior (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F841	0866A	0070	S87	nonword	introimus.	introiaius. / introiatus. / introianus.	introimus. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G105	0866A	0070	S87	nonword-vote	incomprehensibilitatem	prehensibilitatem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "prehensibilitatem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G106	0866A	0070	S87	nonword-vote	immensitatis,	immensitatis,et		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "immensitatis,et" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G107	0866A	0070	S87	nonword-vote	imperfectiores,	imperfeetiores,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "imperfeetiores," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F842	0866B	0070	S87	nonword	Israeliticae	Israelitioee / Israeliticee / lsraelitiec	Israelitieze	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F843	0866C	0070	S87	letters	Salvatoris	Salvatori	Salvatoris (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F844	0866D	0070	S87	letters	quanquam	quamquam	quanquam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F845	0866D	0070	S87	letters	originem	origine	originem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F846	0866D	0070	S87	letters	Et	E!	Et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F849	0866D	0070	S87	insert	apostolorum	rum	apostolorum. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F850	0866D	0070	S87	insert	et	28	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F851	0867A	0070	S87	letters	beatae	beat»	beatz	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F859	0867A	0070	S87	insert	diligenter	ter	diligenter (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F852	0867B	0070	S87	letters	quid	qui	quid (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F853	0868A	0071	S87	letters	hostium	ostium	hostium (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F854	0868B	0071	S87	letters	homine,	mine,	homine, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F855	0868C	0071	S87	letters	stadio	studio	stadio. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F856	0868D	0071	S87	del	haec		hiec	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F857	0868D	0071	S87	del	coaequari,		cozquari,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F858	0868D	0071	S87	letters	attestatur.	testatur.	attestatur. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F860	0869A	0071	S87	letters	quae	qui	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F861	0869B	0071	S87	letters	actione	ione	actione (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F862	0869C	0071	S87	letters	quae	qua	qua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F863	0869D	0071	S87	neg1	nec	e	nec (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F864	0870B	0072	S87	del	ex		ex (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F865	0870B	0072	S87	insert	non	est	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G108	0870D	0072	S87	nonword-vote	multiformiter	multiformer		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "multiformer" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F876	0871A	0072	S87	insert	germen	À	germen (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F877	0871A	0072	S87	insert	nubilus,	p	nubilus, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F866	0871B	0072	S87	letters	virtutem	virtutum	virtutem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F867	0871B	0072	S87	letters	ea	eo	ea (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+G109	0871B	0072	S87	nonword-vote	chalcedonius,	chaleedonius,		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "chaleedonius," (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F868	0871C	0072	S87	letters	est	et	st	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F869	0871C	0072	S87	nonword	scintillas	seintillas. / scinlillas / -cinlillas	scintillas (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F870	0871D	0072	S87	nonword	contemplatae	contemplaie / eontemplate. / contemphe	contemplatze	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F871	0872C	0072	S87	letters	fidem	fidelem	fidem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F872	0872C	0072	S87	neg1	nec	n«	nec (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F873	0872D	0072	S87	letters	exstiterunt,	extiterunt	exstiterunt, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F874	0872D	0072	S87	letters	fulgent	gent	fulgent (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F875	0872D	0072	S87	letters	plateae	platea	plateg.	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+G110	0873A	0072	S87	nonword-vote	laxiorem	perlaxiorem		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "perlaxiorem" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F878	0873C	0072	S87	letters	tunc	nunc	tunc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F879	0873D	0073	S87	letters	afferent	offerent	afferent. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F880	0874A	0073	S87	neg1	nisi	misi	nisi (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G111	0874B	0073	S87	nonword-vote	claudendas	esseclaudendas		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "esseclaudendas" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+G112	0874B	0073	S87	nonword-vote	deificam	deifieam		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "deifieam" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F881	0874C	0073	S87	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F882	0875A	0073	S87	letters	aquae	aqua	aqua	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F883	0875A	0073	S87	letters	vivae,	viva,	viec,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F884	0875B	0074	S88	letters	XXII)	XXI.»	(absent)	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F885	0875B	0074	S88	letters	tanquam	tamquam	tanquam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F897	0875B	0074	S88	insert	splendidum	dum	splendidum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F898	0875B	0074	S88	insert	fructus	duo«	fructus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F886	0875D	0074	S88	del	hac		hac (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F899	0875D	0074	S88	insert	in	hae	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F887	0876A	0074	S88	del	in		in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F888	0876A	0074	S88	letters	participatione,	participationem,	participatione, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F889	0876B	0074	S88	letters	quia	qui	quia (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F890	0876B	0074	S88	letters	si,	sit,	si, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F891	0876C	0074	S88	nonword	egebunt	nonegebunt / nonegebuni	egebunt (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F892	0876C	0074	S88	letters	lucernae,	lucerna,	cernm,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F893	0876C	0074	S88	letters	minus	nus	minus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F894	0876C	0074	S88	del	hoc		hoc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F895	0876D	0074	S88	neg1	non	mon	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F896	0876D	0074	S88	letters	confessi	con-	con	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F900	0877A	0074	S88	neg1	non	nou	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F901	0877B	0074	S88	del	quae		qu:	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F902	0877C	0074	S88	letters	XXII)	xxi).	xxi!).	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F903	0877D	0075	S88	neg1	non	on	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F904	0877D	0075	S88	del	quae		qus	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F905	0878A	0075	S88	letters	quae	qui	qu:e (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F906	0878A	0075	S88	insert	in	hoe	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F907	0878A	0075	S88	insert	subdit:	1	subdit (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G113	0878A	0075	S88	nonword-vote	captat	eaptat		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "eaptat" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F908	0878D	0075	S88	insert	adorare.	Sed	adorgere,	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+G114	0878D	0075	S88	nonword-vote	supermundanae	supermundanse		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "supermundanse" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F909	0879A	0075	S88	letters	Sed	S.	Sed (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F910	0879C	0075	S88	del	hoc		hoc (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F912	0879C	0075	S88	insert	et	hoe	et (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F911	0880D	0075	S88	nonword	polluendo	poliuendo / polluendi	polluendo (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F913	0881A	0076	S88	del	est,		est, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F914	0881A	0076	S88	letters	ego	ergo	ego (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F915	0881B	0076	S88	letters	desperationem	desperatione	desperationem (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G115	0881B	0076	S88	nonword-vote	discernam	dicernam		NO	OPEN	not viewed: TEI word is not in the vocabulary and 3 reprints agree on "dicernam" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F916	0881C	0076	S88	letters	homicidae,	homicida,	homicide, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F917	0881D	0076	S88	letters	omnes	omnis	ones	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F922	0882A	0076	S88	insert	vel	vo	vel (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F923	0882A	0076	S88	insert	angelum	p	angelum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F918	0882B	0076	S88	letters	vobis	verbis	vobis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F919	0882C	0076	S88	letters	vobis	verbis	vobis (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F920	0882D	0076	S88	letters	hujus	ejus	hujus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F921	0882D	0076	S88	letters	aeterna	«terna	aierna	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F924	0882D	0076	S88	insert	sponsa	di-	sponsa (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F925	0883A	0076	S88	neg1	ne	ie.	ne (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F926	0883B	0076	S88	letters	vitae	vita	vite (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F927	0883C	0076	S88	letters	si	etsi	si (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F928	0883C	0076	S88	neg1	non	Nos	non (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F929	0883C	0076	S88	letters	fide	fine	fide (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F930	0883C	0076	S88	letters	credenti	credendi	credenti (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F931	0883D	0076	S88	letters	prophetiae	prophetis	prophetia	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F932	0884A	0077	S88	neg1	ne	[n	ne (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F933	0884B	0077	S88	letters	attribuatur,	attribuuntur,	attribuatur, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G116	0884B	0077	S88	nonword-vote	denudetur,	denudetur,et		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "denudetur,et" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F934	0884C	0077	S88	letters	istorum,	istarum,	istorum, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F935	0884D	0077	S88	letters	exstitit,	extitit,	exstitit, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F936	0885A	0077	S88	letters	Jesu	Jesus	Jesu. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F937	0885A	0077	S88	letters	fine	finem	fine (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F938	0885A	0077	S88	nonword	recapitulandam	recapitulandamn / recapitulan. / recapitulanlam	recapitulandam (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F945	0885A	0077	S88	insert	adjuvante	p	adjuvante (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F939	0885C	0078	S88	letters	In	/n	In (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F940	0885C	0078	S88	letters	librum	liberum	librum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F946	0885C	0078	S88	insert	(Gen.	1).	(Gen. (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F947	0885C	0078	S88	insert	attollamus,	ae	attollamus, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F941	0885D	0078	S88	letters	ita	ista	ita (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F942	0886A	0078	S88	nonword	Laodiceae	Laodicez / Laodicete / Laodicesie	Laodicex	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F948	0886A	0078	S88	insert	demonstrat,	ae	demonstrat, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F943	0886B	0078	S88	letters	tubarum	turbarum	tubarum (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F944	0886D	0078	S88	letters	malorum	malo-	malo-	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ (3 of 3, one impression)
+F949	0887B	0078	S88	letters	claritatem	charitas	charitaa	NO	OPEN	not viewed: s262 OCR also differs from TEI; reprints differ
+F950	0888A	0078	S88	letters	sacra	saera	sacra (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F951	0888A	0078	S88	letters	in	i»	in (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+F952	0888A	0078	S88	letters	diligentibus	gentibus	diligentibus (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ (3 of 3, one impression)
+F954	0888A	0078	S88	insert	conscendamus,	mus,	conscendamus, (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ
+G117	0888A	0078	S88	nonword-vote	conscendamus,	conseenda		NO	OPEN	not viewed: TEI word is not in the vocabulary and 2 reprints agree on "conseenda" (the main sweep cannot flag these: the alternative is not in the vocabulary either)
+F953	0888B	0078	S88	neg1	nec	ne	nec (=)	NO	OPEN	not viewed: s262 OCR = TEI; reprints differ

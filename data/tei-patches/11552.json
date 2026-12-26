@@ -1,0 +1,68 @@
+{
+ "note": "Setup S76 pass 2026-12-25: title section, stray anchors. No letter patches yet.",
+ "patches": [
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0683B",
+   "find": "<div1>\n        <head>PRIMUS PROLOGUS IN SEPTEM LIBROS</head>\n<p>\n          <pb n=\"0683B\"/>Accipe,",
+   "replace": "<div1>\n        <head>IN APOCALYPSIM JOANNIS LIBRI SEPTEM.</head>\n<p><pb n=\"0683B\"/></p>\n</div1>\n\n<div1>\n        <head>PRIMUS PROLOGUS IN SEPTEM LIBROS</head>\n<p>\n          Accipe,",
+   "why": "PLATE s262 sheet 683 (u0196, g104, cur agree): below the end of the preceding work and a heavy rule stands the full-width title IN APOCALYPSIM JOANNIS / LIBRI SEPTEM. (large caps), a short rule, then PRIMUS PROLOGUS IN SEPTEM LIBROS. The TEI had only the prologue head. Title section of its own, one plain head with both lines (plate order kept); anchor 0683B moves up into it, first text word stays in 0683B. Running head (RICHARDI S. VICTORIS OPP. PARS I. - EXEGETICA) is Migne matter, left out."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0683",
+   "find": "</hi> </head>\n\n<pb n=\"0683\"/>\n<p>\n          <pb n=\"0683D\"/>",
+   "replace": "</hi> </head>\n\n<p>\n          <pb n=\"0683D\"/>",
+   "why": "Bare <pb n=\"0683\"/> (no band letter) before 0683D: not a column anchor on the plate (s262 sheet 683); stray digitization mark, removed. 0683D carries the citation."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0685A",
+   "find": "<head>PROLOGUS.</head>\n<pb n=\"0685A\"/>\n<p>\n            <pb n=\"0685B\"/>Deus immensus",
+   "replace": "<head>PROLOGUS.</head>\n<p>\n            <pb n=\"0685B\"/>Deus immensus",
+   "why": "PLATE s262 (Book I, Book-head sheet): the TEI reads upper halves of both columns, then the full-width Book head, then the lower halves, and re-states the band anchor 0685A a second time in the lower half; on the plate that band letter stands once, in the upper half, and the lower half is the same band (the next letter appears further down). Second, stray anchor removed; the first stays. Plate-correct lower-half anchors (e.g. 0775C/D, 0857D) are kept as printed."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0686A",
+   "find": "</hi> </head>\n\n<pb n=\"0686A\"/>\n<p>\n            <pb n=\"0686B\"/> <hi>Apocalypsis Jesu",
+   "replace": "</hi> </head>\n\n<p>\n            <pb n=\"0686B\"/> <hi>Apocalypsis Jesu",
+   "why": "PLATE s262 (Book I, Book-head sheet): the TEI reads upper halves of both columns, then the full-width Book head, then the lower halves, and re-states the band anchor 0686A a second time in the lower half; on the plate that band letter stands once, in the upper half, and the lower half is the same band (the next letter appears further down). Second, stray anchor removed; the first stays. Plate-correct lower-half anchors (e.g. 0775C/D, 0857D) are kept as printed."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0797B",
+   "find": "<head>PROLOGUS.</head>\n<pb n=\"0797B\"/>\n<p>Deus, cujus potentia",
+   "replace": "<head>PROLOGUS.</head>\n<p>Deus, cujus potentia",
+   "why": "PLATE s262 (Book IV, Book-head sheet): the TEI reads upper halves of both columns, then the full-width Book head, then the lower halves, and re-states the band anchor 0797B a second time in the lower half; on the plate that band letter stands once, in the upper half, and the lower half is the same band (the next letter appears further down). Second, stray anchor removed; the first stays. Plate-correct lower-half anchors (e.g. 0775C/D, 0857D) are kept as printed."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0817D",
+   "find": "<head>PROLOGUS.</head>\n<pb n=\"0817D\"/>\n<p>Deus, cujus miserationes super omnia opera ejus,\n<pb n=\"0818D\"/>\nqui dat",
+   "replace": "<head>PROLOGUS.</head>\n<p>Deus, cujus miserationes super omnia opera ejus,\nqui dat",
+   "why": "PLATE s262 (Book V, Book-head sheet): the TEI reads upper halves of both columns, then the full-width Book head, then the lower halves, and re-states the band anchor 0817D a second time in the lower half; on the plate that band letter stands once, in the upper half, and the lower half is the same band (the next letter appears further down). Second, stray anchor removed; the first stays. Plate-correct lower-half anchors (e.g. 0775C/D, 0857D) are kept as printed."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0837D",
+   "find": "<head>PROLOGUS.</head>\n<pb n=\"0837D\"/>\n<p>Deus, cujus resistere",
+   "replace": "<head>PROLOGUS.</head>\n<p>Deus, cujus resistere",
+   "why": "PLATE s262 (Book VI, Book-head sheet): the TEI reads upper halves of both columns, then the full-width Book head, then the lower halves, and re-states the band anchor 0837D a second time in the lower half; on the plate that band letter stands once, in the upper half, and the lower half is the same band (the next letter appears further down). Second, stray anchor removed; the first stays. Plate-correct lower-half anchors (e.g. 0775C/D, 0857D) are kept as printed."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0838D",
+   "find": "postquam in praecedenti visione transitoriam\n<pb n=\"0838D\"/>\nin malos",
+   "replace": "postquam in praecedenti visione transitoriam\nin malos",
+   "why": "PLATE s262 (Book VI, Book-head sheet): the TEI reads upper halves of both columns, then the full-width Book head, then the lower halves, and re-states the band anchor 0838D a second time in the lower half; on the plate that band letter stands once, in the upper half, and the lower half is the same band (the next letter appears further down). Second, stray anchor removed; the first stays. Plate-correct lower-half anchors (e.g. 0775C/D, 0857D) are kept as printed."
+  },
+  {
+   "work": "11552 Richard of St Victor, In Apocalypsim (PL 196)",
+   "col": "0687C",
+   "find": "Palmos",
+   "replace": "Patmos",
+   "why": "RULED s262: t with its hairline bar worn away; Patmos four times elsewhere; 1880 Patmos"
+  }
+ ]
+}
