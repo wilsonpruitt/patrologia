@@ -539,6 +539,41 @@
    "find": "pastor est lupus;",
    "replace": "pastor et lupus;",
    "why": "S151, seen by the coordinator: a54 est, g79 et; \"Duo sunt ... ambo\" cannot take est: evident slip mended in the later print"
+  },
+  {
+   "work": "90031",
+   "col": "0621A",
+   "find": "patruelis, et pace",
+   "replace": "patratis, et pace",
+   "why": "S153: a54 patr, broken letter, atis; no room for uel"
+  },
+  {
+   "work": "90031",
+   "col": "0625A",
+   "find": "concedente. Deus dixit",
+   "replace": "concedente, Deus dixit",
+   "why": "S153: comma in both"
+  },
+  {
+   "work": "90031",
+   "col": "0627C",
+   "find": "non est sine virtute; nec",
+   "replace": "non est sine virtute, nec",
+   "why": "S153: comma in both"
+  },
+  {
+   "work": "90031",
+   "col": "0629B",
+   "find": "quia\neum eo quod Deus",
+   "replace": "quia\ncum eo quod Deus",
+   "why": "S153: first letter filled with ink in a54, c or e; the next clause has cum eo"
+  },
+  {
+   "work": "90031",
+   "col": "0625D",
+   "find": "studeat bono conferre",
+   "replace": "studeat bona conferre",
+   "why": "S153: a54 bono (does not construe), g79 bona, Werner bona"
   }
  ]
 }
