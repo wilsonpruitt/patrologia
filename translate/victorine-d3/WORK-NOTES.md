@@ -11,3 +11,11 @@
 10. **TIT. LXXXIII and its neighbours (theophany):** *theophania* "theophany", *imago* image, *similitudo* likeness. Every word on seeing God "in itself" or "in an image" exact; no smoothing. A crux says what is close to Dionysius or Eriugena only if you have opened the place.
 11. Werner of St Blasien (10602) copies about 4,900 words: a witness for a place that does not construe, never a patch.
 12. **Attribution:** no note of ours names an author inside the text.
+
+## After S143 (the pilot), coordinator's rulings, 2026-12-26. They bind over the above
+I read 0000 and 0003 against the Latin: right, exact, alive; no negative lost. The six tables at the head of `cruces-S143.md` bind every stint.
+1. *species* beside *lumen*: "sight". *animus*: "mind" where the Holy Spirit or *spiritus* is in the same title, else "spirit" (glossary). *opera pietatis* "works of piety"; *pietas* of God's mercy toward us, "tenderness". *electio* "choosing" only beside *eligere*, else "election". All YES.
+2. "a good not true, an evil not true"; "good toward"; "lead" and "conduce": YES. Heads "TITLE II.", title line MISCELLANY: YES.
+3. Markers 0469D, 0475C, 0477A stay.
+4. *jejuni, pleni, mali* and such, of persons: "those who fast", "the full", "the evil": never a form that is heard as a thing or an action ("the fasting").
+5. A "this" or "it" whose thing stands two sentences back: name the thing once.

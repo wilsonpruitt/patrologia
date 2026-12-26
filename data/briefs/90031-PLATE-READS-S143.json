@@ -1,0 +1,73 @@
+{
+ "_note": "Stint S143, 90031, chunks 0000-0004. a54 (1854) is the control; pages read by eye in halves, word by word against our Latin, corners checked.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d3/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d3/g79 (1879): 475-476 whole; crops at 0469D, 0470C, 0472A, 0477A, 0478B, 0479B-D, 0481D",
+ "page_map": "translate/victorine-d3/SETUP.md",
+ "reads": [
+  {
+   "from": "0469C",
+   "to": "0470D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0469",
+   "source": "a54 c0469.png; g79 at the doubtful places",
+   "found": "0469D invenit (both). 0470C 'vides;' where ours has a comma: patch."
+  },
+  {
+   "from": "0471A",
+   "to": "0472D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0471",
+   "source": "a54 c0471.png; g79 at the doubtful places",
+   "found": "0472A putaro in a54, putare in g79."
+  },
+  {
+   "from": "0473A",
+   "to": "0474D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0473",
+   "source": "a54 c0473.png; g79 at the doubtful places",
+   "found": "No difference. bona italic at 0474D as ours."
+  },
+  {
+   "from": "0475A",
+   "to": "0476D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0475",
+   "source": "a54 c0475.png; g79 at the doubtful places and whole page",
+   "found": "0475C verbo bono (both). 0475D 'Duo : fuerunt' a54, 'Duo fuerunt :' g79. 0475D vero malo: the patch in place is right."
+  },
+  {
+   "from": "0477A",
+   "to": "0478D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0477",
+   "source": "a54 c0477.png; g79 at the doubtful places",
+   "found": "0477A sive virtute (a54; g79 cut at the margin)."
+  },
+  {
+   "from": "0479A",
+   "to": "0480D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0479",
+   "source": "a54 c0479.png; g79 at the doubtful places",
+   "found": "0479B buytrum, 0479C demon-staret (g79 has both right). No stop after (Heb. v)."
+  },
+  {
+   "from": "0481A",
+   "to": "0482A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0481",
+   "source": "a54 c0481.png; g79 at the doubtful places",
+   "found": "0481D muttas, worn (g79 multas). Read to the head of TIT. VI."
+  }
+ ]
+}
