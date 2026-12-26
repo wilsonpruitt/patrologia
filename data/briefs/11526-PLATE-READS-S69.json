@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S69, C3 Adnotationes mysticae in Psalmos, chunks 0008-0011. s262 = the 1855 printing, which our file follows.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c3/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c3/u0196, g104, cur (OCR of single words only)",
+  "page_map": "translate/victorine-c3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0291C",
+      "to": "0292D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0291",
+      "source": "s262 c0291.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+      "found": "No difference. The left column is heavily inked, all words legible. FLAGS F135 arrogantiae, F137 addet, F139 (Isa. I) stand. No foot note."
+    },
+    {
+      "from": "0293A",
+      "to": "0294D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0293",
+      "source": "s262 c0293.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+      "found": "No difference. voluit facere (0294B), Nihil itaque (0294B), confidentes (0294D) plain. F144, F146 noise. No foot note."
+    },
+    {
+      "from": "0295A",
+      "to": "0296D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0295",
+      "source": "s262 c0295.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+      "found": "One difference: 0295D surgunt with a broken s; our file urgunt (pending patch). in commo-|dum as two words, no stop after occurrit (0296C). F154-F164 noise. No foot note."
+    },
+    {
+      "from": "0297A",
+      "to": "0298D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0297",
+      "source": "s262 c0297.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+      "found": "No difference. impleverint (0297A), quam Pater in qua (0298D) plain. F165, F166, F173, F176 noise. No foot note."
+    },
+    {
+      "from": "0299A",
+      "to": "0300D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0299",
+      "source": "s262 c0299.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+      "found": "No difference. confringet eos (0299B), secundum detulit (0299C), stantem (0300A), parvitatis (0300B) plain. F179, F180, F182 noise. No foot note."
+    },
+    {
+      "from": "0301A",
+      "to": "0302D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0301",
+      "source": "s262 c0301.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+      "found": "No difference. variatur (0301C), quam quidem quid (0302A) plain. F185, F189, F190 noise. No foot note."
+    },
+    {
+      "from": "0303A",
+      "to": "0304D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0303",
+      "source": "s262 c0303.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+      "found": "No difference. cuncutitur (0303A) enlarged: clear cun-, blotted middle; second read of F192. duximus (0303B), ea consideratione (0304A) plain. Line ends of 0304A are worn but legible (enlarged). F193, F196, F201, F204 noise. No foot note."
+    },
+    {
+      "from": "0305A",
+      "to": "0305C",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0305",
+      "source": "s262 c0305.png read by eye in halves of each column of the range, corners read, word by word against our file; 1880 by OCR at doubtful words only",
+      "found": "Left column only. No difference. confringentis desertum, et confringet (0305A), aliisque (0305C) plain. F207, F216 (0305D, S70) seen too: accedens, (Psal. II) stand. F215 noise. No foot note."
+    }
+  ]
+}
