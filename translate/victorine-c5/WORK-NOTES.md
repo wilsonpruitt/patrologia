@@ -139,3 +139,6 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 
 ## After S112 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S112.md` bind** (fears, vices, charity; who speaks in ch. VIII). ***praecipere* command** everywhere (not "instruct"), *praeceptum* precept, *mandatum* commandment · *acidia* sloth beside *tristitia* sadness · *propter* for the sake of, *pro* in place of, *gratis* freely. Markers CONFIRMED (524D the least sure). Where two witnesses differ from the print but the SENSE is the same (528C *emendet / mundet*): crux only.
+
+## After S113 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S113.md` bind** (charity lost or kept; the cases of David, Peter, the reprobate). *electio, eligere* choice, choose, of friends and neighbors; election, elect, of God and of free choice (S94). Markers CONFIRMED (550B, 538D the least sure). One more wrong locator: 541D (Rom. VIII), words not in Scripture.

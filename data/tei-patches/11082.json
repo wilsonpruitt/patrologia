@@ -1631,6 +1631,13 @@
    "find": "</hi>.</p>\n<p>Isti\nergo sunt alieni",
    "replace": "</hi>. Isti ergo sunt alieni",
    "why": "S112: b54 has no paragraph here"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0544D",
+   "find": "quibus diligentibus.",
+   "replace": "quibus diligentibus",
+   "why": "S113 b54, 1879: no stop (S113)"
   }
  ]
 }

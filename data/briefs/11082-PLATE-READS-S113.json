@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S113, Victorine C5, De sacramentis, chunks 0140-0144. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0536A",
+      "to": "0536D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0535",
+      "source": "b54 c0535.png read by eye at native size in upper and lower halves, both columns, word by word against our Latin, last lines too; u176 by its OCR at the marker sites",
+      "found": "From CAP. X. Nothing against our file. Ink stroke before Quaerunt 0536B."
+    },
+    {
+      "from": "0537A",
+      "to": "0538D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0537",
+      "source": "b54 c0537.png read by eye at native size in upper and lower halves, both columns, word by word against our Latin, last lines too; u176 by its OCR at the marker sites",
+      "found": "Nothing against our file. huod 0538D and possidere vellent 0538D are the plate's (markers)."
+    },
+    {
+      "from": "0539A",
+      "to": "0540D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0539",
+      "source": "b54 c0539.png read by eye at native size in upper and lower halves, both columns, word by word against our Latin, last lines too; u176 by its OCR at the marker sites",
+      "found": "Nothing against our file. Pen line under habita ... amittatur 0540A; amittant blotted 0540D."
+    },
+    {
+      "from": "0541A",
+      "to": "0542D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0541",
+      "source": "b54 c0541.png read by eye at native size in upper and lower halves, both columns, word by word against our Latin, last lines too; u176 by its OCR at the marker sites",
+      "found": "Nothing against our file. Nunquid non manent 0541C is the plate's (marker)."
+    },
+    {
+      "from": "0543A",
+      "to": "0544D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0543",
+      "source": "b54 c0543.png read by eye at native size in upper and lower halves, both columns, word by word against our Latin, last lines too; u176 by its OCR at the marker sites",
+      "found": "No stop after quibus diligentibus, last line of 0544D: pending patch. essse, interum 0543A, propterea non quod ita 0544D are the plate's (markers). The stops at 0543B diligit and 0543C pecuniam are worn or doubtful; ours kept."
+    },
+    {
+      "from": "0545A",
+      "to": "0546D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0545",
+      "source": "b54 c0545.png read by eye at native size in upper and lower halves, both columns, word by word against our Latin, last lines too; u176 by its OCR at the marker sites",
+      "found": "Nothing against our file. Verba Augustinus, de illa; sed, perfecto are the plate's (markers); the guillemet at 0546D is not closed."
+    },
+    {
+      "from": "0547A",
+      "to": "0548D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0547",
+      "source": "b54 c0547.png read by eye at native size in upper and lower halves, both columns, word by word against our Latin, last lines too; u176 by its OCR at the marker sites, and by eye on this sheet",
+      "found": "Nothing against our file; negante 0547C as our file now has it. haberetur 0547A is the plate's (marker)."
+    },
+    {
+      "from": "0549A",
+      "to": "0550C",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0549",
+      "source": "b54 c0549.png read by eye at native size in upper and lower halves, both columns, word by word against our Latin, last lines too; u176 by its OCR at the marker sites",
+      "found": "To the end of Part 13. Nothing against our file. Quare ego, seivit, erat, illas are the plate's; semicolon after dederit 0550A worn, 1879 has it."
+    }
+  ]
+}
