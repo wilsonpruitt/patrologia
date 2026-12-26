@@ -1,0 +1,11 @@
+chunk	col	what	reading	reprint_reading
+0001	0271C	non-word in s262 itself, ti-|melio (probably timebo)	timelio (TEI joins the line break; plate "non ti-/melio si talem habitatorem")	not checked
+0003	0276A	no stop after "norunt" at paragraph end (next paragraph "Cum igitur"); s262 prints none	norunt\nCum igitur	not checked
+0004	0282C	no stop after "recipio" at paragraph end (next paragraph "Adsunt subito"); s262 prints none	recipio\nAdsunt	not checked
+0005	0286B	printed word, probably idcirco (or ideo) for circo; s262 prints circo (enlarged)	per culpam foedatur, circo per compunctionis lavacrum	not checked
+0006	0288D	two words printed fused in s262	unamaliquam congregationem	not checked
+0007	0289C	non-word in s262 itself (tonitruo); enlarged	te tornitruo perterrere	not checked
+0007	0289B	s262 prints quamtum-|libet (m for n); first quantumlibet reads quantun-ish, TEI quantumlibet	quamtumlibet magnas	not checked
+0009	0296C	no stop after "occurrit" before "Homo ante peccatum"; s262 prints none (enlarged)	ratio manifesta occurrit Homo	not checked
+0011	0303A	"cuncutitur" in TEI; s262 (enlarged x5) prints a blotted "cunc?litur" (3rd-last letters o/u + l/t unclear); neither is a word (concutitur, printed correctly at 303C/D). Known crux F192; TEI stands	cuncutitur	not checked
+0012	0306C	"fesium" printed in the italic Psalm quotation "diem fesium agent" (enlarged x5: f-e-s-i-u-m; the t is a worn i-like stroke at best); Vulgate festum; TEI reads fesium as printed	fesium	not checked

@@ -1,0 +1,38 @@
+[
+ {
+  "col": "0340C",
+  "chunk": "0025",
+  "tei_find": "describiutr",
+  "tei_replace": "describitur",
+  "chunk_find": "describiutr",
+  "chunk_replace": "describitur",
+  "why": "s262 enlarged 340 right col 3rd line: describitur"
+ },
+ {
+  "col": "0344D",
+  "chunk": "0026",
+  "tei_find": "nimirum, si illud",
+  "tei_replace": "nimirum, sic illud",
+  "chunk_find": "nimirum, si illud",
+  "chunk_replace": "nimirum, sic illud",
+  "why": "s262 enlarged: 'Sic nimirum, sic illud laetitiae oleum' (c lost)"
+ },
+ {
+  "col": "0345B",
+  "chunk": "0027",
+  "tei_find": "requierebat",
+  "tei_replace": "requirebat",
+  "chunk_find": "requierebat",
+  "chunk_replace": "requirebat",
+  "why": "s262 enlarged: requirebat (TEI has a stray e)"
+ },
+ {
+  "col": "0349C",
+  "chunk": "0028",
+  "tei_find": "dejicere, et nunc vere",
+  "tei_replace": "dejicere; et nunc vere",
+  "chunk_find": "dejicere, et nunc vere",
+  "chunk_replace": "dejicere; et nunc vere",
+  "why": "s262 enlarged 5x: semicolon after dejicere, not comma"
+ }
+]

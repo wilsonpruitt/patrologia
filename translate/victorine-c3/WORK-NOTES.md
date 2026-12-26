@@ -33,3 +33,8 @@ Same author as *Benjamin major* and *minor*: **GLOSSARY §§ R5, R6, R11, R12 bi
 
 ## Who owns what
 S67 title, Ps. 2 (kings, thoughts, laughing to scorn), Ps. 4 (sleep, peace) · S68 Ps. 25, opening of Ps. 28 (sons of rams, the voice) · S69, S70 Ps. 28 (waters, cedars, fire, desert, hinds) · S71 Ps. 40-104 · S72 Ps. 113, 117, 118 · S73 Ps. 118 (end), 121, 134 · S74 Ps. 138, 136, 139, 143, 71 · S75 Ps. 90 (temptations), Habakkuk.
+
+## After S67 (coordinator, 2026-12-25): binds S68-S75
+- **The three tables at the head of `src/english/11526/cruces-S67.md` bind** (title, heads, how a verse is set; terms; how the balanced members and rhymes are handled). Read chunks 0001 and 0002 in English for the voice: that is the sound I want.
+- RULED: *fremere* roar · *formosus, formositas* fair, fair form · *fastidire* feel distaste · *saturari, saturitas* be filled, fullness; *satietas* satiety · *ebrietas* drunkenness · *hostis* enemy · *irridere* laugh to scorn, *subsannare* grimace at · *exspectatio* waiting.
+- No rhyme is made and no word added for sound; order, number and opening words of the members are kept.

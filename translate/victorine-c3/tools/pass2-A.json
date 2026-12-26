@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0273B",
+  "chunk": "0002",
+  "tei_find": "ea quae nondum habet\nustuanti desiderio",
+  "tei_replace": "ea quae nondum habet\naestuanti desiderio",
+  "chunk_find": "ustuanti desiderio anhelat",
+  "chunk_replace": "aestuanti desiderio anhelat",
+  "why": "PLATE s262 p273 left col, enlarged x3: the word begins with a blotted ae ligature (a blob before \"stuanti\"); \"ustuanti\" is no word, context \"desiderio aestuanti\". Reprints not consulted."
+ },
+ {
+  "col": "0296C",
+  "chunk": "0009",
+  "tei_find": "geminam fora\ntitudinem quasi",
+  "tei_replace": "geminam fortitudinem quasi",
+  "chunk_find": "geminam fora titudinem quasi",
+  "chunk_replace": "geminam fortitudinem quasi",
+  "why": "PLATE s262 p295/296 right column, enlarged x4: line ends \"geminam fo?-\" at the squeezed right margin (hyphen), next line begins \"titudinem\": the word is for-|titudinem = fortitudinem. TEI \"fora titudinem\" is two non-words (fora + titudinem). Not examined in the reprints."
+ }
+]

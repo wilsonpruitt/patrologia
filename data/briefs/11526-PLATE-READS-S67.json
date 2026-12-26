@@ -1,0 +1,64 @@
+{
+  "_note": "Stint S67, C3 Adnotationes mysticae in Psalmos, chunks 0000-0002. s262 = the 1855 printing, which our file follows; u0196 = an 1880 reprint, looked at for single words only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c3/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c3/u0196, g104, cur (OCR; single words by eye)",
+  "page_map": "translate/victorine-c3/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0265D",
+      "to": "0266D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0265 (below the rule)",
+      "source": "s262 c0265.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+      "found": "Title in heavy type, full width, under the end of the preceding work and a double rule; short rule; ADNOTATIO IN PSALMUM II. No author line. Our file agrees. No foot note."
+    },
+    {
+      "from": "0267A",
+      "to": "0268D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0267",
+      "source": "s262 c0267.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+      "found": "persuasitas (0267A) plain, enlarged; 1880 (u0196, g104, cur, seen) the same: Migne's. Comma after judicio (0268A) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0269A",
+      "to": "0270D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0269",
+      "source": "s262 c0269.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+      "found": "Astisterunt (0269B) plain; 1880 (u0196, g104, seen) the same: Migne's. Full stop before Quia ad Creatoris (0270B) plain. I Joan without a point. Our file agrees. No foot note."
+    },
+    {
+      "from": "0271A",
+      "to": "0272D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0271",
+      "source": "s262 c0271.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+      "found": "cum in coelis (0271B) plain c, enlarged; u0196 prints eum (seen). ti-|melio (0271C) plain; 1880 timelio (three copies seen). comma after concipiunt (0272C) and after sublimitas (0271A) plain. Psal. XX plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0273A",
+      "to": "0274D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0273",
+      "source": "s262 c0273.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+      "found": "Head ADNOTATIO IN PSALMUM XXX. plain. requiescum (0273A) plain; 1880 the same (g104, cur, seen). 0273B the first letter of ustuanti is a clogged ae ligature, too wide for a u: aestuanti; u0196 prints ustuanti (seen). 0274A a closing square bracket after intelligentiam., with no opening bracket in the piece; u0196 has none (seen). quae hoc ipsum quod capere non potest (0274B) plain; 1880 the same (u0196, g104, seen). No foot note."
+    },
+    {
+      "from": "0275A",
+      "to": "0276D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0275",
+      "source": "s262 c0275.png read whole by eye in enlarged halves, both columns, corners read, word by word against our file; then the OCR of s262, u0196, g104 and cur compared with our file by script",
+      "found": "exacuet, Quanto, id ejus appetitum (0275B-C), profectum (0275B), quemdam et spontaneum (0275C) plain. No stop after norunt (0276A). requiescam (0276D) in the closing quotation, against requiescum at 0273A. Our file agrees. No foot note."
+    }
+  ]
+}
