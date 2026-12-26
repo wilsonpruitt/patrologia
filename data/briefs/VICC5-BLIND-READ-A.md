@@ -5,6 +5,8 @@ Classes: 1 negation/scope, 2 grammar or who-does-what, 3 argument, 4 words left 
 
 ## A. Findings, in order of reading
 
+**Worst first:** 0030 (0258A) the negation at the hinge of the proof that sin is a not-being; 0006 (0192D) "former / latter" makes spirit come out of matter; 0021 (0234A) relatives called absolute; 0014 (0212A) displaced *non*, and (0213A) "this future thing"; 0023 (0239D) *sine* for *sive*; 0019 (0228B) *alius* for *aliud*; 0010 (0203A) "the last day of the earth"; 0009 (0198B) *sursum* for *rursum*; 0027 (0249B) *concederet*; 0036 (0273C) *fugit*. The rest are small. No sentence or clause is missing or added in the range.
+
 **0004 p1 (0186C). Class 5, misprint. Possible.**
 - Latin: `Qui omnes, id est quinque octo novem: similiter faciunt viginti duos`
 - English: `And all these, that is, five, eight, nine: likewise make twenty-two,`
@@ -71,7 +73,7 @@ Classes: 1 negation/scope, 2 grammar or who-does-what, 3 argument, 4 words left 
 - Replace: `But evil things do not have from the arrangement above what they are [cj: *quae sunt*; read *quod sunt*, "that they are"], because they are evil;`
 - Why: the pair is *ut sint / ut sic sint* of the good, then *quod sunt / quod sic sunt* of the evil: that they are, and that they are so.
 
-**0017 ch. XV (0221C-D). Class 1, a negation the PRINT seems to have lost. Probable.**
+**0017 ch. XV (0221C-D). Class 1, a negation the PRINT may have lost. Possible only (lowered after reading the cruces: the *nec* can be taken to cover the clause).**
 - Latin: `quoniam partes locum transmutant in eodem consistente toto; et non fit tamen nisi secundum locum; nec tamen dicitur secundum locum propter totum quod locum mutat, sed apparet tantum forma alia in toto`
 - English: `nor yet is it called according to place on account of a whole which changes its place, but there only appears another form`
 - Replace: `nor yet is it called according to place on account of a whole which changes its place [cj: *quod locum mutat*; read *quod locum non mutat*, "on account of the whole, which does not change its place"], but there only appears another form`
@@ -206,3 +208,20 @@ Conjecture good, gloss to be mended: 0028 *similis* (above).
 4. 0284C (0040 ch. XXXV), the woman from the side: "Because, therefore, she was being prepared for the man neither as mistress nor as handmaid but as companion; she had to be brought forth neither from the head, nor from the feet, but from the side ..."
 5. 0268A (0034 ch. VI), no good but the highest: "For it is a great dignity of the human condition, that it was made such that no good except the highest should suffice it. And again a great liberty, that meanwhile it was left to its own choice, so that it cannot be compelled to the highest good itself, to the end that by will alone it might go to that which by dilection alone it was to possess."
 (In reserve: 0295B-C, the rider and his beast; 0225A-B, the inward and the outward word.)
+
+## H. Was it logged? (looked up in the cruces only after A-G were on disk)
+
+Not logged, new: 0006 192D "former / latter"; 0010 203A "last day of the earth"; 0019 228B *alius*; 0026 245C *Hic*; 0030 258A, the ambiguous negation (only *secundum quod* is noted there); 0012 207C *deseruit* (only the letter u was checked).
+Logged as a crux, but the reader is given no marker and the English misleads:
+- 0021 234A *ad se*: logged with a flag, "one conjecture does not cure it". My finding is that no conjecture is needed if *ad se* is taken as reciprocal ("toward each other"): the conclusion `ideo ad invicem dici non possunt` then follows. The difficulty: *ad se dici* is absolute elsewhere in the work. Either way "in regard to themselves" cannot stand without a marker.
+- 0014 213A *hujus futuri*: the crux has the right sense ("the thing that was in fact future"); it did not get into the English.
+- 0014 212A *non qui scit*: logged as "true as printed". True, but it proves nothing.
+- 0023 239D *sine*: logged with a flag, guess *sicut*. *Sive* is nearer and has the parallel a few lines above.
+- 0009 198B *sursum*: logged, *rursum* named, kept because "it construes".
+- 0027 249B *concederet*: logged, *conciperet* named, no marker.
+Logged and left as printed: 0004 *similiter*; 0005 *ante vos*; 0006 *ergo*; 0009 *dijudicabat*; 0012 205D *idem non erat*; 0014 213D *quae sunt*; 0022 *hic bonum*; 0025 *factum est hic*; 0029 *ceperunt*; 0030 *rationis*; 0041 *simul*.
+Logged and decided against me: 0017 221C (the *nec* covers it: I yield to "possible"); 0036 273C *fugit / surgit* (a marker stood and the coordinator took it out; I came to *surgit* independently, which is some support for putting it back).
+0028 249D: the conjecture is logged; that its gloss does not fit is new.
+
+## I. Not done
+No plate was opened; every "misprint" is judged from the sense and the letters alone. Hebrew of 0004 not checked letter by letter. Scripture was not compared with the Vulgate verse by verse. Stops and commas were judged only where they touch the sense.

@@ -240,3 +240,19 @@ Each gloss was put in the place of the words before it.
 4. **0560A-C (0149), late penitence:** "Before the end fear, lest thou put off being penitent ... Very late was the penitence of the thief, but the pardon was not late. What he put off so long to ask, see how quickly he received."
 5. **0579C-D (0158), the little ones:** "I do not measure. Let them grow as much as they will; the greater, the better. Yet I do not dare to condemn them, however little they are. ... Dost thou think that God will save his great sons, and condemn the little ones?"
 Close behind: 0596B-C (0164), whether the saints hear us.
+
+## F. Was it logged? (cruces-S89 to S119, translate/victorine-c5/, 11082-* searched only after A-E and G-I were on disk; nothing in A-E or G-I was changed afterwards)
+**Not logged anywhere, new:** 0138 (0532A) · 0139 (0536A, mood) · 0140 *hic homo* · 0141 (0540D *convenire*) · 0141 (0541A *non debere*) · 0144 (0547A *sive*) · 0159 (0583C *et si*) · 0162 (0588B *in eo ... tormento*) · 0162 (0589D *eo ipso quo*) · 0166 (0602B *resurrecturos*; only an OCR flag stands there) · 0167 (0603D, the semblance).
+
+**Logged as a crux, left without a marker; my reading agrees with the witness there named:**
+- 0135 *superbia vera*: Werner *vero*. · 0137 *Quid idcirco*: Werner *Qui*. · 0139 *in eo ipse*: S112 "*ipso* is likely". · 0153-0154 *afferendum*: S115 asks the coordinator; I say yes, one marker. · 0159 *in vita ejus*: Werner *vita ejus*. · 0162 *quia nunc*: Werner *qua nunc*. · 0166 *aut non potius*: Enchiridion *ac non potius*. · 0167 *tanta felicitas*: Enchiridion and Julian *tanta facilitas, quanta felicitas*. · 0168 *obtineant illi*: City *obtineat ille* (Werner has the plural). · 0168 *jam prope*: City *jam proprie*. · 0169 *ut dixit*: City and Julian *ut dixi*. · 0169 *Primo mors*: City *Prima mors*. · tables 0075, 0076: S119 nos. 21, 22.
+- I would mark all of these but *ut dixit* and *aut non potius*, which are small.
+
+**Logged, and the log changes my finding:**
+- 0137 (0531A) *optamus cum*: Werner has `vel eis bonum diligimus et optamus cum quod non sunt boni esse possint`. That is better than my *ut*: it gives *optamus* its object and keeps *cum*. **Use instead:** `or we cherish God in them, and wish for him [cj: *in eis Deum diligimus et optamus*; read *eis bonum diligimus et optamus*, "we cherish and wish good for them"], since they can be what they are not, good.`
+- 0135 *effectus mentis*: Werner has *effectus* too, so it is older than the print. I still think *affectus* meant; lower it to **possible**.
+- 0147 *cessare tamen potuisses*: S114 takes it as "cease from sin" and reports no *non* from Werner. The words can bear that, but the man's complaint is of doing too little, not of sinning on. Lower it to **possible**; if no marker is set, the English should at least say what he ceased from.
+- 0150 *minores facultates*: S114 chose "lesser abilities" on purpose, to answer "in ability unequal" three sentences before. The echo is real, but the sentence is wrong English for two mites; "means" at both places would keep it.
+- 0162, paragraph *Si viventis*: S116 names it as Gregory, Dialogi IV.29, as I judged; no note stands in the English. Still for the coordinator.
+
+**Not done:** no plate was looked at; no Father's text was opened to test an attribution or a reading (Augustine and Gregory are cited from memory, then from the logs); locators of Scripture not checked beyond what I happened to see; the tables compared for sense only, not each against its chapter's heading.
