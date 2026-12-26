@@ -77,3 +77,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 - Clashes RULED: *Deitas* **Godhead** (S108) · *conscientia* conscience of the sinner before God, consciousness of a mind knowing itself · *singulariter* singularly · *foris* outwardly; "outside" of place · *futura* things to come; "future" as adjective in the argument on foreknowledge · *sensus* sense, of the body and of words; understanding, of the mind. *consummatio* consummation, *consummatus* complete.
 - Markers CONFIRMED (217C, 221A the least sure).
 - Live works, for Wilson's list: 11062 0004 two phrases that rest on a worse print ("credulous of men"; "whatever is foreseen, it is established to be").
+
+## After S92 (coordinator, 2026-12-26)
+- **Table 2 at the head of `cruces-S92.md` binds** (the words of the will): *velle* will, *velle esse* will to be, *nolle* "wills not, willed not", *non velle* "does not, did not will"; *facere, fieri* do, be done all through I.4 (come to be, where he argues of being: I.3); *cassari* be annulled; *ratum* ratified. *unum · unus* one thing · one person, the Latin shown where he turns on it.
+- Markers CONFIRMED (228A, 236D the least sure). 234A, 239D, 236C crux only.

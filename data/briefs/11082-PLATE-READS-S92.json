@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S92, Victorine C5, De sacramentis, chunks 0019-0023. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+  "series": "pl",
+  "volume": 176,
+  "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c5/u176",
+  "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0226B",
+      "to": "0226D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0225",
+      "source": "b54 c0225.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Right column from CAP. XXIII. A stop after Filius (pending). Else letter for letter. No foot note."
+    },
+    {
+      "from": "0227A",
+      "to": "0228D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0227",
+      "source": "b54 c0227.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Letter for letter; the setup patches (autem, sanctus, ipso) confirmed. No foot note."
+    },
+    {
+      "from": "0229A",
+      "to": "0230D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0229",
+      "source": "b54 c0229.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Letter for letter; praecesserat has a worn e. No foot note."
+    },
+    {
+      "from": "0231A",
+      "to": "0232D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0231",
+      "source": "b54 c0231.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Letter for letter. No foot note."
+    },
+    {
+      "from": "0233A",
+      "to": "0234D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0233",
+      "source": "b54 c0233.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Letter for letter; a blot over ne before personae (1879 clear); raised point at 233D, a colon in our Latin. Title of Part 4 read in full. No foot note."
+    },
+    {
+      "from": "0235A",
+      "to": "0236D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0235",
+      "source": "b54 c0235.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "noc for hoc, a worn h (pending); a comma after Fuitque. Else letter for letter. No foot note."
+    },
+    {
+      "from": "0237A",
+      "to": "0238D",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0237",
+      "source": "b54 c0237.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Letter for letter. No foot note."
+    },
+    {
+      "from": "0239A",
+      "to": "0240A",
+      "depth": "full",
+      "date": "2026-12-26",
+      "pages": "c0239",
+      "source": "b54 c0239.png read by eye in half-column crops at native size, corners and last lines; u176 by eye at the marker sites and doubtful places",
+      "found": "Letter for letter to CAP. XIV; the rest is S93. ambiguum confirmed. No foot note."
+    }
+  ]
+}

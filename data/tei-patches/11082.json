@@ -1456,6 +1456,20 @@
    "find": "excellentior esse probatur;\nquod omnium",
    "replace": "excellentior esse probatur,\nquod omnium",
    "why": "S90 b54, 1879: comma (S90)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0226B",
+   "find": "quia\nab ipso erat Filius Qui autem ab utroque",
+   "replace": "quia\nab ipso erat Filius. Qui autem ab utroque",
+   "why": "S92 b54, 1879: stop (S92)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0235D",
+   "find": "dicitur\nnoc voluntas Dei",
+   "replace": "dicitur\nhoc voluntas Dei",
+   "why": "S92 b54 a worn h; 1879 hoc (S92)"
   }
  ]
 }

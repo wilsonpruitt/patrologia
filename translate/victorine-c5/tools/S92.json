@@ -1,0 +1,20 @@
+[
+ {
+  "col": "0226B",
+  "chunk": "0019",
+  "tei_find": "quia\nab ipso erat Filius Qui autem ab utroque",
+  "tei_replace": "quia\nab ipso erat Filius. Qui autem ab utroque",
+  "chunk_find": "quia ab ipso erat Filius Qui autem ab utroque",
+  "chunk_replace": "quia ab ipso erat Filius. Qui autem ab utroque",
+  "why": "b54, 1879: stop (S92)"
+ },
+ {
+  "col": "0235D",
+  "chunk": "0022",
+  "tei_find": "dicitur\nnoc voluntas Dei",
+  "tei_replace": "dicitur\nhoc voluntas Dei",
+  "chunk_find": "dicitur noc voluntas Dei",
+  "chunk_replace": "dicitur hoc voluntas Dei",
+  "why": "b54 a worn h; 1879 hoc (S92)"
+ }
+]
