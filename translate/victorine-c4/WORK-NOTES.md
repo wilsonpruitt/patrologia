@@ -53,3 +53,6 @@ S76 title, prologues, Book I cap. 1-2 (four kinds of vision, greeting) · S77 I.
 
 ## After S79 (coordinator, 2026-12-25)
 - The tables at the head of `cruces-S79.md` bind (3:1-21; names of the cities): *delere* blot out · *credulitas* belief · *tepor* lukewarmness · *dives* rich, *locuples* wealthy · *pontifex* pontiff, *praesul* bishop · *hostia* victim · *coenare* sup.
+
+## After S81 (coordinator, 2026-12-25)
+- The tables at the head of `cruces-S81.md` bind (6:1-8:6; the four riders; the twelve tribes): *signare* seal, *signum* sign · *sessor* rider · *laedere* hurt, *nocere* harm · *interficere* kill (*occidere* slay) · *terraemotus* earthquake · *thuribulum* censer · *turba* multitude · *in terram mittere* send to the earth · *cupiditas* **cupidity** (§ R14).

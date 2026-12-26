@@ -1,0 +1,100 @@
+{
+  "_note": "Stint S81, C4 In Apocalypsim Joannis, chunks 0029-0035. s262 = the 1855 printing, which our file follows; u0196, g104, cur = 1880 reprints, by OCR at the doubtful places only.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c4/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c4/u0196, g104, cur (OCR, doubtful places)",
+  "page_map": "translate/victorine-c4/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0760D",
+      "to": "0760D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0759",
+      "source": "s262 c0759.png read by eye in native-size quarters, corners read, against our file",
+      "found": "CAPUT IV head and verse; ostendunt (0760D) plain. Right column, lower half only; the rest belongs to S80. Our file agrees. No foot note."
+    },
+    {
+      "from": "0761A",
+      "to": "0762D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0761",
+      "source": "s262 c0761.png read by eye in native-size quarters, corners read, against our file",
+      "found": "de vetustatis (0761A), Novo Testamento, praedicatorum (comma), jam aperire (0761C), corona, quia dicet (0762A), conspexit. Iterum (0762D) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0763A",
+      "to": "0764D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0763",
+      "source": "s262 c0763.png read by eye in native-size quarters, corners read, against our file",
+      "found": "temporibus, martyrum passionem, (commas), Apto igitur (0763A), exercitus datus est (0763D), decem, et septem millia (0764A) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0765A",
+      "to": "0766D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0765",
+      "source": "s262 c0765.png read by eye in native-size quarters, corners read, against our file",
+      "found": "hordei twice with a worn h (0765D); computatio correctionis, haeriticis over the line end (0766A); discreta, et aequa vox (0766C) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0767A",
+      "to": "0768D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0767",
+      "source": "s262 c0767.png read by eye in native-size quarters, corners read, against our file",
+      "found": "parvam intentionem (0767C), bestialibus mortibus (0767D), Infernus damnandi potestas (0768A), salutatione, defectus, super altare (0768B) plain. Running head PARS II for PARS I. Our file agrees. No foot note."
+    },
+    {
+      "from": "0769A",
+      "to": "0770D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0769",
+      "source": "s262 c0769.png read by eye in native-size quarters, corners read, against our file",
+      "found": "Donum, stolae glorificatio (0769A), nolunt regere, omnis servus liber (0770A), perseverantiae (0770B), terrenam diligentibus (0770D) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0771A",
+      "to": "0772D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0771",
+      "source": "s262 c0771.png read by eye in native-size quarters, corners read, against our file",
+      "found": "Aliter : Angelus Christus (0771A), ad latitudinem signatorum (0771C), decem millia at every tribe, duodecim millia once (0772B), in significatione (0772A), bona melioribus, per conversationem (0772D) plain. Sheet speckled; every word legible. Our file agrees. No foot note."
+    },
+    {
+      "from": "0773A",
+      "to": "0774D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0773",
+      "source": "s262 c0773.png read by eye in native-size quarters, corners read, against our file",
+      "found": "in passione Christi (0773A), se exaltando, e of exaltando worn (0773D) plain. Our file agrees. No foot note."
+    },
+    {
+      "from": "0775A",
+      "to": "0776D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0775",
+      "source": "s262 c0775.png read by eye in native-size quarters, corners read, against our file",
+      "found": "eloquii. De persecutione, in redemptionem praecedentes (0775A), parata, quae eis post Antichristum, continentur. Paucas (0776A-B), Exod. XVII (0776D) plain. Book head full width, prologue left, chapter I right, as in our file. Our file agrees. No foot note."
+    },
+    {
+      "from": "0777A",
+      "to": "0778B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0777",
+      "source": "s262 c0777.png read by eye in native-size quarters, corners read, against our file",
+      "found": "terraemotus one word (0777C, patched), tonitrua. id est (0777C), subjecit manus over the line end (0777D) plain. Our file agrees. No foot note."
+    }
+  ]
+}
