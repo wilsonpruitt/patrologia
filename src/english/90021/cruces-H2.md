@@ -99,7 +99,7 @@ The least sure are 0743D, 0754A and 0770C.
 - **0760B** *Nox illa, est infernalis obscuritas ... ut nec ardenti diviti licuit*: the Gloss *sicut nec*. "as neither". *obscuritas infernalis* "the darkness of hell".
 - **0760C** *in fide divinitatis, et humanitatis, ejus baptismo renovatur*: by the comma *ejus* goes with *baptismo*. *receptio luminis contemplatio*: a comma supplied in the closing list.
 - **0761A** *Singulariter sum ego donec transeam*: "singularly" (§ R16); he argues from it. *De hoc fructu, et profectu*: "advance".
-- **0761B** *designavit eos quos ... praedestinatos ... praeparavit*: "those whom ... predestined to life, prepared".
+- **0761B** *designavit eos quos ... praedestinatos ... praeparavit*: "those predestined to life, whom divine Providence prepared".
 - **0761C** *O quam mirabile!* in italics with (Psal. XLV): no such verse there; as printed.
 - **0762B** *A magno mysterio numerus non vacat; sed intentos nos ... exspectat*: Gregory *vos*. *septem ... dona*: Gregory without *dona*. *quem propheta denuntians*: the Spirit, not the faithful; the noun is given.
 - **0762C** *Ducamus per trigonum*: he means three times, as he says below (*ter ducimus*).
@@ -146,7 +146,7 @@ The least sure are 0743D, 0754A and 0770C.
 - **0781A** *quod contra voluntatem suam agitur adversus judicem suum*: the comma belongs after *agitur*. *impatientiam murmuris, perturbationem*: as pointed. **0781B** *et quod in contrarium moveri; sentit*: semicolon dropped. **0781C** *quo oritur*: "by which it arises".
 - **0782A** *Etsi qui in terra ... imitentur illos, qui adhuc*: read *Et si*. The subject of *imitentur* is *qui adhuc animo terrae inhaerent*; *illos* are those made heaven. The other way round (heaven imitating earth) cannot be meant; that is how the editors came to a *nec*. *et praecedunt corde*: the editors found the place knotted ("locus intricatus"). Taken of the same men: let those who still cling to the earth imitate the others, and so "go before in heart where they are to follow in body"; the verb is an indicative as printed.
 - **0782B** *corrigemur*: Vignier *constringemur*. *bene non vis*: "rightly dost not will".
-- **0782D** *tuum, quia a te; nostrum, quia nobis, a te oritur*: Vignier not named here; as pointed. *quiescere, acquiescere*: "rest, rest content". **0783A** *nos amplius*: Vignier *non amplius*. *excedat*: editors guess *accedat*. *propter intentionem melioris*: as it stands.
+- **0782D** *tuum, quia a te; nostrum, quia nobis, a te oritur*: as pointed. *quiescere, acquiescere*: "rest, rest content". **0783A** *nos amplius*: Vignier *non amplius*. *excedat*: editors guess *accedat*. *propter intentionem melioris*: as it stands.
 - **0784A** *hic hodiernus quando*: Vignier *Hic est dies hodiernus in quo*. **0784B** *ad persequendum malum suum*: to pursue it as an enemy. *pro malo desiderio sanando*: "evil desire"; or "for his evil, that by desire it may be healed".
 - **0784D** *tam fideliter*: editors prefer *fidenter*, "confidently", and *secure* follows; "faithfully", crux only. *sentimus bonam misericordiam*: Vignier adds *esse*.
 - **0785C** *ad repetendos debitores*: "from our debtors". **0785D** *tuo juri cedere*: Vignier *jure*; "give up thy right". *spondes veniam ... indulgentibus*: *venia* and *indulgere* are both "pardon" (R2).

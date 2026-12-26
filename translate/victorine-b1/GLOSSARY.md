@@ -1029,3 +1029,27 @@ Counted in all 32 chunks. Names, one form each: the last table of `src/english/1
 | *diversus* · *illicitus* | diverse · unlawful | not "different", "illicit" |
 | *citius* with *ostendere, innotescere* | too soon | 0669B-C |
 | *Quod ... significat; Quod vero* opening a reason | But that ... signifies; "In that", where the main clause follows | |
+
+**H2. The Gospels, the Lord's Prayer, the virtues and vices (0729C-0828)**
+
+| Latin | English | limits |
+|---|---|---|
+| the seven petitions | Hallowed be thy name · Thy kingdom come · Thy will be done, as in heaven and on earth · Give us this day our daily bread · Forgive us our debts, as we also forgive our debtors · And lead us not into temptation · (But) deliver us from evil | as 11060; *sanctificare* hallow all through the first |
+| the eight beatitudes | the poor in spirit · the gentle · mourn, be consoled · hunger and thirst for justice, be sated · the merciful, obtain mercy · the clean of heart · the peacemakers · suffer persecution on account of justice | "shall" in the beatitudes |
+| *superbia, invidia, ira, acedia, avaritia, gula, luxuria* | pride, envy, anger, sloth, avarice, gluttony, lust | *acedia* sloth; *tristitia*, Hugh's fourth in 11060, sadness. *pigritia* laziness · *desidia* slackness · *torpor* torpor · *ignavia* idleness |
+| *mitis* · *mansuetudo* · *lenitas* | gentle · meekness · mildness | |
+| *pietas* of God · of men | tenderness · piety | |
+| *dum*, giving the meaning of an image | **when** ("they pluck the ears, when they gather") | "while" only where he tells two things that go on together |
+| *Aliter*, opening a second meaning | In another way | § R17; never "Otherwise" |
+| *bene*, praising the wording of a verse | is well said to | not "well" loose in the clause |
+| *Unde*, joining a verse or a saying | Whence | not "Hence" |
+| *idcirco · propterea · propter hoc · ideo* | for that reason · on that account · on account of this · therefore | kept apart in the argued chapters (0774-0789) |
+| *antiquus hostis* | the ancient foe | |
+| *turpitudo* · *foedus, foedare* | ugliness · foul, foul (verb) | *foedare* "defile" of a man by his own lust (0819A) |
+| *poenitere, poenitentia* | be penitent, penitence | not "repent" |
+| *exhibitio boni operis* | performance of good work | also of the hypocrite (0818A) |
+| *vitium* of the body | flaw | |
+| *infidelis* · *gentilitas* · *Ecclesia de gentibus* | the unbelieving · the gentile world · the Church of the nations | |
+| *liberare* of the prayer · of the demoniac | deliver · free | |
+| *contubernium · stabulum · villicus, coloni, agricolae* | companionship · stable · steward, tenants, husbandmen | |
+| *velle* of what men wish to see, get, be | wish | "will" where the will is argued |
