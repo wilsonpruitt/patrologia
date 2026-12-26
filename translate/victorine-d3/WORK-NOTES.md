@@ -29,3 +29,6 @@ I read TIT. LXXIV and LXXV whole (0509A-0511A) and every marker: right, no negat
 
 ## After S146, coordinator's rulings
 I read TIT. LXXXIII whole, TIT. LXXXI in part, 0520 and 0523 against the Latin: right. Its tables bind (theophany, image, likeness). Markers 0517A, 0523B, 0525A stay. 0520C *in ipso* of God: YES. 0517C, 0518A, 0518C, 0522B: crux only. The three sentences on theophany go to the introduction as they stand: LXXXIII calls every creature a theophany and never asks whether God is seen only in likenesses.
+
+## After S147, coordinator's rulings
+I read the opening of TIT. XCIX and TIT. CXVI-CXVIII whole against the Latin: right, no negative lost. Its tables bind. *pius, pietas* of men and God together in one title: "tender, tenderness" (XCIX, CXIII, CXVII): YES; elsewhere of men "piety". *piscis assus* "roasted" where he argues from *assari*, else "broiled": YES. 0537A *habeat* for *abeat*: a slip of a letter, by the sense, no marker: YES. 0543A marker stays. *localis* (TIT. CXVIII): "the man of places". The author's own parenthesis at 0544A is text now, only the locator a note.

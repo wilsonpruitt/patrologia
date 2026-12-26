@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S147, 90031, chunks 0022-0027. a54 (1854) is the control; every page read by eye in quarter crops, word by word against our Latin, corners checked, foot looked at: no foot notes. g79 not read through.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-d3/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-d3/g79 (1879): 0530B, 0530C, 0533B-C, 0534D, 0535C-D, 0536A, 0540A, 0541-0542 (whole page, reduced; left margin cut off), 0543C-0544A",
+ "page_map": "translate/victorine-d3/SETUP.md",
+ "reads": [
+  {
+   "from": "0529A",
+   "to": "0530D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0529",
+   "source": "a54 c0529.png, four crops, word by word; g79 at the doubtful places",
+   "found": "0530B Hæe (g79 Hæc). 0530C a54 prints 'ut co-/gnoceres', without the s, enlarged; g79 cognosceres. 0530A-B, 'in qua Balac' in both."
+  },
+  {
+   "from": "0531A",
+   "to": "0532D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0531",
+   "source": "a54 c0531.png, four crops, word by word; g79 at the doubtful places",
+   "found": "Agrees with our file."
+  },
+  {
+   "from": "0533A",
+   "to": "0534D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0533",
+   "source": "a54 c0533.png, four crops, word by word; g79 at the doubtful places",
+   "found": "Agrees. 0533C quominus, one word; 0534C no stop after amorem, 0534D none after amant; 0534D amemus in both."
+  },
+  {
+   "from": "0535A",
+   "to": "0536D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0535",
+   "source": "a54 c0535.png, four crops, word by word; g79 at the doubtful places",
+   "found": "0535C haberem (both); 0535D promit it (a54), promitit (g79); a54 no stop after confert; 0536D abrenuntatione."
+  },
+  {
+   "from": "0537A",
+   "to": "0538D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0537",
+   "source": "a54 c0537.png, four crops, word by word; g79 at the doubtful places",
+   "found": "0537A habeat; 0537D coactas, tribula-/lationis. Agrees with our file."
+  },
+  {
+   "from": "0539A",
+   "to": "0540D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0539",
+   "source": "a54 c0539.png, four crops, word by word; g79 at the doubtful places",
+   "found": "0540A adoratur in both; 0540B Festa virginum."
+  },
+  {
+   "from": "0541A",
+   "to": "0542D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0541",
+   "source": "a54 c0541.png, four crops, word by word; g79 at the doubtful places",
+   "found": "0541D Providenter itaque ... dignatus, without a finite verb, in both."
+  },
+  {
+   "from": "0543A",
+   "to": "0544C",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0543",
+   "source": "a54 c0543.png, four crops, word by word; g79 at the doubtful places",
+   "found": "0543C glorificatur: (both), ours semicolon; 0543D quis dicat? (both), ours full stop; 0544A the locator in square brackets."
+  }
+ ]
+}

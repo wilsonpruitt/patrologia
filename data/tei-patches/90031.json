@@ -237,7 +237,7 @@
    "col": "0530C",
    "find": "ut cognoceres",
    "replace": "ut cognosceres",
-   "why": "reader A: a54: cognosceres, full s before c (c 93 OCR, seen in the crop); g79 cognosceres; ours drops the s (non-word)"
+   "why": "Both copies read by S147: a54 prints co-/gnoceres (non-word), g79 cognosceres; mended from the 1879 print"
   },
   {
    "work": "90031",
@@ -483,6 +483,34 @@
    "find": "quae animam est ad",
    "replace": "quae animae est ad",
    "why": "S144: both prints \"quae animae est ad mundum\""
+  },
+  {
+   "work": "90031",
+   "col": "0502C",
+   "find": "rara sunt,\nquae vilia",
+   "replace": "rara sunt;\nquae vilia",
+   "why": "S145: both prints have a semicolon"
+  },
+  {
+   "work": "90031",
+   "col": "0543C",
+   "find": "ab hominibus glorificatur;",
+   "replace": "ab hominibus glorificatur:",
+   "why": "S147: both prints have a colon"
+  },
+  {
+   "work": "90031",
+   "col": "0543D",
+   "find": "nusquam\nsit quis dicat.",
+   "replace": "nusquam\nsit quis dicat?",
+   "why": "S147: both prints have a question mark"
+  },
+  {
+   "work": "90031",
+   "col": "0544A",
+   "find": "<note>(dicit hoc Scriptura: <hi>Nihil odisti eorum quae fecisti, Domine \n [Sap. X]</hi> )</note>",
+   "replace": "(dicit hoc Scriptura: <hi>Nihil odisti eorum quae fecisti, Domine</hi> <note>(Sap. X)</note>)",
+   "why": "S147, markup only: the author's own parenthesis was tagged as a note; only [Sap. X] is one"
   }
  ]
 }
