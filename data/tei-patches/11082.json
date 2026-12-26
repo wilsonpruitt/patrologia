@@ -1540,6 +1540,13 @@
    "find": "etiam Levi a que veteris",
    "replace": "etiam Levi a quo veteris",
    "why": "S102 b54 last letter broken; 1879 and Werner quo (S102)"
+  },
+  {
+   "work": "11082 Hugh of St Victor, De sacramentis Christianae fidei (PL 176.173-618B)",
+   "col": "0403D",
+   "find": "ubi caro crat, quae",
+   "replace": "ubi caro erat, quae",
+   "why": "S104 b54 ink-filled first letter; 1879 erat (S104)"
   }
  ]
 }

@@ -112,3 +112,7 @@ I read all of it against the Latin: right, clear, no negative lost. **Tables 1-5
 ## After S102 (coordinator, 2026-12-26)
 - **Tables at the head of `cruces-S102.md` bind**: *Deus homo* the God-man, *Christus homo* the man Christ · *ex quo* from the time when · *proficere* advance · *liber, liberatus* free, freed · *concedere* grant · *singularitas* singularity. Markers CONFIRMED but 381B.
 - **A reading that Werner shares with the print is Hugh's text as it went about: no marker,** crux only (unless the sense fails outright).
+
+## After S104 (coordinator, 2026-12-26)
+- **Tables at the head of `cruces-S104.md` bind** (man, person, whole and part; *homo* from *humus*; who speaks). *claritas* brightness where *gloria* stands beside it, glory at John 17:5 · *vocabulum* term.
+- ⛔ **No square brackets of our own in the English** (supplied words stand plain): the page shows them raw. Only the markers have brackets.

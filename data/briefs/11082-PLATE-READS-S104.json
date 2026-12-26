@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S104, Victorine C5, De sacramentis, chunks 0088-0091. b54 = the 1854 printing, the control; u176 = the 1879 reprint.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-c5/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-c5/u176",
+ "page_map": "translate/victorine-c5/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0401B",
+   "to": "0402D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0401",
+   "source": "b54 c0401.png read by eye in half-column crops at native size, both columns, corners and last lines; whole page also compared by OCR of both copies with our Latin; u176 c0401.png in strips at the doubtful places",
+   "found": "From CAP. XI: letter for letter. in tote 402C plain in both printings. The upper block is S103's."
+  },
+  {
+   "from": "0403A",
+   "to": "0404D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0403",
+   "source": "b54 c0403.png read by eye in half-column crops at native size, both columns, corners and last lines; whole page also compared by OCR of both copies with our Latin; u176 c0403.png in strips at the doubtful places",
+   "found": "divi-dia 403A; crat/erat 403D, first letter ink-filled on b54, erat on 1879 (patch); anima sine vita 404B both; babuisse 404C on b54, habuisse 1879; veraciter 404D, letter filled."
+  },
+  {
+   "from": "0405A",
+   "to": "0406D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0405",
+   "source": "b54 c0405.png read by eye in half-column crops at native size, both columns, corners and last lines; whole page also compared by OCR of both copies with our Latin; u176 c0405.png in strips at the doubtful places",
+   "found": "unus et Christus 405B and eum 405D plain in both printings. A stop is missing after in parte est 406D."
+  },
+  {
+   "from": "0407A",
+   "to": "0408D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0407",
+   "source": "b54 c0407.png read by eye in half-column crops at native size, both columns, corners and last lines; whole page also compared by OCR of both copies with our Latin; u176 c0407.png in strips at the doubtful places",
+   "found": "Letter for letter. quia corpus est totum, ipsum 408B in both printings. A stray bracket-like mark before quod corpus est 408B is dirt."
+  },
+  {
+   "from": "0409A",
+   "to": "0410D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0409",
+   "source": "b54 c0409.png read by eye in half-column crops at native size, both columns, corners and last lines; whole page also compared by OCR of both copies with our Latin; u176 c0409.png in strips at the doubtful places",
+   "found": "totius partis 409A, vel anima vel corpus 409C, homo est animal. Non hoc 410C plain in both printings; componuntnr 409B on b54, componuntur 1879."
+  },
+  {
+   "from": "0411A",
+   "to": "0412D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0411",
+   "source": "b54 c0411.png read by eye in half-column crops at native size, both columns, corners and last lines; whole page also compared by OCR of both copies with our Latin; u176 c0411.png in strips at the doubtful places",
+   "found": "et est persona and injuncta 411C plain in both printings. A stop is missing after persona est 411A."
+  },
+  {
+   "from": "0413A",
+   "to": "0414D",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0413",
+   "source": "b54 c0413.png read by eye in half-column crops at native size, both columns, corners and last lines; whole page also compared by OCR of both copies with our Latin; u176 c0413.png in strips at the doubtful places",
+   "found": "et in coelo solo totus 413C in both printings; II Reg. ii 414A plain."
+  },
+  {
+   "from": "0415A",
+   "to": "0416A",
+   "depth": "full",
+   "date": "2026-12-26",
+   "pages": "c0415",
+   "source": "b54 c0415.png read by eye in half-column crops at native size, both columns, corners and last lines; whole page also compared by OCR of both copies with our Latin; u176 c0415.png in strips at the doubtful places",
+   "found": "Upper block to the rule, both columns, whole. The rest of the page is S105's."
+  }
+ ]
+}

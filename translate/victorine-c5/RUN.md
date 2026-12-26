@@ -5,7 +5,7 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 ## Log and spending
 | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|
-| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 S90 .41 S91 .43 S92 .45 S93 .47 S94 .47 S95 .42 S96 .45 S97 .46 S100 .35 S101 .46 S103 .48 S102 .54 | | | |
+| A .13 Q .26 P .24 · A .26 B .26 C .36 E .16 D .16 F .31 | S98 .47 S99 .36 S89 .45 S108 .50 S90 .41 S91 .43 S92 .45 S93 .47 S94 .47 S95 .42 S96 .45 S97 .46 S100 .35 S101 .46 S103 .48 S102 .54 S104 .47 | | | |
 
 - **2026-12-26 SETUP, first pass: RUNNING** (Sonnet; `SETUP-BRIEF.md`). Then the line-by-line pass (six agents, two rounds of three), then the pilot (S89 and the stint with I.9 / II.8).
 - **SETUP, first pass: HALF DONE** (Sonnet, 0.13M; `SETUP.md`): scans, page map, tables restored in plate order, Werner aligned. Coordinator took out 12 bad patches (4 paragraph splits, 3 in mid-sentence; 8 moved anchors), added forced breaks (`data/chunk-breaks.json`), re-chunked: **173 chunks, 31 stints S89-S119** (`STINTS.tsv`). **Second half RUNNING:** agent P (plate, flags), agent Q (census); `SETUP-B-BRIEF.md`.
@@ -34,3 +34,4 @@ Method, briefs and rules as C1-C4: `translate/victorine-c4/RUN.md`, `data/briefs
 - **BOOK I COMPLETE 2026-12-26** (0003-0073, 76,162 words, 13 stints 5.65M = 74K per 1,000 words; 126 markers: 59 `[cj:]`, 60 `[sic:]`, 5 `[var:]`, 2 `[d:]`). **Agents so far 8.29M** (setup 2.14, stints 6.15 with S108). Projection: 17 stints more 7.5M, harmonise 2.3M, blind 1.6M = 19.7M, and the coordinator about 1M = **20.7M against the stop line 21M**. Reported to Wilson. **S102, S103, S104 RUNNING.** Next: S105, then harmonise of Book I (H1 0003-0038, H2 0039-0073) as slots allow.
 - **S103 DONE** (.48M; 0083-0087; 2 `[cj:]`, 6 `[sic:]`, 1 `[var:]`; 2 patches). Coordinator read every marker and a third of 0086: excellent, no negative lost; 393D made `[cj:]`.
 - **S102 DONE** (.54M; 0077-0082; 3 `[cj:]`, 2 `[sic:]`; 1 patch). Coordinator read every marker and a third of 0082: right, no negative lost; 381B withdrawn.
+- **S104 DONE** (.47M; 0088-0091; 6 `[cj:]`, 7 `[sic:]`; 1 patch). Coordinator read every `[cj:]` and a third of 0088: right, the argument exact, no negative lost. PART ONE OF BOOK II COMPLETE.
