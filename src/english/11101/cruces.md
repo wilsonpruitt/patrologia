@@ -21,7 +21,7 @@ The least sure are 0262B, 0280B and 0284A, where the slip may be the author's ow
 ## Notes by column
 ### Prologue, Books I and II, 191-210
 - **0191** *Decimus sermones diversos singulos ... editos*: no verb; none given. *brevitati studemus. Ideo facimus*: one sentence. "we study brevity" keeps *studium*.
-- **0193A** *ad imaginem et similitudinem suam secundum dilectionem*. *On the Sacraments* (264C-D) has *Imago secundum rationem, similitudo secundum dilectionem*, and the pairs after it here want the same; some words have probably fallen out. As printed (both).
+- **0193A** *ad imaginem et similitudinem suam secundum dilectionem*. *On the Sacraments* (264C-D) has *Imago secundum rationem, similitudo secundum dilectionem*, and the pairs after it here want the same; some words have probably fallen out. As printed (both). *secundum amorem veritatis* (both; seen on the 1854 page): Hugh there, and the *Sermones* (LXX, 1119C), have *virtutis*: truth belongs to the image: `[cj:]` (added 2026-12-27).
 - **0194A-B** *in creatione*, *in conditione*: "creation" both times; *Sub Deo ... conditione, supra mundum dignitate*: "by his condition".
 - **0195C** *Subjectum dicimus animum*: "By the subject we mean the spirit". *difficile mobilis, facile mobilis*: taken with *qualitas*, as in the definition of a habit, not with *subjecti* beside it.
 - **0196B** *Logica namque facundiae rectitudine veritatem, venustatem administrat* (both). To match *rectius, veracius, honestius* it should be *rectitudinem, veritatem, venustatem*. As printed.

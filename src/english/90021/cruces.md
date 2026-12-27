@@ -592,7 +592,7 @@ The least sure are 0743D, 0754A and 0770C.
 
 - **0800B** *acceperunt ingenium: et in rebus ... expendunt*: Sermon *acceptum ingenium in rebus*. "native wit"; the colon dropped. *arripere*: Sermon *ingredi*.
 - **0801A** *nunquam pro tantillo si non praedicetur Deus quemquam accusabit*: *praedicetur* impersonal, of the little he knows. **0801B** *his oppositis*: "to what is opposite to these", the lowly in each of the pairs just listed. *in Ecclesia* between street and road: the building, "church"; so *Ecclesiae* full of books at 0802B.
-- **0802A** *et qui majori culpa*: *sunt etiam* carried on. *in eo quod loquitur*: "in that he speaks". **0802B** *quod ... quod, inquam ... nesciunt*: "as to this, that ... as to this, I say, that". *bibliothecis*: libraries (or whole Bibles). *inscii et ignari*: Sermon *ignavi*. Read with *excutiant* by the comma of the print.
+- **0802A** *et qui majori culpa*: *sunt etiam* carried on. *in eo quod loquitur*: "in that he speaks". **0802B** *quod ... quod, inquam ... nesciunt*: "as to this, that ... as to this, I say, that". *bibliothecis*: "Bibles", as in the *Sermones* (XXII, 0940C), a list of kinds of book (changed 2026-12-27). *inscii et ignari*: Sermon *ignavi*. Read with *excutiant* by the comma of the print.
 - **0801C** *amissum boni operis munus*: *munus* as office, not present.
 - **0802C-0803A** the stretch *quia commutaverunt ... Amen* is roman in both, though Scripture. *susurrones*: nominative among accusatives.
 - **0803C** *duo, quia diversi a bono*: Sermon *divisi sunt a bono*, from which the number two is argued. "turned away from the good"; both say much the same, crux only.
@@ -693,6 +693,8 @@ Sheet 0771-0772 is worn in g135 (0771A); every word can still be read, and nothi
 **800-814.** From knowledge of the text and the collation in CENSUS-SCRIPTURE, not collated anew; no `[var:]`. The Gospel lemmata are his own shortenings. Rom. 1:28 *ut faciant* so. Isa. 28:20 begins *Coangustatum est enim*.
 
 **814-828.** Luke 20:14 *illum ... fiat*, his *eum ... sit*; Ecclus. 3:20 *Quanto magnus es, humilia te*, his *quanto major es, tantum te humilia*; Jer. 2:21 without *omne semen verum* and *mihi*; Ps. 79:15 *Domine* added; Ps. 105:16, 32-33 run together.
+
+**Added 2026-12-27, from the *Sermones* (11103):** **0764C** *spiritualis exercitationis*: Sermon XXVIII *exsultationis*, "spiritual exultation", a closer opposite to sloth. As printed.
 
 ## THE NAMES HE INTERPRETS, ONE FORM AND ONE MEANING THROUGH THE WHOLE PART
 Made from the tables of the translators and tested by script against every *interpretatur* in the English (chunks 0000-0068). The formula is always "X, who (which) is interpreted *m*", the meaning in italics where the Latin has them, *vel* "or", *id est* "that is". Where one name has two rows, he gives two meanings; that is his.
