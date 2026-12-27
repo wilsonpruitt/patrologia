@@ -889,6 +889,27 @@
    "find": "locus possessionis ejus;\nmagnus",
    "replace": "locus possessionis ejus,\nmagnus",
    "why": "S170: both prints / a54"
+  },
+  {
+   "work": "11103",
+   "col": "1208C",
+   "find": "Christum a mortuis, vivificavit\net mortalia",
+   "replace": "Christum a mortuis, vivificabit\net mortalia",
+   "why": "S172: g79 clean, a54 a slip"
+  },
+  {
+   "work": "11103",
+   "col": "1205A",
+   "find": "sunt, repient templum",
+   "replace": "sunt, replent templum",
+   "why": "S172: g79 clean, a54 a slip"
+  },
+  {
+   "work": "11103",
+   "col": "1197B",
+   "find": "non deficiat (Eccl,\nIX)</hi>",
+   "replace": "non deficiat <note>(Eccl, IX)</note></hi>",
+   "why": "S172: an ordinary locator, tagged as a note"
   }
  ]
 }

@@ -164,3 +164,5 @@ Nothing else that changes the sense against his argument.
 
 ## TERMS
 As the tables. ⚑ where I may clash: *In die sancto Paschae* · *cleri* lots · *astare* stand by · *quaternio* quire of four · *scriptorium* writing desk · *consummare* consummate (S169 and others "finish"?) · *over / above* Ps. 148:14.
+
+**Coordinator, 2026-12-27:** 1208C: *vivificabit* taken into the Latin from g79 (Rom. 8:11); marker out. 1197B: the locator is a note now.

@@ -77,3 +77,6 @@ I read all six markers against the Latin. 1168A, 1170D, 1172A, 1172D stay; 1168D
 
 ## After H1, coordinator's rulings
 *adjungere* of speech "add" in this work: YES. "Saint" with a capital in the three heads LXXII-LXXIV: YES. H2, H3: H1's list in `reports/HARMONISE-H1.md` is yours to carry out.
+
+## After S172, coordinator's rulings
+I read all markers, 1192C and the close against the Latin: right. 1194A, 1198C, 1201D stay; 1208C OUT (the reading of g79 is in the Latin now). "consummate" through the whole of C: YES, it is Christ's word on the cross and the last word of the book. "On the holy day of Passover", "lots": YES. Ps. 148:14: "above heaven and earth" everywhere (H2: S163).

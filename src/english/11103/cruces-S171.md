@@ -61,7 +61,7 @@ In the words of the live 90021, 0027 and 0029, with their images. New here: *mul
 Isa. 61:1-3 as 1175C · Eph. 6:15 "the preparation of the Gospel of peace" · Jas. 4:7 "resist the devil, and he will flee from you" · Rom. 8:15 as 1177A · Hebr. 12:18-24 as 1177A-B · 2 Cor. 5:17, Apoc. 21:5 as 1177B · Rom. 8:32 (90021) · Ps. 90:5-6 as 1180C (90021) · Matt. 22:2 as 1183D · John 10:7 · Matt. 15:24, 10:5 as 1184A · Rom. 3:1-2 (S166) · Rom. 15:8-9 as 1184B · Rom. 8:35-39 as 1184B-C (after 11077) · Ps. 137:6 as 1184D · Eph. 3:4-5 (S163) · 1 Tim. 3:16 as 1185A · Hebr. 6:4-5 (S157) · Ps. 30:20 (11526) · Matt. 11:28 (90031) · 2 Pet. 2:21 as 1185D (S156) · Prov. 2:14 (S158) · Cant. 5:2 (S169) · Matt. 20:28, Luke 22:26 as 1189A · Ps. 44:10 (S155) · Hebr. 13:17, 13:7, 1 Thess. 5:12-13 as 1189D-1190A · Ps. 22:5 as 1190C · Ps. 93:19 (S164) · Wis. 12:1 "How pleasant, Lord, is thy spirit in all things" · John 2:10 "But thou hast kept the good wine until now" (11072) · Cant. 5:1 as 1190D.
 
 ## MARKERS: 9 (7 `[cj:]`, 2 `[var:]`), each word seen in both prints unless said
-- **1175D** *Deum videntium non solum oculo **crudelitatis**, sed et oculo dilectionis*: *credulitatis*. The just do not see God with the eye of cruelty; faith and dilection are his two eyes (S162). Certain.
+- **1175D** *Deum videntium non solum oculo **crudelitatis**, sed et oculo dilectionis*: *credulitatis*. The just do not see God with the eye of cruelty; belief stands beside dilection, as cognition beside dilection in the two eyes of XLVIII (S162). Certain.
 - **1177A** `[var:]` *Dominus omnipotens **docuit** eum*: Vulg. *nocuit*, and so he quotes and expounds the verse himself at 1173C-D. "Taught him" is no victory. Certain. It is Scripture, so `[var:]`.
 - **1180B** *diabolus hominem de **exsultatione** tentat, ut per exaltationem magis corruat*: *exaltatione*, with 90021 (0711C) and with his next words. Certain.
 - **1180C** *Tentatio gravis et **manifesta**, negotium perambulans in tenebris*: *occulta*, with 90021 (0711D) and with his own *perambulans in tenebris, quia occulta*. Certain; as printed the third manner is lost.
@@ -137,8 +137,8 @@ Same Latin, same English. Where the sermon has another word it is translated as 
 - 1184D-1185A he believes with *credimus* (1187A) in the plural. 1177A, 1186A *charissimi nobis*. No abbot, master or house named.
 
 ## BORROWED
-- **1175C-1176D** Raban on Judith (8908), not named: the garments, the sandals, the names of the peoples, the sons of maidens, all worked over. **1183C-D, 1184A, 1185B, 1186D-1188A, 1188C, 1189B, 1190D-1191A** Raban on Esther (8907) and the Gloss from him (live 8948, 0739C-0741D): the palace of Cyrus, the three times, chastity and martyrdom in linen and purple, marble teachers, the color of gold, emerald and Parian, "God wills sons, not servants", preaching tempered. Not named. 8948 is in an older English ("Assuerus", "serfs"); ours follows 90021.
-- **1183C** the river Susus: Isidore through Raban. **1189A, C, 1190A** the Rule (7294), as in the live 11088 (0921C-0922D) and LX (1084C). In LX it is "than to be feared" without "by you": the sermon there leaves it out.
+- **1175C-1176D** Raban on Judith (8908), not named: the garments, the sandals, the names of the peoples, the sons of maidens, all worked over. **1183C-D, 1184A, 1185B, 1186D-1188A, 1188C, 1189B, 1190D-1191A** Raban on Esther (8907) and the Gloss from him (live 8948, 0739C-0741D): the palace of Cyrus, the three times, chastity and martyrdom in linen and purple, marble teachers, the color of gold, emerald and Parian, "God wills sons, not servants", preaching tempered. Not named. 8948 is in an older English ("Assuerus", "Susan"); ours follows 90021.
+- **1183C** the river Susus: Isidore (8178, by the setup's census), most likely by way of the Gloss. **1189A, C, 1190A** the Rule (7294), as in the live 11088 (0921C-0922D) and LX (1084C). In LX it is "than to be feared" without "by you": the sermon there leaves it out.
 - **1186C** *vestibulum quasi nestibulum*: found nowhere else in the volumes on disk (search of all the Latin files).
 
 ## CRUCES
@@ -164,7 +164,7 @@ Same Latin, same English. Where the sermon has another word it is translated as 
 - **1180B** *quando **aliquando** leviter tentatur*: *aliquis*, as in the other three; "someone". **1180C** *ab incursu daemonio*: *et* is wanting (Vulg., and his own gloss, 1180D); "the onrush, the noonday demon".
 - **1181A** *animae vero suae ut moriatur petit*: as 90021. **1181B** *Surge, dicente, comede*.
 ### Sermon XC
-- **1181D** *de **captivitatis** diaboli* (both): *captivitate*. *honestae*: "seemly".
+- **1181D** *de **captivitatis** diaboli* (a54): *captivitate*. *honestae*: "seemly".
 - **1182B** *Quod dicit parvum*: "she says"; the live 90021 has "he". **1182C** *afflictione **laborem*** (both): *laborum*. *facit magna in conspectu Conditoris, aestimat parva*: the comma as here, not as 90021.
 - **1182B** Phil. 3:20: "conversation" with *conversatio* shown the line before, as 90021 (S166 has "manner of life" where he argues at length). **1182D** *etc.* is the Athanasian Creed's.
 - The sermon says nothing of the feast in its head. *Quae debet luminari inesse*: the subtlety of reason.
