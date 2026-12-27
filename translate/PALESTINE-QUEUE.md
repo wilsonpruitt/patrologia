@@ -1,4 +1,4 @@
-# Palestine: texts to fill out the school (survey 2026-12-27, Opus). NOT a go; order proposed to Wilson
+# Palestine: texts to fill out the school (survey 2026-12-27, Opus). Order approved by Wilson 2026-12-27 ("Looks like a great list"); **GO for P1 only**; each later one its own go
 Live already: Procopius *Rhetorica*, Dorotheus (2), Moschus, Sophronius *Orationes*, Antiochus's letter; PL 155 *De primordiis ... Hierosolymorum*. English status = one web search each, a first look and no proof (badge "New" unless verified). Word counts: textus `registry/pg-works.tsv` (OCR counts), PL from the TEI. Book's own list: `~/wroot-press/church-in-palestine/research/translation-candidates.md`.
 
 | | text | where | words | English | note |
