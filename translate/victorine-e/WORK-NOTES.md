@@ -68,3 +68,6 @@ I read all four markers and the close of LXX against the Latin: right. All stay.
 ## After S168, coordinator's rulings
 I read all three markers and 1129A-1131C whole against the Latin and 11065, 11527: right. All stay. Tables 2 and 3 (Balaam) bind S169. "the fair things of the desert": YES.
 **For a later correction of the live 90021 (list, not now):** 0672B *solo ... veris*: sermon *sole ... verno*; 0672C *diuturnas*: *diurnas*.
+
+## After S169, coordinator's rulings
+I read all four markers and 1149A-B against the Latin: right. All stay. *nemorosus* "wooded" of valleys, "shady" of a tree: YES. "let us vie", "trumpet call", "there is none, up to one" (S172: 1203B the same): YES. 1155B, 1151A crux only.

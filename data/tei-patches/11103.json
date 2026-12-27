@@ -579,8 +579,8 @@
    "work": "11103",
    "col": "1150B",
    "find": "accepimus (Joan, I)</hi>.\n <hi>Et semen",
-   "replace": "accepimus</hi> (Joan, I).\n <hi>Et semen",
-   "why": "reader C: ITALICS. a54 1150B line \"(Joan, i). Et semen\": locator roman, outside the italic quotation (italic ends at \"accepimus\"). Ours (and TEI, where it is <hi>accepimus (Joan, I)</hi>) has the locator inside the italics. TEI form: accepimus (Joan, I)</hi> > accepimus</hi> (Joan, I)"
+   "replace": "accepimus <note>(Joan, I)</note></hi>.\n <hi>Et semen",
+   "why": "reader C: ITALICS. a54 1150B line \"(Joan, i). Et semen\": locator roman, outside the italic quotation (italic ends at \"accepimus\"). Ours (and TEI, where it is <hi>accepimus (Joan, I)</hi>) has the locator inside the italics. TEI form: accepimus (Joan, I)</hi> > accepimus</hi> (Joan, I) ; S169: an ordinary locator, tagged as a note"
   },
   {
    "work": "11103",
@@ -847,6 +847,27 @@
    "find": "adduxit me Baluc rex",
    "replace": "adduxit me Balac rex",
    "why": "S168: g79 clean, a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1147C",
+   "find": "Horti diversis areclis",
+   "replace": "Horti diversis areolis",
+   "why": "S169: g79 clean, a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1149D",
+   "find": "super aquas transcuntes",
+   "replace": "super aquas transeuntes",
+   "why": "S169: g79 clean, a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1155D",
+   "find": "laudabilis\nPhinces",
+   "replace": "laudabilis\nPhinees",
+   "why": "S169: g79 clean, a54 worn"
   }
  ]
 }

@@ -24,3 +24,4 @@
 - **S166 DONE** (.50M; 0073-0078; 4 `[cj:]`, 1 `[var:]`; 2 patches applied). **"Would that he may be Gideon, not Abimelech" (LXIII, 1095C), beside the letters on abbot Ervisius (`ATTRIBUTION.md` § 11).** **S167, S168, S169 RUNNING.** Spending 7.11M.
 - **S167 DONE** (.54M; 0079-0085; 4 `[cj:]`; 3 patches applied). **S168, S169, S170 RUNNING.** Spending 7.65M; 14 of 19 stints. Forecast 7.65 + 5 x .50 + 1.4 + 1.1 = 12.7M, and the coordinator: inside 15M.
 - **S168 DONE** (.44M; 0086-0092; 3 `[cj:]`; 3 patches applied). For the About: LXXII (1129B-1130D), the abbot and the eggs. **Hugh's definition of contemplation, the one Richard quotes (`ATTRIBUTION.md` § 13).** **S169, S170, S171 RUNNING.** Spending 8.10M.
+- **S169 DONE** (.61M; 0093-0099; 3 `[cj:]`, 1 `[var:]`; 3 patches applied, one locator). **S170, S171, S172 (the last) RUNNING.** Spending 8.71M. Forecast 8.71 + 1.55 + harmonise 1.4 + blind 1.15 = 12.8M, and the coordinator about 1M: 13.8M, inside 15M.
