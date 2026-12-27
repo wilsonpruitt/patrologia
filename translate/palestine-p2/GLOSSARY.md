@@ -196,3 +196,19 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | συμπάσχω, συμπαθής · συμπαθέω | to suffer with (others) · feel with | |
 | περισπασμός (Ecclesiastes) | distraction | glossary |
 | ἀκτημοσύνη (settled) | owning nothing; adjective ἀκτήμων "without possessions" | S2 and S5 differed |
+## Added from S11
+| Greek | English | why |
+|---|---|---|
+| προσωποληψία, προσωπολήπτης, προσωποληπτεῖν | respect of persons, respecter of persons, to respect persons | |
+| ἀνθρωπαρέσκεια, ἀνθρωπάρεσκος | pleasing of men, those who please men | |
+| μετεωρισμός · μετεωρίζομαι (Ps 130) | levity · to be lifted up | T note in 95 |
+| φιλοξενία, φιλόξενος · φιλοπτωχία | hospitality, hospitable · love of the poor | T note in 98: a pair in the Greek |
+| ἐπίσκεψις, ἐπισκέπτεσθαι | visiting, to visit | |
+| ἐλεημοσύνη | almsgiving, alms, also in psalm verses | T note in 98 |
+| οἱ δαιμονιῶντες · οἱ ἐνεργούμενοι | those who have demons · the possessed | |
+| συντυχία, συντυγχάνω | meeting, to meet with | as S2 |
+| οἱ ἄζυγοι | the unmarried | |
+| κανών (monk's) | rule | T note in 102 |
+| πνευματοφόρος | Spirit-bearer | |
+| παραβάλλω (guests) | to come to visit | |
+| θεολογία (of talk) | speaking of God | "the word of God" where it means Scripture |
