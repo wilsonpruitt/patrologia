@@ -1,5 +1,5 @@
 import re,glob
-D='translate/palestine-p2/'; heads=[];cols=[];tot=notes=0;bad=[]
+D='/Users/wilsonpruitt/patrologia/translate/palestine-p2/'; heads=[];cols=[];tot=notes=0;bad=[]
 for n in range(1,46):
     s=open(D+f'ap-{n:03d}.en.md').read(); body,_,nt=s.partition('## Notes'); body=body.split('---',1)[1]
     a=[int(x) for x in re.findall(r'\[\^(\d+)\]',body)]; d=[int(x) for x in re.findall(r'^\[\^(\d+)\]:',nt,re.M)]

@@ -49,3 +49,10 @@
 - **B3 DONE** (45: A4 B1 C5 D28 N7; no negative lost). **B5 RUNNING** (with B2, B4).
 - **B2 DONE** (22: A1 C5 D15 N1; no negative lost). **B6 RUNNING** (with B4, B5).
 - **B4 DONE** (15: C5 D8 N2; no negative lost, no error of sense). **B7 RUNNING** (with B5, B6).
+- **B5 DONE** (19: A2 C5 D9 N3; no negative lost). **B8 RUNNING** (with B6, B7).
+- **B6 DONE** (21: A2 C4 D9 N6; no negative lost). **B9, the last, RUNNING** (with B7, B8).
+- **B7 DONE** (14: A2 C2 D2 N8; no negative lost). B8, B9 running.
+- **B8 DONE** (13: A2 B1 C4 N6; no negative lost). B9 running.
+- **B9 DONE** (16: A1 C5 D1 N9). **BLIND READ COMPLETE: 192 findings, 15 of class A, no negative or number lost in 130 homilies.** 1.8M.
+- **RULINGS** (`rulings.py`, `blind/RULINGS.tsv`): 192 findings: 111 accepted, about 48 departures from the print kept (all but two already had their note), the rest refused (fool, men-pleaser, idiom of known verses) or done in a global pass: judgment, Gehenna, tax collector, kingdom of heaven, speech tags outside the quotation marks (22). 52 and 115 corrected from Dionysius, Letter 8.
+- **FIXER F1 (Opus) RUNNING** (`FIX-F1.md`): source notes, three wanted notes, repeated verses.
