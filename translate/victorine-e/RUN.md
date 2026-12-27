@@ -6,3 +6,4 @@
 ## Log and spending (agents, M tokens)
 - Test chunking OK: 120 chunks, 127.6K words. a54 reaches the end. **SETUP RUNNING** (Sonnet).
 - **SETUP DONE** (.23M; `SETUP.md`, `ATTRIBUTION.md`): 120 chunks, S154-S172 (19), 23 patches, title page restored, no foot notes on any of 156 sheets, no lost line; 8.6% already in our English (90021 5,454 words). **The text breaks after sermon XXVII**, and the review of Chatillon's edition says the tenth book of the *Liber exceptionum* is exactly the first 27. Rulings: byline Richard; soft window YES; heads as printed YES. **Readers A, B and S154, the PILOT, RUNNING; reader C next.**
+- **S154, PILOT, DONE** (.46M; 0000-0007; 1 `[cj:]`; 4 patches wait). Coordinator read sermon II and half of V: right, sayable. **Tenth book = I-XXVII: confirmed by Javelet's review (`ATTRIBUTION.md` § 5).** **S155 and readers A, B RUNNING; reader C next.** Spending .71M.

@@ -9,3 +9,11 @@
 8. **Attribution** (coordinator; for the introduction, not for the text): a review of the 1958 edition of the *Liber exceptionum* (Javelet 1961, read on Persée) says that between its Old Testament and Gospel books stand twenty-seven sermons, identical with our first twenty-seven. Of who wrote XXVIII-C it says nothing (`ATTRIBUTION.md` § 5). Our setup found the break after XXVII from the text alone. The byline is Richard's; no note of ours names an author inside the text.
 9. A `[cj:]` stands only where the printed sentence is false, reversed or impossible; else a crux. A worn *fi* looks like *li* in a54.
 10. Feasts: *Nativitas* Nativity, *Assumptio* Assumption, *Purificatio* Purification, *Annuntiatio* Annunciation, *Dedicatio* Dedication, *Septuagesima, Quadragesima* Septuagesima, Lent. *synodus* synod; *confessor* confessor; *praelatus* prelate; *claustrum* cloister; *conversatio* manner of life.
+
+## After S154 (the pilot), coordinator's rulings, 2026-12-27. They bind over the above
+I read sermon II and half of V against the Latin: right, and it can be said aloud; no negative lost. The tables at the head of `cruces-S154.md` bind every stint.
+1. *singuli*: "each of", never "single".
+2. "It has A through B": YES everywhere. "inside / outside" of a building; "inwardly / outwardly" of the heart. *cortina* "hanging". *atrium* "court": YES.
+3. 0908D marker stays. 0908A-B, 0913C, 0917B "[cloves]", 0911A: as it did, YES. 0908B crux only.
+4. Quoted Scripture: the wording of the live Victorines where the verse is there.
+5. S155: *qui venit et regnat* at the close of XVIII: look at the plate.

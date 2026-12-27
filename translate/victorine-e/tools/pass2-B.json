@@ -1,0 +1,164 @@
+[
+ {
+  "col": "1010A",
+  "chunk": "0042",
+  "tei_find": "et ex altera: <hi>Quaecunque vultis ut feceris <note>(Tob. IV)</note>\n          </hi>;\net ex altera: <hi>Quaecunque vultis ut faciant",
+  "tei_replace": "et ex altera: <hi>Quaecunque vultis ut faciant",
+  "chunk_find": "et ex altera: *Quaecunque vultis ut feceris [n: (Tob. IV)]*; et ex altera: *Quaecunque vultis ut faciant",
+  "chunk_replace": "et ex altera: *Quaecunque vultis ut faciant",
+  "why": "DITTOGRAPHY. a54 1010A (left col of the right-hand page, about line 13): \"Quod tibi fieri non vis, alteri ne feceris (Tob. iv); et ex altera: Quaecunque vultis ut faciant vobis homines, et vos eadem facite illis (Matth. vii)\". Ours has the clause \"et ex altera: Quaecunque vultis ut feceris (Tob. IV);\" once too many; the plate has no such clause (native size, whole line read)."
+ },
+ {
+  "col": "1016D",
+  "chunk": "0044",
+  "tei_find": "</hi>. Iniquorum est\nsegregare a conventu justorum",
+  "tei_replace": "</hi>. Iniquorum est\nsegregare se a conventu justorum",
+  "chunk_find": "Iniquorum est segregare a conventu justorum",
+  "chunk_replace": "Iniquorum est segregare se a conventu justorum",
+  "why": "LOST WORD. a54 1016D, last line of the right-hand page: \"...(Psal. xv). Iniquorum est / segregare se a conventu justorum, et facere de se\". Ours \"segregare a conventu\": \"se\" lacking. Native size, line read twice (first letters of segregare worn, then se, then a)."
+ },
+ {
+  "col": "1024A",
+  "chunk": "0047",
+  "tei_find": "Intremus, fratrem in cellam",
+  "tei_replace": "Intremus, fratres in cellam",
+  "chunk_find": "Intremus, fratrem in cellam",
+  "chunk_replace": "Intremus, fratres in cellam",
+  "why": "LETTER (sense: vocative). a54 1024A (left col of right-hand page, line 9 of the Intremus sentence): \"Intremus, fratre? in cellam hanc vinariam\": the last sort is damaged (a smudge, not a clear m; enlarged x2); g79 prints \"fratres\"; grammar needs the vocative. Ours fratrem. Patched as the evident slip of a worn sort."
+ },
+ {
+  "col": "1025C",
+  "chunk": "0048",
+  "tei_find": "oleum quo intus\nconscientiae perungitur",
+  "tei_replace": "oleum quo intus\nconscientia perungitur",
+  "chunk_find": "oleum quo intus conscientiae perungitur",
+  "chunk_replace": "oleum quo intus conscientia perungitur",
+  "why": "LETTER. a54 1025C (left col, right-hand... lines \"oleum conscientiae, balsamum famae: oleum quo in-/tus conscientia perungitur\"): the plate prints conscientia (no ae; enlarged x2, the ae of conscientiae two lines above is clear beside it); ours conscientiae. a54 and g79 agree."
+ },
+ {
+  "col": "1046A",
+  "chunk": "0056",
+  "tei_find": "facie adfaciem.\nNunc cognosco",
+  "tei_replace": "facie ad faciem.\nNunc cognosco",
+  "chunk_find": "facie adfaciem. Nunc cognosco",
+  "chunk_replace": "facie ad faciem. Nunc cognosco",
+  "why": "Word division: plate prints \"facie ad / faciem\" (a54 and g79 agree: ad at line end, faciem next line); ours joins adfaciem"
+ },
+ {
+  "col": "1049D",
+  "chunk": "0058",
+  "tei_find": "conversationis ex exhibitionem",
+  "tei_replace": "conversationis et exhibitionem",
+  "chunk_find": "conversationis ex exhibitionem",
+  "chunk_replace": "conversationis et exhibitionem",
+  "why": "plate prints \"et exhibitionem\" (a54 clear; g79 absent); ours ex, a dittography with the next word"
+ },
+ {
+  "col": "1050D",
+  "chunk": "0058",
+  "tei_find": "et dereliguerit ea",
+  "tei_replace": "et dereliquerit ea",
+  "chunk_find": "et dereliguerit ea",
+  "chunk_replace": "et dereliquerit ea",
+  "why": "plate dereliquerit (a54 clear); ours g for q"
+ },
+ {
+  "col": "1050C",
+  "chunk": "0058",
+  "tei_find": "aerumna mea, dum configtur",
+  "tei_replace": "aerumna mea, dum configitur",
+  "chunk_find": "aerumna mea, dum configtur",
+  "chunk_replace": "aerumna mea, dum configitur",
+  "why": "plate \"con-/figitur\" (a54; g79 configitur); ours lost an i"
+ },
+ {
+  "col": "1052B",
+  "chunk": "0058",
+  "tei_find": "ut vacetis orationis, et iterum",
+  "tei_replace": "ut vacetis orationi, et iterum",
+  "chunk_find": "ut vacetis orationis, et iterum",
+  "chunk_replace": "ut vacetis orationi, et iterum",
+  "why": "plate prints \"ut vacetis orationi, et iterum\" (a54 and g79 agree; Vulgate reading); ours orationis. Changes case/sense of the quotation."
+ },
+ {
+  "col": "1066D",
+  "chunk": "0064",
+  "tei_find": "in agro junctae\nes",
+  "tei_replace": "in agro juncta\nes",
+  "chunk_find": "in agro junctae es",
+  "chunk_replace": "in agro juncta es",
+  "why": "plate prints \"in agro juncta es\" (a54 and g79 agree; Vulgate Ruth III 2); ours junctae (case/agreement of the quotation)"
+ },
+ {
+  "col": "1071A",
+  "chunk": "0065",
+  "tei_find": "suscitationem spirituales seminis",
+  "tei_replace": "suscitationem spiritualis seminis",
+  "chunk_find": "suscitationem spirituales seminis",
+  "chunk_replace": "suscitationem spiritualis seminis",
+  "why": "plate \"spiritualis seminis\" (a54 and g79 agree); ours spirituales"
+ },
+ {
+  "col": "1071B",
+  "chunk": "0065",
+  "tei_find": "Sic logo Judae",
+  "tei_replace": "Sic loco Judae",
+  "chunk_find": "Sic logo Judae",
+  "chunk_replace": "Sic loco Judae",
+  "why": "plate \"Sic loco Judae\" (a54 clear; \"loco Judaeorum\" follows); ours logo"
+ },
+ {
+  "col": "1071C",
+  "chunk": "0065",
+  "tei_find": "veniam tibi cibo et movebo",
+  "tei_replace": "veniam tibi cito et movebo",
+  "chunk_find": "veniam tibi cibo et movebo",
+  "chunk_replace": "veniam tibi cito et movebo",
+  "why": "plate \"veniam tibi cito et ...\" (Apoc. II 5, cito); ours cibo; a54 clear"
+ },
+ {
+  "col": "1085A",
+  "chunk": "0070",
+  "tei_find": "sua praedicatione veliunt. Ad\nquos",
+  "tei_replace": "sua praedicatione vehunt. Ad\nquos",
+  "chunk_find": "sua praedicatione veliunt. Ad quos",
+  "chunk_replace": "sua praedicatione vehunt. Ad quos",
+  "why": "plate \"vehunt\" (a54 enlarged x3: v-e-h-u-n-t; \"qui eum ad audientium corda sua praedicatione vehunt\"); ours veliunt is li for h"
+ },
+ {
+  "col": "1097D",
+  "chunk": "0075",
+  "tei_find": "palmam, inquam; auream. Sic",
+  "tei_replace": "palmam, inquam, auream. Sic",
+  "chunk_find": "palmam, inquam; auream. Sic",
+  "chunk_replace": "palmam, inquam, auream. Sic",
+  "why": "stop: a54 prints \"palmam, inquam, auream.\" (comma, enlarged x3); ours semicolon"
+ },
+ {
+  "col": "1100A",
+  "chunk": "0076",
+  "tei_find": "<note>(Gal.II)</note>",
+  "tei_replace": "<note>(Gal. II)</note>",
+  "chunk_find": "[n: (Gal.II)]",
+  "chunk_replace": "[n: (Gal. II)]",
+  "why": "locator space: a54 prints \"(Gal. II)\" (digits: II); ours \"Gal.II\" lacks the space"
+ },
+ {
+  "col": "1102D",
+  "chunk": "0077",
+  "tei_find": "in\n<pb n=\"1102C\"/>\nsaecula. Amen",
+  "tei_replace": "in\n<pb n=\"1102D\"/>\nsaecula. Amen",
+  "chunk_find": "in [1102C] saecula. Amen",
+  "chunk_replace": "in [1102D] saecula. Amen",
+  "why": "ANCHOR: TEI has pb 1102C twice; the band letter D stands beside the line \"saecula. Amen.\" in a54 (1102, 4th band), so the second anchor is 1102D. Structural, not sense."
+ },
+ {
+  "col": "1104A",
+  "chunk": "0078",
+  "tei_find": "gens illa perfidu",
+  "tei_replace": "gens illa perfida",
+  "chunk_find": "gens illa perfidu",
+  "chunk_replace": "gens illa perfida",
+  "why": "a54 enlarged x3: \"perfida\" with worn final a (open to the right, not u); g79 \"perflda\" agrees on a; ours \"perfidu\" is a non-word"
+ }
+]

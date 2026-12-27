@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S154 (pilot), 11103, chunks 0000-0007. a54 = 1854, the control, every page word by word against our Latin, corner numbers checked; g79 = 1879, opened only where a letter or a stop was doubtful.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 0902A-C, 0905D, 0907D-0908D, 0911A, 0914A, 0915A-0916A, 0917A-B)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0899",
+   "to": "0900",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0899",
+   "source": "a54 c0899.png",
+   "found": "Title lines and the opening of the preface; the upper part of the page is the end of the work before. As ours; 'ver bis' is the print's."
+  },
+  {
+   "from": "0901",
+   "to": "0902",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0901",
+   "source": "a54 c0901.png",
+   "found": "As ours, but 0902C 'dicentes' has a colon without its lower point, ours a hyphen: patch. No foot note."
+  },
+  {
+   "from": "0903",
+   "to": "0904",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0903",
+   "source": "a54 c0903.png",
+   "found": "Word for word as ours. No foot note."
+  },
+  {
+   "from": "0905",
+   "to": "0906",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0905",
+   "source": "a54 c0905.png",
+   "found": "Word for word as ours; 'est. quae', 'veniente' are the print's. Printer's signature only at the foot."
+  },
+  {
+   "from": "0907",
+   "to": "0908",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0907",
+   "source": "a54 c0907.png",
+   "found": "As ours; 'fatet' and 'meri-dies' are the print's. g79 opened: 'fetet', 'meridies'."
+  },
+  {
+   "from": "0909",
+   "to": "0910",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0909",
+   "source": "a54 c0909.png",
+   "found": "Word for word as ours. No foot note."
+  },
+  {
+   "from": "0911",
+   "to": "0912",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0911",
+   "source": "a54 c0911.png",
+   "found": "As ours; the verses line by line, 'det' in both copies; 'locus.:' the print's."
+  },
+  {
+   "from": "0913",
+   "to": "0914",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0913",
+   "source": "a54 c0913.png",
+   "found": "As ours, but 0914A 'loco.' with a stop, ours a colon: patch."
+  },
+  {
+   "from": "0915",
+   "to": "0916",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0915",
+   "source": "a54 c0915.png",
+   "found": "As ours, but 0915A 'Scythia' (ours 'Seythia') and 0916A 'lac' (ours 'lae'): patches. g79 the same."
+  },
+  {
+   "from": "0917",
+   "to": "0918B",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0917",
+   "source": "a54 c0917.png",
+   "found": "As ours to the end of Sermon VIII; '[dossas]' and 'praedicationes' are the print's (g79 'praedicatones')."
+  }
+ ]
+}

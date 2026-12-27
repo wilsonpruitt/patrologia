@@ -1,0 +1,200 @@
+[
+ {
+  "col": "0914A",
+  "chunk": "0005",
+  "tei_find": "dicebat: <hi>Christi bonus odor sumus Deo in omni loco: <note>",
+  "tei_replace": "dicebat: <hi>Christi bonus odor sumus Deo in omni loco. <note>",
+  "chunk_find": "Christi bonus odor sumus Deo in omni loco: [n: (II Cor. II)]",
+  "chunk_replace": "Christi bonus odor sumus Deo in omni loco. [n: (II Cor. II)]",
+  "why": "a54 prints a full stop after loco (enlarged), ours has a colon"
+ },
+ {
+  "col": "0915B",
+  "chunk": "0006",
+  "tei_find": "Philippus in Seythia, Matthaeus",
+  "tei_replace": "Philippus in Scythia, Matthaeus",
+  "chunk_find": "Philippus in Seythia, Matthaeus",
+  "chunk_replace": "Philippus in Scythia, Matthaeus",
+  "why": "a54 Scylhia (S, c with no bar, y, t printed as l, h); g79 reads Scythia"
+ },
+ {
+  "col": "0916A",
+  "chunk": "0006",
+  "tei_find": "candidiores sunt nive: nitidiores",
+  "tei_replace": "candidiores sunt nive; nitidiores",
+  "chunk_find": "candidiores sunt nive: nitidiores",
+  "chunk_replace": "candidiores sunt nive; nitidiores",
+  "why": "both prints have a semicolon after nive (enlarged on a54)"
+ },
+ {
+  "col": "0918D",
+  "chunk": "0008",
+  "tei_find": "annulus, muronula, pecten",
+  "tei_replace": "annulus, murenula, pecten",
+  "chunk_find": "annulus, muronula, pecten",
+  "chunk_replace": "annulus, murenula, pecten",
+  "why": "a54 murenula: 4th letter is e (eye with bar, as the e of pecten and Sequuntur on the line); g79 reads murenula clearly; ours has o"
+ },
+ {
+  "col": "0923C",
+  "chunk": "0010",
+  "tei_find": "per consilinm providi",
+  "tei_replace": "per consilium providi",
+  "chunk_find": "per consilinm providi",
+  "chunk_replace": "per consilium providi",
+  "why": "a54 consili?m: the u is filled/worn (reads closed like o, not n; the n of intellectum on the same line is open); g79 consilium; ours has n"
+ },
+ {
+  "col": "0924A",
+  "chunk": "0010",
+  "tei_find": "restituatur, raesens saeculum",
+  "tei_replace": "restituatur, praesens saeculum",
+  "chunk_find": "restituatur, raesens saeculum",
+  "chunk_replace": "restituatur, praesens saeculum",
+  "why": "a54 shows ræsens: the p is broken off (only a stub of the stem and a trace of the bowl is left), g79 praesens; ours raesens is a nonword"
+ },
+ {
+  "col": "0925B",
+  "chunk": "0010",
+  "tei_find": "in quam niqui\nde valle",
+  "tei_replace": "in quam iniqui\nde valle",
+  "chunk_find": "in quam niqui de valle",
+  "chunk_replace": "in quam iniqui de valle",
+  "why": "a54 prints niqui after a blank the width of a letter (first i lost to wear); g79 iniqui; sense (iniqui de valle iniquitatis)"
+ },
+ {
+  "col": "0938C",
+  "chunk": "0015",
+  "tei_find": "sicut supra dictum est.\npossideat",
+  "tei_replace": "sicut supra dictum est,\npossideat",
+  "chunk_find": "sicut supra dictum est. possideat",
+  "chunk_replace": "sicut supra dictum est, possideat",
+  "why": "a54 prints comma after est (enlarged); stop only, the clause continues into possideat"
+ },
+ {
+  "col": "0950A",
+  "chunk": "0020",
+  "tei_find": "litteras mortis suae:",
+  "tei_replace": "litteras mortis suae;",
+  "chunk_find": "litteras mortis suae:",
+  "chunk_replace": "litteras mortis suae;",
+  "why": "a54 and g79 both print a semicolon after suae"
+ },
+ {
+  "col": "0952D",
+  "chunk": "0021",
+  "tei_find": "in haereaitatem",
+  "tei_replace": "in haereditatem",
+  "chunk_find": "in haereaitatem",
+  "chunk_replace": "in haereditatem",
+  "why": "a54 prints a worn form read hæreaitatem (d closed to a); g79 hereditatem; ours nonword. a54 d lost, letters seen: a for d"
+ },
+ {
+  "col": "0952D",
+  "chunk": "0021",
+  "tei_find": "multo pretiosor\nauro",
+  "tei_replace": "multo pretiosior\nauro",
+  "chunk_find": "multo pretiosor auro",
+  "chunk_replace": "multo pretiosior auro",
+  "why": "a54 line-break pretio-/sior, g79 pretiosior; ours dropped i"
+ },
+ {
+  "col": "0952B",
+  "chunk": "0021",
+  "tei_find": "non consecuti misericordiam; nunc",
+  "tei_replace": "non consecuti misericordiam, nunc",
+  "chunk_find": "non consecuti misericordiam; nunc",
+  "chunk_replace": "non consecuti misericordiam, nunc",
+  "why": "a54 and g79 both print a comma after misericordiam; stop only"
+ },
+ {
+  "col": "0954A",
+  "chunk": "0022",
+  "tei_find": "(Num XIII, XIV)",
+  "tei_replace": "(Num. XIII, XIV)",
+  "chunk_find": "(Num XIII, XIV)",
+  "chunk_replace": "(Num. XIII, XIV)",
+  "why": "a54 prints a full stop after Num (enlarged); locator point only"
+ },
+ {
+  "col": "0956D",
+  "chunk": "0023",
+  "tei_find": "<hi>In sunt dies quos observare",
+  "tei_replace": "<hi>Isti sunt dies quos observare",
+  "chunk_find": "*In sunt dies quos observare",
+  "chunk_replace": "*Isti sunt dies quos observare",
+  "why": "a54 and g79 both print Isti sunt dies (a54 enlarged line \"Isti sunt dies quos observare debetis\"); ours \"In\" lost \"sti\"; a quotation start, sense-relevant (Levit. XXIII)"
+ },
+ {
+  "col": "0957D",
+  "chunk": "0023",
+  "tei_find": "Caput\nejus volamus, quando cogitamus",
+  "tei_replace": "Caput\nejus voramus, quando cogitamus",
+  "chunk_find": "Caput ejus volamus, quando cogitamus",
+  "chunk_replace": "Caput ejus voramus, quando cogitamus",
+  "why": "a54 prints vo[broken]amus, the r worn to a small mark with no ascender (no l); g79 voramus; the whole passage runs Caput voramus; ours volamus"
+ },
+ {
+  "col": "0967A",
+  "chunk": "0026",
+  "tei_find": "Sufficit mihiipsi\nintendere",
+  "tei_replace": "Sufficit mihi ipsi\nintendere",
+  "chunk_find": "Sufficit mihiipsi intendere",
+  "chunk_replace": "Sufficit mihi ipsi intendere",
+  "why": "both prints break the line mihi-/ipsi with a hyphen; ours fused to one nonword mihiipsi; the hyphen is a line-break hyphen of two words"
+ },
+ {
+  "col": "0970A",
+  "chunk": "0027",
+  "tei_find": "non valemus\nQuaeramus",
+  "tei_replace": "non valemus.\nQuaeramus",
+  "chunk_find": "non valemus Quaeramus",
+  "chunk_replace": "non valemus. Quaeramus",
+  "why": "a54 prints a full stop after valemus (enlarged), g79 a comma; a54 rules, and Quaeramus opens a new sentence; stop only"
+ },
+ {
+  "col": "0980C",
+  "chunk": "0031",
+  "tei_find": "propugnaculum defensione.\n",
+  "tei_replace": "propugnaculum defensione,\n",
+  "chunk_find": "propugnaculum defensione. [0980D] columna",
+  "chunk_replace": "propugnaculum defensione, [0980D] columna",
+  "why": "a54 comma (enlarged), g79 comma; ours full stop, which ends the list of epithets early; stop only"
+ },
+ {
+  "col": "0983A",
+  "chunk": "0032",
+  "tei_find": "proximi.:\nUt igitur",
+  "tei_replace": "proximi. »\nUt igitur",
+  "chunk_find": "proximi.: Ut igitur",
+  "chunk_replace": "proximi. » Ut igitur",
+  "why": "a54 mark after proximi. is a worn closing guillemet (one blob, not a colon: enlarged); g79 reads the guillemet; it closes the Gregory quotation opened with the guillemet at 0982D; quotation bound"
+ },
+ {
+  "col": "0987B",
+  "chunk": "0033",
+  "tei_find": "habuit quae cum ab angelo",
+  "tei_replace": "habuit, quae cum ab angelo",
+  "chunk_find": "habuit quae cum ab angelo",
+  "chunk_replace": "habuit, quae cum ab angelo",
+  "why": "a54 comma after habuit (OCR and eye), g79 comma; ours has none; the relative clause quae cum ab angelo diceretur is then set off; stop only"
+ },
+ {
+  "col": "0998B",
+  "chunk": "0036",
+  "tei_find": "Hoc opus, hic tabor est.",
+  "tei_replace": "Hoc opus, hic labor est.",
+  "chunk_find": "Hoc opus, hic tabor est.",
+  "chunk_replace": "Hoc opus, hic labor est.",
+  "why": "a54 enlarged: plain l, no crossbar (labor, also Virgil); g79 prints a t (tabor), a slip in the reprint; ours follows g79; a54 rules; sense: a nonword in a Virgil quotation"
+ },
+ {
+  "col": "1001B",
+  "chunk": "0038",
+  "tei_find": "vidi finem latum mandatum",
+  "tei_replace": "vidi finem, latum mandatum",
+  "chunk_find": "vidi finem latum mandatum",
+  "chunk_replace": "vidi finem, latum mandatum",
+  "why": "a54 prints a full stop (finem . latum, enlarged), g79 a comma (finem, latum); ours has no mark at all; VARIANT: the full stop before a lowercase word is evidently the slip (Vulgate: finem: latum), so the comma is proposed; either way a mark is lost in ours; stop only"
+ }
+]

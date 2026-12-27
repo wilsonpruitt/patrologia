@@ -1,0 +1,50 @@
+# PASS-LOG-B (reader B, a54 sheets c1009..c1105, cols 1009C-1105D), 2026-12-27
+Each sheet: both columns, every line, native-size crops in halves (page x-range found from the gutter), our Latin beside; FLAGS2-B rows of the sheet glanced at. Foot of each sheet looked at.
+- c1009 (1009-1010): read. 1 patch: 1010A dittography "et ex altera: Quaecunque vultis ut feceris (Tob. IV);" (see pass2-B.json). PLATE: 1010C "stanuum" for stannum (print; g79 not yet checked). 1010C "mee" worn for meo (a54; ours meo stands). Foot: nothing.
+- c1011 (1011-1012): read. No difference. 1011... 1012A the stop after "dies judicii" before italic "declarabit" is a dot on a54 (ours comma): the print's own, kept. Foot: nothing.
+- c1013 (1013-1014): read. No difference. Plate 1014C 'tenacitem' (ours the same). Foot: nothing.
+- c1015 (1015-1016): read. 1 patch: 1016D lost 'se' (segregare se a conventu). PLATE: 1015D 'Eccclesia' (three c on a54; g79 OCR reads Ecclesia: VARIANT, a54 kept). 1015B '(In introitu)' the closing paren is italic on the plate, ours roman (' )'): trivial, not patched. Foot: nothing.
+- c1017 (1017-1018): read. No difference. PLATE/VARIANT: 1018A 'gustam' on a54 (g79 OCR reads gustum): a54 kept. Foot: nothing.
+- c1019 (1019-1020): read. No difference. Foot: nothing.
+- c1021 (1021-1022): read. No difference. PLATE/VARIANT: 1022C 'Vtro' for Viro on a54 (g79 OCR reads Viro): a54 kept. Foot: nothing.
+- c1023 (1023-1024): read. 1 patch: 1024A 'fratrem' > 'fratres' (a54 worn final sort, g79 fratres; sense: vocative). PLATE(a54) 1023D 'animae, que se Christo' (que for quae; g79 not checked here). Foot: nothing.
+- c1025 (1025-1026): read. 1 patch: 1025C 'conscientiae perungitur' > 'conscientia' (a54 and g79 agree). Foot: nothing.
+- c1027 (1027-1028): read. No difference. Foot: nothing.
+- c1029 (1029-1030): read. No difference. Notes (print's own, not patched): 1030B 'oculo justitiae. oculo intellectus' a full stop on a54 (ours comma); 1029D/1030A the first word of the quotation (Generatio; Non; Sicut ... pascet) is roman on the plate in places where ours has italic. Foot: nothing.
+- c1031 (1031-1032): read. No difference. Foot: nothing.
+- c1033 (1033-1034): read. No difference. Foot: only the printer's signature 'PATROL. CLXXVII.' / '33' (no note).
+- c1035 (1035-1036): read. No difference. PLATE: 1035C 'novum cauticum' (second occurrence; first is canticum; a54 prints u). '(I Per. ii)' as printed. Foot: nothing.
+- c1037 (1037-1038): read. No difference. PLATE: 1038A '(Psal. xcxiii)' as printed on a54 (for xciii). 1038D 'quantum' has a blotted vowel (ink blob) on a54; read as u, ours stands. Foot: nothing.
+- c1039 (1039-1040): read. No difference. Foot: nothing.
+- c1041 (1041-1042): read. No difference. PLATE/VARIANT: 1041A 'uuiversum' on a54 (enlarged x2: uu; g79 OCR reads universum): a54 kept. 1041C 'justi ficantur' printed with a gap (print's own). Foot: nothing.
+- c1043 (1043-1044): read. No difference. Foot: nothing.
+- c1045 (1045-1046): read. PATCH 1046A 'facie adfaciem' -> 'facie ad faciem' (plate breaks ad / faciem at line end; a54 and g79 agree; word division only). Foot: nothing.
+- c1047 (1047-1048): read. No difference. 1048A 'Proba' prints with worn vowel (Preba); ours stands. Foot: nothing.
+- c1049 (1049-1050): read. PATCHES: 1049D 'ex exhibitionem' -> 'et'; 1050C 'configtur' -> 'configitur'; 1050D 'dereliguerit' -> 'dereliquerit'. VARIANT 1050B second 'Regnabit Deus tuas' (a54 glyph reads tuas, worn; first in the quotation is clear tuus; g79 tuus): not patched. 1050A 'uuiversus' printed u-u on a54 (ours universus, kept). Foot: nothing.
+- c1051 (1051-1052): read. PATCH 1052B 'ut vacetis orationis' -> 'orationi' (both prints; changes sense of quotation). PLATE 1051A 'nequeumt' as printed (for nequeunt); 1051C 'arbritrium' as printed. Foot: nothing.
+- c1053 (1053-1054): read. No difference. Foot: nothing.
+- c1055 (1055-1056): read. No difference. Stop note: 1056D 'in te Belial ; universus interiit' prints a semicolon (italic quotation), ours colon; not patched. Foot: nothing.
+- c1057 (1057-1058): read. No patch. GREEK 1058D '[τέλον]': plate (enlarged x3) reads τέλ?ν, the vowel before final ν is a small open c-shape, ε or ο not decidable on a54; accent is on the first ε. Ours τέλον kept; flagged for a Greek reader. 1057D '[faces voluntatis]' matches. Foot: nothing.
+- c1059 (1059-1060): read. No difference. PLATE 1059B 'e us' (for ejus) printed split on a54, ours also 'e us' (g79 OCR reads ejus; not checked by eye). Verse after 'versificator ait' set as two indented italic lines, ours two lines. Foot: nothing.
+- c1061 (1061-1062): read. No difference. Foot: nothing.
+- c1063 (1063-1064): read. No difference. PLATE 1064B/C 'mes ores' (for messores): a54 prints it as two words (me-s ores, gap), ours same; g79 OCR reads messores (not checked by eye): print's own fault if both, else VARIANT; not patched. Foot: nothing.
+- c1065 (1065-1066): read. PATCH 1066D 'junctae es' -> 'juncta es' (both prints; Ruth III). PLATE 1066A 'anima habe cum puris' (habe at line end, as printed for habet; ours habe). Foot: only the printer's signature 'PATROL. CLXXVII' at the foot of 1065-66 left column, and '34.' at the foot of the right column (sheet signature). No notes.
+- c1067 (1067-1068): read. No patch. 1067B 'et non taceat' (Thren. II): a54 italic first letter looks like l (luceat); in this italic face t is drawn tall and the line below 'tui' shows the same form, so read t, ours stands (Vulgate taceat); g79 OCR taccat. 1067C locator '(Isai II)' printed after the 1 Cor. XII quotation, before 'Et Isaias:' (ours same; locator is Migne's, not changed). Foot: nothing.
+- c1069 (1069-1070): read. No difference. Foot: nothing.
+- c1071 (1071-1072): read. PATCHES: 1071A 'suscitationem spirituales seminis' -> 'spiritualis' (both prints; changes the case); 1071B 'Sic logo Judae' -> 'loco' (a54); 1071C 'veniam tibi cibo et movebo' -> 'cito' (a54 clear; changes sense, Apoc. II 5). PLATE 1071C 'digno te fructuoso' as printed (te for et), ours same. 1071C italic 'morebo' is italic v drawn r-like (same as 'reniam'); movebo stands. Foot: nothing.
+- c1073 (1073-1074): read. No difference. Foot: nothing.
+- c1075 (1075-1076): read. No difference. Foot: nothing.
+- c1077 (1077-1078): read. No difference. PLATE (kept as ours also has it): 1077D 'nobilitum' for nobilitatum. Foot: nothing.
+- c1079 (1079-1080): read. No difference. PLATE 1080C 'plenitudino' as printed (for plenitudo), ours same. Foot: nothing.
+- c1081 (1081-1082): read. No difference. Foot: nothing.
+- c1083 (1083-1084): read. No difference. PLATE 1083B 'abscondisti næc a sapientibus' (enlarged x3: n, no h ascender; ours naec keeps the plate's n); for translator: haec. Foot: nothing.
+- c1085 (1085-1086): read. PATCH 1085A 'veliunt' -> 'vehunt' (a54 enlarged: h; ours li). Foot: nothing (a short flourish under 1086D only).
+- c1087 (1087-1088): read. No difference. Foot: nothing. (Head 'SERMO LXI. De operibus sex dierum.' sits at the top of 1087A in the plate, as in ours at the head of chunk 0072.)
+- c1089 (1089-1090): read. No difference. PLATE 1089D 'coram Domino' printed 'corum' (both prints, per flags; ours coram; for translator). 1090D 'vulfur' = plate 'vul:ur' worn, not patched per SETUP; 1090A 'de im-/mundis' line break only. Martial verse lines and '(MARTIAL. Epigram. lib. XIV, 76.)' as ours (plate prints 78/76 worn digit, read 76). Foot: nothing.
+- c1091 (1091-1092): read. No difference. Boethius quotation bounds (« ... ») as ours; 1091A 'transformatum' plate 'trans-/formatum' line break only. Foot: nothing (flourish under 1091 left col).
+- c1093 (1093-1094): read. No difference. Foot: nothing. Note 1094D '(Isa. x)' follows full stop inside the quotation, as ours.
+- c1095 (1095-1096): read. No difference. Foot: nothing. Paragraph indents at 'Ierunt' (1095C) and 'Christus itaque' (1096B) as ours. 1096C 'Ingrediar, inquit Gedeon, partem...' italic bounds as ours.
+- c1097 (1097-1098): read. PATCH 1097D 'palmam, inquam; auream' -> comma (a54 enlarged x3; stop only). Foot: left col 'PATROL. CLXXVII.' (printer's signature); right col '35' (sheet number). Head 'SERMO LXIV' runs on at 1098A as ours. Referens/inquit quotation bounds, and the '(Judic. VII.)' locator with a point after the stop, as ours.
+- c1099 (1099-1100): read. PATCH 1100A locator '(Gal.II)' -> '(Gal. II)' (a54 has the space; digits II both). Otherwise no difference. Foot: nothing. Paragraph indent at 'Dies itaque' (1100A) as ours; Rom. 1/ii quotations and the Gal. quotation bounds ('Cum vidissent' italic, 'inquit' roman) as ours.
+- c1101 (1101-1102): read. PATCH (anchor) TEI has <pb n="1102C"/> twice; a54 sets band letter D beside 'saecula. Amen.' (1102 right col, 4th band), so second pb -> 1102D (chunk 0077 '[1102C] saecula' -> '[1102D]'); no 1102D existed. Otherwise no difference. Foot: nothing. 'Et stellas.' (1102A) upright in a54, roman in ours.
+- c1103 (1103-1104): read. PATCH 1104A 'perfidu' -> 'perfida' (a54 enlarged: worn a; g79 perflda). PLATE 1104A '(Psal. xcxiii)' (read x c x i i i at x3; same as 1038A; ours same; Ps. XCIII for translator); PLATE 1104B 'solummoao' for solummodo (worn d, ours solummodo kept); 1104A 'semper-/hispida' ours fuses 'semperhispida' (line-break hyphen; plate prints the hyphen). Quotation bounds 'ejus animam' (italic) / 'sicut scriptum est' (roman) as ours. Foot: nothing.
