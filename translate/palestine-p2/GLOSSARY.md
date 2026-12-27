@@ -169,3 +169,17 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | ἐξομολόγησις | confession | |
 | ὁ ἡγεμὼν νοῦς | the mind that governs | as ἡγεμονικόν |
 | προσβολή (of virtue or vice) | approach | monks' word for the first touch of a thought |
+## Added from S9
+| Greek | English | why |
+|---|---|---|
+| ὑπομένω τὸν Κύριον | wait for the Lord | the verb of ὑπομονή, endurance; T note in 78 |
+| ἀγών, ἀγωνιστής, ἀγωνοθέτης | contest, contender, he who presides over the contest | |
+| ἐγκρατεύομαι ἀπό | hold back from | self-control is the noun; T note in 79 |
+| λογισμός (4 Maccabees) | reason | elsewhere thought |
+| διαλογισμός | reasoning | kept apart from λογισμός; T note in 81 |
+| προσβολή · συγκατάθεσις | assault · consent | the stages of a thought |
+| παιδεία, παιδεύω | discipline, to discipline | T note in 82 |
+| πειρατήριον | place of temptation | he plays on πειρασμός |
+| συμβουλία, βουλή | counsel | |
+| νοητός (demons, Jerusalem) | unseen | as at homily 54 |
+| πνευματικοὶ Πατέρες · γέροντες | spiritual Fathers · old men | |

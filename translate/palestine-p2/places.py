@@ -6,7 +6,7 @@ def ws(t):
 V=[]
 for l in open(H('~/textus/exports/testimonia-greek-ot/swete-lxx.jsonl')):
     r=json.loads(l)
-    if r['book'] in('DanOG','SusOG','BelOG','Odes','PssSol','4Macc'): continue
+    if r['book'] in('DanOG','SusOG','BelOG','Odes','PssSol'): continue
     V.append((r['id'].split(':',1)[-1] if r['id'].startswith('lxx:') else r['id'],ws(r['text'])))
 for f in glob.glob(H('~/wpb/raw/SBLGNT/data/sblgnt/text/*.txt')):
     for l in open(f):
