@@ -21,3 +21,7 @@ I read sermon II and half of V against the Latin: right, and it can be said alou
 ## After S155, coordinator's rulings
 I read sermon XV whole and every marker against the Latin: right, no negative lost. Its tables bind. All four `[cj:]` stay; 0920D *sed et justum* now has one too (a lost *non*). 0923B crux only. *infula* "chasuble", "this is every man", "neck chain", "be in travail": YES. *hagia* (the plow beam): as it did.
 **For the end (coordinator):** 0927B, the first of two verse lines runs into the prose in our file; both prints set it apart. Break Latin and English 0011 there by hand after the last chunking.
+
+## After S156, coordinator's rulings
+I read sermon XXIII to 0943A against the Latin: right, strong, no negative lost. Its tables bind (the parts of the body, XXI). *convulsam* "uprooted", *bibliotheca* "Bible" (0940C), "the lord pope", rock / crag / stone: YES. 0941B *petram*, 0945D: crux only. 0942B *pertrahuntur* is in the 1854 print too: note there corrected.
+**Reader A filled his flag rows by rule and missed two real faults (0937A, 0949A): the stints S157-S160 look at every flag row of their range on the page.**

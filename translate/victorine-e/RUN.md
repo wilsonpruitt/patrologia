@@ -10,3 +10,4 @@
 - **READER B DONE** (.23M; 1009-1105: 18 patches, a lost *se* at 1016D, a doubled clause at 1010A; `SETUP2-B.md`), applied with three of S154's by the new `translate/victorine-bundle/apply_pass.py`; re-chunked, 120 as before. **S155, readers A and C RUNNING.** Spending .94M.
 - **READER A DONE** (.2M; 899-1009: 26 patches, applied, re-chunked; `SETUP2-A.md`; *pertrabuntur* 0942B is a54's slip: read *pertrahuntur*). **S155, S156 and reader C RUNNING.** Spending 1.2M.
 - **S155 DONE** (.42M; 0008-0013; 5 `[cj:]` with the coordinator's at 0920D). Read sermon XV and the markers: right. **S156, S157 and reader C RUNNING.** Spending 1.62M.
+- **S156 DONE** (.43M; 0014-0019; 1 `[var:]`; 3 patches applied, one of them, 0937A *in justitia*, turned the sense round). Coordinator read sermon XXIII in part: right. For the About: XXIII, to priests at a synod. **S157, S158 and reader C RUNNING.** Spending 2.05M.

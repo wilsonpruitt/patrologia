@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S156, 11103, chunks 0014-0019. a54 = 1854, the control, every page word by word against our Latin, corner numbers checked; g79 = 1879, opened only where a letter was doubtful.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye, line crops, at 0937A, 0938D, 0940A, 0941A-B, 0942B, 0943C, 0944C, 0945A, 0945C-D, 0949A)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0934D",
+   "to": "0934D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0933",
+   "source": "a54 c0933.png",
+   "found": "The head and opening of Sermon XIX at the foot of the right column. As ours."
+  },
+  {
+   "from": "0935",
+   "to": "0936",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0935",
+   "source": "a54 c0935.png",
+   "found": "As ours."
+  },
+  {
+   "from": "0937",
+   "to": "0938",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0937",
+   "source": "a54 c0937.png",
+   "found": "As ours, but 0937A 'in justitia' (narrow space; g79 plain), ours 'injustitia': patch. 'Sic ubi autem' is the print's."
+  },
+  {
+   "from": "0939",
+   "to": "0940",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0939",
+   "source": "a54 c0939.png",
+   "found": "As ours. 'Deutero-mium' is the print's, g79 too."
+  },
+  {
+   "from": "0941",
+   "to": "0942",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0941",
+   "source": "a54 c0941.png",
+   "found": "As ours, but 0942B 'pertrahuntur' (g79 too), ours 'pertrabuntur': patch. 'mors illa', 'possunt homini', 'excelsam petram' are the print's, g79 too."
+  },
+  {
+   "from": "0943",
+   "to": "0944",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0943",
+   "source": "a54 c0943.png",
+   "found": "As ours. 'desidia; qui', 'scivit' in both."
+  },
+  {
+   "from": "0945",
+   "to": "0946",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0945",
+   "source": "a54 c0945.png",
+   "found": "As ours. 'Sidoniis', 'Sidoniorum', 'Ubi vitia' are the print's."
+  },
+  {
+   "from": "0947",
+   "to": "0948",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0947",
+   "source": "a54 c0947.png",
+   "found": "As ours."
+  },
+  {
+   "from": "0949",
+   "to": "0949D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0949",
+   "source": "a54 c0949.png",
+   "found": "As ours to the end of Sermon XXIV, but 0949A 'diei' (g79 'dici'), ours 'dici': patch."
+  }
+ ]
+}

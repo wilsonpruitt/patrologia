@@ -476,6 +476,27 @@
    "find": "habitationi mancipatunt.",
    "replace": "habitationi mancipatum.",
    "why": "reader A: g79 mancipatum; a54 worn final m (reads uni/uni, enlarged); ours nt; mancipatum agrees with peccatorem; nonword to word"
+  },
+  {
+   "work": "11103",
+   "col": "0937A",
+   "find": "Homo\nquandiu injustitia perstitit",
+   "replace": "Homo\nquandiu in justitia perstitit",
+   "why": "S156, seen enlarged on a54"
+  },
+  {
+   "work": "11103",
+   "col": "0942B",
+   "find": "ad damnationem pertrabuntur",
+   "replace": "ad damnationem pertrahuntur",
+   "why": "S156, seen enlarged on a54"
+  },
+  {
+   "work": "11103",
+   "col": "0949A",
+   "find": "Vox dici illius",
+   "replace": "Vox diei illius",
+   "why": "S156, seen enlarged on a54"
   }
  ]
 }
