@@ -1,0 +1,206 @@
+{
+ "volume": 93,
+ "file": "raw/pg-pdf/093.pdf",
+ "work": "hesychius-p1 (Sermones, pdf pp. 731-746 = cols 1449-1480; Martyrium S. Longini, pdf pp. 779-786 = cols 1545-1560, 2026-12-27)",
+ "colRange": [
+  1449,
+  1560
+ ],
+ "method": "PG 93 law: pdf page p carries cols 2p-13 / 2p-12 (p731 = 1449/1450 ... p786 = 1559/1560). Corner column numbers of ALL 24 pages were read at the plate (600 dpi render, running-head strips): the law holds on every page; no duplicate leaf, no missing leaf, no swap in pp. 731-746 or 779-786. The pages between (747-778) are De temperantia et virtute (cols 1481-1544, not in this run) and were not render-checked. Greek side: LEFT when colLeft mod 4 == 1 (odd pdf pages), RIGHT on even pdf pages; checked by eye on every page (Greek is the roman-type column, Latin the other). p731 and p779 carry a full-width title above the two columns; p746 carries Greek of De temperantia only in the lower half (the Greek Sermo VIII ends in the upper half); p786 carries the end of the Martyrium in the upper half and Leontius's title and notitia (Latin only) below.",
+ "anchorsPlateVerified": true,
+ "duplicateLeaves": [],
+ "pages": [
+  {
+   "leaf": 730,
+   "pdfPage": 731,
+   "colLeft": 1449,
+   "colRight": 1450,
+   "greekSide": "left",
+   "content": "Sermones I (Ex Hesychio in Christi Natalem, frag.) + II (De hora tertia et sexta) begin; title SERMONES spans both columns"
+  },
+  {
+   "leaf": 731,
+   "pdfPage": 732,
+   "colLeft": 1451,
+   "colRight": 1452,
+   "greekSide": "right",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 732,
+   "pdfPage": 733,
+   "colLeft": 1453,
+   "colRight": 1454,
+   "greekSide": "left",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 733,
+   "pdfPage": 734,
+   "colLeft": 1455,
+   "colRight": 1456,
+   "greekSide": "right",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 734,
+   "pdfPage": 735,
+   "colLeft": 1457,
+   "colRight": 1458,
+   "greekSide": "left",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 735,
+   "pdfPage": 736,
+   "colLeft": 1459,
+   "colRight": 1460,
+   "greekSide": "right",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 736,
+   "pdfPage": 737,
+   "colLeft": 1461,
+   "colRight": 1462,
+   "greekSide": "left",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 737,
+   "pdfPage": 738,
+   "colLeft": 1463,
+   "colRight": 1464,
+   "greekSide": "right",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 738,
+   "pdfPage": 739,
+   "colLeft": 1465,
+   "colRight": 1466,
+   "greekSide": "left",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 739,
+   "pdfPage": 740,
+   "colLeft": 1467,
+   "colRight": 1468,
+   "greekSide": "right",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 740,
+   "pdfPage": 741,
+   "colLeft": 1469,
+   "colRight": 1470,
+   "greekSide": "left",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 741,
+   "pdfPage": 742,
+   "colLeft": 1471,
+   "colRight": 1472,
+   "greekSide": "right",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 742,
+   "pdfPage": 743,
+   "colLeft": 1473,
+   "colRight": 1474,
+   "greekSide": "left",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 743,
+   "pdfPage": 744,
+   "colLeft": 1475,
+   "colRight": 1476,
+   "greekSide": "right",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 744,
+   "pdfPage": 745,
+   "colLeft": 1477,
+   "colRight": 1478,
+   "greekSide": "left",
+   "content": "Hesychius, Sermones (1449-1480)"
+  },
+  {
+   "leaf": 745,
+   "pdfPage": 746,
+   "colLeft": 1479,
+   "colRight": 1480,
+   "greekSide": "right",
+   "content": "Sermones VIII (in Jacobum et Davidem) ends cols 1479-1480 mid-page; De temperantia et virtute (Ad Theodulum) begins mid-1480 (not in this run)"
+  },
+  {
+   "leaf": 778,
+   "pdfPage": 779,
+   "colLeft": 1545,
+   "colRight": 1546,
+   "greekSide": "left",
+   "content": "Martyrium S. Longini centurionis: title page, Greek and Latin heads, Bollandist source note"
+  },
+  {
+   "leaf": 779,
+   "pdfPage": 780,
+   "colLeft": 1547,
+   "colRight": 1548,
+   "greekSide": "right",
+   "content": "Martyrium S. Longini (1545-1560)"
+  },
+  {
+   "leaf": 780,
+   "pdfPage": 781,
+   "colLeft": 1549,
+   "colRight": 1550,
+   "greekSide": "left",
+   "content": "Martyrium S. Longini (1545-1560)"
+  },
+  {
+   "leaf": 781,
+   "pdfPage": 782,
+   "colLeft": 1551,
+   "colRight": 1552,
+   "greekSide": "right",
+   "content": "Martyrium S. Longini (1545-1560)"
+  },
+  {
+   "leaf": 782,
+   "pdfPage": 783,
+   "colLeft": 1553,
+   "colRight": 1554,
+   "greekSide": "left",
+   "content": "Martyrium S. Longini (1545-1560)"
+  },
+  {
+   "leaf": 783,
+   "pdfPage": 784,
+   "colLeft": 1555,
+   "colRight": 1556,
+   "greekSide": "right",
+   "content": "Martyrium S. Longini (1545-1560)"
+  },
+  {
+   "leaf": 784,
+   "pdfPage": 785,
+   "colLeft": 1557,
+   "colRight": 1558,
+   "greekSide": "left",
+   "content": "Martyrium S. Longini (1545-1560)"
+  },
+  {
+   "leaf": 785,
+   "pdfPage": 786,
+   "colLeft": 1559,
+   "colRight": 1560,
+   "greekSide": "right",
+   "content": "Martyrium S. Longini ends (col 1560 top half); Leontius Neapolitanus title below (not ours)"
+  }
+ ]
+}

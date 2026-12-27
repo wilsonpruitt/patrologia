@@ -47,9 +47,11 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     'dionysius-ch': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 60–185 (De caelesti hierarchia), copied from raw/kraken/pg-003 (2026-12-08)
     'dionysius-eh': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 185–292 (De ecclesiastica hierarchia), copied from raw/kraken/pg-003 (2026-12-08)
     'dionysius-dn': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 293–498 (De divinis nominibus), copied from raw/kraken/pg-003 (2026-12-09); ⚠ leaf swap pdf 321–324 (reading order 320,322,321,324,323,325), see pg003.json scanDefects
+    'hesychius-p1': ('data/pg-column-maps/pg093.json', None),  # Kraken base, PG 93 pdf pp. 731-746 (Sermones) + 779-786 (Martyrium S. Longini), copied from raw/kraken/pg-093 (2026-12-27); no djvu XML for PG 93, so no Latin witness in the scaffold; files live in translate/palestine-p1/hesychius via symlink translate/hesychius-p1
     'dionysius-ep': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 533–560 (Epistulae I–X), copied from raw/kraken/pg-003 (2026-12-09); Ep. XI (Latin only, p560@39–561) not ours
 }
 
+PDF_TEXT_WITNESS = {'hesychius-p1': 'raw/pg-pdf/093.pdf'}   # works whose Latin witness is the PDF text layer
 SRC = None
 if '--checked' in sys.argv: sys.argv.remove('--checked'); SRC = 'checked'   # plate-checked Greek (pg-plate-api.py) where it exists
 if '--raw' in sys.argv: sys.argv.remove('--raw'); SRC = 'text'             # Kraken as it came, without the rule pass
@@ -93,10 +95,10 @@ if os.path.exists(_sp):
             _m2 = re.match(r'(ours|merton) p(\d+)', _c[2])
             if not (_m2.group(1) == 'ours' and int(_m2.group(2)) == int(_c[0])): SPLICE[int(_c[0])] = (_m2.group(1), int(_m2.group(2)))
 
-def merton_words(n, pdf):
+def merton_words(n, pdf, pdffile='raw/pg-alt/090--merton-bellarmine-1.pdf'):
     import subprocess
     from PIL import Image
-    t = subprocess.run(['pdftotext', '-f', str(n), '-l', str(n), '-bbox', os.path.join(ROOT, 'raw/pg-alt/090--merton-bellarmine-1.pdf'), '-'],
+    t = subprocess.run(['pdftotext', '-f', str(n), '-l', str(n), '-bbox', os.path.join(ROOT, pdffile), '-'],
                        capture_output=True).stdout.decode('utf8', 'ignore')
     pw = float(re.search(r'<page width="([\d.]+)"', t).group(1))
     iw = Image.open(os.path.join(ROOT, 'raw/kraken', work, 'pages', f'p-{pdf:04d}.png')).width
@@ -107,6 +109,12 @@ def merton_words(n, pdf):
 def latin(pdf):
     """Words of copyA's page whose centre falls in a Kraken MainText_ColLatin box, in reading order."""
     boxes = [r['box'] for r in regions.get(f'p-{pdf:04d}', []) if r['class'] == 'MainText_ColLatin']
+    if xml is None and work in PDF_TEXT_WITNESS:   # no djvu XML: the volume PDF's own text layer (pdftotext -bbox), cut to Kraken's Latin boxes (hesychius-p1, 2026-12-27)
+        ws = [(y1, x1, w) for x1, y1, x2, y2, w in merton_words(pdf, pdf, PDF_TEXT_WITNESS[work])
+              if any(b[0] <= (x1 + x2) / 2 <= b[2] and b[1] <= (y1 + y2) / 2 <= b[3] for b in boxes)]
+        rows = {}
+        for y1, x1, w in sorted(ws): rows.setdefault(round(y1 / 25), []).append((x1, w))
+        return '\n'.join(' '.join(w for _, w in sorted(r)) for _, r in sorted(rows.items())) + '\n(Latin from the volume PDF text layer, not a djvu OCR)'
     if xml is None: return '(no Latin witness for this work: no djvu XML on disk; read the facing Latin on the plate)'
     out = []
     src = SPLICE.get(pdf)
