@@ -38,3 +38,4 @@
 - **S11 DONE** (ap-031 to 033; 208 notes). φιλοπλούσιος for φιλοπλήσιος twice (1648, 1732): both corrected with a note. 1720 σχήματα kept. **S14 RUNNING** (with S12, S13); S15 is the last.
 - **S13 DONE** (ap-037 to 039; 199 notes). 894.41 "not" (crushed word in both copies) kept: οὐδέ follows. 903.38: no negative in print, translated so. **S15, the last, RUNNING** (with S12, S14).
 - **Our own Greek against the Pandect** (`ourgreek.py`, `OURGREEK.tsv`): PROVED: hom. 1 = *Divine Names* 1-2; 52, 115, 123 = Dionysius, Letter 8; 122 = *Celestial Hierarchy* 3; 106, 119 = *Divine Names*. To be named in T notes at the fixes. Others in the list are shared Bible verses.
+- **S12 DONE** (ap-034 to 036; 200 notes). Ps 101:18 (col. 1757) "not" supplied from psalm and context, noted. ⭐ Introduction: 1764 (hom. 107) Jerusalem burned, the Cross in Persia, "so many wars". Only S14 and S15 left.

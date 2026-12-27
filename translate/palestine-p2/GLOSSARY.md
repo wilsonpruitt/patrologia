@@ -224,3 +224,16 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | εὐχαριστία, εὐχαριστέω, ἀχάριστος | thanksgiving, give thanks, ungrateful | 117 plays on χάρις; T note |
 | ἐξομολογέομαι (Psalms, Matt 11) | give thanks | in 117 |
 | σωφροσύνη (among the four virtues) | soundness of mind | glossary allows it |
+## Added from S12
+| Greek | English | why |
+|---|---|---|
+| ἀγρυπνία, ἀγρυπνέω | vigil, to keep vigil | γρηγορέω = watch, be awake; νῆψις = watchfulness |
+| κανών (of psalmody) | rule; "due" of the farmer | one word in the Greek; T note 67 in ap-034 |
+| παντευχία, πανοπλία | panoply, whole armour | |
+| ὀλιγοδεΐα, ὀλιγοσιτία | being content with little, eating little | |
+| παραχώρησις | God's permission | |
+| εὐχή | prayer; vow | he plays on both in 106; T note 12 in ap-035 |
+| δυσώπησις, δυσωπέω | being moved to mercy; to entreat | |
+| ὀξυχολία | quickness of temper | as in S7 |
+| τὸ αἰσθητὸν φῶς, τὸ νοητόν | light of the senses, light of the mind | here not "seen / unseen" |
+| εὐλαβέομαι (elders) | to reverence | |
