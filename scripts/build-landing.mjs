@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-27 session: the Pandect of Antiochus
+  'pg/89/pandectes',
   // — 2026-12-26 session: Victorine tier D
   'pg/93/hesychius-sermones',
   'pg/93/martyrium-longini',

@@ -1012,6 +1012,33 @@
    "translationStatus": "unclear",
    "ktRecord": "translate/palestine-p1/hesychius/ (SETUP.md, REPORT-S-H.md, CARD-H.md); site build translate/hesychius-longinus/",
    "translated": "2026-12-27"
-  }
+  },
+ {
+  "key": "antiochus-pandectes",
+  "series": "pg",
+  "volume": 89,
+  "author": "Antiochus Monachus (Antiochus of the Laura of Saint Sabas)",
+  "title": "Pandectes Scripturae sacrae",
+  "titleEn": "Pandect of Holy Scripture",
+  "pages": [
+   720,
+   934
+  ],
+  "greekColFirst": 1428,
+  "greekColLast": 1856,
+  "citRange": "PG 89, 1428-1856",
+  "status": "LOCAL BUILD 2026-12-27, not shipped",
+  "greekSource": "ours-kraken-ocr",
+  "slug": "pandectes",
+   "spineTitle": "Pandect",
+   "paraCut": true,
+   "toc": "The 130 homilies",
+   "tocExtra": [
+    ["^PROLOGUE OF", "Prologue"],
+    ["^ON PRAYER AND CONFESSION", "On prayer and confession (the closing prayer)"]
+   ],
+  "translationStatus": "unclear",
+  "ktRecord": "translate/palestine-p2/ (BUILD-P2.md, REPORT-BUILD.md); site build translate/antiochus-pandectes/"
+ }
  ]
 }

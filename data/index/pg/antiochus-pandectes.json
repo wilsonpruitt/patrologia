@@ -1,0 +1,5331 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "antiochus-pandectes",
+  "slug": "pandectes",
+  "series": "pg",
+  "volume": 89,
+  "title": "Pandectes Scripturae sacrae",
+  "titleEn": "Pandect of Holy Scripture",
+  "authors": [
+    "Antiochus Monachus (Antiochus of the Laura of Saint Sabas)"
+  ],
+  "citRange": "PG 89, 1428-1856",
+  "colFirst": 1428,
+  "colLast": 1856,
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 844
+  },
+  "columns": [
+    {
+      "col": 1428,
+      "grc": "[b: C] ΑΝΤΙΟΧΟΥ ΜΟΝΑΧΟΥ ΠΡΟΘΕΩΡΙΑ. Φησὶν ἐν τοῖς ᾌσμασιν ὁ",
+      "en": "[b: C] PROLOGUE OF ANTIOCHUS THE MONK The wise Solomon"
+    },
+    {
+      "col": 1429,
+      "grc": "[b: A] ἵνα θερμάνῃ αὐτόν·» τουτέστιν, οὐράνια νοήματα καὶ μελῳδῶν",
+      "en": "[b: A] that she might warm him»; that is, heavenly"
+    },
+    {
+      "col": 1432,
+      "grc": "[b: A] ΛΟΓΟΣ ΠΡΩΤΟΣ. Περὶ πίστεως. Τοῦ Κυρίου συνεργοῦντος καὶ",
+      "en": "[b: A] 1. ON FAITH With the Lord working with"
+    },
+    {
+      "col": 1433,
+      "grc": "[b: A] πίστεως.» Καὶ ἀλλαχοῦ, «Καὶ ἐπίστευσεν Ἀβραὰμ τῷ Θεῷ,",
+      "en": "[b: A] faith.» And elsewhere, «And Abraham believed God, and"
+    },
+    {
+      "col": 1436,
+      "grc": "[b: A] εἰμι ὁ ὤν.» Καὶ ὁ Ἰωάννης· «Ὃ ἦν",
+      "en": "[b: A] am he who is.» And John: «That which"
+    },
+    {
+      "col": 1437,
+      "grc": "[b: A] Ἰησοῦ τῷ Κυρίῳ ἡμῶν, ᾧ ἡ δόξα εἰς",
+      "en": "[b: A] Jesus our Lord, to whom be the glory"
+    },
+    {
+      "col": 1440,
+      "grc": "[b: A] «Ἠλπίσαμεν ἐπὶ τῷ ὀνόματι Κυρίου καὶ ἐπὶ τῇ",
+      "en": "[b: A] «We have hoped in the name of the"
+    },
+    {
+      "col": 1441,
+      "grc": "[b: A] Κυρίῳ ἐσθίει, καὶ εὐχαριστεῖ τῷ Θεῷ· καὶ ὁ",
+      "en": "[b: A] eats to the Lord, and gives thanks to"
+    },
+    {
+      "col": 1444,
+      "grc": "[b: A] ΛΟΓΟΣ Δʹ. Περὶ γαστριμαργίας. Πᾶσι μὲν ἀναγκαῖόν ἐστι",
+      "en": "[b: A] 4. ON GLUTTONY It is necessary for everyone"
+    },
+    {
+      "col": 1445,
+      "grc": "[b: A] οὐ βρώμασι.» Καὶ πάλιν· «Οὐ γάρ ἐστιν ἡ",
+      "en": "[b: A] not by foods.» And again: «For the kingdom"
+    },
+    {
+      "col": 1448,
+      "grc": "[b: A] καὶ ἔκειτο γυμνὸς, καὶ οὐχ ὅτι πάροινος ἦν",
+      "en": "[b: A] drunk, and lay naked; and it was not"
+    },
+    {
+      "col": 1449,
+      "grc": "[b: A] ΛΟΓΟΣ Ϛʹ. Περὶ ἐγκρατείας. Ἡ ἐγκράτεια πᾶσι μὲν",
+      "en": "[b: A] 6. ON SELF-CONTROL Self-control is fitting for everyone,"
+    },
+    {
+      "col": 1452,
+      "grc": "[b: A] τῶν ἐπιθυμιῶν σου μὴ πορεύου, καὶ ἀπὸ τῶν",
+      "en": "[b: A] thy desires do not go, and from thy"
+    },
+    {
+      "col": 1453,
+      "grc": "[b: A] ἐκεῖθεν ἀναπαύεται. Ἔοικε γὰρ ὁ νηστευτὴς τῷ τοῦ",
+      "en": "[b: A] from there he is given rest. For the"
+    },
+    {
+      "col": 1456,
+      "grc": "[b: A] ἐστὶ, μακρόθυμός τε καὶ πολυέλεος, καὶ μετανοῶν ἐπὶ",
+      "en": "[b: A] long-suffering and rich in mercy, and one who"
+    },
+    {
+      "col": 1457,
+      "grc": "[b: A] κιβδήλῳ καὶ ἀνωφελεῖ· ὁ δὲ ἀγαλματοφορεῖ φαντασίαν πλούτου.",
+      "en": "[b: A] a counterfeit and useless thing, and the other"
+    },
+    {
+      "col": 1460,
+      "grc": "[b: A] ἀκτημοσύνης εὐτελοῦς οὔσης, καὶ εὐχερῶς εἰς οὐρανὸν ἀνιπταμένης.",
+      "en": "[b: A] to own nothing costs little, and flies up"
+    },
+    {
+      "col": 1461,
+      "grc": "[b: A] πάλιν· «Ἐξόλλυσιν ἑαυτὸν ὁ δωρολήπτης. Ὁ δὲ μισῶν",
+      "en": "[b: A] again: «The taker of gifts destroys himself. But"
+    },
+    {
+      "col": 1464,
+      "grc": "[b: A] ΑΛέγει δὲ καὶ ὁ Μωϋσῆς· «Ἐὰν γένηται ἐν",
+      "en": "[b: A] And Moses also says: «If there is among"
+    },
+    {
+      "col": 1465,
+      "grc": "[b: A] Συνεπισχύσεις τὸν σύσσωμόν σου, ἕξεις αὐτὸν προσἄγοντα ἐν",
+      "en": "[b: A] Thou shalt give strength to him who is"
+    },
+    {
+      "col": 1468,
+      "grc": "[b: A] τὸ παρ᾿ αὐτοῦ εἰς κακίαν αὐτῷ, καὶ ἀπολεῖται",
+      "en": "[b: A] by its owner to his own hurt; and"
+    },
+    {
+      "col": 1469,
+      "grc": "[b: A] «Ἄγε νῦν, οἱ πλούσιοι, κλαύσατε ὀλολύζοντες ἐπὶ Ἁ",
+      "en": "[b: A] «Come now, you rich, weep, howling over your"
+    },
+    {
+      "col": 1472,
+      "grc": "[b: A] Καὶ πάλιν· «Πρὸ προσώπου τοῦ ἀνθρώπου ἔδωκεν σοφίαν,",
+      "en": "[b: A] And again: «Before the face of man he"
+    },
+    {
+      "col": 1473,
+      "grc": "[b: A] καὶ ἡμεῖς ἀφορῶντες εἰς τοὺς θαυμασίους ἄνδρας τοῖς",
+      "en": "[b: A] let us also, with our eyes on those"
+    },
+    {
+      "col": 1476,
+      "grc": "[b: A] Αἔστιν ἡ ἀγάπη τοῦ Πατρὸς ἐν αὐτῷ, ὅτι",
+      "en": "[b: A] of the Father is not in him; for"
+    },
+    {
+      "col": 1477,
+      "grc": "[b: A] πάλιν, οὐδὲν οὕτως τὴν πεπαλαιωμένην ψυχὴν ἀνακαινίζει, ὡς",
+      "en": "[b: A] again, nothing so renews the soul that has"
+    },
+    {
+      "col": 1480,
+      "grc": "[b: A] ΛΟΓΟΣ ΙΖʹ. Περὶ τοῦ ἀπέχεσθαι γυναικῶν. Τὸ ἀπέχεσθαι",
+      "en": "[b: A] 17. ON KEEPING AWAY FROM WOMEN To keep"
+    },
+    {
+      "col": 1481,
+      "grc": "[b: A] Καί· «γυναῖκα μὴ ἐπιθυμήσῃς» Καὶ πάλιν· «οἱ ὀφθαλμοί",
+      "en": "[b: A] And, «do not desire a woman.» And again:"
+    },
+    {
+      "col": 1484,
+      "grc": "[b: A] Απρὸς κακίαν γυναικός.» Καὶ αὖθις· «Συνοικῆσαι λέοντι καὶ",
+      "en": "[b: A] beside the evil of a woman.» And once"
+    },
+    {
+      "col": 1485,
+      "grc": "[b: A] οὐ χρείαν ἔχομεν τῆς ματαίας αὐτῶν καὶ ψυχοβλαβοῦς",
+      "en": "[b: A] ourselves to God, have no need of vain"
+    },
+    {
+      "col": 1488,
+      "grc": "[b: A] μὴ εἰδότας, κατὰ τὸν λόγον τοῦ Κυρίου, ὅτι«Ἐκείνος",
+      "en": "[b: A] who do not know them, according to the"
+    },
+    {
+      "col": 1489,
+      "grc": "[b: A] «Δὸς ἡμῖν, Δέσποτα, εἰς ὕπνον ἀπιοῦσιν, ἀνάπαυσιν σώματος,",
+      "en": "[b: A] «Give us, Master, as we go to sleep,"
+    },
+    {
+      "col": 1492,
+      "grc": "[b: A] Ἤδη γὰρ οἱ τὰ τοιαῦτα πράσσοντες ἀπέθανον. Ὁ",
+      "en": "[b: A] For those who do such things have already"
+    },
+    {
+      "col": 1493,
+      "grc": "[b: A] αθεῖν τὸ τῆς πίστεως μυστήριον, καὶ θαυματουργὸς μέγας",
+      "en": "[b: A] learn from the Mother of the Lord and"
+    },
+    {
+      "col": 1496,
+      "grc": "[b: A] ΑΕὐαγγέλιον διαγορεύει, καὶ αὐτὴ χήρα οὖσα ὡς ἐτῶν",
+      "en": "[b: A] Gospel declares, and was herself a widow of"
+    },
+    {
+      "col": 1497,
+      "grc": "[b: A] ἐξανύεται παντὶ τῷ βουλομένῳ· τοιαύτη τῆς παρθενίας ἡ",
+      "en": "[b: A] accomplished by everyone who wills it: such is"
+    },
+    {
+      "col": 1500,
+      "grc": "[b: A] τῆς ἀληθοῦς παρθενίας. Εἰ εὐνουχίσαι ἑαυτὸν ἠθέλησας διὰ",
+      "en": "[b: A] of true virginity. If thou hast wished to"
+    },
+    {
+      "col": 1501,
+      "grc": "[b: A] ΛΟΓΟΣ ΚΒʹ. Περὶ προπετείας. Φησὶν ὁ νόμος· «Ἐὰν",
+      "en": "[b: A] 22. ON RASHNESS The law says: «If they"
+    },
+    {
+      "col": 1504,
+      "grc": "[b: A] ἐγγὺς αὐτοῦ εἰσιν.Φοβηθῶμεν οὖν τὸ κρῖμα τῶν διδασκάλων.",
+      "en": "[b: A] are near him. Let us fear then the"
+    },
+    {
+      "col": 1505,
+      "grc": "[b: A] ζωῆς γενέσθαι μέτοχοι.Οὕτε τῆς θεωρίας τοῦ θείου φωτὸς",
+      "en": "[b: A] life. Nor will our mind become able to"
+    },
+    {
+      "col": 1508,
+      "grc": "[b: A] καὶ εὐθέως ἡ ἄτακτος ἐν σοὶ κίνησις ἠρεμήσει.",
+      "en": "[b: A] and at once the disorderly movement in thee"
+    },
+    {
+      "col": 1509,
+      "grc": "[b: A] πολύτιμον μαργαρίτην τὸν Κύριον ἡμῶν Ἰησοῦν Χριστὸν τὸν",
+      "en": "[b: A] precious pearl, our Lord Jesus Christ, our God."
+    },
+    {
+      "col": 1512,
+      "grc": "[b: A] οὖν ἐν προσευχῇ καὶ ὑπομονῇ ἀντιστῆναι τῷ δαίμονι",
+      "en": "[b: A] therefore with prayer and endurance withstand this demon."
+    },
+    {
+      "col": 1513,
+      "grc": "[b: A] τὰ ὁστᾷ.» Καὶ ὁ Παῦλος· «Οὐ γὰρ θέλομεν",
+      "en": "[b: A] dry up.» And Paul: «For we do not"
+    },
+    {
+      "col": 1516,
+      "grc": "[b: A] λύπης, καὶ σφόδρα βαρύτατος ὅστις περὶ ὥραν ἕκτην",
+      "en": "[b: A] sadness, and exceedingly heavy. He falls upon the"
+    },
+    {
+      "col": 1517,
+      "grc": "[b: A] ῥεμβοὺς καὶ ἀκαθίστους ἡμᾶς ἀποτελεῖ, καὶ ἀμείβοντας τόπους",
+      "en": "[b: A] makes us rovers who cannot sit still, changing"
+    },
+    {
+      "col": 1520,
+      "grc": "[b: A] τῶν εὐχῶν μου.»Καὶ γὰρ ἐνύσταξεν ἡ ψυχή μου",
+      "en": "[b: A] hast heard my prayers.» For my soul also"
+    },
+    {
+      "col": 1521,
+      "grc": "[b: A] ὀλολύζων. Μὴ οὖν ἀπογνῶμεν ἑαυτῶν, ἀγαπητοὶ, ἀλλὰ μᾶλλον",
+      "en": "[b: A] howling. Let us not then despair of ourselves,"
+    },
+    {
+      "col": 1524,
+      "grc": "[b: A] Δέσποτα, δεινῶς καταπεπτωκότι ὁ ταχὺς ἐν ἐλέει, καὶ",
+      "en": "[b: A] to me, O Master, who am terribly fallen,"
+    },
+    {
+      "col": 1525,
+      "grc": "[b: A] ἀγαπητοὶ, τὴν κακίστην συμβουλίαν τοῦ διβόλου, ἤγουν τῆς",
+      "en": "[b: A] beloved, the most evil counsel of the devil,"
+    },
+    {
+      "col": 1528,
+      "grc": "[b: A] ΛΟΓΟΣ ΚΗʹ. Περὶ γογγυσμοῦ. Τὸ γογγύζειν, εἴτε μετὰ",
+      "en": "[b: A] 28. ON GRUMBLING Grumbling, whether with a reasonable"
+    },
+    {
+      "col": 1529,
+      "grc": "[b: A] λέγοντες· «Διὰ τί μετὰ ἁμαρτωλῶν ἐσθίετε καὶ πίνετε;»",
+      "en": "[b: A] saying: «Why do you eat and drink with"
+    },
+    {
+      "col": 1532,
+      "grc": "[b: A] πάντοτε ἐν διχοστασίαις κατοικοῦν; Καλὸν οὖν ἐστὶν ἀποθέσθαι",
+      "en": "[b: A] always dwelling in dissensions! It is good then"
+    },
+    {
+      "col": 1533,
+      "grc": "[b: A] ΛΟΓΟΣ Λʹ. Περὶ ψιθυρισμοῦ. Πάλιν ὁ ψίθυρος καὶ",
+      "en": "[b: A] 30. ON WHISPERING Once more, the whisperer and"
+    },
+    {
+      "col": 1536,
+      "grc": "[b: A] καθίσταται ἐν τοῖς μέλεσιν ἡμῶν, ἡ σπιλοῦσα ὅλον",
+      "en": "[b: A] is set among our members, staining the whole"
+    },
+    {
+      "col": 1537,
+      "grc": "[b: A] πλούσιον, ὅτι πετεινὸν τοῦ οὐρανοῦ ἀποίσει σου τὴν",
+      "en": "[b: A] a rich man, for a bird of the"
+    },
+    {
+      "col": 1540,
+      "grc": "[b: A] διαστρέψαι ἀπὸ τῆς πίστεως· καὶ εὐθέως ἐτυφλώθη. Καὶ",
+      "en": "[b: A] away from the faith, and at once he"
+    },
+    {
+      "col": 1541,
+      "grc": "[b: A] Χρὴ οὖν πάσῃ φυλακῇ τηρεῖν τὴν καρδίαν καὶ",
+      "en": "[b: A] We ought then to keep our heart and"
+    },
+    {
+      "col": 1544,
+      "grc": "[b: A] σου μὴ ἐρεύνα, καὶ ἰσχυρότερά σου μὴ ἐξέταζε.",
+      "en": "[b: A] for thee do not search out, and things"
+    },
+    {
+      "col": 1545,
+      "grc": "[b: A] ἵνα μὴ ἀκούσωμεν παρὰ τοῦ Ἀββακούμ·«Ὁ δὲ κατοιόμενος",
+      "en": "[b: A] that we may not hear from Habakkuk: «But"
+    },
+    {
+      "col": 1548,
+      "grc": "[b: A] Αφησὶν, καὶ πονηρὲ καὶ ὀκνηρέ»Τοῦ οὖν Κυρίου τὴν",
+      "en": "[b: A] he says, «both wicked and slothful.» Since the"
+    },
+    {
+      "col": 1549,
+      "grc": "[b: A] ὡς ἐργάτης ἐστίν.»Τὴν τε ἐργασίαν ὡς σεμνὴν ποιεῖται,",
+      "en": "[b: A] how it is a worker.» And its work"
+    },
+    {
+      "col": 1552,
+      "grc": "[b: A] γὰρ ἠδίκησεν, καὶ αὐτὸς προσενεβριμήσατο· πτωχὸς ἠδίκηται, καὶ",
+      "en": "[b: A] did wrong, and he it was who raged"
+    },
+    {
+      "col": 1553,
+      "grc": "[b: A] Ἰερουσαλήμ· καὶ οὐκ ἦν ὁ θάπτων. Τὸν δὲ",
+      "en": "[b: A] it, and there was none to bury them;"
+    },
+    {
+      "col": 1556,
+      "grc": "[b: A] ΛΟΓΟΣ ΛΘʹ. Περὶ ὑπακοῆς. Ὁ εἰλικρινῶς ἐν πᾶσιν",
+      "en": "[b: A] 39. ON OBEDIENCE He who sincerely obeys his"
+    },
+    {
+      "col": 1557,
+      "grc": "[b: A] «Οἱ δοῦλοι, ὑπακούετε τοῖς κατὰ σάρκα κυρίοις ὑμῶν,",
+      "en": "[b: A] «Servants, obey your masters according to the flesh,"
+    },
+    {
+      "col": 1560,
+      "grc": "[b: A] ΑΠαροιμιαστής φησιν· « Ἀνδρεῖος ἐν ἀσεβείᾳ, συκοφαντεῖ πτωχούς.»",
+      "en": "[b: A] author of Proverbs says: «A man bold in"
+    },
+    {
+      "col": 1561,
+      "grc": "[b: A] προσδοκίας, ῥᾳδίως ἀπαλλάσσεται. Ὁ φυλάττων γὰρ τὸν νόμον,",
+      "en": "[b: A] to come. For he who keeps the law"
+    },
+    {
+      "col": 1564,
+      "grc": "[b: A] ΛΟΓΟΣ ΜΒʹ. Περὶ ψεύδους. Τὸ ψεῦδος ἄρδην ἀπηγόρευται",
+      "en": "[b: A] 42. ON LYING Lying is utterly forbidden to"
+    },
+    {
+      "col": 1565,
+      "grc": "[b: A] ἀποθανεῖν· μάταιον λόγον, καὶ ψευδῆ, μακρὰν ἀπ᾿ ἐμοῦ",
+      "en": "[b: A] die: set far from me a vain and"
+    },
+    {
+      "col": 1568,
+      "grc": "[b: A] ῥᾴδιον ἐπιγινώσκει τὸν πρὸς αὐτὰ πόλεμον, καὶ διὰ",
+      "en": "[b: A] easily recognises the war that is made on"
+    },
+    {
+      "col": 1569,
+      "grc": "[b: A] καὶ παρέδωκεν Κύριος τὴν ἰσχὺν ἡμῶν, τὸν τίμιον",
+      "en": "[b: A] and the Lord gave over our strength, the"
+    },
+    {
+      "col": 1572,
+      "grc": "[b: A] ἐξ οὐρανοῦ πεσοντι. Ὁ γὰρ καυχησάμενος, καὶ λέγων·",
+      "en": "[b: A] from heaven. For he who boasted, and said,"
+    },
+    {
+      "col": 1573,
+      "grc": "[b: A] χάριν ἔναντι Κυρίου.» Καί· «Μὴ ἐξύψου σεαυτὸν ἵνα",
+      "en": "[b: A] grace before the Lord.» And, «Do not exalt"
+    },
+    {
+      "col": 1576,
+      "grc": "[b: A] ἄχρηστοι.Οἱ δὲ μισοῦντες τὰς ψυχὰς ἡμῶν δαίμονες ὑποτίθενταί",
+      "en": "[b: A] useless. And the demons, who hate our souls,"
+    },
+    {
+      "col": 1577,
+      "grc": "[b: A] τὰς καρδίας ὑμῶν, ὅτι τὸ ἐν ἀνθρώποις ὑψηλόν,",
+      "en": "[b: A] your hearts; for what is high among men"
+    },
+    {
+      "col": 1580,
+      "grc": "[b: A] Τοῖς δὲ Κορινθίοις ὁ Παῦλος «Κἀγὼ ἐλθὼν πρὸς",
+      "en": "[b: A] of the rulers.» And to the Corinthians Paul"
+    },
+    {
+      "col": 1581,
+      "grc": "[b: A] κατὰ τοῦ πλησίον, ἐπεὶ οὐ παραμένει σοι ἡ",
+      "en": "[b: A] against thy neighbour, since the grace does not"
+    },
+    {
+      "col": 1584,
+      "grc": "[b: A] ΛΟΓΟΣ ΜΗʹ. Περὶ τοῦ μὴ καταγελᾷν. Τὸ καταγελᾶν,",
+      "en": "[b: A] 48. ON NOT LAUGHING OTHERS TO SCORN To"
+    },
+    {
+      "col": 1585,
+      "grc": "[b: A] ΛΟΓΟΣ ΜΘʹ. Περὶ τοῦ μὴ κατακρίνειν. Τὸ κατακρίνειν",
+      "en": "[b: A] 49. ON NOT CONDEMNING Condemning is worse than"
+    },
+    {
+      "col": 1588,
+      "grc": "[b: A] Ἐγὼ ἀνταποδώσω, λέγει Κύριος.» Καὶ ὅτι κρινεῖ Κύριος",
+      "en": "[b: A] I will repay, says the Lord.» And that"
+    },
+    {
+      "col": 1589,
+      "grc": "[b: A] οὐχὶ ἡ συνείδησις αὐτοῦ, ἀσθενοῦς ὄντος, οἰκοδομηθήσεται εἰς",
+      "en": "[b: A] will not his conscience, since he is weak,"
+    },
+    {
+      "col": 1592,
+      "grc": "[b: A] Ταῦτα μὲν ψευδηγοροῦντες ὠνείδιζον αὐτόν· οὐ διὰ μῖσος",
+      "en": "[b: A] These things they said falsely, reproaching him; yet"
+    },
+    {
+      "col": 1593,
+      "grc": "[b: A] θελήματά μου,» περὶ τοῦ ἀμνησικάκου Δαυϊδ, καὶ καὶ",
+      "en": "[b: A] my will,» speaking of David, who remembered no"
+    },
+    {
+      "col": 1596,
+      "grc": "[b: A] ΛΟΓΟΣ ΝΓʹ. Περὶ τοῦ μὴ μνησικακεῖν. Τὸν περὶ",
+      "en": "[b: A] 53. ON NOT REMEMBERING WRONGS Having finished our"
+    },
+    {
+      "col": 1597,
+      "grc": "[b: A] Καὶ πάλιν, «Μὴ εἴπῃς, Ὃν τρόπον ἐχρήσατό μοι,",
+      "en": "[b: A] And again: «Do not say, As he has"
+    },
+    {
+      "col": 1600,
+      "grc": "[b: A] Ἁ πάντων δεῖ φεύγειν, καὶ διώκειν τὴν ἀρετὴν,",
+      "en": "[b: A] flee before all things, and pursue virtue, which"
+    },
+    {
+      "col": 1601,
+      "grc": "[b: A] ΛΟΓΟΣ ΝΕʹ. Περὶ τοῦ μὴ φθονεῖν. Καὶ ὁ",
+      "en": "[b: A] 55. ON NOT ENVYING Envy too is a"
+    },
+    {
+      "col": 1604,
+      "grc": "[b: A] θάνατον, καθὼς μαρτυρεῖ τὸ Εὐαγγέλιον.Συνηγμένων γὰρ, φησὶν, αὐτῶν,",
+      "en": "[b: A] death, as the Gospel bears witness. For when"
+    },
+    {
+      "col": 1605,
+      "grc": "στενοχωρία ἐπὶ πᾶσαν ψυχὴν ἀνθρώπου τοῦ κατεργαζομένου [b: A] τὸ",
+      "en": "[b: A] distress upon every soul of man who works"
+    },
+    {
+      "col": 1608,
+      "grc": "[b: A] ̔ἐστίν. Ὁ γὰρ μὴ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ.",
+      "en": "[b: A] liar. For he who does not love his"
+    },
+    {
+      "col": 1609,
+      "grc": "[b: A] οὐ μόνον δὲ τὸ ἐπιχαίρειν, ἀλλ᾿ οὐδὲ ὅλως",
+      "en": "[b: A] Apostle; and not only not gloat, but not"
+    },
+    {
+      "col": 1612,
+      "grc": "[b: A] ἴδωμεν καὶ πιστεύσωμεν εἰς αὐτόν.» Ὁ δὲ μακρόθυμος",
+      "en": "[b: A] we may see and believe in him.» But"
+    },
+    {
+      "col": 1613,
+      "grc": "[b: A] οὗτος ὁ τεχθεὶς Ἰωάννης ἔλεγεν τοῖς μαθηταῖς αυτοῦ,",
+      "en": "[b: A] John, who was born, said to his disciples:"
+    },
+    {
+      "col": 1616,
+      "grc": "[b: A] ἔνοχος ἔσται εἰς τὴν γέενναν τοῦ πυρός.»Καὶ ἐπάγει,",
+      "en": "[b: A] shall be liable to the Gehenna of fire.»"
+    },
+    {
+      "col": 1617,
+      "grc": "[b: A] αὐτοῦ ἀπὸ τῆς καρδίας σου πάσας τὰς ἡμέρας",
+      "en": "[b: A] from thy heart all the days of thy"
+    },
+    {
+      "col": 1620,
+      "grc": "[b: A] ΛΟΓΟΣ ΞΒʹ. Περὶ χρηστολογίας. Ἡ χρηστολογία ἐκ τοῦ",
+      "en": "[b: A] 62. ON KINDLY SPEECH Kindly speech comes forth"
+    },
+    {
+      "col": 1621,
+      "grc": "[b: A] λόγους μου εἰς τὰ ὀπίσω;»Ὁ γὰρ ἀγαθὸς ἄνθρω",
+      "en": "[b: A] words behind thee.» For the good man, says"
+    },
+    {
+      "col": 1624,
+      "grc": "[b: A] δύνασαι μίαν τρίχα λευκὴν, ἢ μέλαιναν, ποιῆσαι· ἤτω",
+      "en": "[b: A] make one hair white or black; but let"
+    },
+    {
+      "col": 1625,
+      "grc": "[b: A] καὶ μετὰ βουλῆς πράσσειν, καὶ μὴ θαρ ῥεῖν",
+      "en": "[b: A] circumspection and with counsel, and not confide in"
+    },
+    {
+      "col": 1628,
+      "grc": "[b: A] θείαν Γραφὴν, Παλαιάν τε καὶ Καινὴν, καὶ στεῖλαι",
+      "en": "[b: A] the divine Scripture, both Old and New, and"
+    },
+    {
+      "col": 1629,
+      "grc": "[b: A] μου«οὐκ ἔστιν ἀλήθεια, ὅτι ἡ καρδία αὐτῶν ματαία·",
+      "en": "[b: A] «there is no truth, for their heart is"
+    },
+    {
+      "col": 1632,
+      "grc": "[b: A] Ατὴν ἐπιφορὰν τῆς μελλούσης ἀτιμίας ἐπιδεῖξαι. Τῷ γὰρ",
+      "en": "[b: A] one should show him how the dishonour to"
+    },
+    {
+      "col": 1633,
+      "grc": "[b: A] πάντων περίψημα ἑαυτὸν ἔχων. Ἐλαχιστότερον γὰρ Ἁ ἑαυτὸν",
+      "en": "[b: A] holds himself to be the offscouring of all."
+    },
+    {
+      "col": 1636,
+      "grc": "[b: A] Απαῤῥησιασθῶμεν ἐν τῇ παρουσίᾳ τοῦ Κυρίου· ἥγγικεν γὰρ",
+      "en": "[b: A] we may have confidence at the coming of"
+    },
+    {
+      "col": 1637,
+      "grc": "[b: A] ΛΟΓΟΣ Οʹ. Περὶ ταπεινοφροσύνης. Ἡ ταπεινοφροσύνη ὑψιπετεῖ, καὶ",
+      "en": "[b: A] 70. ON HUMILITY Humility flies high, and makes"
+    },
+    {
+      "col": 1640,
+      "grc": "[b: A] χάραξ βαστάζει κλῶνα κατάκαρπον, οὕτως φόβος Θεοῦ ἐνάρετον.",
+      "en": "[b: A] a prop holds up a branch loaded with"
+    },
+    {
+      "col": 1641,
+      "grc": "[b: A] ὑπέδειξεν πῶς δεῖ αὐτὴν ἐκτελεῖν. Ἐν γὰρ τῷ",
+      "en": "[b: A] how we must carry it out. For when"
+    },
+    {
+      "col": 1644,
+      "grc": "[b: A] βραχεῖά τις, ἢ βαρεῖα δοκεῖ εἶναι.αὐτὸς γὰρ εἶπεν,",
+      "en": "[b: A] one seems to be slight, or burdensome. For"
+    },
+    {
+      "col": 1645,
+      "grc": "[b: A] ἀνεωγμένους, καὶ τὸν Υἱὸν τοῦ ἀνθρώπου ἑστῶτα ἐκ",
+      "en": "[b: A] opened, and the Son of man standing at"
+    },
+    {
+      "col": 1648,
+      "grc": "[b: A] καὶ ἁμαρτάνοντες εἰς τοὺς ἀδελφοὺς, καὶ τύπτοντες αὐτῶν",
+      "en": "[b: A] sinning against the brothers, and wounding their conscience"
+    },
+    {
+      "col": 1649,
+      "grc": "[b: A] τῆς ἀργίας ὑπάρχει. Η γὰρ ἀργία, ἀπογεννᾷ τὴν",
+      "en": "[b: A] of idleness. For idleness gives birth to desire,"
+    },
+    {
+      "col": 1652,
+      "grc": "[b: A] πάθος τῆς ἐπιθυμίας, λέγει·«Εἰ δὲ καὶ τῷ ὀφθαλμῷ",
+      "en": "[b: A] passion of desire, says: «But if my heart"
+    },
+    {
+      "col": 1653,
+      "grc": "[b: A] ΛΟΓΟΣ ΟΕʹ. Περὶ δικαιοκρισίας. Οἱ βουλόμενοι δικαίως κρίνειν,",
+      "en": "[b: A] 75. ON JUST JUDGMENT Those who wish to"
+    },
+    {
+      "col": 1656,
+      "grc": "[b: A] ἐν φόβῳ, καὶ ἀγαλλιᾶσθε αὐτῷ ἐν τρόμῳ· πᾶς",
+      "en": "[b: A] in fear, and exult in him with trembling;"
+    },
+    {
+      "col": 1657,
+      "grc": "[b: A] ἄνομος, καὶ ἐν μαρσίππῳ σταθμία δόλου.» Τὰ αὐτὰ",
+      "en": "[b: A] lawless man be justified with a balance, and"
+    },
+    {
+      "col": 1660,
+      "grc": "[b: A] τοῦ προφήτου λέγων· Μετὰ ταῦτα πάντα πρός με",
+      "en": "[b: A] the prophet, saying: After all these things turn"
+    },
+    {
+      "col": 1661,
+      "grc": "[b: A] ἐχθρός. Ἰησοῦ Χριστὲ, ἀντίσχου μοι καὶ γενοῦ μοι",
+      "en": "[b: A] Jesus Christ, take hold of me, and be"
+    },
+    {
+      "col": 1664,
+      "grc": "[b: A] ἑκούσιον ἁμαρτίαν.» Καὶ πάλιν, «Ἥμαρτες, μὴ προσθῇς ἔτι,",
+      "en": "[b: A] wilful sin.» And again, «Thou hast sinned; do"
+    },
+    {
+      "col": 1665,
+      "grc": "[b: A] οὐρανῷ ἐπὶ ἑνὶ ἁμαρτωλῷ μετανοοῦντι ἢ ἐπὶ ἐννενήκοντα",
+      "en": "[b: A] heaven over one sinner who repents, more than"
+    },
+    {
+      "col": 1668,
+      "grc": "[b: A] ἵνα σοι βοηθήσῃ· οὐ καθυποστερήσει γὰρ ὑπομονὴ εὐσεβεῖς.»",
+      "en": "[b: A] Lord, that he may help thee; for endurance"
+    },
+    {
+      "col": 1669,
+      "grc": "[b: A] ἀκολούθως ἐζεύξαμεν τῇ ὑπομονῇ τὸν ἀγῶνα, ὅτι κατὰ",
+      "en": "[b: A] in due order we have yoked the contest"
+    },
+    {
+      "col": 1672,
+      "grc": "[b: A] ἃ καὶ οἱ ἀληθινοὶ ἀγωνισταὶ ἔδειξαν, καὶ ἐδοξάσθησαν",
+      "en": "[b: A] to those things which the true contenders also"
+    },
+    {
+      "col": 1673,
+      "grc": "[b: A] εὐσεβῶς ζῇν ἐν Χριστῷ, διωχθήσονται.» Ὁ δὲ Ἰωάννης,",
+      "en": "[b: A] to live a godly life in Christ shall"
+    },
+    {
+      "col": 1676,
+      "grc": "[b: A] πλήρης παρὰ Κυρίου.» Καὶ ἀλλογενὴς οὖσα ἡρμόσθη τῷ",
+      "en": "[b: A] full from the Lord.» And though she was"
+    },
+    {
+      "col": 1677,
+      "grc": "[b: A] Βοήθειαν δηλαδὴ τῇ φύσει τῶν ἀνθρώπων πρὸς τὴν",
+      "en": "[b: A] A help, that is, to the nature of"
+    },
+    {
+      "col": 1680,
+      "grc": "[b: A] γὰρ βδελύττεται ὁ Θεὸς τοὺς ἀκαθάρτους λογισμοὺς, μᾶλλον",
+      "en": "[b: A] God greatly abhors unclean thoughts, or rather the"
+    },
+    {
+      "col": 1681,
+      "grc": "[b: A] ΛΟΓΟΣ ΠΒʹ. Περὶ παιδείας. Καλή ἐστιν ἡ παιδεία",
+      "en": "[b: A] 82. ON DISCIPLINE Discipline is good for every"
+    },
+    {
+      "col": 1684,
+      "grc": "[b: A] Καὶ ἐπάγει:«Ακούσατε, παῖδες, παιδείαν πατρός· καὶ προσέχετε γνῶναι",
+      "en": "[b: A] And he adds: «Hear, children, the discipline of"
+    },
+    {
+      "col": 1685,
+      "grc": "[b: A] θεάρεστόν ἐστιν.Οὐδεὶς γὰρ ὁ μὴ χρῄζων συμβούλου, εἰ",
+      "en": "[b: A] well-pleasing to God. For there is no one"
+    },
+    {
+      "col": 1688,
+      "grc": "[b: A] μή πως εἰς κενὸν τρέχω, ἢ ἔδραμον.» Ὁ",
+      "en": "[b: A] lest perhaps I should be running, or had"
+    },
+    {
+      "col": 1689,
+      "grc": "[b: A] καὶ ἐξέπεσον ἐλπίζοντες ἐπ᾿ αὐτοῖς.» Ἐὰν οὖν ὀφθῇ",
+      "en": "[b: A] and those who hoped in them have fallen.»"
+    },
+    {
+      "col": 1692,
+      "grc": "[b: A] Αἐπικεκλεισμένος ἐπὶ ἔτη πολλὰ, ὕστερον διαβολικαῖς ἀποκαλύψεσι καὶ",
+      "en": "[b: A] shut up in a cell for many years,"
+    },
+    {
+      "col": 1693,
+      "grc": "[b: A] γὰρ ὁ Θεὸς ὡς οἱ ἄνθρωποι, μνησικακοῦντες, ἀλλ᾿",
+      "en": "[b: A] as men are, who remember wrongs; but he"
+    },
+    {
+      "col": 1696,
+      "grc": "[b: A] καὶ ἀπὸ καταιγίδος. Ἐκκολλήθη γὰρ τῷ ἐδάφει ἡ",
+      "en": "[b: A] and out of the storm. For my soul"
+    },
+    {
+      "col": 1697,
+      "grc": "[b: A] Οὕτως οὖν προσέλθωμεν τῷ ἀγαθῷ Δεσπότῃ, καὶ μὴ",
+      "en": "[b: A] Thus then let us draw near to the"
+    },
+    {
+      "col": 1700,
+      "grc": "[b: A] δῆθεν διδασκαλίας· μὴ νοοῦντες ἃ λέγουσιν, μήτε περὶ",
+      "en": "[b: A] of teaching, understanding neither what they say, nor"
+    },
+    {
+      "col": 1701,
+      "grc": "[b: A] καλή ἐστιν. Καὶ Δεσποτικὴ πρώτη ἐντολή ἐστιν, ἡ",
+      "en": "[b: A] matter. And it is the Master's first commandment,"
+    },
+    {
+      "col": 1704,
+      "grc": "[b: A] τερπνότητα Κυρίου.» Καὶ τό· «Ἐγὼ δὲ ὡσεὶ ἐλαία",
+      "en": "[b: A] delight of the Lord.» And this: «But I"
+    },
+    {
+      "col": 1705,
+      "grc": "[b: A] ὅτι ὁ κόπος ὑμῶν οὐκ ἔστιν κενὸς ἐν",
+      "en": "[b: A] that your toil is not in vain in"
+    },
+    {
+      "col": 1708,
+      "grc": "[b: A] Αἀόρατα,«Ἃ ὀφθαλμὸς οὐκ οἶδε, καὶ οὖς οὐκ ἤκουσε,",
+      "en": "[b: A] unseen, «What eye has not seen, and ear"
+    },
+    {
+      "col": 1709,
+      "grc": "[b: A] ΛΟΓΟΣ Ϟʹ. Περὶ πένθους. Τὸ πένθος συμμέτοχόν ἐστι",
+      "en": "[b: A] 90. ON MOURNING Mourning is a partner of"
+    },
+    {
+      "col": 1712,
+      "grc": "[b: A] κακουχίας καὶ τοῦ πένθους παῖδες καὶ θεράποντες καὶ",
+      "en": "[b: A] hardship and mourning have become children, and servants,"
+    },
+    {
+      "col": 1713,
+      "grc": "[b: A] κρίσεως» γινώσκει καρδία σοφοῦ, καὶ τοῦτο ὅταν ἐλευθεροῦται",
+      "en": "[b: A] of judgment» the heart of a wise man"
+    },
+    {
+      "col": 1716,
+      "grc": "[b: A] περικεφαλαία καὶ ὡς δόρυ, καὶ πανοπλία ἡμῖν ἔστωσαν,",
+      "en": "[b: A] a helmet, and like a spear, and a"
+    },
+    {
+      "col": 1717,
+      "grc": "[b: A] ἀμφότερα δὲ μεμπτέα καὶ ἀπηγορευμένα παρὰ τῇ θείᾳ",
+      "en": "[b: A] and we find that both are blamed and"
+    },
+    {
+      "col": 1720,
+      "grc": "[b: A] μου τοῦ ἐν οὐρανοῖς, οὗτός μου ἀδελφὸς, καὶ",
+      "en": "[b: A] my Father who is in heaven, he is"
+    },
+    {
+      "col": 1721,
+      "grc": "[b: A] ποιῶν τὸ θέλημα τοῦ Θεοῦ, ἢ μύριοι παράνομι.",
+      "en": "[b: A] who does the will of God than ten"
+    },
+    {
+      "col": 1724,
+      "grc": "[b: A] οὐκ ἔστιν ἐπάνοδος μετὰ τὴν ἐντεῦθεν ἔξοδον· ἀλλὰ",
+      "en": "[b: A] repentance; there is no way back after the"
+    },
+    {
+      "col": 1725,
+      "grc": "[b: A] ἀπὸ προσώπου χειρός σου, καὶ κατὰ μόναςἋ ἐκαθήμην,",
+      "en": "[b: A] in fear before thy hand, and I sat"
+    },
+    {
+      "col": 1728,
+      "grc": "[b: A] Καὶ πάλιν, «Ἐπιχορηγήσατε ἐν τῇ ὑπομονῇ τὴν εὐσέβειαν",
+      "en": "[b: A] And again, «Supply in your endurance godliness, and"
+    },
+    {
+      "col": 1729,
+      "grc": "[b: A] ἐμπλήσης· τότε ἀνατελεῖ ἐν τῷ σκότει τὸ φῶς",
+      "en": "[b: A] then thy light shall rise in the darkness,"
+    },
+    {
+      "col": 1732,
+      "grc": "[b: A] Καὶ ὁ Δαυϊδ· «Ἐσκόρπισεν, ἔδωκεν τοῖς πέ. νησιν,",
+      "en": "[b: A] And David: «He has scattered abroad, he has"
+    },
+    {
+      "col": 1733,
+      "grc": "[b: A] Θεὸν Λόγον ἐπισκέπτεται, καθὼς αὐτὸς μαρτυρεῖ. Ὅτι δὲ",
+      "en": "[b: A] God the Word, as he himself bears witness."
+    },
+    {
+      "col": 1736,
+      "grc": "[b: A] αὐτῶν· ἵνα καὶ ὁΚύριος μετὰ τῶν ἄλλων ἀποδεξάμενος",
+      "en": "[b: A] lack; so that the Lord, receiving us too"
+    },
+    {
+      "col": 1737,
+      "grc": "[b: A] πίητε, ἢ τί περιβάλησθε· οἶδεν γὰρ ὁ Πατὴρ",
+      "en": "[b: A] shall drink, or what you shall put on;"
+    },
+    {
+      "col": 1740,
+      "grc": "[b: A] οἱ ἐπιλανθανόμενοι τοῦ ποιήσαντος αὐτοὺς Θεοῦ, τοῦ παρέχοντος",
+      "en": "[b: A] empty talkers, who forget God who made them,"
+    },
+    {
+      "col": 1741,
+      "grc": "[b: A] πνευματικοῖς καὶ συναγωνισταῖς, ἢ ἀδελφοῖς δεομένοις ὠφελείας συντυγχάνειν.",
+      "en": "[b: A] spiritual Fathers and fellow contenders, or with brothers"
+    },
+    {
+      "col": 1744,
+      "grc": "[b: A] ἀλλὰ τότε λαλεῖ, ὅταν θέλῃ αὐτὸν ὁ Θεὸς",
+      "en": "[b: A] but he speaks then, when God wishes him"
+    },
+    {
+      "col": 1745,
+      "grc": "[b: A] ΛΟΓΟΣ ΡΓʹ. Περὶ ἡσυχίας. Ἡσυχία ὠφελεῖ, τῶν κακῶν",
+      "en": "[b: A] 103. ON STILLNESS Stillness helps, when it has"
+    },
+    {
+      "col": 1748,
+      "grc": "[b: A] κατοικίζει μονοτρόπους ἐν οἴκῳ.»Ἀνὴρ γὰρ φρόνιμος ἡσυχίαν ἄγει.",
+      "en": "[b: A] Lord makes the solitary to dwell in a"
+    },
+    {
+      "col": 1749,
+      "grc": "[b: A] ἀσπίδα τε καὶ δόρυ, τὴν εἰς αὐτὸν ἀγάπην,",
+      "en": "[b: A] and as shield and spear love towards him,"
+    },
+    {
+      "col": 1752,
+      "grc": "[b: A] καὶ πᾶσαι αἱ δυνάμεις αὐτοῦ.» Καὶ πάλιν, «Εὐλογεῖτε",
+      "en": "[b: A] and all his powers.» And again, «Bless the"
+    },
+    {
+      "col": 1753,
+      "grc": "[b: A] μεγάλως, «Ἐχθρὸν μὲν τῶν ἀρετῶν, ἐκδικητὴν δὲ κακίας,",
+      "en": "[b: A] plays the tyrant greatly, «an enemy of the"
+    },
+    {
+      "col": 1756,
+      "grc": "[b: A] Αὶ τῷ ἀδελφῷ σου, καὶ τότε ἐλθὼν πρόσφερε",
+      "en": "[b: A] to thy brother, and then come and offer"
+    },
+    {
+      "col": 1757,
+      "grc": "[b: A] καθαρῶς προσεύξασθαι, πρότερον ὑπὲρ συνεργείας δακρύων προσευξάσθω, ἵνα",
+      "en": "[b: A] to pray purely, let him first pray for"
+    },
+    {
+      "col": 1760,
+      "grc": "[b: A] Καὶ μνήσθητι θυμοῦ ἐν ἡμέρᾳ τελευτῆς· καὶ ἀγωνίζου",
+      "en": "[b: A] And remember wrath in the day of the"
+    },
+    {
+      "col": 1761,
+      "grc": "[b: A] ΛΟΓΟΣ ΡΖʹ. Περὶ κατανύξεως. Ἡ κατάνυξις τίκτει τὸν",
+      "en": "[b: A] 107. ON COMPUNCTION Compunction gives birth to weeping"
+    },
+    {
+      "col": 1764,
+      "grc": "[b: A] Αὁ νόμος, «Καθήμενος ἐν οἴκῳ, καὶ πορευόμενος ἐν",
+      "en": "[b: A] «Sitting in the house, and walking on the"
+    },
+    {
+      "col": 1765,
+      "grc": "[b: A] ἀλάβαστρον μύρου, καὶ στᾶσα ὀπίσω παρὰ τοὺς πόδας",
+      "en": "[b: A] an alabaster jar of ointment, and standing behind"
+    },
+    {
+      "col": 1768,
+      "grc": "[b: A] αὐτοῦ εἰσακουσθήσεται.» Καὶ πάλιν,«Εὐχὴ πατρὸς στηρίζει οἶκον τέκνων·",
+      "en": "[b: A] he shall be heard.» And again, «A father's"
+    },
+    {
+      "col": 1769,
+      "grc": "[b: A] πρόσωπον πρεσβυτέρου.» Ὁ δὲ Ἰωβ· «Ἐν πολλῷ χρόνῳ,",
+      "en": "[b: A] the face of an elder.» And Job: «In"
+    },
+    {
+      "col": 1772,
+      "grc": "[b: A] Αεὑρίσκεται, τὰ ἑαυτοῦ πάντοτε προσέχων, οὐχὶ τὰ τοῦ",
+      "en": "[b: A] found to be a bearer of burdens, taking"
+    },
+    {
+      "col": 1773,
+      "grc": "[b: A] μακροθυμίαν ψάλωμεν σὺν τῷ Δαυιδ τό· «Δοκίμασόν με,",
+      "en": "[b: A] sing with David this: «Test me, O Lord,"
+    },
+    {
+      "col": 1776,
+      "grc": "[b: A] προσενέγκαι ἑνὶ ἑκάστῳ αὐτῶν.Ὁ γὰρ ἐπιστήμων ἡγούμενος οὐκ",
+      "en": "[b: A] to each one of them the help that"
+    },
+    {
+      "col": 1777,
+      "grc": "[b: A] καὶ ἀνέχεσθαι, ἵνα μὴ ἀκούσῃ παρὰ τοῦ Δαυῒδ·",
+      "en": "[b: A] and to forbear, lest he hear from David:"
+    },
+    {
+      "col": 1780,
+      "grc": "[b: A] γινέσθω τοῦ ποιμνίου ἐν πάσῃ δικαιοσύνη καὶ ἀναστροφῇ",
+      "en": "[b: A] to the flock in all justice and in"
+    },
+    {
+      "col": 1781,
+      "grc": "[b: A] γὰρ ὁρώμενα, πρόσκαιρα, τὰ δὲ μὴ ὁρώμενα αἰώνια.",
+      "en": "[b: A] For the things that are seen are for"
+    },
+    {
+      "col": 1784,
+      "grc": "[b: A] ἐν λόγῳ, ἐν ἔργῳ, ἐν ὑπομονῇ, ἐν ἀνδρείᾳ,",
+      "en": "[b: A] purpose, in word, in deed, in endurance, in"
+    },
+    {
+      "col": 1785,
+      "grc": "[b: A] αὐτῷ· «Οὐδεὶς ἐπιβαλὼν τὴν χεῖρα αὐτοῦ ἐπ᾿ ἄροτρον,",
+      "en": "[b: A] to him: «No one who has put his"
+    },
+    {
+      "col": 1788,
+      "grc": "[b: A] πρὸς τὸν φόβον. Γέγραπται δὲ καὶ ἐν τῇ",
+      "en": "[b: A] the fear. And it is written also in"
+    },
+    {
+      "col": 1789,
+      "grc": "[b: A] ἵνα τί ἀποθνήσκετε οἶκος Ἰσραήλ; Καὶ ὁ νόμος,",
+      "en": "[b: A] why do you die, house of Israel?] And"
+    },
+    {
+      "col": 1792,
+      "grc": "[b: A] ποιήσητε.» Καὶ αὖθις· «Ἐὰν τὰς ἐντολάς μου τηρήσητε,",
+      "en": "[b: A] what I command you.» And once more: «If"
+    },
+    {
+      "col": 1793,
+      "grc": "[b: A] Δαυῖδ· «Ἀναλαμβάνων πραεῖς ὁ Κύριος· ταπεινῶν δὲ ἁμαρτωλοὺς",
+      "en": "[b: A] David: «The Lord takes up the meek, but"
+    },
+    {
+      "col": 1796,
+      "grc": "[b: A] καὶ τῶν τοῦ αἰῶνος τούτου ἀνθρώπων; Ὁ μὲν",
+      "en": "[b: A] and the men of this age? For the"
+    },
+    {
+      "col": 1797,
+      "grc": "[b: A] ΛΟΓΟΣ ΡΙΖʹ. Περὶ εὐχαριστίας. Τοῦ ἐν παντὶ εὐχαριστεῖν",
+      "en": "[b: A] 117. ON THANKSGIVING We are debtors to give"
+    },
+    {
+      "col": 1800,
+      "grc": "[b: A] ἐπιστομίσας αὐτὴν λέγει· «Ἵνα τί ὡς μία τῶν",
+      "en": "[b: A] he stopped her mouth and says: «Why hast"
+    },
+    {
+      "col": 1801,
+      "grc": "[b: A] ΛΟΓΟΣ ΡΙΗʹ. Περὶ τῆς ἐν Θεῷ εὐφροσύνης. Ἡ",
+      "en": "[b: A] 118. ON GLADNESS IN GOD The gladness that"
+    },
+    {
+      "col": 1804,
+      "grc": "[b: A] Αφησίν· ἀγαθὸν γὰρ, ἵνα γλυκανθῇ σου ὁ λάρυγξ,",
+      "en": "[b: A] it says; for it is good; that thy"
+    },
+    {
+      "col": 1805,
+      "grc": "[b: A] ἐν ἀπαθεῖ καὶ ἀΰλῳ τῷ νῷ μετέχοντες, καὶ",
+      "en": "[b: A] of light we shall partake with a mind"
+    },
+    {
+      "col": 1808,
+      "grc": "[b: A] σίτου.» Καὶ ὁ νόμος, «Οὐκ ὀφθήσῃ, λέγων, ἐνώπιόν",
+      "en": "[b: A] of grain.» And the law says, «Thou shalt"
+    },
+    {
+      "col": 1809,
+      "grc": "[b: A] Ἐὰν οὕτως ὁλακαυτώσης σεαυτὸν τῷ Θεῷ, ἀποκαθαίρῃ μὲν",
+      "en": "[b: A] humbled. If thou so burn thyself whole to"
+    },
+    {
+      "col": 1812,
+      "grc": "[b: A] σου· καὶ ἡ γυνή σου Ἐλισάβετ γεννήσει υἱόν",
+      "en": "[b: A] thy supplication has been heard; and thy wife"
+    },
+    {
+      "col": 1813,
+      "grc": "[b: A] αἱ δικαιοσύναι αὐτοῦ ἃς ἐποίησεν· καὶ τὸ αἷμα",
+      "en": "[b: A] shall not be remembered; and his blood I"
+    },
+    {
+      "col": 1816,
+      "grc": "αὐτοῦ· ἰδὼν δὲ αὐτὸν ἐκεῖνος ἤρξατο φεύγειν· ὁ δὲ ἔκραξεν·",
+      "en": "[b: A] of him. And the other, when he saw"
+    },
+    {
+      "col": 1817,
+      "grc": "[b: A] Φησὶν δὲ καὶ ὁ Πέτρος «Ποιμάνατε τὸ ἐν",
+      "en": "[b: A] And Peter also says: «Shepherd the flock of"
+    },
+    {
+      "col": 1820,
+      "grc": "[b: A] Φησὶ δὲ καὶ ὁ Νόμος, «Ὁ ἀρχιερεὺς εἰς",
+      "en": "[b: A] And the Law also says, «The high priest"
+    },
+    {
+      "col": 1821,
+      "grc": "[b: A] διαρπάζουσιν οἱ θῆρες, καὶ τροφὴν ἑαυτῶν ποιοῦνται τὸ",
+      "en": "[b: A] the wild beasts snatch, and they make what"
+    },
+    {
+      "col": 1824,
+      "grc": "[b: A] Απάλιν, «Οἱ πρεσβύτεροι διπλῆς τιμῆς ἀξιούσθωσαν. Μάλιστα οἱ",
+      "en": "[b: A] again, «Let the presbyters be counted worthy of"
+    },
+    {
+      "col": 1825,
+      "grc": "[b: A] ὑμῶν. εἰς τὸ δοκιμάζειν ὑμᾶς, τί τὸ θέλημα",
+      "en": "[b: A] your mind, so that you may prove what"
+    },
+    {
+      "col": 1828,
+      "grc": "[b: A] Απολλὰ κρούσαντες, ἄπρακτοι μείνωμεν στενάζοντες ἀνόνητα. Ἀλλὰ μᾶλλον,",
+      "en": "[b: A] after much knocking be left with nothing done,"
+    },
+    {
+      "col": 1829,
+      "grc": "[b: A] ΛΟΓΟΣ ΡΚΖʹ. Περὶ φόβου τοῦ Θεοῦ. Ὁ ἔχων",
+      "en": "[b: A] 127. ON THE FEAR OF GOD He who"
+    },
+    {
+      "col": 1832,
+      "grc": "[b: A] τῆς φωνῆς αὐτοῦ, οὐκ ἀντιστήσεται οὐδεὶς κατὰ πρόσωπον",
+      "en": "[b: A] to his voice, no one shall stand up"
+    },
+    {
+      "col": 1833,
+      "grc": "[b: A] ΛΟΓΟΣ ΡΚΗʹ. Περὶ τῆς εἰς Θεὸν ἀγάπης. Προβήτω",
+      "en": "[b: A] 128. ON LOVE FOR GOD Let our discourse"
+    },
+    {
+      "col": 1836,
+      "grc": "[b: A] ρῷ, ὅτι γλυκεῖα τῷ λάρυγγί μου τὰ λόγιά",
+      "en": "[b: A] season, for sweet to my throat are thy"
+    },
+    {
+      "col": 1837,
+      "grc": "[b: A] ἀγαθοὶ οἱ μαστοί σου ὑπὲρ οἶνον. Καὶ ὀσμὴ",
+      "en": "[b: A] thy breasts are good, above wine. And the"
+    },
+    {
+      "col": 1840,
+      "grc": "[b: A] κατοπτριζόμενοι, τὴν αὐτὴν εἰκόνα μεταμορφοῦμεθα ἀπὸ δόξης εἰς",
+      "en": "[b: A] beholding as in a mirror the glory of"
+    },
+    {
+      "col": 1841,
+      "grc": "[b: A] ΛΟΓΟΣ ΡΛʹ. Περὶ βασιλείας οὐρανῶν. Τὰς προλεχθείσας ἐντολὰς",
+      "en": "[b: A] 130. ON THE KINGDOM OF HEAVEN Now that"
+    },
+    {
+      "col": 1844,
+      "grc": "[b: A] τούτοις, εἰς τὸν αἰῶνα, διὰ τὸ εἶναι αὐτοὺς",
+      "en": "[b: A] for ever, because they are flesh.» «If then"
+    },
+    {
+      "col": 1845,
+      "grc": "[b: A] Περὶ μὲν οὖν πίστεως, ἤγουν ὁμοουσιότητος, Π τρὸς,",
+      "en": "[b: A] Now of faith, that is, of the one"
+    },
+    {
+      "col": 1848,
+      "grc": "[b: A] ΑἈδαμιανοὶ, Σαμψαῖοι, οἱ καὶ Ἑλκεσαῖοι, καὶ Θεοδοτιανοὶ, Μελχισεδεκιανοὶ,",
+      "en": "[b: A] Adamians, Sampsaeans, who are also Elkesaites, and Theodotians,"
+    },
+    {
+      "col": 1849,
+      "grc": "[b: A] καδομὴν ἐκ Θεοῦ ἔχομεν, οἰκίαν ἀχειροποίητον ἐν τοῖς",
+      "en": "[b: A] a building from God, a house not made"
+    },
+    {
+      "col": 1852,
+      "grc": "[b: A] οὐδ᾿ οὕτως ἐπεστρέψαμεν φυλάξαι τὰ προστάγματα σου· ἀλλ᾿",
+      "en": "[b: A] not even so did we turn back to"
+    },
+    {
+      "col": 1853,
+      "grc": "[b: A] τὸν λαόν σου ἐκ πάσης ταλαιπωρίας, καὶ λύτρωσον",
+      "en": "[b: A] thy people from all misery, and redeem it"
+    },
+    {
+      "col": 1856,
+      "grc": "[b: A] συνέπεσεν, καὶ ἐπὶ πᾶσιν τούτοις ἀνέσχου, Κύριε, καὶ",
+      "en": "[b: A] have fallen; and at all these things thou"
+    }
+  ],
+  "heads": [],
+  "scripture": [],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "1428",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1428",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1429",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1429",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1429",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1432",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1432",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1432",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1432",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1433",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1433",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1433",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1433",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1436",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1436",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1436",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1436",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1437",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1440",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1440",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1440",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1440",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1440",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1440",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1440",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1441",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1441",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1441",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1441",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1444",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1444",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1444",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1444",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1445",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1445",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1448",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1448",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1448",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1448",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1448",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1448",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1449",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1449",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1449",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1449",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1452",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1452",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1452",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1452",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1453",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1453",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1453",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1453",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1456",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1456",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1457",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1457",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1457",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1457",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1457",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1460",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1460",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1460",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1460",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1461",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1461",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1461",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1461",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1464",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1464",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1464",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1464",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1465",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1465",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1468",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1468",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1468",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1468",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1468",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1468",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1469",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1469",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1469",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1469",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1472",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1472",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1472",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1472",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1473",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1473",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1473",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1473",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1476",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1476",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1476",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1477",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1477",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1477",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1477",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1480",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1480",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1480",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1480",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1481",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1481",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1481",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1481",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1484",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1484",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1484",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1484",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1485",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1485",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1485",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1485",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1488",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1489",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1489",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1489",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "1489",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1489",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1489",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1489",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "1492",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1492",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1492",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1492",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "1493",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1493",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1493",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1493",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "1496",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1497",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1497",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "1497",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "1497",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "1497",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1497",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "1497",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "1500",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "1500",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1500",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "1500",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "1501",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "1501",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1501",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "1501",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "1504",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "1504",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1504",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "1504",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "1505",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "1505",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1505",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "1505",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "1508",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "1508",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "1508",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "1508",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "1509",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "1509",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "1509",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "1509",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "1512",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "1512",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "1512",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "1512",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "1513",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "1513",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "1513",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "1516",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "1516",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "1516",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "1516",
+      "band": "c",
+      "chunk": 10
+    },
+    {
+      "column": "1516",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "1517",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "1517",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "1517",
+      "band": "c",
+      "chunk": 10
+    },
+    {
+      "column": "1517",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "1520",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "1520",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "1520",
+      "band": "c",
+      "chunk": 10
+    },
+    {
+      "column": "1520",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "1521",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "1521",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "1521",
+      "band": "c",
+      "chunk": 10
+    },
+    {
+      "column": "1521",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "1524",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "1524",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "1524",
+      "band": "c",
+      "chunk": 10
+    },
+    {
+      "column": "1524",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "1525",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "1525",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "1528",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "1528",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "1528",
+      "band": "c",
+      "chunk": 11
+    },
+    {
+      "column": "1528",
+      "band": "d",
+      "chunk": 11
+    },
+    {
+      "column": "1529",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "1529",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "1529",
+      "band": "c",
+      "chunk": 11
+    },
+    {
+      "column": "1529",
+      "band": "d",
+      "chunk": 11
+    },
+    {
+      "column": "1532",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "1532",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "1532",
+      "band": "c",
+      "chunk": 11
+    },
+    {
+      "column": "1532",
+      "band": "d",
+      "chunk": 11
+    },
+    {
+      "column": "1533",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "1533",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "1533",
+      "band": "c",
+      "chunk": 11
+    },
+    {
+      "column": "1533",
+      "band": "d",
+      "chunk": 11
+    },
+    {
+      "column": "1536",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "1536",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "1536",
+      "band": "c",
+      "chunk": 11
+    },
+    {
+      "column": "1536",
+      "band": "d",
+      "chunk": 11
+    },
+    {
+      "column": "1537",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "1537",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "1540",
+      "band": "c",
+      "chunk": 12
+    },
+    {
+      "column": "1540",
+      "band": "d",
+      "chunk": 12
+    },
+    {
+      "column": "1540",
+      "band": "a",
+      "chunk": 12
+    },
+    {
+      "column": "1540",
+      "band": "b",
+      "chunk": 12
+    },
+    {
+      "column": "1540",
+      "band": "c",
+      "chunk": 12
+    },
+    {
+      "column": "1540",
+      "band": "d",
+      "chunk": 12
+    },
+    {
+      "column": "1541",
+      "band": "a",
+      "chunk": 12
+    },
+    {
+      "column": "1541",
+      "band": "b",
+      "chunk": 12
+    },
+    {
+      "column": "1541",
+      "band": "c",
+      "chunk": 12
+    },
+    {
+      "column": "1541",
+      "band": "d",
+      "chunk": 12
+    },
+    {
+      "column": "1544",
+      "band": "a",
+      "chunk": 12
+    },
+    {
+      "column": "1544",
+      "band": "b",
+      "chunk": 12
+    },
+    {
+      "column": "1544",
+      "band": "c",
+      "chunk": 12
+    },
+    {
+      "column": "1544",
+      "band": "d",
+      "chunk": 12
+    },
+    {
+      "column": "1545",
+      "band": "a",
+      "chunk": 12
+    },
+    {
+      "column": "1545",
+      "band": "b",
+      "chunk": 12
+    },
+    {
+      "column": "1545",
+      "band": "c",
+      "chunk": 12
+    },
+    {
+      "column": "1545",
+      "band": "d",
+      "chunk": 12
+    },
+    {
+      "column": "1548",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "1548",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "1548",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "1548",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "1549",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "1549",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "1549",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "1549",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "1552",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "1552",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "1552",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "1552",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "1553",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "1553",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "1553",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "1553",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "1556",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "1556",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "1556",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "1556",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "1557",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "1557",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "1560",
+      "band": "c",
+      "chunk": 14
+    },
+    {
+      "column": "1560",
+      "band": "d",
+      "chunk": 14
+    },
+    {
+      "column": "1560",
+      "band": "a",
+      "chunk": 14
+    },
+    {
+      "column": "1560",
+      "band": "b",
+      "chunk": 14
+    },
+    {
+      "column": "1560",
+      "band": "c",
+      "chunk": 14
+    },
+    {
+      "column": "1560",
+      "band": "d",
+      "chunk": 14
+    },
+    {
+      "column": "1561",
+      "band": "a",
+      "chunk": 14
+    },
+    {
+      "column": "1561",
+      "band": "b",
+      "chunk": 14
+    },
+    {
+      "column": "1561",
+      "band": "c",
+      "chunk": 14
+    },
+    {
+      "column": "1561",
+      "band": "d",
+      "chunk": 14
+    },
+    {
+      "column": "1564",
+      "band": "a",
+      "chunk": 14
+    },
+    {
+      "column": "1564",
+      "band": "b",
+      "chunk": 14
+    },
+    {
+      "column": "1564",
+      "band": "c",
+      "chunk": 14
+    },
+    {
+      "column": "1564",
+      "band": "d",
+      "chunk": 14
+    },
+    {
+      "column": "1565",
+      "band": "a",
+      "chunk": 14
+    },
+    {
+      "column": "1565",
+      "band": "b",
+      "chunk": 14
+    },
+    {
+      "column": "1565",
+      "band": "c",
+      "chunk": 14
+    },
+    {
+      "column": "1568",
+      "band": "d",
+      "chunk": 15
+    },
+    {
+      "column": "1568",
+      "band": "a",
+      "chunk": 15
+    },
+    {
+      "column": "1568",
+      "band": "b",
+      "chunk": 15
+    },
+    {
+      "column": "1568",
+      "band": "c",
+      "chunk": 15
+    },
+    {
+      "column": "1568",
+      "band": "d",
+      "chunk": 15
+    },
+    {
+      "column": "1569",
+      "band": "a",
+      "chunk": 15
+    },
+    {
+      "column": "1569",
+      "band": "b",
+      "chunk": 15
+    },
+    {
+      "column": "1569",
+      "band": "c",
+      "chunk": 15
+    },
+    {
+      "column": "1572",
+      "band": "a",
+      "chunk": 15
+    },
+    {
+      "column": "1572",
+      "band": "b",
+      "chunk": 15
+    },
+    {
+      "column": "1572",
+      "band": "c",
+      "chunk": 15
+    },
+    {
+      "column": "1572",
+      "band": "d",
+      "chunk": 15
+    },
+    {
+      "column": "1573",
+      "band": "a",
+      "chunk": 15
+    },
+    {
+      "column": "1573",
+      "band": "b",
+      "chunk": 15
+    },
+    {
+      "column": "1573",
+      "band": "c",
+      "chunk": 15
+    },
+    {
+      "column": "1573",
+      "band": "d",
+      "chunk": 15
+    },
+    {
+      "column": "1576",
+      "band": "a",
+      "chunk": 15
+    },
+    {
+      "column": "1576",
+      "band": "b",
+      "chunk": 15
+    },
+    {
+      "column": "1576",
+      "band": "c",
+      "chunk": 15
+    },
+    {
+      "column": "1576",
+      "band": "d",
+      "chunk": 15
+    },
+    {
+      "column": "1577",
+      "band": "a",
+      "chunk": 15
+    },
+    {
+      "column": "1580",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "1580",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "1580",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "1580",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "1580",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "1580",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "1580",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "1580",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "1581",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "1581",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "1581",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "1581",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "1584",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "1584",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "1584",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "1584",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "1585",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "1585",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "1585",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "1585",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "1588",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "1589",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "1589",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "1589",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "1589",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "1589",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "1589",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "1592",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "1592",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "1592",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "1592",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "1593",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "1593",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "1593",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "1593",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "1596",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "1596",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "1596",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "1596",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "1597",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "1597",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "1600",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "1600",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "1600",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "1600",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "1600",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "1600",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "1601",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "1601",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "1601",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "1601",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "1604",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "1604",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "1604",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "1604",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "1605",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "1605",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "1605",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "1605",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "1608",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "1608",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "1608",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "1609",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "1609",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "1609",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "1609",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "1609",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "1612",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "1612",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "1612",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "1612",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "1613",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "1613",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "1613",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "1613",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "1616",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "1616",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "1616",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "1616",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "1617",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "1617",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "1617",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "1617",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "1620",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "1620",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "1620",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "1620",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "1621",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "1621",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "1621",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "1621",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "1624",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "1624",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "1624",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "1624",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "1625",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "1625",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "1625",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "1628",
+      "band": "d",
+      "chunk": 21
+    },
+    {
+      "column": "1628",
+      "band": "a",
+      "chunk": 21
+    },
+    {
+      "column": "1628",
+      "band": "b",
+      "chunk": 21
+    },
+    {
+      "column": "1628",
+      "band": "c",
+      "chunk": 21
+    },
+    {
+      "column": "1628",
+      "band": "d",
+      "chunk": 21
+    },
+    {
+      "column": "1629",
+      "band": "a",
+      "chunk": 21
+    },
+    {
+      "column": "1629",
+      "band": "b",
+      "chunk": 21
+    },
+    {
+      "column": "1629",
+      "band": "c",
+      "chunk": 21
+    },
+    {
+      "column": "1629",
+      "band": "d",
+      "chunk": 21
+    },
+    {
+      "column": "1632",
+      "band": "a",
+      "chunk": 21
+    },
+    {
+      "column": "1632",
+      "band": "b",
+      "chunk": 21
+    },
+    {
+      "column": "1632",
+      "band": "c",
+      "chunk": 21
+    },
+    {
+      "column": "1632",
+      "band": "d",
+      "chunk": 21
+    },
+    {
+      "column": "1633",
+      "band": "a",
+      "chunk": 21
+    },
+    {
+      "column": "1633",
+      "band": "b",
+      "chunk": 21
+    },
+    {
+      "column": "1633",
+      "band": "c",
+      "chunk": 21
+    },
+    {
+      "column": "1633",
+      "band": "d",
+      "chunk": 21
+    },
+    {
+      "column": "1636",
+      "band": "a",
+      "chunk": 21
+    },
+    {
+      "column": "1636",
+      "band": "b",
+      "chunk": 21
+    },
+    {
+      "column": "1636",
+      "band": "c",
+      "chunk": 21
+    },
+    {
+      "column": "1636",
+      "band": "d",
+      "chunk": 21
+    },
+    {
+      "column": "1637",
+      "band": "a",
+      "chunk": 22
+    },
+    {
+      "column": "1637",
+      "band": "b",
+      "chunk": 22
+    },
+    {
+      "column": "1637",
+      "band": "c",
+      "chunk": 22
+    },
+    {
+      "column": "1637",
+      "band": "d",
+      "chunk": 22
+    },
+    {
+      "column": "1640",
+      "band": "a",
+      "chunk": 22
+    },
+    {
+      "column": "1640",
+      "band": "b",
+      "chunk": 22
+    },
+    {
+      "column": "1640",
+      "band": "c",
+      "chunk": 22
+    },
+    {
+      "column": "1640",
+      "band": "d",
+      "chunk": 22
+    },
+    {
+      "column": "1641",
+      "band": "a",
+      "chunk": 22
+    },
+    {
+      "column": "1641",
+      "band": "b",
+      "chunk": 22
+    },
+    {
+      "column": "1641",
+      "band": "c",
+      "chunk": 22
+    },
+    {
+      "column": "1641",
+      "band": "d",
+      "chunk": 22
+    },
+    {
+      "column": "1644",
+      "band": "a",
+      "chunk": 22
+    },
+    {
+      "column": "1644",
+      "band": "b",
+      "chunk": 22
+    },
+    {
+      "column": "1644",
+      "band": "c",
+      "chunk": 22
+    },
+    {
+      "column": "1644",
+      "band": "d",
+      "chunk": 22
+    },
+    {
+      "column": "1645",
+      "band": "a",
+      "chunk": 22
+    },
+    {
+      "column": "1645",
+      "band": "b",
+      "chunk": 22
+    },
+    {
+      "column": "1648",
+      "band": "c",
+      "chunk": 23
+    },
+    {
+      "column": "1648",
+      "band": "d",
+      "chunk": 23
+    },
+    {
+      "column": "1648",
+      "band": "a",
+      "chunk": 23
+    },
+    {
+      "column": "1648",
+      "band": "b",
+      "chunk": 23
+    },
+    {
+      "column": "1648",
+      "band": "c",
+      "chunk": 23
+    },
+    {
+      "column": "1648",
+      "band": "d",
+      "chunk": 23
+    },
+    {
+      "column": "1649",
+      "band": "a",
+      "chunk": 23
+    },
+    {
+      "column": "1649",
+      "band": "b",
+      "chunk": 23
+    },
+    {
+      "column": "1649",
+      "band": "c",
+      "chunk": 23
+    },
+    {
+      "column": "1649",
+      "band": "d",
+      "chunk": 23
+    },
+    {
+      "column": "1652",
+      "band": "a",
+      "chunk": 23
+    },
+    {
+      "column": "1652",
+      "band": "b",
+      "chunk": 23
+    },
+    {
+      "column": "1652",
+      "band": "c",
+      "chunk": 23
+    },
+    {
+      "column": "1653",
+      "band": "a",
+      "chunk": 23
+    },
+    {
+      "column": "1653",
+      "band": "b",
+      "chunk": 23
+    },
+    {
+      "column": "1653",
+      "band": "c",
+      "chunk": 23
+    },
+    {
+      "column": "1653",
+      "band": "d",
+      "chunk": 23
+    },
+    {
+      "column": "1656",
+      "band": "a",
+      "chunk": 23
+    },
+    {
+      "column": "1656",
+      "band": "b",
+      "chunk": 23
+    },
+    {
+      "column": "1656",
+      "band": "c",
+      "chunk": 23
+    },
+    {
+      "column": "1657",
+      "band": "d",
+      "chunk": 24
+    },
+    {
+      "column": "1657",
+      "band": "a",
+      "chunk": 24
+    },
+    {
+      "column": "1657",
+      "band": "b",
+      "chunk": 24
+    },
+    {
+      "column": "1657",
+      "band": "c",
+      "chunk": 24
+    },
+    {
+      "column": "1657",
+      "band": "d",
+      "chunk": 24
+    },
+    {
+      "column": "1660",
+      "band": "a",
+      "chunk": 24
+    },
+    {
+      "column": "1660",
+      "band": "b",
+      "chunk": 24
+    },
+    {
+      "column": "1660",
+      "band": "c",
+      "chunk": 24
+    },
+    {
+      "column": "1660",
+      "band": "d",
+      "chunk": 24
+    },
+    {
+      "column": "1661",
+      "band": "a",
+      "chunk": 24
+    },
+    {
+      "column": "1661",
+      "band": "b",
+      "chunk": 24
+    },
+    {
+      "column": "1661",
+      "band": "c",
+      "chunk": 24
+    },
+    {
+      "column": "1661",
+      "band": "d",
+      "chunk": 24
+    },
+    {
+      "column": "1664",
+      "band": "a",
+      "chunk": 24
+    },
+    {
+      "column": "1664",
+      "band": "b",
+      "chunk": 24
+    },
+    {
+      "column": "1664",
+      "band": "c",
+      "chunk": 24
+    },
+    {
+      "column": "1664",
+      "band": "d",
+      "chunk": 24
+    },
+    {
+      "column": "1665",
+      "band": "a",
+      "chunk": 24
+    },
+    {
+      "column": "1668",
+      "band": "b",
+      "chunk": 25
+    },
+    {
+      "column": "1668",
+      "band": "c",
+      "chunk": 25
+    },
+    {
+      "column": "1668",
+      "band": "d",
+      "chunk": 25
+    },
+    {
+      "column": "1668",
+      "band": "a",
+      "chunk": 25
+    },
+    {
+      "column": "1668",
+      "band": "b",
+      "chunk": 25
+    },
+    {
+      "column": "1668",
+      "band": "c",
+      "chunk": 25
+    },
+    {
+      "column": "1668",
+      "band": "d",
+      "chunk": 25
+    },
+    {
+      "column": "1669",
+      "band": "a",
+      "chunk": 25
+    },
+    {
+      "column": "1669",
+      "band": "b",
+      "chunk": 25
+    },
+    {
+      "column": "1669",
+      "band": "c",
+      "chunk": 25
+    },
+    {
+      "column": "1669",
+      "band": "d",
+      "chunk": 25
+    },
+    {
+      "column": "1672",
+      "band": "a",
+      "chunk": 25
+    },
+    {
+      "column": "1672",
+      "band": "b",
+      "chunk": 25
+    },
+    {
+      "column": "1672",
+      "band": "c",
+      "chunk": 25
+    },
+    {
+      "column": "1672",
+      "band": "d",
+      "chunk": 25
+    },
+    {
+      "column": "1673",
+      "band": "a",
+      "chunk": 25
+    },
+    {
+      "column": "1676",
+      "band": "b",
+      "chunk": 26
+    },
+    {
+      "column": "1676",
+      "band": "c",
+      "chunk": 26
+    },
+    {
+      "column": "1676",
+      "band": "d",
+      "chunk": 26
+    },
+    {
+      "column": "1676",
+      "band": "a",
+      "chunk": 26
+    },
+    {
+      "column": "1676",
+      "band": "b",
+      "chunk": 26
+    },
+    {
+      "column": "1676",
+      "band": "c",
+      "chunk": 26
+    },
+    {
+      "column": "1676",
+      "band": "d",
+      "chunk": 26
+    },
+    {
+      "column": "1677",
+      "band": "a",
+      "chunk": 26
+    },
+    {
+      "column": "1677",
+      "band": "b",
+      "chunk": 26
+    },
+    {
+      "column": "1677",
+      "band": "c",
+      "chunk": 26
+    },
+    {
+      "column": "1677",
+      "band": "d",
+      "chunk": 26
+    },
+    {
+      "column": "1680",
+      "band": "a",
+      "chunk": 26
+    },
+    {
+      "column": "1680",
+      "band": "b",
+      "chunk": 26
+    },
+    {
+      "column": "1680",
+      "band": "c",
+      "chunk": 26
+    },
+    {
+      "column": "1680",
+      "band": "d",
+      "chunk": 26
+    },
+    {
+      "column": "1681",
+      "band": "a",
+      "chunk": 27
+    },
+    {
+      "column": "1681",
+      "band": "b",
+      "chunk": 27
+    },
+    {
+      "column": "1681",
+      "band": "c",
+      "chunk": 27
+    },
+    {
+      "column": "1684",
+      "band": "a",
+      "chunk": 27
+    },
+    {
+      "column": "1684",
+      "band": "b",
+      "chunk": 27
+    },
+    {
+      "column": "1684",
+      "band": "c",
+      "chunk": 27
+    },
+    {
+      "column": "1684",
+      "band": "d",
+      "chunk": 27
+    },
+    {
+      "column": "1685",
+      "band": "a",
+      "chunk": 27
+    },
+    {
+      "column": "1685",
+      "band": "b",
+      "chunk": 27
+    },
+    {
+      "column": "1685",
+      "band": "c",
+      "chunk": 27
+    },
+    {
+      "column": "1685",
+      "band": "d",
+      "chunk": 27
+    },
+    {
+      "column": "1688",
+      "band": "a",
+      "chunk": 27
+    },
+    {
+      "column": "1688",
+      "band": "b",
+      "chunk": 27
+    },
+    {
+      "column": "1689",
+      "band": "c",
+      "chunk": 28
+    },
+    {
+      "column": "1689",
+      "band": "d",
+      "chunk": 28
+    },
+    {
+      "column": "1689",
+      "band": "a",
+      "chunk": 28
+    },
+    {
+      "column": "1689",
+      "band": "b",
+      "chunk": 28
+    },
+    {
+      "column": "1689",
+      "band": "c",
+      "chunk": 28
+    },
+    {
+      "column": "1689",
+      "band": "d",
+      "chunk": 28
+    },
+    {
+      "column": "1692",
+      "band": "a",
+      "chunk": 28
+    },
+    {
+      "column": "1692",
+      "band": "b",
+      "chunk": 28
+    },
+    {
+      "column": "1692",
+      "band": "c",
+      "chunk": 28
+    },
+    {
+      "column": "1692",
+      "band": "d",
+      "chunk": 28
+    },
+    {
+      "column": "1693",
+      "band": "a",
+      "chunk": 28
+    },
+    {
+      "column": "1693",
+      "band": "b",
+      "chunk": 28
+    },
+    {
+      "column": "1693",
+      "band": "c",
+      "chunk": 28
+    },
+    {
+      "column": "1693",
+      "band": "d",
+      "chunk": 28
+    },
+    {
+      "column": "1696",
+      "band": "a",
+      "chunk": 28
+    },
+    {
+      "column": "1696",
+      "band": "b",
+      "chunk": 28
+    },
+    {
+      "column": "1696",
+      "band": "c",
+      "chunk": 28
+    },
+    {
+      "column": "1696",
+      "band": "d",
+      "chunk": 28
+    },
+    {
+      "column": "1697",
+      "band": "a",
+      "chunk": 28
+    },
+    {
+      "column": "1700",
+      "band": "b",
+      "chunk": 29
+    },
+    {
+      "column": "1700",
+      "band": "c",
+      "chunk": 29
+    },
+    {
+      "column": "1700",
+      "band": "d",
+      "chunk": 29
+    },
+    {
+      "column": "1700",
+      "band": "a",
+      "chunk": 29
+    },
+    {
+      "column": "1700",
+      "band": "b",
+      "chunk": 29
+    },
+    {
+      "column": "1700",
+      "band": "c",
+      "chunk": 29
+    },
+    {
+      "column": "1700",
+      "band": "d",
+      "chunk": 29
+    },
+    {
+      "column": "1701",
+      "band": "a",
+      "chunk": 29
+    },
+    {
+      "column": "1701",
+      "band": "b",
+      "chunk": 29
+    },
+    {
+      "column": "1701",
+      "band": "c",
+      "chunk": 29
+    },
+    {
+      "column": "1701",
+      "band": "d",
+      "chunk": 29
+    },
+    {
+      "column": "1704",
+      "band": "a",
+      "chunk": 29
+    },
+    {
+      "column": "1704",
+      "band": "b",
+      "chunk": 29
+    },
+    {
+      "column": "1704",
+      "band": "c",
+      "chunk": 29
+    },
+    {
+      "column": "1704",
+      "band": "d",
+      "chunk": 29
+    },
+    {
+      "column": "1705",
+      "band": "a",
+      "chunk": 29
+    },
+    {
+      "column": "1705",
+      "band": "b",
+      "chunk": 29
+    },
+    {
+      "column": "1708",
+      "band": "c",
+      "chunk": 30
+    },
+    {
+      "column": "1708",
+      "band": "d",
+      "chunk": 30
+    },
+    {
+      "column": "1708",
+      "band": "a",
+      "chunk": 30
+    },
+    {
+      "column": "1708",
+      "band": "b",
+      "chunk": 30
+    },
+    {
+      "column": "1708",
+      "band": "c",
+      "chunk": 30
+    },
+    {
+      "column": "1708",
+      "band": "d",
+      "chunk": 30
+    },
+    {
+      "column": "1709",
+      "band": "a",
+      "chunk": 30
+    },
+    {
+      "column": "1709",
+      "band": "b",
+      "chunk": 30
+    },
+    {
+      "column": "1709",
+      "band": "c",
+      "chunk": 30
+    },
+    {
+      "column": "1709",
+      "band": "d",
+      "chunk": 30
+    },
+    {
+      "column": "1712",
+      "band": "a",
+      "chunk": 30
+    },
+    {
+      "column": "1712",
+      "band": "b",
+      "chunk": 30
+    },
+    {
+      "column": "1712",
+      "band": "c",
+      "chunk": 30
+    },
+    {
+      "column": "1712",
+      "band": "d",
+      "chunk": 30
+    },
+    {
+      "column": "1713",
+      "band": "a",
+      "chunk": 30
+    },
+    {
+      "column": "1713",
+      "band": "b",
+      "chunk": 30
+    },
+    {
+      "column": "1713",
+      "band": "c",
+      "chunk": 30
+    },
+    {
+      "column": "1713",
+      "band": "d",
+      "chunk": 30
+    },
+    {
+      "column": "1716",
+      "band": "a",
+      "chunk": 30
+    },
+    {
+      "column": "1716",
+      "band": "b",
+      "chunk": 30
+    },
+    {
+      "column": "1716",
+      "band": "c",
+      "chunk": 30
+    },
+    {
+      "column": "1716",
+      "band": "d",
+      "chunk": 30
+    },
+    {
+      "column": "1717",
+      "band": "a",
+      "chunk": 31
+    },
+    {
+      "column": "1717",
+      "band": "b",
+      "chunk": 31
+    },
+    {
+      "column": "1717",
+      "band": "c",
+      "chunk": 31
+    },
+    {
+      "column": "1717",
+      "band": "d",
+      "chunk": 31
+    },
+    {
+      "column": "1720",
+      "band": "a",
+      "chunk": 31
+    },
+    {
+      "column": "1720",
+      "band": "b",
+      "chunk": 31
+    },
+    {
+      "column": "1720",
+      "band": "c",
+      "chunk": 31
+    },
+    {
+      "column": "1720",
+      "band": "d",
+      "chunk": 31
+    },
+    {
+      "column": "1721",
+      "band": "a",
+      "chunk": 31
+    },
+    {
+      "column": "1721",
+      "band": "b",
+      "chunk": 31
+    },
+    {
+      "column": "1721",
+      "band": "c",
+      "chunk": 31
+    },
+    {
+      "column": "1721",
+      "band": "d",
+      "chunk": 31
+    },
+    {
+      "column": "1724",
+      "band": "a",
+      "chunk": 31
+    },
+    {
+      "column": "1724",
+      "band": "b",
+      "chunk": 31
+    },
+    {
+      "column": "1724",
+      "band": "c",
+      "chunk": 31
+    },
+    {
+      "column": "1724",
+      "band": "d",
+      "chunk": 31
+    },
+    {
+      "column": "1725",
+      "band": "a",
+      "chunk": 31
+    },
+    {
+      "column": "1725",
+      "band": "b",
+      "chunk": 31
+    },
+    {
+      "column": "1728",
+      "band": "c",
+      "chunk": 32
+    },
+    {
+      "column": "1728",
+      "band": "d",
+      "chunk": 32
+    },
+    {
+      "column": "1728",
+      "band": "a",
+      "chunk": 32
+    },
+    {
+      "column": "1728",
+      "band": "b",
+      "chunk": 32
+    },
+    {
+      "column": "1728",
+      "band": "c",
+      "chunk": 32
+    },
+    {
+      "column": "1728",
+      "band": "d",
+      "chunk": 32
+    },
+    {
+      "column": "1729",
+      "band": "a",
+      "chunk": 32
+    },
+    {
+      "column": "1729",
+      "band": "b",
+      "chunk": 32
+    },
+    {
+      "column": "1729",
+      "band": "c",
+      "chunk": 32
+    },
+    {
+      "column": "1729",
+      "band": "d",
+      "chunk": 32
+    },
+    {
+      "column": "1732",
+      "band": "a",
+      "chunk": 32
+    },
+    {
+      "column": "1732",
+      "band": "b",
+      "chunk": 32
+    },
+    {
+      "column": "1732",
+      "band": "c",
+      "chunk": 32
+    },
+    {
+      "column": "1732",
+      "band": "d",
+      "chunk": 32
+    },
+    {
+      "column": "1733",
+      "band": "a",
+      "chunk": 32
+    },
+    {
+      "column": "1733",
+      "band": "b",
+      "chunk": 32
+    },
+    {
+      "column": "1733",
+      "band": "c",
+      "chunk": 32
+    },
+    {
+      "column": "1733",
+      "band": "d",
+      "chunk": 32
+    },
+    {
+      "column": "1736",
+      "band": "a",
+      "chunk": 32
+    },
+    {
+      "column": "1737",
+      "band": "b",
+      "chunk": 33
+    },
+    {
+      "column": "1737",
+      "band": "c",
+      "chunk": 33
+    },
+    {
+      "column": "1737",
+      "band": "d",
+      "chunk": 33
+    },
+    {
+      "column": "1737",
+      "band": "a",
+      "chunk": 33
+    },
+    {
+      "column": "1737",
+      "band": "b",
+      "chunk": 33
+    },
+    {
+      "column": "1737",
+      "band": "c",
+      "chunk": 33
+    },
+    {
+      "column": "1737",
+      "band": "d",
+      "chunk": 33
+    },
+    {
+      "column": "1740",
+      "band": "a",
+      "chunk": 33
+    },
+    {
+      "column": "1740",
+      "band": "b",
+      "chunk": 33
+    },
+    {
+      "column": "1740",
+      "band": "c",
+      "chunk": 33
+    },
+    {
+      "column": "1740",
+      "band": "d",
+      "chunk": 33
+    },
+    {
+      "column": "1741",
+      "band": "a",
+      "chunk": 33
+    },
+    {
+      "column": "1741",
+      "band": "b",
+      "chunk": 33
+    },
+    {
+      "column": "1741",
+      "band": "c",
+      "chunk": 33
+    },
+    {
+      "column": "1741",
+      "band": "d",
+      "chunk": 33
+    },
+    {
+      "column": "1744",
+      "band": "a",
+      "chunk": 33
+    },
+    {
+      "column": "1744",
+      "band": "b",
+      "chunk": 33
+    },
+    {
+      "column": "1744",
+      "band": "c",
+      "chunk": 33
+    },
+    {
+      "column": "1745",
+      "band": "a",
+      "chunk": 34
+    },
+    {
+      "column": "1745",
+      "band": "b",
+      "chunk": 34
+    },
+    {
+      "column": "1745",
+      "band": "c",
+      "chunk": 34
+    },
+    {
+      "column": "1745",
+      "band": "d",
+      "chunk": 34
+    },
+    {
+      "column": "1748",
+      "band": "a",
+      "chunk": 34
+    },
+    {
+      "column": "1748",
+      "band": "c",
+      "chunk": 34
+    },
+    {
+      "column": "1748",
+      "band": "d",
+      "chunk": 34
+    },
+    {
+      "column": "1749",
+      "band": "a",
+      "chunk": 34
+    },
+    {
+      "column": "1749",
+      "band": "b",
+      "chunk": 34
+    },
+    {
+      "column": "1749",
+      "band": "c",
+      "chunk": 34
+    },
+    {
+      "column": "1749",
+      "band": "d",
+      "chunk": 34
+    },
+    {
+      "column": "1752",
+      "band": "a",
+      "chunk": 34
+    },
+    {
+      "column": "1752",
+      "band": "b",
+      "chunk": 34
+    },
+    {
+      "column": "1752",
+      "band": "c",
+      "chunk": 34
+    },
+    {
+      "column": "1752",
+      "band": "d",
+      "chunk": 34
+    },
+    {
+      "column": "1753",
+      "band": "a",
+      "chunk": 34
+    },
+    {
+      "column": "1753",
+      "band": "b",
+      "chunk": 34
+    },
+    {
+      "column": "1753",
+      "band": "c",
+      "chunk": 34
+    },
+    {
+      "column": "1753",
+      "band": "d",
+      "chunk": 34
+    },
+    {
+      "column": "1756",
+      "band": "a",
+      "chunk": 34
+    },
+    {
+      "column": "1757",
+      "band": "b",
+      "chunk": 35
+    },
+    {
+      "column": "1757",
+      "band": "c",
+      "chunk": 35
+    },
+    {
+      "column": "1757",
+      "band": "d",
+      "chunk": 35
+    },
+    {
+      "column": "1757",
+      "band": "a",
+      "chunk": 35
+    },
+    {
+      "column": "1757",
+      "band": "b",
+      "chunk": 35
+    },
+    {
+      "column": "1757",
+      "band": "c",
+      "chunk": 35
+    },
+    {
+      "column": "1757",
+      "band": "d",
+      "chunk": 35
+    },
+    {
+      "column": "1760",
+      "band": "a",
+      "chunk": 35
+    },
+    {
+      "column": "1760",
+      "band": "b",
+      "chunk": 35
+    },
+    {
+      "column": "1760",
+      "band": "c",
+      "chunk": 35
+    },
+    {
+      "column": "1760",
+      "band": "d",
+      "chunk": 35
+    },
+    {
+      "column": "1761",
+      "band": "a",
+      "chunk": 35
+    },
+    {
+      "column": "1761",
+      "band": "b",
+      "chunk": 35
+    },
+    {
+      "column": "1761",
+      "band": "c",
+      "chunk": 35
+    },
+    {
+      "column": "1761",
+      "band": "d",
+      "chunk": 35
+    },
+    {
+      "column": "1764",
+      "band": "a",
+      "chunk": 35
+    },
+    {
+      "column": "1764",
+      "band": "b",
+      "chunk": 35
+    },
+    {
+      "column": "1764",
+      "band": "c",
+      "chunk": 35
+    },
+    {
+      "column": "1764",
+      "band": "d",
+      "chunk": 35
+    },
+    {
+      "column": "1765",
+      "band": "a",
+      "chunk": 35
+    },
+    {
+      "column": "1768",
+      "band": "b",
+      "chunk": 36
+    },
+    {
+      "column": "1768",
+      "band": "c",
+      "chunk": 36
+    },
+    {
+      "column": "1768",
+      "band": "d",
+      "chunk": 36
+    },
+    {
+      "column": "1768",
+      "band": "a",
+      "chunk": 36
+    },
+    {
+      "column": "1768",
+      "band": "b",
+      "chunk": 36
+    },
+    {
+      "column": "1768",
+      "band": "c",
+      "chunk": 36
+    },
+    {
+      "column": "1768",
+      "band": "d",
+      "chunk": 36
+    },
+    {
+      "column": "1769",
+      "band": "a",
+      "chunk": 36
+    },
+    {
+      "column": "1769",
+      "band": "b",
+      "chunk": 36
+    },
+    {
+      "column": "1769",
+      "band": "c",
+      "chunk": 36
+    },
+    {
+      "column": "1769",
+      "band": "d",
+      "chunk": 36
+    },
+    {
+      "column": "1772",
+      "band": "a",
+      "chunk": 36
+    },
+    {
+      "column": "1772",
+      "band": "b",
+      "chunk": 36
+    },
+    {
+      "column": "1772",
+      "band": "c",
+      "chunk": 36
+    },
+    {
+      "column": "1772",
+      "band": "d",
+      "chunk": 36
+    },
+    {
+      "column": "1773",
+      "band": "a",
+      "chunk": 36
+    },
+    {
+      "column": "1773",
+      "band": "b",
+      "chunk": 36
+    },
+    {
+      "column": "1776",
+      "band": "c",
+      "chunk": 37
+    },
+    {
+      "column": "1776",
+      "band": "d",
+      "chunk": 37
+    },
+    {
+      "column": "1776",
+      "band": "a",
+      "chunk": 37
+    },
+    {
+      "column": "1776",
+      "band": "b",
+      "chunk": 37
+    },
+    {
+      "column": "1776",
+      "band": "c",
+      "chunk": 37
+    },
+    {
+      "column": "1776",
+      "band": "d",
+      "chunk": 37
+    },
+    {
+      "column": "1777",
+      "band": "a",
+      "chunk": 37
+    },
+    {
+      "column": "1777",
+      "band": "b",
+      "chunk": 37
+    },
+    {
+      "column": "1777",
+      "band": "c",
+      "chunk": 37
+    },
+    {
+      "column": "1777",
+      "band": "d",
+      "chunk": 37
+    },
+    {
+      "column": "1780",
+      "band": "a",
+      "chunk": 37
+    },
+    {
+      "column": "1780",
+      "band": "b",
+      "chunk": 37
+    },
+    {
+      "column": "1780",
+      "band": "c",
+      "chunk": 37
+    },
+    {
+      "column": "1781",
+      "band": "a",
+      "chunk": 38
+    },
+    {
+      "column": "1781",
+      "band": "b",
+      "chunk": 38
+    },
+    {
+      "column": "1781",
+      "band": "c",
+      "chunk": 38
+    },
+    {
+      "column": "1781",
+      "band": "d",
+      "chunk": 38
+    },
+    {
+      "column": "1784",
+      "band": "a",
+      "chunk": 38
+    },
+    {
+      "column": "1784",
+      "band": "b",
+      "chunk": 38
+    },
+    {
+      "column": "1784",
+      "band": "c",
+      "chunk": 38
+    },
+    {
+      "column": "1784",
+      "band": "d",
+      "chunk": 38
+    },
+    {
+      "column": "1785",
+      "band": "a",
+      "chunk": 38
+    },
+    {
+      "column": "1785",
+      "band": "b",
+      "chunk": 38
+    },
+    {
+      "column": "1785",
+      "band": "c",
+      "chunk": 38
+    },
+    {
+      "column": "1785",
+      "band": "d",
+      "chunk": 38
+    },
+    {
+      "column": "1788",
+      "band": "a",
+      "chunk": 38
+    },
+    {
+      "column": "1788",
+      "band": "b",
+      "chunk": 38
+    },
+    {
+      "column": "1788",
+      "band": "c",
+      "chunk": 38
+    },
+    {
+      "column": "1788",
+      "band": "d",
+      "chunk": 38
+    },
+    {
+      "column": "1789",
+      "band": "a",
+      "chunk": 38
+    },
+    {
+      "column": "1789",
+      "band": "b",
+      "chunk": 38
+    },
+    {
+      "column": "1789",
+      "band": "c",
+      "chunk": 38
+    },
+    {
+      "column": "1789",
+      "band": "d",
+      "chunk": 38
+    },
+    {
+      "column": "1792",
+      "band": "a",
+      "chunk": 38
+    },
+    {
+      "column": "1793",
+      "band": "b",
+      "chunk": 39
+    },
+    {
+      "column": "1793",
+      "band": "c",
+      "chunk": 39
+    },
+    {
+      "column": "1793",
+      "band": "d",
+      "chunk": 39
+    },
+    {
+      "column": "1793",
+      "band": "a",
+      "chunk": 39
+    },
+    {
+      "column": "1793",
+      "band": "b",
+      "chunk": 39
+    },
+    {
+      "column": "1793",
+      "band": "c",
+      "chunk": 39
+    },
+    {
+      "column": "1793",
+      "band": "d",
+      "chunk": 39
+    },
+    {
+      "column": "1796",
+      "band": "a",
+      "chunk": 39
+    },
+    {
+      "column": "1796",
+      "band": "b",
+      "chunk": 39
+    },
+    {
+      "column": "1796",
+      "band": "c",
+      "chunk": 39
+    },
+    {
+      "column": "1796",
+      "band": "d",
+      "chunk": 39
+    },
+    {
+      "column": "1797",
+      "band": "a",
+      "chunk": 39
+    },
+    {
+      "column": "1797",
+      "band": "b",
+      "chunk": 39
+    },
+    {
+      "column": "1797",
+      "band": "c",
+      "chunk": 39
+    },
+    {
+      "column": "1797",
+      "band": "d",
+      "chunk": 39
+    },
+    {
+      "column": "1800",
+      "band": "a",
+      "chunk": 39
+    },
+    {
+      "column": "1800",
+      "band": "b",
+      "chunk": 39
+    },
+    {
+      "column": "1800",
+      "band": "c",
+      "chunk": 39
+    },
+    {
+      "column": "1800",
+      "band": "d",
+      "chunk": 39
+    },
+    {
+      "column": "1801",
+      "band": "a",
+      "chunk": 40
+    },
+    {
+      "column": "1801",
+      "band": "b",
+      "chunk": 40
+    },
+    {
+      "column": "1801",
+      "band": "c",
+      "chunk": 40
+    },
+    {
+      "column": "1804",
+      "band": "a",
+      "chunk": 40
+    },
+    {
+      "column": "1804",
+      "band": "b",
+      "chunk": 40
+    },
+    {
+      "column": "1804",
+      "band": "c",
+      "chunk": 40
+    },
+    {
+      "column": "1804",
+      "band": "d",
+      "chunk": 40
+    },
+    {
+      "column": "1805",
+      "band": "a",
+      "chunk": 40
+    },
+    {
+      "column": "1805",
+      "band": "b",
+      "chunk": 40
+    },
+    {
+      "column": "1805",
+      "band": "c",
+      "chunk": 40
+    },
+    {
+      "column": "1805",
+      "band": "d",
+      "chunk": 40
+    },
+    {
+      "column": "1808",
+      "band": "a",
+      "chunk": 40
+    },
+    {
+      "column": "1808",
+      "band": "b",
+      "chunk": 40
+    },
+    {
+      "column": "1808",
+      "band": "c",
+      "chunk": 40
+    },
+    {
+      "column": "1808",
+      "band": "d",
+      "chunk": 40
+    },
+    {
+      "column": "1809",
+      "band": "a",
+      "chunk": 40
+    },
+    {
+      "column": "1809",
+      "band": "b",
+      "chunk": 40
+    },
+    {
+      "column": "1809",
+      "band": "c",
+      "chunk": 40
+    },
+    {
+      "column": "1809",
+      "band": "d",
+      "chunk": 40
+    },
+    {
+      "column": "1812",
+      "band": "a",
+      "chunk": 40
+    },
+    {
+      "column": "1813",
+      "band": "b",
+      "chunk": 41
+    },
+    {
+      "column": "1813",
+      "band": "c",
+      "chunk": 41
+    },
+    {
+      "column": "1813",
+      "band": "d",
+      "chunk": 41
+    },
+    {
+      "column": "1813",
+      "band": "a",
+      "chunk": 41
+    },
+    {
+      "column": "1813",
+      "band": "b",
+      "chunk": 41
+    },
+    {
+      "column": "1813",
+      "band": "c",
+      "chunk": 41
+    },
+    {
+      "column": "1813",
+      "band": "d",
+      "chunk": 41
+    },
+    {
+      "column": "1816",
+      "band": "a",
+      "chunk": 41
+    },
+    {
+      "column": "1816",
+      "band": "b",
+      "chunk": 41
+    },
+    {
+      "column": "1816",
+      "band": "c",
+      "chunk": 41
+    },
+    {
+      "column": "1816",
+      "band": "d",
+      "chunk": 41
+    },
+    {
+      "column": "1817",
+      "band": "a",
+      "chunk": 41
+    },
+    {
+      "column": "1817",
+      "band": "b",
+      "chunk": 41
+    },
+    {
+      "column": "1817",
+      "band": "c",
+      "chunk": 41
+    },
+    {
+      "column": "1817",
+      "band": "d",
+      "chunk": 41
+    },
+    {
+      "column": "1820",
+      "band": "a",
+      "chunk": 41
+    },
+    {
+      "column": "1820",
+      "band": "b",
+      "chunk": 41
+    },
+    {
+      "column": "1820",
+      "band": "c",
+      "chunk": 41
+    },
+    {
+      "column": "1821",
+      "band": "d",
+      "chunk": 42
+    },
+    {
+      "column": "1821",
+      "band": "a",
+      "chunk": 42
+    },
+    {
+      "column": "1821",
+      "band": "b",
+      "chunk": 42
+    },
+    {
+      "column": "1821",
+      "band": "c",
+      "chunk": 42
+    },
+    {
+      "column": "1821",
+      "band": "d",
+      "chunk": 42
+    },
+    {
+      "column": "1824",
+      "band": "a",
+      "chunk": 42
+    },
+    {
+      "column": "1824",
+      "band": "b",
+      "chunk": 42
+    },
+    {
+      "column": "1824",
+      "band": "c",
+      "chunk": 42
+    },
+    {
+      "column": "1824",
+      "band": "d",
+      "chunk": 42
+    },
+    {
+      "column": "1825",
+      "band": "a",
+      "chunk": 42
+    },
+    {
+      "column": "1825",
+      "band": "b",
+      "chunk": 42
+    },
+    {
+      "column": "1825",
+      "band": "c",
+      "chunk": 42
+    },
+    {
+      "column": "1825",
+      "band": "d",
+      "chunk": 42
+    },
+    {
+      "column": "1828",
+      "band": "a",
+      "chunk": 42
+    },
+    {
+      "column": "1828",
+      "band": "b",
+      "chunk": 42
+    },
+    {
+      "column": "1828",
+      "band": "c",
+      "chunk": 42
+    },
+    {
+      "column": "1828",
+      "band": "d",
+      "chunk": 42
+    },
+    {
+      "column": "1829",
+      "band": "a",
+      "chunk": 43
+    },
+    {
+      "column": "1829",
+      "band": "b",
+      "chunk": 43
+    },
+    {
+      "column": "1829",
+      "band": "c",
+      "chunk": 43
+    },
+    {
+      "column": "1829",
+      "band": "d",
+      "chunk": 43
+    },
+    {
+      "column": "1832",
+      "band": "a",
+      "chunk": 43
+    },
+    {
+      "column": "1832",
+      "band": "b",
+      "chunk": 43
+    },
+    {
+      "column": "1832",
+      "band": "c",
+      "chunk": 43
+    },
+    {
+      "column": "1832",
+      "band": "d",
+      "chunk": 43
+    },
+    {
+      "column": "1833",
+      "band": "a",
+      "chunk": 43
+    },
+    {
+      "column": "1833",
+      "band": "b",
+      "chunk": 43
+    },
+    {
+      "column": "1833",
+      "band": "c",
+      "chunk": 43
+    },
+    {
+      "column": "1833",
+      "band": "d",
+      "chunk": 43
+    },
+    {
+      "column": "1836",
+      "band": "a",
+      "chunk": 43
+    },
+    {
+      "column": "1836",
+      "band": "b",
+      "chunk": 43
+    },
+    {
+      "column": "1836",
+      "band": "c",
+      "chunk": 43
+    },
+    {
+      "column": "1836",
+      "band": "d",
+      "chunk": 43
+    },
+    {
+      "column": "1837",
+      "band": "a",
+      "chunk": 43
+    },
+    {
+      "column": "1837",
+      "band": "b",
+      "chunk": 43
+    },
+    {
+      "column": "1840",
+      "band": "c",
+      "chunk": 44
+    },
+    {
+      "column": "1840",
+      "band": "d",
+      "chunk": 44
+    },
+    {
+      "column": "1840",
+      "band": "a",
+      "chunk": 44
+    },
+    {
+      "column": "1840",
+      "band": "b",
+      "chunk": 44
+    },
+    {
+      "column": "1840",
+      "band": "c",
+      "chunk": 44
+    },
+    {
+      "column": "1840",
+      "band": "d",
+      "chunk": 44
+    },
+    {
+      "column": "1841",
+      "band": "a",
+      "chunk": 44
+    },
+    {
+      "column": "1841",
+      "band": "b",
+      "chunk": 44
+    },
+    {
+      "column": "1841",
+      "band": "c",
+      "chunk": 44
+    },
+    {
+      "column": "1841",
+      "band": "d",
+      "chunk": 44
+    },
+    {
+      "column": "1844",
+      "band": "a",
+      "chunk": 44
+    },
+    {
+      "column": "1844",
+      "band": "b",
+      "chunk": 44
+    },
+    {
+      "column": "1844",
+      "band": "c",
+      "chunk": 44
+    },
+    {
+      "column": "1844",
+      "band": "d",
+      "chunk": 44
+    },
+    {
+      "column": "1845",
+      "band": "a",
+      "chunk": 44
+    },
+    {
+      "column": "1845",
+      "band": "b",
+      "chunk": 44
+    },
+    {
+      "column": "1845",
+      "band": "c",
+      "chunk": 44
+    },
+    {
+      "column": "1845",
+      "band": "d",
+      "chunk": 44
+    },
+    {
+      "column": "1848",
+      "band": "a",
+      "chunk": 44
+    },
+    {
+      "column": "1848",
+      "band": "b",
+      "chunk": 44
+    },
+    {
+      "column": "1848",
+      "band": "c",
+      "chunk": 44
+    },
+    {
+      "column": "1848",
+      "band": "d",
+      "chunk": 44
+    },
+    {
+      "column": "1849",
+      "band": "a",
+      "chunk": 44
+    },
+    {
+      "column": "1849",
+      "band": "b",
+      "chunk": 44
+    },
+    {
+      "column": "1852",
+      "band": "c",
+      "chunk": 45
+    },
+    {
+      "column": "1852",
+      "band": "d",
+      "chunk": 45
+    },
+    {
+      "column": "1852",
+      "band": "a",
+      "chunk": 45
+    },
+    {
+      "column": "1852",
+      "band": "b",
+      "chunk": 45
+    },
+    {
+      "column": "1852",
+      "band": "c",
+      "chunk": 45
+    },
+    {
+      "column": "1853",
+      "band": "a",
+      "chunk": 45
+    },
+    {
+      "column": "1853",
+      "band": "b",
+      "chunk": 45
+    },
+    {
+      "column": "1853",
+      "band": "c",
+      "chunk": 45
+    },
+    {
+      "column": "1853",
+      "band": "d",
+      "chunk": 45
+    },
+    {
+      "column": "1856",
+      "band": "a",
+      "chunk": 45
+    },
+    {
+      "column": "1856",
+      "band": "b",
+      "chunk": 45
+    },
+    {
+      "column": "1856",
+      "band": "c",
+      "chunk": 45
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 3131,
+    "file": "src/english/antiochus-pandectes/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

@@ -82,6 +82,9 @@ function sentenceRows(text, terminalRe) {
     // anchor's line (backing over the line's own ⟦q…⟧ marker), never at a "sentence end" — in verse every line begins with a capital, and a numeral
     // like "I." in a hymn's heading would pass for one, cutting Greek and English at different places.
     if (work.verse) { let at = m.index; const pre = text.slice(0, at).match(/(?:⟦q[^⟧]*⟧ ?)+$/); return pre ? at - pre[0].length : at; }
+    // work.paraCut (Pandect, 2026-12-27): an anchor that opens a paragraph cuts AT the paragraph, so that the "Amen." of the piece before is not
+    // carried over into the next column's row
+    if (work.paraCut) { const pre = text.slice(0, m.index).match(/\n\s*\n((?:⟦[psq][^⟧]*⟧ ?)*)$/); if (pre && m.index - pre[1].length > anchors[i - 1].index) return m.index - pre[1].length; }
     let last = m.index, mm;
     terminalRe.lastIndex = 0;
     while ((mm = terminalRe.exec(text.slice(0, m.index)))) {
@@ -91,6 +94,8 @@ function sentenceRows(text, terminalRe) {
     // a sentence that spans TWO anchors (Maximus Opuscula mo-015: Opusc. 12's last sentence runs over cols 0145-0146): the cut would
     // fall before the previous anchor and leave that column's row without its anchor; cut at the anchor itself instead
     for (const e of figEnds) if (e <= m.index && e > last) last = e;
+    // paraCut again: "24. ON WRATH" is one heading; its numeral's point is no sentence end, so the row begins at the heading
+    if (work.paraCut) { const p0 = text.lastIndexOf('\n\n', last) + 2, p1 = text.indexOf('\n\n', last); if (p1 > 0 && p1 < m.index && p0 > anchors[i - 1].index && text.slice(p0, p1).replace(/⟦[^⟧]*⟧|\[[^\]]*\]/g, '').trim().length < 120) last = p0; }
     if (i > 0 && last <= anchors[i - 1].index) last = m.index;
     // the anchor's own fallback position can sit inside a marker too — back the
     // cut out to the marker's start rather than through its middle
@@ -347,6 +352,19 @@ const colFirst = colDisp(manifest.colFirst), colLast = colDisp(manifest.colLast)
 const bio = bios[work.author];
 const datesDisp = bio?.dates ? ` <span style="font-style:normal">(${esc(bio.dates)})</span>` : '';
 let authorNode = esc(work.author), authorCard = '';
+// work.toc (Pandect, 2026-12-27): a closed list of the numbered pieces ("12. ON USURY"), each to the column it begins in; read from the English
+const small = t => { const x = t.toLowerCase(); return x.charAt(0).toUpperCase() + x.slice(1).replace(/\b(god|lord|christ|holy scripture|scripture)\b/g, w => w.replace(/(^|\s)\S/g, q => q.toUpperCase())); };
+const tocHtml = !work.toc ? '' : (() => {
+  const dir = path.join(ROOT, 'src/english', key); let col = ''; const li = [];
+  for (const f of fs.readdirSync(dir).filter(f => /^\d+\.md$/.test(f)).sort()) for (const l of fs.readFileSync(path.join(dir, f), 'utf8').split(/^---$/m).slice(2).join('---').split('\n')) {
+    const first = l.replace(/⟦[^⟧]*⟧/g, '').trim(); const own = first.match(/^\[(\d+)\]/);
+    const h = first.replace(/\[[^\]]*\]/g, '').replace(/\s+/g, ' ').trim().match(/^(\d+)\. ([A-Z][^a-z]*)$/) || (work.tocExtra ?? []).map(([re, t]) => new RegExp(re).test(first.replace(/\[[^\]]*\]/g, '').trim()) ? [0, '', t] : null).find(Boolean);
+    if (h) li.push([h[1], h[1] ? small(h[2]) : h[2], own ? own[1] : col]);
+    const cs = [...l.matchAll(/\[(\d{4})\]/g)]; if (cs.length) col = cs[cs.length - 1][1];
+  }
+  return `<details class="work-toc"><summary>${esc(work.toc)}</summary><ol>${li.map(([n, t, c]) => `<li><a href="#c${c}">${n ? `<span>${n}</span> ` : ''}${esc(t)}</a></li>`).join('')}</ol></details>
+<style>.work-toc{max-width:72rem;margin:.9rem auto 1.6rem;padding:0 2rem}.work-toc summary{cursor:pointer;font-size:1.05rem;color:var(--vert-texte,#1E3B2C)}.work-toc ol{list-style:none;padding:0;margin:1rem 0 0;columns:17rem;column-gap:2rem;font-size:.98rem;line-height:1.35}.work-toc li{break-inside:avoid;padding:.12rem 0}.work-toc a{text-decoration:none;color:inherit}.work-toc a:hover{text-decoration:underline}.work-toc li span{display:inline-block;min-width:2.1em;color:var(--dorure,#C3A343)}</style>`;
+})();
 if (bio?.bio || bio?.attributionFlag) {
   const dispName = bio.displayName ?? work.author;
   const latinLine = bio.latin && bio.latin !== dispName ? `\n  <p class="latin-name" lang="la">${esc(bio.latin)}</p>` : '';
@@ -425,7 +443,7 @@ ${nav('graeca')}
 <div class="work-head">
   <div class="vol-badge" aria-hidden="true">
     <span class="series-abbr">P·G</span>
-    <span class="label">${esc(work.titleEn.toUpperCase())}</span>
+    <span class="label">${esc((work.spineTitle ?? work.titleEn).toUpperCase())}</span>
     <span class="num">${vol}</span>
   </div>
   <div class="work-id">
@@ -437,7 +455,7 @@ ${nav('graeca')}
 </div>
 ${authorCard}
 
-<main class="columns">
+${tocHtml}<main class="columns">
 ${passages}
 </main>
 

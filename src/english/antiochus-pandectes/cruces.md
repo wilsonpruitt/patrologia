@@ -1,0 +1,3462 @@
+# Cruces — antiochus-pandectes
+
+Translators' notes (kt method, 2026-12-27), moved out of the running English. Each is keyed by chunk, column and band, and quotes the English words it follows. Plate verdicts: `translate/antiochus-pandectes/IMAGE-CHECK.tsv`. Glossary: `translate/antiochus-pandectes/GLOSSARY.md`. In the English, ⟨…⟩ marks words we supply where the printed sentence needs them (whether the plate lost them or Migne's text never had them); each has a note below.
+
+
+## Chunk 0001 (ap-001)
+
+- **1428C** · …and eighty concubines, and young women without number.» — S. Song 6:8. Migne prints 6:7, by the Latin numbering. Migne: "He looks to their dignity, not also to their number, which is enough for a likeness."
+- **1428C** · …canon of the Old and the New Testament; — T. τὰς ἐνδιαθέτους: the books that belong to the Testaments. A count of sixty books of the two Testaments was current in Antiochus's century.
+- **1428C** · …no right to speak openly, and are bastards. — T. ἀπαῤῥησιάστους: without παῤῥησία, the free person's right to speak in public, which the concubine and her children do not have.
+- **1429A** · …found the Shunammite, that she might warm him»; — S. 3 Kgdms 1:2-4 (1 Kgs 1:2-4), shortened. Migne gives verse 3 only.
+- **1429A** · …heavenly thoughts. And in his song he said: — T. Migne prints καὶ μελῳδῶν ἔπη, "and words of singers", which has no verb to bring in the quotation. The Latin has "singing, he said", that is, ἔφη, and I follow it. David is meant.
+- **1429A** · …in my meditation a fire shall be kindled.» — S. Ps 38:4 (LXX).
+- **1429A** · …men, and wine that is fragrant to virgins. — S. Zech 9:17. Not marked by Migne, who prints the words in italic. T. Migne has ὁδιάζων, which is no word; εὐωδιάζων, "fragrant", is the reading of the prophet and of the Latin.
+- **1429A** · …bread, the food that endures to eternal life; — S. John 6:27, with 6:32-35. Not marked by Migne.
+- **1429A** · …from the mixing bowl of the true vine. — S. John 15:1. Not marked by Migne.
+- **1429A** · …the just are chaste,» according to the Scripture. — S. Prov 15:26, given first in the words of the Greek Bible and then in another wording. Migne prints Prov. 15:29.
+- **1429B** · …up from the holy, glorious and Ever-virgin Mary: — T. The tunic is the flesh that Christ took. "Dispensation" is οἰκονομία, God's plan carried out in the incarnation. The tunic without seam (John 19:23) is in the background.
+- **1429B** · …Jeremiah and was spoiled in the river Euphrates, — S. Jer 13:1-7.
+- **1429B** · …and wiped the feet of his own disciples, — S. John 13:4-5. T. Migne has a full stop before "when he girded himself"; the sentence needs the clause here.
+- **1429B** · …old leaven, they might become a new lump, — S. 1 Cor 5:7.
+- **1429B** · …of men who bring good tidings of peace, — S. Isa 52:7; Rom 10:15. Not marked by Migne.
+- **1429B** · …and upon all the power of the enemy. — S. Luke 10:19.
+- **1429C** · …my sackcloth, and hast girded me with gladness.» — S. Ps 29:12 (LXX).
+- **1429C** · …when we search them we find eternal life, — S. John 5:39. Not marked by Migne.
+- **1432A** · …the ages of ages. Amen. 1. ON FAITH — T. The Greek heading is "First homily. On faith." The word λόγος, "homily", stands with the number over each piece.
+- **1432A** · …Lord working with us and confirming the word, — S. Mark 16:20. Not marked by Migne.
+- **1432A** · …a rewarder to those who seek him out.» — S. Heb 11:6.
+- **1432A** · …him out.» For faith shall stand for ever. — S. Sir 40:12. Not marked by Migne.
+- **1432A** · …ever. And, «The just shall live by faith.» — S. Heb 10:38, from Hab 2:4. Migne: "That is, by the faith that works through love" (cf. Gal 5:6).
+- **1432A** · …perfect believer is a stone of God's temple, — Migne: var. a, ναός, "is a stone, a temple of God". Ignatius, whom he follows here, has the genitive: "stones of the Father's temple". T. From here to "the commandments of Jesus Christ" he follows Ignatius of Antioch, *To the Ephesians* 9.1-2, without naming him.
+- **1432B** · …the cross, using the Spirit for a rope. — T. The engine is a builder's crane.
+- **1432B** · …God, and a runner of the holy course, — T. ἁγιοδρόμος, a rare word, "one who runs the holy course"; the Latin takes it of someone who goes round the holy places. Ignatius has ἁγιοφόροι, "bearers of holy things".
+- **1432B** · …faith and love: nothing is set before it. — T. Καὶ ἀρχὴ ζωῆς ἢ διὰ πίστεως καὶ ἀγάπης εἰς οὐδὲν προκέκριται: the Greek is damaged. As printed it says "or through faith and love it is preferred to nothing". I read ἡ for ἢ, with the Latin: "to which nothing is preferred". The words go back to Ignatius: faith and love are "the beginning of life" (*To the Ephesians* 14.1), and "nothing is set before them" (*To the Smyrnaeans* 6.1), which bears out the reading.
+- **1432B** · …since faith without works is dead in itself. — S. Jas 2:17. Not marked by Migne.
+- **1432B** · …faith are love, joy, peace, long-suffering, kindness, goodness, — S. Gal 5:22. Not marked by Migne.
+- **1432B** · …kindness, goodness, humility and boasting in the Lord, — S. 1 Cor 1:31. Not marked by Migne.
+- **1432B** · …Lord, trust in God, to crucify the flesh, — S. Gal 5:24. Not marked by Migne.
+- **1432B** · …one's works, as God rested from his own, — S. Heb 4:10. Not marked by Migne.
+- **1432B** · …own, to take up one's cross and follow, — S. Matt 16:24. Not marked by Migne.
+- **1432C** · …by the Spirit, to attain to the Spirit: — S. Gal 5:25. Not marked by Migne.
+- **1432C** · …the Spirit: this shall be reckoned for righteousness. — S. Rom 4:5, 24. Not marked by Migne.
+- **1432C** · …here below receives the Jerusalem that is above. — S. Gal 4:26. Not marked by Migne.
+- **1432C** · …in the faith, and stand in it steadfast, — S. 1 Cor 16:13. Not marked by Migne.
+- **1432C** · …land, that they may sit together with me.» — S. Ps 100:6 (LXX).
+- **1432C** · …Jeremiah: «Behold, Lord, thine eyes are upon faith.» — S. Jer 5:3.
+- **1432C** · …also says, «Supply in your faith virtue, love»; — S. 2 Pet 1:5, 7, the steps between virtue and love left out.
+- **1432D** · …may devour; withstand him, firm in the faith.» — S. Jude 20 (not marked by Migne) joined to 1 Pet 5:8-9. Migne: var. b, "firm in the faith" with the misspelling στεροὶ.
+- **1432D** · …sealed with the Holy Spirit of the promise.» — S. Eph 1:13.
+- **1432D** · …all the fiery darts of the Evil One.» — S. Eph 6:16.
+- **1432D** · …substance of things hoped for. For in this — Migne: var. b*, αὐτῇ, "in it".
+- **1432D** · …to them. For these all died in faith.» — S. Heb 11:1, 2, 13.
+- **1432D** · …of God through faith unto all who believe.» — S. Rom 3:22.
+- **1433A** · …receive the promise of the Spirit through faith.» — S. Gal 3:14. Not marked by Migne.
+- **1433A** · …the ungodly, his faith is reckoned for righteousness.» — S. Rom 4:3, 5.
+- **1433A** · …peace with God through our Lord Jesus Christ.» — S. Rom 4:16, 23-24; 5:1. Migne prints "the same, 1, 17, 23". T. The apostle has "who believe in him who raised Jesus our Lord from the dead".
+- **1433A** · …peace with all who call upon the Lord.» — S. 2 Tim 2:22.
+- **1433A** · …«Without faith it is impossible to please God.» — S. Heb 11:6.
+- **1433B** · …commandment, that we should believe in the name — Migne: var. c, εἰς τὸ ὄνομα, "on the name".
+- **1433B** · …and that believing you may have eternal life.» — S. 1 John 3:23, joined to John 20:31 (or 1 John 5:13); the second not marked by Migne.
+- **1433B** · …who believed in him were about to receive. — S. John 7:38-39.
+- **1433B** · …«Who then is the faithful and wise servant?» — S. Matt 24:45.
+- **1433B** · …faithful and wise servant?» and to another woman: — Migne: var. d, ἄλλοις, "to others".
+- **1433B** · …«Thy faith has saved thee; go in peace.» — S. Luke 7:50.
+- **1433B** · …believes in me, though he die, shall live.» — S. John 11:25.
+- **1433B** · …do, and greater than these shall he do.» — S. John 14:12.
+- **1433B** · …«He who believes in me has eternal life.» — S. John 6:47.
+- **1433C** · …more: «Believe in God, and believe in me.» — S. John 14:1.
+- **1433C** · …study of theology, then, we see the thearchy — T. θεαρχία, "the divine rule" or "the source of divinity", is a word of the writings under the name of Dionysius the Areopagite. From "Through the whole study of theology" to "brought in among these" Antiochus follows *On the Divine Names* 1.4 and 2.1-3, often word for word, and adds more verses of his own. I keep "thearchy" and "thearchic".
+- **1433D** · …good? No one is good but one, God.» — S. Matt 19:17. Migne prints Luke 18:19, where the question is different.
+- **1433D** · …those in the vineyard: «Because I am good.» — S. Matt 20:15.
+- **1433D** · …«Because I am good.» And: «Thy good Spirit.» — S. Ps 142:10 (LXX).
+- **1436A** · …And to Moses: «I am he who is.» — S. Exod 3:14.
+- **1436A** · …And John: «That which was from the beginning.» — S. 1 John 1:1.
+- **1436A** · …from the beginning.» And: «He who is coming.» — S. Rev 1:4, 8. Migne prints 1 John 5:6.
+- **1436A** · …«The Ruler of all, Lord is his name.» — S. Amos 4:13; compare Ps 67:5 (LXX), the only place Migne gives.
+- **1436A** · …And: «The Spirit of truth, he who is, — T. τὸ ὂν, "which is": the participle of Exod 3:14 put into the verse of John.
+- **1436A** · …he who is, who proceeds from the Father.» — S. John 15:26.
+- **1436A** · …Thomas: «I am the truth and the life.» — S. John 14:6. T. "The way" is left out.
+- **1436A** · …in thy truth.» And, «Thy word is truth.» — S. John 17:17, for both sayings.
+- **1436A** · …Spirit of truth, who proceeds from the Father.» — S. John 15:26. Migne gives no number at this place.
+- **1436A** · …is mine and shall declare it to you.» — S. John 16:13-14.
+- **1436A** · …is mine and shall declare it to you.» — S. John 16:15.
+- **1436B** · …also the Son makes live whom he will.» — S. John 5:21.
+- **1436B** · …And, «It is the Spirit who makes live.» — S. John 6:63. Migne prints 6:64, by the older numbering.
+- **1436B** · …makes live.» And, «The Lord is the Spirit.» — S. 2 Cor 3:17. Migne prints John 4:24.
+- **1436B** · …and in him all things have been created.» — S. Rom 11:36 or 1 Cor 8:6, joined to Col 1:16. Migne gives the last only.
+- **1436B** · …this, «All things came to be through him.» — S. John 1:3.
+- **1436B** · …forth thy Spirit, and they shall be created.» — S. Ps 103:30 (LXX). Migne prints 103:32.
+- **1436B** · …the breath of his mouth all their power.» — S. Ps 32:6 (LXX).
+- **1436B** · …all mine are thine, and thine are mine.» — S. John 10:30; 17:10.
+- **1436B** · …Son himself he ascribes to the thearchic Spirit — Migne: var. e, τὸ θεαρχικόν, "the thearchic [Spirit]" in the accusative.
+- **1436C** · …of the Son, and of the Holy Spirit.» — S. Matt 28:19.
+- **1436C** · …with these all the names taken from causality, — Migne: var. f, αἴτια οὐ λογικά, "causes, not verbal".
+- **1436C** · …and of the Son, and of the Spirit, — Migne, on the whole passage: "On these things see Dionysius the Areopagite at length, *On the Divine Names*, chapter 11." T. The sentences are in chapter 2 (2.2-3).
+- **1436D** · …then received the knowledge of God through faith, — T. From here to "the ruler of this age" he follows Ignatius of Antioch, *To the Ephesians* 17.1-2, without naming him. Ignatius speaks of the grace "which the Lord truly sent", πέπομφεν; here πέπονθεν, "suffered", is printed.
+- **1436D** · …why the Lord received ointment upon his head: — S. Matt 26:7.
+- **1436D** · …the unbelief of the ruler of this age. — T. Migne puts a comma before "the ruler", so that the genitives may also be taken "the ill odour of unbelief, which is the ruler's of this age". Ignatius has "the ill odour of the teaching of the ruler of this age", which bears out the order I follow.
+
+## Chunk 0002 (ap-002)
+
+- **1437B** · …thirtyfold, and one sixtyfold, and one a hundredfold. — S. Mark 4:8, 20; Matt 13:8, the only place Migne gives.
+- **1437B** · …call upon the name of the Lord God. — S. Gen 4:26.
+- **1437B** · …given light from the radiance of the everlasting — Migne: var. f*, ἰδίου, "of his own light".
+- **1437C** · …«heavenly». But the king did not know her; — S. 3 Kgdms 1:1-4 (1 Kgs 1:1-4). Migne gives verse 3 only. T. "In his ordinances": in Kings the old king is covered with clothes and does not get warm; Antiochus reads the garments as the works of the law.
+- **1437C** · …there are two, there is warmth for them.» — S. Eccl 4:11.
+- **1437C** · …revelation of Jesus Christ, as children of obedience.» — S. 1 Pet 1:13-14.
+- **1437C** · …the fear of him, and he overlooked him?» — S. Sir 2:10, shortened. Migne prints Eccli. 2:12, by the Latin numbering.
+- **1437C** · …whose hope is the name of the Lord.» — S. Ps 39:5 (LXX).
+- **1437D** · …«Let all who hope in thee be glad.» — S. Ps 5:12 (LXX).
+- **1437D** · …flowered again, and that from his own help.» — S. Ps 27:7 (LXX). T. The psalm ends "and from my will I shall give thanks to him". Antiochus has other words, "from his own help".
+- **1437D** · …hearts before him, for God is your helper.» — S. Ps 61:9 (LXX).
+- **1437D** · …And, «Hope in the Lord, and do good.» — S. Ps 36:3 (LXX).
+- **1437D** · …hope in him, and he shall do it.» — S. Ps 36:5 (LXX).
+- **1440A** · …our desire is for the remembrance of him.» — S. Isa 26:8. Migne: var. g, σου, "of thee", as in the prophet.
+- **1440A** · …not see, we wait for it with endurance.» — S. Rom 8:24-25.
+- **1440A** · …have as an anchor both safe and firm.» — S. Heb 6:18-19.
+- **1440A** · …threshes, to have a share of his hope.» — S. 1 Cor 9:10. Migne: var. h, τοῦ μετέχειν, "[in hope] of sharing".
+- **1440B** · …I long. For I have received my hope, — S. Luke 2:26, 28-30, the song of Simeon freely told. Migne gives verse 26 only.
+- **1440C** · …art too greedy, do not desire his dishes.» — S. Prov 23:1-3.
+- **1440C** · …and be not greedy, lest thou give offence; — T. Migne prints καὶ ἀπληστεύου, μὴ πρότερος κόψῃς, "and be greedy, do not strike first". The word for "not" has fallen out, and the end is damaged: Sirach has καὶ μὴ ἀπληστεύου, μή ποτε προσκόψῃς, and the Latin agrees. I follow them.
+- **1440C** · …sufficient for a well-bred man is a little!» — S. Sir 31:12-19. Migne prints Eccli. 31:12-16.
+- **1440D** · …been filled thou forget the Lord thy God.» — S. Deut 6:11-12; 8:11-12. Migne prints Deut. 6:12, 13.
+- **1440D** · …do, do all to the glory of God.» — S. 1 Cor 10:31.
+- **1440D** · …things, but he who is weak eats vegetables.» — S. Rom 14:1-2. T. The first words are the end of a sentence whose beginning is not quoted: "receive him who is weak in faith, and not for the judging of thoughts".
+- **1440D** · …To his own lord he stands or falls.» — S. Rom 14:3-4.
+- **1441A** · …eat, to the Lord he does not eat.» — S. Rom 14:6.
+- **1441A** · …for the man who eats and gives offence.» — S. Rom 14:20, for both sayings. Migne prints 14:15 for the first. T. The apostle has "do not destroy (κατάλυε)"; here it is κώλυε, "hinder".
+- **1441A** · …he eats, because it is not of faith.» — S. Rom 14:22-23.
+- **1441A** · …we do not eat, do we have less.» — S. 1 Cor 8:8. T. The apostle says "food does not commend us to God". Neither Migne's Greek nor his Latin has the "not", though the next sentence asks for it; it is probably a copyist's loss. Migne: var. i, παραστήσει, "shall commend"; var. j, ὑστεροῦμεν, "we lack".
+- **1441A** · …be deceived by the filling of the belly. — S. Prov 24:15. Not marked by Migne. Migne: var. k, χορτάσαι, "to fill".
+- **1441A** · …soul in want even bitter things appear sweet.» — S. Prov 27:7. Migne: var. l, "ἐμπαίξει ['shall mock']; our edition better, 'shall trample'".
+- **1441B** · …those who believe and have come to know — Migne: var. m, ἐπιγινώσκουσι, "know".
+- **1441B** · …made holy by the word and by prayer.» — S. 1 Tim 4:3-5. T. The apostle has "by the word of God".
+- **1441B** · …And, «All things are clean to the clean.» — S. Titus 1:15.
+- **1441B** · …And, «When you eat, wait for one another.» — S. 1 Cor 11:33.
+- **1441B** · …and been filled, bless the Lord thy God.» — S. Deut 8:10.
+- **1441B** · …the fruit of corn and wine and oil.» — S. Ps 4:8 (LXX).
+- **1441B** · …hungry soul he has filled with good things.» — S. Ps 106:9 (LXX).
+- **1441B** · …modest in mind, says: «When thou sittest down — Migne: var. n, κληθῇς, "when thou art invited".
+- **1441C** · …and he who humbles himself shall be exalted.» — S. Luke 14:8-11.
+- **1441C** · …youth I brought them up like a father.» — S. Job 31:17-18. Migne, on "I brought them up like a father": "for which the Vulgate has *grandivit*, *adolevit* or *crevit mecum* ['grew up with me']". T. The sentence is left hanging, as in Job, where the oath is finished later.
+- **1441C** · …thy kinsmen, nor the neighbours who live near — Migne: var. o, πλουσίους, "rich neighbours".
+- **1441D** · …in the resurrection of the just by God.» — S. Luke 14:12-14.
+- **1444A** · …For measure is good in everything, and best. — T. Καλὸν γάρ ἐστι πᾶν μέτρον ἄριστον: hard as printed. It rests on the old proverb "Measure is best", μέτρον ἄριστον.
+- **1444A** · …overloaded. For the body needs feeding, not feasting; — T. A play on τροφή, "food", and τρυφή, "luxury".
+- **1444B** · …flame, so also a mass of foods raises — Migne: var. p, τρέφει, "feeds".
+- **1444B** · …saints; but the self-controlled man imitates their lives. — Migne: var. q, "The negative is wanting: 'does not imitate'." T. The Greek needs no negative. The glutton counts the saints' days for the sake of their feasts; the self-controlled man does what the saints did.
+- **1444C** · …and to drink, and rose up to play.» — S. Exod 32:6.
+- **1444D** · …is in their shame, who mind earthly things.» — S. Phil 3:19.
+- **1444D** · …shall bring to nothing both it and them.» — S. 1 Cor 6:13.
+- **1444D** · …thy food destroy him for whom Christ died.» — S. Rom 14:15.
+- **1444D** · …speech they deceive the hearts of the guileless.» — S. Rom 16:18.
+- **1444D** · …mind of the Spirit is life and peace; — S. Rom 8:6.
+- **1445A** · …be made firm by grace, not by foods.» — S. Heb 13:9. T. Migne prints καὶ γὰρ χάριτι, "for also by grace"; the apostle has καλὸν γὰρ, "for it is good", which the sentence needs.
+- **1445A** · …and peace and joy in the Holy Spirit»; — S. Rom 14:17, where the apostle has "the kingdom of God".
+- **1445A** · …are, as has been said, food for worms. — T. "As has been said" looks back to the worm that never sleeps, above.
+- **1445A** · …your hearts as in a day of slaughter.» — S. Jas 5:5.
+- **1445A** · …perishes, but for that which is to come, — Migne: var. r, μένουσαν, "that which endures", as in the Gospel.
+- **1445A** · …which the Son of man gives to you.» — S. John 6:26-27.
+
+## Chunk 0003 (ap-003)
+
+- **1445C** · …wine because of the weakness of the body. — S. 1 Tim 5:23. Not marked by Migne.
+- **1445C** · …by many rains bears thorns and thistles only, — S. Gen 3:18; Heb 6:7-8. Not marked by Migne.
+- **1448A** · …but by his wise sons he was covered. — S. Gen 9:20-23. Migne prints 9:21-23.
+- **1448A** · …whole, together with the mind that governs him. — T. τῷ ἡγεμονικῷ: the ruling part of the soul, an old Stoic term common among the monks. "Whole", ἄρτιος, is from 2 Tim 3:17.
+- **1448A** · …a wine-drinker, for every drunkard becomes a beggar.» — S. Prov 23:20-21, shortened. Migne prints Prov. 21:17.
+- **1448A** · …drunk with wine, but converse with just men.» — S. Prov 23:29-31. Migne prints Eph. 5:18 for the last sentence, which is still Proverbs in the Greek Bible.
+- **1448B** · …man over wine, for wine has destroyed many.» — S. Sir 31:25. Migne prints Eccli. 31:30, by the Latin numbering.
+- **1448B** · …wine shall leave dishonour in his own strongholds.» — S. Prov 12:11, in the Greek Bible only.
+- **1448B** · …for luxury is no profit to a fool.» — S. Prov 23:20 joined to Prov 19:10. Migne gives the first only.
+- **1448B** · …who mixes himself with these shall be wise.» — S. Prov 20:1.
+- **1448B** · …drink the heart of my people has received.» — S. Hos 4:11.
+- **1448B** · …late; for the wine shall burn them up.» — S. Isa 5:11. Migne: var. s, "συγκαύσει, 'shall burn up'; Aldus has συγκάψει ['shall gulp down']".
+- **1448B** · …have gone astray from the drunkenness of wine»; — S. Isa 28:7. Not marked by Migne.
+- **1448C** · …lament, all you who drink wine to drunkenness.» — S. Joel 1:5.
+- **1448C** · …«May they go astray like a drunken man.» — S. Job 12:25.
+- **1448C** · …reverently walk without straying on the straight road, — T. The Greek has an "and" before "walk" that joins nothing: "those who wish to live reverently, and walk".
+- **1448C** · …be drunk with wine, in which is debauchery.» — S. Eph 5:18.
+- **1448C** · …«Drunkards shall not inherit the kingdom of God.» — S. 1 Cor 6:10.
+- **1448C** · …lives in wantonness is dead while she lives.» — S. 1 Tim 5:6.
+- **1448C** · …but understand what is the will of God.» — S. Eph 5:17.
+- **1448C** · …also says: «Night is light in my luxury,» — S. Ps 138:11 (LXX).
+- **1448D** · …darkness upon the drunken, according to the Apostle. — S. Compare 1 Thess 5:7; the pair "mist and darkness" is that of Acts 13:11, on Elymas. Not marked by Migne.
+- **1448D** · …daughters of Lot I shall willingly pass over. — S. Gen 19:30-38. Migne prints "Gen. 19:32 and following".
+- **1448D** · …hearts be weighed down with surfeiting and drunkenness.» — S. Luke 21:34.
+- **1449A** · …it in all things, according to the Apostle. — S. 1 Cor 9:25.
+- **1449A** · …the man misshapen, so also he who neglects — T. Migne prints παρὰ μελῶν, "from the members", in two words; παραμελῶν, "neglecting", is meant.
+- **1449A** · …to abstain from every pleasure of unreasoning beasts, — T. πάσης ἀλόγων ἡδονῆς, as printed. Perhaps ἀλόγου should be read: "every unreasoning pleasure".
+- **1449B** · …in your endurance you shall gain your souls.» — S. Luke 21:19.
+- **1449B** · …achieve self-control pray continually. «Pray then without ceasing,» — S. 1 Thess 5:17.
+- **1449B** · …evildoing. By flesh and blood the Apostle saw — Migne: var. t, οἶδεν, "knows".
+- **1449B** · …or blood cannot inherit the kingdom of God.» — S. 1 Cor 15:50.
+- **1449C** · …drew near to me, to eat my flesh.» — S. Ps 26:2 (LXX). T. Migne prints the closing mark of the quotation before these words in place of an opening one.
+- **1452A** · …and do not take delight in much luxury. — S. Sir 18:30, 32. Migne gives verse 30 only.
+- **1452A** · …shall be sickness. But he who takes heed — Migne: var. u, "Say ἀπέχων, 'he who abstains'."
+- **1452A** · …who takes heed shall add to his life.» — S. Sir 37:29-31. Migne prints Eccli. 37:32-34, by the Latin numbering.
+- **1452A** · …my bread, and mingled my drink with weeping.» — S. Ps 101:5, 6, 10 (LXX), for the three sayings.
+- **1452A** · …death your members that are upon the earth.» — S. Col 3:5.
+- **1452A** · …And once more: «Let us cleanse ourselves, brothers, — Migne: var. v, ἀγαπητοί, "beloved", as in the apostle.
+- **1452B** · …we may become temples of the living God.» — S. 2 Cor 7:1, joined to 2 Cor 6:16. Migne gives the first only.
+- **1452B** · …and in knowledge self-control, and in self-control endurance.» — S. 2 Pet 1:5-6.
+- **1452B** · …things above and set our minds on them, — S. Col 3:1-2. Not marked by Migne.
+- **1452C** · …them recline, and shall come and serve them.» — S. Luke 12:35-37. T. Migne prints προσδοκωμένοις, a slip for the Gospel's προσδεχομένοις, "who wait".
+- **1453A** · …flower of the palm, which is called alation, — Migne: "Not ἀλάτιος but ἐλάτη, which is also σπάθη in Dioscorides, chapter 52, book 1." T. The flower of the date palm is folded in a brown sheath and is white inside. I leave the word as Antiochus has it.
+- **1453A** · …the inward man is renewed day by day.» — S. 2 Cor 4:16.
+- **1453A** · …it is not eating every second day , — T. The brackets are Migne's. διὰ δύο ἐσθίειν is to eat once in two days; the Latin mistakes it for "to eat twice".
+- **1453B** · …due measure the inflamed members of the flesh; — Migne, on "chastise in due measure": "Hear this, Luther, with your followers."
+- **1453B** · …because he shall be holy to the Lord.» — S. Num 6:3-5, 8, freely. Migne prints 6:3-5. T. The law says "all the days of his vow".
+- **1453C** · …mouth; with ointment I did not anoint myself.» — S. Dan 10:2-3. T. "Bread of desires" is bread that one longs for. The next words turn on the phrase.
+- **1453C** · …no craving at all for things to eat, — Migne: var. v*, "for ἀδωδίμων I read ἐδωδίμων ['things to eat']".
+- **1453C** · …to eat, he became a man of desires, — S. Dan 9:23; 10:11. Not marked by Migne.
+- **1453C** · …and to keep company with the archangel Gabriel. — S. Dan 8:16; 9:21. Not marked by Migne.
+- **1453C** · …also was on the seeds of the earth, — S. Dan 1:12, 16. Not marked by Migne.
+- **1453C** · …turned the fire of the furnace into dew. — S. Dan 3:50 (in the Greek Bible only).
+- **1453C** · …the law through a fast of forty days. — S. Exod 24:18; 34:28. Migne gives the first only.
+- **1453C** · …became an eyewitness of the glory of God. — S. 3 Kgdms 19:8-13 (1 Kgs 19:8-13). Migne prints 19:11.
+- **1453C** · …And Hannah received Samuel through prayer and fasting. — S. 1 Kgdms 1:7-20 (1 Sam 1:7-20). Migne gives verse 20 only.
+- **1453D** · …the Apostle, «in toils, in vigils, in fastings», — S. 2 Cor 6:5.
+- **1453D** · …in fastings», made a slave of his body. — S. 1 Cor 9:27. Not marked by Migne.
+- **1453D** · …for the day of the Lord is near.» — S. Joel 1:14-15.
+- **1456A** · …mercy, and one who relents over your evils.» — S. Joel 2:12-13.
+- **1456A** · …on sackcloth, and humbled my soul with fasting.» — S. Ps 34:13 (LXX).
+- **1456A** · …my flesh was changed for want of oil.» — S. Ps 108:24 (LXX).
+- **1456A** · …thou fastest, break thy bread to the hungry.» — S. Isa 58:7.
+- **1456A** · …by deed, was himself the first to fast. — S. Matt 4:2. Not marked by Migne.
+- **1456B** · …out by nothing but by prayer and fasting.» — S. Mark 9:29. Migne prints 9:28, by the older numbering.
+- **1456B** · …«When thou fastest, be not as the hypocrites.» — S. Matt 6:16.
+- **1456B** · …who hunger now, for they shall be filled.» — S. Luke 6:21, joined to Matt 5:6, the only place Migne gives.
+
+## Chunk 0004 (ap-004)
+
+- **1456C** · …lover of money is not satisfied with wealth. — S. Compare Eccl 1:7; 5:9. Not marked by Migne.
+- **1456C** · …purse; the man who owns nothing, in heaven. — S. Compare Luke 12:33. Not marked by Migne.
+- **1456C** · …makes an idol, and sets it in secret.» — S. Deut 27:15, shortened.
+- **1457A** · …the one worships a counterfeit and useless thing, — T. The first word of col. 1457 is broken on the plate. I read κιβδήλῳ, "counterfeit, full of dross", from the traces and from the Latin, which has "an idol pale with rust".
+- **1457A** · …of the belly the belly becomes a god, — S. Phil 3:19. Not marked by Migne.
+- **1457A** · …rather the lovers of pleasure and the idolaters; — S. Migne gives 1 Tim 6:21 for "the unbelieving"; compare also Eph 5:5.
+- **1457A** · …hope in God, but in little royal figures. — T. ζώδια βασιλικά: the emperors' images on the coins.
+- **1457A** · …«He that loves gold shall not be justified.» — S. Sir 31:5.
+- **1457A** · …makes his own soul a thing for sale.» — S. Sir 10:9, words that only some copies of the Greek have. Migne prints Eccli. 10:9, 10. Migne, on "a thing for sale": "εὐπρόσδεκτον, 'acceptable'; I think 'for sale', εὐπραστικόν, is to be read." T. The Greek printed here, ἔκπρακτον, already means "for sale".
+- **1457B** · …been ruined, falling for the sake of gold»: — S. Sir 31:6. Migne prints Eccli. 8:3, a similar saying.
+- **1457B** · …betrayer of the Master, and perished by hanging. — S. Matt 27:3-5. Not marked by Migne.
+- **1457B** · …of a leprosy, as is shown by Gehazi; — S. 4 Kgdms 5:20-27 (2 Kgs 5:20-27). Not marked by Migne.
+- **1457B** · …if thou wilt, thou canst make me clean.» — S. Matt 8:2.
+- **1457B** · …a block of stumbling to those who sacrifice. — S. Sir 31:7. Not marked by Migne. T. The Greek ends "... who sacrifice, this [passion]", αὐτή; perhaps αὐτῇ, "to it", as in Sirach.
+- **1457B** · …blemish, and who did not go after gold,» — S. Sir 31:8.
+- **1457C** · …you, and shall eat your flesh like fire.» — S. Jas 5:3.
+- **1457C** · …over your miseries that are coming upon you.» — S. Jas 5:1.
+- **1457C** · …who multiplies for himself what is not his.» — S. Hab 2:6.
+- **1457C** · …his wealth, and grew strong in his vanity.» — S. Ps 51:9 (LXX).
+- **1457C** · …clay, all these things the just shall gain.» — S. Job 27:16-17.
+- **1457D** · …I was glad when I had much wealth.» — S. Job 31:24-25. Migne gives verse 24 only. T. Job is swearing an oath: "if I did so, let me be punished". Migne prints μὴ γενομένου, "when I had not"; μοι, "I had", is meant, as in Job and in the Latin.
+- **1457D** · …just man, than the great wealth of sinners.» — S. Ps 36:16 (LXX). T. Migne prints this as if it were still Job.
+- **1457D** · …of money is the root of all evils. — S. 1 Tim 6:10. Not marked by Migne.
+- **1457D** · …gold, or silver, or copper, for your belts.» — S. Matt 10:9.
+- **1457D** · …shall hardly enter into the kingdom of heaven»; — S. Matt 19:23.
+- **1460B** · …into temptation and a snare of the devil.» — S. 1 Tim 6:8-9. Migne gives verse 8 only.
+- **1460C** · …who says: «Do not get gold and silver,» — S. Matt 10:9.
+- **1460C** · …to eat, or what you are to drink,» — S. Matt 6:25.
+- **1460C** · …to a needy man; for he is poor.» — S. Prov 22:22. Migne prints Eccli. 4:3, 5.
+- **1460C** · …loves silver shall not be filled with silver.» — S. Eccl 5:9. Migne prints Eccli. 31:5.
+- **1460C** · …how to walk in the face of life. — S. Eccl 6:8. Not marked by Migne.
+- **1460C** · …drawn in when it is time to give.» — S. Sir 4:31. Migne prints Eccli. 4:36, by the Latin numbering.
+- **1460C** · …is more blessed to give than to receive.» — S. Acts 20:35.
+- **1460C** · …«Thou shalt not justify the ungodly for gifts.» — S. Exod 23:7. Migne prints Isa. 5:23.
+- **1460C** · …gifts blind the eyes of those who see.» — S. Exod 23:8.
+- **1460D** · …or a sandal?» Behold, the Lord is witness. — S. 1 Kgdms 12:3, 5 (1 Sam 12:3, 5). Migne gives verse 3 only.
+- **1460D** · …«Choice gifts you have received from the poor.» — S. Amos 5:11. Migne prints 5:12.
+- **1460D** · …«The rulers who love gifts, who pursue repayment.» — S. Isa 1:23.
+- **1460D** · …take away the right of the just man!» — S. Isa 5:23.
+- **1460D** · …and gifts blind the eyes of the wise.» — S. Sir 20:29. Migne prints Eccli. 20:31, by the Latin numbering.
+- **1461A** · …who hates the taking of gifts shall live.» — S. Prov 15:27.
+- **1461A** · …bosom unjustly does not prosper in his ways.» — S. Prov 17:23.
+- **1461A** · …then, is more to be chosen than wealth.» — S. Prov 22:1.
+- **1461A** · …iniquities; their right hand is filled with gifts»; — S. Ps 25:9-10 (LXX).
+- **1461A** · …perish, and shall leave their wealth to strangers.» — S. Ps 48:11 (LXX).
+- **1461A** · …what thou hast prepared, whose shall it be?» — S. Luke 12:20.
+- **1461B** · …heart to thy testimonies, and not to covetousness.» — S. Ps 118:36 (LXX).
+- **1461B** · …«And if with my hands I touched gifts.» — S. Job 31:7. T. Again an oath: "if I did, let me be punished".
+- **1461B** · …than enough, out of the things he owns. — S. Luke 12:15.
+- **1461C** · …not come up into the heart of man»? — S. 1 Cor 2:9.
+- **1461C** · …«A man of little soul, who shall bear?» — S. Prov 18:14. Migne: "in the edition of the Seventy; but in the Vulgate, 'a spirit easily moved to anger', etc."
+- **1461C** · …everything to him, because he cares about us; — S. 1 Pet 5:7. Not marked by Migne.
+- **1461C** · …we have need of before we ask him. — S. Matt 6:8. Not marked by Migne.
+- **1461C** · …God of those who are simple is simplicity. — T. ἁπλότης is both "simplicity" and "openhandedness"; the homily plays on the two, against stinginess.
+- **1461D** · …says: «He who walks simply walks with confidence.» — S. Prov 10:9.
+- **1461D** · …wealth, but the unfaithful not even an obol.» — S. Prov 17:6a, in the Greek Bible only. Migne prints Prov. 28:19.
+- **1461D** · …Lord is upon the head of the just.» — S. Prov 10:6. Migne prints Prov. 11:26.
+- **1461D** · …in his own wealth, this man shall fall.» — S. Prov 11:25, 21; 10:3; 11:28. Migne prints Prov. 11:18 for the first part, and 11:28 for the end. T. "The reward of the faithful", as printed; Proverbs has "a faithful reward".
+- **1461D** · …gathers for himself with godliness shall be multiplied.» — S. Prov 13:11.
+- **1464A** · …shalt lend him as much as he lacks.» — S. Deut 15:7-8. Migne gives verse 7 only.
+- **1464A** · …from death, and to feed them in famine.» — S. Ps 32:18-19 (LXX).
+- **1464A** · …the Lord shall not lack any good thing.» — S. Ps 33:11 (LXX).
+- **1464A** · …just man forsaken, nor his seed seeking bread.» — S. Ps 36:25 (LXX).
+- **1464A** · …on the poor is to be called blessed.» — S. Prov 14:21.
+- **1464A** · …merciful man does good to his own soul.» — S. Prov 11:17.
+- **1464B** · …from necessity; for God loves a cheerful giver.» — S. 2 Cor 9:6-7.
+- **1464B** · …them. Are you not worth more than they?» — S. Matt 6:26.
+- **1464B** · …all these things shall be added to you.» — S. Matt 6:31-33.
+- **1464C** · …it says: «To thy brother thou shalt lend»: — S. Deut 15:8.
+- **1464C** · …not lend, that is, to the lawless man. — S. Compare Deut 15:3; 23:20. Not marked by Migne. T. The Law allows interest to be taken from a stranger; it does not forbid lending to him. The second half is his own.
+- **1464C** · …who does mercy will lend to his neighbour.» — S. Sir 29:1. T. He gives Sirach the name of the author of Proverbs.
+- **1464C** · …gives strength with his hand keeps the commandments.» — S. Sir 29:1.
+- **1464D** · …away, come back, and tomorrow I will give.» — S. Sir 29:2, joined to Prov 3:27-28. Migne prints Prov. 3:26, 27.
+- **1464D** · …man is he who has pity and lends.» — S. Ps 111:5 (LXX).
+- **1464D** · …and his seed shall be for a blessing.» — S. Ps 36:26 (LXX).
+- **1464D** · …but the just man has pity and gives.» — S. Ps 36:21 (LXX).
+- **1464D** · …poor man; lose silver for a brother's sake.» — S. Sir 29:9-10. Migne prints Eccli. 29:12, by the Latin numbering.
+- **1464D** · …beautiful is mercy in the time of affliction!» — S. Sir 35:24 (26 in some editions). Migne prints Eccli. 35:26, by the Latin numbering.
+- **1465A** · …to him who is one body with thee; — S. Compare Eph 3:6. Not marked by Migne.
+- **1465A** · …moth, «shall be for a witness to you»; — S. Jas 5:3; compare Matt 6:19. Not marked by Migne.
+- **1465A** · …in simplicity; he who has mercy, in cheerfulness.» — S. Rom 12:8.
+- **1465A** · …And, «Sharing in the needs of the saints.» — S. Rom 12:13.
+- **1465A** · …met, that they may not be without fruit.» — S. Titus 3:14.
+- **1465A** · …show mercy and compassion, each to his neighbour.» — S. Zech 7:9.
+- **1465B** · …does the love of God abide in him?» — S. 1 John 3:17.
+- **1465B** · …to borrow from thee do not turn away.» — S. Luke 6:30, joined to Matt 5:42. Migne gives the first only.
+
+## Chunk 0005 (ap-005)
+
+- **1465C** · …and deceit have not failed from her streets.» — S. Ps 54:12 (LXX).
+- **1465C** · …«His silver he did not give at interest.» — S. Ps 14:5 (LXX).
+- **1465C** · …and from injustice he shall redeem their souls.» — S. Ps 71:14 (LXX).
+- **1465D** · …the man who has mercy on the poor.» — S. Prov 28:8. T. "His interest", τόκον, as Migne prints; Proverbs has πλοῦτον, "his wealth", and so has the Latin.
+- **1465D** · …another: «Interest upon interest, and deceit upon deceit.» — S. Jer 9:6 (9:5 in some editions). Migne prints "ibid.", that is Prov. 28:8.
+- **1465D** · …at interest silver, or food, or any thing.» — S. Deut 23:19.
+- **1465D** · …«At increase thou shalt not give thy food.» — S. Lev 25:37, for both sayings.
+- **1468A** · …sickness, and their toil is for the wind.» — S. Eccl 5:12-13, 16, 15. Migne prints 5:12-15. T. I read τῷ παρ᾽ αὐτοῦ, "by its owner", as in Ecclesiastes; Migne prints τὸ παρ᾽ αὐτοῦ.
+- **1468A** · …that they may lay hold of eternal life.» — S. 1 Tim 6:17-19.
+- **1468B** · …anything from anyone, I give it back fourfold»; — S. Luke 19:8.
+- **1468B** · …secrets: «Today salvation has come to this house.» — S. Luke 19:9.
+- **1468C** · …the other. You cannot serve God and Mammon. — S. Matt 6:24, its clauses in another order.
+- **1468C** · …from sin, you were made servants to justice.» — S. Rom 6:18.
+- **1468C** · …flow, do not set your heart on them.» — S. Ps 61:11 (LXX).
+- **1468C** · …to the sinner who walks on two paths! — S. Sir 2:12. Not marked by Migne.
+- **1468C** · …and a part clean, the whole is unclean. — S. Compare Lev 13:14-15. Migne prints 13:15.
+- **1468D** · …of that rich man whose land did well. — S. Luke 12:16. Not marked by Migne.
+- **1468D** · …so also the eyes of men are insatiable.» — S. Prov 27:20.
+- **1469A** · …has rotted, and your garments have become moth-eaten.» — S. Jas 5:1-2.
+- **1469A** · …not know for whom he will gather it.» — S. Ps 38:7 (LXX).
+- **1469A** · …into ruin and destruction, according to the Apostle. — S. 1 Tim 6:9.
+- **1469A** · …of God comes upon the sons of unbelief.» — S. Col 3:5-6. Migne prints Eph. 5:6, which is close to it.
+- **1469B** · …and this is to hate one's own soul, — S. Compare Luke 14:26; John 12:25. Not marked by Migne.
+- **1469B** · …profit the lawless; but justice delivers from death.» — S. Prov 10:2.
+- **1469B** · …and good favour is above silver and gold.» — S. Prov 22:1.
+- **1469B** · …grain, may he leave it to the nations.» — S. Prov 11:26.
+- **1469C** · …is upon the head of him who shares.» — S. Prov 11:26 again, the first half in another translation.
+- **1469C** · …he who helps the just, this man rises.» — S. Prov 11:28.
+- **1469C** · …what thou hast prepared, whose shall it be?» — S. Luke 12:20. T. The Gospel has only "they are demanding"; "the angels" is his.
+- **1469C** · …in himself, and is not rich towards God.» — S. Luke 12:21. T. "In himself", ἐν ἑαυτῷ; the Gospel has "for himself".
+- **1469D** · …of ages. Amen. 14. ON DISTRACTION About distraction, — T. περισπασμός: being pulled about by many occupations. Ecclesiastes uses the word for the "business" God gave to men, and Luke 10:40 for Martha.
+- **1469D** · …sons of men, to be distracted in it.» — S. Eccl 1:13.
+- **1469D** · …make them, and behold, all things are vanity.» — S. Eccl 2:11. Migne prints "ibid. 14", that is 1:14, which is close to it.
+- **1472A** · …and to gather; for this too is vanity. — S. Eccl 2:26. T. In Ecclesiastes the first gift is "to the man who is good before his face".
+- **1472A** · …dust, and all things returned to the dust.» — S. Eccl 3:20.
+- **1472A** · …handful of rest than two handfuls of toil»; — S. Eccl 4:6.
+- **1472A** · …by night his eye does not see sleep; — S. Eccl 8:16. T. "My sin" is what Migne prints; Ecclesiastes has "wisdom".
+- **1472A** · …life of the ungodly man is in care; — S. Job 15:20. Not marked by Migne.
+- **1472A** · …care; for distraction is the beginning of evils.» — T. These last words I do not find in Scripture; Migne prints them within the quotation.
+- **1472B** · …that he may please him who enrolled him.» — S. 2 Tim 2:4.
+- **1472B** · …and still life in all godliness and dignity.» — S. 1 Tim 2:2.
+- **1472B** · …of one.» For Mary chose the good portion. — S. Luke 10:41-42.
+- **1472C** · …and the thorns came up, and choked them.» — S. Matt 13:7. Migne prints 13:4-8, for the whole parable.
+- **1472C** · …who hear my word in a good heart,» — S. Matt 13:22-23. Not marked by Migne.
+- **1472C** · …good heart,» that is, in stillness and calm, — S. Luke 8:15. Not marked by Migne.
+- **1472C** · …God, the one thirty, the other a hundred.» — S. Matt 13:23, without its "sixty", which the Latin puts back. Not marked by Migne.
+- **1472D** · …have left behind parents, and children, and brothers, — S. Compare Matt 19:29. Not marked by Migne.
+- **1472D** · …age as refuse, that we may gain Christ, — S. Phil 3:8. Not marked by Migne.
+- **1472D** · …let us not make provision for the flesh, — S. Rom 13:14. Not marked by Migne.
+- **1472D** · …us not bury the talent in the earth, — S. Matt 25:18, 25. Not marked by Migne.
+- **1472D** · …us seek the one that is to come. — S. Heb 13:14; 11:14. Not marked by Migne.
+- **1472D** · …in sheepskins and goatskins, in want, in affliction», — S. Heb 11:37.
+- **1473A** · …good things prepared for those who «love» God. — S. 1 Cor 2:9.
+- **1473A** · …the whole world lies in the evil one,» — S. 1 John 5:19.
+- **1473B** · …then we are living in a foreign land, — T. From here to "when we depart to it" he follows the *Shepherd* of Hermas, *Similitude* 1.1-9, with additions of his own, without naming him. Antiochus draws on Hermas often in this book, and never names him.
+- **1473B** · …own city, that is, to the Jerusalem above. — S. Gal 4:26. Not marked by Migne.
+- **1473C** · …is good, then, in place of created things — Migne: var. y, "Perhaps κτημάτων, 'possessions'."
+- **1473C** · …of them a treasure that does not fail. — S. Luke 12:33. Not marked by Migne.
+- **1473D** · …who do not use it to the full; — S. 1 Cor 7:31, for both sayings. Not marked by Migne.
+- **1476A** · …from the Father, but are from the world.» — S. 1 John 2:15-16. T. The sentence has no main verb, because of the added "which".
+- **1476A** · …does the will of God abides for ever.» — S. 1 John 2:17.
+- **1476A** · …the world makes himself an enemy of God.» — S. Jas 4:4.
+- **1476A** · …put on the one who is being renewed.» — S. Col 3:9-10. Migne gives verse 9 only.
+- **1476A** · …and covering, with these we shall be content.» — S. 1 Tim 6:7-8.
+- **1476B** · …appoint for me what is needful and sufficient.» — S. Prov 30:8.
+- **1476B** · …Christ, and your life is hidden in God.» — S. Col 3:1-3, shortened at the end.
+- **1476B** · …us to be changed with the good change, — S. Compare Ps 76:11 (LXX). Not marked by Migne.
+- **1476B** · …be transformed by the renewing of our mind.» — S. Rom 12:2. T. "Our", as printed.
+- **1476B** · …will he give in exchange for his soul?» — S. Matt 16:26.
+
+## Chunk 0006 (ap-006)
+
+- **1476D** · …16. ON BOLDNESS Boldness — T. παῤῥησία, here in the bad sense it has among the monks: speaking and behaving too freely with others. Elsewhere in the book the same word is "confidence" before God.
+- **1476D** · …Not bearing its heat, men flee from it, — T. The ends of the first lines are worn. "Not" rests on the Latin and the sense.
+- **1476D** · …of speech, who pours forth a good word, — S. Ps 44:2 (LXX). Not marked by Migne.
+- **1476D** · …spring of the pure sayings of the Lord. — S. Compare Ps 11:7 (LXX). Not marked by Migne.
+- **1477A** · …council, thou shalt not take away his senselessness. — S. Prov 27:20a and 27:22, the first in the Greek Bible only. He says "in Ecclesiastes", and Migne prints Eccl. 12:22, a verse that does not exist.
+- **1477A** · …who is shameless of face shall be hated.» — S. Eccl 8:1.
+- **1477A** · …have his fill of thee and hate thee.» — S. Prov 25:17.
+- **1477A** · …thee.» «Turn away from thyself words of reproach.» — S. Prov 27:11. Migne prints Eccli. 41:28.
+- **1477B** · …to differ in nothing from one who curses.» — S. Prov 27:14.
+- **1477B** · …and his tongue keeps his soul from affliction.» — S. Prov 21:23.
+- **1477B** · …to death at once, as accursed and profane. — S. 2 Kgdms 6:6-7 (2 Sam 6:6-7). Migne gives verse 6 only.
+- **1477C** · …humbled me, that I might learn thy ordinances.» — S. Ps 118:71 (LXX).
+- **1477C** · …thee; for I was afraid of thy judgments.» — S. Ps 118:120 (LXX).
+- **1477C** · …buffet me, that I might not be exalted.» — S. 2 Cor 12:7.
+- **1477C** · …heart? Or who shall be bold before him?» — S. Prov 20:9. T. Proverbs ends: "Or who shall be bold to say that he is clean from sins?"
+- **1477C** · …thee,» rebuked him, saying: «Go behind me, Satan.» — S. Matt 16:22-23.
+- **1477C** · …«Yes, Lord, thou knowest that I love thee.» — S. John 21:15-17. Migne prints 21:15, 17.
+- **1480A** · …women; and they do this recklessly, quite alone; — T. μονώτατοι. Whether they are alone in thinking so, or alone with the women, or (as the Latin has it) "solitaries" by profession, the Greek does not settle.
+- **1480B** · …there is none? And how shall they obey — T. The first syllable, at the line end, is worn; πεισθήσονται, "shall obey", is from the traces and the sense. The Latin leaves the clause out.
+- **1480D** · …of sin, and through her we all die.» — S. Sir 25:24. Migne prints Eccli. 25:33, by the Latin numbering. T. Again Sirach under the name of the author of Proverbs.
+- **1480D** · …water an outlet, nor a wicked woman boldness.» — S. Sir 25:25. Migne prints Eccli. 25:34, by the Latin numbering.
+- **1481A** · …a woman.» And, «do not desire a woman.» — S. Sir 25:21, for both sayings. Migne prints Eccli. 25:28, by the Latin numbering.
+- **1481A** · …Turn thy foot away from an evil way.» — S. Prov 4:25; 5:21; 4:26-27. Migne gives 4:25-27 only.
+- **1481B** · …Hades, leading down to the chambers of death.» — S. Prov 6:25-26; 7:21-23, 25-27. Migne prints 6:25; 7:21-27.
+- **1481B** · …man with afflictions and distress, even to death. — S. Gen 39:7-20. Not marked by Migne.
+- **1481B** · …affliction the persistence of the Egyptian woman's flesh — T. Migne prints ἐντελεχισμός; ἐνδελεχισμός, "persistence, constant company", is meant, the word on which the next homily turns.
+- **1481B** · …wish in truth to gird up their loins. — S. Compare Luke 12:35; Eph 6:14. Not marked by Migne.
+- **1481B** · …destroyed, through the wretched flesh and unlawful desire. — S. Judg 13:5, 25; 16:4-21. Not marked by Migne.
+- **1481C** · …also found a man after his own heart? — S. 1 Kgdms 13:14 (1 Sam 13:14); Acts 13:22. Not marked by Migne.
+- **1481C** · …also by ordering her husband to be killed. — S. 2 Kgdms 11:2-17 (2 Sam 11:2-17). Not marked by Migne.
+- **1481D** · …and pass through the midst of a snare, — S. Compare Sir 9:13. Not marked by Migne.
+- **1481D** · …and rightly, on account of his sister Tamar. — S. 2 Kgdms 13:1-29 (2 Sam 13:1-29). Not marked by Migne.
+- **1481D** · …a woman, and became an apostate through women. — S. 3 Kgdms 5:9; 11:1-8 (1 Kgs 4:29; 11:1-8). Not marked by Migne.
+- **1481D** · …desire, and rose up against the blessed Susanna. — S. Sus 8-21; "studying" beauty that is another's, Sir 9:8. Not marked by Migne.
+- **1484A** · …is small beside the evil of a woman.» — S. Sir 25:19. Migne prints Eccli. 25:26, by the Latin numbering.
+- **1484A** · …dragon is better than with a wicked woman.» — S. Sir 25:16. Migne prints Eccli. 25:19, 23, by the Latin numbering; verse 19 is for a saying that only the Latin column has.
+- **1484A** · …thy strength, and thou repent at the last.» — S. Prov 5:8, 10-11. Migne prints 5:8-10.
+- **1484A** · …us to flee the world and its sights; — T. Here the Latin column quotes 1 Cor 7:32-33, and Migne prints its place; the Greek does not have it.
+- **1484A** · …already committed adultery with her in his heart.» — S. Matt 5:28.
+- **1484B** · …women who sing is also unprofitable for us, — T. ἐνδελεχίζειν ψαλλούσαις is from Sir 9:4, quoted below, where the woman is a singing girl. ψάλλειν is also to sing psalms, and he turns the saying upon nuns.
+- **1485B** · …for canonesses also to pair themselves with men, — T. κανονικαί: women living under a rule, but not all in monasteries.
+- **1485B** · …that we may be without offence to all. — S. Compare 1 Cor 10:32. Not marked by Migne.
+- **1485B** · …men, but to God we are made manifest.» — S. 2 Cor 5:11.
+- **1485B** · …he make one of these little ones stumble. — S. Luke 17:2, with "it is better" from Matt 18:6, the only place Migne gives.
+- **1485B** · …of a serpent and of a great sin, — S. Sir 21:2. Not marked by Migne.
+- **1485C** · …a woman,» nor thy mind to late regret. — S. Prov 31:3 (24:71 in some Greek editions).
+- **1485C** · …constantly, lest thou be taken in her attempts.» — S. Sir 9:4.
+- **1485C** · …with winking of the eyes,» and what follows. — S. Isa 3:16.
+- **1485C** · …Lord shall uncover their form in that day.» — S. Isa 3:17-18. Migne gives verse 18 only.
+- **1485C** · …made to stumble by the penalties for her.» — S. Sir 9:5.
+- **1485C** · …shall turn away the hearts of the prudent.» — S. Sir 19:2.
+- **1485D** · …he who sins shall be caught in her.» — S. Eccl 7:26. Migne prints 7:27, by the Latin numbering. T. As printed. Ecclesiastes has: "I find more bitter than death the woman who is snares, and her heart dragnets, her hands fetters." "To converse with", συζητεῖν, has grown out of the little words σὺν τήν; θήρευμα, "prey", is there "snares".
+- **1485D** · …these things God will bring thee into judgment.» — S. Eccl 11:9.
+- **1485D** · …what he has done, whether good or evil.» — S. 2 Cor 5:10.
+- **1488A** · …according to his will, shall be beaten much.» — S. Luke 12:47.
+- **1488A** · …much was given, they shall demand the more.» — S. Luke 12:48.
+
+## Chunk 0007 (ap-007)
+
+- **1488C** · …one must keep the heart with all watchfulness — S. Prov 4:23. Not marked by Migne.
+- **1488C** · …to the voice of the Lord, «evil thoughts.» — S. Matt 15:18-19.
+- **1488C** · …Apostle, to contend lawfully and to be crowned, — S. 2 Tim 2:5.
+- **1488C** · …does not cease to be warred upon by — T. Migne prints ὑπὲρ τοῦ πνεύματος, "on behalf of the spirit"; ὑπό, "by", is meant.
+- **1489A** · …and spirit. Give us holiness in thy fear; — S. 2 Cor 7:1, turned into a prayer. Not marked by Migne.
+- **1489B** · …Do not then set thine eye upon her.» — S. Prov 5:2-4.
+- **1489C** · …to Hades. Make thy way far from her.» — S. Prov 5:3, 5, 8. Not marked by Migne.
+- **1489C** · …a courtesan, lest thou fall into her snares.» — S. Sir 9:3.
+- **1489C** · …one who touches her shall be held innocent.» — S. Prov 6:27-29, the last verse shortened.
+- **1489C** · …not commit fornication, thou shalt not commit adultery; — S. Exod 20:14 (20:13 in the Greek Bible). T. "Thou shalt not commit fornication" is not in the commandment; compare Deut 23:17 (23:18 in the Greek Bible).
+- **1489C** · …of his neighbour, let him die the death.» — S. Lev 20:10.
+- **1489C** · …like horse and mule, which have no understanding.» — S. Ps 31:9 (LXX).
+- **1489C** · …that understands has entangled itself with a harlot.» — S. Hos 4:12, 14. Migne gives verse 14 only. T. The Greek Bible has "the people that does not understand"; the "not" is absent here, and from the Latin too.
+- **1489C** · …they have fornicated greatly; they have loved dishonour.» — S. Hos 4:18.
+- **1489D** · …them, and they have not known the Lord.» — S. Hos 5:4.
+- **1489D** · …who commits fornication sins against his own body.» — S. 1 Cor 6:18.
+- **1489D** · …own? For you were bought with a price.» — S. 1 Cor 6:19-20.
+- **1489D** · …things are fornication, uncleanness, debauchery, and what follows. — S. Gal 5:19. Not marked by Migne.
+- **1489D** · …follows. For those who are clothed in flesh — S. Compare 1 Cor 15:50; Gal 5:21. Not marked by Migne. T. Migne prints σαρκοφόροι, "flesh-bearers", that is, those who live by the flesh. His Latin has "those who corrupt their own house", which would be οἰκοφθόροι.
+- **1492A** · …the beauty of women many have gone astray.» — S. Sir 9:8.
+- **1492A** · …many have gone astray.» And, «Do not carouse — T. Migne prints συμβουλοκοπήσῃς; the word of the Greek Bible, συμβολοκοπήσῃς, "carouse", is meant.
+- **1492A** · …and thou slip with thy spirit into destruction.» — S. Sir 9:9. Migne prints Eccli. 9:13, by the Latin numbering.
+- **1492A** · …is in the lifting up of her eyes.» — S. Sir 26:9. Migne prints Eccli. 26:12, by the Latin numbering.
+- **1492A** · …thou art walking in the midst of snares.» — S. Sir 9:13. Migne prints Eccli. 9:20, by the Latin numbering.
+- **1492A** · …to a harlot is one body with her?» — S. 1 Cor 6:15-16.
+- **1492A** · …that the Spirit of God dwells in you?» — S. 1 Cor 3:16.
+- **1492B** · …is holy, and that is what you are.» — S. 1 Cor 3:17.
+- **1492B** · …let it not even be named among you. — S. Eph 5:3.
+- **1492B** · …possess his own vessel in sanctification and honour.» — S. 1 Thess 4:3-4.
+- **1492B** · …without which no one shall see the Lord.» — S. Heb 12:14. T. The Apostle has "sanctification" only, without "of the body".
+- **1492B** · …except for fornication, and marries another, commits adultery.» — S. Matt 19:9. T. Migne's Latin adds the end of the verse, "And: He who marries a woman put away commits adultery"; it is not in the Greek.
+- **1492B** · …glory unto the ages. Amen. 20. ON CHASTITY — T. σωφροσύνη: soundness of mind and mastery of oneself, and in particular chastity, which is the sense throughout this homily.
+- **1492C** · …of Daniel, for so his name is interpreted) — T. The Hebrew name Daniel is explained as "judgment of God".
+- **1492C** · …free of guilt, and delivered her from death. — S. Sus 22-23, 44-62 (Dan 13 in the Latin Bible). Not marked by Migne.
+- **1492C** · …Egyptian woman, and shut up in the prison, — S. Gen 39:20.
+- **1492C** · …shut up in the prison, not long afterwards — T. Before these words Migne prints οὐ, "not", in square brackets; it is superfluous.
+- **1492D** · …not long afterwards obtained the governing of Egypt. — S. Gen 41:41.
+- **1492D** · …son should be brought to life by him. — S. 3 Kgdms 17:9-24 (1 Kgs 17:9-24). Migne gives verse 23 only.
+- **1493A** · …kept his chastity, was counted worthy to learn — T. The first letter of μαθεῖν, "learn", at the head of the column has not printed; the Latin has "learn".
+- **1493A** · …to be shown forth as a great wonderworker. — T. Gregory the Wonderworker, bishop of Neocaesarea in Pontus in the third century. The vision in which the Mother of the Lord and John gave him his creed is told in his Life by Gregory of Nyssa.
+- **1493A** · …a bride he has adorned me with adornment.» — S. Isa 61:10.
+- **1493A** · …shine forth in the kingdom of the Father, — S. Matt 13:43. Not marked by Migne.
+- **1493A** · …which pain, sadness and groaning have fled away. — S. Isa 35:10; 51:11. Not marked by Migne.
+- **1493B** · …heard about a certain king of those outside, — T. "Those outside" are the pagans. The king is not named.
+- **1493B** · …that she had a wonderful and irresistible beauty. — T. Migne prints τὴν Σπανίαν, which as a word is "Spain", but a woman is meant: Pantheia, the captive whom Cyrus refused to see (Xenophon, *Cyropaedia* 5.1). The name has been garbled. Migne's Latin makes her "a woman who played the drum", *tympanistriam*.
+- **1493B** · …If then even the ordinances of those outside, — T. Migne prints τὰ προστάγματα ἔξωθεν, "the ordinances from outside". The Latin has "those who are strangers to the faith".
+- **1493B** · …makes the man who is caught an adulterer. — S. Compare Matt 5:28. Not marked by Migne.
+- **1493C** · …it comes upon it destroys from the roots.» — S. Job 31:9-12.
+- **1493C** · …bodies a living sacrifice, holy, well-pleasing to God.» — S. Rom 12:1.
+- **1493D** · …and their children, to be chaste and pure.» — S. Titus 2:2-5, shortened.
+- **1493D** · …and justly and reverently in the present age.» — S. Titus 2:12. Migne: "Or, 'that, ungodliness and worldly desires being denied,' etc. 'Soberly' seems here to be taken for 'chastely and modestly'." The remark is on his Latin.
+- **1493D** · …Timothy: «Honour widows, those who are truly widows.» — S. 1 Tim 5:3.
+- **1493D** · …continues in supplications and prayers night and day»; — S. 1 Tim 5:5.
+- **1496A** · …our Lord and God and Saviour Jesus Christ; — S. Luke 2:36-38. Migne gives verses 37 and 38.
+
+## Chunk 0008 (ap-008)
+
+- **1496B** · …and his disciple Elisha; and perhaps Jeremiah also, — S. Compare Jer 16:2. Not marked by Migne.
+- **1496B** · …who was great among those born of women, — S. Matt 11:11. Not marked by Migne. T. John the Baptist.
+- **1496C** · …only was called the friend of the bridegroom, — S. John 3:29. Not marked by Migne.
+- **1496D** · …he shall gnash his teeth and melt away.» — S. Ps 111:10 (LXX).
+- **1497A** · …my spirit has rejoiced in God my Saviour»; — S. Luke 1:46-47.
+- **1497A** · …has looked upon the humility of his handmaid.» — S. Luke 1:48.
+- **1497A** · …from their thrones, and has exalted the humble,» — S. Luke 1:52.
+- **1497A** · …be it to me according to thy word.» — S. Luke 1:38.
+- **1497B** · …racecourse must contend lawfully, according to the Apostle. — S. 2 Tim 2:5. Not marked by Migne.
+- **1497B** · …and «flesh only,» but «against the invisible powers.» — S. Eph 6:12. T. The Apostle has "against the principalities, against the authorities"; "only" and "invisible" are added.
+- **1497B** · …a eunuch for the sake of the kingdom, — S. Matt 19:12. Not marked by Migne.
+- **1497B** · …her: such a virgin the Lord calls foolish. — S. Matt 25:3. T. The sentence is broken in the Greek too.
+- **1497C** · …But let each one test his own work, — S. Gal 6:3-4. Not marked by Migne.
+- **1497C** · …know himself, that it is a vain religion — S. Jas 1:26. Not marked by Migne.
+- **1497C** · …virginity and self-control, but have denied its power. — S. 2 Tim 3:5. Not marked by Migne.
+- **1497C** · …and always taking thought how to please him; — S. 1 Cor 7:32-35. Not marked by Migne.
+- **1497C** · …and it is one Spirit with the Lord, — S. 1 Cor 6:17. Not marked by Migne.
+- **1497C** · …«You shall be holy, for I am holy,» — S. 1 Pet 1:16; Lev 19:2. Not marked by Migne.
+- **1500A** · …eunuch for the sake of the everlasting kingdom, — S. Matt 19:12. Not marked by Migne. Migne: var. z, ἐλπίδα, "hope".
+- **1500A** · …the crown thou hast chosen, and go away — Migne: var. a, πομπεύσῃς, "go in procession".
+- **1500A** · …did not shut thee up into the hands — S. Ps 30:9 (LXX). Not marked by Migne.
+- **1500B** · …of the flesh of the Lord, without boasting. — T. This sentence and the next follow Ignatius of Antioch, *To Polycarp* 5.2, without naming him.
+- **1500B** · …God the Word. From this know the glory — Migne: var. b, ἁγνείαν, "purity".
+- **1500B** · …of me, as I also am of Christ.» — S. 1 Cor 11:1.
+- **1500B** · …therefore keep one's own heart with all watchfulness, — S. Prov 4:23. Not marked by Migne.
+- **1500C** · …holiness, and there is need of a commendation, — T. παραθέσεως, literally "of a setting before". I take it of commending one another to God at parting, since the men "part" in the next sentence. The Latin takes it of setting food on the table.
+- **1500C** · …«That the wise took oil in their vessels,» — S. Matt 25:4.
+- **1500C** · …the much-desired bridegroom; «And the doors were shut.» — S. Matt 25:10. Not marked by Migne. T. The Gospel has "door".
+- **1501A** · …glory unto the ages. Amen. 22. ON RASHNESS — T. προπέτεια: rushing forward, above all in speech. The Latin heading is "On the unbridled licence of the tongue".
+- **1501A** · …it out of the way, he shall pay.» — S. Exod 21:29, 36. Migne prints Deut. 19:16 and following. T. The law is about an ox known to gore, whose owner has been warned and has not done away with it. Antiochus makes the ox the thought that wants to talk.
+- **1501B** · …trusted in boldness of heart is a fool; — S. Prov 28:26.
+- **1501B** · …of the rash man comes near to ruin; — S. Prov 10:14, for this and the clause before it. Not marked by Migne.
+- **1501B** · …he who spares his lips shall be prudent.» — S. Prov 10:19. Migne prints Prov. 17:28.
+- **1501B** · …with his lips shall bring terror on himself.» — S. Prov 13:3. Migne prints Prov. 21:23 for the first half and Eccli. 9:25 for the second.
+- **1501B** · …it is folly to him and a reproach.» — S. Prov 18:13.
+- **1501B** · …that the fool has more hope than he.» — S. Prov 29:20.
+- **1501B** · …who is rash in word shall be hated.» — S. Sir 9:18. Migne prints Eccli. 9:25, by the Latin numbering.
+- **1501B** · …man, able to bridle the whole body also.» — S. Jas 3:2.
+- **1501B** · …be quick to hear and slow to speak.» — S. Jas 1:19.
+- **1501C** · …deceives his heart, this man's religion is vain.» — S. Jas 1:26.
+- **1501C** · …judgment. For we all stumble in many things.» — S. Jas 3:1-2.
+- **1501C** · …on behalf of the one against the other.» — S. 1 Cor 4:6.
+- **1501C** · …is not puffed up, does not behave unseemly.» — S. 1 Cor 13:4-5. Migne gives verse 4 only.
+- **1501C** · …last of all, as men condemned to death.» — S. 1 Cor 4:9.
+- **1501C** · …And this, «We are fools because of Christ.» — S. 1 Cor 4:10.
+- **1501C** · …better, then, to be silent and to be, — T. From here to "are near him" he follows Ignatius of Antioch, *To the Ephesians* 15.1-3, almost word for word, without naming him.
+- **1501D** · …who speaks does. One, then, is the teacher: — S. Matt 23:8. Not marked by Migne.
+- **1501D** · …as he spoke, so it came to be. — S. Ps 32:9; 148:5 (LXX). Not marked by Migne.
+- **1504A** · …do: who teach a knowledge falsely so called, — S. 1 Tim 6:20. Not marked by Migne.
+- **1504A** · …puffed up by the mind of the flesh, — S. Col 2:18. Not marked by Migne.
+- **1504A** · …blind men, and both falling into a pit. — S. Matt 15:14.
+- **1504A** · …both falling into a pit. For by his — T. Migne prints αὐτῷ, "to him"; αὐτοῦ, "his", is followed, as in the Latin.
+- **1504A** · …it goes forth a man shall be known. — S. Compare Sir 4:24; 27:7. Not marked by Migne.
+- **1504A** · …lovers of pleasure rather than lovers of God.» — S. 2 Tim 3:3-4. Migne prints 3:2-4.
+- **1504A** · …poor, but because he was a thief; » — S. John 12:5-6. Migne adds Mark 14:5. T. The brackets are Migne's.
+- **1504B** · …kept it for the day of my burial.» — S. John 12:7.
+- **1504C** · …hold himself in everything as of no account. — T. ἀψήφιστον, "uncounted": the monks' word for not reckoning oneself to be anything.
+- **1504D** · …saying: «Woe, you who are drunk without wine.» — S. Isa 28:1. Migne prints Isa. 29:9.
+- **1505A** · …from thee, for youth and folly are vanity.» — S. Eccl 11:10. Migne prints Prov. 4:27.
+- **1505A** · …created thee, in the day of thy youth.» — S. Eccl 12:1.
+- **1505A** · …prudent, and a hard word stirs up anger.» — S. Prov 15:1.
+- **1505A** · …foolish son is the anger of his father; — S. Prov 17:25. Migne prints Prov. 27:4-5 for the whole saying.
+- **1505B** · …prudent servant soothes the wrath of a man.» — S. Prov 18:14. Not marked by Migne.
+- **1505B** · …anger of a fool is heavier than both.» — S. Prov 27:3.
+- **1505B** · …lest he seem to himself to be wise.» — S. Prov 26:4-5. Migne gives verse 4 only.
+- **1505B** · …but the shrewd man keeps it in store.» — S. Prov 12:16. Migne prints Prov. 13:16.
+- **1505B** · …fearful word disturbs the heart of a man.» — S. Prov 12:25. Migne prints Prov. 12:23.
+- **1505B** · …a wrathful man is disturbed by angry thoughts.» — T. Migne prints Eccli. 22:23, but the sentence is not there, and I do not find it in Scripture.
+- **1505C** · …man does not work the righteousness of God.» — S. Jas 1:19-20.
+- **1505C** · …Is it not from this, from your pleasures?» — S. Jas 4:1.
+- **1505C** · …avenge yourselves, beloved, but give place to anger.» — S. Rom 12:19.
+- **1505C** · …and do not give place to the devil.» — S. Eph 4:26-27.
+- **1505C** · …be taken away from you, with all malice.» — S. Eph 4:31.
+- **1505C** · …Likewise David: «Cease from anger, and forsake wrath.» — S. Ps 36:8 (LXX).
+- **1505C** · …wrath.» And, «Be angry, and do not sin.» — S. Ps 4:5 (LXX); quoted at Eph 4:26.
+- **1505C** · …shall be liable to the Gehenna of fire.» — S. Matt 5:22, shortened.
+
+## Chunk 0009 (ap-009)
+
+- **1505** · …24. ON WRATH — T. θυμός, the heat of the moment, beside ὀργή, "anger", the subject of the homily before.
+- **1505** · …prayer, and the judgment that is on it, — S. Compare Mark 11:25. Not marked by Migne. T. "The judgment that is on it", τοῦ ταύτης κρίματος: it seems to mean the judgment that waits for the man who prays in wrath. The Latin has "the Lord's prayer and the judgment itself".
+- **1508A** · …Wrath and anger, these two, are the offspring — T. Migne prints ἥττονα, "lesser", which gives no sense; the Latin has "offspring", *nepotes*, and a word such as ἔκγονα is meant.
+- **1508A** · …fool brings out the whole of his wrath.» — S. Prov 29:11.
+- **1508A** · …tells out his anger on the same day.» — S. Prov 12:16.
+- **1508A** · …of wisdom is the fear of the Lord.» — S. Ps 110:10 (LXX); Prov 9:10. Migne gives the psalm only.
+- **1508A** · …And, «You who love the Lord, hate evil.» — S. Ps 96:10 (LXX).
+- **1508B** · …heart, and take away evil from thy flesh.» — S. Eccl 11:10.
+- **1508B** · …feels everything is a moth in the bones. — S. Prov 14:30. Not marked by Migne, and printed without quotation marks.
+- **1508B** · …And again: «A submissive answer turns away wrath; — S. Prov 15:1.
+- **1508B** · …the man quick to wrath acts without counsel.» — S. Prov 14:17.
+- **1508B** · …And again: «A prudent man bears many things.» — S. Prov 14:17. Migne prints Prov. 11:12.
+- **1508B** · …man of little soul is a mighty fool.» — S. Prov 14:29. Migne prints Prov. 13:16.
+- **1508B** · …fool.» And, «A wrathful man is not seemly.» — S. Prov 11:25, in the Greek Bible only. Migne prints Prov. 15:18.
+- **1508B** · …a wise man deals it out in part.» — S. Prov 29:11.
+- **1508B** · …for wrath rests in the bosom of fools.» — S. Eccl 7:9. Migne prints 7:10, by the Latin numbering.
+- **1508B** · …And again, «A wrathful man kindles a fight. — S. Sir 28:8. Not marked by Migne; compare Prov 15:18.
+- **1508B** · …fight. For a wrathful man cannot be justified.» — S. Sir 1:22. Not marked by Migne.
+- **1508C** · …the midst of those who are at peace.» — S. Sir 28:9. Migne prints Eccli. 28:11, by the Latin numbering.
+- **1508C** · …And he adds: «Do not be the companion — Migne: var. c, φίλος, "friend".
+- **1508C** · …an angry friend, lest thou learn his way.» — S. Prov 22:24-25. Migne prints Eccli. 41:25.
+- **1508C** · …asp that is deaf and stops her ears.» — S. Ps 57:5 (LXX).
+- **1508D** · …malice, blasphemy, filthy talk, out of your mouth.» — S. Col 3:8.
+- **1508D** · …on: «For God has called us in peace.» — S. 1 Cor 7:15. Migne prints 1 Pet. 5:10.
+- **1508D** · …another also, «The rulers began to be wrathful.» — S. Hos 7:5. Migne prints Matt. 2:3.
+- **1508D** · …were in Bethlehem, and in all its borders, — S. Matt 2:16. Not marked by Migne.
+- **1509D** · …worsted by pleasure shall not escape its bonds. — T. The bonds of sadness; so the Latin takes it.
+- **1509D** · …the world shall be sad over many things; — T. After the next words the Latin has a comparison that is not in the Greek: as the smelter's art wears down lead, so the sadness of this world wears down the mind.
+- **1512A** · …the salvation of my face, and my God.» — S. Ps 41:6-7 (LXX).
+- **1512B** · …in a garment and a worm in wood, — S. Compare Prov 25:20, in the Greek Bible only. Not marked by Migne.
+- **1512B** · …many, and there is no profit in it.» — S. Sir 30:23. Migne prints Eccli. 30:24-25, by the Latin numbering.
+- **1512B** · …And, «Sadness of heart will bend down strength.» — S. Sir 38:18, for both sayings. Migne prints Eccli. 38:19, by the Latin numbering.
+- **1512B** · …put it away; remember what its end is.» — S. Sir 38:20. Migne prints Eccli. 38:21, by the Latin numbering.
+- **1512B** · …is.» Take away then from thyself this sadness, — T. From here to "put on all cheerfulness" he follows Hermas, *Mandate* 10.2.5 to 10.3.4, almost word for word, without naming him.
+- **1512B** · …sadden the Holy Spirit who dwells in thee; — S. Eph 4:30. Not marked by Migne.
+- **1512C** · …works lawlessness, since he does not give thanks — T. ἐξομολογούμενον: "give thanks" or "confess". The Latin lacks the "not". Hermas has it: "neither making petition nor giving thanks to the Lord".
+- **1512D** · …but the sadness of the world works death. — S. 2 Cor 7:10.
+- **1512D** · …of heart shall not be added to it.» — S. Prov 10:22, its opening filled out from Prov 10:6. Migne gives 10:6 only. T. The brackets are Migne's.
+- **1512D** · …again: «A glad heart makes for good health; — T. Migne prints καρδίαν εὐφραινομένην εὐεκτὴν ποιεῖ, "makes a glad heart healthy", with no subject; the text of Proverbs is followed.
+- **1513A** · …the bones of a sad man dry up.» — S. Prov 17:22.
+- **1513A** · …strength, so that we despaired even of life. — S. 2 Cor 1:8.
+- **1513A** · …But God, who comforts the humble, comforted us.» — S. 2 Cor 7:6.
+- **1513A** · …am afflicted; my eye was troubled with wrath, — S. Ps 30:10 (LXX).
+- **1513A** · …I roared from the groaning of my heart.» — S. Ps 37:9 (LXX).
+- **1513A** · …enemy, and by the affliction of the sinner.» — S. Ps 54:3-4 (LXX).
+- **1513A** · …of the deep, and there is no standing.» — S. Ps 68:2-3 (LXX).
+- **1513B** · …servant; for I am afflicted, hear me quickly. — S. Ps 68:18 (LXX).
+- **1513B** · …my refuge from the affliction that surrounds me. — S. Ps 31:7 (LXX).
+- **1513B** · …before thee; incline thine ear to my supplication.» — S. Ps 87:3 (LXX).
+- **1513B** · …loose the sons of those put to death.» — S. Ps 101:20-21 (LXX).
+- **1513B** · …for all that he has given to me?» — S. Ps 115:3 (LXX). Migne prints Psal. 115:12, by the Latin numbering.
+- **1513B** · …me and brought me into a wide place.» — S. Ps 117:5 (LXX).
+- **1513B** · …weep and lament, but the world shall rejoice.» — S. John 16:20.
+- **1513B** · …the woman giving birth, that she has sadness. — S. John 16:21. Not marked by Migne.
+- **1513C** · …and your joy no one takes from you.» — S. John 16:22.
+
+## Chunk 0010 (ap-010)
+
+- **1516A** · …falls upon the monk about the sixth hour, — T. The sixth hour is midday. The demon of acedia is the "noonday demon" of Ps 90:6 (LXX).
+- **1516B** · …will he hear the signal for the meal? — T. σημαντήρ: the board or bar that is struck to call the monks together. ἄριστον is the first meal of the day.
+- **1516B** · …suggests thoughts to him also, step by step, — T. μετὰ ὑποβάσεως, as printed; perhaps "one under another". The Latin has "a series of thoughts".
+- **1516B** · …as a great plant that is taken up, — T. φυτὸν μέγα ἀφαιρούμενον, as printed. The Latin has "removed from its place".
+- **1516C** · …a waterless cloud is chased by the wind, — S. Compare Jude 12; Prov 25:14. Not marked by Migne.
+- **1516D** · …he shoots us down with his own darts, — S. Compare Eph 6:11, 16. Not marked by Migne.
+- **1517B** · …as a pattern, that you might imitate us.» — S. 2 Thess 3:7-9.
+- **1517B** · …continually to meditate on the words of David: — T. The Greek has only "And continually to meditate", hanging on "it is of great profit to us".
+- **1517B** · …to thee have I lifted up my soul.» — S. Ps 142:7, 3-4, 7, 8 (LXX).
+- **1517B** · …a spirit of acedia has cried to thee. — S. Bar 3:1. Not marked by Migne. T. Baruch's word is the monks' own, ἀκηδία, here in the plural; so also the verb "grown weary" in the psalm just quoted, "was weary" in Ps 60 and "from acedia" in Ps 118 below.
+- **1517C** · …that I may be able to bear it. — S. 1 Cor 10:13. Not marked by Migne.
+- **1517C** · …it. Deliver me from perverse and wicked thoughts. — S. Compare 2 Thess 3:2. Not marked by Migne.
+- **1517C** · …Christ, imprint and radiance of thy blessed Father, — S. Heb 1:3. Not marked by Migne.
+- **1517D** · …say: I know, O Master, lover of souls, — S. Wis 11:26. Not marked by Migne.
+- **1520A** · …for thou, my God, hast heard my prayers.» — S. Ps 60:3-6 (LXX).
+- **1520A** · …O Lord, make me firm in thy words. — S. Ps 118:28 (LXX).
+- **1520A** · …to him who knocks it shall be opened; — S. Matt 7:8.
+- **1520A** · …saved thee; go, with thy thoughts at peace. — S. Mark 10:52, with the "go in peace" of Luke 7:50. Migne gives the first only.
+- **1520B** · …glory unto the ages. Amen. 27. ON DESPAIR — T. Migne prints ΛΟΓΟΣ Ζʹ, "Homily 7", for ΚΖʹ, 27.
+- **1520B** · …«is to do the will of my Father»; — S. John 4:34.
+- **1520B** · …Father is that every man should be saved), — S. 1 Tim 2:4. Not marked by Migne.
+- **1520B** · …him. We then, who have put on Christ — S. Gal 3:27. Not marked by Migne.
+- **1520C** · …to call the just, but sinners to repentance,» — S. Luke 5:32.
+- **1520C** · …who turns away, does he not turn back?» — S. Jer 8:4.
+- **1520C** · …people has turned away with a shameless turning.» — S. Jer 8:22, joined to Jer 8:5. Migne gives the first only.
+- **1520C** · …says, «and I will draw near to you.» — S. Jas 4:8, turned into God's own words; compare Zech 1:3. T. Migne prints ἐγγυῶ, "I stand surety"; ἐγγιῶ, "I will draw near", is meant.
+- **1520C** · …near to you.» For he cares about us, — S. 1 Pet 5:7. Not marked by Migne.
+- **1520C** · …one who bought us with his own blood. — S. Compare Acts 20:28; Rev 5:9. Not marked by Migne.
+- **1520C** · …life of man is a place of trial; — S. Job 7:1. Not marked by Migne.
+- **1520D** · …put the rope of the noose about him. — S. Matt 27:5.
+- **1520D** · …offered most bitter tears from a burning heart. — S. Matt 26:75. Not marked by Migne.
+- **1521A** · …tread upon the head of thee, the serpent. — S. Compare Gen 3:15; Luke 10:19. Not marked by Migne.
+- **1521A** · …away into the abyss, obtained what they asked, — S. Luke 8:31-32. Not marked by Migne.
+- **1521B** · …from the death that is of the mind? — T. τοῦ νοητοῦ θανάτου: the death of the soul, which the mind alone can see.
+- **1521B** · …Lord Jesus Christ, the light of the world, — S. John 8:12. Not marked by Migne. T. In the Greek these words may belong to the Father or to Christ.
+- **1521B** · …many falls. Incline thine ear to my supplication, — S. Ps 87:3 (LXX). Not marked by Migne.
+- **1521D** · …knowest how to loose those who are fettered, — S. Ps 145:7 (LXX). Not marked by Migne.
+- **1521D** · …understandest, who art the knower of hidden things. — S. Sus 42 (Dan 13:42). Not marked by Migne.
+- **1524A** · …takest no delight in the destruction of sinners, — S. Compare Ezek 33:11; Wis 1:13. Not marked by Migne.
+- **1524A** · …off my sackcloth, and gird me with gladness.» — S. Ps 29:12 (LXX).
+- **1524B** · …whom pain, sadness and groaning have fled away. — S. Isa 35:10; 51:11. Not marked by Migne.
+- **1524B** · …obtain eternal life in Christ Jesus our Lord. — S. Compare Ps 4:7 (LXX); Rom 6:23. Not marked by Migne.
+- **1524B** · …for those who have fallen away from it — T. αὐτῆς, feminine: from the cause, or from the life.
+- **1524C** · …not know the dog that is despaired of. — S. Eccl 9:4-5. Migne gives verse 4 only. T. The Bible has "the dead know nothing". "The dog that is despaired of" is no part of the verse, and may have been a marginal gloss: "the dog, that is, the man despaired of".
+- **1524C** · …for we are not ignorant of his designs.» — S. 2 Cor 2:7-8, 11.
+- **1524D** · …may be made manifest in our mortal flesh.» — S. 2 Cor 4:8-11.
+- **1524D** · …we also suffer; and our hope is firm.» — S. 2 Cor 1:3-7.
+- **1525A** · …receive me as one of thy hired men; — S. Luke 15:18-19. Migne gives verse 18 only.
+- **1525A** · …bring me, the lost sheep, into thy fold, — S. Luke 15:4-6. Not marked by Migne.
+- **1525A** · …I know thee, O Master, the good shepherd, — S. John 10:11-12. Not marked by Migne.
+- **1525A** · …hope, physician of the despaired of. Bind up, — Migne: var. d, "ἐπίδησον, 'bind up, draw tight'; read ἐπικήδησον ['take care of']."
+- **1525A** · …wounds that I was given by the robbers. — S. Luke 10:30, 34. Not marked by Migne.
+- **1525A** · …of a physician, but those who are sick.» — S. Matt 9:12; the wording is that of Luke 5:31.
+- **1525B** · …«See, thou hast become whole; sin no more.» — S. John 5:14.
+- **1525B** · …to you, he will do them justice speedily.» — S. Luke 18:1-8. T. "Is he slow with them" is μακροθυμεῖ, the verb of long-suffering.
+
+## Chunk 0011 (ap-011)
+
+- **1528A** · …a reviler, and reckless, and hated by God. — Migne: var. e, "'A man of knowledge will not grumble'; a prudent or experienced man will not grumble, and whatever happens to the just man will not grieve him." T. The first saying is Sir 10:25, the second Prov 12:21.
+- **1528B** · …Jews in the desert, who grumbled against God, — Migne: note o, "Augustine on John: 'By nothing is that Jewish people said to have offended God more than by grumbling against God.'" T. The mark (o) is not found in the text; the note belongs at these words by its sense.
+- **1528B** · …grumbling is not against us, but against God.» — S. Exod 16:8. T. The opening words are not in that verse; compare Num 11:1; Exod 15:24.
+- **1528B** · …me, and why do you tempt the Lord?» — S. Exod 17:2.
+- **1528B** · …call the sweet bitter, and the bitter sweet.» — S. Isa 5:20.
+- **1528C** · …he adds: «You who grumble, learn to obey.» — S. Isa 29:24. T. The prophet has "shall learn".
+- **1528C** · …his word, and they grumbled in their tents.» — S. Ps 105:24-25 (LXX). Migne gives verse 25 only.
+- **1528C** · …right hand is a right hand of iniquity.» — S. Ps 143:8 (LXX). T. Migne prints ἡ δεξιὰ αὐτῶν ἀδικίας; the second δεξιὰ of the psalm has fallen out.
+- **1528C** · …own desires, and their mouth speaks swollen words.» — S. Jude 16.
+- **1528C** · …blame and innocent, children of God without blemish.» — S. Phil 2:14-15. Migne gives verse 14 only.
+- **1528D** · …with the Holy Spirit,» according to the Scripture. — S. Prov 15:4. Migne prints Prov. 12:18, and for the second half Prov. 21:23.
+- **1528D** · …useless grumbling, and spare your tongue from slander.» — S. Wis 1:11.
+- **1528D** · …in wisdom that they have asked about this.» — S. Eccl 7:10. Migne prints Eccle. 7:11, by the Latin numbering.
+- **1529A** · …«Why do you eat and drink with sinners?» — S. Luke 5:30.
+- **1529A** · …the bread that came down out of heaven.» — S. John 6:41.
+- **1529A** · …unless my Father who sent me draws him.» — S. John 6:43-44.
+- **1529A** · …burden of the day and the burning heat.» — S. Matt 20:12.
+- **1529B** · …do what I will with what is mine?» — S. Matt 20:13-15.
+- **1529B** · …«Is thine eye evil, because I am good?» — S. Matt 20:15.
+- **1529C** · …also are those who bring us the tale. — T. As we choose to listen or not, such men come to us or stay away. So the Latin also takes it.
+- **1532A** · …to the new dough of obedience and thanksgiving. — S. 1 Cor 5:7-8. Not marked by Migne. T. The leaven "which has grown old and turned sour" is from Ignatius, *Magnesians* 10.2, who is not named.
+- **1532A** · …able to prepare a table in the desert?» — S. Ps 77:19 (LXX).
+- **1532A** · …angry with them, and behold, Miriam was leprous. — S. Num 12:1-2, 9-10. Migne gives verse 2 only.
+- **1532B** · …lips in, going crookedly, shall be tripped up.» — S. Prov 20:13, joined to Prov 6:2 and 10:8. Migne prints Prov. 10:19.
+- **1532B** · …but the fool entangles himself in such things.» — S. Prov 20:3. Migne prints Eccli. 5:15.
+- **1532B** · …his tongue keeps his soul out of affliction.» — S. Prov 26:21, joined to Prov 21:23. Migne prints Prov. 13:3.
+- **1532B** · …«He who loves life will spare his mouth.» — S. Prov 16:17, the end of the verse, in the Greek Bible only. Migne prints a place in Ecclesiasticus, not fully legible.
+- **1532B** · …a fight, lest thou repent at the last.» — S. Prov 25:7-8. Migne gives verse 8 only.
+- **1532B** · …and are not ashamed to press upon me.» — S. Job 19:3.
+- **1532B** · …secretly slandered his neighbour, him I drove out.» — S. Ps 100:5 (LXX).
+- **1532C** · …thy mother's son thou didst set a stumbling-block.» — S. Ps 49:19-20 (LXX).
+- **1532C** · …all the words of ruin, a deceitful tongue.» — S. Ps 51:5-6 (LXX).
+- **1532C** · …unjust things did not prosper before my eyes.» — S. Ps 100:7 (LXX).
+- **1532C** · …eyes.» «For indeed rulers sat and slandered me.» — S. Ps 118:23 (LXX).
+- **1532C** · …brother, slanders the law, and judges the law.» — S. Jas 4:11.
+- **1532C** · …deceit, and hypocrisies, and envyings, and all slanders.» — S. 1 Pet 2:1.
+- **1532D** · …not cast out the demons except by Beelzebul, — Migne: "Read 'Beelzebub', the idol of the fly."
+- **1532D** · …the kingdom of God has come upon you.» — S. Matt 12:24, 27-28.
+- **1533A** · …one, leading away to the road of destruction, — S. Compare Matt 7:13. Not marked by Migne.
+- **1533A** · …wicked word is an abomination to the Lord.» — S. Exod 23:1, joined to Deut 17:1. Migne prints Exod. 20:7 and Levit. 19:15. T. In Deuteronomy "word" means "thing", and the matter is a blemished victim.
+- **1533B** · …they have destroyed many who were at peace.» — S. Sir 28:13. Migne prints Eccli. 28:15, by the Latin numbering. T. Sirach passes here under the name of Solomon.
+- **1533B** · …gives heed to it shall not find rest.» — S. Sir 28:14, 16. Migne prints Eccli. 28:20, by the Latin numbering.
+- **1533B** · …an evil death is the death it gives.» — S. Sir 28:17, 21. Migne prints Eccli. 28:21, 25, by the Latin numbering.
+- **1533B** · …with thee have laid an ambush beneath thee.» — S. Obad 7, not Habakkuk. Migne: "Rather Jer. 38:22." T. Jeremiah has "men who were at peace with thee", but only Obadiah has the ambush.
+- **1533B** · …a wounding dart, and their words are deceitful.» — S. Jer 9:8.
+- **1533B** · …from evil, and thy lips from speaking deceit.» — S. Ps 33:14 (LXX).
+- **1533B** · …tongues they dealt deceitfully; judge them, O God, — S. Ps 5:10-11 (LXX). Migne gives verse 11 only.
+- **1533C** · …the poison of asps is under their lips. — S. Ps 13:3 (LXX); 139:4 (LXX).
+- **1533C** · …a lawless word they laid down against me.» — S. Ps 40:8-9 (LXX).
+- **1533C** · …in their disgrace as in a double cloak.» — S. Ps 108:29 (LXX), for both sayings.
+- **1533C** · …from unjust lips and from a deceitful tongue.» — S. Ps 119:2 (LXX).
+- **1533C** · …tongue.» But me too, of these same things: — T. ἀλλὰ κἀμὲ αὐτῶν, as printed, hangs loose; the sense seems to be: "and free me too from the faults of such men".
+- **1533C** · …thy servant, that I may be without blemish.» — S. Ps 18:13-14 (LXX).
+- **1533C** · …do not lie in ambush with thy tongue; — S. Sir 5:14. Migne prints Eccli. 5:16, by the Latin numbering.
+- **1533C** · …tongue; for the whisperer defiles his own soul. — S. Sir 21:28. Migne prints Eccli. 21:31, by the Latin numbering.
+- **1533C** · …man of shifty tongue shall fall into evils.» — S. Prov 17:20. Migne prints Eccli. 28:15.
+- **1533D** · …those who master it shall eat its fruits.» — S. Prov 18:21.
+- **1533D** · …his own heart, this man's religion is vain.» — S. Jas 1:26.
+- **1533D** · …great a fire kindles how great a forest!» — S. Jas 3:5.
+- **1536A** · …setting on fire the wheel of our birth.» — S. Jas 3:6, for both sayings.
+- **1536A** · …that the serpent cast Eve out of paradise. — S. Gen 3:1-5, 23. Not marked by Migne.
+- **1536A** · …he who has not slipped with his tongue.» — S. Sir 25:8. Migne prints Eccli. 14:1, a similar saying.
+- **1536A** · …been sheltered from the face of the tongue.» — S. Sir 28:19. Migne prints Eccli. 28:23, by the Latin numbering.
+- **1536A** · …slip from the pavement than from the tongue.» — S. Sir 20:18. Not marked by Migne.
+- **1536A** · …rivalries, and slanders, whisperings, conceits,» and what follows. — S. 2 Cor 12:20.
+- **1536B** · …the abundance of the heart the mouth speaks.» — S. Luke 6:45. Migne prints Matt. 12:34-35, the parallel.
+- **1536C** · …not condemn, that you may not be condemned,» — S. Luke 6:37.
+- **1536C** · …then, as one who does not know it, — T. ὡς οὐκ οἶδας. The Latin takes it with what goes before: "as if thou didst not know" that these things come by God's judgment.
+- **1536D** · …clear that thou art waiting for the Lord. — S. Compare Ps 26:14 (LXX). Not marked by Migne.
+- **1536D** · …of words do not throw in a saying. — S. Sir 11:7-8. Migne gives Eccli. 11:7 and, for the second half, Prov. 18:13.
+- **1536D** · …life are in the hand of the tongue.» — S. Prov 18:21.
+- **1536D** · …fool, lest he sneer at thy wise words.» — S. Prov 23:9. Not marked by Migne.
+- **1536D** · …lips in, going crookedly, shall be tripped up.» — S. Prov 10:8. Migne prints Prov. 2:1 and 22:12.
+- **1536D** · …the ungodly speak, do not set thy heart; — S. Eccl 7:21. Not marked by Migne.
+- **1537A** · …of the heaven will carry thy voice away.» — S. Eccl 10:20.
+- **1537A** · …forgiving each other, if anyone has a complaint — T. Migne prints μορφὴν, "form", a slip for the Apostle's μομφὴν, "complaint", which is followed here.
+- **1537A** · …on love, which is the bond of perfection.» — S. Col 3:13-14. T. "Put on" is supplied; it stands in verse 12 of the letter.
+- **1537A** · …to Paul, who anoints us for the contest, — T. ἐπαλείφοντι: the word for the trainer who oils the wrestler.
+- **1537A** · …to their faces for the sake of gain.» — S. Jude 16.
+- **1537A** · …the Pharisees alone, as men who justify themselves. — S. Compare Luke 16:15. Not marked by Migne.
+- **1537B** · …is not lawful to do on the Sabbath.» — S. Matt 12:1-2. Migne gives verse 2 only.
+- **1537B** · …for any to eat but the priests alone?» — S. Matt 12:3-4; the end is nearer to Mark 2:26.
+- **1537B** · …of man is Lord of the Sabbath also.» — S. Matt 12:7-8. Migne gives verse 7 only.
+
+## Chunk 0012 (ap-012)
+
+- **1537C** · …being at war over who is to lead; — T. πολεμούμενος τοῦ καθηγεῖσθαι, literally "warred upon for being the leader": the ambition to lead makes the war in which he is shaken.
+- **1537C** · …them, and swallowed them up, and their houses. — S. Num 16:1-3, 31-32. Migne prints "Num. 16:1, 2 and following".
+- **1537C** · …themselves against the rule that is from God, — S. Compare Rom 13:1-2. Not marked by Migne.
+- **1537D** · …corrupted in mind, worthless as to the faith.» — S. 2 Tim 3:8. T. Μαμβρὶς, as printed; the common text of the letter has Jambres.
+- **1540A** · …the faith, and at once he was blinded. — S. Acts 13:8-11.
+- **1540A** · …for he has greatly stood against our words.» — S. 2 Tim 4:14-15.
+- **1540A** · …the reverent man has perished from the earth. — S. Mic 6:12; 7:2. Migne prints 6:12 and 6:2.
+- **1540A** · …will send upon him an angel without mercy.» — S. Prov 17:11.
+- **1540A** · …who is shameless of face shall be hated; — S. Eccl 8:1, for both sayings. Migne prints Prov. 17:24 and Eccli. 20:5.
+- **1540A** · …one who utters unjust things shall escape notice. — S. Wis 1:8.
+- **1540B** · …to himself, to whom will he be good?» — S. Sir 14:5.
+- **1540B** · …things; but those who know themselves are wise.» — S. Prov 13:10. Migne gives a further place, Eccli. 14:22, for the second half.
+- **1540B** · …«We treated Babylon, and she was not healed.» — S. Jer 51:9 (28:9 in the Greek Bible).
+- **1540B** · …shall eat the good things of the land.» — S. Isa 1:19.
+- **1540B** · …the lot that puts an end to contradictions. — S. Prov 18:18. Not marked by Migne.
+- **1540C** · …you by what authority I do these things.» — S. Matt 21:23-24.
+- **1540D** · …the time of judgment, for an idle word; — S. Matt 12:36.
+- **1540D** · …against the great ones too, in the Lord. — S. Compare Luke 16:10. Not marked by Migne.
+- **1541A** · …our heart and our body with all watchfulness, — S. Prov 4:23. Not marked by Migne.
+- **1541A** · …speak with steadiness, as men who are full-grown, — T. ὡς αὐτοτελεῖς: complete in themselves, needing no one to rule them. The Latin has "as becomes the perfect".
+- **1541A** · …that teachest others, dost thou not teach thyself?» — S. Rom 2:21.
+- **1541A** · …evil men, nor desire to be with them.» — S. Prov 24:1.
+- **1541A** · …he adds, saying: «An uncovered mouth makes confusions, — S. Prov 26:28. Migne prints Prov. 2:12.
+- **1541A** · …mouth makes confusions, and the fool multiplies words.» — S. Eccl 10:14. Migne prints Prov. 10:14.
+- **1541A** · …again: «He who multiplies speech shall be abhorred. — S. Sir 20:8. Migne prints Eccli. 9:25.
+- **1541A** · …his lips will be a man of understanding.» — S. Prov 10:19.
+- **1541A** · …to thee in it, do not reveal it.» — S. Sir 19:8, for both sayings. Migne prints Eccli. 12:8 and 43:11.
+- **1541B** · …it will turn out for you as wisdom.» — S. Job 13:5. Migne prints Eccli. 20:5 and Job 23:5.
+- **1541B** · …man who has not slipped with his mouth.» — S. Sir 14:1.
+- **1541B** · …strife; and he who hates chatter lessens evil.» — S. Sir 19:6. Migne prints Prov. 10:19 and, for the second half, Eccli. 19:5.
+- **1541B** · …for the beginning of his mouth is folly.» — S. Eccl 10:12-13. Migne prints Prov. 5:2, 7. T. Migne prints ἀρετὴ, "the virtue of his mouth", a slip for ἀρχὴ, "the beginning", which is followed here, with the Latin.
+- **1541B** · …mouth is folly.» And, «The fool multiplies words.» — S. Eccl 10:14.
+- **1541B** · …«He who loves life will spare his mouth.» — S. Prov 16:17, the end of the verse, in the Greek Bible only. Migne prints Prov. 29:18.
+- **1541B** · …same way the Apostle also: «Let no rotten — Migne: var. f, "λόγος σαπρός, 'a decayed, faulty word'."
+- **1541B** · …it may give grace to those who hear.» — S. Eph 4:29. Migne prints 4:26.
+- **1541C** · …account for it in the day of judgment.» — S. Matt 12:36.
+- **1544A** · …with thine eyes the things that are hidden.» — S. Sir 3:21-22. Migne prints Eccli. 3:22, 23, by the Latin numbering.
+- **1544A** · …out words, lawsuits and fights will come out.» — S. Prov 30:33.
+- **1544A** · …thou wilt be at a loss for light.» — S. Sir 3:23, 25. Migne prints Eccli. 3:22 for both.
+- **1544A** · …saying: Where is the promise of his coming?» — S. 2 Pet 3:3-4.
+- **1544B** · …count the long-suffering of the Lord as salvation.» — S. 2 Pet 3:14-15.
+- **1544B** · …deceivers of minds, whose mouths must be stopped; — Migne: var. g, "ἐπιστομίζειν, 'to stop up, to close'."
+- **1544B** · …overturn whole houses, teaching what they ought not.» — S. Titus 1:10-11.
+- **1544B** · …elsewhere: «For even when I was with you, — T. ἤμην, "I was", as printed; the Apostle has ἦμεν, "we were".
+- **1544B** · …walking in disorder, doing no work, but meddling.» — S. 2 Thess 3:10-11.
+- **1544C** · …Caesar, and the things of God to God.» — S. Matt 22:17-21; "Shall we give, or shall we not give?" is from Mark 12:14.
+- **1544C** · …God.» And they went away put to shame; — S. Compare Matt 22:22. Not marked by Migne.
+- **1544D** · …to God. Let us not then give ourselves — T. Migne prints αὐτοὺς, "them"; ἑαυτοὺς, "ourselves", is meant, as in the Latin.
+- **1544D** · …who does the work of the Lord carelessly.» — S. Jer 48:10 (31:10 in the Greek Bible).
+- **1544D** · …all things be done decently, and in order.» — S. 1 Cor 14:40.
+- **1544D** · …Uzziah doing amiss, in offering incense to God? — S. 2 Chr 26:16-21. Migne prints "IV Reg. 12, throughout", taking the name for Jehoiada.
+- **1544D** · …to God? And what Saul, in offering sacrifice? — S. 1 Kgdms 13:9-14 (1 Sam 13:9-14). Migne gives verse 13 only.
+- **1545A** · …shall bring nothing at all to an end.» — S. Hab 2:5. Migne prints Prov. 21:24.
+- **1545A** · …who sets me at nought shall be dishonoured.» — S. 1 Kgdms 2:30 (1 Sam 2:30).
+- **1545A** · …fears a commandment, this man is in health.» — S. Prov 13:13. Migne prints Prov. 19:16.
+- **1545A** · …a lord, where is the fear of me?» — S. Mal 1:6, as Migne marks it. T. The Greek names Micah.
+- **1545A** · …is no fear of God before his eyes.» — S. Ps 35:2 (LXX).
+- **1545B** · …shall the ungodly man and the sinner appear? — S. 1 Pet 4:17-18. Migne gives verse 17 only.
+- **1545B** · …we may not be condemned with the world.» — S. 1 Cor 11:30-32.
+- **1545B** · …and safety, then sudden destruction comes upon them.» — S. 1 Thess 5:2-3.
+- **1545B** · …not put it off from day to day. — S. Sir 5:6-7, for the two sayings. Migne prints Eccli. 5:6, 7, 8, by the Latin numbering.
+- **1545C** · …will judge a man according to his works. — S. Sir 16:12. Not marked by Migne.
+- **1545C** · …be remembered; in his sin he shall die. — S. Ezek 18:24.
+- **1545C** · …him, I will judge him, says the Lord.» — S. Ezek 18:30.
+- **1545C** · …those who get drunk are drunk at night.» — S. 1 Thess 5:6-7.
+- **1545C** · …back the time, for the days are evil.» — S. Eph 5:8, 16.
+- **1545D** · …do not know the Son of man comes.» — S. Matt 24:42-44.
+
+## Chunk 0013 (ap-013)
+
+- **1548A** · …«Thou servant,» he says, «both wicked and slothful.» — S. Matt 25:26.
+- **1548A** · …eagerness, and cast away from us all sloth, — T. The turn of phrase is that of Ps 2:3 (LXX), "and let us cast away from us their yoke".
+- **1548A** · …think that godliness is a means of gain, — S. 1 Tim 6:5. Not marked by Migne.
+- **1548A** · …fair speech deceive the hearts of the guileless. — S. Rom 16:18. Not marked by Migne.
+- **1548A** · …not become, as Paul says, traffickers in Christ, — T. Migne prints χρηστέμποροι, as if "traffickers in goodness"; χριστέμποροι is meant, and the Latin so took it. Paul does not use the word; compare 2 Cor 2:17.
+- **1548A** · …ministers of light, when they belong to darkness. — S. 2 Cor 11:13-15, freely.
+- **1548A** · …Rather let us live worthily of our calling — S. Eph 4:1. Not marked by Migne.
+- **1548A** · …our profession, in holiness and justice and godliness, — S. 1 Thess 2:10; Titus 2:12. Not marked by Migne.
+- **1548B** · …Lord, but also of angels and of men. — S. 2 Cor 8:21, with the angels added. Not marked by Migne.
+- **1548B** · …just, that God may be glorified in all. — S. Compare 1 Pet 4:11. Not marked by Migne.
+- **1548B** · …Master, on which the heavens shall be dissolved, — S. 2 Pet 3:12. Not marked by Migne.
+- **1548B** · …the powers of the heavens shall be shaken; — S. Matt 24:29-30. Not marked by Migne.
+- **1548B** · …because mighty are the works of his words. — S. Joel 2:11. Not marked by Migne.
+- **1548B** · …he threatens the sea, and dries it up. — S. Nah 1:3-4. Not marked by Migne.
+- **1548C** · …like fire, and his chariots like storm winds; — S. Isa 66:15. Not marked by Migne.
+- **1548C** · …storm winds; and fire shall go before him. — S. Ps 96:3 (LXX). Not marked by Migne.
+- **1548C** · …but the slothful and worthless to eternal punishment. — S. John 5:28-29, joined to Matt 25:46. Not marked by Migne.
+- **1548C** · …and books lie open, where deeds are uncovered. — S. Dan 7:9-10. Not marked by Migne.
+- **1548D** · …want, like a bad man, shall run away.» — S. Prov 6:11a, in the Greek Bible only. Migne prints Prov. 6:11.
+- **1548D** · …who chases idleness shall be filled with poverty.» — S. Prov 28:19. Migne prints Prov. 12:11, which is nearly the same.
+- **1548D** · …and through idleness of hands the house drips.» — S. Eccl 10:18.
+- **1548D** · …the hands of the vigorous shall make rich.» — S. Prov 10:4.
+- **1548D** · …his hands do not choose to do anything.» — S. Prov 21:25.
+- **1548D** · …it makes ready its food in the summer. — S. Prov 6:6-8. Migne gives verse 6 only, and closes the quotation after "wiser than it".
+- **1549A** · …kings and common men take for their health. — S. Prov 6:8a-b, in the Greek Bible only. Not marked by Migne; he closes the quotation after "worker".
+- **1549A** · …to thee, and want, like a good runner.» — S. Prov 6:9-11, shortened.
+- **1549A** · …in our shame, and our dishonour covered us. — S. Jer 3:25.
+- **1549A** · …Woe to us, for we are in misery.» — S. Jer 4:13. Not marked by Migne.
+- **1549A** · …stone, and everyone will hiss at his dishonour.» — S. Sir 22:1.
+- **1549A** · …is reproached, the slothful man is not ashamed. — S. Prov 20:4. Not marked by Migne.
+- **1549A** · …man is like the filth of a dunghill.» — S. Sir 22:2.
+- **1549B** · …slothful, fervent in the spirit, serving the Lord.» — S. Rom 12:11.
+- **1549B** · …hands for battle, and my fingers for war», — S. Ps 143:1 (LXX).
+- **1549B** · …from the Lord: «Thou wicked and slothful servant.» — S. Matt 25:26.
+- **1549B** · …slothful servant.» And, «Take the talent from him, — S. Matt 25:28.
+- **1549B** · …be the weeping and the gnashing of teeth.» — S. Matt 25:30.
+- **1549B** · …servant. Over a few things thou wast faithful, — T. Migne prints εἷς, "one"; the Gospel's ἦς, "thou wast", is meant.
+- **1549B** · …thee; enter into the joy of thy Lord.» — S. Matt 25:21.
+- **1549D** · …«Your abundance for the lack of the poor.» — S. 2 Cor 8:14, with "the poor" for the apostle's "them".
+- **1549D** · …thyself, being poor, to match a rich man.» — S. Prov 23:4. Migne prints Eccli. 13:2.
+- **1552A** · …he it is who shall be threatened besides. — S. Sir 13:3, where the Greek Bible ends "and he shall beg besides". Not marked by Migne.
+- **1552A** · …knock against it, and it will be broken.» — S. Sir 13:2. Migne prints 13:3.
+- **1552A** · …it up, and will spoil thy fair words.» — S. Prov 23:4, 7-8, shortened. Migne prints Eccli. 13:6.
+- **1552A** · …humble; they drank wine got by false accusations.» — S. Amos 2:7-8. Migne prints 2:6-8.
+- **1552A** · …do wrong, and defraud, and that to brothers.» — S. 1 Cor 6:7-8.
+- **1552B** · …unjust shall not inherit the kingdom of God?» — S. 1 Cor 6:7, 9. Migne gives verse 9 only.
+- **1552B** · …with their finger they will not move them.» — S. Matt 23:4.
+- **1552C** · …thou art, and to earth thou shalt go.» — S. Gen 3:19.
+- **1552C** · …of Egypt, whose limbs fell in the wilderness: — S. Heb 3:17; compare Num 14:29. Not marked by Migne.
+- **1552C** · …and in his law they would not walk.» — S. Ps 105:25 joined to Ps 77:10 (LXX). Migne gives the second only.
+- **1552C** · …and a reproach to those who had disobeyed. — S. Exod 16:19-20. Not marked by Migne.
+- **1552D** · …those who had disobeyed. Alas for the disobedience! — T. The first word stands in the worn edge of the page in both copies; I read ὤ, "O", which the case of the next words asks for.
+- **1552D** · …Prophet says: «Man ate the bread of angels.» — S. Ps 77:25 (LXX).
+- **1552D** · …not listen to the voice of their father; — S. 1 Kgdms 2:25 (1 Sam 2:25). Not marked by Migne.
+- **1552D** · …Lord destroyed them and the sons of Eli — T. So Migne prints, τοὺς υἱοὺς Ἠλί, though the sons of Eli are the very men just named. The Latin has "together with the sons of Israel", which gives the sense wanted.
+- **1552D** · …the ark into the hands of the Philistines. — S. 1 Kgdms 4:10-11 (1 Sam 4:10-11). Migne gives verse 11 only.
+- **1553A** · …it, and there was none to bury them; — S. Ps 78:3 (LXX), in part. Not marked by Migne. T. The Persians, who took Jerusalem in 614, are "Chaldeans" and "Assyrians" here, by the names of the old enemies of the holy city.
+- **1553A** · …has carried off to exile among the Assyrians. — T. ἀπῴκισεν is singular, though the Chaldeans are many: the Greek does not name the Lord, but he is meant, as in the case of the ark. The wood of the Cross was taken to Persia in 614 and brought back about 630, so that these words were written in between.
+- **1553A** · …sacrifice, and hearkening above the fat of rams.» — S. 1 Kgdms 15:22 (1 Sam 15:22). For Samuel's mourning see 15:11, 35 and 16:1. Migne prints for the whole story "1 Kings 15 and following".
+- **1553A** · …by its discord breaks up the common song. — T. Migne prints τοῦ καινοῦ μέλους, "the new song"; κοινοῦ, "common", seems to be meant, and the Latin has it.
+- **1553B** · …who will not listen shall be in destruction.» — S. Prov 13:1. Migne prints Prov. 10:1.
+- **1553C** · …also eat the fruits of their own way.» — S. Prov 1:24-31, shortened.
+- **1553C** · …thou die in a time not thine own.» — S. Eccl 7:17. Migne prints 7:18, by the Latin numbering.
+- **1553C** · …has himself made his own prayer an abomination.» — S. Prov 28:9.
+- **1553C** · …keeping a father's discipline will practise evil sayings.» — S. Prov 19:27. Migne prints Prov. 15:5.
+- **1553C** · …who sows what is worthless shall reap evils. — S. Prov 22:8.
+- **1553C** · …shall reap evils. For death meets the undisciplined.» — S. Prov 24:8, in the Greek Bible only. Not marked by Migne.
+- **1553C** · …the Lord; and there was none who listened.» — S. Compare Jer 3:14, 22, and for the end Isa 50:2. Migne prints Jer. 3:22. The words stand nowhere in just this form.
+- **1553D** · …that you may not be put to shame.» — S. 2 Thess 3:14, where the apostle has "so that he may be put to shame".
+- **1553D** · …deceivers of minds, whose mouths must be stopped.» — S. Titus 1:10-11.
+- **1553D** · …the more abundantly, lest we ever drift away.» — S. Heb 2:1.
+- **1553D** · …who receives me receives him who sent me.» — S. Luke 10:16 joined to Matt 10:40. Migne gives the first only.
+- **1556A** · …unto death, and the death of the cross.» — S. Phil 2:8.
+- **1556C** · …feed on the good things of the earth.» — S. Isa 58:13-14, shortened. T. The Greek for the last words, ψωμιεῖς τὰ ἀγαθά, would properly be "shalt feed out"; the prophet says that God will feed him.
+- **1556C** · …Let our word be fixed in thy heart.» — S. Prov 4:3-4. Migne prints 4:3, 6.
+- **1556C** · …he who despises his own ways shall die.» — S. Prov 19:16.
+- **1556C** · …who shrinks from all things out of reverence. — S. Prov 28:14. Not marked by Migne. T. Migne prints καταπατήσει, "shall trample on"; the καταπτήσσει of the Greek Bible is meant.
+- **1556C** · …who keeps the commandment shall know no evil.» — S. Eccl 8:5.
+- **1556C** · …to every human creature for the Lord's sake.» — S. 1 Pet 2:13. T. Migne does not close the quotation here, but runs on into the next.
+- **1556D** · …and the gentle, but also to the crooked.» — S. 1 Pet 2:18, with "in every place" for the apostle's "in all fear".
+- **1556D** · …way Paul also says: «Children, obey your parents.» — S. Eph 6:1; Col 3:20. Migne gives the first only.
+- **1557A** · …as men-pleasers, but in the fear of God.» — S. Eph 6:5-6, mixed with Col 3:22. Migne prints Eph. 6:5.
+- **1557A** · …you, whether you are obedient in all things.» — S. 2 Cor 2:9.
+- **1557A** · …edient in all things.» — S. 2 Thess 3:14, where the apostle has "our word". Not marked by Migne. T. The brackets here and below are Migne's; the Latin leaves these sayings out.
+- **1557A** · …obedience has come to the ears of all.» — S. Rom 16:19.
+- **1557A** · …who obey him the cause of eternal salvation.» — S. Heb 5:8-9.
+- **1557A** · …the will of the Father who sent me.» — S. John 6:38.
+- **1557A** · …[And again: «He who receives you receives me.» — S. Matt 10:40. Not marked by Migne.
+- **1557A** · …once more: «He who hears you hears me.» — S. Luke 10:16. Not marked by Migne.
+
+## Chunk 0014 (ap-014)
+
+- **1557** · …Psalms: He shall bring the false accuser low. — S. Ps 71:4 (LXX). T. συκοφαντία is first of all a false charge brought for gain. In the Greek Bible the word also covers the extortion of the poor, and several of the sayings below play on both.
+- **1557** · …false accusers are implacable and hateful to God, — S. Rom 1:30-31. Not marked by Migne.
+- **1557C** · …am,» he says, «the truth and the life.» — S. John 14:6.
+- **1557C** · …or three witnesses shall every word be established.» — S. Deut 19:15.
+- **1557C** · …testimony of one false accuser, Doeg the Syrian. — S. 1 Kgdms 22:9-18 (1 Sam 22:9-18). Migne gives verse 18 only. T. The Greek Bible has three hundred and five priests, and calls Doeg "the Syrian" where the Hebrew has "the Edomite".
+- **1557C** · …«Each man shall not falsely accuse his neighbour.» — S. Lev 19:11. Not marked by Migne.
+- **1557C** · …a needy man provokes him who made him.» — S. Prov 14:31. Migne prints Prov. 22:16.
+- **1557C** · …but every fool entangles himself in such things.» — S. Prov 20:3.
+- **1557D** · …spoke peaceably, and in anger they devised deceits.» — S. Ps 34:20 (LXX).
+- **1557D** · …of men, and promises to keep God's commandments. — S. Ps 118:134 (LXX). Not marked by Migne.
+- **1557D** · …who have sharpened their tongues like a sword.» — S. Ps 63:3-4 (LXX), with "the false accusation of men" from Ps 118:134.
+- **1557D** · …and in whose mouth there is no deceit.» — S. Ps 31:2 (LXX).
+- **1557D** · …a poor man makes his own evils many.» — S. Prov 22:16. Not marked by Migne here.
+- **1560A** · …man bold in ungodliness falsely accuses the poor.» — S. Prov 28:3. Migne prints Eccli. 13:30.
+- **1560A** · …being poor, is tyrant over a needy nation. — S. Prov 28:15. Migne closes the quotation after "wolf".
+- **1560A** · …want of revenues is a great false accuser.» — S. Prov 28:16. Not marked by Migne.
+- **1560A** · …pit for his neighbour shall fall into it.» — S. Prov 26:27.
+- **1560A** · …and there is no one to comfort them.» — S. Eccl 4:1. Migne prints 4:1, 3.
+- **1560A** · …about, and destroys the nobility of his heart.» — S. Eccl 7:7. Migne prints 7:8, by the Latin numbering.
+- **1560A** · …needy, and shall bring the false accuser low.» — S. Ps 71:4 (LXX).
+- **1560B** · …world, the offscouring of all things, until now.» — S. 1 Cor 4:12-13.
+- **1560B** · …saying that he himself is Christ, a king.» — S. Luke 23:2.
+- **1560B** · …everything with long-suffering, like a lamb without malice. — S. Compare Jer 11:19. Not marked by Migne.
+- **1560C** · …upper hand, it finds pasture like a gangrene. — S. The gangrene is that of 2 Tim 2:17. Not marked by Migne.
+- **1560D** · …like the robber who was crucified with thee, — S. Luke 23:40-43. Not marked by Migne.
+- **1560D** · …and like Levi and Zacchaeus, the tax collectors? — S. Luke 5:27-28; 19:2-10. Not marked by Migne.
+- **1561A** · …lie, nor shalt thou falsely accuse thy neighbour.» — S. Lev 19:11. Migne prints Exod. 20:15-16.
+- **1561A** · …shalt thou falsely accuse thy neighbour.» And Achar, — Migne: var. b, "Ἄχαρ: say Acham." T. He is the Achan of the English Bibles; the Greek Bible also has Achar.
+- **1561A** · …commandment, stole from the devoted things a mantle, — T. Migne prints ψελλήν, which is no word; the ψιλήν of the Greek Bible, a woven cloth or robe, is meant. The Latin has "a soldier's cloak".
+- **1561A** · …a tongue of gold, and two hundred didrachmas; — S. Josh 7:1, 21. Not marked by Migne.
+- **1561A** · …Lord himself made the man known to him. — S. Josh 7:6-18. Not marked by Migne.
+- **1561B** · …destroyed us? May the Lord utterly destroy thee.» — S. Josh 7:25.
+- **1561B** · …with all that were his, and he died. — S. Josh 7:24-25. Not marked by Migne.
+- **1561B** · …and shall lodge in the midst of it.» — S. Zech 5:4. Migne prints 5:3.
+- **1561B** · …ungodly; turn aside from it, and pass by.» — S. Prov 4:14-15, shortened.
+- **1561B** · …they would have found the paths of justice. — S. Prov 2:20. Not marked by Migne.
+- **1561C** · …to give to him who is in need.» — S. Eph 4:27-28.
+- **1561C** · …the name of the Lord depart from injustice.» — S. 2 Tim 2:19, for both sayings.
+- **1561C** · …he shall be a vessel for honour, sanctified.» — S. 2 Tim 2:21.
+- **1561C** · …back, not pilfering, but showing all good faith. — S. Titus 2:9-10. Migne gives verse 9 only.
+- **1561C** · …what was their own, met such an end, — S. Acts 5:1-10. Migne gives verse 1 only.
+- **1561D** · …one of the disciples, Judas Simon the Iscariot, — T. Σίμων, as printed; the Gospel has "Judas, son of Simon, the Iscariot".
+- **1561D** · …to carry off what was put into it.» — S. John 12:4-6.
+- **1564A** · …word, or rather of the father of lying. — S. John 8:44, quoted below. Not marked by Migne.
+- **1564A** · …is overcome, to that he is also enslaved.» — S. 2 Pet 2:19.
+- **1564A** · …(«For I am the truth,» says the Lord — S. John 14:6.
+- **1564B** · …clearly that lying is from the evil one. — S. Matt 5:37. Not marked by Migne.
+- **1564B** · …shalt not bear false witness against thy neighbour; — S. Exod 20:16; Deut 5:20. Not marked by Migne.
+- **1564B** · …neighbour; from every unjust word thou shalt depart. — S. Exod 23:7. Not marked by Migne.
+- **1564B** · …And Wisdom: «A lying mouth kills the soul.» — S. Wis 1:11.
+- **1564B** · …for persistence in it comes to no good.» — S. Sir 7:12-13. Migne prints 7:13-14, by the Latin numbering.
+- **1564B** · …witness kindles lies,» and sends lawsuits between brothers. — S. Prov 6:19.
+- **1564B** · …«Through contempt of lips, and through another tongue.» — S. Isa 28:11.
+- **1564C** · …and by the lie we shall be sheltered.» — S. Isa 28:15.
+- **1564C** · …and not faith, has prevailed upon the earth.» — S. Jer 9:3. Migne prints "Rather Hosea 4:3"; but Antiochus is right, and the words are Jeremiah's.
+- **1564C** · …old, and have limped away from their paths.» — S. Ps 17:45-46 (LXX). Migne gives verse 46 only.
+- **1564C** · …the way and the truth,» says the Lord. — S. John 14:6.
+- **1564C** · …enemies of the Lord have lied to him»; — S. Ps 80:16 (LXX).
+- **1564C** · …reason he has hated all who work lawlessness. — S. Ps 5:6 (LXX). Not marked by Migne.
+- **1564C** · …«Thou shalt destroy all who speak the lie.» — S. Ps 5:7 (LXX).
+- **1564C** · …the lie.» «For injustice has lied to itself. — S. Ps 26:12 (LXX).
+- **1564C** · …deceitful lips have spoken lies in the heart.» — S. Ps 11:3 (LXX), shortened.
+- **1565A** · …far from me a vain and lying word. — S. Prov 30:7-8, shortened. T. The Greek Bible has "do not take thy favour from me"; "them" is supplied here. The second of the two things is left out.
+- **1565A** · …he who keeps faith is acceptable with him.» — S. Prov 12:22.
+- **1565A** · …he who leans upon lies shall shepherd winds. — S. Prov 9:12a, in the Greek Bible only. Migne prints Prov. 10:4, its place in the Latin Bible.
+- **1565A** · …shepherd winds. For the lying tongue hates truth.» — S. Prov 26:28.
+- **1565A** · …who accuses unjustly shall not come off safe.» — S. Prov 19:5; compare 19:9. Migne prints 19:15.
+- **1565A** · …obedient man, who guards himself, shall speak truth.» — S. Prov 21:28. Migne prints Prov. 19:9 for the first sentence.
+- **1565A** · …«and do not open wide with thy lips.» — S. Prov 24:28. Migne prints Prov. 6:9 for the last words.
+- **1565A** · …wicked blemish is a lie in a man. — S. Sir 20:24. Not marked by Migne.
+- **1565A** · …man. But the faithful witness does not lie.» — S. Prov 14:5.
+- **1565A** · …word, but the clever man comes to repentance.» — S. Prov 14:15.
+- **1565B** · …a fool, nor lying lips a just man.» — S. Prov 17:7. Migne prints 17:4.
+- **1565B** · …chosen before the man who persists in lies.» — S. Sir 20:25. Migne prints Prov. 19:22.
+- **1565B** · …apostle Paul: «Do not lie to one another, — S. Col 3:9. Not marked by Migne.
+- **1565B** · …lying, speak truth, each one with his neighbour.» — S. Eph 4:25.
+- **1565B** · …and pilfer from the price of the field?» — S. Acts 5:3.
+- **1565B** · …hast not lied to men, but to God.» — S. Acts 5:4.
+- **1565B** · …God.» And James: «Since you have bitter jealousy — T. Migne prints μικρόν, "small"; the πικρόν of the epistle, "bitter", is meant.
+- **1565B** · …do not boast and lie against the truth.» — S. Jas 3:14, which has "if" for "since".
+- **1565B** · …is a liar, as is also his father.» — S. John 8:44. T. In the Gospel these words are said of the devil, "a liar and the father of it"; Antiochus takes them of the Antichrist, whose father is the devil.
+- **1565C** · …the truth, who is Christ, our true God. — S. Compare 1 John 5:20. Not marked by Migne.
+
+## Chunk 0015 (ap-015)
+
+- **1565** · …luxury in them than in a crowded feast. — T. Literally "above swarms of feasting", ὑπὲρ ἐσμῶν ἑστιάσεως.
+- **1565** · …glory of God, according to the evangelist John. — S. John 12:43. Not marked by Migne.
+- **1568C** · …human glory makes its dwelling in the dust, — S. Compare Ps 7:6 (LXX). Not marked by Migne.
+- **1568C** · …scattered the bones of those who please men.» — S. Ps 52:6 (LXX).
+- **1568C** · …I would not be a servant of Christ.» — S. Gal 1:10.
+- **1568C** · …(God is witness), nor seeking glory from men.» — S. 1 Thess 2:4-6.
+- **1568D** · …is approved, but he whom the Lord commends»; — S. 2 Cor 10:18.
+- **1568D** · …that he understands, and does judgment and justice.» — S. 1 Kgdms 2:10 (1 Sam 2:10), shortened. Migne prints Jer. 9:23-24, where the Greek Bible has nearly the same words; Antiochus names Hannah.
+- **1568D** · …of joy, showed his treasures to the Chaldeans. — S. 4 Kgdms 20:13 (2 Kgs 20:13).
+- **1568D** · …they have seen shall be taken to Babylon.» — S. 4 Kgdms 20:17 (2 Kgs 20:17), shortened.
+- **1568D** · …us also. For we grew fat and kicked, — S. Deut 32:15. Not marked by Migne.
+- **1569A** · …kicked, and the Lord gave over our strength, — S. Compare Ps 77:61 (LXX), "he gave over their strength to captivity", said of the ark. Not marked by Migne.
+- **1569A** · …and they have laid waste our holy places. — T. The taking of Jerusalem by the Persians in 614. "Chaldeans" is the prophets' name for the conquerors from the east.
+- **1569A** · …on himself and is in want of bread.» — S. Prov 12:9.
+- **1569A** · …mouth; a stranger, and not thine own lips.» — S. Prov 27:2.
+- **1569A** · …to shame, because God set them at nought.» — S. Ps 52:6 (LXX).
+- **1569A** · …boast as if thou hadst not received it?» — S. 1 Cor 4:7.
+- **1569A** · …not received it?» And to those in Crete: — T. So Migne prints; but the words are from the letter to the Colossians, and the Latin says so.
+- **1569A** · …for the Lord, and not as serving men.» — S. Col 3:22-23. Migne gives verse 22 only.
+- **1569B** · …among all the virtues that a man works, — T. Migne prints παρεμβάλλει ἑαυτῷ, "brings them in for itself"; I follow the Latin, which supposes ἑαυτό, "itself".
+- **1569B** · …us hate then, brothers, with a perfect hatred — S. Ps 138:22 (LXX). Not marked by Migne.
+- **1569B** · …the glory that is from the only God?» — S. John 5:44, with "in me" added.
+- **1572A** · …set my throne above the stars of heaven», — S. Isa 14:13. Migne prints 14:14.
+- **1572C** · …says: «Pride was not created together with men.» — S. Sir 10:18.
+- **1572C** · …has pulled down the thrones of proud rulers.» — S. Sir 10:14. Migne prints Eccli. 10:22 here; it is the number of the saying before, in the Latin Bible.
+- **1572C** · …man's pride is to depart from the Lord; — S. Sir 10:12. Not marked by Migne.
+- **1572C** · …abomination, and shall be overthrown to the end.» — S. Sir 10:13. Migne prints 10:15, by the Latin numbering.
+- **1572C** · …pride shall be destroyed from among the people.» — S. Num 15:30.
+- **1572C** · …Isaiah: «And I will destroy all the proud.» — S. Compare Isa 13:11. Migne prints Isa. 2:12.
+- **1572C** · …had clothed themselves in their injustice and ungodliness.» — S. Ps 72:6 (LXX).
+- **1572C** · …«They failed and perished because of their lawlessness.» — S. Ps 72:19 (LXX).
+- **1572C** · …those who hate thee has gone up continually.» — S. Ps 73:23 (LXX).
+- **1572D** · …gone up continually.» And so they have used — T. The plate prints C here a second time, by mistake for D.
+- **1572D** · …thy hands against their pride to the end, — S. Ps 73:3 (LXX). T. The psalm laments the temple burnt by its enemies; Antiochus seems to pray it over the ruin of the churches of Jerusalem.
+- **1572D** · …they have unjustly done lawless things against us. — S. Ps 118:78 (LXX).
+- **1572D** · …David did not turn aside from thy law. — S. Ps 118:51 (LXX). Not marked by Migne.
+- **1572D** · …with «a proud eye and a greedy heart», — S. Ps 100:5 (LXX).
+- **1572D** · …at all «in the midst of his house» — S. Ps 100:7 (LXX).
+- **1572D** · …evil, and insolence and pride, and wicked ways.» — S. Prov 8:13.
+- **1573A** · …and thou shalt find grace before the Lord.» — S. Sir 3:18. Migne prints 3:20, by the Latin numbering.
+- **1573A** · …And, «Do not exalt thyself, lest thou fall, — S. Sir 1:30. Migne prints Eccli. 10:29.
+- **1573A** · …man is hated before the Lord and man.» — S. Sir 10:7.
+- **1573A** · …the proud, but gives grace to the humble.» — S. Jas 4:6, from Prov 3:34.
+- **1573A** · …hand of God, that he may exalt you.» — S. 1 Pet 5:6. T. The sentence is Peter's, who quotes the same proverb just before it.
+- **1573A** · …brothers, and keep our hearts with all watchfulness — S. Prov 4:23. Not marked by Migne.
+- **1573B** · …the grace of God that is with me»; — S. 1 Cor 15:10.
+- **1573B** · …who runs, but of God who has mercy.» — S. Rom 9:16.
+- **1573B** · …Lord: «Apart from me you can do nothing.» — S. John 15:5.
+- **1573B** · …and upon all the power of the enemy.» — S. Luke 10:18-19.
+- **1573D** · …an empty pistachio, the other a hollow walnut; — T. The two words, πιστακοκενός and καρυόκουφος, are perhaps his own. He does not say which man is which. The Latin mistakes the passage, and speaks of belief in empty things and of eating.
+- **1576A** · …work their craft not only upon our back, — S. Ps 128:3 (LXX). Not marked by Migne.
+- **1576A** · …of prayer, dragged off and enticed by them — S. Compare Jas 1:14. Not marked by Migne.
+- **1576A** · …Proverbs also teaches us: «Do not be high-minded,» — S. Rom 11:20, quoted again below. Not marked by Migne.
+- **1576A** · …thyself wise beyond measure, lest thou turn aside.» — S. Eccl 7:16, where the Greek Bible ends "lest thou be confounded". Migne prints 7:17, by the Latin numbering. Antiochus gives it to Proverbs.
+- **1576B** · …too crooked to learn shall fall into evils.» — S. Prov 17:16a, in the Greek Bible only.
+- **1576B** · …with the Lord is everyone high of heart.» — S. Prov 16:5.
+- **1576B** · …one should humble thee before men of power.» — S. Prov 25:6-7.
+- **1576B** · …no great talk come out of your mouth.» — S. 1 Kgdms 2:3 (1 Sam 2:3). Not marked by Migne.
+- **1576B** · …on God, who gives us all things richly.» — S. 1 Tim 6:17.
+- **1576B** · …high things, but go along with the lowly.» — S. Rom 12:16.
+- **1576C** · …take heed lest he spare not thee either.» — S. Rom 11:19-21.
+- **1576C** · …humble-minded, like the weaned child upon its mother.» — S. Ps 130:1-2 (LXX), shortened.
+- **1576C** · …all the earth today because of our sins.» — S. Dan 3:37 (in the Greek Bible only).
+- **1576D** · …with confidence that he is clean from sins? — S. Prov 20:9.
+- **1576D** · …stand before thee? For with thee is propitiation.» — S. Ps 129:3-4 (LXX).
+- **1576D** · …that «he who humbles himself shall be exalted»; — S. Luke 14:11; compare 18:14; Matt 23:12. Migne gives the first only.
+- **1577A** · …high among men is an abomination before God. — S. Luke 16:15. Migne closes the quotation after "before men".
+- **1577A** · …shall not enter into the kingdom of heaven.» — S. Matt 18:3.
+- **1577A** · …is the greater in the kingdom of heaven.» — S. Matt 18:4.
+
+## Chunk 0016 (ap-016)
+
+- **1577B** · …«A fool is wise by his own account.» — S. Compare Prov 12:15, the place Migne prints; the words are not those of the Greek Bible.
+- **1577B** · …up at all in our heart over anything, — T. Migne prints ἕν τινι, "over some one thing"; ἔν τινι is meant.
+- **1577B** · …speak of everything with deeds to back it. — T. ἐνεργῶς, "in an active, effective way". The next sentence shows that deeds are meant.
+- **1577C** · …the houses of strangers, according to the Scripture. — S. Compare Prov 5:10. Not marked by Migne.
+- **1577C** · …and be not lifted up over thy wisdom.» — S. Prov 3:5.
+- **1577C** · …the Lord, and turn away from every evil.» — S. Prov 3:7.
+- **1577C** · …not what the coming day shall bring forth.» — S. Prov 27:1.
+- **1577C** · …out evil, thou alone shalt drain the evils.» — S. Prov 9:12.
+- **1577C** · …yet the fool had more hope than he.» — S. Prov 26:12.
+- **1577C** · …a poor man of understanding shall condemn him.» — S. Prov 28:11.
+- **1577D** · …condemn him.» And again: « — S. Prov 30:12 (24:35 in some Greek editions). Not marked by Migne. T. The brackets are Migne's, and the Latin leaves the sentence out. He prints ἔνηψεν, "was not sober"; ἔνιψεν, "washed", is meant. "Going out" is the Greek Bible's word, for what the body passes.
+- **1577D** · …eyes, and is lifted up with its eyelids.» — S. Prov 30:13 (24:36 in some Greek editions).
+- **1577D** · …in your pretensions; all such boasting is evil.» — S. Jas 4:16.
+- **1577D** · …«Do not be wise in your own eyes.» — S. Rom 12:16.
+- **1577D** · …in themselves, and knowing in their own sight.» — S. Isa 5:21.
+- **1577D** · …the reasonings of men, that they are vain.» — S. Ps 93:11 (LXX).
+- **1580A** · …and sets aside the counsels of the rulers.» — S. Ps 32:10 (LXX).
+- **1580A** · …in weakness, and in fear, and in trembling.» — S. 1 Cor 2:1-3. Migne gives verses 1 and 2 only.
+- **1580A** · …and he himself is examined by no one.» — S. 1 Cor 2:13-15. Migne prints 2:4, 14, 15.
+- **1580B** · …the letter kills, but the spirit gives life.» — S. 2 Cor 3:4-6.
+- **1580B** · …behind, and stretching out to what is before.» — S. Phil 3:13.
+- **1580C** · …as the rest of men, robbers, unjust, , — T. The brackets are Migne's; the word stands in the Gospel.
+- **1580C** · …O God, be merciful to me, the sinner.» — S. Luke 18:11, 13.
+- **1580C** · …and he who humbles himself shall be exalted.» — S. Luke 18:14.
+- **1580D** · …because he is a common man, or ill-favoured, — T. The word is ἀνίδεος, broken over two lines and faint at the break. I take it as a spelling of ἀνείδεος, "without form", as the Latin does (*deformis*).
+- **1580D** · …to due measure. But if thou hast received — T. The end of the verb is faint in both copies: "hast received" or "having received".
+- **1580D** · …gives to all men and does not reproach.» — S. Jas 1:5. T. Of the gifts, compare 1 Cor 12:8-10 and Rom 12:6-7.
+- **1581A** · …thee; for he does not loathe such men. — T. "Such men" seems to be those who are despised, whom God does not loathe. The Latin takes it of the proud, and drops the "not": "Such men the Lord abominates."
+- **1581A** · …meekness; which is good and profitable for men. — S. Compare Tit 3:8. Not marked by Migne.
+- **1581A** · …and her fruit is the beginning of sweetness.» — S. Sir 11:2-3. Migne gives verse 2 only. T. He quotes Sirach as "the Proverbs".
+- **1581A** · …whom nobody thought of has worn a diadem.» — S. Sir 11:5.
+- **1581B** · …upon the face, but God upon the heart.» — S. 1 Kgdms 16:7 (1 Sam 16:7).
+- **1581B** · …account with God, the meek and humble one; — S. 1 Kgdms 16:10-12 (1 Sam 16:10-12). Not marked by Migne.
+- **1581B** · …of Jesse, a man according to my heart.» — S. Acts 13:22.
+- **1581B** · …nought; she has shaken her head at thee.» — S. 4 Kgdms 19:21 (2 Kgs 19:21); Isa 37:22, the place Migne gives. T. "Thee" is Sennacherib, the king of Assyria.
+- **1581C** · …of the Assyrians a hundred and eighty-five thousand.» — S. 4 Kgdms 19:33, 35 (2 Kgs 19:33, 35); compare Isa 37:34, 36.
+- **1581C** · …them; they saw me, and shook their heads.» — S. Ps 108:25 (LXX).
+- **1581C** · …the many; and thou art my strong helper.» — S. Ps 70:7 (LXX).
+- **1581C** · …lyre, and they have me for a byword.» — S. Job 30:9.
+- **1581C** · …byword, God raised him up many times over. — S. Compare Job 42:10-12. Not marked by Migne.
+- **1581C** · …man is parted even from what he has.» — S. Prov 19:4.
+- **1581C** · …set at nought; his words are not heard. — S. Eccl 9:16. Not marked by Migne.
+- **1581D** · …and Joseph? And they were scandalised at him.» — S. Mark 6:1-3. Migne prints Matt. 13:54-57, the parallel.
+- **1584A** · …of oxen that change places with one another, — T. ζεῦγος ἐνηλλαγμένον: a pair in which each can stand in the other's place, so I take it. The Latin has "an equal yoke, and one".
+- **1584A** · …what is monstrous, and reaps crops of tares — S. Compare Job 4:8, and Matt 13:30 for the tares and the fire. Not marked by Migne.
+- **1584A** · …stand before the Judge naked and laid bare, — S. Heb 4:13. Not marked by Migne.
+- **1584A** · …thoughts, and movements. For if we were anxious — T. Migne prints εἰ ... ἀμεριμνῶμεν, "if we are without anxiety"; the sense needs ἐμεριμνῶμεν, and so the Latin takes it.
+- **1584B** · …those do who have no hope of resurrection. — S. Compare 1 Thess 4:13. Not marked by Migne.
+- **1584B** · …who mourn now, for they shall be comforted.» — S. Matt 5:4, with the "now" of Luke 6:21. Migne prints Matt. 5:5, by the Latin numbering.
+- **1584B** · …man who is in bitterness of his soul.» — S. Sir 7:11. Migne prints Eccli. 7:12, by the Latin numbering. T. Sirach is again called Proverbs.
+- **1584B** · …man to scorn provokes him who made him.» — S. Prov 17:5.
+- **1584B** · …the ravens from the ravines peck it out.» — S. Prov 30:17 (24:52 in some Greek editions).
+- **1584B** · …God sends the crooked away to crooked ways. — S. Prov 21:8. Not marked by Migne.
+- **1584C** · …fellow citizens, but a wise man keeps quiet.» — S. Prov 11:12.
+- **1584C** · …conduct his works, in the meekness of wisdom.» — S. Jas 3:13.
+- **1584C** · …let it not even be named among you.» — S. Eph 5:4, joined to 5:3. Migne gives verse 4 only.
+- **1584C** · …scorn. For the just are laughed to scorn. — T. The end of δίκαιοι, "the just", is faint in both copies and could be read as δίκαια, "just things". The next sentence and the Latin decide.
+- **1584C** · …handed over into the hands of sinners , — S. Job 16:11. Migne prints 16:12, by the Latin numbering. T. The brackets are Migne's.
+- **1584C** · …those who drink wine made songs about me.» — S. Ps 68:13 (LXX).
+- **1584C** · …those who reproach thee have fallen upon me.» — S. Ps 68:10 (LXX).
+- **1584C** · …laugh now, for you shall weep and lament.» — S. Luke 6:25.
+- **1584D** · …first cast out the beam from thine eye.» — S. Luke 6:42.
+- **1584D** · …the overflow of his heart the mouth speaks.» — S. Luke 6:45.
+- **1585A** · …the ages. Amen. 49. ON NOT CONDEMNING Condemning — Migne: var. i, "κατακρίνειν, 'to condemn', as in Basil and the Damascene. To pass sentence and to condemn (καταδικάζειν καὶ καταγινώσκειν) is to declare definitely that some one man will never change his ways, or will be damned; which is of the utmost rashness, since of no one, while he lives, should amendment and salvation be despaired of. Examples are Manasseh and that devout thief; see the preface; for God alone is the knower of hearts."
+- **1585A** · …shalt not kill,» said, «Thou shalt not condemn.» — S. Exod 20:13 (20:15 in the Greek order); Luke 6:37. T. The form of the argument is that of Jas 2:11.
+- **1585B** · …say with confidence, «I am clean from sins»? — S. Prov 20:9.
+- **1585C** · …there who has not sinned with his tongue? — S. Sir 19:16. Not marked by Migne.
+- **1585C** · …For with these things God is well pleased. — S. Compare Heb 13:16; "of one body" is from Eph 3:6. Not marked by Migne.
+- **1585C** · …why dost thou set thy brother at nought? — T. Migne's marks of quotation close before "Or thou again" and open after it; the words are the apostle's.
+- **1585C** · …a stumbling-block before thy brother for a scandal.» — S. Rom 14:10, 12, 13.
+- **1585D** · …to truth upon those who do such things.» — S. Rom 2:1-2.
+- **1588A** · …is mine; I will repay, says the Lord.» — S. Heb 10:30, where the next sentence also stands. Migne prints Rom. 12:19.
+- **1588A** · …but who art thou that judgest thy neighbour?» — S. Jas 4:12. Migne prints 4:12, 13, by the older numbering.
+- **1588A** · …for God is able to make him stand.» — S. Rom 14:4.
+- **1588A** · …that sentence may not be passed on you.» — S. Luke 6:37.
+
+## Chunk 0017 (ap-017)
+
+- **1588** · …that we may be delivered from the «Woe» — T. ταλανισμός: the calling of someone wretched, as the "Woe" of the prophets and of the Gospel does.
+- **1588** · …gives his neighbour to drink a muddy ruin.» — S. Hab 2:15. T. ἀνατροπή is an overturning; "muddy" makes a drink of it.
+- **1588** · …pit for his neighbour shall fall into it.» — S. Eccl 10:8; compare Prov 26:27.
+- **1588** · …rolls a stone shall roll it upon himself.» — S. Prov 26:27. Migne prints Eccl. 10:9, which is only like it. T. He gives the saying to Ecclesiastes.
+- **1588** · …down a hedge, a snake shall bite him.» — S. Eccl 10:8.
+- **1588C** · …of God are the ways of a man.» — S. Prov 4:24, joined to 5:21. Migne prints Eccli. 17:13 for the second.
+- **1588C** · …curse; and its end is to be burned.» — S. Heb 6:7-8.
+- **1588C** · …word with thorny thoughts, and bearing no fruit. — S. Compare Matt 13:22. Not marked by Migne.
+- **1588D** · …speech they deceive the hearts of the guileless.» — S. Rom 16:17-18.
+- **1589A** · …to eat what has been sacrificed to idols?» — S. 1 Cor 8:9-10.
+- **1589A** · …striking at their conscience, you sin against Christ.» — S. 1 Cor 8:11-12.
+- **1589A** · …of for that for which I give thanks?» — S. 1 Cor 10:29-30.
+- **1589A** · …should make one of these little ones stumble.» — S. Matt 18:6, with words of Luke 17:2.
+- **1589B** · …heaven always see the face of my Father.» — S. Matt 18:10.
+- **1589B** · …to that man through whom the scandal comes.» — S. Matt 18:7.
+- **1589B** · …a man sows, that he shall also reap.» — S. Gal 6:7. Migne prints 6:8, by the Latin numbering.
+- **1589C** · …«See, thou hast become whole; sin no more.» — S. John 5:14.
+- **1589C** · …a man who is turning away from sin»; — S. Sir 8:5. Migne prints Eccli. 8:6, by the Latin numbering.
+- **1589C** · …what is good before the Lord and men. — S. Prov 3:4; compare Rom 12:17. Not marked by Migne.
+- **1589C** · …and arrows, and their tongue a sharp sword.» — S. Ps 56:5 (LXX).
+- **1589D** · …said: «Where is the house of the ruler?» — S. Job 21:28, where Job puts the question in his friends' mouths.
+- **1589D** · …Is all that is under heaven without inhabitant?» — S. Job 18:4, Bildad speaking. Migne prints 21:32.
+- **1589D** · …thou didst afflict. Therefore snares have encircled thee.» — S. Job 22:5-7, 9-10. Migne prints 22:5-10.
+- **1592A** · …their words. For they were of one family; — Migne: "The friends of Job were not ill disposed towards him. Eliphaz was Job's uncle on his father's side." T. The remark stands in brackets in the Latin.
+- **1592A** · …Eliphaz was the eldest brother of his father. — T. ἀδελφὸς τοῦ πατρὸς αὐτοῦ ἦν πρῶτος: "first" can mean the eldest, as I take it, or the first among the friends.
+- **1592A** · …prayers of Job, God would have destroyed them. — S. Job 42:7-10. Not marked by Migne.
+- **1592A** · …in all his days,» according to the Scripture. — S. Sir 23:15. Migne prints Eccli. 23:20, by the Latin numbering.
+- **1592A** · …against me, I would have hidden from him.» — S. Ps 54:13 (LXX).
+- **1592B** · …and those who praised me swore against me. — S. Ps 101:9 (LXX).
+- **1592B** · …I, as a deaf man, did not hear.» — S. Ps 37:14 (LXX).
+- **1592B** · …of God, has come to rest upon you.» — S. 1 Pet 4:14.
+- **1592B** · …us all, and above all of the faithful.» — S. 1 Tim 4:10. T. The apostle has "the Saviour of all men"; Antiochus has "the Father of us all".
+- **1592B** · …also who were crucified with him reproached him. — S. Matt 27:39, 41-42, 44; compare Mark 15:29-32. Migne gives verses 42 and 44 only.
+- **1592C** · …they do not know what they are doing.» — S. Luke 23:34. T. "The sin" is not in the Gospel.
+- **1592C** · …for your reward is great in the heavens.» — S. Matt 5:11-12.
+- **1592D** · …we wish to be joint heirs with Christ, — S. Rom 8:17. Not marked by Migne.
+- **1593A** · …my heart, who shall do all my will,» — S. Acts 13:22. Migne prints 1 Kgdms 13:14 (1 Sam 13:14), the older place.
+- **1593A** · …speaking of David, who remembered no wrongs and — T. Migne prints "and" twice over, at the end of one line and the beginning of the next.
+- **1593A** · …take care of the beast of our enemy; — S. Exod 23:4-5. Migne, in brackets in the Latin: "In the very same words in Dionysius the Areopagite, letter 8."
+- **1593A** · …by God as one who held to innocence. — S. Compare Job 1:8; 2:3. Not marked by Migne. T. Migne prints ὡς ἐχόμενος ἀπὸ κακίας, "as holding away from evil". The examples here come from Dionysius the Areopagite, *Letter* 8, who has ὡς ἀκακίας ἐχόμενος, "as one who held to innocence", and I follow him.
+- **1593A** · …suspicion with Cain, the slayer of his brother. — S. Gen 4:8. Not marked by Migne.
+- **1593A** · …brother. And quite simply, the word of God — T. ἡ θεολογία: here Scripture, as often in Dionysius.
+- **1593A** · …evil shall not be moved from his house.» — S. Prov 17:13.
+- **1593A** · …on high throws it upon his own head.» — S. Sir 27:25. Migne prints Prov. 26:27.
+- **1593B** · …pit for his neighbour shall fall into it.» — S. Sir 27:26; compare Prov 26:27, the place Migne gives.
+- **1593B** · …does evil, it shall roll back upon him.» — S. Sir 27:26-27. Migne prints Eccli. 27:29, 30, by the Latin numbering.
+- **1593B** · …remember how I spoke good on their behalf.» — S. Jer 18:20.
+- **1593B** · …on their behalf: «I will not hear thee.» — S. Jer 7:16; 11:14. Migne gives the second only.
+- **1593B** · …him down into the mire of the pit. — S. Jer 45:6 in the Greek Bible (38:6). Not marked by Migne. T. Migne closes the quotation only after "gave him their return"; the words are the author's.
+- **1593B** · …«Do not be afraid; I will feed you.» — S. Gen 45:14-15; 50:21. Migne prints Gen. 43:30 for the weeping, and 45:5, 11 for the words.
+- **1593C** · …may I fall away empty from my enemies.» — S. Ps 7:4-5 (LXX).
+- **1593C** · …were called, that you may inherit a blessing.» — S. 1 Pet 3:9.
+- **1593C** · …good, both towards one another and towards all.» — S. 1 Thess 5:15.
+- **1593C** · …conquered by evil, but conquer evil with good.» — S. Rom 12:21.
+- **1593D** · …who hate you. Bless those who curse you. — S. Luke 6:27-28. Migne prints Matt. 5:44, the parallel.
+- **1593D** · …thy tunic, let him have thy cloak also.» — S. Matt 5:39-40.
+- **1593D** · …service for one mile, go with him two.» — S. Matt 5:41.
+- **1593D** · …compassionate and perfect, as your heavenly Father is.» — S. Matt 5:48, joined to Luke 6:36, the only place Migne gives.
+- **1596A** · …is kind to the evil and the ungrateful. — S. Luke 6:35. Not marked by Migne.
+- **1596C** · …who remembers wrongs at the time of prayer. — T. The Greek does not say whom he troubles: God, perhaps, as the smoke in the eyes, or his own mind, as the Latin takes it.
+- **1596C** · …remember evil against his brother in your hearts.» — S. Zech 7:10. Migne prints 8:17.
+- **1596C** · …the evil of his neighbour in your hearts.» — S. Zech 8:17. Migne prints Eccli. 19:10.
+- **1596C** · …remembers wrongs is a breaker of the law.» — S. Prov 21:24. Migne prints Eccli. 10:6.
+- **1596C** · …«He who hides enmity is putting together deceit. — S. Prov 26:26. Migne prints Ps. 49:19.
+- **1596C** · …injury do thou remember wrongs against thy neighbour.» — S. Sir 10:6.
+- **1596C** · …if he is thirsty, give him to drink.» — S. Prov 25:21.
+- **1596C** · …thou hast prayed, thy sins shall be loosed.» — S. Sir 28:2.
+- **1596D** · …and who shall make atonement for his sins?» — S. Sir 28:3, 5. Migne prints Eccli. 28:3, 4.
+- **1596D** · …«Remember thy last things, and cease from enmity.» — S. Sir 28:6.
+- **1596D** · …away from strife, and thou shalt lessen sins.» — S. Sir 28:8. Migne prints Eccli. 28:8, 10, by the Latin numbering, for this and the last.
+- **1596D** · …and pride, and the ways of evil men.» — S. Prov 8:13.
+- **1597A** · …back for the wrong he has done me.» — S. Prov 24:29 (24:44 in some Greek editions).
+- **1597A** · …for the Lord, that he may help thee. — S. Prov 20:22.
+- **1597A** · …of those who remember wrongs lead to death.» — S. Prov 12:28.
+- **1597A** · …word, which is able to save your souls.» — S. Jas 1:21.
+- **1597A** · …in your minds, but in wickedness be infants.» — S. 1 Cor 14:20.
+- **1597B** · …brother, and then come and offer thy gift.» — S. Matt 5:23-24.
+
+## Chunk 0018 (ap-018)
+
+- **1597C** · …brought him out of paradise, the manslaying devil. — S. Gen 3:15; for the manslayer, John 8:44. Not marked by Migne.
+- **1597C** · …commanded to be at enmity with the Midianites, — S. Num 25:17. Not marked by Migne.
+- **1597D** · …hated them; they have become enemies to me.» — S. Ps 138:21-22 (LXX).
+- **1600A** · …virtue and philosophy is sincerity together with understanding. — T. τὸ μετὰ συνέσεως ἄπλαστον: what is unfeigned, and yet has understanding.
+- **1600A** · …shalt not be with the many in wickedness,» — S. Exod 23:2. Migne prints Prov. 24:21. T. The words are from the Law, not from Isaiah.
+- **1600A** · …cease from your evils, learn to do good.» — S. Isa 1:16-17.
+- **1600A** · …without cause, lest he do thee some evil.» — S. Prov 3:30.
+- **1600A** · …again: «The fear of the Lord hates evil; — S. Prov 8:13.
+- **1600A** · …but the shameless man does evil with insolence. — S. Prov 13:10, where the Greek Bible has "the wicked man". Migne prints Prov. 19:28.
+- **1600A** · …is fond of fighting takes joy in fights.» — S. Compare Prov 17:19. Not marked by Migne.
+- **1600A** · …man of shifty tongue shall fall into evils.» — S. Prov 17:20. Not marked by Migne.
+- **1600B** · …unjustly my enemies, who hate me without cause; — S. Ps 34:19 (LXX).
+- **1600B** · …ashamed and confounded, those who seek my soul.» — S. Ps 34:4 (LXX).
+- **1600B** · …truth,» that is, in Christ, «destroy them utterly.» — S. Ps 53:7 (LXX), for both.
+- **1600B** · …helper, and I shall look upon my enemies. — S. Ps 117:7 (LXX).
+- **1600B** · …he himself shall set our enemies at nought.» — S. Ps 107:14 (LXX).
+- **1600B** · …these things he prayed about the unseen enemies, — T. νοητῶν, enemies whom the mind perceives and not the senses; below they are set beside αἰσθητῶν, "seen".
+- **1600B** · …was given into his hands once, and twice, — S. 1 Kgdms 24:3-5; 26:2-8 (1 Sam 24:2-4; 26:2-8). Not marked by Migne.
+- **1600C** · …not bring my hand against the Lord's anointed.» — S. 1 Kgdms 26:8, 10-11 (1 Sam 26:8, 10-11). Migne gives verses 8 and 11.
+- **1600C** · …brought him the good news of his slaying. — S. 2 Kgdms 1:11-17 (2 Sam 1:11-17). Migne gives two verses, 15 (the figure is worn) and 17.
+- **1600C** · …of Absalom, who was seeking to kill him. — S. 2 Kgdms 19:1 (2 Sam 18:33, the place Migne gives).
+- **1600C** · …one another, that you may not be judged»; — S. Jas 5:9.
+- **1600D** · …those who treat you spitefully and persecute you.» — S. Luke 6:27-28, joined to Matt 5:44, the only place Migne gives.
+- **1601A** · …to heal. For from the devil it began, — T. The Greek has "from him": the devil is in the word "devilish".
+- **1601A** · …in wood and a moth in a garment, — S. Compare Prov 25:20, in the Greek Bible only. Not marked by Migne.
+- **1601A** · …up, until he brought him into the kingdom. — S. Gen 37:11; 41:40-43. Not marked by Migne.
+- **1601B** · …his thousands, and David in his ten thousands.» — S. 1 Kgdms 18:6-7 (1 Sam 18:6-7).
+- **1601B** · …the ten thousands, and to me the thousands.» — S. 1 Kgdms 18:8 (1 Sam 18:8). T. There Saul says it to himself, not to David.
+- **1601B** · …of the envied David increased and became strong. — S. 2 Kgdms 3:1 (2 Sam 3:1). Not marked by Migne.
+- **1601B** · …good, and hatred in return for my love.» — S. Ps 108:5 (LXX).
+- **1601B** · …again: «They shall curse, and thou shalt bless; — S. Ps 108:28 (LXX).
+- **1601B** · …I set no lawless thing before my eyes.» — S. Ps 100:3 (LXX).
+- **1601B** · …evils, nor to look upon toils of pain.» — S. Hab 1:13. Migne: var. l, "The Septuagint has ἐπὶ πονηροὺς οὐ δυνήσῃ ['thou shalt not be able (to look) upon evil men']." T. I find no mark for this at the quotation in either column; it must belong to its last words.
+- **1601C** · …thinking to raise up affliction for my bonds.» — S. Phil 1:15, 17.
+- **1601C** · …forgiving each other, as the Lord also forgave — T. Migne prints καί, "and the Lord forgave you"; καθὼς καί, "as also", is meant, as in the apostle.
+- **1601C** · …each other, as the Lord also forgave you. — S. Eph 4:32.
+- **1601C** · …God, as beloved children, and walk in love.» — S. Eph 5:1-2.
+- **1601C** · …and unceasing love for the Lord of glory. — S. "The Lord of glory" is from 1 Cor 2:8. Not marked by Migne.
+- **1601C** · …place, so that he may recline higher up.» — S. Luke 14:9-10, two sentences of the Gospel run into one. Migne gives verse 9 only.
+- **1601D** · …Cain, who ended his life groaning and trembling; — S. Gen 4:12, 14.
+- **1604A** · …that through envy they had given him over. — S. Matt 27:17-18.
+- **1604A** · …who remembers no wrongs, like a guileless lamb, — S. Jer 11:19. Not marked by Migne.
+- **1604B** · …of the daughters of the sons of Heth.» — S. Gen 26:34-35; 27:46. Migne gives the second only.
+- **1604C** · …reverent, and disciples of Christ, imitate their own — T. Migne prints ἑαυτὸν δεσπότην; ἑαυτῶν, "their own", is meant.
+- **1604C** · …cry out, nor shall anyone hear his voice.» — S. Isa 42:2, in the form of Matt 12:19.
+- **1604C** · …hear his voice.» And such men do not — T. The "not" (οὐ) stands at the end of a line, and in both copies only a trace of it shows. The sense and the Latin require it.
+- **1604C** · …obedience, and hope that has one single thought. — T. μονολόγιστος ἐλπίς: monks' language; elsewhere the word is used of prayer in a single short phrase.
+- **1604C** · …the will of the Father who sent me.» — S. John 6:38.
+- **1604C** · …and do not pile wood upon his fire.» — S. Sir 8:3. Migne prints Eccli. 8:4, by the Latin numbering. T. Sirach is again called Proverbs.
+- **1604C** · …lest he appear wise in his own eyes.» — S. Prov 26:4-5. Migne gives verse 4 only. T. The brackets are Migne's; the Latin leaves out what stands in them.
+- **1604D** · …kindles fire, and a hurrying fight sheds blood.» — S. Sir 28:11. Migne prints Eccli. 28:13, by the Latin numbering.
+- **1604D** · …quenched; and both come out of the mouth.» — S. Sir 28:12. Migne prints Eccli. 28:14, by the Latin numbering.
+- **1604D** · …strife, there is disorder and every worthless deed.» — S. Jas 3:16.
+- **1605A** · …upon every soul of man who works evil.» — S. Rom 2:8-9.
+- **1605A** · …withstood Moses, so these also withstand the truth.» — S. 2 Tim 3:8.
+- **1605A** · …the law. For they are unprofitable and vain.» — S. Tit 3:9.
+- **1605A** · …Let us then, beloved, as children of obedience, — S. 1 Pet 1:14. Not marked by Migne.
+- **1605A** · …witness about thyself; thy witness is not true.» — S. John 8:13.
+- **1605A** · …the beginning, what I am also telling you. — T. A famous difficulty of the Gospel: Τὴν ἀρχὴν, ὅτι καὶ λαλῶ ὑμῖν. The Latin has "That he is the beginning, since I also speak to you".
+- **1605B** · …am he, you shall die in your sins.» — S. John 8:25, 24.
+- **1605B** · …he who loves God loves his brother also; — S. 1 John 4:21.
+- **1605B** · …God, but has also been called a manslayer. — S. 1 John 3:15.
+- **1605C** · …their works, and their thoughts, and their musings.» — S. Isa 66:18.
+- **1605C** · …self-control and hope, it makes the heart contrite. — T. συντρίβει, "breaks" or "crushes"; I take it, with the Latin, of the contrite heart.
+- **1605C** · …faithful. For no one who professes faith sins. — T. From here to "by what he does" he follows Ignatius of Antioch, *To the Ephesians* 14.2, without naming him.
+- **1605D** · …the tree is made known by its fruit. — S. Matt 12:33.
+- **1605D** · …also; but a wise man shall find it.» — S. Prov 19:7, shortened. Migne prints Prov. 28:27.
+- **1605D** · …his brother, is in the darkness until now. — S. 1 John 2:9. Migne prints 2:11.
+- **1608A** · …he love God, whom he has not seen?» — S. 1 John 4:20.
+- **1608A** · …not hold wrath against those of thy people.» — S. Lev 19:17-18. Migne gives verse 17 only.
+- **1608A** · …another, to stir up love and good works.» — S. Heb 10:24.
+- **1608A** · …tender-hearted, forgiving each other, as Christ forgave you.» — S. Eph 4:32.
+- **1608A** · …become a sounding bronze or a clanging cymbal.» — S. 1 Cor 13:1.
+- **1608A** · …cymbal.» We then who have put on Christ — S. Compare Gal 3:27. Not marked by Migne.
+- **1608B** · …and afflict, and slander those who are outside — T. The word, ἐκτὸς or ἐντὸς, "outside" or "inside", is broken over two lines and faint at the break in both copies. The sense requires "outside".
+- **1608B** · …and with words of hatred they encircled me.» — S. Ps 108:2-3 (LXX). Migne gives verse 3 only.
+- **1608B** · …of the world, therefore the world hates you.» — S. John 15:19.
+- **1608B** · …know that it has hated me before you.» — S. John 15:18.
+- **1608C** · …for your reward is great in the heavens.» — S. Luke 6:22-23, with words of Matt 5:12.
+- **1608C** · …of your Father who is in the heavens.» — S. Matt 5:44-45. Migne gives verse 44 only.
+
+## Chunk 0019 (ap-019)
+
+- **NoneD** · …in three days raisest it up, save thyself.» — S. Mark 15:29-30. Migne prints Matt. 27:40, the parallel, which has no "Woe". T. Here a cry of scorn.
+- **1609A** · …it, according to the word of the Apostle; — S. 1 Cor 12:26. Not marked by Migne.
+- **1609A** · …ungodly and the lawless shall be driven out. — S. Ps 36:28 (LXX), freely. Not marked by Migne.
+- **1609A** · …a godly life in Christ shall be persecuted,» — S. 2 Tim 3:12.
+- **1609A** · …look upon it, and it not please him.» — S. Prov 24:17-18.
+- **1609A** · …who is perishing shall not be held innocent.» — S. Prov 17:5.
+- **1609B** · …evils, and who rejoice over an evil perverseness.» — S. Prov 2:14, with "Woe to those" for "O you". Migne prints Eccli. 19:5.
+- **1609B** · …and pain shall consume them before their death.» — S. Sir 27:29. Migne prints Eccli. 27:31, by the Latin numbering.
+- **1609B** · …days of darkness, for they shall be many.» — S. Eccl 11:8.
+- **1609B** · …my enemies, and my heart said, Well done!» — S. Job 31:29. T. The sentence is left hanging, as in Job, whose oath ends with a curse on himself.
+- **1609C** · …the natural branches, neither will he spare thee.» — S. Rom 11:17-21.
+- **1609C** · …rejoice over unrighteousness, but rejoices with the truth.» — S. 1 Cor 13:6.
+- **1609C** · …when you saw my wound you were afraid.» — S. Job 6:21. Migne prints Job 19:2.
+- **1609D** · …thou, my God, be not far from me,» — S. Ps 70:9-12 (LXX).
+- **1609D** · …my enemies, and who hate me without cause.» — S. Ps 34:19 (LXX).
+- **1609D** · …who say to me, Well done, well done!» — S. Ps 69:4 (LXX). Migne prints Ps. 39:16, which is close to it.
+- **1612A** · …that we may see and believe in him.» — S. Mark 15:31-32. Migne prints Matt. 27:42, the parallel. T. The question mark after "save" is Migne's.
+- **1612B** · …eyes make known the passion of the heart, — T. τὸ θυμοειδὲς τῆς καρδίας: in the old philosophy the spirited part of the soul, the seat of feeling.
+- **1612B** · …«When the heart is glad the face blooms.» — S. Prov 15:13.
+- **1612C** · …be counted worthy of the kingdom of God.» — S. 2 Thess 1:4-5.
+- **1612C** · …do you also rejoice, and rejoice with me.» — S. Phil 2:17-18. T. Migne does not print the closing mark, and the words that follow run on as if from the same letter.
+- **1612C** · …member suffers, all the members suffer with it, — S. 1 Cor 12:25-26, with the two members of verse 26 in the opposite order.
+- **1612C** · …who rejoice, and weep with those who weep. — S. Rom 12:15.
+- **1612C** · …weep. And, «In honour going before one another,» — S. Rom 12:10.
+- **1612C** · …honour going before one another,» as surpassing ourselves. — S. Phil 2:3. Not marked by Migne. T. The words are a fragment: Paul says "counting one another as surpassing yourselves".
+- **1612D** · …before, that you might have a second joy,» — S. 2 Cor 1:13-15. T. "Joy", χαράν, as in some copies of the letter; others have χάριν, "grace", and so the Latin here.
+- **1612D** · …my joy is the joy of you all.» — S. 2 Cor 2:3.
+- **1612D** · …her kinsfolk heard, they also rejoiced with her.» — S. Luke 1:57-58.
+- **1613A** · …fulfilled. «He must increase, but I must decrease.» — S. John 3:29-30.
+- **1613A** · …the lesser, and his neighbour as surpassing himself. — S. Phil 2:3. Not marked by Migne.
+- **1613B** · …love God either, according to the apostle John, — S. 1 John 4:20-21. Migne prints 1 John 2:10-11.
+- **1613B** · …«the Holy Spirit, in whom you were sealed.» — S. Eph 4:30.
+- **1613B** · …this, «Me they have grieved, says the Lord.» — S. I have not found these words in the Greek Bible. Migne sends us to Jeremiah, chapter 51 as it seems, where they do not stand. Compare Isa 63:10.
+- **1613B** · …these, neither did you do it to me.» — S. Matt 25:40, 45.
+- **1613C** · …unacceptable, like a sheep upon a pagan altar. — T. βωμός, the word commonly used for the altars of the pagans; a few lines below the altar of the Gospel is θυσιαστήριον.
+- **1613C** · …one cursing, whose voice will the Master hear?» — S. Sir 34:29. T. By "Wisdom" he means the book of Sirach.
+- **1613C** · …again, what has he gained by his washing?» — S. Sir 34:28, 30.
+- **1613C** · …And what has he gained by humbling himself? — S. Sir 34:31. Not marked by Migne. T. Sirach has πορευόμενος, "goes and does the same things again"; Antiochus, or his copy, has πορνευόμενος, "commits fornication".
+- **1613C** · …who lives beside thee and trusts in thee.» — S. Prov 3:29. Migne prints a place in Ecclesiasticus, its number broken in the type.
+- **1613C** · …the lips of the wise shall guard them.» — S. Prov 14:3.
+- **1613D** · …is crooked in his ways shall be dishonoured. — S. Prov 14:2. Not marked by Migne.
+- **1613D** · …his neighbour, making ready their hands for evil.» — S. Mic 7:2-3. Migne prints Eccli. 16:28 for the first half.
+- **1613D** · …«thou art no longer walking according to love.» — S. Rom 14:15.
+- **1616A** · …shall be liable to the Gehenna of fire.» — S. Matt 5:22.
+- **1616A** · …brother, and then come and offer thy gift.» — S. Matt 5:23-24.
+- **1616B** · …everything that befalls us is like a fair: — T. σύμβασις, properly "agreement"; here, it seems, "what happens". The Latin has "this gathering of ours, brothers, is very like a fair".
+- **1616C** · …profit. For there are two angels with man, — T. From here to "follow the angel of righteousness" he follows Hermas, *Mandate* 6.2.1-9, shortened, without naming him.
+- **1617A** · …iron, out of the slavery of the Egyptians»; — S. Deut 4:9, 20, joined with Deut 6:5. Migne gives the first only.
+- **1617A** · …that is, of the world-ruler of the darkness; — S. Eph 6:12. Not marked by Migne.
+- **1617A** · …been filled thou forget the Lord thy God,» — S. Deut 6:11-12. Migne prints 6:12-13.
+- **1617A** · …as once did the people that was beloved, — S. Deut 32:15. Not marked by Migne.
+- **1617A** · …and they shall be unshaken before thine eyes. — S. Deut 11:18. Not marked by Migne.
+- **1617A** · …the Levite all the days of thy life; — S. Deut 12:19.
+- **1617A** · …who take away the sins of the people. — S. Compare Num 18:23. Not marked by Migne.
+- **1617A** · …word in thy heart that hides an iniquity»; — S. Deut 15:9. Not marked by Migne. T. In Deuteronomy the "hidden word" is the thought of refusing a loan because the year of release is near.
+- **1617B** · …face the way of life and of death,» — S. Jer 21:8.
+- **1617B** · …were darkness are now light in the Lord.» — S. Eph 5:8.
+- **1617B** · …careful heed to yourselves, lest you drift away. — S. Heb 2:1. Not marked by Migne.
+- **1617B** · …each one shall die for his own sin. — S. Jer 38:30 (LXX; 31:30 in the Hebrew), the two halves in the opposite order. Not marked by Migne.
+- **1617B** · …his own soul shall keep away from them.» — S. Prov 22:5. Migne prints Eccles. 7:27. T. It is Antiochus who names Ecclesiastes.
+- **1617B** · …of these things are the issues of life.» — S. Prov 4:23.
+- **1617B** · …out, and make thyself ready for the field.» — S. Prov 24:27.
+- **1617C** · …decayed, but in baptism has been made new. — S. The end of Prov 24:27, "and come after me, and thou shalt rebuild thy house", with what he makes of it.
+- **1617C** · …redeeming the time, for the days are evil.» — S. Eph 5:15-16.
+- **1617C** · …set you, to shepherd the Church of God.» — S. Acts 20:28.
+- **1617C** · …we know that it is the last hour.» — S. 1 John 2:18.
+- **1617D** · …wolves; from their fruits you shall know them.» — S. Matt 7:15-16.
+
+## Chunk 0020 (ap-020)
+
+- **1620A** · …forth from the good treasure of the heart. — S. Luke 6:45. Not marked by Migne.
+- **1620A** · …heart from fair speech, he cannot be watchful. — T. The Greek has the same word, χρηστολογία, for "kindly speech" and "fair speech". In Rom 16:18 it is the smooth talk of deceivers, and some such sense is needed here; or perhaps another word once stood in this place. The Latin has "the useless abuse of wordy talk".
+- **1620A** · …a word in the opening of his mouth, — S. Eph 6:19. Not marked by Migne. T. "Of God the Word a word": the play is in the Greek.
+- **1620A** · …to know when I must speak a word.» — S. Isa 50:4.
+- **1620A** · …and your soul shall live in good things.» — S. Isa 55:3.
+- **1620B** · …them is sweetness, and healing of the soul.» — S. Prov 16:24.
+- **1620B** · …in affairs is a finder of good things. — S. Prov 16:20. Not marked by Migne.
+- **1620B** · …And lips will love that answer good words. — S. Prov 24:26. Not marked by Migne. T. Or "will kiss".
+- **1620B** · …words. And, «Smooth lips cover a grievous heart.» — S. Prov 26:23. Migne prints Prov. 10:19.
+- **1620B** · …the tongue of the wise knows good things»; — S. Prov 15:1-2. Migne prints Prov. 12:18.
+- **1620B** · …of the tongue is a tree of life. — S. Prov 15:4. Not marked by Migne.
+- **1620B** · …and the lips of the just drip graces.» — S. Prov 10:31-32. Not marked by Migne.
+- **1620B** · …drip graces.» And, «A humble mouth meditates wisdom.» — S. Prov 11:2. Migne prints Prov. 15:28.
+- **1620B** · …of his lips shall be given to him.» — S. Prov 12:14.
+- **1620C** · …wish to be at peace shall be glad.» — S. Prov 12:19-20. Migne gives verse 20 only.
+- **1620C** · …«My heart has poured forth a good word.» — S. Ps 44:2 (LXX).
+- **1620C** · …those who bring good tidings with great power.» — S. Ps 67:12 (LXX).
+- **1620C** · …lips, and my mouth shall declare thy praise.» — S. Ps 50:17 (LXX).
+- **1620C** · …to know how you must answer each one.» — S. Col 4:6.
+- **1620C** · …is in one another, both yours and mine.» — S. Rom 1:11-12.
+- **1620C** · …and encouraging you to walk worthily of God.» — S. 1 Thess 2:12. Migne prints Col. 1:10.
+- **1620D** · …accused, like the man who hid the talent. — S. Matt 25:25. Not marked by Migne.
+- **1620D** · …let him be silent, and not bring forth — T. Migne prints προ[σ]φερέτω here and προ[σ]φέρει in the last sentence of the homily. Without the bracketed letter the word is the Gospel's "bring forth", with it "offer".
+- **1621A** · …instruction, and hast cast my words behind thee.» — S. Ps 49:16-17 (LXX).
+- **1621A** · …the Holy Spirit, «brings forth what is good.» — S. Luke 6:45.
+- **1621A** · …of season, nor to their neighbour in deceit. — S. Compare Lev 19:12. Not marked by Migne at this place.
+- **1621A** · …is beyond this is of the evil one.» — S. Matt 5:37. Migne adds Jas 5:12.
+- **1621B** · …but shalt pay to the Lord thine oaths,» — S. Matt 5:33. T. From "to the first people" to the end of the paragraph Antiochus lets the Lord speak, but in his own words.
+- **1621B** · …have given power to become children of God, — S. John 1:12.
+- **1621B** · …raised them up, but they have rejected me.» — S. Isa 1:2.
+- **1621B** · …«Sons who are strangers have lied to me.» — S. Ps 17:45 (LXX). Migne prints 17:46.
+- **1621C** · …who swears shall not be cleansed from sin.» — S. Sir 23:9-10. Migne prints Eccli. 23:9, 11.
+- **1621C** · …and the scourge shall not depart from him.» — S. Sir 23:11. Migne prints Eccli. 23:12, by the Latin numbering.
+- **1621C** · …is an enemy to the ears as well. — S. Sir 27:14. Not marked by Migne.
+- **1621C** · …swear by my name to an unrighteous thing.» — S. Lev 19:12.
+- **1621C** · …a false oath, but love truth and peace.» — S. Zech 8:17, joined to Zech 8:19. Migne gives the first only.
+- **1621C** · …«And do not swear, As the Lord lives.» — S. Hos 4:15.
+- **1621C** · …witness against those who swear by my name.» — S. Mal 3:5. Migne: "Rather Malachi 3:5; Zech. 5:4." T. The words are Malachi's; it is Antiochus who names Micah.
+- **1621D** · …no, that you may not fall into hypocrisy.» — S. Jas 5:12. T. "Into hypocrisy", εἰς ὑπόκρισιν, as in some copies of the letter; others have "under judgment", and so the Latin here.
+- **1624A** · …more than these is of the evil one.» — S. Matt 5:34-37. T. The Gospel has "the city of the great King"; "holy" is added by Antiochus.
+- **1624A** · …Lord, «to know the mysteries of the kingdom.» — S. Matt 13:11. T. "Secret" and "mystery" are one word in the Greek, μυστήριον, and the homily turns on it.
+- **1624B** · …to hide it sets friends and kinsfolk apart.» — S. Prov 17:9.
+- **1624B** · …he who reveals a secret shall lose trust.» — S. Sir 19:10, joined to Sir 27:16. Migne gives the first only.
+- **1624C** · …then pursue him, for he is far away.» — S. Sir 27:17, 19-20. Migne prints Eccli. 27:19-22, by the Latin numbering. T. The brackets are Migne's: ἀπώλεσας, "lost", in the text, with ἀπέλυσας, "let go", the word of Sirach, beside it.
+- **1624C** · …who has revealed a secret has lost trust.» — S. Sir 27:21. Migne prints Eccli. 27:17, which has the last clause.
+- **1624D** · …and hearing they may hear and not understand.» — S. Luke 8:10, joined to Mark 4:11-12. Migne prints Matt. 13:11, 12, the parallel.
+- **1625A** · …Solomon says, lest he sneer at thy words. — S. Prov 23:9. Not marked by Migne.
+- **1625A** · …not be able to keep a word in.» — S. Sir 8:17. Migne prints Eccli. 22:14.
+- **1625A** · …to every man the things of thy heart, — S. Sir 8:19. Migne prints Eccli. 8:22, by the Latin numbering.
+- **1625A** · …for many are the ambushes of the devil.» — S. Sir 11:29. Migne prints Eccli. 11:31, by the Latin numbering. T. Sirach has "of the crafty man", τοῦ δολίου; Antiochus has διαβόλου, "of the devil" or "of the slanderer", as the Latin takes it.
+- **1625A** · …thou knowest not what he will bring forth.» — S. Sir 8:18. Migne prints Eccli. 8:21, by the Latin numbering.
+- **1625A** · …he who is faithful in spirit hides matters.» — S. Prov 11:13.
+- **1625A** · …guard thyself, not to confide anything to her.» — S. Mic 7:5.
+- **1625B** · …and it turned to great sadness for him. — S. Judg 14:15-19. Not marked by Migne.
+- **1625B** · …shoulders and carried them up into the mountain, — S. Judg 13:3-5; 15:20; 14:6; 15:15-19; 16:3. Not marked by Migne.
+- **1625C** · …Philistines, and ended his life together with them. — S. Judg 16:4-31. Migne prints "Judges 16, throughout".
+- **1625C** · …with their feet, and turn and tear you.» — S. Matt 7:6.
+
+## Chunk 0021 (ap-021)
+
+- **1628A** · …and cities on account of the Chaldean storm — T. The Chaldeans are the Persians, whom Antiochus calls by the name of those who destroyed the first Temple. The war had driven Eustathius and his monks from place to place.
+- **1628B** · …word of truth utterly out of my mouth.» — S. Ps 118:43 (LXX).
+- **1628B** · …will come back to those who practise it. — S. Sir 27:9. Not marked by Migne.
+- **1628C** · …for the father of falsehood is the devil — S. John 8:44. Not marked by Migne.
+- **1628C** · …all his members; for the truth is Christ. — S. John 14:6. Not marked by Migne at this place.
+- **1628C** · …his neighbour, and judge a judgment of peace.» — S. Zech 8:16.
+- **1628C** · …wish to be at peace shall be glad.» — S. Prov 12:19-20. Migne gives verse 20 only.
+- **1628C** · …and do not thrust away wisdom and instruction; — S. Prov 23:23, a verse found in some copies only of the Greek Bible. Migne prints Prov. 4:5.
+- **1628C** · …the true man shall be filled with laughter,» — S. Job 8:21. Not marked by Migne.
+- **1628D** · …and works righteousness, speaking truth in his heart,» — S. Ps 14:1-2 (LXX).
+- **1628D** · …age are all the judgments of thy righteousness. — S. Ps 118:160 (LXX). Not marked by Migne.
+- **1628D** · …of thy hands are true, and are judgments.» — S. Ps 110:7 (LXX).
+- **1628D** · …«Mercy and truth shall go before thy face.» — S. Ps 88:15 (LXX).
+- **1628D** · …reign, because of truth and meekness and righteousness.» — S. Ps 44:5 (LXX).
+- **1629A** · …deceitfully; for this reason judge them, O God.» — S. Ps 5:10-11 (LXX).
+- **1629A** · …lied against the words of my holy God.» — S. Job 6:10. Not marked by Migne. T. Job says "for I have not lied against the words of my holy God"; Antiochus has it as an oath, broken off.
+- **1629A** · …who walks in truth than a rich liar.» — S. Prov 28:6. Migne prints Prov. 19:1.
+- **1629A** · …with God more than the blood of sacrifices. — S. Prov 21:3. Not marked by Migne.
+- **1629A** · …and lying lips are an abomination before me.» — S. Prov 8:6-7. T. Proverbs has "I will bring forth", ἀνοίσω; Antiochus has "opening", ἀνοίγων. "My" with "lips" is supplied.
+- **1629A** · …neighbour, for we are members of one another.» — S. Eph 4:25.
+- **1629A** · …without hypocrisy, and in the word of truth.» — S. 2 Cor 6:6-7. Migne gives verse 6 only.
+- **1629B** · …For he who speaks truth abides in God.» — S. 1 John 5:20. T. The last sentence, which Migne prints within the quotation, is not in John; compare 1 John 4:16. Migne sends us to Prov. 16:13.
+- **1629B** · …must come forth from the mouth of man, — T. From here to "win life for himself" he follows Hermas, *Mandate* 3.1-5, shortened, without naming him.
+- **1629C** · …on truth. For having always put on Christ, — S. Gal 3:27. Not marked by Migne.
+- **1629C** · …thou livest and movest and hast thy being, — S. Acts 17:28. Not marked by Migne.
+- **1629C** · …one comes to the Father except through me.»] — S. John 14:6. Not marked by Migne. T. The brackets are Migne's; the Latin has nothing for this sentence.
+- **1632A** · …friend than the ready kisses of an enemy»; — S. Prov 27:5-6.
+- **1632A** · …suddenly set on fire there is no healing. — S. Prov 29:1. Not marked by Migne.
+- **1632A** · …he who flatters with his tongue to please.» — S. Prov 28:23.
+- **1632B** · …just man, and he will receive the more.» — S. Prov 9:8-9. T. "An unwise man, and he will hate thee the more" is not in the Greek Bible at this place.
+- **1632B** · …men, but he who reproves openly makes peace.» — S. Prov 10:10.
+- **1632B** · …that he may not do the same again.» — S. Sir 19:13. Migne prints Eccli. 9:13.
+- **1632B** · …it, that he may not do it again.» — S. The command is that of Lev 19:17, the rest is Sir 19:13-14 over again. Migne gives Ecclesiasticus only, printing "the same, 14".
+- **1632B** · …reprove, rather than to be angry in secret.» — S. Sir 20:2. Migne prints Eccli. 20:1, by the Latin numbering. T. Migne prints ὥσπερ, "as"; Sirach has ὡς, "how good it is".
+- **1632B** · …not set him at nought in his gladness.» — S. Sir 31:31. Migne prints Eccli. 31:41, by the Latin numbering.
+- **1632B** · …reprove a prudent man, he will understand knowledge. — S. Prov 19:25.
+- **1632C** · …the heart has perception, his soul is sad. — S. Prov 14:10. Not marked by Migne.
+- **1632C** · …who reprove are shown the better toward them.» — S. Prov 24:25. Migne prints Prov. 27:5. T. Proverbs reads: "but those who reprove shall be seen to be better, and upon them shall come blessing". Antiochus stops at "upon them", and the words are left without a clear sense.
+- **1632C** · …all, that the rest also may have fear.» — S. 1 Tim 5:20.
+- **1632C** · …have fear.» And once more, «Reprove, rebuke, exhort.» — S. 2 Tim 4:2.
+- **1632C** · …us to be saved, our Lord and Saviour, — S. 1 Tim 2:4. Not marked by Migne.
+- **1632C** · …thee as the pagan and the tax collector.» — S. Matt 18:15-17.
+- **1633A** · …holds himself to be the offscouring of all. — S. 1 Cor 4:13. Not marked by Migne.
+- **1633A** · …«him who makes light of his own soul. — S. Isa 49:7. Migne: "Rather Eccli. 2:20." T. The words are Isaiah's, as Antiochus says.
+- **1633A** · …soul. But he who hates reproofs is senseless.» — S. Prov 12:1. Migne prints Eccli. 19:5.
+- **1633A** · …from one who curses, according to the Scripture. — S. Prov 27:14. Not marked by Migne.
+- **1633A** · …brothers, to those who hate and loathe you.» — S. Isa 66:5.
+- **1633A** · …senseless man, though scourged, does not perceive it.» — S. Prov 17:10. Migne prints Prov. 15:12.
+- **1633B** · …himself; but he who keeps reproofs gains prudence.» — S. Prov 15:32.
+- **1633B** · …he who guards reproofs shall be made wise.» — S. Prov 16:17, in the Greek Bible only. Migne prints Prov. 3:13, as it seems, and 15:5.
+- **1633B** · …shall lodge in the midst of the wise.» — S. Prov 15:31. Not marked by Migne.
+- **1633B** · …soul; but those who hate them die shamefully.» — S. The first half is close to Prov 15:32; the second is Prov 15:10, the only place Migne gives.
+- **1633B** · …and he who guards reproofs shall be glorified.» — S. Prov 13:18. Migne prints Eccli. 10:33.
+- **1633B** · …a child who goes astray shames his parents.» — S. Prov 29:15.
+- **1633B** · …perception; but he who hates reproofs is senseless.» — S. Prov 12:1.
+- **1633B** · …thy wrath, nor chasten me in thine anger»; — S. Ps 6:2 (LXX); the same words in Ps 37:2 (LXX).
+- **1633C** · …discipline me in mercy, and shall reprove me.» — S. Ps 140:5 (LXX).
+- **1633C** · …it be done to thee as thou wilt.» — S. Matt 15:26-28.
+- **1636A** · …have confidence at the coming of the Lord; — S. 1 John 2:28. Not marked by Migne.
+- **1636A** · …has drawn near and is at the doors. — S. Matt 24:33. Not marked by Migne.
+- **1636A** · …all to lift up the head to him, — T. ἀνανεύειν αὐτῷ, "to raise the head to him"; it can also mean "to refuse him". The end of the homily, on the tax-collector who would not look up, favours the first, and so the Latin.
+- **1636A** · …thy servants, and to those who worship thee. — S. Dan 3:33 (in the Greek Bible only). Not marked by Migne.
+- **1636B** · …rulers and to those who reign over us; — S. Bar 1:15-16; 2:6. Not marked by Migne.
+- **1636B** · …and to thy commandments we have not listened; — S. Dan 3:29-30 (in the Greek Bible only). Not marked by Migne.
+- **1636B** · …holy places, into the house of the Lord.» — S. Jer 28:51 (LXX; 51:51 in the Hebrew). T. "The things that have now befallen us": the capture of Jerusalem by the Persians in 614.
+- **1636B** · …my reproach, and my shame, and my confusion; — S. Ps 68:20 (LXX).
+- **1636B** · …«The shame of my face has covered me.» — S. Ps 43:16 (LXX), for the two sayings.
+- **1636C** · …is a shame that is glory and grace.» — S. Sir 4:21, found also in Prov 26:11 of the Greek Bible. Migne prints Eccli. 4:25, by the Latin numbering.
+- **1636C** · …who declares it and reproves shall be loved.» — S. Prov 28:13. T. Proverbs has the opposite, "he who covers", ἐπικαλύπτων, and the sense of the passage asks for it; but Migne prints ἀποκαλύπτων, "he who reveals". The Latin mends it with a negative that the Greek does not have.
+- **1636C** · …own accuser at the opening of his speech.» — S. Prov 18:17.
+- **1636C** · …hold to righteousness, they shall not be ashamed.» — S. Prov 1:22. Migne prints Prov. 21:21.
+- **1636C** · …know the law belongs to a good mind.» — S. Prov 9:10. Migne prints Eccli. 32:19.
+- **1636C** · …who shrinks from all things out of reverence.» — S. Prov 28:14. Not marked by Migne.
+- **1636C** · …this, «Prepare thy works for thy going out.» — S. Prov 24:27. Not marked by Migne.
+- **1636C** · …«Do not be ashamed to confess thy sins.» — S. Sir 4:26. Not marked by Migne.
+- **1636D** · …has gained him as an enemy for nothing. — S. Sir 20:23. Not marked by Migne.
+- **1636D** · …said, «God, be merciful to me, the sinner»; — S. Luke 18:13. Not marked by Migne.
+
+## Chunk 0022 (ap-022)
+
+- **1637A** · …did all that he had said to him; — S. Exod 18:13-24. Migne prints "Exod. 18, in various places".
+- **1637A** · …was I able to do such as you?» — S. Judg 8:2-3.
+- **1637B** · …My thousand is the more lowly in Manasseh. — S. Judg 6:15, freely. T. A "thousand" is a clan.
+- **1637B** · …and before the Lord thou shalt find grace,» — S. Sir 3:18. Migne prints Eccli. 3:20, by the Latin numbering.
+- **1637B** · …the humble man are manifest before the Lord. — S. Prov 16:2 in the Greek Bible (16:5 in some editions). Migne prints Ps. 5:13.
+- **1637B** · …mouth of the humble man muses on wisdom. — S. Compare Ps 36:30 (LXX), where it is "the mouth of the just man".
+- **1637B** · …muses on wisdom. And good understanding gives grace. — S. Prov 13:15.
+- **1637B** · …men, and a thing despised of the people.» — S. Ps 21:7 (LXX).
+- **1637B** · …the many, and thou art my strong helper.» — S. Ps 70:7 (LXX). Migne prints 70:18.
+- **1637C** · …and is not lifted up with bodily pride, — T. σωματικῷ ὄγκῳ: a swelling that belongs to the body and its show.
+- **1637C** · …and reckons himself to be an unprofitable servant, — S. Luke 17:10. Not marked by Migne.
+- **1640A** · …me out of the body of this death?» — S. Rom 7:24.
+- **1640A** · …sweepings of the world, the offscouring of all.» — S. 1 Cor 4:13.
+- **1640A** · …that you by his poverty might become rich.» — S. 2 Cor 8:9. T. The apostle has "of our Lord Jesus Christ" where he has "of God".
+- **1640A** · …rich.» And he adds: «I beseech you therefore, — T. "You" is not in his Greek, but the sense needs it.
+- **1640A** · …with long-suffering, bearing with one another in love.» — S. Eph 4:1-2.
+- **1640B** · …am not worthy to be called an apostle,» — S. 1 Cor 15:8-9. T. The brackets are Migne's.
+- **1640C** · …to wash the feet of his own disciples, — S. John 13:5. Not marked by Migne.
+- **1640C** · …you, you also may do to one another.» — S. John 13:15. T. "Of humility" is his own addition.
+- **1640C** · …things, blessed are you if you do them. — S. John 13:17. Not marked by Migne.
+- **1640D** · …all men. For his commandment is eternal life. — S. John 12:50. Not marked by Migne.
+- **1640D** · …with joy forgive his neighbour the smallest failings? — T. More closely: "Who then that is wise, who wishes to obtain ..., will not with joy forgive ...?"
+- **1641A** · …saying: «For they know not what they do.» — S. Luke 23:34. T. "This sin" is not in the Gospel; it comes from Stephen's prayer, Acts 7:60.
+- **1641A** · …do not know of what spirit you are.» — S. Luke 9:52-55. Migne gives verse 55 only.
+- **1641A** · …mercy and compassion, each one to his brother.» — S. Zech 7:9.
+- **1641B** · …other, as God also in Christ forgave you.» — S. Eph 4:32, joined to Eph 5:1. Migne gives the first only.
+- **1641B** · …shall be recompensed to thee upon thy head.» — S. Obad 15.
+- **1641B** · …are one body and members of one another, — S. Rom 12:5; Eph 4:25. Not marked by Migne.
+- **1641B** · …to have the same care for one another; — S. Compare 1 Cor 12:25; Rom 12:16. Not marked by Migne.
+- **1641B** · …forgive his brother from your hearts their trespasses. — S. Matt 18:35.
+- **1641C** · …until he should pay all that was owed.» — S. Matt 18:32-34. Migne gives verses 32 and 33 only.
+- **1641C** · …times, but as many as seventy times seven.» — S. Matt 18:21-22.
+- **1641C** · …he adds, «Forgive, and you shall be forgiven.» — S. Compare Luke 6:37 and Mark 11:25. Not marked by Migne.
+- **1641C** · …back to thee, saying, I repent, forgive him. — S. Luke 17:3-4. Not marked by Migne.
+- **1641D** · …made firm unto the age of the age.» — S. Ps 110:7-8 (LXX). Migne gives verse 8 only.
+- **1644A** · …said, «If you love me, keep my commandments.» — S. John 14:15.
+- **1644A** · …shall not enter into the kingdom of heaven.» — S. Matt 5:20.
+- **1644A** · …says, «is kind, and my burden is light.» — S. Matt 11:30.
+- **1644A** · …love God all things work together for good.» — S. Rom 8:28.
+- **1644B** · …not to cry out for you in prayer.» — S. 1 Kgdms 7:8 (1 Sam 7:8), in the Greek Bible only.
+- **1644B** · …Lord, so as to cease praying for you.» — S. 1 Kgdms 12:23 (1 Sam 12:23). T. The chapter number in Migne is worn away; it looks like "7" or "12".
+- **1644B** · …asked for a king, is plain to all. — S. 1 Kgdms 8:4-8 (1 Sam 8:4-8). Not marked by Migne. T. "Even they", καὶ αὐτοί, stands under a blot in both copies and is read with difficulty.
+- **1644B** · …for them, for I will not hear thee.» — S. Jer 11:14.
+- **1644B** · …not, blot me also out of thy book.» — S. Exod 32:32.
+- **1644C** · …or Oblias, which is, rampart of the people. — T. Oblias is an old by-name of James the Just. Migne prints it as a common word, ὀλβίας. περιοχή is here a wall that encloses and defends.
+- **1644C** · …for we all put our trust in thee. — T. Migne prints a question mark after "called" and another after "on high". Neither fits the sense.
+- **1644D** · …them; and one of the sons of Rachabi — T. So Migne prints the name, Ῥαχαβί; the Latin has "Rhecam". The Rechabites of Jeremiah 35 are meant.
+- **1645A** · …«Lord, lay not this sin to their charge.» — S. Acts 7:56-60, shortened. Migne prints 7:55.
+- **1645A** · …Apostle also bids us pray for all men. — S. 1 Tim 2:1. Migne prints 2:2.
+- **1645B** · …friends and disciples. «For you are my friends,» — S. John 15:14.
+- **1645B** · …And, «No longer do I call you servants.» — S. John 15:15.
+- **1645B** · …in thy name, whom thou hast given me.» — S. John 17:11.
+- **1645B** · …them in thy truth; thy word is truth.» — S. John 17:15, 17.
+
+## Chunk 0023 (ap-023)
+
+- **1645C** · …brothers who are of one body with us, — S. Compare 1 Cor 10:24; Phil 2:4; and, for "of one body", Eph 3:6. Not marked by Migne.
+- **1645C** · …place in which thou standest is holy ground;» — S. Exod 3:5.
+- **1645C** · …is holy ground;» and this the meek inherit. — S. Matt 5:5; Ps 36:11 (LXX). Not marked by Migne. T. The word for "ground" and for the "earth" that the meek inherit is the same, γῆ.
+- **1645C** · …they have forsaken, the fountain of living water.» — S. Jer 2:13.
+- **1645D** · …«They have walked in their own evil wills.» — S. Compare Jer 7:24 and 23:17. Migne prints Jer. 2:5.
+- **1645D** · …give our brothers a muddy overthrow to drink, — S. Hab 2:15. Not marked by Migne.
+- **1645D** · …thy food destroy him for whom Christ died.» — S. Rom 14:15, joined to Rom 14:21. Migne gives the first only.
+- **1648A** · …that I may not make my brother stumble. — S. 1 Cor 8:12-13. Not marked by Migne.
+- **1648A** · …of Christ, and a lover of his neighbour, — T. Migne prints φιλοπλούσιος, "a lover of the rich". The Latin has "most desirous of the salvation of his neighbours", and φιλοπλησίος or the like must be meant.
+- **1648A** · …who shrinks from all things out of reverence. — S. Prov 28:14. Not marked by Migne.
+- **1648A** · …his own, but each what is his neighbour's.» — S. 1 Cor 10:24.
+- **1648B** · …I also please all men in all things, — T. Migne prints παντάπασιν, "altogether", in one word; the apostle's πάντα πᾶσιν is followed, as in the Latin.
+- **1648B** · …to the many, that they may be saved.» — S. 1 Cor 10:32-33. Migne gives verse 33 only.
+- **1648B** · …not provoked, bears all things, endures all things.» — S. 1 Cor 13:5, 7.
+- **1648B** · …ourselves. For Christ also did not please himself.» — S. Rom 15:1, 3.
+- **1648B** · …made to stumble, and I do not burn?» — S. 2 Cor 11:29.
+- **1648B** · …Father who sent me, and finish his work.» — S. John 4:34.
+- **1648B** · …Father is that every man should be saved. — S. 1 Tim 2:4. Not marked by Migne.
+- **1648C** · …the will of the Father who sent me.» — S. John 6:38.
+- **1648C** · …Spirit of God, these are sons of God.» — S. Rom 8:14.
+- **1648D** · …giants, the men of name from of old; — S. Gen 6:2, 4. Not marked by Migne.
+- **1648D** · …shall not remain in these men for ever,» — S. Gen 6:3.
+- **1648D** · …because they are fleshly, belonging to evil desires. — T. σαρκικοὺς τῶν κακῶν ἐπιθυμιῶν: the genitive is loose. The Latin has "fleshly through the corruption of evil desire".
+- **1648D** · …you now being made perfect in the flesh?» — S. Gal 3:3. T. Migne does not print the end of the quotation.
+- **1648D** · …because every desire makes war against the spirit. — S. Compare Gal 5:17 and 1 Pet 2:11. Not marked by Migne. T. The sentence is from Polycarp of Smyrna, *To the Philippians* 5.3.
+- **1649A** · …knew that we are strangers upon the earth, — S. Compare Ps 118:19 (LXX) and Heb 11:13. Not marked by Migne.
+- **1649A** · …for ever, that is, to be with Christ, — S. Phil 1:23. Not marked by Migne.
+- **1649A** · …power, and the beauties of bodies, as refuse. — S. Phil 3:8. Not marked by Migne.
+- **1649B** · …«Desire wisdom, that you may reign for ever.» — S. Wis 6:11, joined to Wis 6:21. Migne prints Wis. 6:12.
+- **1649B** · …«Seek prudence, and set understanding right in knowledge;» — S. Prov 9:6, shortened. Migne prints Prov. 4:1.
+- **1649B** · …the difference between the good and the evil. — T. The sentence is not smooth in the Greek, and the subject of "forbids" and "show" is not named.
+- **1649B** · …on the desire that is good and reverent.» — T. He quotes this as Scripture, but it is not in the Bible: it is Hermas, *Mandate* 12.1.1, and from here to "it greatly wastes men" he follows Hermas (12.1.1-2) almost word for word. Migne prints 1 Cor. 5:13 for the first half and Wis. 6:13 for the second; neither fits.
+- **1649B** · …And in saying, «The evil desire is wild,» — T. This saying too is not in the Bible, but in Hermas, *Mandate* 12.1.2, just quoted. Migne refers it to "the same chapter [of Wisdom], in various places".
+- **1649C** · …of what kind, not only the evil desire — T. Migne prints πονηρία, "evil", and then ἐκθυμία, "eagerness"; πονηρὰ ἐπιθυμία and ἐπιθυμία are meant, as in the Latin.
+- **1649C** · …set out exactly in the dialogue that follows, — T. The dialogue is that of Hermas with the Shepherd, which goes on from the words just quoted to set out the works of the evil desire and of the good (*Mandate* 12.1.3 to 12.3.1). Antiochus keeps the pointer and leaves out the dialogue. The Latin turns it into "in the next sermon", but the next homily is on another matter.
+- **1649C** · …tree of the knowledge of good and evil — S. Gen 2:9. Not marked by Migne.
+- **1649C** · …says, «Turn away from evil, and do good.» — S. Ps 33:15 (LXX); also Ps 36:27.
+- **1649C** · …«Thou shalt not desire whatever is thy neighbour's.» — S. Exod 20:17, shortened.
+- **1649D** · …house he brought the everlasting ruin of perdition. — S. 3 Kgdms 20:1-24 (1 Kgs 21:1-24). Migne prints "3 Kings 21, in various places", by the Latin numbering.
+- **1649D** · …in the wilderness, and there their limbs fell. — S. Num 11:4, 33-34; compare Num 14:29 and Heb 3:17. Migne prints "Num. 11, in various places".
+- **1649D** · …the hands of the manly are in diligence.» — S. Prov 13:4. Migne prints Prov. 10:4.
+- **1649D** · …«The roving of desire undermines a guileless mind.» — S. Wis 4:12. Not marked by Migne. T. He gives it as if it were from Proverbs.
+- **1649D** · …man shows mercy, and has compassion without stint.» — S. Prov 21:26. Migne prints Prov. 21:10, 12.
+- **1649D** · …thee, and be not caught by thine eyes.» — S. Prov 6:25.
+- **1652A** · …after my eye, let gloomy things befall me.» — S. Job 31:7. T. The last clause is not in Job.
+- **1652A** · …fleshly desires, which make war against the soul.» — S. 1 Pet 2:11.
+- **1652A** · …upon the earth, fornication, uncleanness, passion, evil desire; — S. Col 3:5.
+- **1652A** · …not call us to uncleanness, but in holiness. — S. 1 Thess 4:7.
+- **1652A** · …mortal body, so as to obey its desires, — S. Rom 6:12.
+- **1652A** · …no provision for the flesh, for its desires.» — S. Rom 13:14.
+- **1652B** · …wills of our hearts and of our minds.» — S. Eph 2:3. T. The apostle has "of our flesh" where he twice has "of our hearts".
+- **1652B** · …pure, abiding unto the age of the age.» — S. Ps 18:10 (LXX).
+- **1652B** · …«Nail my flesh with the fear of thee.» — S. Ps 118:120 (LXX).
+- **1652B** · …fire, and the worm that does not sleep, — S. Compare Isa 66:24; Mark 9:48. Not marked by Migne.
+- **1652B** · …darkness, and the weeping and gnashing of teeth, — S. Matt 8:12. Not marked by Migne.
+- **1652C** · …his hands do not choose to do anything. — S. Prov 21:25. Not marked by Migne.
+- **1652C** · …whole body should not be thrown into Gehenna» — S. Matt 5:29.
+- **1652C** · …him be the glory, unto the ages. Amen. — T. The brackets in these last lines are Migne's. The Latin has none of the words within them.
+- **1653A** · …unto the ages. Amen. 75. ON JUST JUDGMENT — T. Migne prints the number as ΘΕʹ, a slip for ΟΕʹ, 75.
+- **1653A** · …also praised by God, as having asked well. — S. 3 Kgdms 3:9-12 (1 Kgs 3:9-12). Not marked by Migne.
+- **1653A** · …word of God, and judge all things soundly.» — S. Prov 31:8 (24:76 in some editions of the Greek Bible). Migne prints 31:9.
+- **1653A** · …not able to judge rightly for the weak.» — S. Prov 31:4-5 (24:72-73 in some editions of the Greek Bible). Migne gives verse 5 only.
+- **1653B** · …saying, «You shall do nothing unjust in judgment; — S. Lev 19:15. Not marked by Migne.
+- **1653B** · …thyself with a multitude to turn judgments aside.» — S. Exod 23:2.
+- **1653B** · …power; in righteousness shalt thou judge thy neighbour.» — S. Lev 19:15, joined to Exod 23:3 and 23:6. Migne gives the first only.
+- **1653B** · …gifts take away the words of just men.» — S. Deut 16:18-19. Migne prints Exod. 23:8, which has the last sentence in other words.
+- **1653B** · …the just man shall pursue what is just. — S. Deut 16:20, where the Greek Bible has "justly shalt thou pursue what is just". Not marked by Migne.
+- **1653B** · …the hand of him who does him wrong.» — S. Jer 22:3.
+- **1653C** · …be unjust, both are abominable before the Lord; — S. Prov 17:15. Not marked by Migne.
+- **1653C** · …seeks the Lord shall find knowledge with righteousness. — S. Prov 16:8 in the Greek Bible. Not marked by Migne.
+- **1653C** · …his steps may be set right by God.» — S. Prov 15:29 in the Greek Bible (16:1 in some editions; 16:9 in the Hebrew). Migne prints Prov. 21:12 for the first half and 20:24 for the second.
+- **1653C** · …but the ungodly man shall not understand knowledge.» — S. Prov 29:7.
+- **1653C** · …And again, «A prudent man walks straight on; — S. Prov 15:21. Not marked by Migne.
+- **1653C** · …good way is to do what is just.» — S. Prov 16:7 in the Greek Bible (16:5 in some editions). Migne prints Prov. 21:8.
+- **1653C** · …I put judgment on, like a double cloak.» — S. Job 29:14.
+- **1653C** · …made light of the judgment of my servant.» — S. Job 31:7, 13. Migne gives verse 7 only. T. The sentence is left hanging; in Job the curse follows.
+- **1653C** · …the unjust, and not rather before the saints?» — S. 1 Cor 6:1.
+- **1653D** · …unjust shall not inherit the kingdom of God.» — S. 1 Cor 6:7-9. T. Migne prints this last sentence as a question, as it is in the apostle, where "do you not know that" stands before it.
+- **1656A** · …angry, and you perish from the just way.» — S. Ps 2:10-12 (LXX). T. "Every man" is not in the psalm.
+- **1656A** · …keep judgment, and do righteousness at every time.» — S. Ps 105:3 (LXX).
+- **1656A** · …judge what is straight, you sons of men.» — S. Ps 57:2 (LXX).
+- **1656A** · …office of a judge? I will tell thee. — T. Migne puts the question mark before τὸ παράγγελμα τοῦτο: "What then has it to do with me ...? This command I will tell thee." The Latin is followed.
+- **1656B** · …and is sick with a sickness unto death; — S. 4 Kgdms 1:2-4 (2 Kgs 1:2-4). Migne gives verse 2 only. T. Ahaziah fell through the lattice of his upper room and lay sick.
+- **1656B** · …not judge even of yourselves what is just?» — S. Luke 12:57.
+- **1656C** · …there until thou hast paid the last farthing. — S. Luke 12:58, joined to Matt 5:26. Migne prints Matt. 5:25-26.
+
+## Chunk 0024 (ap-024)
+
+- **1656D** · …make the measure small, and the balance unjust.» — S. Amos 5:18, joined to Amos 8:5.
+- **1657A** · …balance, and with deceitful weights in a bag?» — S. Mic 6:11.
+- **1657A** · …sickness is that of covetousness, he goes on, — T. Migne puts in brackets the word "and" that stands before "he goes on".
+- **1657A** · …flow, do not set your heart on them.» — S. Ps 61:10-11 (LXX), for both sayings. T. The words are divided here as Migne prints them; in the psalm "do not hope" goes with "in injustice".
+- **1657A** · …in balances, you shall have what is just. — S. Lev 19:35-36. Not marked by Migne.
+- **1657A** · …the boundaries,» it says, «which thy fathers set.» — S. Deut 19:14, joined to Prov 22:28. Migne gives the second only.
+- **1657A** · …the day of the wrath of the Lord.» — S. Zeph 2:3.
+- **1657A** · …and a just measure, and a just quart.» — S. Ezek 45:9-10. T. χοῖνιξ, a small dry measure, a day's corn for one man.
+- **1657B** · …but a just weight is acceptable to him.» — S. Prov 11:1. T. The first letter of "balances" has dropped out in Migne.
+- **1657B** · …caught by the feet in their own practices.» — S. Prov 20:10-11 (20:13-14 in some editions of the Greek Bible). Migne gives verse 10 only.
+- **1657B** · …from the passion of covetousness, the second idolatry. — S. Col 3:5. Not marked by Migne.
+- **1657C** · …measure, it shall be measured back to you.» — S. Luke 6:38. T. Migne prints this reference on the page before as well, for the measures "small and large" of the opening.
+- **1657C** · …repentance! It is nothing else but a medicine — Migne: note i: "Φάρμακον is a medical word, as is shown in the title On the Meaning of Words, law 236, from Odyssey 4. Here it is taken in the good sense, for an antidote or remedy. (From Dionysius the Areopagite, Letter to Dorotheus.)" T. The law is in the *Digest*, 50.16.236; the word could mean a poison as well as a remedy.
+- **1657D** · …he delights in the broken and humbled heart, — S. Ps 50:19 (LXX). Not marked by Migne.
+- **1657D** · …l our last breath; — S. Luke 15:20. Not marked by Migne. T. The brackets here, and at the end of this paragraph, are Migne's.
+- **1660A** · …After all these things turn back to me. — S. Jer 3:7. Not marked by Migne.
+- **1660A** · …of life, the grace of the Holy Spirit, — S. Compare 2 Cor 1:22; Eph 1:14. Not marked by Migne.
+- **1660B** · …he brings it in to his own Father, — S. Luke 15:4-9, 20-24, the lost sheep, the lost drachma and the prodigal son together. Migne gives 15:22 only, at the robe.
+- **1660B** · …in him, as of those who are glad; — S. Ps 86:7 (LXX). Not marked by Migne.
+- **1660B** · …down his life for those who ran away. — S. Compare John 10:11, 15. Not marked by Migne.
+- **1660B** · …sin unto death, of which the Scripture speaks. — S. 1 John 5:16. Not marked by Migne.
+- **1660C** · …Lord; deal with us for thy name's sake.» — S. Jer 14:7.
+- **1660C** · …and thy name has been called upon us.» — S. Jer 14:9.
+- **1660C** · …the Lord, because I have sinned against him.» — S. Mic 7:9.
+- **1660C** · …thou didst forgive the ungodliness of my heart.» — S. Ps 31:5 (LXX), for both sayings.
+- **1660C** · …tell thine iniquities, that thou mayest be justified.» — S. Isa 43:26.
+- **1661A** · …a shameless soul do not hand me over. — S. Sir 23:4-6, from "Lord of my life" on. Not marked by Migne.
+- **1661A** · …Lord, that the darkness may not overtake me, — S. John 12:35; compare Ps 4:7 (LXX). Not marked by Migne.
+- **1661B** · …unseen beasts a soul that confesses to thee. — S. Ps 73:19 (LXX). Not marked by Migne. T. In the psalm the word would rather be "that gives thanks to thee"; here, in a prayer of repentance, both senses may be heard.
+- **1661B** · …like the fig tree which thou didst curse; — S. Matt 21:19; Mark 11:21. Not marked by Migne.
+- **1661B** · …and my prayer be in place of food. — S. Compare Ps 41:4 and 101:10 (LXX). Not marked by Migne.
+- **1661B** · …Turn, Lord, my lamentation into joy for me; — S. Ps 29:12 (LXX). Not marked by Migne.
+- **1661C** · …me; and receive me into thine everlasting tabernacles; — S. Luke 16:9. Not marked by Migne.
+- **1661C** · …me, Lord, and let thy compassions overtake me, — S. Compare Ps 58:11 and 78:8 (LXX). Not marked by Migne.
+- **1661C** · …compassions overtake me, and forgive all my sins. — S. Ps 24:18 (LXX). Not marked by Migne.
+- **1661C** · …where I lie, like Levi the tax collector; — S. Luke 5:27-28. Not marked by Migne.
+- **1661C** · …in sins, like the son of the widow, — S. Luke 7:11-15. Not marked by Migne.
+- **1661D** · …what is just, nor is there true judgment.» — S. Isa 59:1-2, 4, shortened.
+- **1664A** · …repentance! For so shalt thou escape wilful sin.» — S. Sir 20:3, a verse that not every edition of the Greek Bible has (some set it at 20:8). Migne prints Eccli. 20:4, by the Latin numbering.
+- **1664A** · …more, and for thy former sins make entreaty.» — S. Sir 21:1.
+- **1664A** · …the face of a serpent, flee from sin.» — S. Sir 21:2.
+- **1664A** · …man was afraid, and turned away from evil.» — S. Prov 14:16.
+- **1664A** · …city, so as not to confess before them.» — S. Job 31:33-34. T. The Greek Job has "against my will" where he has "wilfully". The sentence is left hanging, as in Job.
+- **1664A** · …your sins, that times of refreshing may come.» — S. Acts 3:19-20.
+- **1664B** · …the harlot; justify us like the tax collector. — S. Luke 7:37-50; 18:13-14. Not marked by Migne.
+- **1664B** · …buy me out of the present evil age. — S. Compare Rom 7:14, for "sold", and Gal 1:4. Not marked by Migne.
+- **1664B** · …heavy burden they have weighed heavy upon me. — S. Ps 37:4-5 (LXX).
+- **1664B** · …who shall stand? For with thee is propitiation.» — S. Ps 129:3-4 (LXX).
+- **1664B** · …thee is propitiation.» Let us then believe God, — T. From here to "live in him" he follows Hermas, *Mandate* 12.6.2-3, without naming him.
+- **1664C** · …as that he should turn back and live.» — S. Ezek 33:11. Migne prints Ezek. 18:23, a like saying.
+- **1664D** · …righteousness, I will remember his sins no more.» — S. Compare Ezek 18:21-22 and 33:12, 16. Migne prints Ezek. 33:14-16.
+- **1664D** · …«For the Lord greatly longs for our salvation.» — S. Compare 1 Tim 2:4, the place Migne prints. T. These are not the apostle's words.
+- **1664D** · …for the kingdom of heaven has drawn near.» — S. Matt 10:7, joined to Matt 3:2 or 4:17. Migne gives 3:2 only.
+- **1664D** · …I have found the one that was lost.» — S. Luke 15:4-6, with Matt 18:12. Migne gives Luke 15:6 only.
+- **1665A** · …just men who have no need of repentance.» — S. Luke 15:7.
+
+## Chunk 0025 (ap-025)
+
+- **NoneB** · …remain in that in which he was called. — S. 1 Cor 7:24; compare 7:20. Not marked by Migne.
+- **NoneC** · …For my power is made perfect in weakness.» — S. 2 Cor 12:9.
+- **NoneC** · …Lord, then the angels came, and served him. — S. Matt 4:11.
+- **NoneC** · …Isaiah also says: «Those who wait for God — T. In Greek "to wait for" the Lord (ὑπομένειν) is the verb of ὑπομονή, "endurance": all the verses about waiting in this homily are for him verses about endurance.
+- **NoneD** · …toil; they shall walk, and not be hungry.» — S. Isa 40:31.
+- **NoneD** · …his son, so the Lord has disciplined thee.» — S. Deut 8:2-3, 5, shortened. Migne gives verses 2 and 5.
+- **NoneD** · …he might do thee good at the last.» — S. Deut 8:16.
+- **NoneD** · …wait for him in the day of affliction.» — S. Nah 1:7.
+- **1668A** · …for the Lord, that he may help thee; — S. Prov 20:22 (20:9c in the Greek Bible).
+- **1668A** · …shall not come too late for the godly.» — S. Sir 16:13. Not marked by Migne.
+- **1668A** · …the most gentle David endured. For lying prostrate — T. κατακείμενος, as printed. In Kingdoms David is on the road when Shimei throws stones at him.
+- **1668A** · …Shimei, and hearing, «Go out, thou lawless man,» — S. 2 Kgdms 16:7 (2 Sam 16:7).
+- **1668A** · …he was not indignant. And when his nephew — T. ἀνεψιός, "cousin" in the older language, is here Abishai, the son of David's sister Zeruiah.
+- **1668A** · …see it, and repay me with good things.» — S. 2 Kgdms 16:9-12 (2 Sam 16:9-12), shortened. Migne gives verses 9 and 10.
+- **1668A** · …gave heed to me, and heard my supplication.» — S. Ps 39:2 (LXX). T. After this verse the Latin has another, Ps 51:11, in brackets, with a number of its own in Migne: "I will wait for thy name, for it is good in the sight of thy saints." It is not in the Greek.
+- **1668A** · …be made strong, and wait for the Lord. — S. Ps 26:14 (LXX).
+- **1668B** · …they shall inherit the land of the living.» — S. Ps 36:9 (LXX). T. The psalm has "the land"; "of the living" comes from Ps 26:13.
+- **1668B** · …put to shame, O Lord, Lord of hosts. — S. Ps 68:7 (LXX).
+- **1668B** · …trial of a man is in his reasonings. — S. Sir 27:5. Migne prints Eccli. 27:6, by the Latin numbering.
+- **1668B** · …shall they do when the Lord visits them? — S. Sir 2:14. Migne prints Eccli. 2:16, 17, by the Latin numbering.
+- **1668B** · …of the poor shall not perish for ever.» — S. Ps 9:19 (LXX). T. Four sayings from three books stand here under one pair of marks, as if they were one.
+- **1668B** · …is coming shall come, and shall not delay.» — S. Hab 2:3. Migne: "Rather Hab. 2:3."
+- **1668B** · …back, my soul takes no pleasure in him.» — S. Heb 10:38, from Hab 2:4.
+- **1668B** · …we endure, we shall also reign with him.» — S. 2 Tim 2:12.
+- **1668B** · …will of God you may receive the promises.» — S. Heb 10:36.
+- **1668C** · …endurance; and let endurance have a perfect work.» — S. Jas 1:2-4.
+- **1668C** · …proved he shall receive the crown of life.» — S. Jas 1:12.
+- **1668C** · …endured to the end, he shall be saved.» — S. Matt 24:13; Mark 13:13. Migne gives Mark only.
+- **1668C** · …«In your endurance you shall gain your souls.» — S. Luke 21:19.
+- **1669A** · …He who contends is self-controlled in all things, — S. 1 Cor 9:25. Not marked by Migne.
+- **1669A** · …from before his face. Self-control, then, is twofold. — T. From here to "he shall live to God" he follows Hermas, *Mandate* 8, shortened, without naming him.
+- **1669A** · …one must not hold back, but do it. — T. One verb, ἐγκρατεύεσθαι, "to practise self-control", stands in all these sentences; "hold back" is the same word.
+- **1669C** · …and delight in it, according to the Apostle. — S. Rom 7:22, 25. Migne gives verse 22 only.
+- **1672A** · …having seen the promises from afar through faith, — S. Heb 11:13. Not marked by Migne.
+- **1672A** · …since they held him faithful who had promised, — S. Heb 11:11. Not marked by Migne.
+- **1672A** · …when he comes upon the clouds of heaven — S. Matt 24:30. Not marked by Migne.
+- **1672A** · …clouds of heaven and gathers his holy ones, — S. Compare Ps 49:5 (LXX). Not marked by Migne.
+- **1672A** · …must work out the testimony of our conscience — S. 2 Cor 1:12. Not marked by Migne.
+- **1672A** · …the Lord, and he gave heed to me.» — S. Ps 39:2 (LXX).
+- **1672B** · …and without slackening, according to the apostle Paul. — S. Heb 12:4, which he quotes in full below. Migne prints Eph. 6:12.
+- **1672B** · …and whichever pleases him shall be given him.» — S. Sir 15:17. Migne prints Deut. 30:19.
+- **1672B** · …him shall be given him.» For the pious — T. Migne prints ὁ ἀσεβὴς καὶ φρόνιμος, "the impious and prudent", in both copies seen; εὐσεβής, "pious", is meant, as in the book quoted here (see the note on "contends against them") and in the Latin.
+- **1672B** · …vice, and through courage over wrath and thought — T. λογισμοῦ, as printed, though reason itself is the master here. 4 Macc 1:4 has πόνου, "wrath and pain and fear", in the like list.
+- **1672B** · …the passions, but one who contends against them. — S. 4 Macc 1:1-6 and 3:5, freely. Not marked by Migne. Migne: var. j, "Note that he does not maintain immovability towards the passions."
+- **1672C** · …slave to desire, that reason can bring about. — S. 4 Macc 3:2. Not marked by Migne.
+- **1672C** · …crown of righteousness is laid up for me.» — S. 2 Tim 4:7-8.
+- **1672C** · …And anointing us also for the like zeal, — T. As the trainer anoints the wrestler with oil before the bout.
+- **1672C** · …is not crowned unless he has competed lawfully.» — S. 2 Tim 2:5.
+- **1672C** · …to others, I myself should be found unfit.» — S. 1 Cor 9:24, 26-27.
+- **1672D** · …and learned in me, and now hear of.» — S. Phil 1:30. T. The apostle has "which you saw in me, and now hear of in me"; "learned" is from Phil 4:9.
+- **1672D** · …and he scourges every son whom he receives.›» — S. Heb 12:4-6, from Prov 3:11-12.
+- **1672D** · …judgment of God, for which you also suffer. — S. 2 Thess 1:4-5, without "for the kingdom of God" before the last words.
+- **1673A** · …a godly life in Christ shall be persecuted.» — S. 2 Tim 3:12.
+- **1673A** · …we have passed over from death to life.» — S. 1 John 3:13-14. Migne gives verse 13 only.
+- **1673A** · …straitened the way, that leads away to life,» — S. Luke 13:24 joined to Matt 7:13-14.
+- **1673A** · …straitened the way, that leads away to life,» — T. The brackets are Migne's. The words are not in the Latin.
+
+## Chunk 0026 (ap-026)
+
+- **NoneB** · …than which there is nothing better among men; — T. From "to take thought for the unity" to "everyone in love" he follows Ignatius of Antioch, *To Polycarp* 1.2, without naming him.
+- **NoneB** · …and to put up with everyone in love. — S. Eph 4:2. Not marked by Migne.
+- **NoneB** · …apart; but together let there be one prayer, — T. From here to "one altar" he follows Ignatius, *To the Magnesians* 7.1-2.
+- **NoneC** · …of practical virtue rouses the zeal of disciples. — T. Migne prints σπουδὴ, "zeal", as a subject, with a comma: "so the zeal of disciples, the teaching of practical virtue". The accusative is meant, to answer "the eagerness of warriors"; so also the Latin.
+- **NoneC** · …own nest and goes from place to place. — S. Compare Prov 27:8. Not marked by Migne.
+- **NoneC** · …on every side the unseen fowlers and hunters — T. νοητοί: those that the mind perceives and the eye does not, that is, the demons. So also "the unseen Jerusalem" at the end of the next homily.
+- **NoneC** · …the ravening ravens too dig out his eyes. — S. Compare Prov 30:17. Not marked by Migne.
+- **NoneD** · …thy soul lives, I will not leave thee.» — S. 4 Kgdms 2:2, 4, 6 (2 Kgs 2:2, 4, 6). Migne gives verse 6 only.
+- **NoneD** · …besides; for death shall part me and thee.» — S. Ruth 1:17.
+- **1676A** · …may thy wages be full from the Lord.» — S. Ruth 2:12.
+- **1676A** · …to Boaz, and bore the grandfather of David. — S. Ruth 4:13-17. Not marked by Migne. T. Obed.
+- **1676A** · …is delightful, but that brothers should dwell together?» — S. Ps 132:1 (LXX).
+- **1676A** · …like a strong city,» and a high one. — S. Prov 18:19. T. "And a high one" also belongs to the proverb, though Migne closes the quotation before it.
+- **1676A** · …they fall, the one raises up his partner.» — S. Eccl 4:9-10. Migne gives verse 9 only.
+- **1676A** · …there is no second to raise him up.» — S. Eccl 4:10.
+- **1676A** · …up.» And: «If the one is made strong, — T. κραταιωθῇ, as printed. The Greek Bible has the compound ἐπικραταιωθῇ, "prevails": if the one attacker prevails, the two stand against him. Migne: var. k, "For καταραχθῇ ['is dashed down'] the Aldine copy has ἐπικραταιωθῇ, 'has been overcome'." His text here has neither of the two.
+- **1676A** · …the threefold cord shall not quickly be broken.» — S. Eccl 4:12.
+- **1676A** · …were together, and had all things in common.» — S. Acts 2:44.
+- **1676B** · …own, but they had all things in common.» — S. Acts 4:32. Migne, on the words of the Latin: "These give the author's meaning, but not his words, for the passage is corrupt."
+- **1676B** · …is a monk who counts himself with all, — T. The Latin has "one with all".
+- **1676B** · …and each of us members of one another.» — S. Rom 12:4-5.
+- **1676C** · …may have the same care for one another.» — S. 1 Cor 12:24-25. Migne gives verse 24 only.
+- **1676C** · …reason we ought to bear one another's burdens, — S. Gal 6:2. Not marked by Migne.
+- **1676C** · …of one mind, of one soul, compassionate, humble, — S. 1 Pet 3:8. Not marked by Migne.
+- **1676C** · …soul, compassionate, humble, doing all things in love, — S. 1 Cor 16:14. Not marked by Migne.
+- **1676C** · …there am I in the midst of them.» — S. Matt 18:19-20. Migne gives verse 19 only.
+- **1676C** · …midst of them.» To him be the glory — T. The brackets are Migne's. The words are not in the Latin.
+- **1676D** · …«He has given a law for a help.» — S. Isa 8:20, in the Greek Bible. Migne: "Isa. 8:20, according to the Septuagint; Gal. 3:24."
+- **1677A** · …wish the men to pray in every way, — S. 1 Tim 2:8. T. τρόπῳ, "way"; the apostle has τόπῳ, "place", and so has the Latin.
+- **1677B** · …lifts itself up against the knowledge of God.» — S. 2 Cor 10:4-5. T. "Reasonings" is διαλογισμοί, "thoughts" is λογισμοί, the word of the title.
+- **1677B** · …destroy the sinful thoughts out of the earth, — S. Compare Ps 100:8 (LXX), quoted below. Migne gives a psalm whose number is damaged, verse 17; perhaps 33:17.
+- **1677B** · …heart, according to the word of the Lord. — S. Perhaps Matt 13:19. Not marked by Migne.
+- **1677B** · …them down and break them against the rock, — S. Ps 136:9 (LXX).
+- **1677B** · …break them against the rock, which is Christ; — S. 1 Cor 10:4. Not marked by Migne.
+- **1677C** · …himself also, when he was completing every temptation; — S. Luke 4:13. Migne gives "Matt. 4:1 and following", the whole story.
+- **1677C** · …in ambush like a lion in his den, — S. Ps 9:30 (LXX). Not marked by Migne.
+- **1677D** · …in heart captives to Babylon, eating unclean things; — S. Compare Hos 9:3; Ezek 4:13. Not marked by Migne.
+- **1677D** · …but their heart is far away from me.» — S. Matt 15:8, from Isa 29:13. Migne gives Isaiah.
+- **1677D** · …prayer be found blemished, like that of Cain. — S. Gen 4:3-5. Migne prints "Gen. 4:3 and following".
+- **1680A** · …of Cain. For God greatly abhors unclean thoughts, — S. Migne gives Deut. 23:19 here, on offerings that are an abomination to the Lord (23:18 in the usual numbering).
+- **1680A** · …not plough with a calf and an ass,» — S. Deut 22:10.
+- **1680A** · …an unclean thought thou shalt not offer prayer. — T. Migne puts a stop after "thought": "that is, with a clean and an unclean thought; thou shalt not offer prayer." I have joined them.
+- **1680A** · …is blemished, or crop-eared, or dock-tailed, or scabby. — S. Lev 22:22-23, freely. Not marked by Migne.
+- **1680A** · …how much more a muddied and contemptuous prayer? — T. As he says it, "how much more" follows from "will not accept": how much less will he accept such a prayer.
+- **1680A** · …the reasonings of men, that they are vain.» — S. Ps 93:11 (LXX).
+- **1680B** · …city of the Lord all who work lawlessness.» — S. Ps 100:8 (LXX).
+- **1680B** · …house of the Lord, as the law says; — S. Compare Num 19:13, 20. Not marked by Migne.
+- **1680B** · …as the law says; whose house we are; — S. Heb 3:6. Not marked by Migne.
+- **1680B** · …house we are; and Jerusalem is outside us. — T. ἐκτὸς ἡμῶν, "outside us", plainly printed in both copies seen. The Latin has "within us" (ἐντὸς), and the argument asks for it: the city from which sinners are destroyed is the heart. Compare Luke 17:21.
+- **1680B** · …prays, saying, «Restore my soul from their evildoing.» — S. Ps 34:17 (LXX).
+- **1680B** · …And: «Scatter the nations that wish for wars.» — S. Ps 67:31 (LXX).
+- **1680B** · …fast; for thou art my endurance, O Lord.» — S. Ps 68:15 joined to Ps 70:5 (LXX). Migne gives the first only.
+- **1680B** · …thee in the hidden place of the tempest.» — S. Ps 80:8 (LXX). T. In the psalm "in affliction" belongs to the Lord's own words: "In affliction thou didst call upon me."
+- **1680C** · …may conquer our enemies, as Moses did Amalek. — S. Exod 17:11-13. Migne gives verse 11 only.
+- **1680C** · …up and leave thoughts that are without understanding,» — S. Wis 1:4, 3, 5, in that order. Migne gives 4 and 5. T. "Of wisdom": the usual text has "of discipline".
+- **1680C** · …reasonings, murders, adulteries, fornications, thefts, false testimonies, blasphemies.» — S. Matt 15:19. Migne gives 15:18, 19. T. Migne leaves out the opening mark of the quotation.
+- **1680D** · …man has in the treasure of his heart. — S. Compare Luke 6:45. Not marked by Migne.
+- **1680D** · …of his heart offers good shoots to God.» — S. Luke 6:45, the last words freely. Migne prints Matt. 12:35.
+
+## Chunk 0027 (ap-027)
+
+- **1681A** · …tender age lives as a lover of wisdom, — T. ἐκφιλοσοφοῦντα, "practises philosophy": among the monks this is the ascetic life. "Discipline" in this homily is everywhere παιδεία, which is at once upbringing, teaching and chastisement.
+- **1681A** · …in the discipline and admonition of the Lord, — S. Eph 6:4. Not marked by Migne.
+- **1681A** · …age and hoary years, God shall not forsake. — S. Ps 70:18 (LXX). Not marked by Migne.
+- **1681A** · …unjust, to forget the discipline and the toil — S. Heb 6:10. Not marked by Migne.
+- **1681A** · …the Lord gave, the Lord has taken away.» — S. Job 1:21.
+- **1681A** · …good things and evil are from the Lord,» — S. Sir 11:14. Migne prints Job 2:10.
+- **1681B** · …us shall himself bring upon us everlasting gladness. — S. Bar 4:29; "the Eternal" who brings evils is from the same chapter (4:10, 18). Not marked by Migne.
+- **1681B** · …harshly by those that come against his will. — T. Migne sets his comma before "of his own will", which would give "is willingly disciplined more harshly by the unwilled ones". The words plainly go with "choose".
+- **1681B** · …«He who fears the Lord shall accept discipline.» — S. Sir 32:14, not Proverbs. Migne prints Eccli. 32:18, by the Latin numbering.
+- **1681B** · …he who loves him disciplines him with care.» — S. Prov 13:24.
+- **1681B** · …son, for he shall be of good hope. — S. Prov 19:18.
+- **1681B** · …hold of my discipline, not letting it go; — S. Prov 4:10, 13. Not marked by Migne.
+- **1681C** · …discipline of a father will study evil sayings.» — S. Prov 19:27. Not marked by Migne.
+- **1681C** · …but he who keeps reproofs is the shrewder.» — S. Prov 15:5; "reproofs", for the "commandments" of the verse, as in Prov 13:18.
+- **1681C** · …heart to discipline, and make ready thy ears — T. Migne prints ὀστᾶ, "bones", in both copies seen; ὦτα, "ears", is meant, as in the verse and in the Latin.
+- **1681C** · …make ready thy ears for words of perception.» — S. Prov 23:12. Migne's number is broken in print; the verse he gives is 20.
+- **1681C** · …not die, but thou shalt save his soul.» — S. Prov 23:13-14. Migne gives verse 13 only.
+- **1681C** · …rest, and shall give adornment to thy soul.» — S. Prov 29:17.
+- **1681C** · …man to hear the song of the senseless.» — S. Eccl 7:5. Migne prints 7:6.
+- **1684A** · …a good gift; do not forsake my law. — S. Prov 4:1-2.
+- **1684A** · …and not silver, and knowledge above tried gold.» — S. Prov 8:5, 10. Migne gives verse 10 only.
+- **1684A** · …destroyed; to serve the Lord under one yoke.» — S. Zeph 3:7 joined to 3:9. Migne gives the first only.
+- **1684A** · …Micah says: «Shepherd thy people with a rod.» — S. Mic 7:14.
+- **1684B** · …discipline, then you are bastards, and not sons.» — S. Heb 12:5-8.
+- **1684B** · …but he who is made sad by me?» — S. 2 Cor 2:2.
+- **1684B** · …to those who have been trained by it.» — S. Heb 12:11. T. "And he goes on" returns to Hebrews.
+- **1684B** · …Lord, and shalt teach out of thy law.» — S. Ps 93:12 (LXX).
+- **1684B** · …he has not given me over to death.» — S. Ps 117:18 (LXX).
+- **1684B** · …discipline me in mercy, and shall reprove me.» — S. Ps 140:5 (LXX).
+- **1684B** · …end, and thy discipline itself shall teach me.» — S. Ps 17:36 (LXX).
+- **1684C** · …that of a man hired by the day?» — S. Job 7:1. T. The second sentence also is Job's, though Migne closes the quotation before it.
+- **1684C** · …pray, that you may not fall into temptation,» — S. Matt 26:41.
+- **1684C** · …after this thou also shalt eat and drink›?» — S. Luke 17:7-8.
+- **1684D** · …what we ought to do, we have done.›» — S. Luke 17:9-10.
+- **1685A** · …counsel do all things, with counsel drink wine;» — S. Prov 31:4 in the usual numbering of the Greek Bible (Prov 24:72 in some editions). Migne's number is badly printed, perhaps Prov. 13:10.
+- **1685A** · …spiritual wine, that is, which gladdens the heart. — S. Ps 103:15 (LXX). Not marked by Migne.
+- **1685A** · …grace to the humble, but resists the proud. — S. Jas 4:6, from Prov 3:34.
+- **1685A** · …man, and do not despise any useful counsel.» — S. Tob 4:18. Migne prints 4:19, by the Latin numbering. T. The Greek calls the father Tobias, like the son.
+- **1685B** · …the kingdom of the ten tribes of Israel. — S. 3 Kgdms 12:1-20 (1 Kgs 12:1-20). Migne gives the whole chapter. T. "Tribes" is "sceptres" in the Greek.
+- **1685B** · …secret; and their works shall be in darkness.» — S. Isa 29:15.
+- **1685B** · …but the godly have counselled things of understanding. — S. Isa 32:7-8. Not marked by Migne.
+- **1685B** · …over against thee, to see what shall befall.» — S. Sir 37:8-9. Migne gives verse 9 only.
+- **1685C** · …from those who envy thee hide thy counsel.» — S. Sir 37:10. Migne prints 37:7.
+- **1685C** · …of reed, which shall pierce the man's hand, — S. 4 Kgdms 18:21 (2 Kgs 18:21); compare Isa 36:6. Not marked by Migne.
+- **1685C** · …with the senseless shall be known for it; — T. γνωσθήσεται, "shall be known", as in the Greek Bible.
+- **1685C** · …it; for perception is easy with the prudent.» — S. Prov 13:20 joined to Prov 14:6. Migne gives the first only.
+- **1685C** · …an evil way shall himself fall into destruction.» — S. Prov 28:10. Migne prints Eccli. 27:30.
+- **1685D** · …of thee, which forsakes the teaching of youth. — S. Prov 2:17. Migne prints Prov. 3:1.
+- **1685D** · …leaves; but there is safety in much counsel. — S. Prov 11:14.
+- **1685D** · …is a man who does anything without counsel.» — S. Prov 25:28.
+- **1685D** · …and from men did not lift him up. — S. Exod 18:13-27. Migne gives the whole chapter.
+- **1685D** · …And he who has Christ speaking in him, — S. 2 Cor 13:3. Not marked by Migne.
+- **1688A** · …should be running, or had run, in vain.» — S. Gal 2:1-2. Migne gives verse 2 only.
+- **1688A** · …man, but through the revelation of Jesus Christ, — S. Gal 1:12. Not marked by Migne.
+- **1688A** · …not know what is right hand or left, — S. Compare Jonah 4:11. Not marked by Migne.
+- **1688A** · …spiritual Fathers, fearing the example of the Apostle, — T. The Greek is short and hard: "fearing the example of the Apostle". The Latin has only "by the example of so great an Apostle".
+- **1688B** · …their own bow and in their own arm. — S. Compare Ps 43:4, 7 (LXX). Not marked by Migne.
+- **1688B** · …in that very hour what you must say.» — S. Luke 12:11-12. Migne prints Matt. 10:19.
+
+## Chunk 0028 (ap-028)
+
+- **1688C** · …must not readily trust star-roving and many-branching dreams. — T. ἀστροπόλοις is a rare word, "that move among the stars" or "that are busy with the stars"; the Latin has "roving in the air".
+- **1688C** · …flesh, and set lordships aside, and blaspheme glories.» — S. Jude 8. T. "Glories" are the angelic powers.
+- **1688D** · …a fool's voice in a multitude of words.» — S. Eccl 5:2. T. In the Greek Bible the verb "comes in" (παραγίνεται) belongs to the verse, "a dream comes in a multitude of distraction". Antiochus has moved it to the speaker, and has πειρασμοῦ, "temptation", for περισπασμοῦ, "distraction".
+- **1688D** · …multitude of dreams and vanities and many words.» — S. Eccl 5:5-6. Migne gives verse 5 only.
+- **1688D** · …Sirach says: «Dreams give wings to the senseless.» — S. Sir 34:1.
+- **1688D** · …shadows, and he who drives the winds along, — T. ὁ διάγων ἀνέμους, as printed; Sirach has διώκων, "he who pursues", and so the Latin.
+- **1688D** · …dreams. For out of falsehood, what speaks true?» — S. Sir 34:2, 4. Migne gives verse 2 only. The end is shortened.
+- **1689A** · …and those who hoped in them have fallen.» — S. Sir 34:5, 7.
+- **1689A** · …he transforms himself «into an angel of light». — S. 2 Cor 11:14.
+- **1689A** · …pray this prayer: Almighty Word of the Father, — Migne: "Our edition and the Septuagint have it otherwise." T. The mark (l) stands here in the Latin, but the remark is about a verse of Scripture, probably that of Job below.
+- **1689A** · …thyself, Jesus Christ, by thy swift compassion, Jesus, — T. "Swift compassion", with no verb: the Latin supplies "by thy compassion, good Jesus", and I follow it.
+- **1689B** · …them, Jesus, the good shepherd of thy sheep, — S. John 10:11. Not marked by Migne.
+- **1689B** · …me, the unworthy, the exultation of thy salvation — S. Ps 50:14 (LXX). Not marked by Migne.
+- **1689C** · …in thy passion, by thy freedom from passion; — T. πάθος here is Christ's suffering, and ἀπάθεια his freedom from suffering and from passion: the Greek plays on the two.
+- **1689C** · …when fear falls upon one in the night.» — S. Job 33:14-15. Migne gives verse 15 only.
+- **1689D** · …guard the treasure entrusted to us by him. — T. The Latin translator adds a condition of his own, "unless there be at hand the discernment of spirits". The Greek knows no exception.
+- **1692A** · …the people of the Jews, hated by God, — T. These words about the Jews, here and below, are translated as they stand. They belong to the religious hatreds of Palestine in the years of the Persian war.
+- **1692A** · …and he went off to Noara and Libyas, — T. Two places in the lower Jordan valley: Noara (Naaran) lay close to Jericho, Libyas (Livias) across the river.
+- **1692B** · …the monks; for it is not three years — T. The Latin has "not four years".
+- **1692B** · …and he was eaten by worms, and expired. — S. Compare Acts 12:23, on the death of Herod. Not marked by Migne.
+- **1692C** · …not know at what hour the thief comes.» — S. Matt 24:42, with words of the next verse.
+- **1692C** · …not have let his house be broken into.» — S. Matt 24:43, joined to Luke 12:39, the only place Migne gives.
+- **1692C** · …brothers, to the spirit of littleness of soul, — T. ὀλιγοψυχία: want of courage and patience, faint-heartedness. I keep the literal words, because he ties together the verses in which they occur.
+- **1692D** · …«A man of little soul, who shall bear?» — S. Prov 18:14.
+- **1692D** · …upon the Lord, because he cares about us. — S. 1 Pet 5:7; compare Ps 54:23 (LXX). Not marked by Migne.
+- **1692D** · …Let us then take away from ourselves double-mindedness, — T. From here to "the faith that is strong" he follows Hermas, *Mandate* 9.1-10, almost word for word, without naming him.
+- **1693A** · …they obtain nothing at all of their requests. — S. Jas 1:6-8.
+- **1693B** · …firm, then, like an anvil that is beaten. — T. From here to "endured everything for us" he follows Ignatius of Antioch, *To Polycarp* 3.1-2, without naming him.
+- **1693B** · …and do not turn aside, lest you fall.» — S. Sir 2:7. Migne gives verses 7 and 9.
+- **1693C** · …who abode in his fear, and was abandoned?» — S. Sir 2:10. Migne prints 2:11, 12, by the Latin numbering.
+- **1693C** · …then be of little soul in thy prayer, — S. Sir 7:10. Not marked by Migne.
+- **1693C** · …littleness of soul would not listen to Moses. — S. Exod 6:9. Migne prints "Exod. 4, passim".
+- **1693C** · …our God, and he shall fight for you.» — S. Josh 23:10-11, freely. Migne gives verse 11 only.
+- **1693C** · …our fruit, and we be made exceedingly poor.» — S. Compare Judg 6:1-6. Migne prints "Judges 6:3 and following". The Bible tells the event; the exhortation is his own.
+- **1693C** · …who are of little soul in your mind»; — S. Isa 35:4.
+- **1693D** · …soul, and life to the broken in heart. — S. Isa 57:15. Not marked by Migne.
+- **1693D** · …mused, and my spirit was of little soul. — S. Ps 76:4 (LXX).
+- **1693D** · …My heart was troubled, my strength abandoned me. — S. Ps 37:11 (LXX).
+- **1693D** · …is no one who seeks out my soul.» — S. Ps 141:5 (LXX).
+- **1693D** · …Lord my God, do not depart from me»; — S. Ps 37:22 (LXX). Migne prints Ps. 21:12.
+- **1693D** · …the strength of thy hand I have failed.» — S. Ps 38:11 (LXX), for this and the words before it. Migne prints 38:12.
+- **1693D** · …waiting for thee, the God who gives life, — T. ζωοποιοῦντα; the psalm has σώζοντα, "who saves me".
+- **1696A** · …littleness of soul, and out of the storm. — S. Ps 54:8-9 (LXX).
+- **1696A** · …thou make me live according to thy word.» — S. Ps 118:25 (LXX).
+- **1696A** · …thou didst lift me high upon a rock.» — S. Ps 60:3 (LXX). T. "Grew weary" is ἀκηδιάσαι, the verb of acedia.
+- **1696A** · …rock.» And: «Thou shalt give power and strengthening» — S. Ps 67:36 (LXX).
+- **1696A** · …to stand against the wiles of the devil.» — S. Eph 6:11.
+- **1696A** · …fast to the weak, be long-suffering towards all.» — S. 1 Thess 5:14.
+- **1696A** · …have need again of one to teach us, — T. ἡμᾶς, as printed; the apostle has ὑμᾶς, "to teach you".
+- **1696B** · …come to need milk, and not solid food.» — S. Heb 5:12.
+- **1696B** · …« thou shalt be with me in paradise.» — S. Luke 23:43.
+- **1696B** · …go into the peace of freedom from passion,» — S. Luke 7:50. T. "Of freedom from passion" is his own addition, inside the marks of quotation.
+- **1696B** · …And in the sowing the grape grows dark. — T. Καὶ ἐν τῷ σπόρῳ περκάζει ἡ σταφυλή. It seems to be a proverb: the ripening begins with the sowing, as the crown begins with the trial. The Latin has "And in the seed the grape ripens."
+- **1696B** · …weaknesses the power of Christ is made perfect. — S. 2 Cor 12:9.
+- **1696D** · …my body, and my soul, and my spirit, — S. Compare 1 Thess 5:23. Not marked by Migne.
+- **1696D** · …my enemies say, We have swallowed him up; — S. Ps 34:25 (LXX). Not marked by Migne.
+- **1696D** · …up; for thou art my defender, O Lord; — S. Ps 30:5 (LXX). Not marked by Migne.
+- **1696D** · …Lord; and in thee is my singing always, — S. Ps 70:6 (LXX).
+- **1697A** · …to you, he will do them justice speedily.» — S. Luke 18:1, 7-8. T. "Slow with", μακροθυμεῖ: the same word as "be long-suffering".
+
+## Chunk 0029 (ap-029)
+
+- **1697B** · …and my toil, and forgive all my sins,» — S. Ps 24:18 (LXX).
+- **1697B** · …my eyes failed from hoping in my God.» — S. Ps 68:4 (LXX).
+- **1697B** · …«When he shall give sleep to his beloved,» — S. Ps 126:2 (LXX).
+- **1697B** · …we should become heirs and sons of God. — S. Rom 8:16-17. Migne gives verse 16 only.
+- **1697B** · …«The reward of the fruit of the belly,» — S. Ps 126:3 (LXX). Migne prints verse 2. T. "Belly", γαστήρ, is both the womb and the stomach: hence the explanation "self-control". The homily goes on through the psalm verse by verse.
+- **1697B** · …sons of those who have shaken themselves free — S. Ps 126:4 (LXX). T. The psalm has "the sons of those who were shaken off", that is, of the exiled.
+- **1697C** · …they speak «To their enemies in the gate»; — S. Ps 126:5 (LXX).
+- **1697C** · …the man. But idleness teaches a thorny wickedness; — S. Sir 33:28. Not marked by Migne.
+- **1697C** · …the hands of the idle man thorns grow. — S. Compare Prov 26:9, of the hand of the drunkard. Not marked by Migne.
+- **1697C** · …ways of the idle are strewn with thorns.» — S. Prov 15:19.
+- **1700A** · …the things about which they are so sure. — S. 1 Tim 1:7. Not marked by Migne.
+- **1700A** · …and with men they shall not be scourged.» — S. Ps 72:5 (LXX).
+- **1700A** · …For it says: «Do not hate laborious work; — S. Sir 7:15. Migne prints 7:16, by the Latin numbering.
+- **1700A** · …not hate laborious work; humble thy soul exceedingly.» — S. Sir 7:17. Not marked by Migne.
+- **1700A** · …be nimble, and no infirmity shall meet thee. — S. Sir 31:22. Migne prints 32:27; the Latin numbering is 31:27.
+- **1700A** · …but the ways of the manly are smooth.» — S. Prov 13:4 joined to the end of Prov 15:19. Migne prints 21:25. T. Migne prints λεῖοι, a slip for λεῖαι, "smooth".
+- **1700B** · …toil, that I may live to the end.» — S. Ps 72:16-17 joined to Ps 48:9-10 (LXX), freely. Migne gives 72:17 only.
+- **1700B** · …of Egypt, out of the house of slavery,» — S. Exod 20:2; nearly the same words in Ps 80:11 (LXX).
+- **1700B** · …that we did not eat bread for nothing.» — S. 1 Thess 2:9 joined to 2 Thess 3:7-8. Migne prints 1 Thess 2:9, 10. T. The first sentence has no main verb after "that", because "we preached" is left out.
+- **1700B** · …of godliness, he adds: «In toils more abundantly.» — S. 2 Cor 11:23. Migne prints 1 Cor 15:10.
+- **1700B** · …the grace of God that is with me.» — S. 1 Cor 15:10.
+- **1700C** · …the grace of God that is with me.» — S. 1 Cor 15:10.
+- **1700C** · …them to us. «For he fasted forty days»; — S. Matt 4:2.
+- **1700D** · …«He was worn with toil from the journey,» — S. John 4:6.
+- **1700D** · …he had not where to lay his head, — S. Matt 8:20.
+- **1700D** · …he passed the night in prayers to God. — S. Luke 6:12.
+- **1700D** · …unto the ages. Amen. 87. ON ZEAL Zeal — T. σπουδή is haste, diligence and zeal at once. I write "zeal", but "haste" in the story of the Exodus.
+- **1701A** · …were charged to eat the Passover with haste. — S. Exod 12:11, 33. Migne prints "Exod. 12, passim".
+- **1701A** · …approved, a workman who need not be ashamed.» — S. 2 Tim 2:15.
+- **1701A** · …man who contends is self-controlled in all things.» — S. 1 Cor 9:25.
+- **1701A** · …let not the proverbs of understanding escape thee.» — S. Sir 6:36, 34, 35, in this order. Migne gives verses 36 and 35.
+- **1701A** · …of the Lord meditate always, keep thy heart, — S. Sir 6:37. Not marked by Migne. T. Sirach has "he will make thy heart firm", and so the Latin.
+- **1701B** · …men, because from them thou shalt learn understanding; — S. Sir 8:9.
+- **1701B** · …Just men shall be thy companions at table.» — S. Sir 9:15-16. Migne prints 9:21, by the Latin numbering.
+- **1701B** · …be cast aside in the house of God, — S. Ps 83:11 (LXX). Not marked by Migne.
+- **1701B** · …even what was formerly forgiven us is undone. — T. That is, the pardon is undone and the old debt returns; so the Latin understands it.
+- **1701B** · …and destroy the fragrance of his spiritual work. — S. Compare Eccl 10:1: dying flies spoil the sweet oil. Not marked by Migne.
+- **1701C** · …of his wings, is mocked like a sparrow. — T. The Greek does not name the one who is stripped of his wings. By the sense it is the enemy; the Latin takes it of the monk.
+- **1701D** · …cast off the black stains of this life, — T. μελαμψώματα, a rare word, here of the black crust that iron loses in the fire.
+- **1701D** · …the Lord came to cast upon the earth, — S. Luke 12:49. Not marked by Migne.
+- **1701D** · …slothful, fervent in the spirit, serving the Lord.» — S. Rom 12:11.
+- **1704A** · …I may behold the delight of the Lord.» — S. Ps 26:4 (LXX).
+- **1704A** · …fruitful olive tree in the house of God.» — S. Ps 51:10 (LXX).
+- **1704A** · …the place of the tent of thy glory.» — S. Ps 25:8 (LXX).
+- **1704A** · …and faints for the courts of the Lord. — S. Ps 83:2-3 (LXX). Migne gives verse 3 only.
+- **1704A** · …taken to thyself, to dwell in thy courts.» — S. Ps 64:5 (LXX).
+- **1704A** · …him with great longing, and hearing him gladly. — S. Luke 10:39.
+- **1704B** · …seek to enter, and shall not be able.» — S. Luke 13:24. Migne gives Matt 7:13 also.
+- **1704B** · …ages. Amen. 88. ON SERVICE He who serves — T. ὁ διακονιστής, the brother who has one of the duties of the house, at table, in the kitchen or in the stores. διακονία, διακονεῖν and διάκονος are "service", "to serve" and "servant" all through this homily, in the quotations also.
+- **1704C** · …he lies under great danger who serves carelessly, — T. Migne prints ὑπόκεινται, "they lie under", with a full stop before "He who serves carelessly". I read ὑπόκειται, "he lies under", with the Latin.
+- **1704C** · …these, neither did you do it to me.» — S. Matt 25:40, 45. Migne gives verse 40 only.
+- **1704C** · …with care, his service goes up to God. — T. The Greek begins with εἴτε, "whether", and the other half is missing. The Latin has it: "whether one serves with care, or carelessly, his service goes back to God himself."
+- **1704C** · …who does the work of the Lord carelessly.» — S. Jer 31:10 (LXX; 48:10 in the Hebrew). Migne prints 48:10.
+- **1704C** · …the despiser is a boastful and proud man. — S. Hab 2:5. Not marked by Migne.
+- **1704D** · …«Where I am, my servant also shall be.» — S. John 12:26.
+- **1704D** · …love without hypocrisy, in the word of truth.» — S. 2 Cor 6:2-7, shortened.
+- **1704D** · …as to the Lord, and not to men.» — S. Eph 6:6-7.
+- **1705A** · …toil is not in vain in the Lord.» — S. 1 Cor 15:58.
+- **1705A** · …the work of an evangelist, fulfil thy service.» — S. 2 Tim 4:5.
+- **1705A** · …my service may be acceptable to the saints.» — S. Rom 15:25, 30-31. Migne gives verse 31 only.
+- **1705A** · …you served the saints, and do serve them.» — S. Heb 6:10.
+- **1705A** · …received a gift, serving one another with it.» — S. 1 Pet 4:10.
+- **1705B** · …may be glorified, through our Lord Jesus Christ.» — S. 1 Pet 4:11.
+- **1705B** · …anyone serves me, my Father will honour him.» — S. John 12:26.
+- **1705B** · …am in the midst as he who serves.» — S. Luke 22:27.
+- **1705B** · …to give his life a ransom for many.» — S. Mark 10:45. Migne gives the parallel, Matt 20:28.
+
+## Chunk 0030 (ap-030)
+
+- **1705C** · …may come to enjoy the many. A monk — T. Migne prints this "monk" in brackets, [μοναχὸς].
+- **1705C** · …that he is a sojourner upon the earth. — S. Compare Ps 118:19 (LXX) and Heb 11:13. Not marked by Migne.
+- **1705C** · …have followed thee; what then shall we have?» — S. Matt 19:27.
+- **1705D** · …and in the age to come eternal life. — S. Matt 19:28-29, with Luke 18:29-30. Migne prints Luke 18:28. T. Migne closes the quotation in the middle of the sentence, after "followed me".
+- **1705D** · …has been prepared for those who love God; — S. 1 Cor 2:9. Not marked by Migne here.
+- **1708A** · …not come up into the heart of man»? — S. 1 Cor 2:9. T. Migne opens a bracket before "to leave what is seen", and does not close it.
+- **1708A** · …the Father, and a fellow heir with Christ.» — S. Rom 8:17.
+- **1708A** · …wishes to gain the pearl of great price, — S. Matt 13:45-46. Not marked by Migne.
+- **1708A** · …which he found the hidden treasure of life. — S. Matt 13:44. Not marked by Migne.
+- **1708B** · …«We have no wrestling against blood and flesh.» — S. Eph 6:12.
+- **1708B** · …they may not be caught by the hair, — T. Migne prints ἵνα μὴ φυέντες θριξίν, "that they may not, having grown with hair", which does not construe. Some word for "caught" must have stood here; the Latin has "that they may not be seized by the hair".
+- **1708C** · …stripped off the old man, with his deeds, — S. Col 3:9. Not marked by Migne.
+- **1708C** · …possession in the heavens, and one that remains.» — S. Heb 10:34.
+- **1708C** · …flow, do not set your heart on them.» — S. Ps 61:11 (LXX).
+- **1708D** · …wide place, for I sought out thy commandments.» — S. Ps 118:45 (LXX).
+- **1708D** · …«I loved thy commandments above gold and topaz.» — S. Ps 118:127 (LXX).
+- **1708D** · …and the needy shall praise thee, O Lord.» — S. Ps 73:21 (LXX).
+- **1708D** · …treasure in the heavens.» And: «Come, follow me,» — S. Matt 19:21, for both sayings.
+- **1708D** · …«Come, follow me,» having taken up the cross. — S. Mark 10:21, in the longer text; compare Matt 16:24. Not marked by Migne.
+- **1709A** · …comfort, according to the word of the Lord. — S. Matt 5:4, quoted at the end of the homily. Not marked by Migne here.
+- **1709A** · …such men put on the armour of light. — S. Rom 13:12. Not marked by Migne.
+- **1709A** · …And they hear, «But thy robe is warm.» — S. Job 37:17. Not marked by Migne.
+- **1709B** · …themselves in shame as in a double cloak; — S. Ps 108:29 (LXX). Not marked by Migne.
+- **1709B** · …that no one can interpret, and glory unspeakable. — S. Compare 1 Pet 1:8. Not marked by Migne.
+- **1709B** · …than to go to the house of drinking.» — S. Eccl 7:2. Migne prints 7:3, by the Latin numbering.
+- **1709B** · …the senseless is for the house of gladness.» — S. Eccl 7:4. Migne prints 7:5, by the Latin numbering.
+- **1709B** · …who weep, and mourn with those who mourn.» — S. Sir 7:34. Migne prints Rom 12:15. T. "He adds" would make it Ecclesiastes; the words are Sirach's.
+- **1709B** · …mourn, and the things that are in it.» — S. Amos 8:11. T. The last clause is not in this verse; compare Amos 8:8 and Hos 4:3.
+- **1709C** · …prophecy has been fulfilled in our own times. — Migne: "Under Chosroes, the tyrant of the Persians." T. The mark is m. Chosroes II took Jerusalem in 614.
+- **1709C** · …all turned aside, together we have become useless.» — S. Ps 13:3 (LXX), put into the first person.
+- **1709C** · …do not prevail upon me to be comforted.» — S. Isa 22:4.
+- **1709C** · …eyes, and I shall weep day and night?» — S. Jer 9:1.
+- **1709C** · …your eyes bring down tears day and night.» — S. Jer 14:17. Migne prints Jer 9:18.
+- **1709C** · …that were written beforehand have come upon us. — S. Compare Ps 13:2 (LXX) and 1 Cor 10:11. Not marked by Migne.
+- **1709C** · …the Lord my God, in fasting and sackcloth.» — S. Dan 9:3.
+- **1709C** · …mourns and is gloomy, so I humbled myself.» — S. Ps 34:14 (LXX).
+- **1709D** · …gloomy, for my loins were filled with mockings.» — S. Ps 37:7-8 (LXX). Migne gives verse 7 only.
+- **1709D** · …upon my eyelids is the shadow of death.» — S. Job 16:9, 16 (16:10, 17 in some editions of the Greek Bible). Migne prints Job 6:4.
+- **1712A** · …may become bread for us day and night», — S. Ps 41:4 (LXX).
+- **1712A** · …may wet our bed every night with tears, — S. Ps 6:7 (LXX). Not marked by Migne.
+- **1712A** · …in the wedding garment shall be cast out. — S. Matt 22:11-13. Migne gives verse 11 only.
+- **1712A** · …him: «Behold, I have taken away thy iniquities.» — S. Zech 3:3-5.
+- **1712B** · …those who mourn, for they shall be comforted; — S. Matt 5:4. Migne prints 5:5, by the Latin numbering.
+- **1712B** · …those who weep now, for they shall laugh.» — S. Luke 6:21.
+- **1712B** · …for his praise is always in my mouth.» — S. Ps 33:2 (LXX).
+- **1712C** · …«Pray without ceasing, and give thanks in everything.» — S. 1 Thess 5:17-18.
+- **1712C** · …to be silent, and a time to speak.» — S. Eccl 3:1, 7.
+- **1712C** · …if not, put thy hand upon thy mouth; — S. Sir 5:12. Migne prints 5:14, by the Latin numbering.
+- **1712C** · …good to say a word in its time.» — S. Compare Prov 15:23 and Sir 4:23. Migne prints Eccli. 11:7, 8, which is on answering before one has heard.
+- **1712C** · …to know how you must answer each one. — S. Col 4:6.
+- **1712C** · …answer each one. For every word is wearisome. — S. Eccl 1:8. Not marked by Migne.
+- **1712C** · …wearisome. And: «He who adds knowledge adds pain.» — S. Eccl 1:18.
+- **1712C** · …of the tongue there come fits of anger.» — S. Compare Prov 13:3; 17:20; and Hos 7:16, for "through want of schooling of the tongue". Not marked by Migne. T. Migne closes a quotation here without having opened one; I open it at "But he who is rash".
+- **1712D** · …tongue, as one who loves his own soul. — S. Compare Prov 13:3; 21:23. Not marked by Migne.
+- **1712D** · …use flattery deceive the hearts of the guileless, — S. Rom 16:18. Not marked by Migne.
+- **1712D** · …by calling them blessed they lead them astray. — S. Isa 3:12. Not marked by Migne.
+- **1712D** · …they lead them astray. «A time to weep»: — S. Eccl 3:4.
+- **1712D** · …as much as to say, Afflict your souls. — S. Num 29:7. Not marked by Migne.
+- **1712D** · …Afflict your souls. And: «A time to laugh»: — S. Eccl 3:4.
+- **1712D** · …as much as to say, Keep my feast. — S. Compare Exod 23:14. Not marked by Migne.
+- **1712D** · …to laugh is gladness. «A time of war»: — S. Eccl 3:8, for this and for "a time of peace".
+- **1713A** · …judgment» the heart of a wise man knows; — S. Eccl 8:5. Not marked by Migne.
+- **1713A** · …has given judgment for me against my adversary; — S. Compare Luke 18:3, the widow and the judge. Migne prints Luke 18:5, 7, 8.
+- **1713A** · …judgment, and one chance shall meet them all.» — S. Eccl 8:6 joined to Eccl 2:14; compare 9:2-3. Not marked by Migne.
+- **1713A** · …the fishes that are caught in a net.» — S. Eccl 9:12.
+- **1713A** · …sons of men, to be distracted in it.» — S. Eccl 3:10. Migne prints 1:13, a like verse. T. Migne prints περισσασμόν and περισσᾶσθαι, slips for περισπασμόν, "distraction", and περισπᾶσθαι, "to be distracted".
+- **1713B** · …let not oil be lacking upon thy head.» — S. Eccl 9:8.
+- **1713B** · …which is Christ. For he is our head, — S. Compare Eph 4:15; Col 1:18. Not marked by Migne.
+- **1713B** · …whatever you did to the least, my brothers.» — S. Matt 25:40.
+- **1713B** · …on a day of salvation I helped thee.» — S. Isa 49:8.
+- **1713B** · …is the day of salvation; giving no offence — T. Migne prints προκοπήν, "progress", a slip for προσκοπήν, "offence", which stands in the same quotation in homily 88.
+- **1713B** · …all things be done decently and in order.» — S. 2 Cor 6:2-3, joined to 1 Cor 14:40. Migne gives the first only.
+- **1713C** · …and then they shall fast, in those days.» — S. Matt 9:15. T. In Matthew the disciples of John ask; for Scribes and Pharisees compare Luke 5:30-35.
+- **1713D** · …from whom we shall also receive our wages. — S. Compare 2 Tim 2:4. Not marked by Migne.
+- **1716A** · …groaned when I saw a man in need»; — S. Job 30:25.
+- **1716A** · …a naked man, and did not clothe him.» — S. Job 31:19. Migne prints "the same, 14". T. Job is swearing, and the sentence stays open: "if I did so, then may evil befall me".
+- **1716A** · …my door was open to everyone who came.» — S. Job 31:32. Not marked by Migne.
+- **1716A** · …I would lay them out and bury them.» — S. Tob 1:16-17. Migne prints Tob 2:9. T. "Lay them out" is συνέστελλον, "wrap up" or "gather in".
+- **1716B** · …the Lord, for he wills mercy, and not — T. Migne prints καὶ θυσίαν, "and sacrifice", and both copies of the page are clear: there is no "not". The prophet has "mercy rather than sacrifice", or "and not sacrifice", and the second half of the sentence requires it.
+- **1716B** · …the knowledge of God rather than burnt offerings.» — S. Hos 6:3, 6.
+- **1716B** · …but to do judgment, and to love mercy?» — S. Mic 6:8. T. The Greek begins with εἰ, "if", which can also open a question.
+- **1716B** · …who are being killed; do not spare thyself.» — S. Prov 24:11. T. "Wisdom" here is the Book of Proverbs. "Thyself" is supplied.
+- **1716B** · …needful for the body, what is the use?» — S. Jas 2:15-16.
+- **1716C** · …kindness, humility, gentleness, long-suffering, bearing with one another.» — S. Col 3:12-13.
+- **1716C** · …my brothers, my kinsmen according to the flesh.» — S. Rom 9:1-3.
+- **1716C** · …member suffers, all the members suffer with it.» — S. 1 Cor 12:26.
+- **1716C** · …were called, that you may inherit a blessing.» — S. 1 Pet 3:8-9.
+- **1716C** · …«Be compassionate, as your heavenly Father is compassionate.» — S. Luke 6:36.
+
+## Chunk 0031 (ap-031)
+
+- **1716** · …lives next door to the pleasing of men; — T. ἀνθρωπαρεσκείᾳ stands at a worn line end, and only its first letters are clear in the two copies. "Those who please men" come back in the psalm below.
+- **1717A** · …in eminence and power, as wood and hay, — S. Compare 1 Cor 3:12. Not marked by Migne.
+- **1717A** · …feed the fire that is in their nature. — T. The sentence has no main verb in the Greek; "are always bringing" stands for the participle. The fire is the pride that is already in the great man.
+- **1717A** · …«They who call you blessed lead you astray,» — S. Isa 3:12. Migne prints Isa. 9:16, a similar verse.
+- **1717A** · …astray,» admiring persons for the sake of gain. — S. Jude 16. Not marked by Migne.
+- **1717A** · …is parted even from the friend he has. — S. Prov 19:4, with "a rich man" for "riches". Not marked by Migne.
+- **1717A** · …of the poor man is set at nought. — S. Eccl 9:16.
+- **1717A** · …received from God one and the same faith, — T. From here to "able to divide you" he follows Ignatius of Antioch, *To the Magnesians* 6.2, without naming him. Ignatius has ὁμοήθειαν, "the same way of life", where our Greek has ὁμοπιστίαν.
+- **1717B** · …deliver him from the hand of the sinner; — S. Ps 81:4 (LXX).
+- **1717B** · …to shame, because God set them at nought.» — S. Ps 52:6 (LXX).
+- **1717B** · …a person in judgment, according to the Scripture. — S. Prov 24:23. Compare Deut 16:19. Not marked by Migne at this place.
+- **1717B** · …be put to shame to thine own fall.» — S. Sir 4:22. Migne prints Prov. 18:5 and Deut. 16:19.
+- **1717B** · …looked into your faces, I will not lie.» — S. Job 6:28.
+- **1717C** · …among yourselves, and become judges with evil reasonings?» — S. Jas 2:1-4, shortened.
+- **1717C** · …and are reproved by the law as transgressors.» — S. Jas 2:8-9. T. The apostle has "thy neighbour as thyself".
+- **1717C** · …to turn aside what is just in judgment.» — S. Prov 18:5. Migne prints Prov. 24:23.
+- **1717C** · …and upon them shall come a good blessing.» — S. Prov 24:23-25. T. "Another" is still Proverbs.
+- **1717C** · …there is no respect of persons with God.» — S. Rom 2:11.
+- **1717D** · …difference to me; God accepts no man's person.» — S. Gal 2:6.
+- **1717D** · …the face, but God looks upon the heart.» — S. 1 Kgdms 16:7 (1 Sam 16:7). T. In the book this is said of Eliab alone, the eldest.
+- **1720A** · …he is my brother, and sister, and mother.» — S. Matt 12:47-50. Migne prints Matt. 12:45-49; Mark 3:32-34; Luke 8:20-21.
+- **1720B** · …insubordination, there the one who is against us — S. Compare Titus 2:8. Not marked by Migne. T. The devil is meant.
+- **1720B** · …and guilelessness, and to be like the infants, — T. This sentence begins from Hermas, *Mandate* 2.1. From "not to be men who remember wrongs" to "wrath and death from the Lord" he follows *Similitude* 9.31.4 to 9.32.4, the garment and the fuller with the rest, without naming him. For most of that place the edition of Hermas I have used has no Greek, only the old Latin version, and it is with the Latin that I have compared him.
+- **1720B** · …become one spirit, and to overthrow wicked divisions, — T. Migne prints σχήματα, "outward forms, pretences", and so the Latin beside it. The old Latin version of Hermas has "scissuras", "divisions"; σχίσματα is meant, and I follow it.
+- **1720C** · …received the spirit whole, and have saddened it, — S. Compare Eph 4:30. Not marked by Migne.
+- **1720C** · …be of no use to its own Lord? — T. The question runs on to this point, as Migne prints it; so also the old Latin version of Hermas.
+- **1720D** · …there is mercy, and wrath, from the Lord.» — S. Sir 16:1-3, 6, 11, put together freely. Migne prints Eccli. 24:1 "and following".
+- **1721A** · …the will of God than ten thousand lawless.» — S. Sir 16:1-3. T. The book speaks of a multitude of useless children. Antiochus leaves the children out, so that the verse speaks of companions.
+- **1721A** · …man of understanding a city shall be peopled.» — S. Sir 16:3-4.
+- **1721A** · …the name of the Lord depart from injustice.» — S. 2 Tim 2:19, for the two sayings.
+- **1721A** · …some are for honour, and some for dishonour.» — S. 2 Tim 2:20.
+- **1721A** · …the Master, made ready for every good work; — S. 2 Tim 2:21. Not marked by Migne.
+- **1721A** · …say to you, I do not know you.» — S. Matt 25:41, joined to Matt 25:12. Migne gives the first only.
+- **1721B** · …into vessels, but the rotten they threw out.» — S. Matt 13:47-48. T. In the Gospel it is "the good" that they gather into vessels; the words are not in the Greek here.
+- **1721B** · …be the weeping and the gnashing of teeth. — S. Matt 13:49-50.
+- **1721B** · …For many are called, but few are chosen.» — S. Matt 22:14.
+- **1721B** · …many are they who go in by it.» — S. Matt 7:13.
+- **1721C** · …few are they who go in by it.» — S. Matt 7:14. T. The Gospel has "few are they who find it".
+- **1721C** · …been well pleased to give you the kingdom.» — S. Luke 12:32.
+- **1721C** · …monks, who have crucified themselves to the world. — S. Compare Gal 6:14. Not marked by Migne.
+- **1721D** · …and take up his cross, and follow me.» — S. Matt 16:24. Migne prints Luke 9:23.
+- **1721D** · …and laughter, that we should inherit the ‹Woe,› — S. Luke 6:25, quoted at the end of the homily.
+- **1721D** · …should come, as it were, within the consolation. — S. Compare Matt 5:4, quoted at the end of the homily. T. "Levity" is μετεωρισμός, a being lifted off the ground; the same root returns in the psalm below, "nor were my eyes lifted up".
+- **1721D** · …torment. For in Hades there is no confession; — S. Ps 6:6 (LXX).
+- **1724A** · …and to Tartarus, and to most grievous Gehenna. — S. Compare Matt 8:12; Mark 9:48. Not marked by Migne.
+- **1724B** · …our eyes look to the Lord our God.» — S. Ps 122:2 (LXX).
+- **1724B** · …And again: «Nor were my eyes lifted up.» — S. Ps 130:1 (LXX).
+- **1724B** · …we may not die by the death-bearing serpents, — S. Compare Num 21:6-9, where those who looked at the bronze serpent lived. Not marked by Migne.
+- **1724B** · …our sins. For those who are under grace — S. Rom 6:14. Not marked by Migne.
+- **1724C** · …sojourning in laughter and levity. With all watchfulness, — S. Prov 4:23. Not marked by Migne.
+- **1724C** · …luxury is not expedient for a senseless man, — S. Prov 19:10.
+- **1724D** · …when they came to land they were shipwrecked; — S. Compare Exod 14; 32. Migne: "Exod. 14:25-27. They had often murmured before about food and drink."
+- **1724D** · …the witless is in the wantonness of sin.» — S. Sir 27:13. Migne prints Eccli. 27:14, by the Latin numbering. T. This saying and the next are not from Proverbs but from the son of Sirach.
+- **1724D** · …but a shrewd man will hardly smile quietly.» — S. Sir 21:20. Migne prints Eccli. 21:23, by the Latin numbering.
+- **1724D** · …in wantonness from childhood shall be a suppliant, — T. ἱκέτης, "suppliant", as printed. The Greek Bible has οἰκέτης, "servant", which sounded the same.
+- **1724D** · …at the last shall have pain over himself.» — S. Prov 29:21.
+- **1724D** · …cauldron, so is the laughter of the senseless.» — S. Eccl 7:6. Migne prints 7:7, by the older numbering.
+- **1724D** · …walked with jesters, may gloomy things befall me.» — S. Job 31:5. Migne prints 29:24. T. The second half is his own; in the book the oath runs on.
+- **1725A** · …sat alone, because I was filled with bitterness.» — S. Jer 15:17.
+- **1725A** · …turned into mourning, and your joy into gloom. — S. Jas 4:9.
+- **1725A** · …but wisdom gives birth to courage and prudence.» — S. Prov 10:23. T. The Greek Bible has "wisdom gives birth to prudence for a man"; ἀνδρί, "for a man", has become ἀνδρείαν, "courage".
+- **1725A** · …laugh now, for they shall weep and mourn.» — S. Luke 6:25. T. He begins with "you" and goes on with "they".
+- **1725A** · …those who mourn, for they shall be comforted.» — S. Matt 5:4. Migne prints 5:5, by the Latin numbering.
+
+## Chunk 0032 (ap-032)
+
+- **1725C** · …upon us, «to love thy neighbour as thyself.» — S. Lev 19:18; Matt 22:39.
+- **1725C** · …David sincerely, beyond the love of a woman. — S. 1 Kgdms 18:1-3; 2 Kgdms 1:26 (1 Sam 18:1-3; 2 Sam 1:26). Not marked by Migne.
+- **1725C** · …of the Lord than great treasures without fear; — S. Prov 15:16. Not marked by Migne.
+- **1725C** · …friendship and grace than a calf with enmity, — S. Prov 15:17. Not marked by Migne.
+- **1725C** · …gain with righteousness than much produce with unrighteousness; — S. Prov 15:29, in the Greek Bible (16:8 in the Hebrew). Not marked by Migne.
+- **1725D** · …a house full of good things with fighting.» — S. Prov 17:1, shortened.
+- **1725D** · …us love one another, for God is love. — S. 1 John 4:7-8. Migne prints 4:7, 16, for this and the next.
+- **1725D** · …He who abides in love abides in God. — S. 1 John 4:16.
+- **1725D** · …light, and there is no scandal in him. — S. 1 John 2:10.
+- **1725D** · …awaiting the mercy of our Lord Jesus Christ.» — S. Jude 21. Migne: "Rather Jude 21." T. The letter has "keep yourselves".
+- **1725D** · …from a pure heart and a good conscience.» — S. 1 Tim 1:5. T. Paul's words, given here as if they were Peter's.
+- **1728A** · …godliness brotherly love, and in brotherly love, love.» — S. 2 Pet 1:6-7. Migne gives verse 7 only.
+- **1728A** · …fervent, for love covers a multitude of sins.» — S. 1 Pet 4:8.
+- **1728A** · …be strong to comprehend with all the saints.» — S. Eph 3:17-18. Migne gives verse 18 only. T. Migne prints the closing mark of the quotation without an opening one.
+- **1728A** · …«Love is long-suffering, is kind; love never fails.» — S. 1 Cor 13:4, 8. Migne gives verse 4 only.
+- **1728A** · …«Love then is the fullness of the law.» — S. Rom 13:10.
+- **1728A** · …another, tender-hearted, imitators of God, as beloved children.» — S. Eph 4:32; 5:1. Migne gives the second only.
+- **1728A** · …another, to stir up love and good works.» — S. Heb 10:24.
+- **1728A** · …things, love, which is the bond of perfection.» — S. Col 3:14.
+- **1728B** · …in love, for one another and for all.» — S. 1 Thess 3:12. T. The apostle, and the Latin, have "you" for "us".
+- **1728B** · …are taught by God to love one another.» — S. 1 Thess 4:9. T. "To others also": in fact the same letter.
+- **1728B** · …of us, laying down our lives for them, — S. Compare 1 John 3:16. Not marked by Migne.
+- **1728B** · …man lay down his life for his friends.» — S. John 15:13.
+- **1728B** · …I give you, that you love one another.» — S. John 13:34.
+- **1728B** · …disciples, if you have love among one another.» — S. John 13:35.
+- **1728C** · …who are of the household of the faith. — S. Gal 6:10. Not marked by Migne.
+- **1728C** · …hospitality Abraham was called the friend of God, — S. Gen 18:1-8; Jas 2:23. Not marked by Migne.
+- **1728C** · …the threat of the fire that God sent, — S. Gen 19:1-29. Not marked by Migne.
+- **1728C** · …through hospitality, was saved with her whole house. — S. Josh 2:1-21; 6:22-25. Not marked by Migne.
+- **1728C** · …of heart shall not be added to it.» — S. Prov 10:22. Migne prints 10:6.
+- **1728C** · …man from the hand of men of power.» — S. Job 29:16, 12. Migne gives verse 16 only.
+- **1728D** · …my door stood open to everyone who came.» — S. Job 29:13, 15; 31:32. Migne prints 29:13-15.
+- **1728D** · …speaking he will say, ‹Behold, I am here.›» — S. Isa 58:7, 9. Migne prints 58:7-9.
+- **1729A** · …thou shalt be filled as thy soul desires.» — S. Isa 58:9-11. Migne prints 58:10-11.
+- **1729A** · …knowing it, have had angels as their guests.» — S. Heb 13:1-2.
+- **1729A** · …for with such sacrifices God is well pleased.» — S. Heb 13:16.
+- **1729A** · …says: «Be hospitable to one another, without grumbling.» — S. 1 Pet 4:9.
+- **1729A** · …has, not according to what he has not. — S. 2 Cor 8:12. Not marked by Migne.
+- **1729A** · …but out of equality at the present time.» — S. 2 Cor 8:13-14. Migne gives verse 13 only.
+- **1729B** · …met, that they may not be without fruit.» — S. Titus 3:13-14. Migne gives verse 13 only.
+- **1729B** · …my host, and that of the whole Church»; — S. Rom 16:23. T. ξένος means both "guest" and "host"; so he explains which is meant.
+- **1729B** · …drink; I was naked, and you clothed me.» — S. Matt 25:34-36. Migne gives 34-35.
+- **1729C** · …branches of the richness of the olive tree, — S. Rom 11:17. Not marked by Migne. T. In Greek the two are a pair, φιλοπτωχία and φιλοξενία, "love of the poor" and "love of strangers". The "fruit" is the oil.
+- **1729C** · …anointed on the head and on the feet, — S. Compare Luke 7:37-46; Matt 26:7. Migne prints Luke 7:37 "and following".
+- **1729C** · …upon thy neck, and thou shalt find grace.» — S. Prov 3:3.
+- **1729C** · …what is good before the Lord and men.» — S. Prov 3:4. Migne prints 2 Cor. 8:21, where the apostle uses the verse.
+- **1729C** · …give light, until the day is fully come.» — S. Prov 4:18.
+- **1729C** · …not cry out against thee to the Lord.» — S. Deut 15:8, 11, joined to 15:9. Migne gives verse 8 only.
+- **1729D** · …not rob the poor man of his living.» — S. Sir 4:1. T. Not from Proverbs, but from the son of Sirach.
+- **1729D** · …turn thy face away from a poor man.» — S. Sir 4:2-4. Migne prints 4:2-3. T. "Nor" is "and" in the Greek: Migne prints μὴ once, before "sadden", and it governs both verbs. Sirach repeats it.
+- **1729D** · …soul, but the unmerciful destroys his own body.» — S. Prov 11:17.
+- **1729D** · …judgment, and draw near to thy God always.» — S. Hos 10:12, joined to 12:6. Migne gives the first only.
+- **1729D** · …deeds with acts of pity to the poor.» — S. Dan 4:24 (4:27 in most English Bibles).
+- **1732A** · …righteousness abides unto the age of the age.» — S. Ps 111:9 (LXX).
+- **1732A** · …age.» And: «The Lord loves almsgiving and judgment.» — S. Ps 32:5 (LXX). T. ἐλεημοσύνη is "mercy" in the psalm; I keep the word he is preaching on.
+- **1732A** · …the evil day the Lord will deliver him.» — S. Ps 40:2 (LXX), for the two sayings.
+- **1732A** · …out of my door with an empty bosom.» — S. Job 31:34. Migne prints 31:32. T. An oath of innocence, left hanging: may evil befall me, if I ever did.
+- **1732A** · …For each shall find according to his works.» — S. Sir 4:8, joined to 16:14. Migne gives the first only.
+- **1732A** · …to the poor shall not be in want.» — S. Prov 22:9, joined to 28:27. Migne gives the second only.
+- **1732A** · …merciful man does good to his own soul.» — S. Eccl 9:10, freely, joined to Prov 11:17. Migne prints Tob. 4:8-10 for the first part. T. In the first words compare also Prov 3:27.
+- **1732B** · …is upon the head of him who shares.» — S. Prov 11:26. Migne prints 10:6.
+- **1732B** · …of a man's soul is his own riches.» — S. Prov 13:8.
+- **1732B** · …to his gift it shall be repaid him.» — S. Prov 15:27, joined to 19:17.
+- **1732B** · …is good, then, out of thy own labours, — T. From here to "shall live to God" he follows Hermas, *Mandate* 2.4-6, without naming him.
+- **1732B** · …man, and a precious thing a merciful man. — S. Prov 20:6. Not marked by Migne.
+- **1732C** · …sows with blessings, with blessings shall also reap.» — S. 2 Cor 9:6.
+- **1732C** · …poor among the saints who are in Jerusalem.» — S. Rom 15:26.
+- **1732C** · …treasure is, there will your heart be also.» — S. Luke 12:33-34.
+- **1732C** · …almsgiving before men, to be seen by them.» — S. Matt 6:1.
+- **1732D** · …poor. «For a threefold cord is not broken»; — S. Eccl 4:12. T. The book says "not quickly broken".
+- **1732D** · …that shines about those who love their neighbour — T. Migne prints φιλοπλουσίοις, "those who love the rich"; φιλοπλησίοις, "those who love their neighbour", is meant, and the Latin has it so. The same slip stands in homily 73.
+- **1732D** · …eat; I was sick, and you visited me.» — S. Matt 25:35-36. Migne gives verse 35 only.
+- **1732D** · …visits him who for our sakes became poor, — S. 2 Cor 8:9. Not marked by Migne.
+- **1733A** · …to visit orphans and widows in their affliction, — S. Jas 1:27, quoted below. Not marked by Migne at this place.
+- **1733A** · …in Christ, to visit those who have demons, — T. The sentence begins "And that this too is good" and is never finished; I make it a plain statement.
+- **1733A** · …flute at the possessed, nonsense and vain repetitions, — S. Compare Matt 6:7. Not marked by Migne.
+- **1733A** · …by fervent prayer, and by faith with fasting.» — S. Matt 17:21, freely. Migne prints 17:20, by the older numbering.
+- **1733B** · …the other healings; «Freely you received, freely give.» — S. Matt 10:8, for the two sayings.
+- **1733B** · …all things be done decently and in order, — S. 1 Cor 14:40. Not marked by Migne.
+- **1733C** · …the Lord, and he will not hear him.» — S. Prov 21:13.
+- **1733C** · …for the house of every mortal is earth.» — S. Job 6:15; 19:16-17, 15; 30:23, put together. Migne gives one place, verse 16 of a chapter whose number is worn. T. Migne prints οἰκεία, "own"; οἰκία, "house", is the word in Job, and the Latin has it.
+- **1733C** · …«Do not be slow to visit the sick.» — S. Sir 7:35. Not marked by Migne.
+- **1733C** · …affliction, to keep oneself unspotted from the world.» — S. Jas 1:27.
+- **1733C** · …ill-treated, as being yourselves also in the body.» — S. Heb 13:3.
+- **1733D** · …who are of the household of the faith.» — S. Gal 6:10.
+- **1733D** · …of fragrance, an acceptable sacrifice, well-pleasing to God.» — S. Phil 4:15-16, 18. Migne prints 4:15-18.
+- **1736A** · …was in prison, and you came to me.» — S. Matt 25:34, 36. Migne prints 25:34, 35.
+
+## Chunk 0033 (ap-033)
+
+- **1736B** · …our hope in man, «for it is accursed»; — S. Jer 17:5. T. The word is neuter in the Greek: the thing is accursed; the verse itself follows.
+- **1736B** · …care for us, because we are his concern. — S. 1 Pet 5:7. Not marked by Migne.
+- **1736B** · …is forbidden to have our hope in man. — T. The Greek adds a second "not" after "forbidden", which only strengthens it.
+- **1736B** · …and leans on the flesh of his arm.» — S. Jer 17:5.
+- **1736B** · …Lord. And the Lord shall be his hope.» — S. Jer 17:7.
+- **1736B** · …is thy king? And let him save thee!» — S. Hos 13:9-10.
+- **1736B** · …of men, in whom there is no salvation.» — S. Ps 145:3 (LXX).
+- **1736C** · …the Lord, rather than to hope in rulers.» — S. Ps 117:8, 9 (LXX), for the two sayings.
+- **1736C** · …affliction.» And: «Vain is the salvation of man. — S. Ps 59:13 (LXX), for the two sayings; the same words stand in Ps 107:13.
+- **1736C** · …he who guards it has watched in vain.» — S. Ps 126:1 (LXX). Migne prints 126:1-2.
+- **1736C** · …in men, but in him who made them.» — S. Isa 32:3, joined to 17:7. Migne gives the second only.
+- **1736C** · …not trust in the Holy One of Israel.» — S. Isa 31:1, for the two sayings.
+- **1736C** · …so that no flesh may boast before him.» — S. 1 Cor 1:27, 29.
+- **1736D** · …of man, but in the power of God.» — S. 1 Cor 2:3-5.
+- **1736D** · …under a curse. But let us hope wholly — S. Compare 1 Pet 1:13. Not marked by Migne.
+- **1737A** · …Father knows what things you have need of.» — S. Matt 6:31-32. Migne prints 6:25, 32.
+- **1737A** · …first the kingdom of God and his righteousness,» — S. Matt 6:33. Migne prints Luke 12:31.
+- **1737A** · …back by another road to their own country; — S. Matt 2:12, 16. Migne prints Matt. 2:2 "and following".
+- **1737A** · …the Lord's garment, and was healed at once. — S. Matt 9:20-22; Luke 8:43-44, where the physicians are named. Migne prints Matt. 9:20 "and following".
+- **1737B** · …for he it is who gives thee strength.» — S. Deut 8:17-18, shortened.
+- **1737B** · …swift of foot shall not come through safe.» — S. Amos 2:14-15. Migne gives verse 14 only.
+- **1737C** · …and the weak have girded themselves with might.» — S. 1 Kgdms 2:10, 9, 4 (1 Sam 2:10, 9, 4). Migne prints 2:3-4. T. "The mighty bow" is printed; the book has "the bow of the mighty", and so the Latin.
+- **1737C** · …of war, but help is from the Lord.» — S. Prov 21:31.
+- **1737C** · …well pleased with the legs of a man. — S. Ps 146:10 (LXX).
+- **1737C** · …be saved by the greatness of his strength.» — S. Ps 32:16 (LXX).
+- **1737C** · …of its might it shall not be saved. — S. Ps 32:17 (LXX).
+- **1737C** · …bow; for my sword does not save me»; — S. Ps 43:7 (LXX).
+- **1737C** · …and needy man from those who plunder him. — S. Ps 43:8, joined to 34:10 (LXX). Not marked by Migne. T. Here he turns the psalm into his own prayer.
+- **1737D** · …in thee we live, and move, and are, — S. Acts 17:28.
+- **1737D** · …thee, who moulded us, and art our Father. — S. Matt 10:29-30; compare Luke 21:18. Migne gives Matt. 10:29 only.
+- **1737D** · …who leans on the flesh of his arm. — S. Jer 17:5, as in the homily before. Not marked by Migne.
+- **1740A** · …who gives health and food to all flesh, — S. Compare Ps 135:25 (LXX). Not marked by Migne.
+- **1740A** · …for I lied before the Lord most high. — S. Job 31:27-28. T. Job means kissing the hand to the sun and the moon. Antiochus takes it of a man who kisses his own hand, as if he owed everything to it. "For I lied ..." is still Job, though Migne closes the quotation before it.
+- **1740B** · …the understanding, nor favour for those who know.» — S. Eccl 9:11.
+- **1740B** · …«One man who sins will destroy much goodness.» — S. Eccl 9:18, for the two sayings. Migne prints 9:11 for the first.
+- **1740B** · …fruit; for without me you can do nothing.» — S. John 15:4-5.
+- **1740B** · …is the light and the life of men, — S. John 1:4. Not marked by Migne.
+- **1740B** · …not one thing that has come to be.» — S. John 1:3.
+- **1740C** · …another. As, then, the ox and the buffalo — T. βούβαλος: "buffalo", or a kind of wild antelope. In each pair the first beast is tame and the second wild.
+- **1740C** · …become the slave of him who enlisted him, — S. 2 Tim 2:4. Not marked by Migne.
+- **1740C** · …who drives him, to cut without turning back — S. Compare Luke 9:62. Not marked by Migne.
+- **1740D** · …is gladdened, and puts forth the divine thoughts. — S. Compare Ps 64:11, 14 (LXX), from which the furrows, the hollows, the grain, the drops and the gladness are taken. Not marked by Migne.
+- **1741A** · …prudent man, rise early to go to him.» — S. Sir 6:36. Migne prints Prov. 8:17.
+- **1741A** · …And, «Who is wise? Hold fast to him. — S. Sir 6:34. Not marked by Migne.
+- **1741A** · …who lives with the wise shall be wise.» — S. Prov 13:20. Migne prints Prov. 21:11.
+- **1741A** · …entertaining at table, and that too is changed. — T. When guests from the world are entertained, the monk's fare is no longer his own.
+- **1741B** · …mind is weighed down, both because the rule — T. κανών: the monk's appointed measure of prayer and psalms.
+- **1741B** · …is entangled in the affairs of this life — S. 2 Tim 2:4. Not marked by Migne.
+- **1741C** · …and like a bird out of a trap. — S. Prov 6:5. Not marked by Migne.
+- **1741C** · …much converse led him astray. And with words — Migne: var. n, "For λόγοις δέ, 'and with words', Aldus has βρόχοις τε, 'and with snares'." T. "Snares" is the reading of the Greek Bible, and it suits the snares just spoken of.
+- **1741C** · …words of the lips it ran him aground.» — S. Prov 7:21. Migne prints Prov. 28:23.
+- **1741C** · …them in few words, seasoned with divine salt, — S. Compare Col 4:6. Not marked by Migne.
+- **1741D** · …Why did Paul prolong his speech until midnight? — S. Acts 20:7. Not marked by Migne.
+- **1741D** · …a man is meek, and still, and humble, — T. From here to "as the Lord wills" he follows Hermas, *Mandate* 11.8-9, on the true prophet, without naming him.
+- **1744A** · …he wills that every man should be saved. — S. 1 Tim 2:4.
+- **1744B** · …much, even if it always says good things, — T. Literally "and always says good things".
+- **1744B** · …have need, then, in our teaching, of incorruption, — S. Titus 2:7-8. Not marked by Migne. T. A letter has failed to print, ἀδιαφ ορίαν; ἀδιαφθορίαν, "incorruption", is the apostle's word, and the Latin has it.
+- **1744B** · …us God may be glorified in all things. — S. 1 Pet 4:11. Not marked by Migne.
+- **1744C** · …all things. «For our weapons are not fleshly,» — S. 2 Cor 10:4-5, as far as "the knowledge of God". Migne gives verse 4 only. T. Migne closes the quotation after "fleshly".
+- **1744C** · …our prayer, like fragrant incense, may be acceptable — S. Compare Ps 140:2 (LXX). Not marked by Migne.
+- **1744C** · …acceptable to God, who searches hearts and reins. — S. Ps 7:10 (LXX). Not marked by Migne.
+- **1744C** · …I will no longer talk much with you.» — S. John 15:19, joined to 14:30.
+
+## Chunk 0034 (ap-034)
+
+- **1745A** · …self-control, there is no shorter way than this — T. Migne prints αὐτῇ, a dative that has nothing to depend on. I read αὐτῆς, "than this", which is also the sense of the Latin.
+- **1745A** · …birth to them through unceasing and undistracted stillness — T. "Through stillness" is what is printed, although stillness is already the subject. The Latin has "through unceasing and undivided petition to God".
+- **1745B** · …mind is anxious how he shall please God, — S. Compare 1 Cor 7:32. Not marked by Migne.
+- **1745B** · …and become a temple of his Holy Spirit. — S. Compare 1 Cor 6:19. Not marked by Migne.
+- **1745B** · …under the light and kindly yoke of Christ; — S. Matt 11:29-30. Not marked by Migne.
+- **1745B** · …rather, he endures as seeing the Unseen himself. — S. Heb 11:27. Not marked by Migne.
+- **1745C** · …that they may gain Christ, and be found — S. Phil 3:8-9. Not marked by Migne.
+- **1745C** · …found walking in the meek and quiet spirit, — S. 1 Pet 3:4. Not marked by Migne.
+- **1745C** · …be silent, for it is an evil time.» — S. Amos 5:13.
+- **1745C** · …be given him, and his water is sure.» — S. Isa 33:15-16. Migne prints 33:15-18, because the Latin goes on two verses further.
+- **1745C** · …and still, and who trembles at my words?» — S. Isa 66:2.
+- **1745C** · …lodging place? And I will leave this people.» — S. Jer 9:2.
+- **1745D** · …sat alone, because I was filled with bitterness.» — S. Jer 15:17.
+- **1745D** · …off in flight, and lodged in the desert.» — S. Ps 54:8 (LXX).
+- **1745D** · …mouth, for it was thou who didst it.» — S. Ps 68:12 (LXX); Ps 38:2, 3, 10 (LXX). Migne gives Ps 38:2 only. T. The square brackets are Migne's. The words within them are not in the Latin.
+- **1748A** · …makes the solitary to dwell in a house.» — S. Ps 67:7 (LXX).
+- **1748A** · …a house.» For a prudent man keeps still. — S. Prov 11:12. Not marked by Migne.
+- **1748A** · …man will be silent until the right moment.» — S. Sir 20:7.
+- **1748A** · …the same time silent,» according to the Scripture. — S. Sir 32:8, nearly word for word. Migne prints Eccli. 19:28, where the Latin Bible has a like saying.
+- **1748A** · …up against thee, do not leave thy place.» — S. Eccl 10:4.
+- **1748A** · …the day when he was shown» to Israel. — S. Luke 1:80.
+- **1748A** · …used to withdraw into the deserts and pray, — S. Luke 5:16. Not marked by Migne.
+- **1748A** · …into a desert place, and rest a little.» — S. Mark 6:31.
+- **1748A** · …in his army, against the spirits of wickedness. — S. Compare Eph 6:12. Not marked by Migne.
+- **1748A** · …not be in winter or on a Sabbath,» — S. Matt 24:20.
+- **1748C** · …that we may please him who enrolled us. — S. 2 Tim 2:4. Not marked by Migne.
+- **1748D** · …you may escape the devices of the Enemy. — S. Compare Matt 26:41 and Luke 21:36. Not marked by Migne, and not printed as a quotation.
+- **1749A** · …sword of the Spirit, which is his words. — S. Compare Eph 6:11-17 and 1 Thess 5:8. Not marked by Migne.
+- **1749A** · …and like a bird out of a trap.» — S. Prov 6:4-5.
+- **1749A** · …until I find a place for the Lord.» — S. Ps 131:4-5 (LXX). Migne gives verse 4 only.
+- **1749A** · …became like a sparrow alone upon a housetop.» — S. Ps 101:8 (LXX).
+- **1749A** · …and he will save the humble in spirit.» — S. Ps 33:19 (LXX).
+- **1749A** · …to thee for the judgments of thy righteousness.» — S. Ps 118:62 (LXX).
+- **1749B** · …at dawn; my soul has thirsted for thee.» — S. Ps 62:2 (LXX).
+- **1749B** · …before the dawn, to meditate on thy words.» — S. Ps 118:147, 148 (LXX). Migne gives verse 147 only.
+- **1749B** · …to the holy place, and bless the Lord.» — S. Ps 133:2 (LXX).
+- **1749B** · …in prayer, keeping awake in it with thanksgiving.» — S. Col 4:2.
+- **1749B** · …this very thing in all perseverance and supplication.» — S. Eph 6:18.
+- **1749B** · …about himself, «In toils, in vigils, in fastings.» — S. 2 Cor 6:5.
+- **1749C** · …woman with child, and they shall not escape.» — S. 1 Thess 5:1-3. Migne gives verses 2 and 3.
+- **1749C** · …but let us be awake and be sober.» — S. 1 Thess 5:6. Not marked by Migne.
+- **1749C** · …not have let his house be broken into.» — S. Matt 24:42-43. Migne prints 24:42-44.
+- **1749C** · …pray, that you may not enter into temptation.» — S. Matt 26:41.
+- **1749D** · …do not know the day nor the hour.» — S. Matt 24:46 and 25:13. Migne prints Matt. 24:46, 47.
+- **1752A** · …heavens, all his angels, and all his powers.» — S. Ps 148:1-2 (LXX).
+- **1752A** · …his powers, his ministers, who do his will.» — S. Ps 102:20-21 (LXX).
+- **1752A** · …«for let everything that breathes praise the Lord;» — S. Ps 150:6 (LXX).
+- **1752A** · …the law of the Lord day and night.» — S. Ps 1:1-2 (LXX). Migne gives verse 2 only.
+- **1752A** · …him; all the seed of Jacob, glorify him.» — S. Ps 21:24 (LXX).
+- **1752A** · …And, «Sacrifice to God a sacrifice of praise.» — S. Ps 49:23 and 14 (LXX). Not marked by Migne.
+- **1752B** · …time. His praise is always in my mouth.» — S. Ps 33:2 (LXX).
+- **1752B** · …psalms to our King, sing psalms with understanding; — S. Ps 46:7-8 (LXX). Migne gives verse 7 only.
+- **1752B** · …harp and with the voice of a psalm.» — S. Ps 97:5 (LXX). Migne prints 97:6.
+- **1752B** · …psalms to him with a shout of joy.» — S. Ps 32:3 (LXX).
+- **1752B** · …psalms, and my soul, which thou hast redeemed.» — S. Ps 70:23 (LXX).
+- **1752B** · …psalms to the Lord, you his holy ones.» — S. Ps 29:5 (LXX).
+- **1752B** · …in fear, and exult in him with trembling. — S. Ps 2:11 (LXX).
+- **1752B** · …praise is in the assembly of the holy.» — S. Ps 149:1 (LXX).
+- **1752B** · …the sons of Zion exult in their King. — S. Ps 149:2 (LXX).
+- **1752B** · …sing, and will sing psalms in my glory, — S. Ps 107:2 (LXX).
+- **1752B** · …in my meditation a fire shall be kindled.» — S. Ps 38:4 (LXX).
+- **1752C** · …are thy oracles, above honey to my mouth.» — S. Ps 118:103 (LXX).
+- **1752C** · …lips of exultation shall my mouth give praise.» — S. Ps 62:5-6 (LXX).
+- **1752C** · …thy delight thou shalt give them to drink» — S. Ps 35:9 (LXX).
+- **1752D** · …of the faithful, who are infants in evil, — S. Ps 8:3 (LXX), with 1 Cor 14:20. Migne gives the psalm only, at the end of the sentence.
+- **1753A** · …virtues, and an avenger of vice, the devil»? — T. Migne prints these words as a quotation. They are not Scripture but an explanation of the psalm's "enemy and avenger".
+- **1753A** · …it: that our psalmody is called a rule. — T. κανών. The comparison rests on the two senses of the word: the fixed due that a farmer pays, and the fixed measure of psalms that a monk owes each day. I have "rule" for the monk and "due" for the farmer; in the Greek it is one word.
+- **1753A** · …to his enemies, and falls under their feet. — T. The Greek has "his feet", though the enemies are many.
+- **1753B** · …is no salvation for him in his God?» — S. Ps 3:2-3 (LXX).
+- **1753B** · …like those who go down into the pit,» — S. Ps 142:7 (LXX).
+- **1753B** · …and my life has come near to Hades.» — S. Ps 87:4 (LXX).
+- **1753B** · …didst call upon me, and I delivered thee.» — S. Ps 80:8 (LXX).
+- **1753B** · …know thee; depart from me, worker of lawlessness;» — S. Compare Matt 7:23 and Luke 13:27. Not marked by Migne.
+- **1753C** · …afflict thee I would have laid my hand.» — S. Ps 80:14-15 (LXX), turned from "my people" to "thou". Migne gives verse 15 only.
+- **1753C** · …walk after the ways of thine own heart. — S. Ps 80:12-13 (LXX), in part, turned in the same way. Not marked by Migne.
+- **1753C** · …wisdom, with psalms and hymns and spiritual songs.» — S. Col 3:16.
+- **1753C** · …all things then be done for building up.» — S. 1 Cor 14:26.
+- **1753C** · …the fruit of lips that confess his name. — S. Heb 13:15. Not marked by Migne, and not printed as a quotation.
+- **1753C** · …sacrifice, holy, well-pleasing to God, your reasonable worship.» — S. Rom 12:1.
+- **1753D** · …anyone of good heart? Let him sing psalms.» — S. Jas 5:13, with "downhearted" for "suffering".
+- **1753D** · …not lovely in the mouth of a sinner. — S. Sir 15:9.
+- **1756A** · …brother, and then come and offer thy gift.» — S. Matt 5:24.
+- **1756A** · …who comes in the name of the Lord.» — S. Matt 21:9; the palms are from John 12:13. Migne gives Matthew only.
+
+## Chunk 0035 (ap-035)
+
+- **1756B** · …«which enlightens every man coming into the world,» — S. John 1:9.
+- **1756B** · …we call upon the holy and consubstantial Trinity — T. From here to "seated about it" he follows Dionysius the Areopagite, *On the Divine Names* 3.1, without naming him. Dionysius has "then we also are present to it", αὐτῇ, where our Greek has αὐτοὶ, "ourselves", and "all-good gifts" where ours has "all-virtuous".
+- **1756D** · …we were also taught: «Thy will be done» — S. Matt 6:10.
+- **1756D** · …always seek this; rather we call ourselves wretched, — T. Or, with one letter changed, "rather let us call ourselves wretched".
+- **1757A** · …that through mourning he may tame the wildness — T. Migne prints ἁγιότητα, "holiness". I read ἀγριότητα, "wildness", which the verb "tame" asks for; the Latin has "that the unruly soul may be tamed".
+- **1757A** · …and did not set at nought their supplication.» — S. Ps 101:18 (LXX). T. Migne prints "and set at nought their supplication": the word "not" is absent from the page in both copies I have seen. I supply it from the psalm. The sentence before asks for it, and the Latin has it.
+- **1757B** · …idle even for a little, puts hardness again — T. Migne prints πάλαι, "long ago". I read πάλιν, "again", with the Latin.
+- **1757C** · …our Saviour came to cast upon the earth.» — S. Luke 12:49, adapted.
+- **1757C** · …he passed the night in prayer to God, — S. Luke 6:12. Not marked by Migne.
+- **1757C** · …the night in prayer to God, showing us — T. The Greek has the word "God" once more here ("God, showing us", or "showing us God"). It seems to be repeated by mistake from the words before; the Latin does not have it.
+- **1757C** · …who gives prayer to the one who prays. — S. 1 Kgdms (1 Sam) 2:9, in the Greek Bible. Not marked by Migne.
+- **1757C** · …Spirit himself,» it says, «intercedes on our behalf.» — S. Rom 8:26.
+- **1757C** · …upon us by the Lawgiver. For Moses says: — T. In Greek εὐχή is both "prayer" and "vow". He passes here from the one to the other, and mixes the two as far as the words of Job.
+- **1757D** · …things that come forth through thy lips, keep.» — S. Deut 23:21, 23 (verses 22 and 24 in some editions).
+- **1757D** · …come out of his mouth he shall do.» — S. Num 30:3.
+- **1757D** · …up as a sacrifice to the Lord God.» — S. Judg 11:35, and in substance 11:39. Migne gives 11:35 only.
+- **1760A** · …remember wrath in the day of the end; — S. Sir 18:22-24.
+- **1760A** · …who walk straight are acceptable to the Lord.» — S. Prov 15:8, with "strive in prayer" put before it. Not marked by Migne.
+- **1760A** · …«The Lord hears the prayers of the just.» — S. Prov 15:29.
+- **1760A** · …and pay them to the Lord your God.» — S. Ps 75:12 (LXX).
+- **1760A** · …and pay to the Most High thy vows.» — S. Ps 49:14 (LXX).
+- **1760A** · …pay to the Lord before all his people.» — S. Ps 115:9 (LXX). Migne prints 115:18, by the Latin numbering.
+- **1760A** · …spirit fervent, serving the Lord, persevering in prayer.» — S. Rom 12:11-12. Migne gives verse 11 only.
+- **1760A** · …this very thing in all perseverance and supplication.» — S. Eph 6:18.
+- **1760B** · …lifting up holy hands without anger and reasoning.» — S. 1 Tim 2:8.
+- **1760B** · …breaking of the bread, and in the prayers.» — S. Acts 2:42.
+- **1760B** · …prayer, and in the service of the word.» — S. Acts 6:4.
+- **1760B** · …rather than to vow and not to pay.» — S. Eccl 5:3-4. T. "Wisdom" is Ecclesiastes, as a book of Solomon.
+- **1760B** · …in my hands, and my prayer is pure.» — S. Job 16:18 (16:17 in some editions of the Greek Bible). Migne prints Job 31:7.
+- **1760B** · …be sober for prayers, and withstand the devil.» — S. 1 Pet 4:7, joined to 5:8-9 or Jas 4:7. Migne prints 1 Pet. 5:8.
+- **1760B** · …you receive them, and it shall be yours.» — S. Mark 11:24.
+- **1760C** · …art in the heavens, hallowed be thy name,» — S. Luke 11:1-2, with the opening of the prayer as in Matt 6:9.
+- **1760C** · …knock, and it shall be opened to you.» — S. Matt 7:7; Luke 11:9. Migne gives Matthew only.
+- **1760C** · …the Holy Spirit to those who ask him!» — S. Luke 11:13.
+- **1760D** · …who sees in secret, shall reward thee openly.» — S. Matt 6:6.
+- **1761A** · …it comes with a certain toil, and not — T. The Greek is loose: "it comes with a certain toil, except through much musing".
+- **1761A** · …when all things are naked and laid bare; — S. Heb 4:13. Not marked by Migne.
+- **1761A** · …but only he who tries hearts and reins, — S. Ps 7:10 (LXX). Not marked by Migne.
+- **1761B** · …and shall burn up his enemies round about;» — S. Ps 96:3 (LXX).
+- **1761B** · …his angels, and some to the eternal fire; — S. Matt 25:41; the outer darkness is from Matt 8:12. Migne gives 25:41 only.
+- **1761B** · …away to the worm that does not sleep, — S. Isa 66:24; Mark 9:48. Migne prints Mark 9:45.
+- **1761B** · …and night before the Lord who made us. — S. Ps 94:6 (LXX). Not marked by Migne.
+- **1761C** · …one hour gained the remission of many debts. — S. Compare Luke 7:37-48. Not marked by Migne here.
+- **1761C** · …acceptable. Peter, through one hour of bitter tears, — S. Matt 26:75. Not marked by Migne.
+- **1761C** · …with the keys of the kingdom of heaven. — S. Matt 16:19.
+- **1761C** · …tears, fifteen years were added to his life. — S. Isa 38:5. Migne prints "Isa. 38:1 and following".
+- **1761C** · …use tears for the success of every request. — T. Migne prints πρὸ παντὸς αἰτήματος, κατόρθωσιν, "before every request, success", which does not construe. I read πρὸς for πρὸ: "for the success of every request".
+- **1761D** · …makes the heart ready to bear certain tearful — T. Migne prints δακρυώδους, a genitive; δακρυώδεις is meant.
+- **1764A** · …mayest learn to fear the Lord thy God.» — S. Deut 6:7-8 and 14:23.
+- **1764A** · …him may my eye let fall its drops.» — S. Job 16:21 (16:20 in some editions of the Greek Bible).
+- **1764A** · …low estate, and give me a man child.» — S. 1 Kgdms (1 Sam) 1:7-11, shortened. Migne gives 1:11. T. In the Greek, "a seed of man".
+- **1764A** · …our Lord and God and Saviour Jesus Christ. — T. Hannah and Anna are one name in Greek. The parents of Mary, and the prayer in the garden, are not in Scripture; the story is told in the old book of the birth of Mary known as the Protevangelium of James.
+- **1764B** · …ear to my tears, do not be silent.» — S. Ps 38:13 (LXX).
+- **1764B** · …for I was humbled, and he saved me.» — S. Ps 114:5-6 (LXX).
+- **1764B** · …eyes from tears, and my feet from stumbling.» — S. Ps 114:8 (LXX).
+- **1764B** · …who sow in tears shall reap in exultation.» — S. Ps 125:5 (LXX).
+- **1764B** · …the Lord in the land of the living.» — S. Ps 114:9 (LXX), with "let us" for "I will".
+- **1764B** · …And that word, «Going they went, and wept,» — S. Ps 125:6 (LXX).
+- **1764B** · …were written before have come down upon us. — Migne: note 1, "Under Chosroes, the tyrant of Persia."
+- **1764C** · …holy Cross of Christ our God to Persia, — Migne: note 2, "The burning of the city of Jerusalem under Chosroes." T. Jerusalem was taken in 614, and the wood of the Cross was carried off to Persia. Here he uses the plain name; elsewhere he says "Chaldeans" or "Assyrians".
+- **1764C** · …it; lest they say, Where is their God?» — S. Joel 1:9-10, 13 and 2:17. Migne gives 1:13 and 2:17.
+- **1764D** · …sins against his own soul, who shall justify,» — S. Sir 15:16-17 and 10:29. Migne: "Rather, Eccli. 15:17, 18; 10:32," by the Latin numbering. T. The words are the son of Sirach's, not Zephaniah's.
+- **1764D** · …to come to the knowledge of the truth.» — S. 1 Tim 2:4.
+- **1765A** · …his feet, and anointed them with the ointment;» — S. Luke 7:37-38.
+- **1765A** · …heard from the Saviour, «Thy sins are forgiven.» — S. Luke 7:48. Migne prints 7:47.
+
+## Chunk 0036 (ap-036)
+
+- **1765C** · …again, like Jacob when he had seen Joseph. — S. Compare Gen 45:27 and 46:30. Not marked by Migne.
+- **1765D** · …against us; for this is unprofitable for us, — S. Compare Heb 13:17. Not marked by Migne.
+- **1765D** · …and thou shalt be long-lived upon the earth.» — S. Exod 20:12; Deut 5:16. Migne gives Exodus only.
+- **1765D** · …of father or mother, let him surely die.» — S. Exod 21:17 (21:16 in the Greek Bible), as quoted in Matt 15:4.
+- **1765D** · …and thy neck is a sinew of iron.» — S. Isa 45:10 and 48:4.
+- **1768A** · …day of his prayer he shall be heard.» — S. Sir 3:5. Migne prints Eccli. 3:6, by the Latin numbering.
+- **1768A** · …shall be heard.» And again, «A father's prayer — T. εὐχή, "prayer", where the Greek Bible has εὐλογία, "blessing".
+- **1768A** · …curse roots up the foundations of a house.» — S. Sir 3:9. Migne prints Eccli. 3:11, by the Latin numbering.
+- **1768A** · …mother, which is the first commandment among promises.» — S. Eph 6:1-2.
+- **1768A** · …For this is good, and acceptable before God.» — S. 1 Tim 5:4.
+- **1768A** · …who will not listen shall be in destruction.» — S. Prov 13:1. Migne prints 15:20.
+- **1768A** · …of father or mother shall be put out.» — S. Prov 20:20 (20:9a or 20:10 in editions of the Greek Bible).
+- **1768A** · …sin, is a partner of an impious man.» — S. Prov 28:24. Migne prints 19:26, where the Latin Bible has a like saying.
+- **1768B** · …shall not honour his father or his mother.» — S. Matt 15:3-6, with the word Corban from Mark 7:11. Migne gives Matt. 15:2-6 and Mark 7:9-13. T. The sentence is broken off, as it is in the Gospel.
+- **1768C** · …it says, «to his father and his mother.» — S. Luke 2:51, with "his father and his mother" for "them".
+- **1768C** · …mother;» and to his Mother, «Behold thy son.» — S. John 19:27, 26. T. The Greek of this homily ends here, without a doxology, the only one of the homilies in this part to do so. The Latin adds "To him be glory unto the ages. Amen."
+- **1768D** · …the reward is the giver of the reward, — T. The Greek is brief: "the same reward is the giver of the reward". The Lord is meant, as the Latin also understands.
+- **1768D** · …thou hast done, it shall be to thee.» — S. Obad 15. Migne prints Tob. 4:16; Matt. 7:12; Luke 6:31.
+- **1769A** · …thou shalt honour the face of an elder.» — S. Lev 19:32.
+- **1769A** · …time is wisdom; and in long life, knowledge.» — S. Job 12:12. Migne prints 32:7.
+- **1769A** · …their boast is the fear of the Lord.» — S. Sir 25:6. Migne prints Eccli. 25:8, by the Latin numbering.
+- **1769A** · …an elder, but exhort him as a father.» — S. 1 Tim 5:1.
+- **1769A** · …be sober, grave, sound in faith, in love,» — S. Titus 2:2. T. The objection is that respect is owed only to an old man who is worthy of it. He answers that the judging of this is God's.
+- **1769A** · …spotless life is the age of old age,» — S. Wis 4:8-9. Migne gives verse 8 only.
+- **1769A** · …to judge, but God's, who tests our hearts. — S. 1 Thess 2:4. Not marked by Migne.
+- **1769A** · …«fear to whom fear, honour to whom honour; — S. Rom 13:7. Not marked by Migne.
+- **1769B** · …good and gentle, but also to the crooked.» — S. 1 Pet 2:18.
+- **1769B** · …one another, «going before one another in honour.» — S. Rom 12:10.
+- **1769B** · …alone shalt drain the evils to the dregs.» — S. Prov 9:12. Migne prints 23:15, 16.
+- **1769B** · …that he may exalt you in due time.» — S. 1 Pet 5:5-6.
+- **1769B** · …himself. For through his unutterable condescension towards us, — T. Migne prints πρὸς ἡμῶν, a genitive; πρὸς ἡμᾶς is meant.
+- **1769C** · …is fitting for us to fulfil all righteousness.» — S. Matt 3:14-15.
+- **1769D** · …be perfect,» it says, «as your heavenly Father.» — S. Matt 5:48.
+- **1769D** · …who is of little soul is mightily senseless. — S. Prov 14:29. Not marked by Migne, and not printed as a quotation.
+- **1772A** · …the Holy Spirit dwells in him in purity, — T. From here on much of the homily is taken over, often word for word, from the *Shepherd* of Hermas, *Mandate* 5.1.2 to 5.2.7, down to "away from the good mind": the two spirits in one vessel, the wormwood in the honey, the trifles that give rise to temper, and the chain from senselessness to rage. Antiochus does not name his source, and Migne does not note it.
+- **1772B** · …its petition is of no use to God. — T. ἔντευξις. A prayer made with a divided heart does not reach God; it is not meant that God has need of it.
+- **1772C** · …a sturdy power, and it sets things straight, — T. εὐθύνει, as printed. Hermas has "thriving", εὐθηνουμένην; εὐθηνεῖ, "it thrives", may be what Antiochus wrote.
+- **1772C** · …from wrath anger, and from anger lasting rage. — T. "And from wrath anger" is not in the Greek as printed; the link has fallen out, and I supply it from Hermas, *Mandate* 5.2.4.
+- **1772D** · …is altogether blinded, away from the good mind. — T. The beginning of the word for "mind" stands in the binding and cannot be read with certainty in either copy; διανοίας is what Hermas has (*Mandate* 5.2.7).
+- **1772D** · …is a long-suffering man than a strong one.» — S. Prov 16:32.
+- **1772D** · …the furnace, so the Lord tests chosen hearts,» — S. Prov 17:3. Migne prints Wis. 3:6.
+- **1772D** · …meek spirit is a physician of the heart, — S. Prov 14:30. Migne prints Prov. 10:8.
+- **1772D** · …heart, and a long-suffering man quenches a quarrel.» — S. Prov 15:18, in an addition of the Greek Bible. Not marked by Migne.
+- **1772D** · …a hard word is a man of knowledge.» — S. Prov 17:27. Not marked by Migne here.
+- **1772D** · …Set thy heart straight, and endure. All that — T. At the end of this line only the first letters, Πᾶ, can be read with certainty, because it is worn away in both copies; I complete πᾶν ὃ, "all that", from Sir 2:4.
+- **1772D** · …long-suffering; trust him, and he will help thee.» — S. Sir 2:1-2, 4, 6. Migne prints 2:1-6.
+- **1772D** · …us then, brothers, for the sake of long-suffering — T. The end of the line is cut in both copies: only the first letters of "for the sake of" (διὰ) can be seen.
+- **1773A** · …me; and guide me in the everlasting way, — S. Ps 138:23-24 (LXX).
+- **1773A** · …me, O Lord, and have mercy on me.» — S. Ps 25:11 (LXX).
+- **1773A** · …hast made me firm before thee for ever.» — S. Ps 40:13 (LXX).
+- **1773A** · …Solomon also says: «A long-suffering man is prudent.» — S. Prov 17:27. Migne prints Wis. 1:6.
+- **1773A** · …thoughtful and silent shall seem to be prudent.» — S. Prov 17:28. Migne prints Prov. 17:27, 28.
+- **1773A** · …prudent.» And again: «A merciful man is long-suffering.» — S. Prov 19:11, in the Greek Bible. Migne prints 11:17.
+- **1773B** · …of suffering hardship, and of long-suffering, the prophets.» — S. Jas 5:7-8, 10. Migne gives verses 7 and 8.
+- **1773B** · …the lives of men, but to save them.›» — S. Luke 9:54-56.
+
+## Chunk 0037 (ap-037)
+
+- **1773C** · …111. ON SUPERIORS — T. ἡγούμενος, "he who leads", is the monks' word for the head of a monastery, and also the word of the verses of Sirach and Luke below. There it is translated "leader" and "he who leads".
+- **1773C** · …«Jesus began both to do and to teach.» — S. Acts 1:1.
+- **1773C** · …be called great in the kingdom of heaven.» — S. Matt 5:19.
+- **1773C** · …man, they shall demand of him the more. — S. Luke 12:48. Not marked by Migne.
+- **1773D** · …by wild beasts and dead through evil doing. — S. Lev 21:17-20, of the priest with a blemish; the last pair, "caught by wild beasts and dead", is Lev 22:8. Migne prints "Levit. 21:1 and following", and here also "Ezech. 33:1 and following"; for the sick sheep compare Ezek 34:4.
+- **1773D** · …that he shall give an account for them, — S. Heb 13:17. Not marked by Migne.
+- **1776A** · …shield of true faith, and make them complete — T. περάτωσον, "bring to an end, make complete", as printed. In the pattern of the apostle's armour one expects the helmet here, "the hope of salvation" (1 Thess 5:8).
+- **1776B** · …array against the phalanx of passions and pleasures. — S. Eph 6:11-17, freely. Not marked by Migne.
+- **1776B** · …man should wound himself before he heals another; — T. Migne prints αὐτόν, "him". I read it as "himself", as the Latin also understands it. It could also be: "For it is not holy to wound him before the healing of another".
+- **1776B** · …he reproves, not mix wrath with his reproofs; — T. μιγνύων τῶν ἐλέγχων θυμόν, as printed; the dative τοῖς ἐλέγχοις is meant.
+- **1776B** · …of the many, that they may be saved; — S. 1 Cor 10:33. Not marked by Migne. T. "To be long-suffering": that is, when a fault must be reproved. Further on he asks for long-suffering towards the disobedient.
+- **1776B** · …when he who is in submission to thee — T. The Greek passes here from the superior in general to "thee", and back again.
+- **1776C** · …his mind ready for scourges of the mind, — T. τὸ νοητὸν αὐτοῦ εἰς μάστιγας νοητάς: his unseen part for blows that are not seen.
+- **1776C** · …but you are strong and set in glory.» — S. 1 Cor 4:10, joined to 2 Cor 12:7. Migne gives the first only.
+- **1776C** · …as a pattern for those who obey him. — S. 2 Tim 3:17; 2 Thess 2:17; 1 Cor 14:40; for "pattern", 1 Tim 1:16. Not marked by Migne.
+- **1776D** · …superior from his going before in the work. — T. He derives ἡγούμενος from προηγεῖσθαι, "to lead the way".
+- **1776D** · …the work. For a bare name does not — T. The word for "not" stands at a line end that is crushed in the binding in both copies: there is room for it, but the letters cannot be read. It is required by "nor does a word" (οὐδέ), which follows.
+- **1776D** · …that bears no fruit, «shall be called least.» — S. Matt 5:19.
+- **1776D** · …tears his flock in pieces and scatters it. — S. John 10:12. Not marked by Migne.
+- **1776D** · …his orders gently, not by constraint but willingly; — S. 1 Pet 5:2. Not marked by Migne.
+- **1777A** · …David: «He who frames toil upon a command»; — S. Ps 93:20 (LXX).
+- **1777A** · …«The bowels of the ungodly are without mercy»; — S. Prov 12:10.
+- **1777A** · …«Thou shalt set thy heart upon thy herds.» — S. Prov 27:23, for the two sayings. T. Migne prints γνωστάς, "known", with "souls"; Proverbs has the adverb, "thou shalt surely know".
+- **1777A** · …shall shepherd the just souls of his beasts.» — S. Prov 12:10, freely. T. Migne prints δικαίας, "just", with "souls"; Proverbs has "the just man (δίκαιος) has pity on the souls of his beasts", and the Latin follows it.
+- **1777A** · …will require from the hand of the watchman.» — S. Ezek 33:7, 3-4, 6. Migne prints Ezech. 3:17-18; 33:7-8.
+- **1777A** · …hand of the watchman.» Having learned then, superiors, — T. Migne prints the singular ἡγούμενον, which does not fit the sentence. I read ἡγούμενοι, as the Latin does.
+- **1777B** · …the sheep may be caught by wild beasts. — S. Gen 31:39-40. Not marked by Migne.
+- **1777B** · …themselves, but my sheep they did not feed.» — S. Ezek 34:10, 8. Migne prints 34:2, 8.
+- **1777B** · …take vengeance upon you for your evil practices.» — S. Jer 23:1-2. T. So the Greek; the Latin, "O shepherds".
+- **1777C** · …that says: «I have made thee a leader; — T. "I have made", κατέστησα; Sirach has "they have made thee", and so the Latin.
+- **1777C** · …done all that is needed of thee, recline.» — S. Sir 32:1-2. Migne gives verse 1 only.
+- **1777C** · …«From me you shall see, and so do.» — S. Judg 7:17.
+- **1777C** · …«As you see me doing, do you also.» — S. Judg 9:48.
+- **1777C** · …as himself, and to teach his elders wisdom.» — S. Ps 104:21-22 (LXX).
+- **1777D** · …Jesus; for which I also toil and contend.» — S. Col 1:28-29. Migne gives verse 28 only.
+- **1777D** · …the exhortation, to the teaching; continue in them.» — S. 1 Tim 4:13, 16. Migne gives verse 16 only.
+- **1777D** · …cease with tears admonishing each one of you.» — S. Acts 20:31. T. The closing mark of the quotation is wanting in Migne.
+- **1777D** · …that so toiling we must help the weak.» — S. Acts 20:33-35. T. Migne closes the quotation before the last sentence, which is still Paul's.
+- **1780A** · …any praise, if anything is of good report. — S. Phil 4:8.
+- **1780A** · …the members, than which there is nothing better. — T. The brackets are Migne's.
+- **1780B** · …sharp fits must be stilled with moist applications. — T. The sentence on the wound is from Ignatius of Antioch, *To Polycarp* 2.1. Migne prints ἐν βροχαῖς, "with showers"; the physicians' word ἐμβροχαῖς, "moist applications", is probably meant.
+- **1780B** · …as the serpents, and guileless as the doves, — S. Matt 10:16. Not marked by Migne.
+- **1780B** · …waves and storms of the spirits of fornication, — T. πορνείας, as printed. The Latin has "of wickedness", πονηρίας (compare Eph 6:12), which fits the passage better.
+- **1780C** · …and he who leads as he who serves.» — S. Mark 9:35 and Matt 20:26-27, joined to Luke 22:26. Migne gives Matt 20:26 only.
+- **1780C** · …to give his life a ransom for many.» — S. Mark 10:45; Matt 20:28. Migne gives the first only.
+- **1780C** · …guides. For one is our guide, the Christ.» — S. Matt 23:10, 8. Migne prints John 13:13; Matt 23:8.
+
+## Chunk 0038 (ap-038)
+
+- **1781A** · …the things that are not seen are eternal. — S. 2 Cor 4:18. Not marked by Migne.
+- **1781A** · …things we take our place among the heavenly, — T. He plays on ἀποτάσσεσθαι, "to renounce, take leave of", and συντάσσεσθαι, "to join the ranks of": the two words also of the renunciation of Satan and the adherence to Christ at baptism.
+- **1781A** · …country here behind, we seek the Jerusalem above; — S. Heb 11:14-16; Gal 4:26. Not marked by Migne.
+- **1781A** · …house, that is, the abode of the Trinity. — T. The Greek sentence has no verb here.
+- **1781A** · …come, and will make our dwelling with him.» — S. John 14:23.
+- **1781B** · …him.» And this, «The Spirit dwells in you.» — S. 1 Cor 3:16.
+- **1781B** · …that bring forth justice unbroken and past telling. — T. ἄλεκτον, as printed. The Latin has both "unspeakable" and "not idle or ceasing"; the second would be ἄληκτον.
+- **1781B** · …declares: «You shall have affliction in this world.» — S. John 16:33.
+- **1781B** · …not come up into the heart of man.» — S. 1 Cor 2:9; compare Isa 64:4. Migne gives both.
+- **1781C** · …way of thinking in the Spirit of God; — S. Rom 8:6-9. Not marked by Migne.
+- **1781C** · …Satan, the dragon, in Christ who strengthens us. — S. Phil 4:13; for the dragon, Rev 12:9. Not marked by Migne.
+- **1781C** · …the prize of the calling above in Christ. — S. Phil 3:14. Not marked by Migne.
+- **1781C** · …who runs in full assurance, and not uncertainly, — S. 1 Cor 9:26. Not marked by Migne.
+- **1781C** · …guileless milk, that in it you may grow»; — S. 1 Pet 2:2. T. In Migne's foot of the page this reference is blurred and cannot be read.
+- **1781D** · …this very thing in all perseverance and supplication.» — S. Eph 6:11-12, 16, 18. T. He leaves out parts of the verses.
+- **1781D** · …to form in yourselves the image of Christ — S. Compare Gal 4:19. Not marked by Migne.
+- **1784A** · …truly sincere contenders practise self-control in all things; — S. 1 Cor 9:25. Not marked by Migne.
+- **1784A** · …may be made manifest in our mortal flesh.» — S. 2 Cor 4:11.
+- **1784B** · …being clothed, we shall not be found naked.» — S. 2 Cor 5:1-3.
+- **1784B** · …live,» he says, «but Christ lives in me.» — S. Gal 2:20.
+- **1784B** · …completion, that he may be glorified for ever.» — S. 1 Cor 7:32. T. The words from "and shall bring" are not in the apostle, though Migne prints them inside the quotation.
+- **1784B** · …nor the spiritual the things of the flesh. — T. The sentence is from Ignatius of Antioch, *To the Ephesians* 8.2.
+- **1784B** · …the serpent and the guilelessness of the dove, — S. Matt 10:16.
+- **1784B** · …that which is good, and well-pleasing, and perfect; — S. Rom 12:2. Not marked by Migne.
+- **1784C** · …are a holy seed that has been blessed, — S. Isa 61:9; compare Isa 6:13. Not marked by Migne.
+- **1784C** · …has been blessed, sons of the living God, — S. Hos 2:1 (1:10). Not marked by Migne.
+- **1784C** · …godliness, in all understanding, in prudence and justice. — T. The Greek has no verb for the second half: "but the godly teachers of our godliness", in the accusative. "Like" is supplied from the clause before; perhaps "let us imitate" has fallen out.
+- **1784C** · …all safety then guard thy lamp of purity, — S. Compare Matt 25:1-13. Not marked by Migne.
+- **1784C** · …of Christ, the pure angel of the Lord, — S. Mal 3:1; Matt 11:10, where the word means "messenger". Not marked by Migne.
+- **1784C** · …who leaned on the breast of the Lord, — S. John 13:23, 25. Not marked by Migne.
+- **1784C** · …spot the course of purity, and the contest, — S. 2 Tim 4:7. Not marked by Migne.
+- **1784D** · …outcome of their conduct, imitate also their faith.» — S. Heb 13:7.
+- **1784D** · …of me, as I also am of Christ.» — S. 1 Cor 11:1.
+- **1784D** · …«Leave the dead to bury their own dead.» — S. Luke 9:59-60. Migne prints Matt 8:22, 21, 22, the parallel.
+- **1784D** · …me to go away and make my arrangements — T. συντάξασθαι, as printed: a farewell, or a settling of affairs. The Gospel has ἀποτάξασθαι, "to take leave", the word of this homily's title.
+- **1785A** · …back is fit for the kingdom of heaven.» — S. Luke 9:59, 61-62.
+- **1785A** · …own life also, he cannot be my disciple.» — S. Luke 14:26.
+- **1785A** · …and take up his cross, and follow me.» — S. Matt 16:24.
+- **1785B** · …to come into submission renounce his own wills, — T. θελήματα, acts of one's own will, in the plural; the monks' word for everything a man wants on his own account.
+- **1785B** · …according to his word, and walk after him. — S. Matt 16:24. Not marked by Migne.
+- **1785B** · …submission leave his dead wills to the dead, — S. Compare Luke 9:60. Not marked by Migne.
+- **1785B** · …to this, that he is of no account, — T. τὸ ἀψήφιστον, not to reckon oneself as anything; the monks' word.
+- **1785B** · …Lord, and to arrive at a broad place, — S. Ps 118:32 (LXX), "I ran the way of thy commandments, when thou didst broaden my heart". Not marked by Migne.
+- **1785C** · …thee. What then shall there be for us?» — S. Matt 19:27.
+- **1785D** · …who hears me hears him who sent me»; — S. Luke 10:16. T. The brackets are Migne's; the Latin does not have the words.
+- **1788A** · …who honours his father makes propitiation for sins.» — S. Sir 3:3. Migne prints Eccli. 3:6. T. "Wisdom" is here the book of Sirach.
+- **1788A** · …father, and shall serve him as a master.» — S. Sir 3:7. Migne prints Eccli. 3:8, by the Latin numbering.
+- **1788A** · …a blessing may come upon thee from him.» — S. Sir 3:8. Migne prints Eccli. 3:9-10, by the Latin numbering.
+- **1788A** · …again, «With thy whole heart glorify thy father.» — S. Sir 7:27. Migne prints Eccli. 3:15.
+- **1788A** · …to them. For they keep vigil over our — T. "Our", ἡμῶν, as printed; the epistle has "your".
+- **1788A** · …groaning. For this is without profit to you.» — S. Heb 13:17.
+- **1788B** · …those who withstand shall receive judgment upon themselves.» — S. Rom 13:1-2.
+- **1788B** · …from the Lord you shall receive your recompense.» — S. Eph 6:6-8, joined to Col 3:24. Migne gives the first only.
+- **1788B** · …work, to be ready, and not to contradict.» — S. Titus 3:1, joined to Titus 2:9. Migne gives the first only.
+- **1788B** · …you should muzzle the ignorance of senseless men.» — S. 1 Pet 2:13, 15.
+- **1788B** · …the will of the Father who sent me.» — S. John 6:38.
+- **1788C** · …thou art, and to earth thou shalt go»; — S. Gen 3:19.
+- **1788C** · …in the end fell also from the kingdom. — S. 1 Chr 10:13; compare 1 Kgdms 15:22-28 (1 Sam 15:22-28). Migne gives the first only.
+- **1788D** · …a most pitiable death together with the people. — S. 1 Kgdms 2:25; 4:10-11 (1 Sam 2:25; 4:10-11). Migne prints "I Reg. 4:1 and following".
+- **1789A** · …way»; why do you die, house of Israel?] — S. Ezek 18:31; 33:11. Migne prints Ezech. 14:6; 18:31. T. The brackets are Migne's.
+- **1789A** · …keep the commandments of the Lord thy God.» — S. Deut 6:16-17. Migne prints Levit. 22:31.
+- **1789A** · …be a people to me, says the Lord.» — S. Exod 22:31, joined to Lev 26:3, 12. Migne prints Zachar. 3:7; Levit. 26:12.
+- **1789A** · …his commandments, and love what he himself loves, — T. The words "if we do his will, and walk according to his commandments, and love what he himself loves" are from Polycarp of Smyrna, *To the Philippians* 2.2.
+- **1789A** · …his neighbour shall be far from all sin, — S. Compare Matt 22:37-39. Not marked by Migne.
+- **1789C** · …and no longer thoughts according to the flesh. — S. Compare Rom 8:5. Not marked by Migne.
+- **1789C** · …shall be with thee on all thy ways.» — S. Prov 3:21-23, 26. Migne prints 3:21, 23.
+- **1789C** · …forsake her, and she shall hold to thee.» — S. Prov 4:5-6. Not marked by Migne. T. "Her" is wisdom.
+- **1789C** · …who find them, and healing to all flesh.» — S. Prov 4:20-22.
+- **1789D** · …who keeps a commandment, he is in health.» — S. Eccl 8:5, joined to Prov 19:16 and Prov 13:13. Migne gives the first only. T. The second saying is wanting in the Latin.
+- **1789D** · …and the man who shall keep my commandments.» — S. Prov 8:34. T. The speaker is Wisdom in Proverbs, not Ecclesiastes.
+- **1789D** · …to keep the commandment without spot, without reproach.» — S. 1 Tim 6:13-14.
+- **1789D** · …over to you, you hold fast the traditions.» — S. 1 Cor 11:2.
+- **1792A** · …friends, if you do what I command you.» — S. John 15:14.
+- **1792A** · …of my Father, and abide in his love.» — S. John 15:10.
+
+## Chunk 0039 (ap-039)
+
+- **1792** · …ON MEEKNESS Meekness does service to the Divine. — Migne: "(1) St Dionysius the Areopagite has these same things in Letter 8, to the monk Demophilus, *On Gentleness*." T. θεραπεύει, "does service", prepares for θεράπων, "servant", in the next sentence.
+- **1792B** · …all men, was called the servant of God, — S. Num 12:3, 7. Not marked by Migne.
+- **1792B** · …mouth to mouth I will speak to him.» — S. Num 12:7-8. Migne gives verse 8 only.
+- **1792B** · …high priesthood and the rule of the nation, — S. Num 16:1-3. Not marked by Migne.
+- **1792B** · …all love of honour and love of rule, — T. This account of Moses, and what follows about David, Job and Joseph, is taken from Dionysius the Areopagite, *Letter* 8, as Migne notes. Migne prints μεθ᾽ ἁπάσης, "with all"; Dionysius has μὲν ἁπάσης, and I follow him.
+- **1792B** · …of honour and love of rule, and yielded — T. Migne prints τῷ Θεῷ κρείττω, which does not construe. Dionysius has τῷ θεοκρίτῳ, "to him whom God had chosen", and I follow him.
+- **1792B** · …cried out to the Good One for safety, — T. Migne prints τῶν ἀγαθῶν, "of the good things". Dionysius has τὸν ἀγαθόν, "him who is good", and I follow him. For "struck him", ἔπαισαν, Dionysius has ἐπῄεσαν, "were coming upon him".
+- **1792B** · …out of the book which thou hast written.» — S. Exod 32:32; for the threat of stoning, Exod 17:4; Num 14:10.
+- **1792C** · …meek and just and forbearing, mourned for him. — S. 2 Kgdms 16:21-22; 17:1-4; 18:33 (2 Sam). Not marked by Migne.
+- **1792C** · …to kill the man: «Let him curse David.» — S. 2 Kgdms 16:5-11 (2 Sam 16:5-11). Migne gives verse 10 only.
+- **1792C** · …say: «Remember, Lord, David, and all his meekness.» — S. Ps 131:1 (LXX).
+- **1792C** · …they shall inherit the land of the meek.» — S. Matt 5:5. Migne prints 5:4, by the Latin numbering. T. The Gospel has only "the land" (compare Ps 36:11 LXX).
+- **1792D** · …and still, and who trembles at my words?» — S. Isa 66:2.
+- **1792D** · …is more delightful than a state of peace. — Migne: "(1) See Aristotle, book 9, *On the History of Animals*; also Aelian, and Pliny, book 9, chapter 8." T. The remark is on the dolphins.
+- **1792D** · …word, which is able to save your souls.» — S. Jas 1:21. T. The brackets are Migne's.
+- **1793A** · …the meek, but humbles sinners to the ground.» — S. Ps 146:6 (LXX).
+- **1793A** · …in judgment, he shall teach them his ways.» — S. Ps 24:9 (LXX).
+- **1793A** · …the eyes of the humble he shall save.» — S. Ps 17:28 (LXX), also David's. T. The psalm ends: "and the eyes of the proud thou shalt humble", and so the Latin.
+- **1793A** · …yoke is kindly, and my burden is light.» — S. Matt 11:29-30.
+- **1793B** · …he who is the fulfiller of the law, — S. Matt 5:17. Not marked by Migne.
+- **1793B** · …he says, «as your heavenly Father is compassionate.» — S. Luke 6:36; "heavenly" from Matt 5:48.
+- **1793B** · …desire by the abundance of his own generosity. — T. "Come off with" a victory: Migne prints ἀναδύσασθαι, "rise up from"; ἀναδήσασθαι, "bind on", as one does a crown, is probably meant. At the end of the sentence he prints a closing mark of quotation here that has no opening.
+- **1793C** · …return; when he suffered, he did not threaten.» — S. 1 Pet 2:23.
+- **1793C** · …Lord, and do not do what I say?» — S. Luke 6:46.
+- **1793C** · …pray for them, so that through their repentance, — T. Migne prints ἡμῶν, "our". The sense asks for "their", and so the Latin: "that they may come back to the Lord through repentance".
+- **1793C** · …back of what they have seized from us, — T. So the Greek. The Latin has the opposite: "not that they may perish by the requital of the wrong". The next sentence would suit "and not through the giving back", but no "not" is printed.
+- **1793D** · …that we should gain the covetous man himself, — S. Compare Matt 18:15. Not marked by Migne.
+- **1796A** · …law commands: «Thou shalt not wrong thy neighbour.» — S. Lev 19:13. Migne prints Exod. 20:16.
+- **1796A** · …the blind thou shalt not set a stumbling-block.» — S. Lev 19:13-14.
+- **1796A** · …gates; for the Lord shall judge their cause.» — S. Prov 22:22-23.
+- **1796A** · …the perfect, who partake of the perfect food. — S. Heb 5:13-14. Not marked by Migne.
+- **1796A** · …for those who persecute you and revile you.» — S. Matt 5:44.
+- **1796B** · …height, prayed for those who were killing them. — S. Acts 7:58-60. Migne gives verse 58 only. T. James here is the brother of the Lord, who by the old tradition was thrown down from the temple.
+- **1796B** · …said also of James the brother of John — Migne: "See Eusebius, chapter 9, book 2 of the *Ecclesiastical History*." T. This is the other James, whom Herod killed (Acts 12:2).
+- **1796B** · …with him the prize of the calling above. — S. Phil 3:14. Not marked by Migne.
+- **1796B** · …if you do good and suffer and endure, — T. The sentence is broken off; the epistle, and the Latin, go on: "this is grace with God". "It is" is supplied.
+- **1796B** · …conduct in Christ may be put to shame.» — S. 1 Pet 2:20; 3:16.
+- **1796C** · …unjust under punishment for the day of judgment.» — S. 2 Pet 2:9.
+- **1796C** · …are wronged, who gives food to the hungry.» — S. Ps 145:7 (LXX).
+- **1796C** · …and abhorred, but thy law I have loved.» — S. Ps 118:163 (LXX). Migne prints 118:113.
+- **1796C** · …the hand of the transgressor and the wrongdoer.» — S. Ps 34:12-13, joined to Ps 70:4 (LXX). Migne prints Ps 34:12; 70:4. T. Migne leaves out the opening mark of the quotation.
+- **1796C** · …wrongdoers shall not inherit the kingdom of God?» — S. 1 Cor 6:7-9.
+- **1796D** · …become sharers with those who were living so.» — S. Heb 10:32-33.
+- **1796D** · …exult, for your reward is great in heaven.» — S. Matt 5:41, 40, 39; Luke 6:22; Matt 5:12. Migne gives verses of Matt 5 only.
+- **1797A** · …give thanks in everything, according to the Apostle, — S. 1 Thess 5:18. Not marked by Migne.
+- **1797A** · …we are comforted or whether we are afflicted. — S. 2 Cor 1:6. Not marked by Migne.
+- **1797B** · …more, as true-born and not as bastard sons. — S. Heb 12:6-8. Not marked by Migne.
+- **1797B** · …can we, the unprofitable servants, render to him? — S. Luke 17:10, for the unprofitable servants. Not marked by Migne.
+- **1797B** · …wished to seize him and make him king. — S. John 6:14-15. Migne gives verse 14 only.
+- **1797B** · …but for that which abides unto eternal life,» — S. John 6:27.
+- **1797B** · …Our fathers ate the manna in the desert.» — S. John 6:30-31. Migne gives verse 31 only.
+- **1797C** · …thanks to thee when thou doest them good.» — S. Ps 48:19 (LXX).
+- **1797C** · …a man «shall not see light for ever.» — S. Ps 48:20 (LXX). Migne prints verse 11.
+- **1797C** · …us become an example of it through thanksgiving, — T. He plays on χάρις, "grace", εὐχαριστία, "thanksgiving", and ἀχάριστος, "ungrateful".
+- **1797C** · …holds them. For this, «Give thanks in everything,» — S. 1 Thess 5:18. Migne prints Coloss. 3:15.
+- **1797C** · …lost everything that was his, and even the — T. Migne prints δεκ[άστεγον], with brackets around the end of the word. Where the ten storeys come from I do not know; the book of Job says only "the house".
+- **1797D** · …pass; blessed be the name of the Lord.» — S. Job 1:21; for the children, Job 1:18-19.
+- **1797D** · …this from his wife: «Say a word against — T. πρός, "to" or "against".
+- **1797D** · …«Say a word against the Lord, and die,» — S. Job 2:9.
+- **1800A** · …the Lord, shall we not bear the evil?» — S. Job 2:10. T. "The hand of", as printed, is not in the Greek Job of our Bibles.
+- **1800A** · …steadfast, and of a broad heart in afflictions, — S. Compare Ps 4:2 (LXX), "in affliction thou hast made room for me". T. πλατύς, "broad".
+- **1800A** · …up from the ground and worshipped the Lord; — S. 2 Kgdms 12:19-20 (2 Sam 12:19-20). Not marked by Migne.
+- **1800A** · …that thou hast loved me up to this?» — S. 2 Kgdms 7:18 (2 Sam 7:18). Migne prints "II Reg. 12:25".
+- **1800A** · …hand of those who are stronger than they.» — S. Ps 34:10 (LXX). T. "Than they", as printed; the psalm has "than he".
+- **1800B** · …for me, O God! Who is like thee? — S. Ps 70:19 (LXX).
+- **1800B** · …me, and with glory thou hast received me.» — S. Ps 72:23-24 (LXX). Migne gives verse 24 only.
+- **1800B** · …and I will bless thy name for ever, — S. Ps 144:1 (LXX).
+- **1800B** · …hast heard me, and hast become my salvation. — S. Ps 117:21, 28 (LXX). Migne prints 117:14.
+- **1800B** · …out of every affliction thou hast rescued me; — S. Ps 53:9 (LXX).
+- **1800B** · …me; I remembered thee, Master, and was gladdened.» — S. Ps 76:4 (LXX).
+- **1800B** · …away my prayer, and thy mercy from me.» — S. Ps 65:20 (LXX).
+- **1800B** · …with me, and hast had mercy on me.» — S. Isa 12:1.
+- **1800B** · …there is anything fair, it is from him.» — S. Zech 9:17.
+- **1800C** · …giving thanks to God the Father through him.» — S. Col 3:17.
+- **1800C** · …«For what thanksgiving can we render for ourselves?» — S. 1 Thess 3:9. T. ὑπὲρ ἡμῶν, "for us", as printed; the epistle, and the Latin, "for you".
+- **1800C** · …give thanks without ceasing to God the Father, — S. Compare 1 Thess 2:13. Not marked by Migne.
+- **1800C** · …Son, but gave him up for us all.» — S. Rom 8:32.
+- **1800C** · …the law, having become a curse for us. — S. Gal 3:13.
+- **1800D** · …Father, for so it was well-pleasing before thee.» — S. Matt 11:25-26. T. Migne closes the quotation before the last words, which are still the Gospel's.
+
+## Chunk 0040 (ap-040)
+
+- **1801A** · …world as dung, that they might gain Christ. — S. Phil 3:8. Not marked by Migne.
+- **1801B** · …head; and exultation and gladness shall overtake them.» — S. Isa 35:9-10. Migne prints 25:10.
+- **1801B** · …and they shall be glad in the Lord.» — S. Isa 61:7, 9-10, shortened. Migne prints 65:23.
+- **1801B** · …and shall be glad and exult in gladness.» — S. Isa 65:13-14. Migne gives verse 13 only.
+- **1801B** · …upon thee gladness and praise in his love.» — S. Zeph 3:17.
+- **1801B** · …has come up who breathes into thy face.» — S. Nah 1:15; 2:1 (2:1-2 in the Greek Bible). Migne gives the first only. T. He takes "who breathes into thy face" of the Holy Spirit, and so goes on to John 20:22.
+- **1801B** · …says to the apostles: «Receive the Holy Spirit.» — S. John 20:22.
+- **1801B** · …«I will be glad and exult in thee.» — S. Ps 9:3 (LXX).
+- **1801C** · …let us exult and be glad in it»; — S. Ps 117:24 (LXX).
+- **1801C** · …thee, O Lord, I lifted up my soul.» — S. Ps 85:4 (LXX).
+- **1801C** · …the Lord, it shall delight in his salvation.» — S. Ps 34:9 (LXX). Migne prints 34:77, a number the psalm does not have.
+- **1801C** · …shalt fill me with gladness with thy countenance.» — S. Ps 15:9, 11 (LXX). Migne gives verse 9 only.
+- **1801C** · …saying: «Come, let us exult in the Lord.» — S. Ps 94:1 (LXX).
+- **1801C** · …«Serve the Lord in fear and in gladness.» — S. Ps 2:11 joined to Ps 99:2 (LXX). Migne prints 99:1.
+- **1801C** · …gladness.» And, «Take thy delight in the Lord,» — S. Ps 36:4 (LXX).
+- **1804A** · …may give thee the petitions of thy heart.» — S. Prov 24:13 joined to Ps 36:4 (LXX). Migne gives the first only.
+- **1804A** · …will give it to you in my name.» — S. John 14:15, joined to 15:7 and 16:23. Migne prints 14:13, 15.
+- **1804A** · …of those who seek the Lord be glad.» — S. Ps 104:3 (LXX).
+- **1804A** · …And, «Be glad, you just, in the Lord.» — S. Ps 96:12 (LXX).
+- **1804A** · …just man shall be glad in the Lord.» — S. Ps 63:11 (LXX).
+- **1804A** · …the sons of Zion exult in their king. — S. Ps 149:2.
+- **1804A** · …thee is as of all who are glad.» — S. Ps 86:7 (LXX).
+- **1804A** · …they shall find gladness and exultation upon it. — S. Isa 65:15-16, 18, freely. Migne prints 62:2, which also has the new name.
+- **1804B** · …trembling, these are sons of the living God.» — S. Ps 2:11, reworked, and Hos 2:1 (1:10) for "sons of the living God". Migne prints Ps. 2:10.
+- **1804B** · …also says: «With gladness sadness does not mingle; — S. Prov 14:13. Migne prints Eccle. 5:17.
+- **1804B** · …pain and sadness and groaning have fled away.» — S. Isa 35:10; 51:11. Not marked by Migne.
+- **1804B** · …day of goodness live in what is good.» — S. Eccl 7:14. Migne prints 7:15, by the older numbering.
+- **1804B** · …that looks on fair things gladdens the heart.» — S. Prov 15:30.
+- **1804B** · …when the heart is glad, the face blooms. — S. Prov 15:13.
+- **1804B** · …thy whole body shall be full of light.» — S. Matt 6:22.
+- **1804B** · …And a good report makes the bones fat; — S. Prov 15:30.
+- **1804B** · …said, «I rejoice, and rejoice with you all.» — S. Phil 2:17. T. The Greek has no main verb: "as also the soul of Paul, which said".
+- **1804B** · …And, «A glad heart makes for good health.» — S. Prov 17:22. Migne prints 15:13.
+- **1804C** · …the Lord always, and again I say, rejoice.» — S. Phil 4:4.
+- **1804C** · …life again; he was lost, and was found.» — S. Luke 15:32. Migne prints 15:42, a verse the chapter does not have.
+- **1804D** · …be added to us, according to his word. — S. Matt 6:33.
+- **1804D** · …For when we have become incorruptible and immortal, — T. From here to "sons of the resurrection" he follows Dionysius the Areopagite, *On the Divine Names* 1.4, without naming him. In Dionysius it is the theophany, not the contemplations, that shines round about us.
+- **1804D** · …round the disciples in that most divine transfiguration; — S. Matt 17:2. Not marked by Migne.
+- **1805A** · …above mind, in the unknown and blessed strokes — T. Migne prints ἐπιβουλαῖς, "plots"; ἐπιβολαῖς, "strokes" of light falling on the mind, is meant: so Dionysius, and the Latin has "ejaculationibus".
+- **1805A** · …a more divine imitation of the heavenly minds. — T. In the Greek this is one long string of participles without a main verb, "being filled ... partaking"; I have made two of them into verbs. In Dionysius they hang on "we shall be always with the Lord", which Antiochus leaves out.
+- **1805A** · …sons of God, being sons of the resurrection. — S. Luke 20:36. Not marked by Migne.
+- **1805A** · …the servant, whether he eats little or much.» — S. Eccl 5:11 (5:12).
+- **1805A** · …came naked, so also shall he go away. — S. Eccl 5:12-16 (5:13-16), shortened.
+- **1805B** · …of it, but the stranger shall eat it. — S. Eccl 6:2, shortened. Not marked by Migne.
+- **1805B** · …how to walk in the face of life.» — S. Eccl 6:8. Not marked by Migne.
+- **1805B** · …not what the coming day shall bring forth.» — S. Matt 6:34 joined to Prov 27:1 (compare Prov 3:28). Migne gives Prov. 27:1 only.
+- **1805B** · …is no turning back of a man's end.» — S. Prov 27:1, then Wis 2:4-5. Migne gives Wis. 2:5 only.
+- **1805B** · …the Lord, and he himself shall nourish thee. — S. Ps 54:23 (LXX).
+- **1805B** · …in days of famine they shall be filled. — S. Ps 36:25, 19 (LXX).
+- **1805B** · …and her poor I will fill with bread.» — S. Ps 131:15 (LXX). T. "Her" is Zion's.
+- **1805C** · …care upon him, because he cares about you.» — S. 1 Pet 5:7.
+- **1805C** · …let your petitions be made known to God.» — S. Phil 4:5-6.
+- **1805C** · …sufficiency, you may abound in every good work.» — S. 2 Cor 9:8.
+- **1805C** · …all these things shall be added to you.» — S. Matt 6:25, 32-33.
+- **1808A** · …storerooms may be filled with plenty of grain.» — S. Prov 3:9-10. Migne prints Deut. 12:6.
+- **1808A** · …says, «Thou shalt not appear before me empty.» — S. Exod 23:15.
+- **1808A** · …into the house of the Lord thy God.» — S. Exod 23:19.
+- **1808A** · …disobey him; for thy name is upon him. — S. Exod 23:21. Not marked by Migne. T. Said of the angel who goes before the people. The Bible has "my name", μου; here σου, "thy", is printed, and the Latin has it too.
+- **1808A** · …of threshing-floor and winepress thou shalt not delay. — S. Exod 22:29 (22:28 in the Greek Bible).
+- **1808A** · …fruits you shall offer them to the Lord.» — S. Lev 2:12. Not marked by Migne. T. Migne prints προσοίσεται, "shall be offered"; the law's προσοίσετε, "you shall offer", sounds the same and is followed.
+- **1808A** · …shalt offer a sacrifice of thy first produce.» — S. Lev 2:14. Migne prints Exod. 13:12.
+- **1808A** · …his sin, and it shall be forgiven him.» — S. Lev 4:26.
+- **1808A** · …says, « offered their gifts before the altar.» — S. Num 7:10.
+- **1808A** · …the first fruits to him who leads them.» — S. Ezek 45:16.
+- **1808A** · …I gave to the priests, for the altar.» — S. Tob 1:6-7. Migne gives verse 6 only.
+- **1808B** · …another: «Do not appear before the Lord empty.» — S. Sir 35:6 (32:6 by another numbering). Migne prints Exod. 23:15.
+- **1808B** · …of a just man makes the altar fat. — S. Sir 35:7, 12-13, 10-11, 8, in that order. Not marked by Migne, who closes the quotation before these words.
+- **1808B** · …will offer up to thee oxen with torrents.» — S. Ps 65:13-15 (LXX). T. The psalm has "oxen with he-goats", χιμάρων, and so the Latin. Here χειμάῤῥων, "torrents", is printed, and it is no slip of the printer's: lower down he explains the word of tears.
+- **1808B** · …God, bring to the Lord sons of rams. — S. Ps 28:1 (LXX).
+- **1808B** · …Take up sacrifices, and go into his courts.» — S. Ps 95:8 (LXX).
+- **1808C** · …«All those round about him shall bring gifts,» — S. Ps 75:12 (LXX), for both sayings.
+- **1808C** · …gentiles may become acceptable, sanctified in the Spirit.» — S. Rom 15:16. Migne gives with it 1 Thess. 3:2.
+- **1808C** · …and was accepted for more than them all. — S. Luke 21:2-4.
+- **1808D** · …which is the meaning of «Oxen with torrents.» — S. Ps 65:15 (LXX), as above.
+- **1808D** · …which are chastity; the head with the feet, — S. For the parts of the victim compare Exod 29:13, 17; 12:9; Lev 8:20-25. Not marked by Migne.
+- **1809A** · …to God in a spirit contrite and humbled. — S. Ps 50:19 (LXX). Not marked by Migne.
+- **1809A** · …altar and a temple of the Holy Spirit, — S. 1 Cor 6:19. Not marked by Migne.
+- **1809A** · …which Moses commanded» thee, the Jew in spirit, — S. Rom 2:29. Not marked by Migne.
+- **1809A** · …testimony» of the adoption which thou hast obtained. — S. Matt 8:4. The words between are his own.
+- **1809B** · …inside of the cup, and then the outside.» — S. Matt 23:26.
+- **1809B** · …whole burnt offering, and make propitiation for thyself — T. Migne prints αὐτοῦ, "for him"; the law has "for thyself", and "thy house" follows.
+- **1809B** · …for the people, and make propitiation for them.» — S. Lev 9:7. Not marked by Migne.
+- **1809B** · …lift up his hands and bless the people. — S. Lev 9:22.
+- **1809B** · …drink, when they go into the inner court.» — S. Ezek 44:21.
+- **1809C** · …sins, then for the people's sins of ignorance.» — S. Heb 7:27; "sins of ignorance" is from Heb 9:7. Migne gives the first only. T. The apostle says that Christ has no need to do as the high priests do; Antiochus takes only the half about the high priests.
+- **1809C** · …says, « appoints high priests who have weakness.» — S. Heb 7:28.
+- **1809C** · …so also for himself, to offer for sins.» — S. Heb 5:1-3.
+- **1809C** · …body from the whole of the old man, — S. Eph 4:22; Col 3:9. Not marked by Migne.
+- **1809D** · …he must imitate the great high priest Zechariah, — T. Luke 1:5 calls him a priest, not high priest; that he was high priest is an old tradition of the Church.
+- **1809D** · …incense, and all the multitude was outside praying — Migne: var. o, "προσδεχόμενον ['waiting']. The Vulgate edition reads *orans* ['praying']. But Augustine seems not to be averse to that other reading, *Questions on the Gospels*, book 2, chapter 1." T. The Latin beside our text has "waiting for him outside".
+- **1812A** · …he shall be great before the Lord God.›» — S. Luke 1:6, 8-11, 13-15.
+
+## Chunk 0041 (ap-041)
+
+- **None** · …122. ON THE HIGH PRIESTHOOD The high priesthood, — T. ἀρχιερωσύνη: the office of the bishop. In this homily and the next two the high priest, the hierarch and the bishop are one man.
+- **NoneB** · …but gentle, not quarrelsome, no lover of money.» — S. 1 Tim 3:2-3.
+- **NoneB** · …sound doctrine and to reprove those who contradict.» — S. Titus 1:7-9.
+- **NoneB** · …God, which he gained through his own blood.» — S. Acts 20:28.
+- **NoneB** · …«the harvest is plentiful, and the labourers few,» — S. Matt 9:37.
+- **NoneC** · …famine of hearing the word of the Lord. — S. Amos 8:11. Not marked by Migne.
+- **NoneC** · …harvest to send out labourers into his harvest; — S. Matt 9:38. Not marked by Migne.
+- **NoneC** · …word of truth, who need not be ashamed, — S. 2 Tim 2:15. Not marked by Migne.
+- **NoneC** · …but for that which abides unto eternal life; — S. John 6:27. Not marked by Migne; for "luminaries" compare Phil 2:15.
+- **NoneC** · …«Are not you my work in the Lord?» — S. 1 Cor 9:1.
+- **NoneD** · …as that he should turn back and live.» — S. Ezek 33:11 (compare 18:23).
+- **NoneD** · …his sin. And thou shalt deliver thy soul.» — S. Ezek 3:17-19. T. In verse 18 the prophet has "and if thou dost not warn him", all one sentence with "his blood"; I keep Migne's full stops.
+- **1813A** · …thy hand, because thou didst not warn him.» — S. Ezek 3:20. Migne prints 18:24, which begins in the same way.
+- **1813A** · …surely live, and thou shalt deliver thy soul.» — S. Ezek 3:21. Migne prints 33:9.
+- **1813A** · …as that he should turn back and live.» — S. Ezek 33:11.
+- **1813A** · …the earth shall be bound in the heavens.» — S. Matt 18:18, said to all the disciples; what is said to Peter alone is Matt 16:19, "whatever thou dost bind", which follows below. Migne gives the first only.
+- **1813A** · …who is in the heavens for a witness; — T. Migne prints καλῶν τῶν Θεὸν and ὑπὸ μάρτυρι τοῦ; τὸν Θεὸν and τῷ are meant.
+- **1813B** · …to appear before the court of the angels. — T. σκρίνιον is the Latin *scrinium*, a chest for papers, then a government record office.
+- **1813B** · …is unworthy, thou shalt be as my mouth.» — S. Jer 15:19.
+- **1813B** · …his life for those who are under him. — S. John 10:11.
+- **1813B** · …hireling, who ran away because of the wolf; — S. John 10:12. Not marked by Migne.
+- **1813C** · …not seek out my sheep,» nor feed them. — S. Ezek 34:8. T. Migne prints "and fed them", outside the quotation marks. The one "not", οὐκ, must govern both verbs, as the prophet and the Latin show; so I write "nor".
+- **1813C** · …will seek out my sheep from their hand.» — S. Ezek 34:10.
+- **1813C** · …We find something of this kind in Irenaeus. — Migne (1): "*For he says of John the Theologian*, etc. This, as far as I know, stands nowhere in Irenaeus; and no wonder, for it is agreed that several works of his are missing, from Eusebius, *History*, book 5, chapter 19, and Jerome, in the *Catalogue of Church Writers*. But it is cited by Eusebius, *Church History*, book 3, chapter 17, from Clement. Abdias also mentions it, book 5, and Metaphrastes in the *Life of St John*, and Chrysostom, letter 5, to Theodore after his fall. John the evangelist is called the Theologian by way of title." T. In the books of today the story is in Eusebius 3.23, taken from Clement of Alexandria, *Who Is the Rich Man That Is Saved?*, 42. Eusebius quotes Irenaeus just before it, and this may be how the name came in.
+- **1816A** · …back again, and became a vessel of election. — S. Acts 9:15, said of Paul. Not marked by Migne.
+- **1816A** · …found sound, and none of them fallen away; — T. From here to "for their lie" he takes over Hermas, *Similitude* 9.31.5-6, without naming him.
+- **1816B** · …the fruits of the spirit, the saving fruits. — S. Compare Gal 5:22. Not marked by Migne. T. The Greek has no verb for "the fruits".
+- **1816B** · …fruits. In such men God dwells and walks; — S. 2 Cor 6:16. Not marked by Migne.
+- **1816B** · …the world, truly holding the word of life, — S. Phil 2:15-16. Not marked by Migne.
+- **1816B** · …hierarchy is a sacred order, and a science. — T. From here to "to make perfect" he follows Dionysius the Areopagite, *On the Celestial Hierarchy* 3.1-2, almost word for word, without naming him.
+- **1816C** · …as guide in all sacred science and working. — T. In the Greek the next words, "looking" and "taking its stamp", are masculine and have no noun; I supply "the hierarch". It is the same in Dionysius.
+- **1816C** · …permitted to those who perform the sacred things, — T. Migne prints ταῖς τῶν ἱερῶν τελεταῖς, "to the rites of the sacred things". Several manuscripts of Dionysius have τοῖς ... τελεσταῖς, "to those who perform", which makes a pair with "those who are being perfected", and I follow them.
+- **1816D** · …you are a seed blessed by the Lord, — S. Isa 61:9. Not marked by Migne.
+- **1816D** · …holy nation, a people for God's own possession,» — S. 1 Pet 2:9.
+- **1816D** · …God has prepared for those who love him,» — S. 1 Cor 2:9. Migne gives with it Isa. 64:4.
+- **1817A** · …you shall receive the unfading crown of glory.» — S. 1 Pet 5:2-4. T. "Your charge": Migne prints the singular, τὸν κλῆρον, the word that also means "clergy".
+- **1817A** · …I lay down my life for the sheep.» — S. John 10:11-13, 17. Migne gives verses 11, 12 and 17.
+- **1817B** · …Amen. 123. ON THE ORDERING OF THE CLERGY — T. Migne's Greek heading prints ΡΚΒʹ, 122, a second time; his Latin has CXXIII, and 123 is right.
+- **1817C** · …merciful, and turning back what has gone astray, — S. Compare Ezek 34:4, 16. Not marked by Migne. T. From "tenderness of heart" to "the eyes of the Lord" he takes over Polycarp, *To the Philippians* 6.1-2, with words of his own between.
+- **1817C** · …for what is good before God and men, — S. Rom 12:17; 2 Cor 8:21. Not marked by Migne.
+- **1817D** · …of God and Christ, and not of men. — T. From Polycarp, *To the Philippians* 5.2. διάκονος is both "deacon" and "servant"; at the end of the homily, where Christ is the διάκονος of all, I write "servant".
+- **1817D** · …them not become liable to it through carelessness. — S. Jer 48:10 (31:10 in the Greek Bible): "Cursed is he who does the works of the Lord carelessly." Not marked by Migne.
+- **1817D** · …decently and in order, according to the Apostle. — S. 1 Cor 14:40.
+- **1817D** · …of place, when he burned incense to God? — S. 2 Chr 26:16-21. Migne gives verse 16 only.
+- **1817D** · …God? And what did Saul, when he sacrificed? — S. 1 Kgdms 13:9-14 (1 Sam 13:9-14). Migne prints "1 Kings 16:5 and following", which is Samuel's sacrifice at Bethlehem.
+- **1817D** · …demons, when they truly called the Lord God? — S. Compare Mark 1:24; 5:7. Not marked by Migne.
+- **1817D** · …be in the order of his own ministry. — Migne: "From the 8th letter of St Dionysius the Areopagite." T. From "For what did Uzziah do" to "according to his order" he follows that letter, to Demophilus, almost word for word.
+- **1820A** · …of Holies, and that once in the year.» — S. Exod 30:10; Lev 16:2, 34. Migne gives the first here.
+- **1820A** · …the holy things, that they may not die.» — S. Num 4:15, for both sayings. Migne prints Lev. 16:2.
+- **1820A** · …angry with wrath at the rashness of Uzzah; — S. 2 Kgdms 6:6-7 (2 Sam 6:6-7). Not marked by Migne. T. Migne prints Ὀζία, the same name as king Uzziah above; but the words fit Uzzah, who put out his hand to the ark. The confusion of the names is also in the printed Dionysius, whom he follows here; one manuscript there has Ὀζᾶ, "Uzzah".
+- **1820A** · …on herself to give ordinances to the lawgiver. — S. Num 12:1-10. Migne gives verses 9 and 10.
+- **1820A** · …Sceva the man who had the demon leapt. — S. Acts 19:14-16. Migne gives verse 16 only.
+- **1820A** · …I did not speak to them, they prophesied.» — S. Jer 23:21.
+- **1820A** · …me is as one who kills a dog.» — S. Isa 66:3.
+- **1820B** · …God does not endure any breach of order. — T. The word is worn at the line end in both copies. I read παράταξιν and take it, with the Latin ("anything beside the seemliness of order"), as "a going against order". Dionysius has "does not endure the transgressors", τῶν παρανόμων.
+- **1820B** · …go from me, all you workers of lawlessness.» — S. Matt 7:22-23.
+- **1820B** · …unless it is what accords with one's worth. — S. Compare Deut 16:20: "Justly shalt thou pursue what is just." Not marked by Migne.
+- **1820B** · …things too high and too deep for him, — S. Compare Sir 3:21. Not marked by Migne.
+- **1820C** · …we shall receive also the age to come, — T. From "slanderers" to "reign with him" he takes over Polycarp, *To the Philippians* 5.2.
+- **1820C** · …of him, we shall also reign with him. — S. 2 Tim 2:12. Not marked by Migne.
+- **1820C** · …anyone serves me, my Father will honour him.» — S. John 12:26.
+
+## Chunk 0042 (ap-042)
+
+- **NoneD** · …be mine to have my part in God.» — Migne: "Letter 8, to Polycarp." T. Ignatius, *To Polycarp* 6.1.
+- **NoneD** · …I did not learn it from human flesh.» — Migne: "From Ignatius, letter 7, to the Smyrnaeans." T. These words, with the next sentence, are from Ignatius, *To the Philadelphians* 7.2; what is taken from Smyrnaeans begins at "wherever the bishop appears".
+- **NoneD** · …named, there the catholic Church is gathered together. — T. Ignatius, *To the Smyrnaeans* 8.2.
+- **1821A** · …he approves, this is well-pleasing to God also. — T. Still *Smyrnaeans* 8.2. Ignatius has "to baptize", βαπτίζειν, and so has the Latin beside our text; here βαδίζειν, "to go", is printed, the verb used of the herds just above, and I keep it. The sentences on the herd are not in that chapter.
+- **1821A** · …anything behind the bishop's back serves the devil. — T. Ignatius, *To the Smyrnaeans* 9.1.
+- **1821A** · …as to apostles of Jesus Christ, our Hope; — Migne: "From Ignatius, letter 2, to the Trallians." T. *Trallians* 2.2; what follows, to "called a Church", is 2.3 and 3.1. "Our Hope": 1 Tim 1:1.
+- **1821A** · …to apostles of Jesus Christ, our Hope; and — T. I supply "the deacons", whom the Greek has lost. Ignatius says: "our Hope, in whom, if we live, we shall be found. And those also who are deacons of the mysteries of Jesus Christ must please all men in every way." The Latin gives the missing words in square brackets.
+- **1821B** · …apostles. Without these nothing is called a Church. — T. διάκονοι, "deacons", also means "servants", and Ignatius plays on it. "The bond of the apostles": so the Greek here. Of the bishop Ignatius says "as being a type of the Father".
+- **1821B** · …this teaching, saying: «Take great heed in everything; — S. Compare Deut 24:8. Not marked by Migne.
+- **1821B** · …listen to the priest, that man shall die.» — S. Deut 17:10-12, shortened. Migne gives verses 10 and 11.
+- **1821B** · …me, and he turned many back from injustice.» — S. Mal 2:7, 6. Migne prints 2:7, 8. T. "Angel" is also "messenger".
+- **1821C** · …ministers. Fear the Lord, and glorify the priest.» — S. Sir 7:29-31. Migne gives verse 31 only.
+- **1821C** · …Lord their God; and they shall be holy.» — S. Lev 21:6.
+- **1821C** · …God, and he shall be holy to thee. — S. Lev 21:7-8. Migne prints 21:9.
+- **1821C** · …is your wages, in return for your ministries.» — S. Num 18:20, 23, 24, 31, shortened. Migne prints 18:1, 2. T. In the last sentence Migne prints μισθὸς αὐτῶν, "their wages"; the law has μισθὸς οὗτος, "this is your wages", which I follow, with the Latin.
+- **1821C** · …called priests of the Lord, ministers of God.» — S. Isa 61:6.
+- **1821C** · …will make drunk the soul of the priests.» — S. Jer 31:14 (38:14 in the Greek Bible).
+- **1821D** · …with justice, and thy holy ones shall exult.» — S. Ps 131:9 (LXX).
+- **1821D** · …is better of which he is the mediator.» — S. Heb 8:3, 5, 6. Migne prints 5:1 and 8:5. T. "He" in the second sentence is Christ.
+- **1821D** · …of their work; be at peace among yourselves.» — S. 1 Thess 5:12-13.
+- **1824A** · …especially those who toil in word and teaching.» — S. 1 Tim 5:17.
+- **1824A** · …himself, but he who is called by God. — S. Heb 5:4. Not marked by Migne.
+- **1824A** · …for those who «resist them shall receive judgment. — S. Rom 13:2.
+- **1824A** · …speak evil of the ruler of thy people.» — S. Exod 22:28 (22:27 in the Greek Bible).
+- **1824A** · …Lord, who is also the great high priest, — S. Heb 4:14. Not marked by Migne.
+- **1824A** · …just man shall receive a just man's reward.» — S. Matt 10:40-41. Migne gives verse 42 too.
+- **1824B** · …that is, where he has his desire enslaved. — S. Compare Matt 6:21. Not marked by Migne.
+- **1824B** · …heavens long for the departure from the body. — S. Compare 2 Cor 5:8. Not marked by Migne. T. Migne prints ἀφίενται, "let go"; ἐφίενται, "long for", is meant, and the Latin has it.
+- **1824C** · …all watchfulness then let us keep our heart, — S. Prov 4:23. Not marked by Migne.
+- **1824C** · …Christ our God, who for us became poor, — S. 2 Cor 8:9. Not marked by Migne.
+- **1824C** · …took upon himself the passions of our weakness, — S. Compare Isa 53:4; Matt 8:17. Not marked by Migne.
+- **1824C** · …the dwelling that is prepared with the Father; — S. John 14:2-3. Not marked by Migne.
+- **1824C** · …we shall see the light in his light. — S. Ps 35:10 (LXX). Not marked by Migne.
+- **1824C** · …day of his coming, great and most manifest. — S. Joel 2:11, 31 (3:4 in the Greek Bible). Not marked by Migne.
+- **1824C** · …great and most manifest. Having then these promises, — S. 2 Cor 7:1. Not marked by Migne.
+- **1824C** · …rejoice with joy unspeakable and full of glory, — S. 1 Pet 1:8. Not marked by Migne.
+- **1824D** · …up should trouble us, and many be defiled; — S. Heb 12:15. Not marked by Migne.
+- **1824D** · …brilliant light, and having no spot or wrinkle, — S. Eph 5:27. Not marked by Migne.
+- **1825A** · …God, what is good and well-pleasing and perfect.» — S. Rom 12:1-2.
+- **1825A** · …things of God, but the Spirit of God.» — S. 1 Cor 2:10-11.
+- **1825A** · …which is from God, that we may see — S. 1 Cor 2:12. T. ἴδωμεν, as printed; the apostle has εἰδῶμεν, "know", which sounds the same.
+- **1825A** · …glory, much more is what abides in glory.» — S. 2 Cor 3:9-11.
+- **1825B** · …more is what abides in glory.» And another: — T. Migne prints ἄλλως, "and otherwise"; ἄλλος, "another", is meant.
+- **1825B** · …not touch them; but they are in peace.» — S. Wis 3:1, 3. Migne gives verse 1 only.
+- **1825B** · …but they are in peace.» And, «Their life — T. The book of Wisdom has "their hope", ἐλπίς, and so the Latin; ζωή, "life", is printed here.
+- **1825B** · …time of his visitation they shall shine out.» — S. Wis 3:4-7. Migne gives verses 4 to 6.
+- **1825B** · …weeping shall lodge, and in the morning, exultation.» — S. Ps 29:6 (LXX).
+- **1825B** · …«He set my feet in a wide place.» — S. Ps 30:9 (LXX). T. The psalm says "thou didst set".
+- **1825B** · …above, not on the things upon the earth.» — S. Col 3:1-2. T. The apostle has "of God"; so he quotes it himself in 126.
+- **1825C** · …end, eternal life in Christ Jesus our Lord.» — S. Rom 6:22, joined to 6:23. Migne gives the first only.
+- **1825C** · …knocks they may at once open to him.» — S. Luke 12:35-36.
+- **1825C** · …them recline, and shall come and serve them.» — S. Luke 12:37.
+- **1828A** · …left with nothing done, groaning to no purpose. — S. Matt 25:10-12; Luke 13:25. Not marked by Migne.
+- **1828A** · …above, which is the mother of us all, — S. Gal 4:26. Not marked by Migne.
+- **1828A** · …of us all, the land of the living; — S. Ps 26:13; 114:9 (LXX). Not marked by Migne.
+- **1828A** · …their delight from the breasts of her consolation, — S. Isa 66:11. Not marked by Migne.
+- **1828B** · …be given drink from the torrent of delight. — S. Ps 35:9 (LXX). Not marked by Migne.
+- **1828B** · …me, and I will draw near to you.» — S. Jas 4:8, in the first person (compare Zech 1:3; Mal 3:7).
+- **1828B** · …my own, a royal priesthood, a holy nation; — S. Exod 19:5-6 (compare 23:22 in the Greek Bible; 1 Pet 2:9). Migne gives 1 Pet. 2:9.
+- **1828B** · …for I am holy, the Lord your God.» — S. Lev 20:7, 26. Migne gives with it Num. 15:40 and 1 Pet. 1:16.
+- **1828B** · …people of my own, above all the nations.» — S. Deut 7:6, in the first person.
+- **1828B** · …obeys me shall never be put to shame.» — S. Sir 24:19-22, for both sayings. Migne prints Eccli. 24:26 and 29, by the Latin numbering.
+- **1828C** · …you shall live. And seek understanding in knowledge,» — S. Prov 9:5-6. T. The brackets are Migne's; the bracketed words are in the Greek Bible, a little earlier in the verse.
+- **1828C** · …your faces shall not be put to shame.» — S. Ps 33:6 (LXX).
+- **1828C** · …is, seated at the right hand of God.» — S. Col 3:1. Migne gives verse 2 too.
+- **1828C** · …the saints, and of the household of God. — S. Eph 2:19.
+- **1828C** · …and find grace for help in due time.» — S. Heb 4:16.
+- **1828D** · …yoke is kindly, and my burden is light.» — S. Matt 11:28-30.
+- **1828D** · …I will make you become fishers of men.» — S. Matt 4:19 (Mark 1:17).
+
+## Chunk 0043 (ap-043)
+
+- **1829A** · …Christ. «For you,» he says, «have loved me.» — S. John 16:27.
+- **1829A** · …man clothes himself with purity in this matter; — S. Compare 1 Pet 5:5 for the verb (ἐγκομβοῦται). Not marked by Migne. T. The free Latin has here a sentence that is not in the Greek, and Migne's reference to Gen 1:28 belongs to that sentence.
+- **1829A** · …surfeitings, and drunkenness, and the confusions of Babylon, — S. Compare Gen 11:9; Luke 21:34 for the words before. Not marked by Migne.
+- **1829A** · …has loved to have his citizenship in heaven. — S. Phil 3:20. Not marked by Migne.
+- **1829A** · …in a religion pure and undefiled and holy, — S. Jas 1:27. Not marked by Migne.
+- **1829B** · …the Lord,» it says, «and keep his commandments.» — S. Eccl 12:13. T. From these words to "the life is with God" he takes over, almost word for word and without naming it, Hermas, *Mandate* 7.1-5.
+- **1829B** · …For everyone who has power has fear also; — T. "Has fear" means "inspires fear".
+- **1829C** · …shalt not fear the works of the devil, — T. As the text stands he says first "fear the works of the devil" and then "thou shalt not fear" them. The first is to shrink from doing them; the second, to have nothing to dread from them.
+- **1829C** · …dost not wish to do what is evil, — T. So the Greek. Hermas has "if thou wishest to do what is evil", without the "not".
+- **1829C** · …fear of the Lord is stronger, and glorious. — T. The Greek has "stronger", without saying than what. Hermas has "strong and great and glorious".
+- **1829C** · …commandments, of these the life is with God. — T. Here the passage from Hermas, *Mandate* 7, ends.
+- **1829D** · …contend, fear brings also a kind of purification. — T. εἶδός τε φέρει ἁγνισμοῦ: "a form of purification also". The connection is loose in the Greek.
+- **1829D** · …pure, abiding unto the age of the age.» — S. Ps 18:10 (LXX).
+- **1832A** · …of you shall be upon all the nations.» — S. Compare Deut 11:25 and 30:2, with Gen 9:2 for the trembling; a free quotation. Migne prints Exod. 23:22.
+- **1832A** · …shalt fear, and to him thou shalt cleave.» — S. Deut 6:13; 10:20. Migne prints Levit. 19:32, "thou shalt fear thy God", and not the whole saying.
+- **1832A** · …commandments, that it may be well with them?» — S. Deut 5:29. Migne prints Deut. 13:11.
+- **1832A** · …leap like calves let loose from their bonds.» — S. Mal 4:2, as Migne prints. T. It is Malachi, not Micah. "For us", ἡμῖν, is as printed; the prophet has "for you".
+- **1832A** · …it is the stronghold of the holy man; — S. Prov 9:10, joined to Prov 10:29. Migne prints "Prov. 1:7; Eccli. 1:16" and does not mark the second half.
+- **1832A** · …one turn aside from the snare of death.» — S. Prov 14:27, where the Greek Bible has "the commandment of the Lord".
+- **1832A** · …the fear of the Lord has been given. — S. Compare Sir 25:10-11. Migne prints Eccli. 25:15, by the Latin numbering; the sentence is in the Latin Sirach. T. From here on the words are the son of Sirach's, except the next sentence, though he names only the author of Proverbs.
+- **1832A** · …the Lord is for life to a man. — S. Prov 19:23.
+- **1832B** · …the heart, and shall give gladness and joy; — S. Sir 1:12.
+- **1832B** · …the Lord is a gift from the Lord. — S. Sir 1:12, in the longer Greek text only. Migne prints Eccli. 25:14.
+- **1832B** · …days of his end he shall be blessed. — S. Sir 1:13. T. "He shall be blessed" is the reading of the longer text; others have "he shall find grace".
+- **1832B** · …she shall make them drunk with her fruits.» — S. Sir 1:16. Migne prints Eccli. 1:20, by the Latin numbering.
+- **1832B** · …and the Lord shall supply her to thee. — S. Sir 1:26. Migne prints Eccli. 1:33, by the Latin numbering.
+- **1832B** · …not be afraid, for he is their hope.» — S. Sir 34:16 (34:14 in some editions).
+- **1832B** · …on wisdom, and his tongue shall speak judgment. — S. Ps 36:30 (LXX).
+- **1832B** · …strong his mercy upon those who fear him.» — S. Ps 102:11 (LXX).
+- **1832B** · …listen to their entreaty, and shall save them.» — S. Ps 144:19 (LXX).
+- **1832C** · …his covenant shall make it plain to them. — S. Ps 24:14 (LXX). T. Migne prints αὐτούς, "them", so that the words would say "shall make them plain"; the Greek Bible has αὐτοῖς, "to them", and I follow it.
+- **1832C** · …the Lord are upon those who fear him.» — S. Ps 32:18 (LXX). Migne prints Ps. 24:14-15 for the whole.
+- **1832C** · …my heart be glad to fear thy name.» — S. Ps 85:11 (LXX).
+- **1832C** · …to fear thy name.» And the good Spirit: — T. He gives the next verse of the Psalms to the Holy Spirit as the speaker, or to David in the Spirit.
+- **1832C** · …thee, and of those who keep thy commandments.» — S. Ps 118:63 (LXX).
+- **1832C** · …sown in peace for those who make peace.» — S. Jas 3:17-18.
+- **1832C** · …Lord and works righteousness is acceptable to him.» — S. Acts 10:35. T. Acts has "he who fears him".
+- **1832D** · …destroy the soul and the body in Gehenna. — S. Matt 10:28, joined to Luke 12:4-5. Migne gives Matthew only. The words that follow the quotation mark, "Yes, I say to you, fear him", are also Luke 12:5.
+- **1833A** · …the Lord have surpassed all things for enlightenment. — S. Compare Sir 25:11. Not marked by Migne.
+- **1833A** · …the Lord are upon those who love him.» — S. Sir 34:19 (34:16 in some editions). Migne prints Eccli. 34:15.
+- **1833A** · …heart, that man has been known by him. — S. 1 Cor 8:3. Not marked by Migne.
+- **1833A** · …are seen, waiting steadfastly for the things unseen. — S. Compare 2 Cor 4:18; Heb 11:27. Not marked by Migne. T. καρτερῶν τῶν ἀοράτων: the verb is not usual with this case; the sense is that of Hebrews, "he endured as if seeing him who is unseen".
+- **1833B** · …are of sound mind, it is for you.» — S. 2 Cor 5:13.
+- **1833B** · …me and to those who keep my ordinances.» — S. Exod 20:6; Deut 5:10. Migne prints Deut. 5:9-10.
+- **1833B** · …«An honoured planting are those who love him.» — S. Sir 10:19, in the longer Greek text, for both sayings. Migne prints Ps. 24:14.
+- **1833B** · …the mercy of the Lord upon all flesh, — S. Sir 18:13. Migne prints Eccli. 18:12, by the Latin numbering.
+- **1833B** · …lifting up and giving light to the eyes.» — S. Sir 34:20 (34:17 in some editions). Not marked by Migne.
+- **1833C** · …those who seek me out shall find knowledge. — Migne: var. p, "for 'shall find knowledge' Aldus has χάριν, that is, 'grace'".
+- **1833C** · …gather my fruit, above gold and precious stone.» — S. Prov 8:17-19.
+- **1833C** · …in a land desert, and trackless, and waterless.» — S. Ps 62:2 (LXX). Migne prints Ps. 62:1-3.
+- **1833C** · …firm support, and my refuge, and my deliverer.» — S. Ps 17:2-3 (LXX). Migne prints Ps. 17:1-3.
+- **1833C** · …my groaning has not been hidden from thee.» — S. Ps 37:10 (LXX).
+- **1833C** · …come and appear before the face of God?» — S. Ps 41:3 (LXX).
+- **1836A** · …longed to desire thy judgments at every season, — S. Ps 118:20 (LXX).
+- **1836A** · …are thy oracles, above honey to my mouth.» — S. Ps 118:103 (LXX).
+- **1836A** · …there be perception and wisdom for thy soul.» — S. Prov 24:13-14.
+- **1836A** · …love abides in God, and God in him.» — S. 1 John 4:16. "Beloved" is from 4:7 or 4:11.
+- **1836A** · …sent his Son, a propitiation for our sins.» — S. 1 John 4:10.
+- **1836A** · …more than conquer, through God who loved us.» — S. Rom 8:37.
+- **1836A** · …those who are called according to his purpose.» — S. Rom 8:28.
+- **1836B** · …famine, or nakedness, or danger, or the sword?» — S. Rom 8:35.
+- **1836B** · …God which is in Christ Jesus our Lord.» — S. Rom 8:38-39.
+- **1836B** · …love him, and will show myself to him.» — S. John 14:21.
+- **1836B** · …man has been changed with the good change. — S. Compare Ps 76:11 (LXX), "the change of the right hand of the Most High"; Heb 11:13 for the stranger and sojourner. Not marked by Migne.
+- **1836C** · …can also at some time see his light. — T. τὸ φῶς αὐτοῦ: his light, or that of the name.
+- **1836C** · …the filth of the soul with much feeling. — T. The subject is the name of Christ.
+- **1836C** · …«our God is a consuming fire,» it says. — S. Deut 4:24; Heb 12:29.
+- **1836C** · …of God as the word of God does. — T. ἡ θεολογία, "the word of God", or the speaking of God: with him most often Scripture.
+- **1836C** · …his tears in his heart like sweet honey. — T. The Greek of this sentence is broken: πρῶτα πάντων καὶ δῶρα ..., and γλυκάζον, "being sweet", does not agree with "tears". The words are translated as printed.
+- **1836D** · …this air, nor of the authorities of darkness, — S. Eph 2:2; Col 1:13. Not marked by Migne.
+- **1836D** · …says, «to depart and to be with Christ.» — S. Phil 1:23.
+- **1836D** · …that has love, the fullness of the law, — S. Rom 13:10. Not marked by Migne.
+- **1836D** · …the Lord in the clouds to meet him. — S. 1 Thess 4:17. Not marked by Migne.
+- **1837A** · …be glad in thee; uprightness has loved thee.» — S. Song 1:2-4. Migne prints Cant. 1:1-4. T. With "they have drawn thee" the maidens speak.
+- **1837A** · …where dost thou rest thy flock at noon? — S. Song 1:7. Migne prints Cant. 1:6, by the older numbering.
+- **1837A** · …For behold, thou art fair, and comely too; — S. Song 1:16. Migne prints 1:15, by the older numbering.
+- **1837A** · …for thy fruit is sweet in my throat.» — S. Song 2:3.
+- **1837A** · …not rouse or waken love until it please.» — S. Song 2:7 (and 3:5; 8:4). T. The Greek keeps the Hebrew form of an oath, "if you rouse"; the sense is "that you do not rouse".
+- **1837A** · …voice is sweet, and thy face is comely.» — S. Song 2:14.
+- **1837B** · …me see thee so as to know thee.» — S. Exod 33:13. T. The numeral of the chapter is worn in Migne's print.
+- **1837B** · …of him, and did not let him go, — S. Song 3:4.
+- **1837B** · …him go, for I am wounded with love, — S. Song 2:5; 5:8. Migne gives the first only.
+- **1837B** · …water shall not be able to quench love.» — S. Song 8:6-7.
+- **1837B** · …when it said, «Lord, where art thou going?» — S. John 13:36.
+- **1837B** · …thou going?» And, «To whom shall we go?» — S. John 6:68. Migne prints 6:69, by the older numbering.
+- **1837B** · …Lord, thou knowest that I am thy friend.» — S. John 21:15-17. Migne gives verse 15 only.
+- **1837B** · …to him, and make our dwelling with him.» — S. John 14:23.
+
+## Chunk 0044 (ap-044)
+
+- **1837C** · …raised them up, but they have rejected me.» — S. Isa 1:2.
+- **1837C** · …souls, God Almighty, and Lord of thy mercy? — S. Compare Wis 9:1. Not marked by Migne. T. Or, with the comma of Migne's print, "and Lord, the sea of thy compassion and of thy mercy".
+- **1837D** · …where it was said, You are my people, — T. Migne prints Ὁ λαός μου ὑμεῖς, "You are my people", and so both copies of the plate. The apostle and the prophet have Οὐ λαός μου ὑμεῖς, "You are not my people", and the sense of the whole saying asks for it; the difference is one letter.
+- **1837D** · …shall be called sons of the living God.» — S. Rom 9:25-26, from Hos 2:23 and 1:10 (2:25 and 2:1 in some editions). Migne prints Osee 1:9-10.
+- **1837D** · …when we shall see him as he is.» — S. 1 John 3:2.
+- **1840A** · …to glory, as from the Lord the Spirit.» — S. 2 Cor 3:18.
+- **1840A** · …the love with which thou hast foreordained us — T. ᾗ προώρισας, "with which thou hast foreordained", as printed. The apostle has "in love, having foreordained us", of God in the third person, and "unto himself" still keeps that form.
+- **1840A** · …walk in love, as Christ also loved us.» — S. Eph 1:4-5, joined to Eph 5:1-2. Migne gives 1:5 for the first.
+- **1840A** · …adoption as sons, the redemption of our body.» — S. Rom 8:23.
+- **1840A** · …also an heir of God through Jesus Christ.» — S. Gal 4:6-7.
+- **1840B** · …heirs of God, and joint heirs with Christ.» — S. Rom 8:14-17. T. The apostle has "you have not received" and "you have received".
+- **1840B** · …shall be called sons of the Most High.» — S. Compare Ps 81:6 (LXX); Luke 6:35; Rom 8:17. Migne prints Rom. 9:26.
+- **1840B** · …leap like calves let loose from their bonds. — S. Mal 4:2. Not marked by Migne.
+- **1840C** · …be conformed to his own body of glory.» — S. Phil 3:21.
+- **1840C** · …them «shall be renewed like that of eagles», — S. Ps 102:5 (LXX).
+- **1840C** · …the knees, as when a mother comforts someone; — S. Isa 66:12-13. Not marked by Migne.
+- **1840C** · …all who love him with a sincere heart. — S. Isa 61:11. Not marked by Migne.
+- **1840C** · …Father by grace; «lest the Lord be angry,» — S. Ps 2:11-12.
+- **1840C** · …like Judas the traitor, a son of perdition, — S. John 17:12. Not marked by Migne.
+- **1840D** · …and upon all the power of the enemy. — S. Luke 10:19.
+- **1840D** · …he gave authority to become children of God,» — S. John 1:12. Migne prints Joan. 1:11. T. The evangelist has "to them he gave".
+- **1840D** · …one is your Father, who is in heaven.» — S. Matt 23:9.
+- **1841B** · …in everything force themselves, they themselves seize it. — S. Matt 11:12. Not marked by Migne here; he gives it below.
+- **1841B** · …for the sake of the kingdom of heaven, — S. Matt 19:12. Not marked by Migne.
+- **1841B** · …heaven is not laid hold of in word, — S. Compare 1 Cor 4:20. Not marked by Migne.
+- **1841C** · …declare,» in deed, «a faith that is shown.» — S. Prov 12:17, in the Greek Bible. Not marked by Migne.
+- **1841C** · …wraths, rivalries, slanders, dissensions, envyings, murders, drunkenness, revellings, — S. Gal 5:19-21, for the list thus far. Not marked by Migne.
+- **1841C** · …perjuries, much speaking, tangled speaking, vain repetitions, sneers, — T. Migne prints μοχθισμοί, a word not otherwise known to me; μυχθισμοί, "snortings, sneers", seems to be meant, and the Latin has "insults".
+- **1841C** · …repetitions, sneers, vulgarities, constant wranglings, summonses at law, — T. προσκλήσεις, as printed. If προσκλίσεις were read, it would be "acts of partiality" (1 Tim 5:21).
+- **1841D** · …requital, gluttony, insatiable greed, covetousness, which is idolatry; — S. Col 3:5. Not marked by Migne.
+- **1841D** · …love of money, the root of all evils; — S. 1 Tim 6:10. Not marked by Migne.
+- **1841D** · …self-will, insolence, boastfulness, which is called a pestilence; — T. λοιμότης, a rare word, from λοιμός, "plague", which the Greek Bible also uses of an insolent man.
+- **1841D** · …a pestilence; pride, against which God sets himself. — S. Jas 4:6; 1 Pet 5:5 (from Prov 3:34). Not marked by Migne.
+- **1841D** · …has been born of the flesh is flesh; — S. John 3:6.
+- **1841D** · …the earth speaks the things of the earth, — S. John 3:31.
+- **1841D** · …the law of God, nor indeed can it; — S. Rom 8:7. Migne prints Rom. 8:6-7.
+- **1844A** · …these men for ever, because they are flesh.» — S. Gen 6:3.
+- **1844A** · …the Spirit of God, he is not his.» — S. Rom 8:9. Migne prints Rom. 8:8.
+- **1844A** · …deeds of the body, and lives to God, — S. Gal 5:25; Rom 8:13; 6:10. Not marked by Migne.
+- **1844A** · …bruising the flesh and making it his slave, — S. 1 Cor 9:27. Not marked by Migne.
+- **1844A** · …love, kindness, endurance, hope, concord, chastity, praise, sanctification. — S. Compare Gal 5:22-23. Not marked by Migne.
+- **1844B** · …multiplied, and have gone up above our heads, — S. Ps 37:5 (LXX). Not marked by Migne.
+- **1844B** · …have not been disciplined by the Chaldean scourge, — T. By the Chaldeans he means the Persians, who took Jerusalem in 614.
+- **1844C** · …Antiochenes, Athanasius by name, or rather death deathless, — T. A play on the name: Athanasius means "deathless". He is most likely Athanasius the Camel-driver, patriarch of Antioch for the followers of Severus from about 595 to 631. James is James Baradaeus, from whom they were called Jacobites.
+- **1844C** · …necessity, through many lands, and places, and islands, — T. Migne prints ἀμείβεται, "he passes" (and so the Latin, of Athanasius). "You pass", ἀμείβετε, sounded the same in Greek; it is what the rest of the sentence and the wanderings of Eustathius ask for, and I follow it.
+- **1844D** · …among men in which we must be saved, — S. Acts 4:12.
+- **1844D** · …alone, to the glory of God the Father, — S. Phil 2:11. Not marked by Migne.
+- **1845A** · …out enough at the beginning of the book. — T. In the first homily, On Faith.
+- **1845B** · …and for our salvation, of the holy Theotokos — T. Migne prints καὶ τῆς ἁγίας, "and of the holy"; ἐκ, "of" or "from", is meant.
+- **1845B** · …two natures, without confusion, without change, without division. — T. "In two natures, without confusion, without change, without division" is the confession of the council of Chalcedon (451).
+- **1845C** · …And their names are these: Simonians, Menandrians, Saturnilians, — T. Σατορνιανοί: the followers of Saturnilus, or Saturninus, of Antioch.
+- **1845D** · …Cainites, Sethians, Archontics, Cerdonians, Marcionists, Lucianists, Apelleans, Severians, — T. An early sect, after the Marcionites; not the followers of Severus of Antioch, who comes at the end of the list.
+- **1845D** · …called after the Phrygians, both Montanists and Ascodrugites, — T. The Greek is confused: κατὰ Φρυγαστῶν, καὶ Μοντανιστῶν καὶ Ἀσκοδρουγιτῶν, with the names in another case. Κατὰ Φρύγας, the "Cataphrygians", is the known name. The Ascodrugites are the Tascodrugites of other lists.
+- **1845D** · …Ascodrugites, Pepuzians, or Priscillians, those who are Quintillians, — T. Migne prints Κεκεντιλιανοί, a name not known. In Epiphanius, whom he follows, the Quintillians stand in this place.
+- **1848A** · …Bardesianists, Noetians, Valesians, Cathari, who are also Novatians, — T. Migne prints Ἀναβιτοί, a name not known. The Cathari, "the Pure", were the followers of Novatian, whom the Greeks also called Navatus, and Ναυατοί is most likely meant.
+- **1848A** · …doers of shameful things, other Origenians, also Adamantians, — T. So the Greek: ἄλλοι τε καὶ Ἀδαμαντιανοί. These are the followers of the great Origen, who was called Adamantius; the first Origenians are another sect.
+- **1848A** · …Hieracites, Melitians, Arians, who are also Ariomaniacs, Audians, — T. Migne prints Ἀνδιανοί; Αὐδιανοί, the followers of Audius, is meant.
+- **1848A** · …cakes in the name of the same Mary, — T. The Collyridians, from κολλυρίς, a small cake.
+- **1848A** · …as these the holy Epiphanius set them out. — T. Epiphanius of Salamis, in his *Panarion*, or *Medicine Chest*, against eighty heresies (about 377).
+- **1848A** · …hold the opinions of Origen as to existence — T. πρὸς ὕπαρξιν, as printed; the Origenist doctrine is that of the pre-existence of souls, προΰπαρξιν. The restoration is that of all things at the end.
+- **1848B** · …for the Trisagion the words «who was crucified», — T. Peter the Fuller, patriarch of Antioch, who added "who was crucified for us" to the hymn "Holy God, Holy Mighty, Holy Immortal".
+- **1848B** · …«who was crucified», Peter Mongus, Severus the Headless, — T. ὁ Ἀκέφαλος: of the "Headless", those who would have no head after Peter Mongus made his peace with the emperor's formula of union.
+- **1848B** · …Severus the Headless, Soterichus, from Caesarea of Cappadocia, — T. Migne prints Σαμαρίας, "Samaria", of Cappadocia; Καισαρείας, Caesarea, where Soterichus was bishop, is meant, and the Latin has it.
+- **1848C** · …everlasting life, and for a kingdom without successor. — T. Migne prints διαδόχου, "of a kingdom that passes to a successor", and so both copies of the plate. The opposite is needed, ἀδιαδόχου: it is set against the day that passes, and at the beginning of the homily he spoke of reigning with Christ "in a reign that has no successor", ἀδιαδόχως.
+- **1848D** · …given to the saints of the Most High.» — S. Dan 7:21-22, 27.
+- **1848D** · …which he promised to give us, eternal life.» — S. 1 John 2:25.
+- **1848D** · …be conformed to the body of his glory.» — S. Phil 3:20-21.
+- **1848D** · …the kingdom of the Son of his love.» — S. Col 1:13.
+- **1848D** · …have grace, through which we serve God acceptably. — S. Heb 12:28.
+- **1849A** · …a house not made with hands, in heaven.» — S. 2 Cor 5:1.
+- **1849A** · …Jesus Christ shall be richly supplied to us.» — S. 2 Pet 1:11.
+- **1849A** · …«suffers violence, and men of violence seize it.» — S. Matt 11:12.
+- **1849A** · …And: «The kingdom of heaven is within you.» — S. Luke 17:21. T. The Gospel has "the kingdom of God".
+- **1849A** · …And again, «Blessed are the poor in spirit.» — S. Matt 5:3.
+- **1849A** · …sake, for theirs is the kingdom of heaven.» — S. Matt 5:10.
+- **1849A** · …my Father, inherit the kingdom prepared for you. — S. Matt 25:34.
+- **1849B** · …the sun in the kingdom of their Father.» — S. Matt 13:41-43.
+- **1849B** · …the kingdom, and the power, and the glory, — S. Compare the close of the Lord's prayer, Matt 6:13, in the longer text. Not marked by Migne.
+
+## Chunk 0045 (ap-045)
+
+- **1849** · …ON PRAYER AND CONFESSION — T. The piece has no number and stands after the last homily. Migne's Latin heading is "Exomologesis of our holy Father Antiochus". Exomologesis, "confession", is the Greek word for the confession of sins and for the prayer that makes it. The whole is woven from the prayers of a defeated people in the Greek Bible: Daniel 9, the prayer of Azariah in Daniel 3, Baruch 1-2, Isaiah 64, and Psalms 43, 59 and 78.
+- **1849C** · …thee and to those who keep thy commandments, — S. Dan 9:4. Not marked by Migne.
+- **1849C** · …thy mercies, for they are from of old; — S. Ps 24:6 (LXX). Not marked by Migne.
+- **1849C** · …through my lips I will not set aside.» — S. Ps 88:32-35 (LXX).
+- **1849C** · …has covered us, as it is this day, — S. Bar 1:15; 2:6; Dan 9:7. Not marked by Migne.
+- **1849D** · …thy ordinances, which thou gavest before our face. — S. Dan 9:10; Bar 1:18. Not marked by Migne.
+- **1849D** · …and these great evils have cleaved to us. — S. Bar 1:20. Not marked by Migne.
+- **1852A** · …do what is evil before thine eyes, Lord. — S. Bar 1:22. Not marked by Migne.
+- **1852A** · …to be trodden, to those round about us; — S. Compare 1 Macc 2:12; Neh 1:3; Bar 2:4; 3:8. Not marked by Migne. T. The city is Jerusalem, taken by the Persians in 614.
+- **1852A** · …Lord our God, in not hearing thy voice. — S. Bar 2:5. Not marked by Migne.
+- **1852A** · …its fractures, for it has been shaken exceedingly. — S. Ps 59:3-4 (LXX). Not marked by Migne.
+- **1852A** · …exceedingly. For thy people has seen hard things, — S. Ps 59:5 (LXX), where it is God who "showed his people hard things". Not marked by Migne.
+- **1852B** · …people upon which thy new name is called. — S. Compare Isa 62:2; Jer 14:9. Not marked by Migne. T. The new name is that of Christians.
+- **1852B** · …thine inheritance, and have defiled thy holy temple», — S. Ps 78:1 (LXX).
+- **1852B** · …the dispensation of thine only-begotten Son was accomplished, — T. He gives the word of the psalm to the church of the Resurrection, over the place of the Lord's death and burial.
+- **1852B** · …accomplished, and have burned thy sanctuary with fire, — S. Ps 73:7 (LXX). Not marked by Migne.
+- **1852B** · …Jerusalem like a watchman's hut in an orchard», — S. Ps 78:1 (LXX).
+- **1852B** · …it, «and there was none to bury them.» — S. Ps 78:2-3 (LXX). Migne gives verse 3 only. T. The words "and the dead bodies of thy servants" hang on no verb in the Greek; in the psalm they are given "for food to the birds of heaven".
+- **1852B** · …bury them.» And our strength, and our beauty, — S. Compare Ps 77:61 (LXX). Not marked by Migne.
+- **1852B** · …Christ, thou hast delivered up to the adversaries; — Migne: note 1, "That Antiochus lived under Heraclius and Chosroes may be gathered even from this." T. Heraclius was emperor from 610 to 641. Chosroes II was king of Persia from 590 to 628; his army carried off the relic of the Cross from Jerusalem in 614, and it was given back about 630.
+- **1852B** · …at, and a mockery to all the nations, — S. Ps 78:4 (LXX), with Ps 43:14-15. Not marked by Migne.
+- **1852B** · …those who hate us made plunder for themselves. — S. Ps 43:11 (LXX). Not marked by Migne.
+- **1852C** · …was no multitude in our shouts of triumph. — S. Ps 43:12-13 (LXX). Not marked by Migne. T. The psalm has "in their shouts", or "in their exchanges".
+- **1852C** · …unjust and most evil beyond all the earth; — S. Dan 3:32 (in the Greek Bible only). Not marked by Migne. T. In Daniel the king is Nebuchadnezzar; here he must be Chosroes.
+- **1852C** · …with care upon evil things from our youth, — S. Gen 8:21. Not marked by Migne. T. Migne prints ἔγγυται, which is no word; ἔγκειται, "is set upon", stands in Genesis and is translated.
+- **1852C** · …in all that thou hast done to us. — S. Dan 3:27 (in the Greek Bible only). Not marked by Migne.
+- **1852C** · …our iniquities are very many before thee, Lord. — S. Jer 14:7. Not marked by Migne.
+- **1852C** · …thy holy name has been called upon us. — S. Jer 14:9. Not marked by Migne.
+- **1852C** · …Be still from the anger of thy wrath, — T. Κόπασον δι᾽ ὀργὴν θυμοῦ σου: "be still because of the anger of thy wrath", as printed. The sense asked for is "from".
+- **1852C** · …end, and do not remember our old iniquities, — S. Ps 78:8 (LXX). Not marked by Migne.
+- **1852C** · …thou hast bought us with thy precious blood. — S. Compare 1 Pet 1:18-19; Rev 5:9. Not marked by Migne. T. The prayer, addressed to God, turns here to Christ.
+- **1853A** · …let thy compassions come quickly to meet us, — S. Ps 78:8 (LXX). Not marked by Migne.
+- **1853A** · …Lord, a tower of strength before our enemies, — S. Ps 89:1; 60:4 (LXX). Not marked by Migne.
+- **1853A** · …inheritance should be dishonoured by a shameless nation; — S. Compare Deut 28:50. Not marked by Migne. T. The nation is the Persians.
+- **1853B** · …city Jerusalem, over which thy name is called, — S. Dan 9:18. Not marked by Migne.
+- **1853B** · …gates of Hades shall not prevail against it.» — S. Matt 16:18.
+- **1853B** · …and make thy face shine upon thy sanctuary; — S. Dan 9:17; Bar 2:14. Not marked by Migne.
+- **1853B** · …provoking thee), but in thy many compassions, Lord. — S. Dan 9:18. Not marked by Migne.
+- **1853B** · …Lord. Hearken, Lord; be gracious, Lord; give heed; — S. Dan 9:19. Not marked by Migne.
+- **1853C** · …it, lest they say, Where is their God?» — S. Joel 2:17. T. The prophet has "for nations to rule over them"; καταρᾶσαι, "to curse", differs by a letter or two, and the Latin has "rule".
+- **1853C** · …among the nations who do not know thee. — S. Compare Isa 52:5; Rom 2:24. Not marked by Migne.
+- **1853C** · …but to us shame of face until now; — S. Bar 1:15; 2:6. Not marked by Migne.
+- **1853C** · …skin,» then we also our most evil purpose. — S. Jer 13:23.
+- **1853C** · …depart from the devices of our evil heart. — S. Dan 9:13; Bar 2:8. Not marked by Migne.
+- **1853D** · …hear thy voice, to walk in thy commandments. — S. Bar 2:9-10. Not marked by Migne.
+- **1853D** · …hast made for thyself a name until now, — S. Bar 2:11; Dan 9:15. Not marked by Migne. T. "Us" is supplied. Where the prophets name Egypt, he names the error of idols.
+- **1853D** · …have been left very few upon the earth, — S. Compare Bar 2:13; Dan 3:37. Not marked by Migne. T. Migne prints κατελήφθημεν, "we have been overtaken"; κατελείφθημεν, "we have been left", sounded the same and stands in Baruch.
+- **1856A** · …held back, Lord, and hast humbled us exceedingly, — S. Isa 64:6-12 (64:5-11 in some editions), nearly whole, from "we have all become as unclean". Not marked by Migne. T. The prophet says that God "held back, and was silent"; the silence is left out here.
+- **1856A** · …in a good way, but after our sins. — S. Isa 65:2. Not marked by Migne.
+- **1856A** · …may know that thou, Lord, art our God, — S. Bar 2:14-15; Joel 2:17. Not marked by Migne.
+- **1856A** · …thou, Lord, art our God, mighty in war, — S. Ps 23:8 (LXX). Not marked by Migne.
+- **1856A** · …to generation, even to a people despaired of. — T. λαμβάνουσιν εἰς λαόν ...: the verb has no object, and the text is probably damaged. The Latin has "endure over thy people".
+- **1856A** · …know how to do it as we ought, — S. Rom 8:26. Not marked by Migne.
+- **1856A** · …it as we ought, being earth and ashes. — S. Gen 18:27. Not marked by Migne.
+- **1856A** · …have an Advocate for us with thy goodness, — S. 1 John 2:1. Not marked by Migne.
+- **1856A** · …Word, whom through the heart of thy mercy — S. Luke 1:78. Not marked by Migne.
+- **1856B** · …blotted out the handwriting that was against us, — S. Col 2:14.
+- **1856B** · …and has become the propitiation for our sins. — S. 1 John 2:2.
+- **1856B** · …thy Holy Spirit too himself intercedes for us, — S. Rom 8:26-27. Migne prints Hebr. 7:25, where it is said of the Son.
+- **1856C** · …to him who knocks it shall be opened.» — S. Matt 7:7-8; Luke 11:9-10. Migne gives Matthew only.
+- **1856C** · …the Holy Spirit to those who ask him!» — S. Luke 11:13; Matt 7:11. Migne gives Luke only.
+- **1856C** · …who ask him!» For to thee is due — T. Migne prints τρέπει, "turns"; πρέπει, "is due", is meant.
+
+## Migne's notes not placed in the running text
+
+Migne's foot-of-page apparatus was read for every page (translate/antiochus-pandectes/notes/result-*.jsonl). Placed in the text: 0 of 0 numbered Greek notes, and the Scripture notes whose quotation a translator had marked. The rest are listed here by page: notes to Migne's own prefatory notice, his cautions on the Latin, and Scripture references with no marked quotation.
+
+
+## Readings checked at the plate
+
+Greek source: our own reading of Migne's plates (a vision read, checked line by line against the page, then every doubtful reading looked up again on the page image, 2026-11-06). Every reading the translators flagged (2944) was looked up: 2713 were slips in our own transcription and are corrected in the Greek without comment; 148 are Migne's own type, wrong or irregular on the page itself (the Greek stands as printed; where the sense needs it the English follows the corrected reading); 83 are readings where the plate prints the form the translator doubted (Migne's text, kept); 0 were not settled at the plate. No misprint is marked `[sic:]` in the English: that mark claims a defect in Migne's page and waits on a full-page reading of each column. The 148 print-error rows:
+
+| page.line | printed | read as | note |
+|---|---|---|---|
+| p0721.02 | ἔπη | ἔφη | plate ἔπη; Latin "dicebat" |
+| p0721.05 | ὁδιάζων | εὐωδιάζων | plate ὁδιάζων; Zech 9:17 |
+| p0722.22 | ἢ διὰ | ἡ διὰ | plate ἢ; article wanted; εἰς οὐδὲν also doubtful |
+| p0726.37 | καὶ ἀπλη- | καὶ μὴ ἀπλη- | plate lacks μή; Sir 31:17; Latin "ne sis" |
+| p0726.38 | μὴ πρότερος κόψης | μή ποτε προσκόψῃς | plate μὴ πρότερος κόψῃς |
+| p0727.42 | ποιῇ | ποιῇς | plate ποιῇ |
+| p0728.56 | καὶ γὰρ | καλὸν γὰρ | plate καὶ γὰρ; Heb 13:9 |
+| p0731.18 | παρὰ μελῶν | παραμελῶν | plate has two words |
+| p0731.49 | δαιμόνων.» Ἐν | δαιμόνων. «Ἐν | mark of quotation turned the wrong way on the plate |
+| p0731.63 | γαρ | γὰρ | accent wanting on the plate |
+| p0732.20 | κράτειαν | κράτειαν· | point wanting on the plate |
+| p0732.27 | αὐτῷ. «Καὶ | αὐτῷ.» Καὶ | mark of quotation turned the wrong way on the plate |
+| p0735.46 | μὴ γενομένου | μοι γενομένου | T note; Job 31:25 and the Latin |
+| p0740.01 | τὸ παρ᾿ αὐτοῦ | τῷ παρ᾿ αὐτοῦ | T note; Eccl 5:12 |
+| p0742.36 | ἀκοόοντες | ἀκούοντες | so in both copies |
+| p0747.22 | ἐντελεχισμὸς | ἐνδελεχισμὸς | T note |
+| p0750.37 | ὑπὲρ | ὑπὸ | ὑπὲρ is printed; translated "by" |
+| p0752.04 | συμβουλοκοπήσης | συμβολοκοπήσῃς | συμβουλοκοπήσῃς printed |
+| p0753.01 | αθεῖν | μαθεῖν | first letter has not printed; Latin condisceret |
+| p0753.20 | Σπανίαν | Πάνθειαν | Σπανίαν printed; the story is that of Pantheia |
+| p0757.29 | ἄνθρωποις | ἄνθρωπος | the misprint is Migne's |
+| p0758.07 | αὐτῷ | αὐτοῦ | αὐτῷ printed; Latin sui |
+| p0759.12 | ματαιότης. « | ματαιότης.» | opening mark printed for the closing one |
+| p0760.04 | ἥττονα | ἔκγονα | ἥττονα printed; Latin nepotes; the word supplied is a guess at the sense |
+| p0761.30 | αὐτὴ | αὐτῇ | αὐτὴ printed; "it does not allow it" |
+| p0762.56 | Καρδίαν ... εὐεκτὴν | καρδία εὐφραινομένη εὐεκτεῖν | accusative printed; followed as in Prov 17:22 |
+| p0765.02 | ἄλλῳ | ἄλλο | Migne prints the dative |
+| p0765.15 | μόχθῳ | μόχθω | iota missing on the plate |
+| p0766.09 | λογοΣτ. | ΛΟΓΟΣ Ζʹ. | ΚΖʹ is meant |
+| p0766.33 | ἐγγυῶ | ἐγγιῶ | plate has ἐγγυῶ |
+| p0772.34 | ὑπὲρ τοῦ λαλῆσαι | ὑπὲρ τὸ λαλῆσαι | Migne prints τοῦ |
+| p0775.04 | μορφὴν | μομφὴν | plate has μορφὴν |
+| p0777.23 | ἀρετὴ | ἀρχὴ | plate has ἀρετὴ; Eccl 10:13 |
+| p0778.43 | αὐτοὺς | ἑαυτοὺς | plate has αὐτοὺς |
+| p0780.06 | δοῦλρι | δοῦλοι | plate has a broken o |
+| p0780.10 | χρηστέμποροι | χριστέμποροι | χρηστ- printed; Latin "abutamur Christi nomine" |
+| p0781.30 | εἷς πιστὸς | ἦς πιστὸς | plate εἶς; the Gospel's ἦς meant |
+| p0782.48 | τοὺς υἱοὺς Ἠλὶ | τοὺς υἱοὺς Ἰσραὴλ | Ἠλὶ printed; Latin "cum filiis Israel" |
+| p0783.13 | καινοῦ | κοινοῦ | καινοῦ printed; Latin "in commune ... concentum" |
+| p0784.32 | Ἐὰν | «Ἐὰν | opening mark not printed |
+| p0784.42 | καταπατήσει | καταπτήσσει | καταπατήσει printed; LXX and Latin "timet" |
+| p0785.14 | μ Πατρός. | με Πατρός.» | closing mark not printed; με clear |
+| p0787.12 | ψελλὴν | ψιλὴν | ψελλὴν printed; Josh 7:21 LXX ψιλήν |
+| p0789.25 | μικρὸν | πικρὸν | μικρὸν printed; Jas 3:14 and Latin "amarum" |
+| p0791.17 | ἑαυτῷ | ἑαυτὸ | ἑαυτῷ printed; Latin "seque objiciat"; not certain |
+| p0793.03 | Ὑπερ- | «Ὑπερ- | opening mark not printed |
+| p0794.14 | ἐκκλίνῃς. | ἐκκλίνῃς.» | closing mark not printed |
+| p0795.11 | Πεοὶ | Πεοὶ | Περὶ is meant |
+| p0795.21 | ἕν τινι | ἔν τινι | plate has ἕν |
+| p0795.45 | ἔνηψεν | ἔνιψεν | plate has ἔνηψεν; Prov 30:12 |
+| p0798.14 | ἀμεριμνῶμεν | ἐμεριμνῶμεν | plate has ἀμεριμνῶμεν |
+| p0803.02 | καὶ περὶ | περὶ | καὶ printed twice, at the line end and the next beginning |
+| p0805.13 | νοσων | νοσῶν | no accent on the plate |
+| p0807.38 | καὶ ὁ Κύριος | καθὼς καὶ ὁ Κύριος | καθὼς missing on the plate; Eph 4:32 |
+| p0808.24 | ἑαυτὸν | ἑαυτῶν | plate has ἑαυτὸν |
+| p0809.28 | Θεος | Θεὸς | no accent on the plate |
+| p0824.36 | ἀποκαλύπτων | ἀποκαλύπτων | ἐπικαλύπτων is the verse and the sense; no negative in either copy; T note |
+| p0828.34 | ὀλβίας | ὀλβίας | the name Ὠβλίας; T note |
+| p0828.39 | λεγο | λεγομένου; | question mark out of place; T note |
+| p0830.07 | φιλοπλούσιος | φιλοπλησίος | so the Latin; T note |
+| p0830.18 | παντάπασιν | πάντα πᾶσιν | T note |
+| p0830.49 | ἐπιτελεῖσθε. | ἐπιτελεῖσθε;» | closing mark wanting; T note |
+| p0831.33 | πονηρία | πονηρὰ | T note |
+| p0831.33 | ἐκθυμία | ἐπιθυμία | T note |
+| p0831.40 | αυτῷ | αὐτῷ | breathing wanting |
+| p0832.05 | ἀπέχεσθσι | ἀπέχεσθαι | one letter; the scaffold had already mended it |
+| p0833.02 | ΛΟΓΟΣ ΘΕʹ. | ΛΟΓΟΣ ΟΕʹ. | heading; T note |
+| p0833.31 | γνῶ σιν | γνῶσιν |  |
+| p0833.49 | ἐπάγει,» | ἐπάγει, « |  |
+| p0833.50 | κληρονομήσουσιν;» | κληρονομήσουσιν.» | T note |
+| p0834.09 | ἀρχήν; Τὸ παράγγελμα τοῦτο ἐγώ | ἀρχὴν, τὸ παράγγελμα τοῦτο; Ἐγώ | T note |
+| p0835.16 | «υγοὶ | «Ζυγοὶ | first letter dropped out; T note |
+| p0835.31 | σεσαλεύμενον | σεσαλευμένον | accent |
+| p0842.21 | ἀσεβὴς | εὐσεβὴς | alpha plain in both copies; 4 Macc 1:1 and the sense; T note |
+| p0843.29 | σπουδὴ | σπουδὴν | nominative printed; T note |
+| p0847.34 | ὀστᾶ | ὦτα | both copies; Prov 23:12; T note |
+| p0854.01 | Ἐκκολλήθη | Ἐκολλήθη |  |
+| p0856.14 | λεῖοι | λεῖαι |  |
+| p0856.26 | ἀπαριθμησόμενος | ἀπαριθμησάμενος | future printed |
+| p0857.20 | ἁρμόδιαι | ἁρμόδια |  |
+| p0858.24 | ὑπόκεινταν | ὑπόκειται | ὑπόκεινται printed |
+| p0858.44 | ἒ | ἐν [μα-] | the syllable stands twice, here and at .45 |
+| p0863.10 | περισσασμὸν | περισπασμὸν |  |
+| p0863.11 | περισσᾶσθαι | περισπᾶσθαι |  |
+| p0863.28 | προκοπὴν | προσκοπὴν |  |
+| p0864.16 | καὶ θυσίανκαὶ | ἢ θυσίαν· καὶ | no negative printed in either copy; Hos 6:6 ἢ (or καὶ οὐ) |
+| p0864.36 | συμπάχει | συμπάσχει |  |
+| p0872.48 | φιλοπλουσίοις | φιλοπλησίοις | as φιλοπλούσιος in homily 73 (S8); T note |
+| p0873.38 | οἰκεία | οἰκία | Job 30:23; T note |
+| p0878.28 | ἀδιαφ ορίαν | ἀδιαφθορίαν | the θ has failed to print, a speck in both copies; T note |
+| p0879.07 | αὐτῇ | αὐτῆς | dative without construction; T note 1 |
+| p0885.03 | ἀγιότητα | ἀγριότητα | ἁγιότητα printed, both copies; T note 4 |
+| p0885.11 | καὶ ἐξουδένωσε | καὶ οὐκ ἐξουδένωσε | no οὐκ on the page in either copy (both images looked at); the verse, the sense and the Latin have it; T note 5 |
+| p0885.21 | πάλαι | πάλιν | T note 6 |
+| p0885.35 | Θεὸν | [Θεὸν] | doubled word; not translated; T note 9 |
+| p0887.39 | πρὸ | πρὸς | T note 46 |
+| p0887.53 | δακρυώδους | δακρυώδεις | T note 47 |
+| p0891.30 | ἡμῶν | ἡμᾶς | T note 31 |
+| p0892.19 | γλυκήτητα | γλυκύτητα | spelling only |
+| p0894.12 | αὐτὸν | αὑτὸν | himself meant; T note |
+| p0894.18 | τῶν ἐλέγχων | τοῖς ἐλέγχοις | T note |
+| p0895.04 | Γνωστὰς | Γνωστῶς | Prov 27:23; print translated, T note |
+| p0895.07 | δικαίας | δίκαιος | Prov 12:10; print translated, T note |
+| p0895.15 | ἡγούμενον | ἡγούμενοι | T note |
+| p0896.18 | ἐν βροχαῖς | ἐμβροχαῖς | T note |
+| p0900.09 | ἡμῶν | ὑμῶν | Heb 13:17; print translated, T note |
+| p0902.14 | μεθ᾿ ἁπάσης | μὲν ἁπάσης | T note |
+| p0902.19 | ἐπεβοάτω | ἐπεβοᾶτο |  |
+| p0902.19 | τῶν ἀγαθῶν | τὸν ἀγαθὸν | Latin "ad benignum Dominum"; T note |
+| p0903.19 | ἀναδύσασθαι | ἀναδήσασθαι | bind on, win; so translated ("come off with") |
+| p0903.23 | φιλοτιμίας.» | φιλοτιμίας. | closing mark without opening; T note |
+| p0903.37 | μετανοίας ἡμῶν | μετανοίας αὐτῶν | T note |
+| p0903.46 | ἀφερῆταί | ἀφέληταί | printed with ρ |
+| p0906.03 | «Οὕτως | » Οὕτως | opening mark for closing |
+| p0909.03 | ἐπιβουλαῖς | ἐπιβολαῖς | T note |
+| p0910.06 | προσοίσεται | προσοίσετε | T note; Lev 2:12 |
+| p0911.01 | ὁλακαυτώσης | ὁλοκαυτώσῃς | α for ο printed |
+| p0912.37 | ἐργάτα | ἐργάτας | final σ not printed |
+| p0913.14 | τῶν Θεόν | τὸν Θεόν | T note |
+| p0913.15 | μαρτυρι τοῦ | μάρτυρι τῷ | τοῦ printed; T note. The accent of μάρτυρι is on the plate |
+| p0915.16 | ΡΚΒʹ | ΡΚΓʹ | heading; the Latin has CXXIII; T note |
+| p0917.34 | «Καὶ | Καὶ | opening mark printed twice |
+| p0917.41 | αὐτῶν | οὗτος | T note; Num 18:31, Latin "ista" |
+| p0918.26 | ἀφίεν- | ἐφίεν- | ἀφίεν- in both copies; Latin "expetunt"; T note |
+| p0919.17 | ἄλλως | ἄλλος | T note; Latin "Alius" |
+| p0923.42 | πάλεν | πάλιν | broken sort |
+| p0925.37 | ἐλευθέρωσας | ἠλευθέρωσας | both copies ἐλευθέρωσας; "didst set free" is meant |
+| p0925.47 | Ὁ λαός μου ὑμεῖς | Οὐ λαός μου ὑμεῖς | both copies Ὁ; negative wanting; translated as printed, T note |
+| p0926.27 | οὐτοῦ | αὐτοῦ | broken sort |
+| p0927.44 | μοχθισμοὶ | μυχθισμοὶ | T note |
+| p0927.51 | ἢ καλεῖται | ἣ καλεῖται | accent |
+| p0928.36 | ἀμείβεται | ἀμείβετε | itacism; T note |
+| p0929.45 | Ἀβιωναῖοι | Ἐβιωναῖοι | form |
+| p0929.46 | Πολεμαῖοι | Πτολεμαῖοι | form |
+| p0929.49 | κατὰ Φρυγαστῶν | κατὰ Φρύγας | garbled; T note |
+| p0929.51 | Κεκεντιλιανοὶ | Κυϊντιλλιανοὶ | garbled; T note |
+| p0930.3 | Ἀναβιτοὶ | Ναυατοὶ (?) | garbled; T note |
+| p0930.6 | Ἐρακεῖται | Ἱερακῖται | form |
+| p0930.8 | Ἀνδιανοὶ | Αὐδιανοὶ | T note |
+| p0930.15 | ὕπαρξιν | προΰπαρξιν | T note; translated as printed |
+| p0930.24 | Σαμαρίας | Καισαρείας | T note |
+| p0930.40 | διαδόχου | ἀδιαδόχου | both copies διαδόχου; T note |
+| p0932.34 | νὴν γῆν | τὴν γῆν | the τ is broken in both copies |
+| p0932.36 | ἔγγυται | ἔγκειται | both copies; Gen 8:21; T note |
+| p0933.29 | καταρᾶσαι | κατάρξαι | Joel 2:17; translated as printed, T note |
+| p0933.34 | σχληροτράχηλοί | σκληροτράχηλοί | spelling |
+| p0933.48 | κατελήφθημεν | κατελείφθημεν | itacism; T note |
+| p0934.36 | τρέπει | πρέπει | both copies; T note |
+
+## Readings not settled at the plate
+
+These 25 readings could not be settled on the plate: the letters are worn or blotted in both copies we hold. The Greek carries the reading in the third column, supplied from the sense, the parallel passage or the facing Latin; the note says on what ground.
+
+| page.line | printed | read as | note |
+|---|---|---|---|
+| p0744.34 | οὑ̓͂τι | οὗτινος οὐ | last word of the line worn to a few dots in both copies; οὐ supplied from the Latin (neutiquam ferentes) and the sense; T note |
+| p0744.36 | ἀναψύτων | ἀναψύχειν | last letters blotted: ἀναψύχειν or ἀναψῦχον; sense not in doubt |
+| p0746.20 | πα- | πει- | line end worn in both copies; πεισθήσονται from the sense; T note |
+| p0748.44 | Θερ͂ͅ ἀλέ- | Θεῷ ἀναθέ- | line end; ἀνα- traces only; Latin consecravimus |
+| p0758.05 | τυσλοὺ | τυφλοὺς | final letter gone in both copies; only a trace |
+| p0782.40 | v | Ὢ | worn in both copies: first letter and breathing guessed from the genitive that follows (ὢ τῆς παρακοῆς) |
+| p0786.49 | ἀγαθὸν | ἀγαθὸν | last letter half gone; no doubt of the word |
+| p0792.27 | ἐπν | ἀφ- | worn in both copies; ἀφηνιάζουσι fits ἀφηνιαστοῦ below |
+| p0796.46 | εἰειληφὸς | εἰ εἴληφας | end faint in both: εἴληφας or εἰληφώς; same sense |
+| p0798.37 | Δίκαια | Δίκαιοι | end faint in both; sense and Latin (justi) |
+| p0808.26 | τοιοῦτα | τοιοῦτοι οὐ | a trace of οὐ in both copies; required by the sense and the Latin |
+| p0810.19 | ἳν | ἐκ- | ἐκτὸς or ἐντὸς, faint in both copies; the sense requires ἐκτὸς |
+| p0812.24 | εἶ- | ἐν- or ἀν- | first letter of ἐνέχεσθε / ἀνέχεσθε blotted in both copies; sense the same |
+| p0814.47 | ἐστὶ | ἐπὶ? | the plate looks like ἐπὶ (a broken στ?); ἐστὶ is needed and is translated |
+| p0828.22 | κεὶ αὐτολ̀ | καὶ αὐτοὶ | blot in both copies; T note |
+| p0828.43 | εἶτεν | εἶπεν | end worn: εἶπον or εἶπεν; plural sense |
+| p0838.44 | ᾑ θ̀ | ᾗ ἂν | last word worn to one stroke; ἂν with Ezek 33:12 |
+| p0864.48 | ἀνθρωπαρεν | ἀνθρωπαρεσκείᾳ, | second copy: ἀνθρωπαρεσκ plain, the last letters a smear; ours stops at -παρε. Ending from τῇ and the sense; no negative at stake |
+| p0892.46 | ὲ | δια- | illegible in both copies; ἐν- is possible; T note 38 |
+| p0892.56 | Μέ- | Πᾶν ὃ | only Πᾶ certain; completed from Sir 2:4 |
+| p0892.59 | δὲ | διὰ | δι seen; the accusative μακροθυμίαν follows; T note 45 |
+| p0894.41 | αοὶ | οὐκ | crushed in both copies; required by οὐδέ in .42; T note |
+| p0894.52 | τ̀ | ἀν- | worn; 1 Pet 5:2 and -αγκαστῶς in .53 make it certain |
+| p0908.49 | ἐνείνη τῇ Ιἐν | ἐκείνῃ τῇ θειο- | the first letters of the last word are blotted; θειοτάτῃ or σεπτοτάτῃ would fit the space; Latin "augustissima". θειο- read |
+| p0916.12 | ἀνέχεταιτὴν παρ- | ἀνέχεται τὴν παράτα- | last letters worn in both copies; παρά- certain, then one or two letters; T note |

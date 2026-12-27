@@ -148,6 +148,9 @@ CONF = {
                                xml=None, prefix='hs', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
     'hesychius-longinus': dict(editor='', key='hesychius-hierosolymitanus-longinus', vol=93, cmap='data/pg-column-maps/pg093.json',
                                xml=None, prefix='hs', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
+    # The Pandect of Antiochus (PG 89, 1428-1856): chunks ap-001..045, tables by scripts/ap-tables.py; Latin twin from the djvu XML (a new entry, nothing else touched)
+    'antiochus-pandectes': dict(editor='', key='antiochus-pandectes', vol=89, cmap='data/pg-column-maps/pg089.json',
+                               xml='raw/pg-djvu-xml/089_djvu.xml', prefix='ap', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
