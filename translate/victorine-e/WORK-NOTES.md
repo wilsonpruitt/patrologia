@@ -64,3 +64,7 @@ I read all five markers and 1094D-1097A against the Latin: right, no negative lo
 ## After S167, coordinator's rulings
 I read all four markers and the close of LXX against the Latin: right. All stay. Tables bind (instruments, table 2, for S171/XCII). 1119C, 1121C as it did.
 **For a later correction of the live 11101 (list, not now):** 0193A *amorem veritatis*: the sermon and Hugh have *virtutis*, "the love of virtue".
+
+## After S168, coordinator's rulings
+I read all three markers and 1129A-1131C whole against the Latin and 11065, 11527: right. All stay. Tables 2 and 3 (Balaam) bind S169. "the fair things of the desert": YES.
+**For a later correction of the live 90021 (list, not now):** 0672B *solo ... veris*: sermon *sole ... verno*; 0672C *diuturnas*: *diurnas*.

@@ -169,3 +169,10 @@ So at Saint Victor the wish would have had a plain meaning, and L (an abbot pres
 
 ## 12. The order (S167)
 LXX (1123A): "our Fathers, namely the holy apostles, **from whose acts our order has been taken**": the canons regular's account of themselves. LXVII (1115B) quotes Augustine's Rule under Augustine's name. LXIX (1118A): Psalm 148 every night of the year; "ours, specially, is the ministry of praising the Lord". LXVI cites XL (1106B, trumpets) and 1112C cites XXXIV.
+
+## 13. Hugh's definition, and the house by the noise (S168; checked by the coordinator)
+- LXXII (1131A-B) gives thought, meditation and contemplation in the words of **Hugh, *Homilies on Ecclesiastes*** (11065, 0116D-0117A), almost unchanged, without a name. **Richard quotes the same definition of contemplation in *Benjamin Major* I, IV** (11527, 0067D) as that of "that chief theologian of our time".
+- 1131B: "what it [contemplation] is, as regards experience, I do not know at all." "Rams too we are not, because we do not lead the Lord's flock": he and his hearers are not prelates.
+- **1130C-D:** "we ... who are far removed from the desert, and almost joined to the world"; "we dwell ... between the boundary of the spiritual life, and the boundary of the worldly life. We hear ... the games, shouts, songs, and tumults of men". A house at the edge of a town. (Saint Victor stood outside the walls of Paris.)
+- 1127B: Carthusians, Cistercians, Premonstratensians, Grandmont as the hermits of "today": others, not his own order.
+- 1129C-1130B: the rich abbot next door, the poor monk who gets eggs, the sick brother with no power in the house: abuses in his own house.

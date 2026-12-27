@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S168, 11103, chunks 0086-0092. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at the places named.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 1124C-D, 1126D, 1127C, 1131B-D, 1133D, 1137C-D, 1138C, 1139C, 1140A, 1141B)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1123B",
+   "to": "1124",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1123",
+   "source": "a54 c1123.png",
+   "found": "From the head of Sermon LXXI. As ours; 1124D 'virtutum,' with a speck (patch)."
+  },
+  {
+   "from": "1125",
+   "to": "1126",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1125",
+   "source": "a54 c1125.png",
+   "found": "As ours; 1125A 'praevaricationem', 1126D 'annis' are the print's."
+  },
+  {
+   "from": "1127",
+   "to": "1128",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1127",
+   "source": "a54 c1127.png",
+   "found": "As ours; 1127C 'labore' twice, 1128A 'Fili, hominis' and the locators are the print's."
+  },
+  {
+   "from": "1129",
+   "to": "1130",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1129",
+   "source": "a54 c1129.png",
+   "found": "As ours; 1129A 'Novi Valles' without stop, 1130B verse in lines, 'mane'."
+  },
+  {
+   "from": "1131",
+   "to": "1132",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1131",
+   "source": "a54 c1131.png",
+   "found": "As ours; 1131B 'plura loqui praesumo' seen in both prints."
+  },
+  {
+   "from": "1133",
+   "to": "1134",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1133",
+   "source": "a54 c1133.png",
+   "found": "As ours; 1133D 'acta' seen in both prints; verse in lines at 1133C."
+  },
+  {
+   "from": "1135",
+   "to": "1136",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1135",
+   "source": "a54 c1135.png",
+   "found": "As ours; verse in lines at 1135C; 1136C 'Quippe' is the print's."
+  },
+  {
+   "from": "1137",
+   "to": "1138",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1137",
+   "source": "a54 c1137.png",
+   "found": "1137C 'hos' worn, g79 'bos' (patch proposed); 1137D 'student', 1138A 'cunctis', 1138C 'congregationis', 'subjectos', 'justitiae' are the print's."
+  },
+  {
+   "from": "1139",
+   "to": "1140",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1139",
+   "source": "a54 c1139.png",
+   "found": "1139C 'Balac' worn, ours 'Baluc' (patch); 1140A 'blaphemiae', 1140D 'vecari' are the print's."
+  },
+  {
+   "from": "1141",
+   "to": "1142B",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1141",
+   "source": "a54 c1141.png",
+   "found": "To the end of Sermon LXXVI (1142B). As ours."
+  }
+ ]
+}

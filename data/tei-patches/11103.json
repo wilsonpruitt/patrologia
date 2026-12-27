@@ -826,6 +826,27 @@
    "find": "ut\napparea nunc vultui",
    "replace": "ut\nappareat nunc vultui",
    "why": "S167: g79 (and a54 at 1110C); a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1124D",
+   "find": "cum prole\nvirtutum; ac",
+   "replace": "cum prole\nvirtutum, ac",
+   "why": "S168: g79 clean, a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1137C",
+   "find": "quasi\nhos herbam",
+   "replace": "quasi\nbos herbam",
+   "why": "S168: g79 clean, a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1139C",
+   "find": "adduxit me Baluc rex",
+   "replace": "adduxit me Balac rex",
+   "why": "S168: g79 clean, a54 worn"
   }
  ]
 }

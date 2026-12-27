@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S169, 11103, chunks 0093-0099. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, pages opened at the doubtful places.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (pages c1143, c1147, c1149, c1153, c1155, c1157)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1142C",
+   "to": "1142D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1141",
+   "source": "a54 c1141.png",
+   "found": "Right column from the head of Sermon LXXVII. As ours. 1142C 'filii Sephor', 'faciet:', 'clamor'."
+  },
+  {
+   "from": "1143",
+   "to": "1144",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1143",
+   "source": "a54 c1143.png",
+   "found": "As ours. 1143A 'separant' (g79 the same)."
+  },
+  {
+   "from": "1145",
+   "to": "1146",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1145",
+   "source": "a54 c1145.png",
+   "found": "As ours. Head LXXVIII."
+  },
+  {
+   "from": "1147",
+   "to": "1148",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1147",
+   "source": "a54 c1147.png",
+   "found": "As ours. 1147A 'tentationum', 1147D 'aerolas', 1148C 'dixi' (g79 the same); 1147C 'areclis', worn o (g79 'areolis')."
+  },
+  {
+   "from": "1149",
+   "to": "1150",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1149",
+   "source": "a54 c1149.png",
+   "found": "As ours. Head LXXIX without a stop. 1149D 'tran.-|cuntes', worn; 1150A 'Ipso', 1150B 'eadem gratiam', '(Joan, I)'."
+  },
+  {
+   "from": "1151",
+   "to": "1152",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1151",
+   "source": "a54 c1151.png",
+   "found": "As ours. 1151A 'quadraginta quatuor millia', 1152A 'vocent, quia', 1152D 'Israelitico'."
+  },
+  {
+   "from": "1153",
+   "to": "1154",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1153",
+   "source": "a54 c1153.png",
+   "found": "As ours. 1154A 'servire' (g79 the same)."
+  },
+  {
+   "from": "1155",
+   "to": "1156",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1155",
+   "source": "a54 c1155.png",
+   "found": "As ours. 1155D 'Phinces', worn e (g79 'Phinees'), 'juda'; 1156A 'deceptioni'; 1156C 'universis suis'."
+  },
+  {
+   "from": "1157",
+   "to": "1158",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1157",
+   "source": "a54 c1157.png",
+   "found": "As ours. 1157B 'fortitudo. principium', 1158B 'praedicens', 'continentes conjugatos' (g79 the same)."
+  },
+  {
+   "from": "1159",
+   "to": "1160A",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1159",
+   "source": "a54 c1159.png",
+   "found": "Left column, and the right to the end of Sermon LXXXI. As ours. 1160A 'venimus', a speck over the comma of 'incedamus,'."
+  }
+ ]
+}
