@@ -183,3 +183,16 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | συμβουλία, βουλή | counsel | |
 | νοητός (demons, Jerusalem) | unseen | as at homily 54 |
 | πνευματικοὶ Πατέρες · γέροντες | spiritual Fathers · old men | |
+## Added from S10
+| Greek | English | why |
+|---|---|---|
+| ὀλιγοψυχία, ὀλιγόψυχος, ὀλιγοψυχέω | littleness of soul, of little soul | glossary; carried through all the verses of 85; T note |
+| διψυχία, δίψυχος, διψυχέω · διστάζω | double-mindedness, double-minded · to doubt | |
+| κόπος, κοπιάω · μόχθος | toil, to toil · labour | also inside quotations |
+| σπουδή, σπουδαῖος, σπουδάζω | zeal, zealous, be zealous; "haste" in the Exodus | T note in 87 |
+| ῥᾳθυμία, ῥᾳθυμέω · ἀμελέω | slackness, be slack · be careless | |
+| διακονία, διακονέω, διάκονος, διακονιστής | service, to serve, servant, he who serves | one family in 88, also inside quotations; T note. σύναξις is "service (in church)" |
+| ἀκτημοσύνη, ἀκτήμων | owning nothing, he who owns nothing | S5's rendering; the glossary also has S2's "without possessions" |
+| συμπάσχω, συμπαθής · συμπαθέω | to suffer with (others) · feel with | |
+| περισπασμός (Ecclesiastes) | distraction | glossary |
+| ἀκτημοσύνη (settled) | owning nothing; adjective ἀκτήμων "without possessions" | S2 and S5 differed |
