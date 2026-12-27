@@ -14,3 +14,6 @@
 - ⚑ **DAMAGED LINE ENDS, missed by both setups:** on right-hand (even) pages the Greek runs into the binding curve. Last word of the line not a known form: 27% on even pages, 10% on odd, 7% inside lines. 40 pages are bad (worst 776, 816, 890, 908, 912, 916). So 1.7% is the rate INSIDE the lines only.
 - **Second copy fetched:** `raw/pg-alt/089--patrologicursus105migngoog.pdf`; running heads read on every page: `ALT-PAGES.tsv` (lacks our 908-909; four leaves doubled). Clearer than ours on the 4 worst pages compared, nearly clean on 864. Kraken (local, free) on its 107 even pages -> `raw/kraken/antiochus-alt/` (p-NNNN = page of the SECOND copy), started after the Jansen job.
 - Price: `PRICE.md`.
+- **GO: Wilson 2026-12-27 ("yes"): Opus, PILOT ONLY** (ap-001 to 003, about .35M), then stop with a corrected price. Card `CARD.md`. **Stint S1 RUNNING.**
+- **S1 DONE** (.30M; `REPORT-S1.md`): 216 notes, 254 OCR rows, no line end unread. Prologue and homily 1 read beside the Greek by the coordinator: no error of sense. The second copy did not help on pdf 720-734 (S1: it looks like the same photographs); it IS clearer on 864. Use it page by page; the Kraken run (going) will show where. The 21 corrected locators rest on memory: machine check owed.
+- Spent .86M (preparation .56, pilot .30). **STOPPED for Wilson: corrected price in `PRICE.md` (6.3M more, stop 8M).**

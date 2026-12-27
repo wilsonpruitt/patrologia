@@ -1,0 +1,56 @@
+# GLOSSARY: Antiochus, *Pandect* (started by S1; each stint adds, nobody changes a settled line without saying so in the report)
+Style anchor: `ap-001.en.md` to `ap-003.en.md`. Card vocabulary (CARD.md, section 2) is not repeated here.
+## Formulas that bring in a quotation (one English each, always)
+| Greek | English |
+|---|---|
+| Καὶ πάλιν | And again |
+| Καὶ αὖθις | And once more (kept apart from πάλιν) |
+| Καὶ, Καί· | And, (nothing supplied) |
+| Καὶ τὸ, Καὶ τό· | And this, |
+| Καὶ ἐπάγει | And he adds |
+| Καὶ ἐπιφέρει | And he goes on |
+| Καὶ ἀλλαχοῦ | And elsewhere |
+| Καὶ μετ᾽ ὀλίγον | And a little after |
+| Ὁμοίως καὶ, Ὡσαύτως καὶ | Likewise; In the same way |
+| φησί(ν), no subject | it says (Scripture) / he says (a person) |
+| Ὁ δὲ + name, Καὶ ὁ + name | And + name (never "But" for a mere next witness) |
+| Καὶ ἕτερος, ἄλλος φησίν | And another says |
+| ὁ τοῦ Σειράχ | the son of Sirach |
+| ὁ Παροιμιαστής · ὁ Ψαλμῳδός · ὁ Ἀπόστολος | the author of Proverbs · the Psalmist · the Apostle (capital when it stands alone; "the apostle Paul") |
+A dash (—) of Migne between two quotations is not printed in the English; the second quotation simply follows.
+## Headings and doxologies
+- `N. ON FAITH`: from Περὶ ...; ΛΟΓΟΣ Βʹ becomes the number. Where the plate prints A or another band letter at the heading, it stands before the number: `[1444] [b: A] 4. ON GLUTTONY`.
+- Αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας. Ἀμήν = "To him be the glory unto the ages. Amen." · ... τῶν αἰώνων = "unto the ages of ages" · ἡ δόξα καὶ τὸ κράτος = "the glory and the might" · ᾧ ἡ δόξα = "to whom be the glory". The doxology stays in the last paragraph.
+## Terms
+| Greek | English | why |
+|---|---|---|
+| ἐγκράτεια, ὁ ἐγκρατής | self-control, the self-controlled man | card |
+| ἄσκησις, ἀσκητής | asceticism, ascetic | |
+| νηστεία, νηστευτής | fasting (the practice), a fast (one), the faster | |
+| μέθη · οἰνοφλυγία | drunkenness · being drunk with wine, hard drinking | two words in the Greek |
+| ἀδηφαγία · γαστριμαργία | overeating · gluttony | |
+| τρυφή · σπατάλη · χλιδή · ἡδυπάθεια | luxury · wantonness · soft living · soft living | τροφή/τρυφή: "feeding, not feasting" |
+| ἡδονή · ἐπιθυμία · τὸ ἐπιθυμητικόν | pleasure · desire · the desiring part of the soul | |
+| ἡγεμονικόν | the mind that governs | T note at first place |
+| νοῦς · διάνοια | mind · mind | |
+| δυσωδία | ill odour | |
+| μνεῖαι τῶν ἁγίων | commemorations of the saints | |
+| παῤῥησία | confidence (before God); right to speak openly | |
+| οἰκονομία | dispensation | as in Hesychius |
+| Δεσπότης · Κύριος | Master · Lord | |
+| θεαρχία, θεαρχικός | thearchy, thearchic | loan word of Dionysius; T note at the first place |
+| ὑπερούσιος, ὑπέρθεος ... | above being; "the More than God" in the list of names | |
+| ἡνωμένα · διακεκριμένα | united · distinguished | |
+| χρήσεις καὶ μαρτυρίαι | passages and testimonies | |
+| οἱ ἐντυγχάνοντες | those who read | |
+| θεοφόρος, χριστοφόρος | God-bearer, Christ-bearer | |
+| κοσμόφρων | worldly-minded | |
+| παιδεία, πεπαιδευμένος (at table) | good breeding, well-bred | Sirach |
+| Σουμανῖτις | Shunammite | he explains it as "heavenly" |
+| σίκερα, μέθυσμα | strong drink | |
+| Books of Kings | notes: 3 Kgdms (1 Kgs) | |
+## Notes: fixed wording
+- Agrees with Migne: `S. Heb 11:6.` · not in Migne: `S. Sir 40:12. Not marked by Migne.` · wrong in Migne: `S. ... Migne prints ...` · number by another system: `Migne prints Eccli. 31:30, by the Latin numbering` / `by the older numbering` · one of several given: `Migne gives verse 4 only.`
+- Psalms: `S. Ps 38:4 (LXX).` Sirach and Kingdoms by the Greek Bible.
+- Variants: `Migne: var. a, ναός, "temple".` with his letter (a* for his a with a point or prime); remarks: `Migne: "..."`, translated.
+- S and T may share one note: S first. Text corrected against Migne's print: T note giving what he prints and what is followed.

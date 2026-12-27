@@ -18,3 +18,16 @@ The pilot re-prices the rest before stint 2. Pulls down: cleaner Greek than P1 (
 4. Page numbers of Ducaeus's edition (bold in the Latin): left out of the text.
 5. Heretic names in 130: usual English forms, list in the glossary before ap-044.
 6. Badge "New". The Prologue belongs to this work, not to the live letter.
+
+## Corrected after the pilot (2026-12-27)
+Pilot S1: .30M for 5,074 Greek words (59K per 1,000, with card, glossary and style set-up in it). Left: 42 chunks, about 73.2K words.
+| step | M tokens |
+|---|---|
+| 14 stints of 3 chunks at about .25 (scaffolds cleaned, crops made ready by script) | 3.5 |
+| blind read of all | 1.7 |
+| fixes | .3 |
+| build, notes, indexes (locators are already in the translators' notes) | .4 |
+| coordinator, introduction | .4 |
+| **Still to spend** | **6.3 (5.8-7); STOP 8** |
+Preparation .56 and pilot .30 are on top.
+Changes for the stints: ghost lines, Latin headings and foot lines stripped from the scaffolds; Latin in a file apart; crops made beforehand; OCR rows only for differences of sense or word; second copy only where our own line end cannot be read; stints read CARD, GLOSSARY, ap-003.en.md. Scripture places checked by machine against the Septuagint and New Testament on disk (Textus) before the blind read.
