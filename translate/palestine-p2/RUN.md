@@ -36,3 +36,4 @@
 - **S9 DONE** (ap-025 to 027; 169 notes). 844.47 read whole in the second copy (ἔδωκε). Col. 1680 "Jerusalem is outside us" (ἐκτός): coordinator: as printed, with the note. 4 Maccabees added to places.py. **S12 RUNNING** (with S10, S11).
 - **S10 DONE** (ap-028 to 030; 211 notes). Hos 6:6 (col. 1716): "not" supplied from the prophet and the second half of the sentence, with a note: coordinator keeps it. ⭐ Introduction: 84 (1689-1692) the Sinai recluse, dead less than three years; 90 (1709) the famine of the word "fulfilled in our own times". **S13 RUNNING** (with S11, S12).
 - **S11 DONE** (ap-031 to 033; 208 notes). φιλοπλούσιος for φιλοπλήσιος twice (1648, 1732): both corrected with a note. 1720 σχήματα kept. **S14 RUNNING** (with S12, S13); S15 is the last.
+- **S13 DONE** (ap-037 to 039; 199 notes). 894.41 "not" (crushed word in both copies) kept: οὐδέ follows. 903.38: no negative in print, translated so. **S15, the last, RUNNING** (with S12, S14).

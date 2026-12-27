@@ -212,3 +212,15 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | πνευματοφόρος | Spirit-bearer | |
 | παραβάλλω (guests) | to come to visit | |
 | θεολογία (of talk) | speaking of God | "the word of God" where it means Scripture |
+## Added from S13
+| Greek | English | why |
+|---|---|---|
+| ἡγούμενος | superior | as in our Dorotheus and Moschus; "leader", "he who leads" in Sir 32, Luke 22, Heb 13; T note at 111 |
+| καθηγητής | guide | Matt 23:10, close to ἡγούμενος |
+| ἀποταγή, ἀποτάσσομαι | renunciation, renounce | he plays on συντάσσομαι; T note |
+| θέλημα, θελήματα (one's own) | will, wills | T note in 113 |
+| τὸ ἀψήφιστον | (to hold) that one is of no account | glossary |
+| ἀδικέω, ἀδικέομαι | do wrong, wrong; be wronged | also inside quotations in 116 |
+| εὐχαριστία, εὐχαριστέω, ἀχάριστος | thanksgiving, give thanks, ungrateful | 117 plays on χάρις; T note |
+| ἐξομολογέομαι (Psalms, Matt 11) | give thanks | in 117 |
+| σωφροσύνη (among the four virtues) | soundness of mind | glossary allows it |
