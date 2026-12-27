@@ -30,3 +30,4 @@
 - Spent since the go: 1.37M (S2-S5). Average .34 a stint: phase now seen at about 7.6M of 8M. If the forecast passes 8M, ask Wilson BEFORE the blind read.
 - **S7 DONE** (.42M; ap-019 to 021; 199 notes). ⭐ Introduction: 1625-1628 (hom. 66, dedicated to Eustathius by name) = his own account of how and why the book was made; 1636 (hom. 69) Jer 51:51 "the things that have now befallen us". **S9 RUNNING** (with S6, S8).
 - Spent since the go: 1.79M for 5 stints, average .36: phase now seen at 7.8M of 8M. DECISION FOR WILSON when the stints are done, before the blind read.
+- **S6 DONE** (.39M; ap-016 to 018; 231 notes). 808.26 "not" confirmed by the sentence itself ("do not try to settle ... but by endurance"). **S10 RUNNING** (with S8, S9). Spent since the go 2.18M for 6 stints (.364 each): phase seen at 7.9M.

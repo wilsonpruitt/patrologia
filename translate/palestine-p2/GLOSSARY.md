@@ -136,3 +136,23 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | αἰσχύνη · αἰδώς, αἰδέομαι | shame · reverence, stand in reverence | |
 | ὀξυχολία | quickness of temper | |
 | παραθήκη · ἀποστερητής | deposit · defrauder | |
+## Added from S6
+| Greek | English | why |
+|---|---|---|
+| ἐξουθενέω, ἐξουδενόω | to set at nought | |
+| εὐτελίζω | to hold cheap | |
+| καταγελάω · μυκτηρίζω | to laugh to scorn · to sneer at | |
+| κατακρίνω · κρίνω · καταδικάζω | to condemn · to judge · to pass sentence | |
+| σκάνδαλον · πρόσκομμα · σκανδαλίζω | scandal · stumbling, stumbling-block · to make stumble; heading "giving scandal" | |
+| ὀνειδίζω, ὀνειδισμός | to reproach, reproach | |
+| ἐξιλεοῦμαι (τὸν Θεόν) | to propitiate; "make gracious to him" by repentance | |
+| μνησικακέω, μνησίκακος | to remember wrongs, who remembers wrongs | fits the card |
+| ἐχθραίνω, ἔχθρα | to be at enmity, enmity | |
+| ἐριστής, ἐρίζω, ἐρισμός · ἔρις · ἐριθεία · φιλονεικία | contentious, to contend, contention · strife · rivalry · rivalry | |
+| ὁμόφυλος, ὁμογενής, ὁμόπιστος | of the same stock, of one race, of the same faith | |
+| νοητοὶ ἐχθροί · αἰσθητοί | unseen enemies · seen | T note at 54 |
+| ἀνείδεος (ἀνίδεος) | ill-favoured | 47 and 55 |
+| παῤῥησιάζομαι | to say with confidence | |
+| μονολόγιστος ἐλπίς | hope that has one single thought | T note at 56 |
+| θεολογία, of Scripture | the word of God | T note at 52 |
+| ὁ Ὑμνῳδός | the singer of hymns | |
