@@ -42,3 +42,6 @@
 - **S15 DONE** (ap-043 to 045; 225 notes). Only S14 left.
 - **S14 DONE** (.43M). **ALL 45 CHUNKS TRANSLATED 2026-12-27.** `integrity.py`: 130 homilies in order, every column present, notes in sequence. Spent since the go **5.42M** (14 stints, .387 each); with preparation and pilot 6.28M.
 - Left as priced: blind read 1.7, fixes .3, build .4, coordinator and introduction .4 = 2.8 -> 8.2M, over the stop of 8M. **STOPPED: Wilson asked to raise the stop to 9M before the blind read.**
+- **GO: Wilson 2026-12-27 ("Yes"): stop raised to 9M; blind read, fixes, local build.**
+- Greek corrected: `IMAGE-CHECK.tsv` (all OCR tables, bundled rows split) -> `kt-apply.py` -> `afterapply.py` (15 readings over a line break; run it after every kt-apply) -> `checked/`. Uncertain readings ('?', 25) are applied and carry "[UNCERTAIN on the plate]".
+- Blind copies in `blind/`, brief `BLIND.md`. Nine Opus readers of five chunks: B1 001-005 · B2 006-010 · B3 011-015 · B4 016-020 · B5 021-025 · B6 026-030 · B7 031-035 · B8 036-040 · B9 041-045. **B1, B2, B3 RUNNING.**
