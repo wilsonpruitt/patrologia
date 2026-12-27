@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S155, 11103, chunks 0008-0013. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at doubtful places.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 0919C-D, 0920B-D, 0922D, 0923A, 0930C-D, 0932C, 0933A, 0934A, 0934C-D)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0918B",
+   "to": "0918D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0917",
+   "source": "a54 c0917.png",
+   "found": "From the head of Sermon IX (0918B). 'n festivitate' lacks its I; 0918D 'murenula' (ours 'muronula', filed by reader A)."
+  },
+  {
+   "from": "0919",
+   "to": "0920",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0919",
+   "source": "a54 c0919.png",
+   "found": "As ours. 0919D 'examinata' and 0919B 'est. Gloria' are the print's; g79 also 'examinata'."
+  },
+  {
+   "from": "0921",
+   "to": "0922",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0921",
+   "source": "a54 c0921.png",
+   "found": "As ours."
+  },
+  {
+   "from": "0923",
+   "to": "0924",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0923",
+   "source": "a54 c0923.png",
+   "found": "0923A 'infirmum : per' (colon out of place), 0923C 'consilinm', 0924A 'raesens' with a gap, the print's."
+  },
+  {
+   "from": "0925",
+   "to": "0926",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0925",
+   "source": "a54 c0925.png",
+   "found": "0925B 'niqui' with a gap; 0926C no stop after 'reclusi'; the print's."
+  },
+  {
+   "from": "0927",
+   "to": "0928",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0927",
+   "source": "a54 c0927.png",
+   "found": "As ours; the two verses 0927B stand apart from the prose."
+  },
+  {
+   "from": "0929",
+   "to": "0930",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0929",
+   "source": "a54 c0929.png",
+   "found": "As ours. 0929C double parenthesis, 0930A 'bona actionem', 0930D 'quae per occulta', 'ruvisti', the print's; g79 'quae per occulta', 'rupisti'."
+  },
+  {
+   "from": "0931",
+   "to": "0932",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0931",
+   "source": "a54 c0931.png",
+   "found": "As ours. 0932C 'Myrrha laboris, satisfactionis' in both."
+  },
+  {
+   "from": "0933",
+   "to": "0934D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0933",
+   "source": "a54 c0933.png",
+   "found": "As ours. 0933A 'di-dignetur', 0934A 'carnaiis', 0934C no stop after 'eorum', 0934D 'venit et regnat' (g79 too), the print's."
+  }
+ ]
+}

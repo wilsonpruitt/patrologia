@@ -17,3 +17,7 @@ I read sermon II and half of V against the Latin: right, and it can be said alou
 3. 0908D marker stays. 0908A-B, 0913C, 0917B "[cloves]", 0911A: as it did, YES. 0908B crux only.
 4. Quoted Scripture: the wording of the live Victorines where the verse is there.
 5. S155: *qui venit et regnat* at the close of XVIII: look at the plate.
+
+## After S155, coordinator's rulings
+I read sermon XV whole and every marker against the Latin: right, no negative lost. Its tables bind. All four `[cj:]` stay; 0920D *sed et justum* now has one too (a lost *non*). 0923B crux only. *infula* "chasuble", "this is every man", "neck chain", "be in travail": YES. *hagia* (the plow beam): as it did.
+**For the end (coordinator):** 0927B, the first of two verse lines runs into the prose in our file; both prints set it apart. Break Latin and English 0011 there by hand after the last chunking.
