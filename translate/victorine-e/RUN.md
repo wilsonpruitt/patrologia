@@ -1,0 +1,7 @@
+# RUN: *Sermones centum* (11103, PL 177.901-1210)
+**GO: Wilson 2026-12-27 ("keep going", to the question): Opus, Sonnet for setup, about 13M tokens, STOP LINE 15M.** Nothing deployed or pushed without asking; the introduction is shown in full first. Stints from S154. At most 3 agents at once.
+- Badge: some of the sermons are in English (Victorine Texts in Translation 8, 2018; seen only in a search summary: nos. 5, 81, 89, 100 named): "New", never "First".
+- Attribution to be tested by the setup: which sermons can be the tenth book promised by the *Book of Selections*. Do not claim "his whole plan" before that.
+
+## Log and spending (agents, M tokens)
+- Test chunking OK: 120 chunks, 127.6K words. a54 reaches the end. **SETUP RUNNING** (Sonnet).
