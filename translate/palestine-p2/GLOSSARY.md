@@ -237,3 +237,12 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | ὀξυχολία | quickness of temper | as in S7 |
 | τὸ αἰσθητὸν φῶς, τὸ νοητόν | light of the senses, light of the mind | here not "seen / unseen" |
 | εὐλαβέομαι (elders) | to reverence | |
+## Added from S15
+| Greek | English | why |
+|---|---|---|
+| ἐξομολόγησις (title) | confession | glossary; "Exomologesis" in the file title and note 1 |
+| κόπασον (to God) | be still | twice in the prayer |
+| ἐντρέπομαι | be put to shame, be shamed into | prayer |
+| κληρονομία | inheritance | the people and the land |
+| ὑποδοχή, ἐμφάνεια (of Christ) | his being received, his appearing | 128 |
+| θεολογία | the word of God | glossary, kept in 128; T note |
