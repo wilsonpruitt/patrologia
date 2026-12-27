@@ -1104,3 +1104,39 @@ It binds *Miscellanea* III-VII (11093), which work many of these pieces over. **
 | *confabulatio, colloquium mulieris* | talk, conversation with a woman | never "of" |
 | *occulte, latenter* | secretly, covertly | not "hiddenly" |
 | *aequanimiter* | with an even mind | |
+
+## R20. Settled by harmonise of E, 2026-12-27 (11103 Richard, *Sermones centum*). New or changed rows only; § R20 over § R19
+Sermons, to be said aloud. Detail: the tables at the head of `src/english/11103/cruces-S154.md` to `-S172.md`.
+
+**H1. Heads, address, closes; the church, the city, the body, beasts, sacrifices, spices, vestments**
+
+| Latin | English | limits |
+|---|---|---|
+| *habet A per B*, of a building, a ship, a bride | it has A through B | every time; never "in", "by" |
+| *A est B · significat, designat* ... in the summing up | the same English for each thing as in the body | where he himself changes the meaning, as he has it, and a crux |
+| *singuli lapides sunt singuli fideles* | each of the stones, each of the faithful | never "single" |
+| *In Nativitate, Assumptione, Purificatione, Annuntiatione, Dedicatione, Epiphania, Ascensione, Circumcisione, Conceptione* in a head | On the Nativity, Assumption, Purification, Annunciation, Dedication, Epiphany, Ascension, Circumcision, Conception | *In natali Domini* On the birthday of the Lord; *In Quadragesima* In Lent; *In Septuagesima* On Septuagesima; *in synodo* at a synod |
+| *festum, festivitas · solemnitas, solemnia* | feast · solemnity, solemnities | *beata Maria* blessed Mary; "Saint" with a capital before a name, in heads too |
+| *fratres charissimi · dilectissimi · charissimi* | dearest brothers · most cherished · dearest ones | *vestra dilectio, fraternitas* your dilection, your brotherhood |
+| *qui vivit et regnat per omnia saecula saeculorum · qui vivit et regnat Deus* | who lives and reigns through all ages of ages · who lives and reigns, God | I-XXVII; *praestante Domino* our Lord ... granting it |
+| *Quod nobis praestare dignetur Jesus Christus Dominus noster, qui est Deus benedictus in saecula* | Which may Jesus Christ our Lord deign to grant us, who is God blessed for ages | XXVIII-C; its variants: `cruces-S157.md`, table 2; *etc.* never filled up |
+| *Domine* in a verse or prayer | Lord | § R19; never "O Lord" |
+| *velle* of what men wish | wish | § R18; but 2 Tim. 3:12 "all who will to live piously in Christ" (so the live works) |
+| *adjungere* of speech | add | over § R16; "adjoins, saying" is not heard rightly. *subjungere* subjoin |
+| *contemptor* | contemner | *despicere* despise |
+| *suffragium · largitas · presbyter* | support · bounty · priest | "suffrage", "open-handedness", "presbyter" are out |
+| *sanctuarium, sacrarium · chorus · navis · atrium · signa · cerei* | sanctuary · choir · nave · court · bells · candles | *navis* ship in IV |
+| *fundamentum · caementum · paries · murus · tectum · turris · dealbatura · vitrea fenestra* | foundation · mortar · wall (of a house) · wall (of a city) · roof · tower · whitewash · window of glass | *foramina* openings |
+| *intus, foris* | inside, outside of a building; inwardly, outwardly of the heart | never "within, without" where it can be heard as a lack |
+| *platea* | street | "broad street" in LXXXIV and § R15 |
+| *porta · clivus · gradus · scala · ascensio* | gate · slope · step · ladder · ascent | *gradus* of a stair that is climbed |
+| *custos, custodia · specula · speculator · arx* | guard, guard · watchtower · watchman · stronghold | |
+| *collum · humeri · dorsum · pectus · mamillae · venter · crura* | neck · shoulders · back · chest · breasts · belly · legs | as members that signify (XXI); "breast" of the seat of feeling and of a jewel; *renes, lumbi* loins |
+| *holocaustum · sacrificium · oblatio · hostia · victimae · pacifica* | burnt offering · sacrifice · oblation · victim · sacrificial beasts · peace offerings | *pro peccato, pro delicto* for sin, for offense |
+| *taurus · vitula · vitulus · vacca · bos* | bull · heifer · calf · cow · ox | *hircus, capra, haedus* he-goat, she-goat, kid · *aries* ram |
+| *turtur · columba · passer · struthio · onocrotalus · ericius · simia · dammula* | turtledove · dove · sparrow · ostrich · pelican · hedgehog · ape · doe | *Sirenae, lamia* Sirens, lamia |
+| *pennae* of the bee · of Scripture | wings · pinions | § R12 |
+| *simila · thus · thymiama · myrrha · calamus* | fine flour · frankincense · incense · myrrh · reed | the ten myrrhs: grief, fear, compunction, confession, satisfaction, exercise, labor, subjection, compassion, passion (XVII, XXXVI, XCVI) |
+| *cyperus · nardus · crocus · fistula · cinnamomum · balsamum · galbanus · gutta · ungula* | cyperus · spikenard · saffron · cassia · cinnamon · balsam · galbanum · stacte · onycha | *aroma* spice |
+| *infula, casula · amictus, superhumerale · alba · zona · stola · manipula* | chasuble · amice, superhumeral · alb · girdle · stole · maniple | *stola prima* first robe; *vestis* garment, *vestimentum* vestment |
+| *murenula · peplum · inaures · cortina* | neck chain · veil · earrings · hanging | *cortina* of the tabernacle: curtain |

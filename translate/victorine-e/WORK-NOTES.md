@@ -74,3 +74,6 @@ I read all four markers and 1149A-B against the Latin: right. All stay. *nemoros
 
 ## After S170, coordinator's rulings
 I read all six markers against the Latin. 1168A, 1170D, 1172A, 1172D stay; 1168D OUT (construes, no witness); 1170B OUT, the reading of g79 taken into the Latin. *platea* "broad street" in LXXXIV only: YES. *Assur* "Asshur" everywhere of the figure (harmoniser: S165 too). Table 2 (Judith) binds S171. Verses 1164D-1165A: to the list for the end.
+
+## After H1, coordinator's rulings
+*adjungere* of speech "add" in this work: YES. "Saint" with a capital in the three heads LXXII-LXXIV: YES. H2, H3: H1's list in `reports/HARMONISE-H1.md` is yours to carry out.

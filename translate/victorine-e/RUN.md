@@ -26,3 +26,4 @@
 - **S168 DONE** (.44M; 0086-0092; 3 `[cj:]`; 3 patches applied). For the About: LXXII (1129B-1130D), the abbot and the eggs. **Hugh's definition of contemplation, the one Richard quotes (`ATTRIBUTION.md` § 13).** **S169, S170, S171 RUNNING.** Spending 8.10M.
 - **S169 DONE** (.61M; 0093-0099; 3 `[cj:]`, 1 `[var:]`; 3 patches applied, one locator). **S170, S171, S172 (the last) RUNNING.** Spending 8.71M. Forecast 8.71 + 1.55 + harmonise 1.4 + blind 1.15 = 12.8M, and the coordinator about 1M: 13.8M, inside 15M.
 - **S170 DONE** (.54M; 0100-0104; 4 `[cj:]` stand; 3 patches applied). **LXXXV has Richard's own exposition of the Apocalypse, found in no third text (`ATTRIBUTION.md` § 14).** **S171, S172 RUNNING.** Spending 9.25M.
+- **HARMONISE H1 DONE** (0000-0041; `reports/HARMONISE-H1.md`, `cruces-H1.md`, GLOSSARY § R20): a dozen sentences mended, no negative lost, 19 markers stand. **H2, S171, S172 RUNNING; blind read A next.**

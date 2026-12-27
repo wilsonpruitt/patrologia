@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S171, 11103, chunks 0105-0111. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened at the doubtful places only.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (places on c1175-c1189)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1175B",
+   "to": "1176D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1175",
+   "source": "a54 c1175.png",
+   "found": "As ours. 1175D 'crudelitatis', 1176A 'sanctam Ecclesiam calceatur', 1176D 'eum compungunt' (g79 the same, by eye)."
+  },
+  {
+   "from": "1177A",
+   "to": "1178D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1177",
+   "source": "a54 c1177.png",
+   "found": "As ours but one word: 1177D the print is 'Octaviani' (last letters broken), ours 'Octaviam'. 1177A 'docuit', 'accessibilem' (g79 the same). 'eece', 'mirera' as patched."
+  },
+  {
+   "from": "1179A",
+   "to": "1180D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1179",
+   "source": "a54 c1179.png",
+   "found": "As ours but one word: 1180D the print is 'fugiens' (f worn), ours 'lugiens'. 1180B 'aliquando', 'exsultatione'; 1180C 'gravis et manifesta, negotium' (g79 the same)."
+  },
+  {
+   "from": "1181A",
+   "to": "1182D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1181",
+   "source": "a54 c1181.png",
+   "found": "As ours. 1181C 'otio' (g79 the same); 1181D 'captivitatis', 1182C 'laborem'."
+  },
+  {
+   "from": "1183A",
+   "to": "1184D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1183",
+   "source": "a54 c1183.png",
+   "found": "As ours but one letter: 1184B the print is 'confirmandas', ours 'confirmandus'. 1184A 'descriptionem', 1184C 'decoris', 1184D 'superbia' (g79 the same)."
+  },
+  {
+   "from": "1185A",
+   "to": "1186D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1185",
+   "source": "a54 c1185.png",
+   "found": "As ours. 1185B 'magnam' (g79 'magnum'); 1186C 'satagit' (g79 the same)."
+  },
+  {
+   "from": "1187A",
+   "to": "1188D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1187",
+   "source": "a54 c1187.png",
+   "found": "As ours. 1188A 'erigunt' (g79 the same)."
+  },
+  {
+   "from": "1189A",
+   "to": "1190D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1189",
+   "source": "a54 c1189.png",
+   "found": "As ours. 1189A 'lapidem' (g79 'lapidum'), 1189C 'suspiciat' (g79 'suscipiat'), 1189D 'inquiete' in one word (g79 the same)."
+  },
+  {
+   "from": "1191A",
+   "to": "1191A",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1191",
+   "source": "a54 c1191.png",
+   "found": "Left column to the end of Sermon XCIII. As ours."
+  }
+ ]
+}

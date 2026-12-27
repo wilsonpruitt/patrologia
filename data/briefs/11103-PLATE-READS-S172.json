@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S172, 11103, chunks 0112-0119. a54 = 1854, the control, every line against our Latin by eye, corner numbers seen; g79 = 1879, opened in part of a column at the doubtful places only.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (parts of c1193, c1195, c1197, c1201, c1203, c1205, c1207)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1191B",
+   "to": "1192",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1191",
+   "source": "a54 c1191.png",
+   "found": "Left column from the head of Sermon XCIV, right column whole. As ours. 'copiosor'."
+  },
+  {
+   "from": "1193",
+   "to": "1194",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1193",
+   "source": "a54 c1193.png",
+   "found": "As ours. 1193D 'meritricis', locator '(I Cor. II)'; 1194A 'scilicet recedens', 'at caeteris' (g79 the same)."
+  },
+  {
+   "from": "1195",
+   "to": "1196",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1195",
+   "source": "a54 c1195.png",
+   "found": "As ours. 1195C stop lost after 'purissimo'; 1196C 'ipsae sunt' (g79 the same)."
+  },
+  {
+   "from": "1197",
+   "to": "1198",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1197",
+   "source": "a54 c1197.png",
+   "found": "As ours. 1198C 'emittite' (g79 the same); 1198D 'sanctitatis'."
+  },
+  {
+   "from": "1199",
+   "to": "1200",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1199",
+   "source": "a54 c1199.png",
+   "found": "As ours."
+  },
+  {
+   "from": "1201",
+   "to": "1202",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1201",
+   "source": "a54 c1201.png",
+   "found": "As ours. 1201D 'vitiationem' (g79 the same)."
+  },
+  {
+   "from": "1203",
+   "to": "1204",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1203",
+   "source": "a54 c1203.png",
+   "found": "As ours."
+  },
+  {
+   "from": "1205",
+   "to": "1206",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1205",
+   "source": "a54 c1205.png",
+   "found": "As ours. 1205A 'repient' (g79 'replent')."
+  },
+  {
+   "from": "1207",
+   "to": "1208",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1207",
+   "source": "a54 c1207.png",
+   "found": "As ours. 1208C 'vivificavit' (g79 'vivificabit')."
+  },
+  {
+   "from": "1209",
+   "to": "1210A",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1209",
+   "source": "a54 c1209.png",
+   "found": "To the end of the work, 1210A. As ours."
+  }
+ ]
+}
