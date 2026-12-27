@@ -31,3 +31,4 @@
 - **S171 DONE: ALL ONE HUNDRED SERMONS ARE TRANSLATED** (.57M; 0105-0111; 6 `[cj:]`, 2 `[var:]`; 4 patches applied, about 134 in all). **H2, H3 and BLIND READ A RUNNING.** Spending 10.78M; forecast H2 .5, H3 .5, blind 1.2 = 13.0M, and the coordinator about 1M: inside 15M, nothing more to be added.
 - **HARMONISE H2 DONE** (0042-0078; `reports/HARMONISE-H2.md`, `cruces-H2.md`): a dozen sentences mended, no negative lost, 29 markers stand. **H3, BLIND READ A, BLIND READ B RUNNING; blind read C after H3.**
 - **BLIND READ A DONE** (.43M; 21 findings, no negative lost): 19 TAKEN (12 new `[cj:]`); 0989B, 0995C crux only. **H3, BLIND READ B RUNNING; C next.** Spending 11.7M.
+- **HARMONISE H3 DONE** (0079-0119; `reports/HARMONISE-H3.md`, `cruces-H3.md` with the table of names, `ABOUT-RAW.md`): no negative lost, 26 markers stand. "ordering" 1176A YES; 1186C stays. **BLIND READS B and C RUNNING, the last two.** Spending about 12.2M.
