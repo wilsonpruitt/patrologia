@@ -12,3 +12,4 @@
 - **BUILT LOCALLY 2026-12-27, preflight 13/13; WAITS FOR WILSON** (four introductions, deploy, push). Rides along: the three Victorine corrections; Palestine page with nine flowers. The PG page builder had an old style copy that undid the phone fix for long titles: fixed in `build-work-page-pg.mjs`.
 - Left as it is: Greek band letters 62 of 91 placed (the English has them all); 34 English paragraph breaks have no Greek break (paired by group).
 - Later: the Easter sermon whole, PG 46, 627-652 (Hesychius / Severus / Gregory of Nyssa). The *Pandect* is next in `PALESTINE-QUEUE.md`, own go.
+- **LIVE 2026-12-27** (Wilson: "Approve all"): dpl_9yYzNVayhTDrfj4PzPQ6ckVzxE7Z, live pages compared byte for byte, pushed at e490a3b67. The three Victorine corrections went out with it. **P1 CLOSED.**

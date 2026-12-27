@@ -1,4 +1,4 @@
-> **2026-12-27, Palestine P1** (Lucian 7421, Avitus 7420, Hesychius sermons + Longinus, PG 93): built locally, preflight 13/13, waits for Wilson's yes on introductions, deploy and push. Score: `translate/palestine-p1/RUN.md`, queue `translate/PALESTINE-QUEUE.md`.
+> **2026-12-27, Palestine P1 LIVE and pushed** (Lucian 7421, Avitus 7420, Hesychius sermons + Longinus PG 93; dpl_9yYzNVay…; the three Victorine corrections went with it). NEXT, each its own go: P2 *Pandect* of Antiochus (`translate/PALESTINE-QUEUE.md`); Victorines D2b, D3b (`translate/victorine-e/RUN.md`).
 
 > 📌 **Queued, not started (2026-12-27, Wilson): Ambrose, *Exposition of Psalm 118* (6966)**, derived from our printed English, about 8M, own "which model, and go": `translate/AMBROSE-QUEUE.md`.
 

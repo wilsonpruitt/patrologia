@@ -12,3 +12,7 @@ Live already: Procopius *Rhetorica*, Dorotheus (2), Moschus, Sophronius *Oration
 | later | Hesychius on the Psalms (fragments) 29.9K; Procopius letters (partial English, Conner diss. 2014); Fretellus PL 155 6K; Peter the Deacon *De locis sanctis* PL 173 7.2K; Cyril of Jerusalem and Eusebius (old English exists) | | | | |
 
 Set aside: Epiphanius the Monk, Lives of Mary and Andrew (Cunningham, 2023) · Theodore Abu Qurrah (Lamoreaux) · Samonas of Gaza PG 120 (2.5K: authenticity to be checked first) · Zacharias's letter from captivity (PG 86.2: no scan on disk; an English may exist in a recent Chicago volume).
+
+## State
+- **P1 LIVE 2026-12-27** (1.65M). **NEXT: P2, the *Pandect* of Antiochus, own go** (7-9M rough; do a page count and a priced plan first).
+- New small candidate: the whole Easter sermon whose opening Migne prints as Hesychius III: PG 46, 627-652 (also under Severus of Antioch and Gregory of Nyssa); check for existing English under Severus and Gregory.
