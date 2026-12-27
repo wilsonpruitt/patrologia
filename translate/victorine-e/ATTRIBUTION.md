@@ -140,3 +140,6 @@ Columns: address = words of address (fratres, charissimi, dilectissimi, o homo, 
 | 99 | SERMO XCIX. In festo sancti Augustini. | 695 | 3 | 6 | Q | 0 | 12 | 0 | 0 |
 | 100 | SERMO C. In festo sanctae Crucis. | 838 | 5 | 5 | B | 0 | 0 | 0 | 0 |
 
+
+## 5. What the review of the edition says (coordinator, 2026-12-27)
+R. Javelet, review of J. Châtillon's edition (Vrin, 1958), *Revue des sciences religieuses* 35 (1961) 68-69, read in full on Persée. The part after the first ten books holds a commentary on the historical books of the Old Testament, then **27 sermons**, then commentaries on the Gospels; the 27 are "identiques aux vingt-sept premières pièces de la collection *Sermones centum*". The two manuscripts of the *Sermones centum* have from the *Liber* only the first 27 sermons and nos. 28-30, 88-90. (These six are the sermons whose text stands as chapters in our 90021: § 3.) So the tenth book promised in the prologue = sermons I-XXVII, and our setup saw the same break from the text alone. The review does NOT say who wrote sermons XXVIII-C, gives no date and no grounds for Richard's authorship.
