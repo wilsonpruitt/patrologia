@@ -6,3 +6,5 @@
 ## Log and spending (agents, M tokens)
 - **SETUP L (Lucian, Avitus) and SETUP H (Hesychius) RUNNING** (Sonnet).
 - **SETUP H DONE** (.36M; `hesychius/SETUP.md`): Sermones I-VIII (III an incipit) and the *Martyrium*, 9,161 Greek words, hs-001 to 007; 4.5% of words wrong after the rules; no leaf missing; 106 foot notes. Rulings in `CARD-H.md`: one Opus stint reads the plate and translates; two works. **S-H (Opus) RUNNING, with setup L.** Budget: .36 + S-H .55 + L .15 + Lucian .25 + blind .35 = 1.66M of 2M.
+- **S-H DONE** (.47M): 385 rows (362 machine, 23 Migne), one whole line restored (1548 D), applied to `checked/`. **SETUP L DONE** (.14M): two versions of Lucian side by side, both to be translated; 8 chunks. **S-L (Opus) and blind reader R1 (Hesychius, Opus) RUNNING.** Spent .97M.
+- Build plan H: two kt works (`hesychius-sermones` hs-001-005, `hesychius-longinus` hs-006-007), CONF entries with `xml=None` (no djvu XML, Dionysius precedent: no Latin twin).

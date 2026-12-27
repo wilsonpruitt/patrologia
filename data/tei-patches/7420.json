@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 7420 (PL 41 Appendix, cols 805-818), applied by chunk-work.mjs BEFORE the transform. 2026-12-27 Palestine P1 setup (translate/palestine-p1/lucian/SETUP.md). Plate: raw/scans/pl041 (g04 = sanctiaureliiau04augugoog, pl = PatrologiaLatina). Every word of both TEIs was read at the plate against the print (both copies where one was worn); no letter of the Latin differs. The patches are structural: heads and column marks.",
+    "patches": [
+        {
+            "work": "7420 Avitus, Epistola ad Palchonium (PL 41)",
+            "col": "0805",
+            "find": "<div1>\n        <head>Epistola ad Palchonium</head>",
+            "replace": "<div1>\n<pb n=\"0805\"/>\n        <head>EPISTOLA AVITI AD PALCHONIUM, DE RELIQUIIS SANCTI STEPHANI, ET DE LUCIANI EPISTOLA A SE E GRAECO IN LATINUM VERSA.</head>",
+            "why": "PLATE (g04 p419, pl p407, corners 805/806): the letter begins in col. 805 under the printed title EPISTOLA AVITI AD PALCHONIUM, DE RELIQUIIS SANCTI STEPHANI, ET DE LUCIANI EPISTOLA A SE E GRAECO IN LATINUM VERSA (a). The TEI has the Corpus Corporum title 'Epistola ad Palchonium' and no mark for col. 805 (its first mark is 0806). The foot note key (a) after VERSA is restored from the plate notes (data/plate-notes/7420.tsv). The APPENDIX title page above it is not in the TEI and is not added (RULING 1)."
+        }
+    ]
+}

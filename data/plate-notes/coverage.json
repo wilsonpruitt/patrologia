@@ -2545,6 +2545,32 @@
    "coverage": "full",
    "notes_recovered": 7,
    "notes_placed": 7
+  },
+  {
+   "idno": "7420",
+   "series": "pl",
+   "volume": 41,
+   "tier": 3,
+   "coverage": "full",
+   "columns": "0805-0808: the Appendix title page and Avitus's letter; foot notes on 805 (two numbered, one lettered) and 806 (two numbered, one lettered); none on 807/808 for this letter (the foot of that page belongs to Lucian's two versions)",
+   "method": "2026-12-27 Palestine P1 setup (translate/palestine-p1/lucian/SETUP.md). Corner numbers read first on two scans of PL 41 (g04 = archive.org sanctiaureliiau04augugoog, PDF page = (col+33)/2; pl = archive.org PatrologiaLatina 'Vol. 41', PDF page = (col+9)/2); every column and foot read whole at 300 dpi on g04, the second copy used wherever g04 was worn. The foot notes are keyed per column: raised numbers 1-5 restart on every column and raised letters (a)-(c) run apart from them. Numbered notes and lettered notes that carry only a manuscript or edition reading are layer cn; notes that say something (a quotation, a date, a source, a remark on manuscripts) are layer fn (RULING 4). The keys are absent from our TEI; they are re-inserted by anchor.",
+   "data": "data/plate-notes/7420.tsv",
+   "verified": "2026-12-27",
+   "notes_recovered": 6,
+   "notes_placed": 6
+  },
+  {
+   "idno": "7421",
+   "series": "pl",
+   "volume": 41,
+   "tier": 3,
+   "coverage": "full",
+   "columns": "0807-0816 and the foot of 817 (every column of both versions and the Admonitio, A in 807,809,..815, B in 808,810,..816, the full-width tail of B across 815/816, B 9 on 817); 36 notes",
+   "method": "2026-12-27 Palestine P1 setup (translate/palestine-p1/lucian/SETUP.md). Corner numbers read first on two scans of PL 41 (g04 = archive.org sanctiaureliiau04augugoog, PDF page = (col+33)/2; pl = archive.org PatrologiaLatina 'Vol. 41', PDF page = (col+9)/2); every column and foot read whole at 300 dpi on g04, the second copy used wherever g04 was worn. The foot notes are keyed per column: raised numbers 1-5 restart on every column and raised letters (a)-(c) run apart from them. Numbered notes and lettered notes that carry only a manuscript or edition reading are layer cn; notes that say something (a quotation, a date, a source, a remark on manuscripts) are layer fn (RULING 4). The keys are absent from our TEI; they are re-inserted by anchor.",
+   "data": "data/plate-notes/7421.tsv",
+   "verified": "2026-12-27",
+   "notes_recovered": 36,
+   "notes_placed": 36
   }
  ],
  "fields": {

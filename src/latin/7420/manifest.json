@@ -1,0 +1,52 @@
+{
+  "workIdno": 862,
+  "textIdno": 7420,
+  "title": "Epistola ad Palchonium",
+  "authors": [
+    "Avitus presbyter"
+  ],
+  "series": "pl",
+  "volume": 41,
+  "colFirst": "0805",
+  "colLast": "0808",
+  "sourceWords": 437,
+  "sourceNotes": 0,
+  "sourcePbMarks": 4,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 862,
+      "textIdno": 7420,
+      "work": "Epistola ad Palchonium",
+      "authors": [
+        "Avitus presbyter"
+      ],
+      "series": "pl",
+      "volume": 41,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "0805",
+      "colFirst": "0805",
+      "colLast": "0808",
+      "heads": [],
+      "words": 438,
+      "noteCount": 0,
+      "incipit": "Beatissimo dilectissimoque semper in Domino papae Palchonio, atque"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7420.tsv",
+    "rows": 6,
+    "injected": 6,
+    "byLayer": {
+      "cn": 4,
+      "vl": 0,
+      "fn": 2,
+      "vl-prose": 0
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

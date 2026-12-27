@@ -1,0 +1,47 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 7421 (PL 41 Appendix, cols 805-818), applied by chunk-work.mjs BEFORE the transform. 2026-12-27 Palestine P1 setup (translate/palestine-p1/lucian/SETUP.md). Plate: raw/scans/pl041 (g04 = sanctiaureliiau04augugoog, pl = PatrologiaLatina). Every word of both TEIs was read at the plate against the print (both copies where one was worn); no letter of the Latin differs. The patches are structural: heads and column marks.",
+    "patches": [
+        {
+            "work": "7421 Lucian, Epistola ad omnem ecclesiam (PL 41)",
+            "col": "0807",
+            "find": "<note>\n        <div1>\n          <head>ADMONITIO IN SUBSEQUENTEM EPISTOLAM.</head>",
+            "replace": "<pb n=\"0807\"/>\n        <div1>\n          <head>ADMONITIO IN SUBSEQUENTEM EPISTOLAM.</head>",
+            "why": "PLATE (g04 p420 and pl p408, corners 807/808): the Admonitio is the editor's full-width text on the page 807/808, above Lucian's title. Corpus Corporum wrapped it in a <note> (so the chunker would have turned a 700-word editorial text into a foot-note marker) and gave it no column mark. The <note> wrapper is dropped and the column mark 0807 put at its head; the later 0807 (patch 3) is dropped so 0807 stands once."
+        },
+        {
+            "work": "7421",
+            "col": "0807",
+            "find": "quod nullo jam in exemplari legitur.</p>\n</div1>\n      </note>",
+            "replace": "quod nullo jam in exemplari legitur.</p>\n</div1>",
+            "why": "PLATE: closes the <note> wrapper opened in patch 1. No word changed."
+        },
+        {
+            "work": "7421",
+            "col": "0807",
+            "find": "        <pb n=\"0807\"/>\n        <head>EX EDITIS ULIM. ET LOV. ET RECOGNITA AD PLURES MSS.</head>",
+            "replace": "        <head>EX EDITIS ULIM. ET LOV. ET RECOGNITA AD PLURES MSS.</head>",
+            "why": "PLATE: the Latin of version A begins at the foot of the left column of the page 807/808, but the Admonitio and the title above it stand in col. 807 too (patch 1 puts the mark at the head of the Admonitio). The mark is not repeated. Version B (right column) begins under 0808 as in the TEI."
+        },
+        {
+            "work": "7421",
+            "col": "0816",
+            "find": "quartanis:\n<pb n=\"0815\"/>\nalios febris reliquit",
+            "replace": "quartanis:\nalios febris reliquit",
+            "why": "PLATE (g04 p424, pl p412, corners 815/816): the five last lines of version B (alios febris reliquit ... ubi ejus omnis caro absumpta est) do not stand in col. 815: they are set full width under both columns at the foot of the page 815/816, after version A has ended. They continue B's col. 816. The TEI's second 0815 (the first stands at A, 'et dixit: Vade') would run B back into col. 815 and give two anchors c815. Dropped; B stays in col. 816 until 0817. RULING 3 in SETUP.md."
+        },
+        {
+            "work": "7421",
+            "col": "0815",
+            "find": "anroenitate",
+            "replace": "amoenitate",
+            "why": "PLATE (g04 p424 and pl p412, both copies; version A, left col. 815, line 'ita ut putaremus nos in / amœnitate paradisi'): the print has amœnitate (oe ligature); the TEI has the non-word 'anroenitate' (frequency: 0 in the other 5,274 TEI files). Letters seen enlarged."
+        },
+        {
+            "work": "7421",
+            "col": "0816",
+            "find": "amaenitate",
+            "replace": "amoenitate",
+            "why": "PLATE (g04 p424, version B, right col. 816, italic): the print has amœnitate, the oe ligature, as in version A; the TEI spells it with ae (amaenitate). The rest of the TEI expands œ to oe (coelum, poenas). Letters seen enlarged."
+        }
+    ]
+}

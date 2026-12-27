@@ -1,0 +1,194 @@
+{
+  "workIdno": 863,
+  "textIdno": 7421,
+  "title": "Epistola ad omnem ecclesiam",
+  "authors": [
+    "Lucianus presbyter Caphamargalae"
+  ],
+  "series": "pl",
+  "volume": 41,
+  "colFirst": "0807",
+  "colLast": "0817",
+  "sourceWords": 4877,
+  "sourceNotes": 2,
+  "sourcePbMarks": 11,
+  "chunkCount": 7,
+  "chunks": [
+    {
+      "workIdno": 863,
+      "textIdno": 7421,
+      "work": "Epistola ad omnem ecclesiam",
+      "authors": [
+        "Lucianus presbyter Caphamargalae"
+      ],
+      "series": "pl",
+      "volume": 41,
+      "chunk": 0,
+      "chunkCount": 7,
+      "colContext": "0807",
+      "colFirst": "0807",
+      "colLast": "0807",
+      "heads": [
+        "ADMONITIO IN SUBSEQUENTEM EPISTOLAM."
+      ],
+      "words": 472,
+      "noteCount": 0,
+      "incipit": "Luciani ad omnem Ecclesiam totiusque orbis Christianos Epistolam"
+    },
+    {
+      "workIdno": 863,
+      "textIdno": 7421,
+      "work": "Epistola ad omnem ecclesiam",
+      "authors": [
+        "Lucianus presbyter Caphamargalae"
+      ],
+      "series": "pl",
+      "volume": 41,
+      "chunk": 1,
+      "chunkCount": 7,
+      "colContext": "0807",
+      "colFirst": "0809",
+      "colLast": "0811",
+      "heads": [
+        "EPISTOLA LUCIANI AD OMNEM ECCLESIAM, DE REVELATIONE CORPORIS STEPHANI MARTYRIS PRIMI ET ALIORUM.",
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "words": 1006,
+      "noteCount": 1,
+      "incipit": "## EX EDITIS ULIM. ET LOV. ET RECOGNITA"
+    },
+    {
+      "workIdno": 863,
+      "textIdno": 7421,
+      "work": "Epistola ad omnem ecclesiam",
+      "authors": [
+        "Lucianus presbyter Caphamargalae"
+      ],
+      "series": "pl",
+      "volume": 41,
+      "chunk": 2,
+      "chunkCount": 7,
+      "colContext": "0811",
+      "colFirst": "0813",
+      "colLast": "0815",
+      "heads": [
+        "5.",
+        "6.",
+        "7.",
+        "8."
+      ],
+      "words": 1041,
+      "noteCount": 0,
+      "incipit": "Cumque expergefactus fuissem, gratias egi Deo omnipotenti, et"
+    },
+    {
+      "workIdno": 863,
+      "textIdno": 7421,
+      "work": "Epistola ad omnem ecclesiam",
+      "authors": [
+        "Lucianus presbyter Caphamargalae"
+      ],
+      "series": "pl",
+      "volume": 41,
+      "chunk": 3,
+      "chunkCount": 7,
+      "colContext": "0815",
+      "colFirst": "0815",
+      "colLast": "0815",
+      "heads": [
+        "9."
+      ],
+      "words": 99,
+      "noteCount": 0,
+      "incipit": "Ex his ergo reliquiis transmisi Beatitudini vestrae: quas"
+    },
+    {
+      "workIdno": 863,
+      "textIdno": 7421,
+      "work": "Epistola ad omnem ecclesiam",
+      "authors": [
+        "Lucianus presbyter Caphamargalae"
+      ],
+      "series": "pl",
+      "volume": 41,
+      "chunk": 4,
+      "chunkCount": 7,
+      "colContext": "0815",
+      "colFirst": "0808",
+      "colLast": "0812",
+      "heads": [
+        "EX FLORIACENSI CODICE ET ALIIS MSS.",
+        "1.",
+        "2.",
+        "3."
+      ],
+      "words": 764,
+      "noteCount": 1,
+      "incipit": "LUCIANUS misericordia indigens et omnium hominum minimus, presbyter"
+    },
+    {
+      "workIdno": 863,
+      "textIdno": 7421,
+      "work": "Epistola ad omnem ecclesiam",
+      "authors": [
+        "Lucianus presbyter Caphamargalae"
+      ],
+      "series": "pl",
+      "volume": 41,
+      "chunk": 5,
+      "chunkCount": 7,
+      "colContext": "0812",
+      "colFirst": "0814",
+      "colLast": "0816",
+      "heads": [
+        "4.",
+        "5.",
+        "6."
+      ],
+      "words": 984,
+      "noteCount": 0,
+      "incipit": "Ego vero post hanc visionem surrexi, et prostratus"
+    },
+    {
+      "workIdno": 863,
+      "textIdno": 7421,
+      "work": "Epistola ad omnem ecclesiam",
+      "authors": [
+        "Lucianus presbyter Caphamargalae"
+      ],
+      "series": "pl",
+      "volume": 41,
+      "chunk": 6,
+      "chunkCount": 7,
+      "colContext": "0816",
+      "colFirst": "0817",
+      "colLast": "0817",
+      "heads": [
+        "7.",
+        "8.",
+        "9."
+      ],
+      "words": 521,
+      "noteCount": 0,
+      "incipit": "Eadem vero nocte apparuit ipse domnus Gamaliel cuidam"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7421.tsv",
+    "rows": 36,
+    "injected": 36,
+    "byLayer": {
+      "cn": 29,
+      "vl": 0,
+      "fn": 7,
+      "vl-prose": 0
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}
