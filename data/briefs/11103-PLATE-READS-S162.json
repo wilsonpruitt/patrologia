@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S162, 11103, chunks 0048-0053. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at the places named.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 1032B-D, 1033A, 1037B-D, 1038A)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1024C",
+   "to": "1024",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1023",
+   "source": "a54 c1023.png",
+   "found": "From the head of Sermon XLVI. As ours."
+  },
+  {
+   "from": "1025",
+   "to": "1026",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1025",
+   "source": "a54 c1025.png",
+   "found": "As ours, with 'conscientia' (patched)."
+  },
+  {
+   "from": "1027",
+   "to": "1028",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1027",
+   "source": "a54 c1027.png",
+   "found": "As ours; 1028C 'aromotisans' is the print's."
+  },
+  {
+   "from": "1029",
+   "to": "1030",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1029",
+   "source": "a54 c1029.png",
+   "found": "As ours but '(Isai. LIII)' 1029C (patch) and a stop after 'justitiae' 1030B."
+  },
+  {
+   "from": "1031",
+   "to": "1032",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1031",
+   "source": "a54 c1031.png",
+   "found": "As ours but a comma after 'antiqui justi' 1032C (patch). 1031C 'cumprehendi', 1032B 'per turturum', 1032C 'Jonabad' are the print's; 1032D worn 'Unde'."
+  },
+  {
+   "from": "1033",
+   "to": "1034",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1033",
+   "source": "a54 c1033.png",
+   "found": "As ours; 1033A 'justos servos meos' in both prints."
+  },
+  {
+   "from": "1035",
+   "to": "1036",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1035",
+   "source": "a54 c1035.png",
+   "found": "As ours; 1035C 'cauticum', 1036D 'nonnuli' the print's."
+  },
+  {
+   "from": "1037",
+   "to": "1038",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1037",
+   "source": "a54 c1037.png",
+   "found": "As ours; 1037C 'Sanctificatae', 'praevaricatrix Juda', 'ascendit', 1038A 'iniquos fideles' in both prints. 1037C 'si-simile' at a line end."
+  },
+  {
+   "from": "1039",
+   "to": "1039C",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1039",
+   "source": "a54 c1039.png",
+   "found": "To the end of Sermon XLIX. As ours; no Amen."
+  }
+ ]
+}

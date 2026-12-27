@@ -42,3 +42,6 @@ I read both markers and the ape on the temple (1003C-1004B) against the Latin: r
 
 ## After S161, coordinator's rulings
 I read all five markers and 1018A-1019A against the Latin: right, no negative lost. Tables bind (the cloister, table 2). All markers stay. *conventus* "assembly", *conventiculum* "conventicle", *clamati* "accused", "crucible", *broie*: YES. *aes* "bronze" of a trumpet, "brass" of the furnace: YES. 1013A verse break: by hand at the end, with 0927B.
+
+## After S162, coordinator's rulings
+I read all four markers and 1030B-C against the Latin and 11082: right. Tables bind. Jer. 3:11 stays `[var:]`; 1038A stays. "On the birthday of the Lord" (*In natali*), "community", "dwellers": YES. 1024D, 1032B crux only.

@@ -17,3 +17,4 @@
 - **S159 DONE** (.49M; 0031-0035; 2 `[cj:]`; no patch). **FOUND: XXXVI claims XVII as the preacher's own (`ATTRIBUTION.md` § 6).** **S160, S161, S162 RUNNING.** Spending 3.65M.
 - **S160 DONE** (.47M; 0036-0041; 2 `[cj:]`; no patch). For the About: the ape on the pinnacle of the temple (XL, 1003C-1004B), with Bernard's *On Consideration* (a date: after about 1150). **S161, S162, S163 RUNNING.** Spending 4.12M.
 - **S161 DONE** (.48M; 0042-0047; 5 `[cj:]`; no patch). The house: Augustine's Rule in its own words (1018D). **S162, S163, S164 RUNNING.** Spending 4.60M; forecast 19 stints 9.1 + setup .9 + harmonise 1.4 + blind 1.1 = 12.6M, and the coordinator.
+- **S162 DONE** (.45M; 0048-0053; 2 `[cj:]`, 2 `[var:]`; 1 patch applied, the locator at 1029C left). **"According to the assertion of our masters" = Hugh's teaching (`ATTRIBUTION.md` § 9).** **S163, S164, S165 RUNNING.** Spending 5.05M.
