@@ -26,3 +26,5 @@
 - **S4 DONE** (.35M; ap-010 to 012; 205 notes). S4 did not re-read each file against the Greek: the blind reader of 26-35 is told so. **S6 RUNNING.** Stints cost about .3 each, not .25: translation now seen at about 4.2M, whole at about 7M of the 8M.
 - **S2 DONE** (.37M; ap-004 to 006; 210 notes). 744.34 "not": coordinator looked at both copies: a word of about two letters stands after οὗτινος (οὐ or μή), so the negative is on the plate. **S7 RUNNING** (with S5, S6). Stints so far .30 .37 .29 .35: average .33; whole phase now seen at about 7.3M of 8M.
 - OWED after the stints: all Ecclesiastes places against `~/wpb/raw/swete-ocr/vol2_djvu.txt`.
+- **S5 DONE** (.36M; ap-013 to 015; 240 notes). ⭐ For the introduction: 1552-1553 (hom. 38) the dead of Jerusalem unburied, the Cross carried off to exile; 1568-1569 (hom. 43) the Cross given to the Chaldeans, the holy places laid waste; 1572 (hom. 44) prayer over the temples. Written before the return of the Cross (about 630). **S8 RUNNING** (with S6, S7).
+- Spent since the go: 1.37M (S2-S5). Average .34 a stint: phase now seen at about 7.6M of 8M. If the forecast passes 8M, ask Wilson BEFORE the blind read.

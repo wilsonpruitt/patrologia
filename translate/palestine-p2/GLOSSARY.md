@@ -106,3 +106,19 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | ἐνδελεχίζω | be constantly with | Sir 9:4 |
 | μονάστρια · κανονική | nun · canoness | |
 | ποθούμενος, πολυπόθητος (of Christ) | longed for, much-desired | |
+## Added from S5
+| Greek | English | why |
+|---|---|---|
+| ὀκνηρία, ὀκνηρός · ἄοκνος | sloth, slothful ("sluggard" when addressed in Proverbs) · without sloth | kept apart from ἀκηδία, acedia |
+| συκοφαντία, συκοφάντης, συκοφαντεῖν | false accusation, false accuser, to accuse falsely | slander is καταλαλιά; T note at homily 40 on the sense "extortion" |
+| δυνάστης | man of power | |
+| παρακοή · ὑπακοή · ὑποταγή | disobedience · obedience · submission | |
+| ὑψηλοφροσύνη, ὑψηλόφρων, ὑψηλοφρονεῖν | high-mindedness, high-minded, to be high-minded | he sets it apart from pride and vainglory |
+| οἴησις · ἀπόνοια · φυσίωσις | self-conceit · arrogance · what puffs up | |
+| ἀκτημοσύνη | owning nothing | |
+| ἐπίχαρμα | a thing (for the demons) to gloat over | |
+| ἀφηνιάζειν, ἀφηνιαστής | to throw off the rein | |
+| συνοδία | company (of monks) | |
+| κατόρθωμα, κατορθοῦν | achievement, to achieve | |
+| δῆθεν | forsooth | |
+| Χαλδαῖοι, Ἀσσύριοι (of 614) | Chaldeans, Assyrians | he means the Persians; T note at the first place of each homily |
