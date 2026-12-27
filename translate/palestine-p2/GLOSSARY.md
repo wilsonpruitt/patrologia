@@ -156,3 +156,16 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | μονολόγιστος ἐλπίς | hope that has one single thought | T note at 56 |
 | θεολογία, of Scripture | the word of God | T note at 52 |
 | ὁ Ὑμνῳδός | the singer of hymns | |
+## Added from S8
+| Greek | English | why |
+|---|---|---|
+| συγχωρέω, ἀφίημι | to forgive | one English for both |
+| δικαιολογία, δικαιολογεῖσθαι | pleading of one's own rights, to plead one's own rights | monks' word; δικαίωμα in hom. 73 "claim to be right" |
+| εὐτέλεια | plainness | |
+| ἔντευξις (πρὸς τὸν πλησίον) | converse | elsewhere "petition" |
+| δικαιοκρισία · δικαιομετρία | just judgment · just measure | titles 75, 76 |
+| ἐπιθυμεῖν, ἐπιθυμία | to desire, desire | also in the commandment, so that hom. 74 keeps one word |
+| φιλόψυχος | lover of souls | |
+| ἐξομολόγησις | confession | |
+| ὁ ἡγεμὼν νοῦς | the mind that governs | as ἡγεμονικόν |
+| προσβολή (of virtue or vice) | approach | monks' word for the first touch of a thought |
