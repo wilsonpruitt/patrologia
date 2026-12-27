@@ -742,6 +742,13 @@
    "find": "moneamus. <hi>Si enim\ncompatimur",
    "replace": "moneamus. Si <hi>enim\ncompatimur",
    "why": "reader C: ITALIC BOUND. a54 1208D \"Si\" is roman and \"enim compatimur, et conregnabimus;...\" italic begins at enim (zoom). Ours opens the italic at Si. TEI form: moneamus. <hi>Si enim > moneamus. Si <hi>enim."
+  },
+  {
+   "work": "11103",
+   "col": "0970C",
+   "find": "homo noster impinguntur",
+   "replace": "homo noster impinguatur",
+   "why": "S158: g79 plain, a54 worn"
   }
  ]
 }

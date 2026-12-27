@@ -13,3 +13,4 @@
 - **S156 DONE** (.43M; 0014-0019; 1 `[var:]`; 3 patches applied, one of them, 0937A *in justitia*, turned the sense round). Coordinator read sermon XXIII in part: right. For the About: XXIII, to priests at a synod. **S157, S158 and reader C RUNNING.** Spending 2.05M.
 - **S157 DONE: THE TENTH BOOK (I-XXVII) IS TRANSLATED**, and XXVIII (.49M; 0020-0024; 1 `[cj:]`). **S158, S159 and reader C RUNNING.** Spending 2.54M.
 - **READER C DONE** (1106-1210: 35 patches, applied; `SETUP2-C.md`). Every column and the foot of every sheet read: **THE LATIN IS READY**, 106 patches, 120 chunks as before. **S158, S159, S160 RUNNING.** Spending 2.75M.
+- **S158 DONE** (.49M; 0025-0030; 7 `[cj:]`; 1 patch applied). `rechunk.sh`, `show_marks.py`, `add_patch.py` in `../victorine-bundle/`. **S159, S160, S161 RUNNING.** Spending 3.16M.

@@ -29,3 +29,6 @@ I read sermon XXIII to 0943A against the Latin: right, strong, no negative lost.
 ## After S157, coordinator's rulings
 I read every marker and the shared places against the Latin and 90021: right. Its tables bind; **table 2, the closing formula of XXVIII-C, binds every later stint.** 0957C stays; **0963C marker OUT**, crux only (it construes). 0964A, 0956D: crux only. "Phase" / "passing over" in XXVII: YES. 0954A: the locator is a note now.
 **For a later correction of the live 90021 (list, not now):** 0764C *spiritualis exercitationis*: the sermon has *exsultationis*, "spiritual exultation", which answers sloth.
+
+## After S158, coordinator's rulings
+I read every marker in its place with the Latin: right. All seven stay (0974B, 0979B too: as printed each says the reverse of the next sentence or of the verse he expounds). *bibliothecis* "libraries" in the plural, "Bible" for the one painted book (0940C): YES. *assimilari* "be made like" / "be likened": by the sense.
