@@ -8,6 +8,336 @@
   "source": "scan identifier + page map + the calibration actually performed. A page map asserted but not calibrated against printed corner numbers is not a source."
  },
  "works": {
+  "hesychius-hierosolymitanus-sermones": {
+    "series": "pg",
+    "volume": 93,
+    "scan": "raw/pg-pdf/093.pdf (PG 93), Kraken pages in raw/kraken/hesychius-p1/pages/",
+    "page_map": "data/pg-column-maps/pg093.json (pdf p = cols 2p-13/2p-12; corner numbers read on all 24 pages)",
+    "note": "Greek = our Kraken read, every Greek line read at the plate by S-H (385 rows). No [sic:]/[var:] marker is placed: Migne's misprints are listed on the cruces page.",
+    "reads": [
+      {
+        "page": 731,
+        "cols": [
+          "1449",
+          "1450"
+        ],
+        "from": "1449",
+        "to": "1450",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 732,
+        "cols": [
+          "1451",
+          "1452"
+        ],
+        "from": "1451",
+        "to": "1452",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 733,
+        "cols": [
+          "1453",
+          "1454"
+        ],
+        "from": "1453",
+        "to": "1454",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 734,
+        "cols": [
+          "1455",
+          "1456"
+        ],
+        "from": "1455",
+        "to": "1456",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 735,
+        "cols": [
+          "1457",
+          "1458"
+        ],
+        "from": "1457",
+        "to": "1458",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 736,
+        "cols": [
+          "1459",
+          "1460"
+        ],
+        "from": "1459",
+        "to": "1460",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 737,
+        "cols": [
+          "1461",
+          "1462"
+        ],
+        "from": "1461",
+        "to": "1462",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 738,
+        "cols": [
+          "1463",
+          "1464"
+        ],
+        "from": "1463",
+        "to": "1464",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 739,
+        "cols": [
+          "1465",
+          "1466"
+        ],
+        "from": "1465",
+        "to": "1466",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 740,
+        "cols": [
+          "1467",
+          "1468"
+        ],
+        "from": "1467",
+        "to": "1468",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 741,
+        "cols": [
+          "1469",
+          "1470"
+        ],
+        "from": "1469",
+        "to": "1470",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 742,
+        "cols": [
+          "1471",
+          "1472"
+        ],
+        "from": "1471",
+        "to": "1472",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 743,
+        "cols": [
+          "1473",
+          "1474"
+        ],
+        "from": "1473",
+        "to": "1474",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 744,
+        "cols": [
+          "1475",
+          "1476"
+        ],
+        "from": "1475",
+        "to": "1476",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 745,
+        "cols": [
+          "1477",
+          "1478"
+        ],
+        "from": "1477",
+        "to": "1478",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 746,
+        "cols": [
+          "1479",
+          "1480"
+        ],
+        "from": "1479",
+        "to": "1480",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      }
+    ]
+  },
+  "hesychius-hierosolymitanus-longinus": {
+    "series": "pg",
+    "volume": 93,
+    "scan": "raw/pg-pdf/093.pdf (PG 93), Kraken pages in raw/kraken/hesychius-p1/pages/",
+    "page_map": "data/pg-column-maps/pg093.json (pdf p = cols 2p-13/2p-12; corner numbers read on all 24 pages)",
+    "note": "Greek = our Kraken read, every Greek line read at the plate by S-H (385 rows). No [sic:]/[var:] marker is placed: Migne's misprints are listed on the cruces page.",
+    "reads": [
+      {
+        "page": 779,
+        "cols": [
+          "1545",
+          "1546"
+        ],
+        "from": "1545",
+        "to": "1546",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 780,
+        "cols": [
+          "1547",
+          "1548"
+        ],
+        "from": "1547",
+        "to": "1548",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 781,
+        "cols": [
+          "1549",
+          "1550"
+        ],
+        "from": "1549",
+        "to": "1550",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 782,
+        "cols": [
+          "1551",
+          "1552"
+        ],
+        "from": "1551",
+        "to": "1552",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 783,
+        "cols": [
+          "1553",
+          "1554"
+        ],
+        "from": "1553",
+        "to": "1554",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 784,
+        "cols": [
+          "1555",
+          "1556"
+        ],
+        "from": "1555",
+        "to": "1556",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 785,
+        "cols": [
+          "1557",
+          "1558"
+        ],
+        "from": "1557",
+        "to": "1558",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      },
+      {
+        "page": 786,
+        "cols": [
+          "1559",
+          "1560"
+        ],
+        "from": "1559",
+        "to": "1560",
+        "depth": "read",
+        "date": "2026-12-27",
+        "corners_checked": true,
+        "found": "S-H plate read 2026-12-27: every Greek line read at the plate; corner numbers checked by setup H (translate/palestine-p1/hesychius/REPORT-S-H.md, hs-00N.ocr.tsv). No [sic:]/[var:] marker is placed."
+      }
+    ]
+  },
     "90021": {
    "series": "pl",
    "volume": 175,
@@ -71428,6 +71758,96 @@
      "found": "To the end of the work, 1210A. As ours."
     }
    ]
-  }
+  },
+    "7420": {
+      "series": "pl",
+      "volume": 41,
+      "scan": "raw/scans/pl041/pages/g04 (300 dpi)",
+      "second_witness": "raw/scans/pl041/pages/pl (same setting, another copy; crops at the doubtful places)",
+      "page_map": "translate/palestine-p1/lucian/PAGE-MAP.tsv",
+      "reads": [
+        {
+          "from": "0805",
+          "to": "0806",
+          "depth": "full",
+          "date": "2026-12-27",
+          "pages": "c805",
+          "source": "g04 c805.png; pl c805.png at the doubtful places",
+          "found": "The letter and its notes, below the title page. As ours."
+        },
+        {
+          "from": "0807",
+          "to": "0808",
+          "depth": "full",
+          "date": "2026-12-27",
+          "pages": "c807",
+          "source": "g04 c807.png; pl c807.png at the doubtful places",
+          "found": "The end of the letter, top of the page. As ours."
+        }
+      ]
+    },
+    "7421": {
+      "series": "pl",
+      "volume": 41,
+      "scan": "raw/scans/pl041/pages/g04 (300 dpi)",
+      "second_witness": "raw/scans/pl041/pages/pl (same setting, another copy; crops at the doubtful places)",
+      "page_map": "translate/palestine-p1/lucian/PAGE-MAP.tsv",
+      "reads": [
+        {
+          "from": "0807",
+          "to": "0808",
+          "depth": "full",
+          "date": "2026-12-27",
+          "pages": "c807",
+          "source": "g04 c807.png; pl c807.png at the doubtful places",
+          "found": "Notice, titles, both greetings and sections 1. As ours."
+        },
+        {
+          "from": "0809",
+          "to": "0810",
+          "depth": "full",
+          "date": "2026-12-27",
+          "pages": "c809",
+          "source": "g04 c809.png; pl c809.png at the doubtful places",
+          "found": "0809 'praecepi eum' (bar of the e clear in pl) where ours had cum: patch. Note 0809 b lapsibus, the a worn: ours had lupsibus, corrected. 0810 'quiscerem' in both copies."
+        },
+        {
+          "from": "0811",
+          "to": "0812",
+          "depth": "full",
+          "date": "2026-12-27",
+          "pages": "c811",
+          "source": "g04 c811.png; pl c811.png at the doubtful places",
+          "found": "As ours. 0811 Capharsemelia and Delagabri; 0812 Capharselemia and Delangabria."
+        },
+        {
+          "from": "0813",
+          "to": "0814",
+          "depth": "full",
+          "date": "2026-12-27",
+          "pages": "c813",
+          "source": "g04 c813.png; pl c813.png at the doubtful places",
+          "found": "As ours. 0814 'alatur', the t broken in both copies."
+        },
+        {
+          "from": "0815",
+          "to": "0816",
+          "depth": "full",
+          "date": "2026-12-27",
+          "pages": "c815",
+          "source": "g04 c815.png; pl c815.png at the doubtful places",
+          "found": "0815 'apparuissent', 'ingressa', 'saneto', no stop after 'hemicrania', in both copies. Note 0816 3 'Gamaliel, Abbiba', the second a and the A worn: ours had 'Gamuliel, bbiba', corrected."
+        },
+        {
+          "from": "0817",
+          "to": "0817",
+          "depth": "full",
+          "date": "2026-12-27",
+          "pages": "c817",
+          "source": "g04 c817.png; pl c817.png at the doubtful places",
+          "found": "Section 9 of the second version, first four lines, full width. As ours."
+        }
+      ]
+    }
  }
 }

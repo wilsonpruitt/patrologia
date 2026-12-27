@@ -1,0 +1,316 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "hesychius-hierosolymitanus-sermones",
+  "slug": "hesychius-sermones",
+  "series": "pg",
+  "volume": 93,
+  "title": "Sermones",
+  "titleEn": "Sermons",
+  "authors": [
+    "Hesychius of Jerusalem"
+  ],
+  "citRange": "PG 93, 1449-1480",
+  "colFirst": 1449,
+  "colLast": 1480,
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 40
+  },
+  "columns": [
+    {
+      "col": 1449,
+      "grc": "[b: A] Αʹ. Ἡσυχίου ἐκ τοῦ εἰς τὴν Χριστοῦ γέννησιν.",
+      "en": "[b: A] I. FROM THE SERMON ON THE BIRTH OF"
+    },
+    {
+      "col": 1452,
+      "grc": "[b: A] Χριστὸν σταυρωθῆναι· ὁ δὲ Ἰωάννης, ἕκτην; Μάρκος μὲν",
+      "en": "[b: A] Christ was crucified at the third hour, but"
+    },
+    {
+      "col": 1453,
+      "grc": "[b: A] Δʹ. Ἡσυχίου πρεσβυτέρου Ἱεροσολύμων, εἰς τὴν ἁγίαν Μαρίαν",
+      "en": "[b: A] IV. ON SAINT MARY THE THEOTOKOS *By Hesychius,"
+    },
+    {
+      "col": 1456,
+      "grc": "[b: A] Τί οὖν ὁ Γαβριὴλ πρὸς αὐτὴν δυσπιστοῦσαν; Ὅπερ",
+      "en": "[b: A] What then does Gabriel say to her in"
+    },
+    {
+      "col": 1457,
+      "grc": "[b: A] ἀπαγγεῖλαι ἐπαξίως δυνήσεται; Τίς τὸ καθ᾿ Ἑλλήνων ὑμῶν",
+      "en": "[b: A] to tell of your zeal? Who shall set"
+    },
+    {
+      "col": 1460,
+      "grc": "[b: A] ἐν νόμῳ προέγραψε; Προφήτην ἀναστήσει Κύριος ὁ Θεὸς",
+      "en": "[b: A] beforehand in the law? «A prophet shall the"
+    },
+    {
+      "col": 1461,
+      "grc": "[b: A] καὶ Θεοτόκον ἀσπάζεται, καὶ τὸν Γαβριὴλ μιμεῖται τὸν",
+      "en": "[b: A] and Theotokos, and imitates Gabriel, the ruler of"
+    },
+    {
+      "col": 1464,
+      "grc": "μήτηρ, καὶ οὐκ ἐγένετο νύμφη. Υἱὸς ἐτρέφετο, καὶ πατὴρ οὐχ",
+      "en": "[b: A] a mother, and did not become a bride."
+    },
+    {
+      "col": 1465,
+      "grc": "[b: A] ἀμάραντον, ἄρα ἡ Παρθένος ἀφθαρσίας φυτὸν, ἀθανασίας παράδεισος.",
+      "en": "[b: A] unfading, then the Virgin is a plant of"
+    },
+    {
+      "col": 1468,
+      "grc": "[b: A] Χερουβὶμ καθεζόμενον, οὐκ ἔχουσα τόπον ἐν τῷ καταλύματι·",
+      "en": "[b: A] Cherubim, having no place in the inn, and"
+    },
+    {
+      "col": 1469,
+      "grc": "[b: A] δὲ τέκῃ θῆλυ, δὶς ἑπτὰ ἀκάθαρτος ἔσται. Τίνος",
+      "en": "[b: A] she bear a female, she shall be unclean"
+    },
+    {
+      "col": 1472,
+      "grc": "[b: A] δι᾿ ἡμᾶς ἑκουσίως πτωχεύσαντος. Οὐκ ἦν αὐτῷ, φησὶν,",
+      "en": "[b: A] for our sake willingly became poor. «There was"
+    },
+    {
+      "col": 1473,
+      "grc": "[b: A] Καὶ πῶς ὁ Συμεὼν θυσίαν τὴν αὐτῷ μὴ",
+      "en": "[b: A] And how did Simeon offer a sacrifice that"
+    },
+    {
+      "col": 1476,
+      "grc": "[b: A] τῶν ἐκ ῥᾳθυμίας πιπτόντων οἱ βουληθέντες ἀνίστανται, τὸ",
+      "en": "[b: A] of those who fall through carelessness, those who"
+    },
+    {
+      "col": 1477,
+      "grc": "[b: A] αὐτοῦ· τοῦτο πᾶσαν τὴν οἰκουμένην ἐστήριξεν, ἐν Χριστῷ",
+      "en": "[b: A] But this made firm the whole world, in"
+    },
+    {
+      "col": 1480,
+      "grc": "ἀγραμμάτους ὁ Χριστὸς ἐξελέξατο· ἡ σοφία γὰρ οὐ χρῄζει συνηγόρων,",
+      "en": "[b: A] unlettered Christ chose; for wisdom has no need"
+    }
+  ],
+  "heads": [],
+  "scripture": [],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "1449",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1449",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1449",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1452",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1453",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1453",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1453",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1453",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1456",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1456",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1456",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1456",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1457",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1457",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1457",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1460",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1460",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1460",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1460",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1461",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1461",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1461",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1461",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1464",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1465",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1465",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1465",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1468",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1469",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1469",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1469",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1469",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1469",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1472",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1473",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1476",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1476",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1476",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1476",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1477",
+      "band": "a",
+      "chunk": 4
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 161,
+    "file": "src/english/hesychius-hierosolymitanus-sermones/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

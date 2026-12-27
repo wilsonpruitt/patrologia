@@ -978,6 +978,40 @@
    "translationStatusNote": "English translations exist: John Parker (1897, in The Works of Dionysius the Areopagite, Part I) and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987); C. E. Rolt (1920) did not translate the Letters. Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
    "ktRecord": "translate/dionysius-ep/ (RUN.md, BUILD.md, verify/, notes/)",
    "translated": "2026-12-09"
+  },
+  {
+   "key": "hesychius-hierosolymitanus-sermones",
+   "series": "pg",
+   "volume": 93,
+   "author": "Hesychius of Jerusalem",
+   "authorNote": "Hesychius, presbyter of Jerusalem, fifth century.",
+   "title": "Sermones",
+   "titleEn": "Sermons",
+   "citRange": "PG 93, 1449-1480",
+   "status": "LOCAL BUILD 2026-12-27, not shipped",
+   "greekSource": "ours-kraken-ocr",
+   "englishState": "ours",
+   "slug": "hesychius-sermones",
+   "translationStatus": "unclear",
+   "ktRecord": "translate/palestine-p1/hesychius/ (SETUP.md, REPORT-S-H.md, CARD-H.md); site build translate/hesychius-sermones/",
+   "translated": "2026-12-27"
+  },
+  {
+   "key": "hesychius-hierosolymitanus-longinus",
+   "series": "pg",
+   "volume": 93,
+   "author": "Hesychius of Jerusalem",
+   "authorNote": "Hesychius, presbyter of Jerusalem, fifth century.",
+   "title": "Martyrium sancti Longini centurionis",
+   "titleEn": "The Martyrdom of Saint Longinus the Centurion",
+   "citRange": "PG 93, 1545-1560",
+   "status": "LOCAL BUILD 2026-12-27, not shipped",
+   "greekSource": "ours-kraken-ocr",
+   "englishState": "ours",
+   "slug": "martyrium-longini",
+   "translationStatus": "unclear",
+   "ktRecord": "translate/palestine-p1/hesychius/ (SETUP.md, REPORT-S-H.md, CARD-H.md); site build translate/hesychius-longinus/",
+   "translated": "2026-12-27"
   }
  ]
 }

@@ -1,0 +1,175 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 863,
+  "textIdno": 7421,
+  "title": "Epistola ad omnem ecclesiam",
+  "authors": [
+    "Lucianus presbyter Caphamargalae"
+  ],
+  "authorsDisplay": [
+    "Lucian of Caphargamala"
+  ],
+  "series": "pl",
+  "volume": 41,
+  "colFirst": "807",
+  "colLast": "817",
+  "counts": {
+    "scripture": 2,
+    "fontes": 0,
+    "heads": 22,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "John.3.5",
+      "refDisplay": "Joan. III, 5",
+      "column": "809",
+      "chunk": 1
+    },
+    {
+      "refKey": "2Cor.11.14",
+      "refDisplay": "II Cor. XI, 14",
+      "column": "810",
+      "chunk": 4
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "ADMONITIO IN SUBSEQUENTEM EPISTOLAM.",
+      "column": "807",
+      "chunk": 0,
+      "en": "NOTICE ON THE FOLLOWING LETTER."
+    },
+    {
+      "la": "EPISTOLA LUCIANI AD OMNEM ECCLESIAM, DE REVELATIONE CORPORIS STEPHANI MARTYRIS PRIMI ET ALIORUM.",
+      "column": "807",
+      "chunk": 1,
+      "en": "LETTER OF LUCIAN TO THE WHOLE CHURCH, ON THE REVELATION OF THE BODY OF STEPHEN THE FIRST MARTYR AND OF OTHERS."
+    },
+    {
+      "la": "EX EDITIS ULIM. ET LOV. ET RECOGNITA AD PLURES MSS.",
+      "column": "807",
+      "chunk": 1,
+      "en": "FROM THE EDITIONS OF ULIMMERIUS AND LOUVAIN, REVISED AGAINST SEVERAL MANUSCRIPTS."
+    },
+    {
+      "la": "1.",
+      "column": "807",
+      "chunk": 1,
+      "en": "1."
+    },
+    {
+      "la": "2.",
+      "column": "809",
+      "chunk": 1,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "809",
+      "chunk": 1,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "811",
+      "chunk": 1,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "811",
+      "chunk": 2,
+      "en": "5."
+    },
+    {
+      "la": "6.",
+      "column": "813",
+      "chunk": 2,
+      "en": "6."
+    },
+    {
+      "la": "7.",
+      "column": "813",
+      "chunk": 2,
+      "en": "7."
+    },
+    {
+      "la": "8.",
+      "column": "815",
+      "chunk": 2,
+      "en": "8."
+    },
+    {
+      "la": "9.",
+      "column": "815",
+      "chunk": 3,
+      "en": "9."
+    },
+    {
+      "la": "EX FLORIACENSI CODICE ET ALIIS MSS.",
+      "column": "815",
+      "chunk": 4,
+      "en": "FROM THE FLEURY CODEX AND OTHER MANUSCRIPTS."
+    },
+    {
+      "la": "1.",
+      "column": "808",
+      "chunk": 4,
+      "en": "1."
+    },
+    {
+      "la": "2.",
+      "column": "810",
+      "chunk": 4,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "810",
+      "chunk": 4,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "812",
+      "chunk": 5,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "814",
+      "chunk": 5,
+      "en": "5."
+    },
+    {
+      "la": "6.",
+      "column": "814",
+      "chunk": 5,
+      "en": "6."
+    },
+    {
+      "la": "7.",
+      "column": "816",
+      "chunk": 6,
+      "en": "7."
+    },
+    {
+      "la": "8.",
+      "column": "816",
+      "chunk": 6,
+      "en": "8."
+    },
+    {
+      "la": "9.",
+      "column": "817",
+      "chunk": 6,
+      "en": "9."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

@@ -19,6 +19,10 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
   // — 2026-12-26 session: Victorine tier D
+  'pg/93/hesychius-sermones',
+  'pg/93/martyrium-longini',
+  'pl/41/epistola-ad-omnem-ecclesiam',
+  'pl/41/epistola-ad-palchonium',
   'pl/177/sermones',
   'pl/177/miscellanea-libri-i-ii',
   'pl/175/allegoriae-in-vetus-et-novum-testamentum',

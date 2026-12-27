@@ -42,6 +42,13 @@
             "find": "amaenitate",
             "replace": "amoenitate",
             "why": "PLATE (g04 p424, version B, right col. 816, italic): the print has amœnitate, the oe ligature, as in version A; the TEI spells it with ae (amaenitate). The rest of the TEI expands œ to oe (coelum, poenas). Letters seen enlarged."
+        },
+        {
+            "work": "7421",
+            "col": "0809",
+            "find": "cum in meo monumento poni in orientali theca,",
+            "replace": "eum in meo monumento poni in orientali theca,",
+            "why": "PLATE (g04 p421, pl p409; version A, left col. 809, line 'cepi eum in meo monumento'): in pl the bar of the e is clear, against the c of 'cepi' at the head of the same line; g04 has the bar filled away. 'praecepi eum ... poni' is also the only construction. Our file had cum. Read by the translating stint S-L, 2026-12-27."
         }
     ]
 }

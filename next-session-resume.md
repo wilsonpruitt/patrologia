@@ -1,3 +1,5 @@
+> **2026-12-27, Palestine P1** (Lucian 7421, Avitus 7420, Hesychius sermons + Longinus, PG 93): built locally, preflight 13/13, waits for Wilson's yes on introductions, deploy and push. Score: `translate/palestine-p1/RUN.md`, queue `translate/PALESTINE-QUEUE.md`.
+
 > 📌 **Queued, not started (2026-12-27, Wilson): Ambrose, *Exposition of Psalm 118* (6966)**, derived from our printed English, about 8M, own "which model, and go": `translate/AMBROSE-QUEUE.md`.
 
 ## ▶▶ START HERE — VICTORINES tier B, first run (B1–B9): ✅ LIVE 2026-12-24 (dpl_2Lu5hVhFrdjT773sQzRa72mUtVw9), ours, pushed. 3.66M

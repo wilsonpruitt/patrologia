@@ -1,0 +1,49 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 862,
+  "textIdno": 7420,
+  "title": "Epistola ad Palchonium",
+  "authors": [
+    "Avitus presbyter"
+  ],
+  "authorsDisplay": [
+    "Avitus of Braga"
+  ],
+  "series": "pl",
+  "volume": 41,
+  "colFirst": "805",
+  "colLast": "808",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 2,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "EPISTOLA AVITI AD PALCHONIUM, DE RELIQUIIS SANCTI STEPHANI, ET DE LUCIANI EPISTOLA A SE E GRAECO IN LATINUM VERSA.",
+      "column": "805",
+      "chunk": 0,
+      "en": "LETTER OF AVITUS TO PALCHONIUS, ON THE RELICS OF SAINT STEPHEN, AND ON THE LETTER OF LUCIAN TURNED BY HIM FROM GREEK INTO LATIN ."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "EPISTOLA AVITI AD PALCHONIUM, DE RELIQUIIS SANCTI STEPHANI, ET DE LUCIANI EPISTOLA A SE E GRAECO IN LATINUM VERSA [fn: a | In praesentem Epistolam haec habet Gennadius in lib. de Viris illustribus",
+      "en": "…F AVITUS TO PALCHONIUS, ON THE RELICS OF SAINT STEPHEN, AND ON THE LETTER OF LUCIAN TURNED BY HIM FROM GREEK INTO LATIN [nt: On the present letter Gennadius, in his book *On Illustrious Men*, has this",
+      "column": "805",
+      "chunk": 0
+    },
+    {
+      "la": "…resbyter meus Orosius usque ad has partes ab Africanis episcopis mitteretur, cujus mihi charitas et consolatio vestram omnium praesentiam reddidit [fn: a | Gennadius in lib. de Vir. illustr. in Orosio",
+      "en": "…sius should be sent as far as these parts by the African bishops, and his charity and consolation gave back to me the presence of you all [nt: Gennadius in the book *On Illustrious Men*, under Orosius",
+      "column": "806",
+      "chunk": 0
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

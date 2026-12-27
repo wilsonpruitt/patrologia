@@ -1,0 +1,186 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "hesychius-hierosolymitanus-longinus",
+  "slug": "martyrium-longini",
+  "series": "pg",
+  "volume": 93,
+  "title": "Martyrium sancti Longini centurionis",
+  "titleEn": "The Martyrdom of Saint Longinus the Centurion",
+  "authors": [
+    "Hesychius of Jerusalem"
+  ],
+  "citRange": "PG 93, 1545-1560",
+  "colFirst": 1545,
+  "colLast": 1560,
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 22
+  },
+  "columns": [
+    {
+      "col": 1545,
+      "grc": "[b: A] Τοῦ αὐτοῦ Ἡσυχίου Μαρτύριον τοῦ ἁγίου καὶ ἐνδόξου",
+      "en": "[b: A] MARTYRDOM OF LONGINUS *By the same Hesychius: the"
+    },
+    {
+      "col": 1548,
+      "grc": "[b: A] τινες ἄμωμοι τὸν ἱερὸν τοῦ Χριστοῦ νυμφῶνα κοσμοῦντες,",
+      "en": "[b: A] pearls without flaw adorning the holy bridal chamber"
+    },
+    {
+      "col": 1549,
+      "grc": "[b: A] Πρὸς τούτοις τοῖς γράμμασι συναποστέλλουσι καὶ χρήματα, καὶ",
+      "en": "[b: A] With these letters they send money also, and"
+    },
+    {
+      "col": 1552,
+      "grc": "[b: A] τράπεζαν, ἐρωτᾷν μετὰ τὸ δεῖπνον ἄρχεται ὁ Λογγῖνος,",
+      "en": "[b: A] table he had set, and after the supper"
+    },
+    {
+      "col": 1553,
+      "grc": "καὶ ἡ δὲ νὺξ πρὸς βίαν εἵλκετο· τοῦ [b: A]",
+      "en": "[b: A] from its course of light, and night was"
+    },
+    {
+      "col": 1556,
+      "grc": "χώρας ὑπάρχουσα, μονογενοῦς τέκνου μήτηρ, τοὺς ὀφθαλμοὺς τοῦ σώματος ἀποβαλοῦσα,",
+      "en": "[b: A] country of the Cappadocians, mother of an only"
+    },
+    {
+      "col": 1557,
+      "grc": "[b: A] Λογγῖνος ἔχων τὸν αὐτῆς υἱὸν παρὰ τὴν ἑαυτοῦ",
+      "en": "[b: A] stood by her again, having her son at"
+    },
+    {
+      "col": 1560,
+      "grc": "[b: A] αὐτὸς ἀπαλαίωτος, ἡ γὰρ βασιλεία αὐτοῦ βασιλεία αἰώνιος,",
+      "en": "[b: A] without growing old; for his kingdom is an"
+    }
+  ],
+  "heads": [],
+  "scripture": [],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "1545",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1545",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1548",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1548",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1548",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1548",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1549",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1549",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1549",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1549",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1552",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1552",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1552",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1553",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1553",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1553",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1553",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1557",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1557",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1557",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1560",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1560",
+      "band": "b",
+      "chunk": 2
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 41,
+    "file": "src/english/hesychius-hierosolymitanus-longinus/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

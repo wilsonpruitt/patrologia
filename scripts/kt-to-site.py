@@ -142,6 +142,12 @@ CONF = {
     # tables by scripts/ep-tables.py (NOT kt-apply: checked/ is final, hand-repaired). No reading-order swap (the map has no readKey for these leaves), no nth/twins. `multinote` as EH/DN. `xml` None as MT/CH/EH/DN.
     'dionysius-ep': dict(editor='Corderius', key='dionysius-epistulae', vol=3, cmap='data/pg-column-maps/pg003.json',
                          xml=None, prefix='ep', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, multinote=True),
+    # Hesychius of Jerusalem (2026-12-27): Kraken base (S-H plate read; checked/ final, NOT kt-apply), PG 93 pdf pp. 731-746 (Sermones I-VIII) and 779-786 (Martyrium S. Longini), cmap pg093, all Greek;
+    # tables by scripts/hs-tables.py. `xml` None: no djvu coordinate XML for PG 93, so no Latin twin. Two works out of one preparation (translate/palestine-p1/hesychius/): chunks hs-001..005 and hs-006..007.
+    'hesychius-sermones': dict(editor='', key='hesychius-hierosolymitanus-sermones', vol=93, cmap='data/pg-column-maps/pg093.json',
+                               xml=None, prefix='hs', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
+    'hesychius-longinus': dict(editor='', key='hesychius-hierosolymitanus-longinus', vol=93, cmap='data/pg-column-maps/pg093.json',
+                               xml=None, prefix='hs', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv

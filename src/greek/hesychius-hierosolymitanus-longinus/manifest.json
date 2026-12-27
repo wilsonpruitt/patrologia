@@ -1,0 +1,48 @@
+{
+  "workKey": "hesychius-hierosolymitanus-longinus",
+  "series": "pg",
+  "volume": 93,
+  "title": "Martyrium sancti Longini centurionis",
+  "titleEn": "The Martyrdom of Saint Longinus the Centurion",
+  "authors": [
+    "Hesychius of Jerusalem"
+  ],
+  "citRange": "PG 93, 1545-1560",
+  "chunkCount": 2,
+  "greekSource": "ours-kraken-ocr",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "hs-006",
+      "colFirst": "1545",
+      "colLast": "1552",
+      "words": 1301,
+      "pdfPages": [
+        779,
+        780,
+        781,
+        782
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "hs-007",
+      "colFirst": "1553",
+      "colLast": "1560",
+      "words": 1445,
+      "pdfPages": [
+        782,
+        783,
+        784,
+        785,
+        786
+      ]
+    }
+  ],
+  "colFirst": "1545",
+  "colLast": "1560",
+  "words": 2746
+}

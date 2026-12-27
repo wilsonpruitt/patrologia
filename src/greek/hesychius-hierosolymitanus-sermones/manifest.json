@@ -1,0 +1,88 @@
+{
+  "workKey": "hesychius-hierosolymitanus-sermones",
+  "series": "pg",
+  "volume": 93,
+  "title": "Sermones",
+  "titleEn": "Sermons",
+  "authors": [
+    "Hesychius of Jerusalem"
+  ],
+  "citRange": "PG 93, 1449-1480",
+  "chunkCount": 5,
+  "greekSource": "ours-kraken-ocr",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "hs-001",
+      "colFirst": "1449",
+      "colLast": "1452",
+      "words": 622,
+      "pdfPages": [
+        731,
+        732
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "hs-002",
+      "colFirst": "1453",
+      "colLast": "1460",
+      "words": 1477,
+      "pdfPages": [
+        733,
+        734,
+        735,
+        736
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "hs-003",
+      "colFirst": "1461",
+      "colLast": "1468",
+      "words": 1393,
+      "pdfPages": [
+        736,
+        737,
+        738,
+        739,
+        740
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "hs-004",
+      "colFirst": "1469",
+      "colLast": "1477",
+      "words": 2021,
+      "pdfPages": [
+        740,
+        741,
+        742,
+        743,
+        744,
+        745
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "hs-005",
+      "colFirst": "1480",
+      "colLast": "1480",
+      "words": 612,
+      "pdfPages": [
+        745,
+        746
+      ]
+    }
+  ],
+  "colFirst": "1449",
+  "colLast": "1480",
+  "words": 6125
+}
