@@ -1,0 +1,166 @@
+{
+ "note": "11103 setup (Sonnet, 2026-12-27): title, plate-checked letters. See translate/victorine-e/SETUP.md.",
+ "patches": [
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": null,
+   "find": "<div1>\n        <head>PRAEFATIO.</head>\n<p>Cum, Scriptura",
+   "replace": "<div1>\n<head>SERMONES CENTUM.</head>\n<head type=\"book-title\">APPENDIX AD HUGONIS OPERA MYSTICA.</head>\n<p><pb n=\"0899\"/></p>\n</div1>\n\n<div1>\n        <head>PRAEFATIO.</head>\n<p>Cum, Scriptura",
+   "why": "TITLE MISSING FROM OUR FILE. PLATE a54 PDF p461 (corners 899/900; viewed): below the two columns of the end of the preceding work and a rule, large caps APPENDIX / AD (small) / HUGONIS OPERA MYSTICA., a short rule, then SERMONES CENTUM., a short rule, then PRAEFATIO. (printed PRAEFATIO with ae ligature) and the first lines of the preface across the full width. Our TEI opened at PRAEFATIO and dropped both title lines. SERMONES CENTUM. = plain head in a section of its own (the work), APPENDIX AD HUGONIS OPERA MYSTICA. = head type=book-title (the appendix to which Migne sets it); col mark 0899 placed in the title section as for 11101 (0191)."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "0938B",
+   "find": "unques habere",
+   "replace": "ungues habere",
+   "why": "F0257 col 0938B: unques -> ungues. PLATE a54 (letters seen enlarged; reprint g79 reads the same): u-n-g-u-e-s: g with its tail, seen enlarged; TEI had q."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "0978B",
+   "find": "exitum contemplantur",
+   "replace": "exitum contemplamur",
+   "why": "F0474 col 0978B: contemplantur -> contemplamur. PLATE a54 (letters seen enlarged; reprint g79 reads the same): ending m-u-r seen enlarged; TEI had n-t-u-r."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "0989A",
+   "find": "Creaturi?",
+   "replace": "Creatori?",
+   "why": "F0550 col 0989A: Creaturi -> Creatori. PLATE a54 (letters seen enlarged; reprint g79 reads the same): C-r-e-a-t-o-r-i seen enlarged; TEI had u."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1015C",
+   "find": "civitatem sanctum Jerusalem",
+   "replace": "civitatem sanctam Jerusalem",
+   "why": "F0745 col 1015C: sanctum -> sanctam. PLATE a54 (letters seen enlarged; reprint g79 reads the same): final -am seen enlarged (italic); TEI had -um."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1027C",
+   "find": "aquam mundum, et",
+   "replace": "aquam mundam, et",
+   "why": "F0817 col 1027C: mundum -> mundam. PLATE a54 (letters seen enlarged; reprint g79 reads the same): final -am seen enlarged; TEI had -um."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1066D",
+   "find": "Ruth subjectns",
+   "replace": "Ruth subjectus",
+   "why": "F1032 col 1066D: subjectns -> subjectus. PLATE a54 (letters seen enlarged; reprint g79 reads the same): final -us seen enlarged; TEI had n."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1068D",
+   "find": "charissime nobis",
+   "replace": "charissimi nobis",
+   "why": "F1045 col 1068D: charissime -> charissimi. PLATE a54 (letters seen enlarged; reprint g79 reads the same): final i seen enlarged; TEI had e."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1099A",
+   "find": "praeesse dici, et",
+   "replace": "praeesse diei, et",
+   "why": "F1242 col 1099A: dici -> diei. PLATE a54 (letters seen enlarged; reprint g79 reads the same): d-i-e-i seen enlarged; TEI had c."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1099D",
+   "find": "Quod sub unius persona",
+   "replace": "Quos sub unius persona",
+   "why": "F1247 col 1099D: Quod -> Quos. PLATE a54 (letters seen enlarged; reprint g79 reads the same): final s seen enlarged; TEI had d."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1127A",
+   "find": "arieles",
+   "replace": "arietes",
+   "why": "F1423 col 1127A: arieles -> arietes. PLATE a54 (letters seen enlarged; reprint g79 reads the same): t seen enlarged; TEI had l."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1127A",
+   "find": "indnuntur",
+   "replace": "induuntur",
+   "why": "F1424 col 1127A: indnuntur -> induuntur. PLATE a54 (letters seen enlarged; reprint g79 reads the same): i-n-d-u-u-n-t-u-r (u u for worn n u); TEI had n."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1132C",
+   "find": "attolitur",
+   "replace": "attollitur",
+   "why": "F1452 col 1132C: attolitur -> attollitur. PLATE a54 (letters seen enlarged; reprint g79 reads the same): double l seen enlarged; TEI had single l."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1133A",
+   "find": "assitere",
+   "replace": "assistere",
+   "why": "F1455 col 1133A: assitere -> assistere. PLATE a54 (letters seen enlarged; reprint g79 reads the same): s-t seen enlarged; TEI lacked s."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1142D",
+   "find": "devaret",
+   "replace": "devoret",
+   "why": "F1521 col 1142D: devaret -> devoret. PLATE a54 (letters seen enlarged; reprint g79 reads the same): o seen enlarged; TEI had a."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1149A",
+   "find": "adjuc",
+   "replace": "adhuc",
+   "why": "F1570 col 1149A: adjuc -> adhuc. PLATE a54 (letters seen enlarged; reprint g79 reads the same): h seen enlarged; TEI had j."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1161A",
+   "find": "gulture",
+   "replace": "gutture",
+   "why": "F1643 col 1161A: gulture -> gutture. PLATE a54 (letters seen enlarged; reprint g79 reads the same): t-t seen enlarged (italic); TEI had l."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1171B",
+   "find": "Apocalpysi",
+   "replace": "Apocalypsi",
+   "why": "F1707 col 1171B: Apocalpysi -> Apocalypsi. PLATE a54 (letters seen enlarged; reprint g79 reads the same): y-p-s seen enlarged; TEI had p-y transposed."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1180A",
+   "find": "aculcos",
+   "replace": "aculeos",
+   "why": "F1757 col 1180A: aculcos -> aculeos. PLATE a54 (letters seen enlarged; reprint g79 reads the same): e seen enlarged; TEI had c."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1182D",
+   "find": "cruditionem",
+   "replace": "eruditionem",
+   "why": "F1779 col 1182D: cruditionem -> eruditionem. PLATE a54 (letters seen enlarged; reprint g79 reads the same): initial e seen enlarged; TEI had c."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "0931D",
+   "find": "sapientia, Dens natura",
+   "replace": "sapientia, Deus natura",
+   "why": "F0217 col 0931D: Dens -> Deus. PLATE a54: final -us seen enlarged on a54 (g79 same); TEI had n."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1170A",
+   "find": "bonorem ornamenta",
+   "replace": "bonorum ornamenta",
+   "why": "F1700 col 1170A: bonorem -> bonorum. PLATE a54: -um seen enlarged on a54 (g79 same); TEI had e."
+  },
+  {
+   "work": "11103 Sermones centum (PL 177.899-1210)",
+   "col": "1037C",
+   "find": "Huic sisimile",
+   "replace": "Huic simile",
+   "why": "F0867 col 1037C: sisimile -> simile. PLATE a54: plate prints simile, no si-si; seen enlarged."
+  }
+ ]
+}

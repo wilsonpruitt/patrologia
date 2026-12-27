@@ -7,11 +7,11 @@
   ],
   "series": "pl",
   "volume": 177,
-  "colFirst": "0901",
+  "colFirst": "0899",
   "colLast": "1210A",
-  "sourceWords": 127575,
+  "sourceWords": 127582,
   "sourceNotes": 1332,
-  "sourcePbMarks": 1233,
+  "sourcePbMarks": 1234,
   "chunkCount": 120,
   "chunks": [
     {
@@ -25,16 +25,17 @@
       "volume": 177,
       "chunk": 0,
       "chunkCount": 120,
-      "colContext": "0901",
-      "colFirst": "0901",
+      "colContext": "0899",
+      "colFirst": "0899",
       "colLast": "0903C",
       "heads": [
+        "SERMONES CENTUM.",
         "PRAEFATIO.",
         "SERMO PRIMUS *In Dedicatione ecclesiae historice.*"
       ],
-      "words": 1130,
+      "words": 1138,
       "noteCount": 15,
-      "incipit": "Cum, Scriptura teste, lucerna sit pedibus nostris verbum"
+      "incipit": "## PRAEFATIO. Cum, Scriptura teste, lucerna sit pedibus"
     },
     {
       "workIdno": 3193,

@@ -1,0 +1,57 @@
+# SETUP: *Sermones centum* (idno 11103, PL 177.899-1210)
+
+Setup agent (Sonnet 5.5), 2026-12-27. F = `translate/victorine-e/`. No translation, commit, push, deploy, paid API or sub-agent. `data/volumes.json` restored after the last chunking (md5 `7507b16e98475490864d7f2f2ae7e671` checked).
+Points that need the coordinator's ruling are marked **RULING**.
+
+## 1. State
+- Chunks: `src/latin/11103/0000-0119.md`, 120 chunks, 127,582 words counted by the chunker (123,382 running Latin tokens without heads and notes); validation OK (1,234 column marks, 1,332 notes). Table: `CHUNKS.tsv`.
+- Stints (`STINTS.tsv`): **S154-S172, 19 stints**, every one begins at a sermon head (none inside a sermon). Words: 7059, 6596, 6295, 5904, 6487, 6168, 6178, 6285, 6400, 7454, 6723, 6733, 6663, 7398, 7694, 7521, 6330, 6653, 7453. **RULING:** the brief's 6,300-7,300 window cannot be met for all stints while cutting between sermons (tested: 18 or 19 stints within 6,300-7,300 is impossible; 19 within 5,800-7,600 needs one cut inside a sermon). Outside 6,300-7,300: S157 (5,904), S159-S162 (6,168-6,285), S163 7,454, S167 7,398, S168 7,694, S169 7,521, S172 7,453. Say if the window may be taken soft or one sermon cut is preferred.
+- Packages (`PACKAGES.tsv`): A = S154-S160 (chunks 0000-0041, 0899-1009B, 44,687 words, 688 flags); B = S161-S166 (0042-0078, 1009C-1105D, 40,258 words, 589 flags); C = S167-S172 (0079-0119, 1106A-1210A, 43,049 words, 656 flags). `FLAGS2-A/B/C.tsv`. Even to within stint granularity (the smallest package is 4,400 words under the largest).
+- Flags: `FLAGS-RAW.tsv` and `FLAGS.tsv`, 1,933 after the noise rules (a54 control against g79 and our patched TEI; 1,658 "listed", 275 "view"); 9 flags could not be placed in a chunk (title area). `NAMES-RARE.tsv` = 2,531 rare words or names read the same by plate OCR and by ours (not flags).
+
+## 2. Scans (raw/scans/victorine-e/)
+- Control **a54** = `patrologiaecurs105unkngoog.pdf` (1854); second **g79** = `...28unkngoog.pdf` (1879). 156 sheets (odd columns 899-1209) rendered to `a54/c<odd>.png` and `g79/c<odd>.png`, 300 dpi grey. `PAGE-MAP.tsv` (also in `raw/scans/victorine-e/`); OCR per sheet in `sweep-data/ocr/`.
+- **a54 lacks no sheet. It repeats 13 sheets**: 975, 977, 981, 983, 985, 987, 989, 991, 993, 995, 997, 999, 1001 each stand twice (PDF pages 499-511, then again 512-525). Sheet 979 stands only once, in the second run (PDF 514). The first run skips 979. The better of the two copies (highest text overlap) is the one linked. a54 page numbering: PDF p = (odd col + 23)/2 up to sheet 977, then shifted by the repeat (K 21 at 501-511, K 49 from PDF 512 to the end; PDF 629 = 1209/1210).
+- **g79**: no sheet missing, no repeat; PDF p = (odd col + 11)/2 throughout. Two pairs of leaves stand in reversed order in the g79 PDF (PDF 539 = sheet 1069, 540 = 1067; 551 = 1093, 552 = 1091); the map follows the text. The work ends on 1209/1210 (PDF 610), the next work follows.
+- Title leaf: PDF 461 (a54) / 455 (g79), columns 899/900: end of the preceding work in two columns, then the title, then the preface on the full width.
+
+## 3. Foot of every sheet
+All 156 sheets of a54 were viewed at the foot (and the margins). **No foot notes, no starred notes, no marginal notes.** Only the printer's signature (PATROL. CLXXVII with sheet numbers 29-37) and body text. The `fn` layer is therefore **none**, `cn` **none**. The notes in the TEI are Scripture locators.
+
+## 4. Patches (`data/tei-patches/11103.json`, 23)
+1. The missing title before the preface, restored as in 11101: `<head>SERMONES CENTUM.</head>`, `<head type="book-title">APPENDIX AD HUGONIS OPERA MYSTICA.</head>`, the column mark 0899.
+2. 22 letter repairs, each from the letters seen enlarged on a54 (the reprint reads the same in each case; `why` names the letters): unques > ungues, contemplantur > contemplamur, Creaturi > Creatori, sanctum > sanctam (1015C), mundum > mundam, subjectns > subjectus, charissime > charissimi, dici > diei, Quod > Quos (1099D), arieles > arietes, indnuntur > induuntur, attolitur > attollitur, assitere > assistere, devaret > devoret, adjuc > adhuc, gulture > gutture, Apocalpysi > Apocalypsi, aculcos > aculeos, cruditionem > eruditionem, Dens > Deus, bonorem > bonorum, sisimile > simile.
+- **Not patched, for a reader to see:** 1116D-1117A "judiees" (print is worn; certainly *judices*; the plate shows c/e alike, so I did not patch); 1090D "vulfur" (the plate is worn, g79 reads *vultur*); the g79-only variants (41 "nonword (g79 reads a word)" rows) where a54 agrees with our text, e.g. carnaiis, eece, mirera, hyssope, ipsium, trisittiam, diciplinae: **these stand as the 1854 print has them** (the Migne print has its own misprints); a54 rule: list, do not patch.
+- Heads: all 100 heads were read against the print by OCR crop (and by eye for the doubtful ones). The numerals agree. **"SERMO IX. n festivitate Conceptionis" is the print's**, not ours: the initial *I* is missing on the plate (seen at 2x on c0917); we keep it as printed (the translator reads "In"). **The missing full stops after XVIII, LXX and LXXIX are also the print's** (OCR of the print line shows none). **RULING (small):** keep as printed (my choice) or normalise.
+- Greek: four words (πλατύς, τέλον, ψάλλειν, ἐπιληψία) are in the source as `foreign` and carried into the chunks.
+
+## 5. Lost lines
+`translate/victorine-bundle/lost_lines.py 11103 raw/scans/victorine-e/a54 --test 60`: test found **61 of 61** removed stretches (the check works). It reported **33** stretches; every one is a running head ("SERMONES ... APPENDIX AD HUGONIS OPERA MYSTICA", "PATROL. CLXXVII ... CENTUM", the signature line) at the head or foot of a sheet. **No lost printed line.** (144 further stretches were found elsewhere in our file or in the notes.) Report: `reports/lost_lines_a54.txt`. Not run on g79 (the same lines would be lost in both; not needed). First two pages (899, 901, 903 region) and the last page (1209/1210) read whole against the plate: **the last page agrees word for word** (ends "qui est Deus benedictus in saeculorum saecula. Amen."); the preface and the first sermon opening agree except the printed "ver bis" (a line-break space, kept as the print has it).
+
+## 6. Structure
+- PRAEFATIO + SERMO I-C, 100 heads, none missing, none repeated, no column step-back, no list of sermons anywhere, no front-matter admonition. The only front matter is the title lines (patched).
+- Head wording is printed in the head ("In Dedicatione ecclesiae historice" etc.); sermons LXXXII-LXXXIII, LXXXVII-LXXXVIII, XCII-XCIII have two-part heads ("tertius.--Ex eodem libro ...") as the print.
+- No sermon is for a feast of St Victor. Three (XXV, LXXXIV, XCIX) are for St Augustine's feast.
+
+## 7. Shared text (see `SHARED-SUMMARY.tsv`, `SHARED-ENGLISH.tsv` 612 rows, `CENSUS-SHARED.tsv`, `CENSUS-SHARED-OTHERS.tsv`, `SERMONS.tsv`)
+- Runs of 8 or more words shared with a work already live in our English: **10,649 of 123,382 words (8.6 per cent)**. By work: 90021 (Posteriores excerptiones, part two) 5,454 words; 11082 (De sacramentis) 2,286; 11552 (Richard, Apocalypse) 815; 11512 (Wolbero) 484; 11613 (Foliot) 430; 11101 175; 11536 135; 90031 123; others under 150 each. The brief's "927" for 90021 is far below what the text shows (the big runs are at 960-968 = sermons XXVIII-XXX, LXI, LXII, LXXI, LXXXVIII-XC).
+- Shared with other PL files without English: Augustine (about 920 words in runs), Gregory 330, Bernard 325, Lombard 78, Ivo 54, Werner 34, Isidore 31; `CENSUS-SHARED-OTHERS.tsv` lists works by count. Sermon against sermon: `CENSUS-DOUBLES.tsv` (726 doublet runs). Witnesses are listed, never patched.
+- The 11101 overlap is only 175 words (sermons XLIX, LXI, LXX).
+- RUN.md says some sermons are in English already (Victorine Texts in Translation 8, 2018; I did not open it).
+
+## 7a. Attribution (see `ATTRIBUTION.md`, the heart)
+- Migne anonymous; elenchus: "Appendix ad opera mystica"; end note of 11101: "pars III, sermonibus centum constans, in Appendice ad opera mystica". The preface names no author, house or number. 11101's plan: tenth book of part two "sermones diversos singulos de materia sua editos".
+- The text shows an Augustinian cloister with an abbot (Rule of Augustine "ours", canonici regulares, "abbate nostro", chapter, choir, dormitory); it shows **no St Victor, no Hugh, no Richard**. It shows **a break at sermon XXVIII** (closing formula, length, address, and the start of the 90021 overlap): sermons I-XXVII share 91 words with 90021, XXVIII-XXXVIII 2,240, XXXIX-C 3,123. It does not tell the direction of the shared text. The collection calls itself one *libellus* of 100 sermons.
+- **RULING (the main one):** (a) how to label the author in the introduction and badge (the text allows "an anonymous canon regular of the Victorine school or of the Augustinian milieu", not "Richard" or "Hugh"); (b) whether the introduction may say the sermons "could be" the promised tenth book (the text supports: the form fits, the Judith/Esther/Balaam run sits where book nine lies, the 90021 overlap; it does not support: the plan says one book of part two, Migne says part three, the sermons draw on both Testaments and the liturgy). I recommend "may be, not shown".
+
+## 8. NAMES, NUMBERS, TERMS, Scripture, negatives
+- `NAMES.tsv` (580 name groups, 3,201 occurrences), `NAMES-GLOSSES.tsv` (82 places where the text gives a Hebrew-name meaning or an "id est", checked against the 90021 table in `src/english/90021/cruces.md`: 12 agree with the table (Siloe missus, Sion speculatio, Jericho luna, Bethel domus Dei, Abram, Moab de patre ...), 11 are marked "other" by a crude auto-check, 59 are not in the table). **The auto verdict is crude and must be read**; new meanings not in the 90021 table include Libanus dealbatio, Ruth festinans, Noemi pulchra, Booz fortitudo Dei, Tobias bonus Domini, Balaam populus vanus, Balac lingens/elidens/involvens, Madian iniquitas, Aram/Aran excelsus, Raphidim sanitas judicii vel visio oris sufficiens, Horma anathema, Joannes Dei gratia, Belial absque jugo. Several "other" hits (Babylon, Sion = Ecclesia) are "id est" equivalents, not meanings.
+- `NUMBERS.tsv` (1,063 number words, print check on both copies: 923 agree, 135 OCR noise in a copy, 5 CHECK; the 5 are g79 variants or worn print, a54 agrees with ours) and `NUMBERS-LISTS.tsv` (534 places: the number word and the 45 words after it, for the members of a symbolic list).
+- `CENSUS-TERMS.tsv` (190 terms by column), `CENSUS-SCRIPTURE.tsv` (1,654 locators; `-WRONG` 158 rows; not hand-adjudicated), `CENSUS-NEGATIVES.tsv`, `CENSUS-AUTHORITIES.tsv`, `CENSUS-OPPONENTS.tsv`, `FATHERS.tsv`, `MANNER.tsv`, `ATTRIBUTION-TABLE.tsv`.
+
+## 9. What was not done
+- The 1,933 flags were not all read: I adjudicated the ones where both OCR copies agree against ours (about 140, 22 patched), and every "ours is a non-word" row with the plate for the doubtful ones. The rest go to the three readers in `FLAGS2-A/B/C.tsv`.
+- `lost_lines.py` not run on g79.
+- Scripture locators and the Hebrew-name verdicts not hand-adjudicated.
+- `ATTRIBUTION-TABLE.tsv` and `ATTRIBUTION.md` per-sermon columns were built from the census before the last letter patches; the figures differ by under 0.1 per cent from `SERMONS.tsv` (which is current). No `data/plate-notes/coverage.json` or `data/plate-reads.json` entry was touched or needed.
+- Nothing translated, committed, pushed or deployed.
