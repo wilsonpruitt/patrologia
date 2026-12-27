@@ -89,3 +89,20 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | καταφρόνησις | contempt | |
 | ἄστεγος χείλεσιν | he who cannot keep his lips in | Prov 10:8, twice here |
 | μακροθυμέω in Luke 18:7 | to be slow with | T note |
+## Added from S2
+| Greek | English | why |
+|---|---|---|
+| παῤῥησία (bad sense) | boldness | as in our Dorotheus; T note in 16. Good sense stays "confidence" |
+| πλεονεξία, πλεονέκτης | covetousness, the covetous man | |
+| δωροληψία, δωρολήπτης | taking of gifts, taker of gifts | |
+| τόκος, τοκίζω, τοκιστής | interest, lend at interest, usurer | |
+| σκνιφότης | stinginess | |
+| περισπασμός | distraction | T note in 14 (Ecclesiastes, Martha) |
+| ἀκτήμων, ἀκτημοσύνη | without possessions, to be without possessions | |
+| ἁπλότης | simplicity (also openhandedness) | T note in 10 |
+| ὀλιγόψυχος, μικροψυχία | of little soul, littleness of soul | |
+| ἄφρων | senseless | |
+| συντυχία | meeting | |
+| ἐνδελεχίζω | be constantly with | Sir 9:4 |
+| μονάστρια · κανονική | nun · canoness | |
+| ποθούμενος, πολυπόθητος (of Christ) | longed for, much-desired | |

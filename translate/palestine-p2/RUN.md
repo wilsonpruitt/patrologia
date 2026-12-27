@@ -24,3 +24,5 @@
 - **S2, S3, S4 RUNNING.**
 - **S3 DONE** (.29M; ap-007 to 009; 182 notes). Doubts in REPORT-S3.md, to settle after the blind read. Ecclesiastes is NOT in the Bible used by places.py: those references rest on knowledge until checked. **S5 RUNNING.**
 - **S4 DONE** (.35M; ap-010 to 012; 205 notes). S4 did not re-read each file against the Greek: the blind reader of 26-35 is told so. **S6 RUNNING.** Stints cost about .3 each, not .25: translation now seen at about 4.2M, whole at about 7M of the 8M.
+- **S2 DONE** (.37M; ap-004 to 006; 210 notes). 744.34 "not": coordinator looked at both copies: a word of about two letters stands after οὗτινος (οὐ or μή), so the negative is on the plate. **S7 RUNNING** (with S5, S6). Stints so far .30 .37 .29 .35: average .33; whole phase now seen at about 7.3M of 8M.
+- OWED after the stints: all Ecclesiastes places against `~/wpb/raw/swete-ocr/vol2_djvu.txt`.
