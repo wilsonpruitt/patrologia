@@ -21,3 +21,4 @@
 - **S163 DONE** (.55M; 0054-0060; 4 `[cj:]`, 3 `[var:]`; 1 patch applied). For the About: the priest and the toad in the chalice (L, 1042D-1043B), "our abbot". **S164, S165, S166 RUNNING.** Spending 5.60M.
 - **S165 DONE** (.49M; 0066-0072; 4 `[cj:]`; 2 commas). LVIII (1077B) cites LII. **S164, S166, S167 RUNNING.** Spending 6.09M.
 - **S164 DONE** (.52M; 0061-0065; 4 `[cj:]`; 2 commas). LVII on bad prelates (1072D-1073A). **S166, S167, S168 RUNNING.** Spending 6.61M, 12 of 19 stints: about .47M each; forecast 6.61 + 7 x .49 + harmonise 1.4 + blind 1.1 = 12.5M, and the coordinator.
+- **S166 DONE** (.50M; 0073-0078; 4 `[cj:]`, 1 `[var:]`; 2 patches applied). **"Would that he may be Gideon, not Abimelech" (LXIII, 1095C), beside the letters on abbot Ervisius (`ATTRIBUTION.md` § 11).** **S167, S168, S169 RUNNING.** Spending 7.11M.

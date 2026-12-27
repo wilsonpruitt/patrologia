@@ -791,6 +791,20 @@
    "find": "Booz panem\nacetum, et",
    "replace": "Booz panem,\nacetum, et",
    "why": "S164: the comma of the print"
+  },
+  {
+   "work": "11103",
+   "col": "1090D",
+   "find": "vulfur",
+   "replace": "vultur",
+   "why": "S166: a54 broken t, g79 clean / ae in both prints"
+  },
+  {
+   "work": "11103",
+   "col": "1092C",
+   "find": "coedentem",
+   "replace": "caedentem",
+   "why": "S166: a54 broken t, g79 clean / ae in both prints"
   }
  ]
 }

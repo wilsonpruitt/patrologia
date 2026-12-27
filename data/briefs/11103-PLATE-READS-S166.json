@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S166, 11103, chunks 0073-0078. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at doubtful places.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 1090D, 1091B, 1092C, 1094C, 1095D, 1096A-C, 1097C, 1098A, 1099C, 1100C, 1102A, 1104A, 1105A, 1105C)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1089D",
+   "to": "1090",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1089",
+   "source": "a54 c1089.png",
+   "found": "From the head of Sermon LXII. As ours, but 1090D 'vul:ur', a broken t (ours 'vulfur'; g79 clean 'vultur'). The Martial lines set apart."
+  },
+  {
+   "from": "1091",
+   "to": "1092",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1091",
+   "source": "a54 c1091.png",
+   "found": "As ours, but 1092C 'caedentem' (ours 'coedentem'; g79 the same as a54). 1091B 'sordide suis voluptatibus' (g79 the same), 1092B 'praemebamur', 1092C 'superato. et'."
+  },
+  {
+   "from": "1093",
+   "to": "1094",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1093",
+   "source": "a54 c1093.png",
+   "found": "As ours. 1094C 'Buccinatae' (g79 'Buccinate'), 1094D 'succindentur'."
+  },
+  {
+   "from": "1095",
+   "to": "1096",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1095",
+   "source": "a54 c1095.png",
+   "found": "As ours. 1095D 'Jonathae', 1096A 'cogitationes', 1096B 'et ita', 1096C 'thus' (g79 the same), 1096B-C 'quetidie' (g79 'quotidie')."
+  },
+  {
+   "from": "1097",
+   "to": "1098",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1097",
+   "source": "a54 c1097.png",
+   "found": "As ours. 1097C 'mente' (g79 the same), 1097D 'inquam, auream', 1098A 'magua'."
+  },
+  {
+   "from": "1099",
+   "to": "1100",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1099",
+   "source": "a54 c1099.png",
+   "found": "As ours. 1099C 'nam feminae exarserunt', 1100C 'eos ... eos' (g79 the same)."
+  },
+  {
+   "from": "1101",
+   "to": "1102",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1101",
+   "source": "a54 c1101.png",
+   "found": "As ours. Band letter D beside 'saecula. Amen.'"
+  },
+  {
+   "from": "1103",
+   "to": "1104",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1103",
+   "source": "a54 c1103.png",
+   "found": "As ours. 1104A 'perfida', '(Psal. xcxiii)', 1104B 'solummoao'."
+  },
+  {
+   "from": "1105A",
+   "to": "1105D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1105",
+   "source": "a54 c1105.png",
+   "found": "Left column, to the end of Sermon LXV. As ours. 1105A 'coeperunt', 1105C 'qui spinarum' (g79 the same)."
+  }
+ ]
+}

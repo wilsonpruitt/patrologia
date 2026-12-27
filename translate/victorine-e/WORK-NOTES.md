@@ -56,3 +56,7 @@ I read all four markers with their Latin: right; all stay. Tables bind. *cyperus
 ## After S164, coordinator's rulings
 I read all four markers and the close of LVII against the Latin: right. All stay. "onycha", "stacte", "stubbornness": YES. Ruth and Boaz as he has them in each sermon, not levelled: YES.
 **For the end (coordinator), verse lines to be set apart by hand in Latin and English after the last chunking:** 0927B (0011), 1013A (0043), 1060B (0061), and reader C's list (1111B, 1130B, 1133C, 1135C, 1164D-1165A).
+
+## After S166, coordinator's rulings
+I read all five markers and 1094D-1097A against the Latin: right, no negative lost. All stay (1096C *jus*, 1099C `[var:]` too). "our manner of life is in heaven" at 1101D: YES. 1090D verse lines: by hand at the end.
+**Every stint: "our prelate", "our abbot", quarrels in the house: list each place with its column.**
