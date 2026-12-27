@@ -19,3 +19,4 @@
 - **S161 DONE** (.48M; 0042-0047; 5 `[cj:]`; no patch). The house: Augustine's Rule in its own words (1018D). **S162, S163, S164 RUNNING.** Spending 4.60M; forecast 19 stints 9.1 + setup .9 + harmonise 1.4 + blind 1.1 = 12.6M, and the coordinator.
 - **S162 DONE** (.45M; 0048-0053; 2 `[cj:]`, 2 `[var:]`; 1 patch applied, the locator at 1029C left). **"According to the assertion of our masters" = Hugh's teaching (`ATTRIBUTION.md` § 9).** **S163, S164, S165 RUNNING.** Spending 5.05M.
 - **S163 DONE** (.55M; 0054-0060; 4 `[cj:]`, 3 `[var:]`; 1 patch applied). For the About: the priest and the toad in the chalice (L, 1042D-1043B), "our abbot". **S164, S165, S166 RUNNING.** Spending 5.60M.
+- **S165 DONE** (.49M; 0066-0072; 4 `[cj:]`; 2 commas). LVIII (1077B) cites LII. **S164, S166, S167 RUNNING.** Spending 6.09M.

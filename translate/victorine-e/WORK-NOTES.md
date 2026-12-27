@@ -48,3 +48,7 @@ I read all four markers and 1030B-C against the Latin and 11082: right. Tables b
 
 ## After S163, coordinator's rulings
 I read all markers and the story of the priest whole against the Latin: right, and it is told as a story. All six stay; 1043A *consueverat* now has a `[cj:]` too (*consenuerat*: as printed *et tamen* has no sense). 1041D, 1045A, 1048D by the sense, crux; "the rigor of the order": YES.
+
+## After S165, coordinator's rulings
+I read all four markers with their Latin: right; all stay. Tables bind. *cyperus*, "cassia", "refreshment" (LVI the same): YES. 1089D crux only.
+**For a later correction of the live 90021 (list, not now):** 0636A *ad notitiam*: the sermon has *ad normam recte vivendi*, "to the rule of right living".

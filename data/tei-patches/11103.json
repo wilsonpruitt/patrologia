@@ -763,6 +763,20 @@
    "find": "Regnabit Deus tuas,",
    "replace": "Regnabit Deus tuus,",
    "why": "S163: blotted u in a54, clean in g79"
+  },
+  {
+   "work": "11103",
+   "col": "1085A",
+   "find": "robusti,\ncorticis",
+   "replace": "robusti\ncorticis",
+   "why": "S165: no comma in the print"
+  },
+  {
+   "work": "11103",
+   "col": "1085B",
+   "find": "Quasi namque, molestia",
+   "replace": "Quasi namque molestia",
+   "why": "S165: no comma in the print"
   }
  ]
 }

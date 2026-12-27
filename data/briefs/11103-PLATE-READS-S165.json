@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S165, 11103, chunks 0066-0072. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at the places named.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 1078D, 1079C-D, 1082B-C, 1084B-C, 1085A-C, 1088C-D)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1073B",
+   "to": "1074",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1073",
+   "source": "a54 c1073.png",
+   "found": "From the head of Sermon LVIII. As ours."
+  },
+  {
+   "from": "1075",
+   "to": "1076",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1075",
+   "source": "a54 c1075.png",
+   "found": "As ours."
+  },
+  {
+   "from": "1077",
+   "to": "1078",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1077",
+   "source": "a54 c1077.png",
+   "found": "As ours; 'nobilitum' and 'satisfactionem ferrum' are the print's."
+  },
+  {
+   "from": "1079",
+   "to": "1080",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1079",
+   "source": "a54 c1079.png",
+   "found": "As ours; 1079D 'in mentibus', 1080C 'plenitudino' are the print's."
+  },
+  {
+   "from": "1081",
+   "to": "1082",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1081",
+   "source": "a54 c1081.png",
+   "found": "As ours; 1082C 'distinctio Dei et populi' is the print's."
+  },
+  {
+   "from": "1083",
+   "to": "1084",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1083",
+   "source": "a54 c1083.png",
+   "found": "As ours; 1083B 'naec', 1084C 'singulari ter' seen."
+  },
+  {
+   "from": "1085",
+   "to": "1086",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1085",
+   "source": "a54 c1085.png",
+   "found": "Two commas of ours not in the print, 1085A, 1085B (patches). 1085C 'egredientes', 1086C 'Iste' are the print's."
+  },
+  {
+   "from": "1087",
+   "to": "1088",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1087",
+   "source": "a54 c1087.png",
+   "found": "As ours; 1088D no moon."
+  },
+  {
+   "from": "1089",
+   "to": "1089D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1089",
+   "source": "a54 c1089.png",
+   "found": "To the end of Sermon LXI, left column. As ours."
+  }
+ ]
+}
