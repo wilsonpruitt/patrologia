@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S163, 11103, chunks 0054-0060. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at doubtful places.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 1041B-D, 1042B, 1043A, 1044C, 1045A-C, 1046A, 1048A-D, 1050B-C, 1051A, 1051C)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1039C",
+   "to": "1040",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1039",
+   "source": "a54 c1039.png",
+   "found": "From the head of Sermon L. As ours. 1040B 'in spiritum', the print's."
+  },
+  {
+   "from": "1041",
+   "to": "1042",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1041",
+   "source": "a54 c1041.png",
+   "found": "As ours. 1041A 'uuiversum', 1041C 'justi ficantur' (g79 joined), 1041B 'militiam', 1041D 'qui prope', 1042B 'aedificat', 'ei inferant' (g79 the same), 1042C 'horae'. 1042C and 1042D stops wanting."
+  },
+  {
+   "from": "1043",
+   "to": "1044",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1043",
+   "source": "a54 c1043.png",
+   "found": "As ours. 1043A 'consueverat', 1044C 'significant' (g79 the same)."
+  },
+  {
+   "from": "1045",
+   "to": "1046",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1045",
+   "source": "a54 c1045.png",
+   "found": "As ours. 1045A 'servierant', 1045C 'non per poenitentiam', 1046A 'si simus' (g79 the same); 1045C 'vivificabit', g79 'vivificavit'."
+  },
+  {
+   "from": "1047",
+   "to": "1048",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1047",
+   "source": "a54 c1047.png",
+   "found": "As ours. 1048A 'quando', 1048B 'universitatis', 1048D 'pejora', 'Patrem' (g79 the same). The bracket [superbae] is printed."
+  },
+  {
+   "from": "1049",
+   "to": "1050",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1049",
+   "source": "a54 c1049.png",
+   "found": "As ours, but 1050B second 'tuus' blotted (ours 'tuas'; g79 clean 'tuus'). 1049A 'interit', 1050A 'uuiversus'."
+  },
+  {
+   "from": "1051",
+   "to": "1052",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1051",
+   "source": "a54 c1051.png",
+   "found": "As ours. 1051A 'nequeumt', 1051C 'dilectis' (g79 the same), 'arbritrium'."
+  },
+  {
+   "from": "1053",
+   "to": "1054",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1053",
+   "source": "a54 c1053.png",
+   "found": "As ours. 1053C 'Ponat enim'. 1054D two hyphens lost at the line end."
+  },
+  {
+   "from": "1055",
+   "to": "1056",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1055",
+   "source": "a54 c1055.png",
+   "found": "As ours. 1055D 'voluerit expedire', no 'et'. 1056D a semicolon after 'Belial'."
+  },
+  {
+   "from": "1057A",
+   "to": "1057A",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1057",
+   "source": "a54 c1057.png",
+   "found": "To the end of Sermon LIII. As ours."
+  }
+ ]
+}

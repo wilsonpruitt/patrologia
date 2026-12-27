@@ -45,3 +45,6 @@ I read all five markers and 1018A-1019A against the Latin: right, no negative lo
 
 ## After S162, coordinator's rulings
 I read all four markers and 1030B-C against the Latin and 11082: right. Tables bind. Jer. 3:11 stays `[var:]`; 1038A stays. "On the birthday of the Lord" (*In natali*), "community", "dwellers": YES. 1024D, 1032B crux only.
+
+## After S163, coordinator's rulings
+I read all markers and the story of the priest whole against the Latin: right, and it is told as a story. All six stay; 1043A *consueverat* now has a `[cj:]` too (*consenuerat*: as printed *et tamen* has no sense). 1041D, 1045A, 1048D by the sense, crux; "the rigor of the order": YES.
