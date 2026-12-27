@@ -11,3 +11,4 @@
 - **READER A DONE** (.2M; 899-1009: 26 patches, applied, re-chunked; `SETUP2-A.md`; *pertrabuntur* 0942B is a54's slip: read *pertrahuntur*). **S155, S156 and reader C RUNNING.** Spending 1.2M.
 - **S155 DONE** (.42M; 0008-0013; 5 `[cj:]` with the coordinator's at 0920D). Read sermon XV and the markers: right. **S156, S157 and reader C RUNNING.** Spending 1.62M.
 - **S156 DONE** (.43M; 0014-0019; 1 `[var:]`; 3 patches applied, one of them, 0937A *in justitia*, turned the sense round). Coordinator read sermon XXIII in part: right. For the About: XXIII, to priests at a synod. **S157, S158 and reader C RUNNING.** Spending 2.05M.
+- **S157 DONE: THE TENTH BOOK (I-XXVII) IS TRANSLATED**, and XXVIII (.49M; 0020-0024; 1 `[cj:]`). **S158, S159 and reader C RUNNING.** Spending 2.54M.

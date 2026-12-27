@@ -383,8 +383,8 @@
    "work": "11103",
    "col": "0954A",
    "find": "(Num XIII, XIV)",
-   "replace": "(Num. XIII, XIV)",
-   "why": "reader A: a54 prints a full stop after Num (enlarged); locator point only"
+   "replace": "<note>(Num. XIII, XIV)</note>",
+   "why": "reader A: a54 prints a full stop after Num (enlarged); locator point only ; S157: markup, an ordinary locator, tagged as a note"
   },
   {
    "work": "11103",

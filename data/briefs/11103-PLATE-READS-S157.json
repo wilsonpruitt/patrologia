@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S157, 11103, chunks 0020-0024. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at doubtful places.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 0950D, 0957C-D, 0963C)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0949D",
+   "to": "0950",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0949",
+   "source": "a54 c0949.png",
+   "found": "From the head of Sermon XXV. As ours. 0950C 'ex un fide', 0950D 'hyacintini', the print's; a speck before 'patronus', none in g79."
+  },
+  {
+   "from": "0951",
+   "to": "0952",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0951",
+   "source": "a54 c0951.png",
+   "found": "As ours, patches of reader A included. 0951B 'hyssope', 0951D comma after 'aspirando', 0952B 'In hac vita', the print's."
+  },
+  {
+   "from": "0953",
+   "to": "0954",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0953",
+   "source": "a54 c0953.png",
+   "found": "As ours. 0953C 'Rapnidim', 'descenderat', 0954B 'hyacintho. Principes', the print's."
+  },
+  {
+   "from": "0955",
+   "to": "0956",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0955",
+   "source": "a54 c0955.png",
+   "found": "As ours; 0956D 'Isti sunt dies' plain. 0955A 'mane', 0955B 'notitiae veritatem' and 'jndicii', 0955D 'mundificata', 0956D 'conservationem', the print's."
+  },
+  {
+   "from": "0957",
+   "to": "0958",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0957",
+   "source": "a54 c0957.png",
+   "found": "As ours; 0957D 'voramus' (r broken). 0957C 'in intestinis' (g79 too), 0958C 'carnis', 'vestram', the print's."
+  },
+  {
+   "from": "0959",
+   "to": "0960",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0959",
+   "source": "a54 c0959.png",
+   "found": "As ours. No stop before 'Amen' 0960B; 0960C 'per quam', the print's."
+  },
+  {
+   "from": "0961",
+   "to": "0962",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0961",
+   "source": "a54 c0961.png",
+   "found": "As ours. 0962B no stop after 'defendunt', 'fedantur', 'terrae ignorantiae', 0962D 'tranquilliate', the print's."
+  },
+  {
+   "from": "0963",
+   "to": "0964A",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0963",
+   "source": "a54 c0963.png",
+   "found": "As ours to the end of Sermon XXVIII. 0963C 'majora conantur', 'consilii' (g79 too), 0964A 'finiri, Jesus Christus', the print's."
+  }
+ ]
+}

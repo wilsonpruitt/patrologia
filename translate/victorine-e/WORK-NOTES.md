@@ -25,3 +25,7 @@ I read sermon XV whole and every marker against the Latin: right, no negative lo
 ## After S156, coordinator's rulings
 I read sermon XXIII to 0943A against the Latin: right, strong, no negative lost. Its tables bind (the parts of the body, XXI). *convulsam* "uprooted", *bibliotheca* "Bible" (0940C), "the lord pope", rock / crag / stone: YES. 0941B *petram*, 0945D: crux only. 0942B *pertrahuntur* is in the 1854 print too: note there corrected.
 **Reader A filled his flag rows by rule and missed two real faults (0937A, 0949A): the stints S157-S160 look at every flag row of their range on the page.**
+
+## After S157, coordinator's rulings
+I read every marker and the shared places against the Latin and 90021: right. Its tables bind; **table 2, the closing formula of XXVIII-C, binds every later stint.** 0957C stays; **0963C marker OUT**, crux only (it construes). 0964A, 0956D: crux only. "Phase" / "passing over" in XXVII: YES. 0954A: the locator is a note now.
+**For a later correction of the live 90021 (list, not now):** 0764C *spiritualis exercitationis*: the sermon has *exsultationis*, "spiritual exultation", which answers sloth.
