@@ -16,3 +16,4 @@
 - **S158 DONE** (.49M; 0025-0030; 7 `[cj:]`; 1 patch applied). `rechunk.sh`, `show_marks.py`, `add_patch.py` in `../victorine-bundle/`. **S159, S160, S161 RUNNING.** Spending 3.16M.
 - **S159 DONE** (.49M; 0031-0035; 2 `[cj:]`; no patch). **FOUND: XXXVI claims XVII as the preacher's own (`ATTRIBUTION.md` § 6).** **S160, S161, S162 RUNNING.** Spending 3.65M.
 - **S160 DONE** (.47M; 0036-0041; 2 `[cj:]`; no patch). For the About: the ape on the pinnacle of the temple (XL, 1003C-1004B), with Bernard's *On Consideration* (a date: after about 1150). **S161, S162, S163 RUNNING.** Spending 4.12M.
+- **S161 DONE** (.48M; 0042-0047; 5 `[cj:]`; no patch). The house: Augustine's Rule in its own words (1018D). **S162, S163, S164 RUNNING.** Spending 4.60M; forecast 19 stints 9.1 + setup .9 + harmonise 1.4 + blind 1.1 = 12.6M, and the coordinator.

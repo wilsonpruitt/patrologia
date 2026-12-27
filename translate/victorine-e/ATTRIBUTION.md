@@ -149,3 +149,6 @@ XXXVI (0990D), in the second series, on myrrh: "Hujus quoque, ut **in alio quoda
 
 ## 7. Date (S160, coordinator)
 XL (1004A-B) quotes "the venerable and praiseworthy Bernard of Clairvaux, in the book *On Consideration*" (written about 1148-1153), without calling him saint (canonized 1174). So the sermon is after about 1150, and nothing in the title given him points past 1174. Richard died in 1173.
+
+## 8. The house, from XLII-XLV (S161; `reports/S161.md` has the list with columns)
+Six common places (refectory, labor, cloister, choir, dormitory, chapter, 1017B-C); the chapter of faults (1018A-1019C). **1018D uses the words of Augustine's Rule without naming it:** "etiamsi non abscesserit, de societate projiciatur. Nec hoc fit crudeliter, sed misericorditer, ne contagione pestifera plurimos perdat". With XCIX ("in Regula nostra", 1206C-D): a house under Augustine's Rule. 1023D repeats a sentence of XXIV (first series). No house, abbot or saint is named here.

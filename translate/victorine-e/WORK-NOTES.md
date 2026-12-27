@@ -39,3 +39,6 @@ I read both markers and the passages on myrrh against the Latin: right. Both `[c
 
 ## After S160, coordinator's rulings
 I read both markers and the ape on the temple (1003C-1004B) against the Latin: right, and alive. Tables bind: **table 2, the city.** *platea* "street", *presbyter* "priest", *Dominator* "the Ruler" (Mal. 3:1; S161 too): YES. Both markers stay. 1004A, 0997B, 0997C: crux only.
+
+## After S161, coordinator's rulings
+I read all five markers and 1018A-1019A against the Latin: right, no negative lost. Tables bind (the cloister, table 2). All markers stay. *conventus* "assembly", *conventiculum* "conventicle", *clamati* "accused", "crucible", *broie*: YES. *aes* "bronze" of a trumpet, "brass" of the furnace: YES. 1013A verse break: by hand at the end, with 0927B.

@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S161, 11103, chunks 0042-0047. a54 = 1854, the control, every column word by word against our Latin, corner numbers seen; g79 = 1879, opened only where a word was doubtful.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye, half columns: 1009B-D, 1010B-D, 1015B-D, 1018B-D, 1020B-D, 1022A-B, 1023B-D; by its OCR: 1014C, 1018A, 1022C, 1024A)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1009B",
+   "to": "1010D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1009",
+   "source": "a54 c1009.png",
+   "found": "As ours after reader B's patch at 1010A. The print's own: 1009C 'affectum', 1010A 'perfectus', 1010C 'septulum', 'stanuum'. g79 seen here: the same; it alone has 'Probatorum', 'scientes'."
+  },
+  {
+   "from": "1011A",
+   "to": "1012D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1011",
+   "source": "a54 c1011.png",
+   "found": "As ours. The print's own: 1011D 'unusquisque opus', 1012A 'judicii. declarabit'."
+  },
+  {
+   "from": "1013A",
+   "to": "1014D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1013",
+   "source": "a54 c1013.png",
+   "found": "As ours; the distich is two indented lines. The print's own: 1013C 'arbor aromata', 1014C 'tenacitem'."
+  },
+  {
+   "from": "1015A",
+   "to": "1016D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1015",
+   "source": "a54 c1015.png",
+   "found": "As ours after reader B's patch at 1016D ('segregare se'). 1015D 'Eccclesia est in coelo, partim'. g79 seen: 'Ecclesia', 'charitatem Dei'."
+  },
+  {
+   "from": "1017A",
+   "to": "1018D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1017",
+   "source": "a54 c1017.png",
+   "found": "As ours. 1018A 'gustam' (g79 'gustum'); 1018C 'broie', 'constrictorum' both prints."
+  },
+  {
+   "from": "1019A",
+   "to": "1020D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1019",
+   "source": "a54 c1019.png",
+   "found": "As ours. 1020C 'accessit', 1020D 'carius', 'amatus (sic) indagatione' both prints."
+  },
+  {
+   "from": "1021A",
+   "to": "1022D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1021",
+   "source": "a54 c1021.png",
+   "found": "As ours. 1022A 'projiciamur' both prints; 1022C 'Vtro' (g79 'Viro')."
+  },
+  {
+   "from": "1023A",
+   "to": "1024B",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1023",
+   "source": "a54 c1023.png",
+   "found": "As ours after reader B's patch at 1024A ('fratres': the last letter worn in a54). 1023C 'per gratiam', 1023D 'gratulantur' both prints; 'que' (g79 'quae')."
+  }
+ ]
+}
