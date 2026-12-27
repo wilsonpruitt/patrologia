@@ -205,5 +205,32 @@
   "chunk_find": "ut perpraedictum [1003A]",
   "chunk_replace": "ut per praedictum [1003A]",
   "why": "a54 sheet 1001 ends the line ut per- and sheet 1003 begins praedictum; a line-break hyphen of two words (per praedictum), ours fused them to one nonword; same class as mihi-/ipsi at 0967A"
+ },
+ {
+  "col": "1007A",
+  "chunk": "0041",
+  "tei_find": "habitatio daemoniorium,",
+  "tei_replace": "habitatio daemoniorum,",
+  "chunk_find": "habitatio daemoniorium,",
+  "chunk_replace": "habitatio daemoniorum,",
+  "why": "a54 OCR and eye daemoniorum; g79 the same; ours inserts an i (daemoniorium, a nonword)"
+ },
+ {
+  "col": "1007C",
+  "chunk": "0041",
+  "tei_find": "Et facta est est domus Domini",
+  "tei_replace": "Et facta est domus Domini",
+  "chunk_find": "Et facta est est domus Domini",
+  "chunk_replace": "Et facta est domus Domini",
+  "why": "a54 enlarged: a single est (Et facta est domus Domini); g79 single est; ours doubles est; a doubled word in ours not in either print"
+ },
+ {
+  "col": "1007D",
+  "chunk": "0041",
+  "tei_find": "habitationi mancipatunt.",
+  "tei_replace": "habitationi mancipatum.",
+  "chunk_find": "habitationi mancipatunt.",
+  "chunk_replace": "habitationi mancipatum.",
+  "why": "g79 mancipatum; a54 worn final m (reads uni/uni, enlarged); ours nt; mancipatum agrees with peccatorem; nonword to word"
  }
 ]

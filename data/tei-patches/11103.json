@@ -308,6 +308,188 @@
    "find": "in omni loco:",
    "replace": "in omni loco.",
    "why": "S154, both prints"
+  },
+  {
+   "work": "11103",
+   "col": "0914A",
+   "find": "dicebat: <hi>Christi bonus odor sumus Deo in omni loco: <note>",
+   "replace": "dicebat: <hi>Christi bonus odor sumus Deo in omni loco. <note>",
+   "why": "reader A: a54 prints a full stop after loco (enlarged), ours has a colon"
+  },
+  {
+   "work": "11103",
+   "col": "0915B",
+   "find": "Philippus in Seythia, Matthaeus",
+   "replace": "Philippus in Scythia, Matthaeus",
+   "why": "reader A: a54 Scylhia (S, c with no bar, y, t printed as l, h); g79 reads Scythia"
+  },
+  {
+   "work": "11103",
+   "col": "0916A",
+   "find": "candidiores sunt nive: nitidiores",
+   "replace": "candidiores sunt nive; nitidiores",
+   "why": "reader A: both prints have a semicolon after nive (enlarged on a54)"
+  },
+  {
+   "work": "11103",
+   "col": "0918D",
+   "find": "annulus, muronula, pecten",
+   "replace": "annulus, murenula, pecten",
+   "why": "reader A: a54 murenula: 4th letter is e (eye with bar, as the e of pecten and Sequuntur on the line); g79 reads murenula clearly; ours has o"
+  },
+  {
+   "work": "11103",
+   "col": "0923C",
+   "find": "per consilinm providi",
+   "replace": "per consilium providi",
+   "why": "reader A: a54 consili?m: the u is filled/worn (reads closed like o, not n; the n of intellectum on the same line is open); g79 consilium; ours has n"
+  },
+  {
+   "work": "11103",
+   "col": "0924A",
+   "find": "restituatur, raesens saeculum",
+   "replace": "restituatur, praesens saeculum",
+   "why": "reader A: a54 shows ræsens: the p is broken off (only a stub of the stem and a trace of the bowl is left), g79 praesens; ours raesens is a nonword"
+  },
+  {
+   "work": "11103",
+   "col": "0925B",
+   "find": "in quam niqui\nde valle",
+   "replace": "in quam iniqui\nde valle",
+   "why": "reader A: a54 prints niqui after a blank the width of a letter (first i lost to wear); g79 iniqui; sense (iniqui de valle iniquitatis)"
+  },
+  {
+   "work": "11103",
+   "col": "0938C",
+   "find": "sicut supra dictum est.\npossideat",
+   "replace": "sicut supra dictum est,\npossideat",
+   "why": "reader A: a54 prints comma after est (enlarged); stop only, the clause continues into possideat"
+  },
+  {
+   "work": "11103",
+   "col": "0950A",
+   "find": "litteras mortis suae:",
+   "replace": "litteras mortis suae;",
+   "why": "reader A: a54 and g79 both print a semicolon after suae"
+  },
+  {
+   "work": "11103",
+   "col": "0952D",
+   "find": "in haereaitatem",
+   "replace": "in haereditatem",
+   "why": "reader A: a54 prints a worn form read hæreaitatem (d closed to a); g79 hereditatem; ours nonword. a54 d lost, letters seen: a for d"
+  },
+  {
+   "work": "11103",
+   "col": "0952D",
+   "find": "multo pretiosor\nauro",
+   "replace": "multo pretiosior\nauro",
+   "why": "reader A: a54 line-break pretio-/sior, g79 pretiosior; ours dropped i"
+  },
+  {
+   "work": "11103",
+   "col": "0952B",
+   "find": "non consecuti misericordiam; nunc",
+   "replace": "non consecuti misericordiam, nunc",
+   "why": "reader A: a54 and g79 both print a comma after misericordiam; stop only"
+  },
+  {
+   "work": "11103",
+   "col": "0954A",
+   "find": "(Num XIII, XIV)",
+   "replace": "(Num. XIII, XIV)",
+   "why": "reader A: a54 prints a full stop after Num (enlarged); locator point only"
+  },
+  {
+   "work": "11103",
+   "col": "0956D",
+   "find": "<hi>In sunt dies quos observare",
+   "replace": "<hi>Isti sunt dies quos observare",
+   "why": "reader A: a54 and g79 both print Isti sunt dies (a54 enlarged line \"Isti sunt dies quos observare debetis\"); ours \"In\" lost \"sti\"; a quotation start, sense-relevant (Levit. XXIII)"
+  },
+  {
+   "work": "11103",
+   "col": "0957D",
+   "find": "Caput\nejus volamus, quando cogitamus",
+   "replace": "Caput\nejus voramus, quando cogitamus",
+   "why": "reader A: a54 prints vo[broken]amus, the r worn to a small mark with no ascender (no l); g79 voramus; the whole passage runs Caput voramus; ours volamus"
+  },
+  {
+   "work": "11103",
+   "col": "0967A",
+   "find": "Sufficit mihiipsi\nintendere",
+   "replace": "Sufficit mihi ipsi\nintendere",
+   "why": "reader A: both prints break the line mihi-/ipsi with a hyphen; ours fused to one nonword mihiipsi; the hyphen is a line-break hyphen of two words"
+  },
+  {
+   "work": "11103",
+   "col": "0970A",
+   "find": "non valemus\nQuaeramus",
+   "replace": "non valemus.\nQuaeramus",
+   "why": "reader A: a54 prints a full stop after valemus (enlarged), g79 a comma; a54 rules, and Quaeramus opens a new sentence; stop only"
+  },
+  {
+   "work": "11103",
+   "col": "0980C",
+   "find": "propugnaculum defensione.\n",
+   "replace": "propugnaculum defensione,\n",
+   "why": "reader A: a54 comma (enlarged), g79 comma; ours full stop, which ends the list of epithets early; stop only"
+  },
+  {
+   "work": "11103",
+   "col": "0983A",
+   "find": "proximi.:\nUt igitur",
+   "replace": "proximi. »\nUt igitur",
+   "why": "reader A: a54 mark after proximi. is a worn closing guillemet (one blob, not a colon: enlarged); g79 reads the guillemet; it closes the Gregory quotation opened with the guillemet at 0982D; quotation bound"
+  },
+  {
+   "work": "11103",
+   "col": "0987B",
+   "find": "habuit quae cum ab angelo",
+   "replace": "habuit, quae cum ab angelo",
+   "why": "reader A: a54 comma after habuit (OCR and eye), g79 comma; ours has none; the relative clause quae cum ab angelo diceretur is then set off; stop only"
+  },
+  {
+   "work": "11103",
+   "col": "0998B",
+   "find": "Hoc opus, hic tabor est.",
+   "replace": "Hoc opus, hic labor est.",
+   "why": "reader A: a54 enlarged: plain l, no crossbar (labor, also Virgil); g79 prints a t (tabor), a slip in the reprint; ours follows g79; a54 rules; sense: a nonword in a Virgil quotation"
+  },
+  {
+   "work": "11103",
+   "col": "1001B",
+   "find": "vidi finem latum mandatum",
+   "replace": "vidi finem, latum mandatum",
+   "why": "reader A: a54 prints a full stop (finem . latum, enlarged), g79 a comma (finem, latum); ours has no mark at all; VARIANT: the full stop before a lowercase word is evidently the slip (Vulgate: finem: latum), so the comma is proposed; either way a mark is lost in ours; stop only"
+  },
+  {
+   "work": "11103",
+   "col": "1003A",
+   "find": "ut perpraedictum\n",
+   "replace": "ut per praedictum\n",
+   "why": "reader A: a54 sheet 1001 ends the line ut per- and sheet 1003 begins praedictum; a line-break hyphen of two words (per praedictum), ours fused them to one nonword; same class as mihi-/ipsi at 0967A"
+  },
+  {
+   "work": "11103",
+   "col": "1007A",
+   "find": "habitatio daemoniorium,",
+   "replace": "habitatio daemoniorum,",
+   "why": "reader A: a54 OCR and eye daemoniorum; g79 the same; ours inserts an i (daemoniorium, a nonword)"
+  },
+  {
+   "work": "11103",
+   "col": "1007C",
+   "find": "Et facta est est domus Domini",
+   "replace": "Et facta est domus Domini",
+   "why": "reader A: a54 enlarged: a single est (Et facta est domus Domini); g79 single est; ours doubles est; a doubled word in ours not in either print"
+  },
+  {
+   "work": "11103",
+   "col": "1007D",
+   "find": "habitationi mancipatunt.",
+   "replace": "habitationi mancipatum.",
+   "why": "reader A: g79 mancipatum; a54 worn final m (reads uni/uni, enlarged); ours nt; mancipatum agrees with peccatorem; nonword to word"
   }
  ]
 }
