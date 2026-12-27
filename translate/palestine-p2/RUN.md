@@ -22,3 +22,5 @@
 - Prepared by script, no agent tokens: `read/` (Greek and Latin apart; `places.py`: every line matched against Swete + SBLGNT, 3,960 places), `crops/` (603 images), `checknotes.py` (S notes against the Bible: pilot 194 places, none wrong). Card for the stints: `CARD-2.md`.
 - Stints: S2 004-006 · S3 007-009 · S4 010-012 · S5 013-015 · S6 016-018 · S7 019-021 · S8 022-024 · S9 025-027 · S10 028-030 · S11 031-033 · S12 034-036 · S13 037-039 · S14 040-042 · S15 043-045.
 - **S2, S3, S4 RUNNING.**
+- **S3 DONE** (.29M; ap-007 to 009; 182 notes). Doubts in REPORT-S3.md, to settle after the blind read. Ecclesiastes is NOT in the Bible used by places.py: those references rest on knowledge until checked. **S5 RUNNING.**
+- **S4 DONE** (.35M; ap-010 to 012; 205 notes). S4 did not re-read each file against the Greek: the blind reader of 26-35 is told so. **S6 RUNNING.** Stints cost about .3 each, not .25: translation now seen at about 4.2M, whole at about 7M of the 8M.

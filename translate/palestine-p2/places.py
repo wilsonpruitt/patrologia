@@ -11,6 +11,13 @@ for l in open(H('~/textus/exports/testimonia-greek-ot/swete-lxx.jsonl')):
 for f in glob.glob(H('~/wpb/raw/SBLGNT/data/sblgnt/text/*.txt')):
     for l in open(f):
         if '\t' in l: a,b=l.split('\t',1); V.append((a,ws(b)))
+BC=dict(zip('ABGDEZHQIKLMNCOPRSTUFXYW','αβγδεζηθικλμνξοπρστυφχψω'))
+for f in glob.glob(H('~/wpb/raw/catss/*Qoh*')):      # Swete's export lacks Ecclesiastes; CATSS (local match only)
+    k=None
+    for l in open(f,errors='ignore'):
+        m=re.match(r'\S+ (\d+):(\d+)\s*$',l)
+        if m: k=('Eccl.%s.%s'%m.groups()); V.append((k,[])); continue
+        if k and l.strip(): V[-1][1].append(''.join(BC.get(c,'') for c in l.split()[0].upper()))
 ix=collections.defaultdict(set)
 for i,(k,w) in enumerate(V):
     for j in range(len(w)-2): ix[tuple(w[j:j+3])].add(i)

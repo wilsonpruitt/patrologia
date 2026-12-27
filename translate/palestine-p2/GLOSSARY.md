@@ -54,3 +54,38 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 - Psalms: `S. Ps 38:4 (LXX).` Sirach and Kingdoms by the Greek Bible.
 - Variants: `Migne: var. a, ναός, "temple".` with his letter (a* for his a with a point or prime); remarks: `Migne: "..."`, translated.
 - S and T may share one note: S first. Text corrected against Migne's print: T note giving what he prints and what is followed.
+
+## Added from S3
+| Greek | English | why |
+|---|---|---|
+| ὀργή, ὀργίλος · θυμός, θυμώδης | anger, angry · wrath, wrathful | |
+| λύπη, λυπεῖσθαι | sadness, to be sad | |
+| σωφροσύνη, σώφρων | chastity, chaste ("soundness of mind" where the sense asks) | |
+| ἁγνεία | purity | |
+| προπέτεια, προπετής | rashness, rash | |
+| ἀψήφιστον ἔχειν ἑαυτόν | to hold oneself of no account | monks' word |
+| ἀπάθεια · ἐμπαθής | freedom from passion · under passion | |
+| ἔντευξις | petition | |
+| οἱ ἔξω, οἱ ἔξωθεν · Ἕλλην | those outside · pagan | |
+## Added from S4
+| Greek | English | why |
+|---|---|---|
+| ἀκηδιαστής; ἀκηδιάω (Psalms) | the man / monk given to acedia; to grow weary | T note at 26 ties the psalm verb to acedia |
+| ἀπόγνωσις, ἀπογινώσκω · ἀπελπίζω | despair · to give up hope | two words in the Greek |
+| ἀπάθεια | freedom from passion | |
+| ἀμνησίκακος | who remembers no wrongs | fits "remembrance of wrongs" |
+| ἀνάνηψις, ἀνανήφω | coming to one's senses | |
+| ἐργόχειρον | the work of one's hands | |
+| σύναξις | service (in church) | |
+| σημαντήρ | the signal (for the meal) | T note |
+| γογγυσμός, γογγυστής | grumbling, grumbler | |
+| καταλαλέω, κατάλαλος | to slander, slanderer | also inside quotations |
+| ψιθυρισμός, ψίθυρος | whispering, whisperer | |
+| μέμφομαι · ἄμεμπτος | to find fault, to blame · without fault, without blame | |
+| ἀντιλογία, ἀντίλογος | contradiction, contradictor | |
+| ἰταμός, ἰταμότης | reckless, recklessness | |
+| ἀργολογία, ἀργολογέω | idle talk, to talk idly | |
+| περιεργία, περίεργος, περιεργάζομαι | meddling, meddlesome, to meddle | one English family for the whole homily |
+| καταφρόνησις | contempt | |
+| ἄστεγος χείλεσιν | he who cannot keep his lips in | Prov 10:8, twice here |
+| μακροθυμέω in Luke 18:7 | to be slow with | T note |
