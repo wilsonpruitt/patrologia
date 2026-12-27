@@ -146,3 +146,6 @@ R. Javelet, review of J. Châtillon's edition (Vrin, 1958), *Revue des sciences 
 
 ## 6. A thread across the break (S159; checked by the coordinator in the Latin, 2026-12-27)
 XXXVI (0990D), in the second series, on myrrh: "Hujus quoque, ut **in alio quodam sermone digessimus**, diversae sunt species": grief, fear, compunction, confession, satisfaction, compassion ... Sermon XVII (0932B-0933A), in the first series, has these: grief, fear, compunction, confession, satisfaction, in the same order (then exercise, labor, subjection, compassion, passion). XCVI (1199A): "superius in hoc libello quodam in sermone de myrrha ... plurima diximus". By word search no other sermon divides myrrh into kinds. So the preacher of the second series speaks of one of the 27 as his own. That is a claim made in the text, not a proof: a compiler could write "we". Other cross-references: 0048 (1024B-C), 0057, 0079 (1106B, the trumpets), 0081, 0119.
+
+## 7. Date (S160, coordinator)
+XL (1004A-B) quotes "the venerable and praiseworthy Bernard of Clairvaux, in the book *On Consideration*" (written about 1148-1153), without calling him saint (canonized 1174). So the sermon is after about 1150, and nothing in the title given him points past 1174. Richard died in 1173.

@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S160, 11103, chunks 0036-0041. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at doubtful places.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 0996B-C, 0997C, 0998B, 0998D, 1001B-C, 1004A-B, 1004D, 1005A-1006D, 1007C)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0994D",
+   "to": "0994",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0993",
+   "source": "a54 c0993.png",
+   "found": "From the head of Sermon XXXVIII. As ours."
+  },
+  {
+   "from": "0995",
+   "to": "0996",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0995",
+   "source": "a54 c0995.png",
+   "found": "As ours. 0995B 'aiteram', 0995D 'suidones', 0996B 'habent', 0996C 'trisittiam', 'despetionem', the print's; g79 'tristitiam', 'habent'."
+  },
+  {
+   "from": "0997",
+   "to": "0998",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0997",
+   "source": "a54 c0997.png",
+   "found": "As ours. 0997B 'Eraverunt', 0997C 'pro fluvio' (g79 too), 0998B 'bano' (g79 too), 'justiam', 0998C 'volociores', the print's. 0998D a stop after 'ascendamus', g79 a comma."
+  },
+  {
+   "from": "0999",
+   "to": "1000",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0999",
+   "source": "a54 c0999.png",
+   "found": "As ours."
+  },
+  {
+   "from": "1001",
+   "to": "1002",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1001",
+   "source": "a54 c1001.png",
+   "found": "As ours but for 1001C: a54 'despiciet eum', ours and g79 'eam'. 1001B stop after 'finem', g79 a comma."
+  },
+  {
+   "from": "1003",
+   "to": "1004",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1003",
+   "source": "a54 c1003.png",
+   "found": "As ours. 1004A 'speculatores', 'laudalibis', 1004D 'indicandi' (g79 too), 1004B 'imprudentissimi' (g79 'impudentissimi'), the print's."
+  },
+  {
+   "from": "1005",
+   "to": "1006",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1005",
+   "source": "a54 c1005.png",
+   "found": "As ours. 1005D 'tuba cornea percussione' (g79 too), 1005C 'diciplinae', the print's."
+  },
+  {
+   "from": "1007",
+   "to": "1008",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1007",
+   "source": "a54 c1007.png",
+   "found": "As ours, patches of reader A included. 1007C a speck after 'et', none in g79; 1008B 'streuui', the print's."
+  },
+  {
+   "from": "1009",
+   "to": "1009B",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1009",
+   "source": "a54 c1009.png",
+   "found": "As ours to the end of Sermon XLI. 1009B 'iniquinamento', the print's."
+  }
+ ]
+}

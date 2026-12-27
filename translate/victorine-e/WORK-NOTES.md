@@ -36,3 +36,6 @@ I read every marker in its place with the Latin: right. All seven stay (0974B, 0
 ## After S159, coordinator's rulings
 I read both markers and the passages on myrrh against the Latin: right. Both `[cj:]` stay. Tables bind (sacrifices and beasts, table 2). "stranger", "zealous", "greatly": YES. The words of the kinds of myrrh are the same in XVII, XXXVI and XCVI (S172).
 **Every stint:** list each place where he refers to another sermon ("as we have said in ..."), with the sermon it fits: `ATTRIBUTION.md` § 6.
+
+## After S160, coordinator's rulings
+I read both markers and the ape on the temple (1003C-1004B) against the Latin: right, and alive. Tables bind: **table 2, the city.** *platea* "street", *presbyter* "priest", *Dominator* "the Ruler" (Mal. 3:1; S161 too): YES. Both markers stay. 1004A, 0997B, 0997C: crux only.

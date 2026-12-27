@@ -15,3 +15,4 @@
 - **READER C DONE** (1106-1210: 35 patches, applied; `SETUP2-C.md`). Every column and the foot of every sheet read: **THE LATIN IS READY**, 106 patches, 120 chunks as before. **S158, S159, S160 RUNNING.** Spending 2.75M.
 - **S158 DONE** (.49M; 0025-0030; 7 `[cj:]`; 1 patch applied). `rechunk.sh`, `show_marks.py`, `add_patch.py` in `../victorine-bundle/`. **S159, S160, S161 RUNNING.** Spending 3.16M.
 - **S159 DONE** (.49M; 0031-0035; 2 `[cj:]`; no patch). **FOUND: XXXVI claims XVII as the preacher's own (`ATTRIBUTION.md` § 6).** **S160, S161, S162 RUNNING.** Spending 3.65M.
+- **S160 DONE** (.47M; 0036-0041; 2 `[cj:]`; no patch). For the About: the ape on the pinnacle of the temple (XL, 1003C-1004B), with Bernard's *On Consideration* (a date: after about 1150). **S161, S162, S163 RUNNING.** Spending 4.12M.
