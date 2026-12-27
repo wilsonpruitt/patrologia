@@ -32,3 +32,4 @@
 - **HARMONISE H2 DONE** (0042-0078; `reports/HARMONISE-H2.md`, `cruces-H2.md`): a dozen sentences mended, no negative lost, 29 markers stand. **H3, BLIND READ A, BLIND READ B RUNNING; blind read C after H3.**
 - **BLIND READ A DONE** (.43M; 21 findings, no negative lost): 19 TAKEN (12 new `[cj:]`); 0989B, 0995C crux only. **H3, BLIND READ B RUNNING; C next.** Spending 11.7M.
 - **HARMONISE H3 DONE** (0079-0119; `reports/HARMONISE-H3.md`, `cruces-H3.md` with the table of names, `ABOUT-RAW.md`): no negative lost, 26 markers stand. "ordering" 1176A YES; 1186C stays. **BLIND READS B and C RUNNING, the last two.** Spending about 12.2M.
+- **BLIND READ B DONE** (.38M; 14 findings, no negative lost): 13 TAKEN (7 new `[cj:]`); 1019A crux only. **BLIND READ C RUNNING, the last.** Spending 12.7M.

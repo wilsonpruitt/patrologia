@@ -2,8 +2,8 @@
 
 Made from the notes of the translators and the reading of the whole. The head for the work, how the text is treated and the two copies stand in the first part (`cruces-H1.md`). a54 = the printing of 1854, g79 = that of 1879. **90021** = Richard's *Book of Selections*, part two. **11082** = Hugh, *On the Sacraments*. Every page of this part was read in a54.
 
-## The marks in the text, 1009B-1105D: 29
-**The printed sentence is false, reversed or impossible** (`[cj:]`): 1009C *affectum* for *effectum* · 1020C *accessit* for *acescit* · 1022A *projiciamur* for *projiciantur* · 1023C the hoops of the cask lost between *quas habemus per* and *quas habemus per* · 1043A *consueverat* for *consenuerat* · 1045C *non* for *nos* · 1048D *pejora* for *meliora* (Job 42:12 follows) · 1069B *finem* for *fidem* (so he has it at 1068A) · 1079D *mentibus* for *gentibus* · 1082C *Dei* for *cleri* · 1085C *egredientes* for *egerentes* · 1095D *Jonathae* for *Joathae*.
+## The marks in the text, 1009B-1105D: 36
+**The printed sentence is false, reversed or impossible** (`[cj:]`): 1009C *affectum* for *effectum* · 1020C *accessit* for *acescit* · 1022A *projiciamur* for *projiciantur* · 1023C the hoops of the cask lost between *quas habemus per* and *quas habemus per* · 1043A *consueverat* for *consenuerat* · 1045C *non* for *nos* · 1048D *pejora* for *meliora* (Job 42:12 follows) · 1069B *finem* for *fidem* (so he has it at 1068A) · 1079D *mentibus* for *gentibus* · 1082C *Dei* for *cleri* · 1085C *egredientes* for *egerentes* · 1095D *Jonathae* for *Joathae*. By the last reader: 1024D *operum* crept in · 1035D *uterus* for *thalamus* (so his own list, 1035B) · 1042B *aedificat* for *aedificata* · 1046A *si simus* for *simus* (Jas. 4:9) · 1074C *et aquam* lost (Ps. 65:12) · 1078A *per* crept in · 1096B *et ita* for *et ira* (90021 *et iracundia*).
 
 **A source he quotes has another word, and the sense hangs on it** (`[cj:]`): 1020D *amatus ... indagatione* for *amarus ... indignatione*, Ezek. 3:14 · 1033A *justos servos meos* for *justus servus meus*, Isa. 53:11 · 1038A *fideles* for *infideles*, 1 Cor. 6:6 · 1051C *dilectis* for *delictis*, 11082 · 1057D *vitio* for *convicio*, *cordis* for *caedis*, Cyprian in Bede · 1064A *propria* for *probra*, Gregory · 1088D the moon and the divine nature lost, 90021 · 1091B *sordide ... voluptatibus* for *sordidae ... voluptate*, Boethius · 1096A *cogitationes* for *congregationes*, 90021 · 1096C *thus* for *jus*, Judges 6:20.
 
@@ -25,7 +25,7 @@ The least sure: 1038A, where *fideles* could be the Corinthians; 1057D *vitio* a
 - **1023D** the saint of the day is not named. The saying on giving one's goods to God and oneself to the devil stands also in XXIV and LIII (1056C). **1024A** *vitio ... vico*: "vice ... village" keeps the play.
 
 ### SERMONS XLVI-XLIX: the violet; the trees of Ecclesiasticus 24; the tabernacles; the new year and the foreskins; 1024B-1039C
-- **1024B** "a certain earlier sermon": XXXIV, 0980C. **1024D** *coelestium ... bonorum operum spem*: *operum* has probably crept in; the next line has only "heavenly goods". **1025C** the chrism: 11082. **1025D** the verse is Marbod's.
+- **1024B** "a certain earlier sermon": XXXIV, 0980C. **1024D** *coelestium ... bonorum operum spem*: *operum* has crept in: `[cj:]`; the next line has only "heavenly goods". **1025C** the chrism: 11082. **1025D** the verse is Marbod's.
 - **1026D** *de saeculo praesentis carnis originem*: one expects *praesenti*. **1026D-1027A** the cedar is incorruption, the cypress strength; in XIX hope and good repute. His.
 - **1028B** *platanus a latitudine*; *Graeci ... vocatur*: read *a Graecis*. **1028C** *per lata vitiorum*: "through the broad places of the vices", which answers "streets".
 - **1030A** *virum videntem Dominum*: Israel. **1030C** "our masters": Hugh's teaching, that the image is formed anew by cognition, the likeness by dilection.
@@ -37,9 +37,9 @@ The least sure: 1038A, where *fideles* could be the Corinthians; 1057D *vitio* a
 - **1038B** *corona, officiales, officinae*: the tonsure, those who hold offices, the workshops. **1039A** *circumcisionem, occisionem*: the rhyme is lost. **1039B** *lignum fumigans*: Vulgate *linum*.
 
 ### SERMONS L-LIII: the islands and the vehicles; Septuagesima; confession and vows; 1039C-1057A
-- **1041D** *qui prope*: *quippe*; so read, or the sentence has no verb. **1042B** *Quomodo ei inferant*: *si*, as at 1039C. *Jerusalem super montem aedificat*: *aedificata* would answer *fundata*.
+- **1041D** *qui prope*: *quippe*; so read, or the sentence has no verb. **1042B** *Quomodo ei inferant*: *si*, as at 1039C. *Jerusalem super montem aedificat*: *aedificata*, answering *fundata*: `[cj:]`.
 - **1042C** Gregory, *Dialogues* IV; the words run on to "a victim". **1042D-1043B** the story of the priest is the abbot's (*Ait itaque*). *Aderam ego*, "I was present": most plainly the abbot's word; the Latin leaves it open, and so does the English.
-- **1044B** *ibid.* is Ps. 126. **1045A** *quia servierant*: *servi erant*, "slaves", over against "free". **1046A** *Miseri ergo si simus*: Jas. 4:9 has a command; *si* has probably crept in. **1046B** *rigor ordinis*: "the rigor of the order".
+- **1044B** *ibid.* is Ps. 126. **1045A** *quia servierant*: *servi erant*, "slaves", over against "free". **1046A** *Miseri ergo si simus*: Jas. 4:9 has a command; *si* has crept in: `[cj:]`. **1046B** *rigor ordinis*: "the rigor of the order".
 - **1047A** *captivitas peccatum*: *captivitatem*. **1047B** *supernae [superbae]*: the bracket is the edition's. **1047C** "quite often in other sermons": the matter stands in both series.
 - **1048A** Jerome on Habakkuk; *Ut quando*: he has *quomodo*. **1048D** *laudabunt Patrem ejus*: Isa. 61:7 *partem suam*; as printed, since "the Father is glad" follows.
 - **1049A-B** that the Passover waited on the death of Sennacherib is his. "The whole of him": he argues from *universus* (1056D).
@@ -57,9 +57,9 @@ The least sure: 1038A, where *fideles* could be the Corinthians; 1057D *vitio* a
 - **1070B-1073A** Isidore's *Sentences* ("the holy Fathers"), Julian Pomerius, Gregory (named). **1072D** *distringendus*: "called to account", as at 1005A.
 
 ### SERMONS LVIII-LXI: the necessaries of life; Absalom; the enclosed garden; the six days; 1073B-1089D
-- **1073C** *secundum ea quae carni sunt necessaria*: with what he has done. **1074C** *per ignem*: the Psalm has also "and water", and he expounds both. **1075A** *exhibenda*: *exhibendam*. **1076B** *sacratarum rerum ... mediantibus*: read as ablatives.
+- **1073C** *secundum ea quae carni sunt necessaria*: with what he has done. **1074C** *per ignem*: the Psalm has also "and water", and he expounds both: `[cj:]`. **1075A** *exhibenda*: *exhibendam*. **1076B** *sacratarum rerum ... mediantibus*: read as ablatives.
 - **1077B** "as we have said elsewhere": LII, 1047A. **1077C** *omnibus cum his*: "to all together with these".
-- **1078A** *per hunc unguendum*: one word too many, or one too few. The devil stands both for Goliath and for Saul.
+- **1078A** *per hunc unguendum*: *per* is one word too many: `[cj:]`. The devil stands both for Goliath and for Saul.
 - **1080A-1081B** the allegory of the Jews has the weight of the Latin, nothing softened or added. **1081C** *lens, faba, cicer*: lesser examples, greater, the martyrs.
 - **1082B** *cyperi*: a plant, cyperus; he argues from the plural (1084C). **1083D-1084A** the torments: a homily printed among Bede's. *naribus perforati*: there *vectibus*, "with bars". **1084C** the Rule of Augustine, named. **1085B** *cinnamomum, canna*: shown.
 - **1085C** *Assur*: "Asshur", as in LXXXV. **1086B** *id est diligere*: *diligite*.
@@ -70,7 +70,7 @@ The least sure: 1038A, where *fideles* could be the Corinthians; 1057D *vitio* a
 - **1090A** *tricameratio, conjugium; continentia, castitas*: three members. The ark as in 90021 (0641-0642), shortened. **1090C-D** *vultur, volatus; noctua, nocte*: shown. The owls, magpie and hoopoe are Isidore's. The couplet is Martial's; its first line runs into the prose.
 - **1091B-C** "our own third story or upper room, that is, our house": his community is one floor of the ark.
 - **1092B** Luc. II is 11:21-22. **1093B** the four quarters have the four vices of L. **1093C** *cum illis praevalere possunt*: *cum* left out. **1095A** thirty thousand: Judges 7:3 has thirty-two.
-- **1095C, 1096B** "our prelate": a Gideon, and "would that he may be". **1095D** *Per oleum*: the olive tree is meant. **1096B** *furore et ita conturbantur*: 90021 has *iracundia*, so perhaps *et ira*. **1097A** Cicero. **1097C** *mente sanat*: *mentem*.
+- **1095C, 1096B** "our prelate": a Gideon, and "would that he may be". **1095D** *Per oleum*: the olive tree is meant. **1096B** *furore et ita conturbantur*: 90021 has *iracundia*, so *et ira*: `[cj:]`. **1097A** Cicero. **1097C** *mente sanat*: *mentem*.
 - **1098A** *tempora*: "times" all through, since he plays on it (1101A-C). **1100A** *declarans*: no main verb. **1100B-C** *Ambo passione germani*: from an old sermon on the two apostles. **1100D** *omni Ecclesiae*: "the whole Church". **1102A** *in coelo fidei*: "in the heaven of faith".
 - **1101D** *conversatio in coelis*: "manner of life", since he argues from the word; elsewhere "our conversation is in heaven".
 - **1103D** Psal. CV is 77:40. **1104A** the martyrs of the prophets as in III (0909A). *Josias*: he fell to Pharaoh, not to his own people. **1105A** *coeperunt*: *ceperunt*. *stylum*: he turns his pen.
@@ -80,3 +80,5 @@ He does not argue from these. Mal. 3:2-3 shortened · Gen. 3:22-23 joined · Isa
 
 ## Slips of the type passed over
 1010C *septulum, stanuum* · 1011D *unusquisque opus* · 1014C *tenacitem* · 1018A *gustam* · 1022C *Vtro* · 1023D *que se* · 1028C *aromotisans* · 1031C *cumprehendi* · 1035C *cauticum* · 1036D *nonnuli* · 1041A *uuiversum* · 1041C *justi ficantur* · 1051A *nequeumt* · 1051C *arbritrium* · 1054D *con fessio* · 1058C *justus monitis* · 1064B *mes ores* · 1066A *habe* · 1067D *ordonatur* · 1070C *quanto* (*quando*) · 1071C *te* (*et*) · 1077D *nobilitum* · 1080C *plenitudino* · 1083B *naec* · 1086C *Iste* · 1092B *praemebamur* · 1094C *Buccinatae* · 1094D *succindentur* · 1096B *quetidie* · 1098A *magua* · 1105C *qui spinarum* (*quia*).
+
+**Added after the last reading:** **1018D-1019A** *illo modo*: perhaps *ullo modo*, "in any manner". **1034D** *Nescio quo pacto*: "Somehow". **1055C** *nec in te remaneat quod in te fieri debuit*: "nor let that be left undone"; the live 11082 has "nor let there remain". **1084C** *singulari ter*: one word, *singulariter*, broken by the setter. **1103A** *multorum filiorum suorum*: "many of its sons", as he has just said. **1104A** *punctionibus ... exprobrans*: he charges them with the prickings.
