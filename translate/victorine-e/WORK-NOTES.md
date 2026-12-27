@@ -52,3 +52,7 @@ I read all markers and the story of the priest whole against the Latin: right, a
 ## After S165, coordinator's rulings
 I read all four markers with their Latin: right; all stay. Tables bind. *cyperus*, "cassia", "refreshment" (LVI the same): YES. 1089D crux only.
 **For a later correction of the live 90021 (list, not now):** 0636A *ad notitiam*: the sermon has *ad normam recte vivendi*, "to the rule of right living".
+
+## After S164, coordinator's rulings
+I read all four markers and the close of LVII against the Latin: right. All stay. "onycha", "stacte", "stubbornness": YES. Ruth and Boaz as he has them in each sermon, not levelled: YES.
+**For the end (coordinator), verse lines to be set apart by hand in Latin and English after the last chunking:** 0927B (0011), 1013A (0043), 1060B (0061), and reader C's list (1111B, 1130B, 1133C, 1135C, 1164D-1165A).

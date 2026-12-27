@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S164, 11103, chunks 0061-0065. a54 = 1854, the control, every column word by word against our Latin, corner numbers seen; g79 = 1879, opened only where a word was doubtful.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye, single lines: 1058C, 1058D, 1059B, 1064A, 1064B, 1066A, 1067C-D, 1068A-B, 1069B, 1070C, 1071C)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1057B",
+   "to": "1058D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1057",
+   "source": "a54 c1057.png",
+   "found": "As ours. The print's own: 1057D 'vitio', 'cordis', '[faces voluntatis]'; 1058C 'ne justus monitis'; 1058D Greek, the omicron worn."
+  },
+  {
+   "from": "1059A",
+   "to": "1060D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1059",
+   "source": "a54 c1059.png",
+   "found": "As ours in every word; the distich at 1060B is two indented lines. The print's own: 1059B 'e us', 1059C 'cum exorcismi gratiam'; 1060C 'coelesti sapientiae'."
+  },
+  {
+   "from": "1061A",
+   "to": "1062D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1061",
+   "source": "a54 c1061.png",
+   "found": "As ours. The print's own: 1062A 'pulchritudinis?'."
+  },
+  {
+   "from": "1063A",
+   "to": "1064D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1063",
+   "source": "a54 c1063.png",
+   "found": "As ours. The print's own: 1064A 'propria contumeliae', 'obedientia sibi'; 1064B 'mes ores'; 1064C 'fideles animas epulentur'."
+  },
+  {
+   "from": "1065A",
+   "to": "1066D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1065",
+   "source": "a54 c1065.png",
+   "found": "One comma lost in ours at 1066A (patch). The print's own: 1065A 'mei; qui', 1066A 'habe', 1066C 'te. cito'. Reader B's 'juncta' (1066D) right."
+  },
+  {
+   "from": "1067A",
+   "to": "1068D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1067",
+   "source": "a54 c1067.png",
+   "found": "One comma too many in ours at 1068A (patch). The print's own: 1067C '(Isai II)', 1067D 'ordonatur', 1068B 'colligerint'. 1067B 'taceat' (worn)."
+  },
+  {
+   "from": "1069A",
+   "to": "1070D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1069",
+   "source": "a54 c1069.png",
+   "found": "As ours. The print's own: 1069B 'per finem passionis', 1070C 'quanto'."
+  },
+  {
+   "from": "1071A",
+   "to": "1072D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1071",
+   "source": "a54 c1071.png",
+   "found": "As ours. The print's own: 1071C 'digno te fructuoso'. Reader B's three patches (1071A, 1071B, 1071C) right."
+  },
+  {
+   "from": "1073A",
+   "to": "1073B",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1073",
+   "source": "a54 c1073.png",
+   "found": "As ours; the stop after the last 'Amen' is not seen on the page."
+  }
+ ]
+}

@@ -777,6 +777,13 @@
    "find": "Quasi namque, molestia",
    "replace": "Quasi namque molestia",
    "why": "S165: no comma in the print"
+  },
+  {
+   "work": "11103",
+   "col": "1068A",
+   "find": "humiliter\ninvestigando, considerare",
+   "replace": "humiliter\ninvestigando considerare",
+   "why": "S164: the comma of the print"
   }
  ]
 }
