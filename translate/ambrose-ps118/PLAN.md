@@ -1,5 +1,5 @@
 # PLAN: 6966, Ambrose, *Expositio in psalmum David CXVIII* (PL 15.1197A-1526A), work 411
-**Ruling (Wilson, 2026-12-27): one translation serves the printed book and Migne.** The English is DERIVED from the Wroot Press edition of CSEL 62 (`~/wroot-press-backups/press/ambrose-psalm-118/vol1/*.md`, corrected December 2026), adjusted wherever Migne's Latin differs. It is not translated afresh. ⬜ Model + go: not yet given.
+**Ruling (Wilson, 2026-12-27): one translation serves the printed book and Migne.** The English is DERIVED from the Wroot Press edition of CSEL 62 (`~/wroot-press-backups/press/ambrose-psalm-118/vol1/*.md`, corrected December 2026), adjusted wherever Migne's Latin differs. It is not translated afresh. ⏸ QUEUED by Wilson 2026-12-27 (`translate/AMBROSE-QUEUE.md`); model + go not yet given.
 
 ## Measured 2026-12-27
 - Same structure: prologue + 22 sermons, the same section numbers throughout. (A few TEI section heads are fused or lost: sermons 5, 6, 17, 19, 20; prologue 2.)
