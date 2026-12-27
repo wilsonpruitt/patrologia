@@ -1140,3 +1140,34 @@ Sermons, to be said aloud. Detail: the tables at the head of `src/english/11103/
 | *cyperus · nardus · crocus · fistula · cinnamomum · balsamum · galbanus · gutta · ungula* | cyperus · spikenard · saffron · cassia · cinnamon · balsam · galbanum · stacte · onycha | *aroma* spice |
 | *infula, casula · amictus, superhumerale · alba · zona · stola · manipula* | chasuble · amice, superhumeral · alb · girdle · stole · maniple | *stola prima* first robe; *vestis* garment, *vestimentum* vestment |
 | *murenula · peplum · inaures · cortina* | neck chain · veil · earrings · hanging | *cortina* of the tabernacle: curtain |
+
+**H2. The cloister, prelates, penitence and confession, the ark, the cellar, metals, virtues and vices**
+
+| Latin | English | limits |
+|---|---|---|
+| *claustrum, claustralis · religio · ordo* | cloister, cloistral, "of the cloister" · religion · order | *rigor ordinis* the rigor of the order |
+| *refectorium · labor · chorus · dormitorium · capitulum* | refectory · labor · choir · dormitory · chapter | the places of the assembly (XLIV) |
+| *conventus · conventiculum · congregatio · coetus* | assembly · conventicle · congregation · assembly | he sets the first two against each other (XLIV) |
+| *clamare, clamati* | accuse, accused | of the chapter of faults |
+| *praelatus · subditus · rector · magister · majores · abbas* | prelate · subject · ruler · master · elders · abbot | *regimen* rule, ruling |
+| *castigare · corripere · increpare · emendare · corrigere* | chastise · reprove · upbraid · amend · correct | *distringi a plebe* be called to account |
+| *poenitentia · compunctio · confessio · satisfactio* | penitence · compunction · confession · satisfaction | *confessio laudis* confession of praise; *venia, indulgentia* pardon; "indulgence" of what is allowed (1052B) and of a vow (1055D) |
+| *votum · commutatio · dispensatio* | vow · exchange · dispensation | as 11082 |
+| *exigentibus peccatis* | as their sins require | never "demand" |
+| *arca · tristegum sive coenaculum · mansiunculae · linitio* | ark · third story or upper room · little dwellings · coating | *bicameratio, tricameratio* two, three chambers |
+| *cella vinaria · dolium · tabulae · circuli · fundus · duciculus · faex* | wine cellar · cask · staves · hoops · end · tap · dregs | *mustum* must, *acetum* vinegar, *spiraculum* vent |
+| *aes · ferrum · stannum · plumbum · scoria* | brass · iron · tin · lead · dross | "bronze" of a trumpet (XL) |
+| *conflare, conflator, conflatorium · sufflatorium · colare · fornax* | melt, melter, crucible · bellows · strain · furnace | |
+| *superbia · elatio · malitia · nequitia · iniquitas · pravitas · vitiositas* | pride · elation · malice · wickedness · iniquity · depravity · viciousness | |
+| *astutia · calliditas · dolus · fraus, fraudulentia · fallacia* | craftiness, craft · cunning · wile · treachery, fraudulence · deceit | "guile" 1 Pet. 2:22 only (§ R18) |
+| *luxuria · libido · concupiscentia* | lust · lust; "craving" beside *luxuria, voluptas* · concupiscence | |
+| *pertinacia, pertinax · segnities · pigritia · saevitia · crudelitas* | stubbornness, stubborn · sluggishness · laziness · savagery · cruelty | |
+| *castitas · continentia · abstinentia · munditia · puritas* | chastity · continence · abstinence · cleanness · purity | |
+| *largitas · parcimonia · discretio · honestas* | bounty · sparingness · discernment · seemliness | |
+| *exercitatio virtutum, exhibitio bonorum operum* | exercise of virtues, performance of good works | his standing pair |
+| *fama, opinio* | repute | "opinion" where the two stand together (1025D) |
+| *refrigerium* | refreshment | *refrigerare* refresh |
+| *tribuli · spinae · vepres · rubi · urticae · lappae · cicutae* | thistles · thorns · briers · brambles · nettles · burs · hemlocks | *aculeus* prickle, *stimulus* point |
+| *charissimi nobis, dilectissimi nobis* | you who are dearest to us, you who are most cherished to us | never "dearest ones to us" |
+| *requies opulenta* (Isa. 32:18) · *vinum modice sumptum acuit ingenium* · *evacuabitur* (1 Cor. 13:10) · *super coelum et terram* (Ps. 148:14) | rich rest · wine, taken in measure, sharpens the wit · will be made void · above heaven and earth | every time |
+| *Assur* | Asshur | of the figure, Ezek. 31:3 too |

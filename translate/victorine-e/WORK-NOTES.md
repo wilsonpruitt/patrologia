@@ -84,3 +84,6 @@ I read all markers, 1192C and the close against the Latin: right. 1194A, 1198C, 
 ## After S171, coordinator's rulings
 I read all nine markers and 1189B-D against the Latin: right. Eight stay; 1189C OUT (the reading of g79 is in the Latin now). "hangings" in Esther, "of flax", "Sunday": YES. *Assur* "Asshur" of the figure.
 **For a later correction of the live 90021 (list, not now):** 0659B *soli Deo* · 0660B *ex quanto* · 0712B *subjectus verbis* · 0717A *justificando* · 0718B *minorum*: see the table in `cruces-S171.md`.
+
+## After H2, coordinator's rulings
+1100D "the whole Church", 1102A "in the heaven of faith": YES, both stay. H3: H2's list in `reports/HARMONISE-H2.md` is yours to carry out.
