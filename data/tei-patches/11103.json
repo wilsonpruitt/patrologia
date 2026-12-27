@@ -805,6 +805,27 @@
    "find": "coedentem",
    "replace": "caedentem",
    "why": "S166: a54 broken t, g79 clean / ae in both prints"
+  },
+  {
+   "work": "11103",
+   "col": "1110C",
+   "find": "praestare\ndignetur. Jesus",
+   "replace": "praestare\ndignetur Jesus",
+   "why": "S167: g79 (and a54 at 1110C); a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1108B",
+   "find": "laudemus cum vocibus",
+   "replace": "laudemus eum vocibus",
+   "why": "S167: g79 (and a54 at 1110C); a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1119B",
+   "find": "ut\napparea nunc vultui",
+   "replace": "ut\nappareat nunc vultui",
+   "why": "S167: g79 (and a54 at 1110C); a54 worn"
   }
  ]
 }

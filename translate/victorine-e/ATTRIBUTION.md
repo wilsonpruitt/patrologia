@@ -166,3 +166,6 @@ LXIII (1095B-C, 1096B): "we have also **our prelate**, who discharges his [Chris
 - William, archbishop of **Sens** and legate (11753, PL 209, 826C-827A), to the bishop of Paris: "brother E., once abbot of Saint Victor", by his "disordered acts" brought the Church and all the brothers into ruinous confusion; "**cum sanctos, qui secum erant, pro viribus impugnaverit, et sanctitatem persecutus fuerit**". The same archbishop to the abbot and chapter before that (826A-B): he will come "not with a father's blows, but a mother's words".
 So at Saint Victor the wish would have had a plain meaning, and L (an abbot present with an archbishop, in the province of Sens) fits the same house. **It is a fit, not a proof:** the wish is a commonplace, no name is given, and the date of LXIII is unknown.
 1091B-C: "in our own third story or upper room, that is, in our house". 1105A "let us turn our pen": written sermons.
+
+## 12. The order (S167)
+LXX (1123A): "our Fathers, namely the holy apostles, **from whose acts our order has been taken**": the canons regular's account of themselves. LXVII (1115B) quotes Augustine's Rule under Augustine's name. LXIX (1118A): Psalm 148 every night of the year; "ours, specially, is the ministry of praising the Lord". LXVI cites XL (1106B, trumpets) and 1112C cites XXXIV.

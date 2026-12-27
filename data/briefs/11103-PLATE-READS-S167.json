@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S167, 11103, chunks 0079-0085. a54 = 1854, the control, every line of the range against our Latin, corner numbers seen; g79 = 1879, opened only at the places named.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 1106C, 1108A-B, 1108D, 1110C, 1113A, 1115B-C, 1116B-C, 1117A, 1118D, 1119B-C, 1121D)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1106A",
+   "to": "1106",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1105",
+   "source": "a54 c1105.png",
+   "found": "As ours. Right column only. 'sit ex corio' and 'super ligneum circum' are the print's, both copies."
+  },
+  {
+   "from": "1107",
+   "to": "1108",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1107",
+   "source": "a54 c1107.png",
+   "found": "As ours. 1108B a54 'laudemus cum vocibus', g79 'laudemus eum vocibus': pending."
+  },
+  {
+   "from": "1109",
+   "to": "1110",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1109",
+   "source": "a54 c1109.png",
+   "found": "1110C the print has no stop in 'dignetur Jesus, etc.' (both copies); ours has one: pending."
+  },
+  {
+   "from": "1111",
+   "to": "1112",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1111",
+   "source": "a54 c1111.png",
+   "found": "As ours. 1111B two verse lines, each on its own line. 1112D 'operatus es' is the print's."
+  },
+  {
+   "from": "1113",
+   "to": "1114",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1113",
+   "source": "a54 c1113.png",
+   "found": "As ours. 1113A 'qua' worn in a54, clean in g79. 1113D 'damnationis. hic' the print's."
+  },
+  {
+   "from": "1115",
+   "to": "1116",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1115",
+   "source": "a54 c1115.png",
+   "found": "As ours. 1115B 'judicando', 1116C 'parvum praemium', 1116D 'comtemptis' in both copies."
+  },
+  {
+   "from": "1117",
+   "to": "1118",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1117",
+   "source": "a54 c1117.png",
+   "found": "As ours. 1117A 'dices/diees', both copies; 1118D 'et viam', both copies."
+  },
+  {
+   "from": "1119",
+   "to": "1120",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1119",
+   "source": "a54 c1119.png",
+   "found": "As ours. 1119B 'apparea' a54, 'appareat' g79: pending."
+  },
+  {
+   "from": "1121",
+   "to": "1122",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1121",
+   "source": "a54 c1121.png",
+   "found": "As ours. 1121D 'data est lex', both copies."
+  },
+  {
+   "from": "1123A",
+   "to": "1123B",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1123",
+   "source": "a54 c1123.png",
+   "found": "To the end of Sermon LXX. 'praesta re', 'noster. qui' are faults of a54 alone."
+  }
+ ]
+}

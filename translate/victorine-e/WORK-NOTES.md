@@ -60,3 +60,7 @@ I read all four markers and the close of LVII against the Latin: right. All stay
 ## After S166, coordinator's rulings
 I read all five markers and 1094D-1097A against the Latin: right, no negative lost. All stay (1096C *jus*, 1099C `[var:]` too). "our manner of life is in heaven" at 1101D: YES. 1090D verse lines: by hand at the end.
 **Every stint: "our prelate", "our abbot", quarrels in the house: list each place with its column.**
+
+## After S167, coordinator's rulings
+I read all four markers and the close of LXX against the Latin: right. All stay. Tables bind (instruments, table 2, for S171/XCII). 1119C, 1121C as it did.
+**For a later correction of the live 11101 (list, not now):** 0193A *amorem veritatis*: the sermon and Hugh have *virtutis*, "the love of virtue".
