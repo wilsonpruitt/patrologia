@@ -196,5 +196,14 @@
   "chunk_find": "vidi finem latum mandatum",
   "chunk_replace": "vidi finem, latum mandatum",
   "why": "a54 prints a full stop (finem . latum, enlarged), g79 a comma (finem, latum); ours has no mark at all; VARIANT: the full stop before a lowercase word is evidently the slip (Vulgate: finem: latum), so the comma is proposed; either way a mark is lost in ours; stop only"
+ },
+ {
+  "col": "1003A",
+  "chunk": "0039",
+  "tei_find": "ut perpraedictum\n",
+  "tei_replace": "ut per praedictum\n",
+  "chunk_find": "ut perpraedictum [1003A]",
+  "chunk_replace": "ut per praedictum [1003A]",
+  "why": "a54 sheet 1001 ends the line ut per- and sheet 1003 begins praedictum; a line-break hyphen of two words (per praedictum), ours fused them to one nonword; same class as mihi-/ipsi at 0967A"
  }
 ]

@@ -161,6 +161,153 @@
    "find": "Huic sisimile",
    "replace": "Huic simile",
    "why": "F0867 col 1037C: sisimile -> simile. PLATE a54: plate prints simile, no si-si; seen enlarged."
+  },
+  {
+   "work": "11103",
+   "col": "1010A",
+   "find": "et ex altera: <hi>Quaecunque vultis ut feceris <note>(Tob. IV)</note>\n          </hi>;\net ex altera: <hi>Quaecunque vultis ut faciant",
+   "replace": "et ex altera: <hi>Quaecunque vultis ut faciant",
+   "why": "reader B: DITTOGRAPHY. a54 1010A (left col of the right-hand page, about line 13): \"Quod tibi fieri non vis, alteri ne feceris (Tob. iv); et ex altera: Quaecunque vultis ut faciant vobis homines, et vos eadem facite illis (Matth. vii)\". Ours has the clause \"et ex altera: Quaecunque vultis ut feceris (Tob. IV);\" once too many; the plate has no such clause (native size, whole line read)."
+  },
+  {
+   "work": "11103",
+   "col": "1016D",
+   "find": "</hi>. Iniquorum est\nsegregare a conventu justorum",
+   "replace": "</hi>. Iniquorum est\nsegregare se a conventu justorum",
+   "why": "reader B: LOST WORD. a54 1016D, last line of the right-hand page: \"...(Psal. xv). Iniquorum est / segregare se a conventu justorum, et facere de se\". Ours \"segregare a conventu\": \"se\" lacking. Native size, line read twice (first letters of segregare worn, then se, then a)."
+  },
+  {
+   "work": "11103",
+   "col": "1024A",
+   "find": "Intremus, fratrem in cellam",
+   "replace": "Intremus, fratres in cellam",
+   "why": "reader B: LETTER (sense: vocative). a54 1024A (left col of right-hand page, line 9 of the Intremus sentence): \"Intremus, fratre? in cellam hanc vinariam\": the last sort is damaged (a smudge, not a clear m; enlarged x2); g79 prints \"fratres\"; grammar needs the vocative. Ours fratrem. Patched as the evident slip of a worn sort."
+  },
+  {
+   "work": "11103",
+   "col": "1025C",
+   "find": "oleum quo intus\nconscientiae perungitur",
+   "replace": "oleum quo intus\nconscientia perungitur",
+   "why": "reader B: LETTER. a54 1025C (left col, right-hand... lines \"oleum conscientiae, balsamum famae: oleum quo in-/tus conscientia perungitur\"): the plate prints conscientia (no ae; enlarged x2, the ae of conscientiae two lines above is clear beside it); ours conscientiae. a54 and g79 agree."
+  },
+  {
+   "work": "11103",
+   "col": "1046A",
+   "find": "facie adfaciem.\nNunc cognosco",
+   "replace": "facie ad faciem.\nNunc cognosco",
+   "why": "reader B: Word division: plate prints \"facie ad / faciem\" (a54 and g79 agree: ad at line end, faciem next line); ours joins adfaciem"
+  },
+  {
+   "work": "11103",
+   "col": "1049D",
+   "find": "conversationis ex exhibitionem",
+   "replace": "conversationis et exhibitionem",
+   "why": "reader B: plate prints \"et exhibitionem\" (a54 clear; g79 absent); ours ex, a dittography with the next word"
+  },
+  {
+   "work": "11103",
+   "col": "1050D",
+   "find": "et dereliguerit ea",
+   "replace": "et dereliquerit ea",
+   "why": "reader B: plate dereliquerit (a54 clear); ours g for q"
+  },
+  {
+   "work": "11103",
+   "col": "1050C",
+   "find": "aerumna mea, dum configtur",
+   "replace": "aerumna mea, dum configitur",
+   "why": "reader B: plate \"con-/figitur\" (a54; g79 configitur); ours lost an i"
+  },
+  {
+   "work": "11103",
+   "col": "1052B",
+   "find": "ut vacetis orationis, et iterum",
+   "replace": "ut vacetis orationi, et iterum",
+   "why": "reader B: plate prints \"ut vacetis orationi, et iterum\" (a54 and g79 agree; Vulgate reading); ours orationis. Changes case/sense of the quotation."
+  },
+  {
+   "work": "11103",
+   "col": "1066D",
+   "find": "in agro junctae\nes",
+   "replace": "in agro juncta\nes",
+   "why": "reader B: plate prints \"in agro juncta es\" (a54 and g79 agree; Vulgate Ruth III 2); ours junctae (case/agreement of the quotation)"
+  },
+  {
+   "work": "11103",
+   "col": "1071A",
+   "find": "suscitationem spirituales seminis",
+   "replace": "suscitationem spiritualis seminis",
+   "why": "reader B: plate \"spiritualis seminis\" (a54 and g79 agree); ours spirituales"
+  },
+  {
+   "work": "11103",
+   "col": "1071B",
+   "find": "Sic logo Judae",
+   "replace": "Sic loco Judae",
+   "why": "reader B: plate \"Sic loco Judae\" (a54 clear; \"loco Judaeorum\" follows); ours logo"
+  },
+  {
+   "work": "11103",
+   "col": "1071C",
+   "find": "veniam tibi cibo et movebo",
+   "replace": "veniam tibi cito et movebo",
+   "why": "reader B: plate \"veniam tibi cito et ...\" (Apoc. II 5, cito); ours cibo; a54 clear"
+  },
+  {
+   "work": "11103",
+   "col": "1085A",
+   "find": "sua praedicatione veliunt. Ad\nquos",
+   "replace": "sua praedicatione vehunt. Ad\nquos",
+   "why": "reader B: plate \"vehunt\" (a54 enlarged x3: v-e-h-u-n-t; \"qui eum ad audientium corda sua praedicatione vehunt\"); ours veliunt is li for h"
+  },
+  {
+   "work": "11103",
+   "col": "1097D",
+   "find": "palmam, inquam; auream. Sic",
+   "replace": "palmam, inquam, auream. Sic",
+   "why": "reader B: stop: a54 prints \"palmam, inquam, auream.\" (comma, enlarged x3); ours semicolon"
+  },
+  {
+   "work": "11103",
+   "col": "1100A",
+   "find": "<note>(Gal.II)</note>",
+   "replace": "<note>(Gal. II)</note>",
+   "why": "reader B: locator space: a54 prints \"(Gal. II)\" (digits: II); ours \"Gal.II\" lacks the space"
+  },
+  {
+   "work": "11103",
+   "col": "1102D",
+   "find": "in\n<pb n=\"1102C\"/>\nsaecula. Amen",
+   "replace": "in\n<pb n=\"1102D\"/>\nsaecula. Amen",
+   "why": "reader B: ANCHOR: TEI has pb 1102C twice; the band letter D stands beside the line \"saecula. Amen.\" in a54 (1102, 4th band), so the second anchor is 1102D. Structural, not sense."
+  },
+  {
+   "work": "11103",
+   "col": "1104A",
+   "find": "gens illa perfidu",
+   "replace": "gens illa perfida",
+   "why": "reader B: a54 enlarged x3: \"perfida\" with worn final a (open to the right, not u); g79 \"perflda\" agrees on a; ours \"perfidu\" is a non-word"
+  },
+  {
+   "work": "11103",
+   "col": "0915A",
+   "find": "Seythia",
+   "replace": "Scythia",
+   "why": "S154, both prints"
+  },
+  {
+   "work": "11103",
+   "col": "0916A",
+   "find": "per lae, quod",
+   "replace": "per lac, quod",
+   "why": "S154, both prints"
+  },
+  {
+   "work": "11103",
+   "col": "0914A",
+   "find": "in omni loco:",
+   "replace": "in omni loco.",
+   "why": "S154, both prints"
   }
  ]
 }
