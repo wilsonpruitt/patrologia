@@ -311,20 +311,6 @@
   },
   {
    "work": "11103",
-   "col": "0914A",
-   "find": "dicebat: <hi>Christi bonus odor sumus Deo in omni loco: <note>",
-   "replace": "dicebat: <hi>Christi bonus odor sumus Deo in omni loco. <note>",
-   "why": "reader A: a54 prints a full stop after loco (enlarged), ours has a colon"
-  },
-  {
-   "work": "11103",
-   "col": "0915B",
-   "find": "Philippus in Seythia, Matthaeus",
-   "replace": "Philippus in Scythia, Matthaeus",
-   "why": "reader A: a54 Scylhia (S, c with no bar, y, t printed as l, h); g79 reads Scythia"
-  },
-  {
-   "work": "11103",
    "col": "0916A",
    "find": "candidiores sunt nive: nitidiores",
    "replace": "candidiores sunt nive; nitidiores",
