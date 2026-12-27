@@ -5,3 +5,7 @@
 4. Sources proved by machine: T notes from FATHERS.tsv (8 words or more; 1 Clement and the Martyrdom of Polycarp are shared Bible verses or doxologies: leave out) and OURGREEK.tsv (Dionysius only).
 5. Ecclesiastes places against `~/wpb/raw/swete-ocr/vol2_djvu.txt`.
 6. 73 and 74 (S8): the two "Scripture" sayings and "the dialogue that follows" = Hermas, Mandate 12.
+7. 892 (110, col. 1772): the third doubtful line end (Sir 2:4) needs its note in the text (it is only in the OCR table).
+8. 122-123: Dionysius, *Celestial Hierarchy* 3 and Letter 8 (OURGREEK.tsv). Look whether they settle τελεταῖς/τελεσταῖς (1816). 124: check the wording of Ignatius quoted in ap-042 notes 2, 4, 7 (Lake's text).
+9. 129 (1837) "You are my people": keep as printed with the note, or restore "not" as in Hos 6:6 (92) and Ps 101:18 (107)? One rule for all: restore where the Greek context proves the slip, else keep. Also 1 Cor 8:8 (3), Hos 4:14 (19), Prov 28:13 (69), 116 (1793).
+10. "T note at the first place" for thearchic: hom. 1.

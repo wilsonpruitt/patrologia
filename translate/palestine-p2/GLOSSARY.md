@@ -246,3 +246,17 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | κληρονομία | inheritance | the people and the land |
 | ὑποδοχή, ἐμφάνεια (of Christ) | his being received, his appearing | 128 |
 | θεολογία | the word of God | glossary, kept in 128; T note |
+## Added from S14
+| Greek | English | why |
+|---|---|---|
+| εὐφροσύνη, εὐφραίνομαι · ἀγαλλίασις, ἀγαλλιάομαι · χαίρω | gladness, be glad · exultation, exult · rejoice | three families in 118 |
+| μέριμνα, μεριμνάω | care, be full of care, care for | one family in 119, also in the verses |
+| ἀπαρχή · ἀφαίρεμα | first fruits · portion set apart | |
+| ἐξιλασμός, ἐξιλάσκομαι περί | propitiation, make propitiation for | fits "propitiate" (S6) |
+| ἀρχιερωσύνη, ἀρχιερεύς · ἀρχιεράρχης, ἱεραρχία | high priesthood, high priest · chief hierarch, hierarchy | T note in 122: the bishop's office |
+| διάκονος (office) | deacon | elsewhere servant; T notes in 123, 124 |
+| λειτουργός, λειτουργία (priests) | minister, ministry | διακονία stays "service" |
+| ἀκοινώνητον ποιεῖν · κωλύω · καθαιρέω · δεσμός | put out of communion · suspend · depose · bond | church discipline, 122 |
+| παρακαταθήκη | deposit | as παραθήκη |
+| περιούσιος λαός | a people of my own | |
+| θεοφάνεια | theophany | |

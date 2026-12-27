@@ -40,3 +40,5 @@
 - **Our own Greek against the Pandect** (`ourgreek.py`, `OURGREEK.tsv`): PROVED: hom. 1 = *Divine Names* 1-2; 52, 115, 123 = Dionysius, Letter 8; 122 = *Celestial Hierarchy* 3; 106, 119 = *Divine Names*. To be named in T notes at the fixes. Others in the list are shared Bible verses.
 - **S12 DONE** (ap-034 to 036; 200 notes). Ps 101:18 (col. 1757) "not" supplied from psalm and context, noted. ⭐ Introduction: 1764 (hom. 107) Jerusalem burned, the Cross in Persia, "so many wars". Only S14 and S15 left.
 - **S15 DONE** (ap-043 to 045; 225 notes). Only S14 left.
+- **S14 DONE** (.43M). **ALL 45 CHUNKS TRANSLATED 2026-12-27.** `integrity.py`: 130 homilies in order, every column present, notes in sequence. Spent since the go **5.42M** (14 stints, .387 each); with preparation and pilot 6.28M.
+- Left as priced: blind read 1.7, fixes .3, build .4, coordinator and introduction .4 = 2.8 -> 8.2M, over the stop of 8M. **STOPPED: Wilson asked to raise the stop to 9M before the blind read.**
