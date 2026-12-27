@@ -48,6 +48,7 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     'dionysius-eh': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 185–292 (De ecclesiastica hierarchia), copied from raw/kraken/pg-003 (2026-12-08)
     'dionysius-dn': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 293–498 (De divinis nominibus), copied from raw/kraken/pg-003 (2026-12-09); ⚠ leaf swap pdf 321–324 (reading order 320,322,321,324,323,325), see pg003.json scanDefects
     'hesychius-p1': ('data/pg-column-maps/pg093.json', None),  # Kraken base, PG 93 pdf pp. 731-746 (Sermones) + 779-786 (Martyrium S. Longini), copied from raw/kraken/pg-093 (2026-12-27); no djvu XML for PG 93, so no Latin witness in the scaffold; files live in translate/palestine-p1/hesychius via symlink translate/hesychius-p1
+    'antiochus-pandectes': ('data/pg-column-maps/pg089.json', 'raw/pg-djvu-xml/089_djvu.xml'),  # Kraken base, PG 89 pdf pp. 720-934 (Pandectes + Exomologesis), copied from raw/kraken/pg-089 (2026-12-27)
     'dionysius-ep': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 533–560 (Epistulae I–X), copied from raw/kraken/pg-003 (2026-12-09); Ep. XI (Latin only, p560@39–561) not ours
 }
 

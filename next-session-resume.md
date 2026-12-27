@@ -1,4 +1,4 @@
-> ▶ **NEXT SESSION (Wilson, 2026-12-27): prepare the *Pandect* of Antiochus. Read `translate/palestine-p2/START.md`.** Preparation is approved (Sonnet, 0.5M, stop 0.8M); the translation is not.
+> ▶ **2026-12-27, Palestine P2: the *Pandect* of Antiochus is PREPARED, translation NOT approved.** Price 7.1M (stop 9M), pilot first: `translate/palestine-p2/PRICE.md`; record `translate/palestine-p2/RUN.md`. ⬜ Wilson: "which model, and go".
 
 > **2026-12-27, Palestine P1 LIVE and pushed** (Lucian 7421, Avitus 7420, Hesychius sermons + Longinus PG 93; dpl_9yYzNVay…; the three Victorine corrections went with it). NEXT, each its own go: P2 *Pandect* of Antiochus (`translate/PALESTINE-QUEUE.md`); Victorines D2b, D3b (`translate/victorine-e/RUN.md`).
 

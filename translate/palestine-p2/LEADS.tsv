@@ -1,0 +1,8 @@
+lead	where	evidence	status
+Ignatius (Smyrn.)	"pdf 917 (foot, mark about 44): ""Ex Ignat. epist. ad Smyrn.""; Greek text contains one Ἰγνάτ- token"	page note itself	no clean Ignatius Greek on disk (searched ~/neoplatonism.org, ~/bereshit, ~/patrologia names): machine comparison not possible
+Dionysius Areopagita	pdf 725 (Dionys. Areop. cap. 11 De divinis nominibus), 835 (Epist. ad Dorotheum, Phármakon), 902 (NOTAE: Epist. 8 ad Demophilum, De benignitate), 916 (Ex epist. 8; Epist. 8 ad Polycarpum)	page notes	Migne names Dionysius as source of homilies at 902 and 916: those are the best take-over leads. Not checked against the Greek of Dionysius
+Irenaeus / John Theologos	pdf 913 NOTAE (1): editor discusses a saying ascribed to Irenaeus about John the Theologian, not found in Irenaeus	page note	editor says Irenaeus attribution is unfound; Antiochus ascribes without naming
+Hermas	no note on any page; Greek tokens Ποιμ- appear twice (probably Ποιμήν=Shepherd in a homily; not read)	none	no Hermas text on disk; START.md claim unconfirmed
+Augustine	pdf 770 NOTAE (o): Aug. in Joannem, on murmuring	page note	editor parallel only
+Basil / Damascene	pdf 799: usage of Καταχρίνειν cited from Basil and Damascene	page note	lexical parallel only
+Homilies repeating one another	whole text, 8-word shingles, accents stripped	machine n-gram on K/ruled, 82,111 words	"229 repeated runs, longest 17 words; all the long ones are repeated Scripture verses or doxology formulas (e.g. ""ἐκ τοῦ οὐρανοῦ οὐχ ἵνα ποιῶ τὸ θέλημα"" at 785/830/900). No run over 17 words: no homily repeats another at length (OCR errors can cut runs, so a 25-word true repeat could show as two or three short ones; none seen in the top 40)"

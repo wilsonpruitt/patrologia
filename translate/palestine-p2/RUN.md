@@ -1,0 +1,16 @@
+# RUN: Palestine P2, the *Pandect* of Antiochus of Mar Saba + *Exomologesis* (PG 89, 1427-1856)
+**GO for PREPARATION: Wilson 2026-12-27, Sonnet, about 0.5M, STOP 0.8M.** Translation NOT approved; preparation ends with a price.
+## Log and spending (agents, M tokens)
+- **Coordinator, base 2026-12-27.** Work key `antiochus-pandectes` (`translate/antiochus-pandectes` is a link to this folder); `raw/kraken/antiochus-pandectes/` = pages (600 dpi), xml, text, regions, ruled for pdf 714-936.
+  - **Columns settled: pdf page p = cols 2p-13 / 2p-12**; all corner numbers 1415-1856 read on contact sheets: no leaf missing, repeated or swapped. Greek LEFT on odd pdf pages, RIGHT on even, without exception. `data/pg-column-maps/pg089.json` extended to p. 934.
+  - Kraken run complete (`raw/kraken/pg-089`), about 79.6K Greek tokens on pp. 715-936. `raw/pg-djvu-xml/089_djvu.xml` is the SAME copy, page for page: Latin witness works in `kt-scaffold.py` (WORKS line added).
+  - `kt-rules.py` run: 2,201 changes (lexical 816, glyph 764, accent 621). `LOST-RAW.txt` = raw output of `kt-lost.py`, 141 lines, most of them Latin running heads.
+- **SETUP A (structure, lost lines, chunks) and SETUP B (notes, Scripture, quality) RUNNING** (Sonnet; `SETUP-P2.md`).
+- **SETUP B DONE** (.33M; `SETUP-B.md`). 1.7% of Greek words wrong (about 3 columns read, NOT the 5 asked: p. 900 and half of 845 and 932 unread); 1,776 note rows, nearly all bare Scripture locators; about 40 remarks, 60-80 variants (not counted exactly); foot strips seen on about 63 of 215 pages, the rest machine text: **the translating stint must open every page foot.** No homily repeats another; Ignatius/Hermas not testable (no clean Greek on disk).
+  - Its "correction" on djvu numbering is only a matter of counting: the k-th OBJECT (from 1) = pdf page k, file name 089_(k-1); `kt-scaffold.py` counts from 1 and is right (checked on 717, 718, 721, 800, 934).
+  - OWED after A: put back the εἶς > εἷς changes that are wrong (13 of 14); crop sheet for 19 Ἱερουσαλήμ.
+- **SETUP A DONE** (`SETUP-A.md`). Usage as the harness counts it: A .33M + B .23M = **.56M** (B's own figure .33 was too high). All 130 homilies proven by number; 6 lost lines restored; 45 chunks.
+- **Coordinator after both:** 12 wrong εἷς put back to εἰς in `ruled/` by hand (**re-running kt-rules would undo them**; right as εἷς: 813.30, 844.11, 844.28; open, read the plate: 781.30 "ἐπὶ ὀλίγα εἷς πιστός", ᾖς/ἦς?). CHUNKS.tsv labels repaired; all 45 scaffolds rebuilt. Ἱερουσαλήμ breathing (13 places): plate, by the stint.
+- ⚑ **DAMAGED LINE ENDS, missed by both setups:** on right-hand (even) pages the Greek runs into the binding curve. Last word of the line not a known form: 27% on even pages, 10% on odd, 7% inside lines. 40 pages are bad (worst 776, 816, 890, 908, 912, 916). So 1.7% is the rate INSIDE the lines only.
+- **Second copy fetched:** `raw/pg-alt/089--patrologicursus105migngoog.pdf`; running heads read on every page: `ALT-PAGES.tsv` (lacks our 908-909; four leaves doubled). Clearer than ours on the 4 worst pages compared, nearly clean on 864. Kraken (local, free) on its 107 even pages -> `raw/kraken/antiochus-alt/` (p-NNNN = page of the SECOND copy), started after the Jansen job.
+- Price: `PRICE.md`.
