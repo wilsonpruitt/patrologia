@@ -87,3 +87,5 @@ I read all nine markers and 1189B-D against the Latin: right. Eight stay; 1189C 
 
 ## After H2, coordinator's rulings
 1100D "the whole Church", 1102A "in the heaven of faith": YES, both stay. H3: H2's list in `reports/HARMONISE-H2.md` is yours to carry out.
+
+**For a later correction of the live 90021 (list, not now), from blind read A:** 0801 (chunk 0059) *bibliothecis* "libraries": "Bibles".

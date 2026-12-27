@@ -1,6 +1,26 @@
-# VICE blind read A: 11103 Richard of St Victor, One Hundred Sermons, chunks 0000-0041
+# VICE blind read A: 11103 Richard of St Victor, One Hundred Sermons, chunks 0000-0041 (preface, sermons I-XLI, 0899-1009B)
 
-(head to be written)
+Read Latin first, every chunk whole, without the cruces file; `cruces-H1.md` was opened once, after the last chunk and after section A was written, for section C. Findings stand in the order of reading.
+Classes: 1 negation/scope, 2 grammar or who-does-what, 3 argument, 4 words left out, added or wrong, 5 misprint nobody marked, 6 [cj:]/[var:]/[sic:], 7 cannot be followed or misleads.
+Every `Latin` and `English` string was tested by script: each stands exactly once in its chunk, on one line; every `[cj:]` quotes words that stand unbroken in our Latin; every column is the last one printed before the Latin quoted, or stands inside it.
+Sermons XXVIII, XXIX and XXX stand also in 90021 (chunks 0045, 0060, 0059), parts of XXXV and XXXVI in 11082 (0060-0062), Esther in 11552 (0009); all were compared word by word by script. For the other sermons no second copy was found in the works at hand.
+Eleven of the fourteen misprints below are named as notes in `cruces-H1.md` without a mark in the text (section C); the hearer has nothing there.
+
+**Worst first:**
+1. 0016 (0941B) the honey, which is the grace of redemption, is sucked "through the contemplation of creatures": that contemplation belongs to the fruits of the fields.
+2. 0024 (0964A) the wage in heaven "cannot be ended, Jesus Christ our Lord": the opening words of the closing prayer are lost.
+3. 0016 (0941B) we are to be set "upon the high rock": upon the high land; the rock is Christ made small.
+4. 0040 (1004A) the climbing hypocrite: "if in the archdeaconry, the episcopate; if in the archiepiscopate": one rung is lost.
+5. 0041 (1007C) the shaggy ones "dance, where they will also answer. There are the owls": there the owls will answer.
+6. 0013 (0932B) gold has "the brilliance of divine cognition": gold by its brilliance signifies the brightness of divine cognition.
+7. 0018 (0945D) "What are these rivers? Where vices are flowing": what are they but the vices.
+8. 0003 (0908B) the ship of faith grows by "the ten tribes": twelve; and in the last days is drawn "to a height": to a narrow space.
+9. 0022 (0956D) "houses through good keeping": through a good manner of life.
+10. 0026 (0967D) the churches are "filled with libraries": with Bibles.
+
+By class: 1 scope, 1 (0028) - 2 grammar, 3 (0013, 0016, 0023) - 3 argument, 1 (0016) - 4 wrong word, 1 (0026) - 5 misprint nobody marked, 14 (0003 two, 0005, 0014, 0016, 0018, 0022, 0024 two, 0034, 0036, 0040 two, 0041) - 6 mark, 0 - 7 misleads, 1 (0017). Together 21.
+
+Negatives: a script counts 830 negative words in the Latin of the range (*non, nec, neque, ne, nihil, nisi, sine, nunquam, nemo, nullus, minime, noli* and the like). They were read in their sentences, not ticked off one by one. None was found lost, added or moved; one has its reach blurred (0973C, below). No clause or number of the Latin was found wanting in the English; every list and every summing up was held against its members. The 19 marks in the range (18 `[cj:]`, 1 `[var:]`) all stand; none is needless.
 
 
 ## A. Findings, in order of reading
@@ -113,7 +133,7 @@
 - Replace: `they proudly sought the house of knowledge [cj: *domum scientiae*; read *donum scientiae*, "the gift of knowledge"].`
 - Why: our first parents reached for knowledge; a "house of knowledge" is nowhere in the story or in this sermon, and *domum* stands twice in the lines after (*sibi domum construit*). It can be defended only as a play on the houses in the street of pride. No witness.
 
-**0040 S. XL (1003D). Class 5, words fallen out, nobody marked. Certain in the matter.**
+**0040 S. XL (1004A). Class 5, words fallen out, nobody marked. Certain in the matter.**
 - Latin: `si in archidiaconatu, episcopatum; si in archiepiscopatu, patriarchatum`
 - English: `if in the archdeaconry, the episcopate; if in the archiepiscopate, the patriarchate,`
 - Replace: `if in the archdeaconry, the episcopate; if in the archiepiscopate [cj: *episcopatum; si in archiepiscopatu*; read *episcopatum; si in episcopatu, archiepiscopatum; si in archiepiscopatu*, "the episcopate; if in the episcopate, the archiepiscopate; if in the archiepiscopate"], the patriarchate,`
@@ -133,9 +153,44 @@
 
 ## B. Read and left
 
-(to be written)
+- **0000 (0901B)** *Christi fundamento, quod superius est vicini*: rightly read as "neighbors to the foundation ..., which is above".
+- **0003 (0907D)** the sea is *falsum* too, and of the four this alone gets no meaning. A member may be lost; nothing shows which.
+- **0003 (0908A-B)** faith begins in Abraham "as in one timber", and then in Adam is the first timber at the prow. His own.
+- **0003 (0909A)** *auctoritates sanctorum, quibus concordant ea*: more naturally a dative, "with which the things contained in the two Testaments agree"; "by which" suits the nails. Left.
+- **0009 (0920A)** *Sapientia dicitur cogitatio de coelestibus*: *cognitio* would be expected (0920C *Sapientia hic accipitur pro cognitione*); "thought" gives sense.
+- **0009 (0920D)** `[cj: non et justum]`: right in sense. The clause after it, "of which it is written: Blessed", then praises a wisdom just called not just; the fault is in the print.
+- **0014 (0935C)** *luna per meliorem perfectionem*: very likely *profectionem*, as at 0935A; left to the one mark there.
+- **0015 (0938B)** "cherish having nails" for *ungues habere diligat* sounds odd, but it is the fixed word. **(0937C, 0938B)** the neck is patience, then humility: his.
+- **0017 (0943A)** "as was said above, without ears": ears were not among the members named. His.
+- **0019 (0947D), 0020** nothing. **0021 (0952B)** *In hac vita* among four *In hac via*: the English keeps the difference.
+- **0024 (0961B)** *spiritualia, scilicet damna*: "the spiritual things ..., that is, losses" is stiff; the twin has *scilicet damna spiritualia*. Sense safe.
+- **0025 (0964B)** *sunt ... significant*: two verbs; the twin has no *sunt*. The English carries both.
+- **0026 (0967D)** *luxuriose vivunt* "lustfully": rather "wantonly"; as in 90021.
+- **0030 (0978D)** the marks *quique* and *ab ultione* are both right; Bede's next words show the second.
+- **0032 (0982D)** the mark *non milvi* is needed: rapacity cannot be a thing the ruler takes on.
+- **0035 (0992C-D)** the cow is *perfectio*, then *proficere*: his.
+- **0036 (0997C)** "the mouth of the womb ... is insatiable" is Prov. 30:16 and stays, though it is read aloud.
+- **0038, 0040 (0999A, 1003A)** "the city of the holy one", small letters, against "the city of the Holy One" in 0002 (0905C). The Latin has *sancti*, *sancti* and *Sancti*. The verse means God; the capital could stand in all three.
+- **0038 (1000A)** "in the sensuality", of a holy joy that shows in face and voice: the fixed word, but a hearer may take it amiss. The sense is made plain by the next sentence.
+- **0040 (1003C)** "what honor is it to be called" (*quis est honor dicendus*): can be followed.
+- **0041 (1009B)** *per meliorem conversionis conversationem*: kept as it stands.
 
 
 ## C. The crux file
 
-(to be written)
+`src/english/11103/cruces-H1.md`, read once, after the reading. Its count of marks (19: 18 `[cj:]`, 1 `[var:]`) is right, and no mark is contradicted by this reading.
+
+**Statements that are wrong or that this reading contradicts**
+- **"A mark in the text stands only where the printed sentence is false, reversed or impossible."** By that rule nine places which the file itself knows to be corrupt should have had one and have none: 0908A-B *decem tribuum* ("one expects twelve"), 0908B *in altum* ("one expects *in arctum*"), 0913C *quam sumit* ("hardly what he wrote"), 0941B *excelsam petram* ("all through the sermon it is *terram*"), 0945D *Ubi vitia* ("has no main clause"), 0956D *conservationem*, 0964A ("as it stands, Christ himself is the wage"), 1004A ("the step ... has dropped out"), 1007C ("the words have slid"). To them 0963C (*minantur* in 90021) and 1004B. The marked places 0930D and 1004D are, on the file's own word, less sure than most of these.
+- **0997B, 1004B** "Isa. 56:11 has *impudentissimi* in the first place, *imprudentissimi* in the second": true of the print, but it reads as if both were wordings of the verse. The Vulgate has only *impudentissimi*; the second is a misprint, and "the most imprudent dogs" is not Isaiah.
+- **0940C** *bibliotheca* is "Bible": right, and it contradicts the English of 0967D, "filled with libraries", which the file does not mention.
+- **0945D** "the answer to his question has no main clause": the words are not an answer but the rest of the question, *nisi* having become *Ubi*; the next question has the same form.
+- **0941B** the note on the closing sentence speaks only of *petram* and the lost infinitive. It misses the comma that gives the contemplation of creatures to the honey.
+- **0909A** "by which, as the nails hold the planks": *concordare* takes the dative; "with which" is at least as likely. Doubtful.
+
+**Not in the file**
+- 0932B, the comma in *propter fulgorem divinae cognitionis*. 0935A, *perfectionem* for *profectionem* (the note there is only on *minima*). 0940B, *intra* as a verb (John 4:38). 0957A, *quibus* of the men. 0989B, *sacramenta, sanamque fidem*. 0995C, *domum scientiae*.
+- Slips passed over in the English and not listed: 0958C *agni carnis nocte* (*carnes*), 0968B *ob omni opere* (*ab*), 0985A *quae siti* (*quaesiti*), 0998A *exibitio*. The locator Luke 2 at 0976B is 11:21-22, as at 0932A.
+
+**Confirmed**
+- 0919D, 0965D against their second copies; 0961B, 0962A, 0967B as differences of 90021; 0973C, that the falling is what is to be shunned (the English at that place does not make it plain: section A).

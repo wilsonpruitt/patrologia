@@ -1171,3 +1171,28 @@ Sermons, to be said aloud. Detail: the tables at the head of `src/english/11103/
 | *charissimi nobis, dilectissimi nobis* | you who are dearest to us, you who are most cherished to us | never "dearest ones to us" |
 | *requies opulenta* (Isa. 32:18) · *vinum modice sumptum acuit ingenium* · *evacuabitur* (1 Cor. 13:10) · *super coelum et terram* (Ps. 148:14) | rich rest · wine, taken in measure, sharpens the wit · will be made void · above heaven and earth | every time |
 | *Assur* | Asshur | of the figure, Ezek. 31:3 too |
+
+**H3. Names, Balaam, Judith, Esther, instruments, the Psalms, image and likeness, contemplation**
+
+The table of names of the whole work, with columns and beside that of 90021: `src/english/11103/cruces-H3.md`.
+
+| Latin | English | limits |
+|---|---|---|
+| new names with a meaning: *Achitophel · Aram, Aran · Belial · Booz · Cades · Horma · Joannes · Libanus · Madian · Merari · Noemi · Phares · Raphidim · Ruth · Setim · Thamar · Titan · Tobias* | Ahithophel, the ruin of a brother · Aram, Haran, exalted · Belial, without a yoke · Boaz, the strength of God · Kadesh, holy · Hormah, anathema · John, the grace of God · Lebanon, whitening · Midian, iniquity · Merari, bitterness · Naomi, beautiful · Perez, division · Rephidim, soundness of judgment · Ruth, hastening · Shittim, thorns · Tamar, bitterness · Titan, the sun · Tobias, the good man of the Lord | "is interpreted" |
+| *Persae · Medi · Assyrii · Elam, Elamitae · Chodorlahomor* | those who tempt · those who lie · those who direct · the world, a circle; set against, despised · as it were the begetting of a sheaf | |
+| *Balac · Balaam* | Balak, licking, dashing down, wrapping up · Balaam, vain people | |
+| *maledicere, maledictio, maledictus · benedicere · derogatio · detractio, detrahere · detestari* | curse, curse, accursed · bless · disparagement · detraction, detract from · detest | *benedicere de* speak well of |
+| *ariolus · augurium · divinatio · sortilegium · clangor* | soothsayer · augury · divination · casting of lots · trumpet call | *clamor* shout |
+| *summi silices · stirps · novissima mea · situla · tabernacula, tentoria* | the highest flints · stock · my last end · bucket · tabernacles, tents | *tentoria* hangings in Esther |
+| *species faciei, speciositas · dissolvere · nocere eum* (Judith 16) | fairness · undo · harm | *pulchritudo* beauty |
+| *pavimentum · lectulus · columnae · funis byssinus, purpureus · carbasinus* (Esther 1) | pavement · little bed · pillars · cord of fine linen, of purple · of flax | |
+| *tuba · psalterium · cithara · tympanum · chorus · chordae · organum · cymbala · folles* | trumpet · psaltery · cithara · timbrel · choir · strings · organ · cymbals · bellows | "on" an instrument, "in" the sound and the choir; *modulari, psallere* play |
+| *draco · abyssus · spiritus procellarum · speciosa deserti* (Ps. 148, 64) | dragon · abyss · spirit of storms · the fair things of the desert | "fair places" in 11526, where no persons are meant |
+| *cubilia · gladii ancipites · vindicta, increpatio · judicium conscriptum* (Ps. 149) | beds · two-edged swords · vengeance, upbraiding · the judgment written | *in nationibus* upon the nations |
+| *cleri · pennae · posteriora dorsi* (Ps. 67) | lots · pinions · the hinder parts of the back | *alae* wings |
+| *imago · similitudo* | image: reason, cognition of truth, intellect · likeness: dilection, love of virtue, affection | as 11082, 11101 |
+| *cogitatio · meditatio · contemplatio · contuitus* | thought · meditation · contemplation · gaze | *speculativus* speculative; *perspicax* clear-sighted |
+| *conversatio nostra in coelis est* (Phil. 3:20) | our conversation is in heaven | "manner of life" at 1101D, where he argues from the word |
+| *consummare, consummatio* | consummate, consummation | through the whole of C; elsewhere finish |
+| *gratia et veritas per Jesum Christum facta est* · *principatus* of 1 Cor. 15:24 | grace and truth was made through Jesus Christ · every principality | |
+| *astare · quaternio · scriptorium · atramentarium* | stand by · quire of four · writing desk · inkhorn | |

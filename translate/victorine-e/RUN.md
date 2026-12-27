@@ -30,3 +30,4 @@
 - **S172 DONE** (.45M; 0112-0119; 3 `[cj:]`; patches applied). For the About: XCV (1192C), C whole ("It is consummated"), XCIX (our Rule). **H2, S171, BLIND READ A (0000-0041) RUNNING.** Spending 9.25 + .51 + .45 = 10.21M.
 - **S171 DONE: ALL ONE HUNDRED SERMONS ARE TRANSLATED** (.57M; 0105-0111; 6 `[cj:]`, 2 `[var:]`; 4 patches applied, about 134 in all). **H2, H3 and BLIND READ A RUNNING.** Spending 10.78M; forecast H2 .5, H3 .5, blind 1.2 = 13.0M, and the coordinator about 1M: inside 15M, nothing more to be added.
 - **HARMONISE H2 DONE** (0042-0078; `reports/HARMONISE-H2.md`, `cruces-H2.md`): a dozen sentences mended, no negative lost, 29 markers stand. **H3, BLIND READ A, BLIND READ B RUNNING; blind read C after H3.**
+- **BLIND READ A DONE** (.43M; 21 findings, no negative lost): 19 TAKEN (12 new `[cj:]`); 0989B, 0995C crux only. **H3, BLIND READ B RUNNING; C next.** Spending 11.7M.
