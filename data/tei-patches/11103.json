@@ -868,6 +868,27 @@
    "find": "laudabilis\nPhinces",
    "replace": "laudabilis\nPhinees",
    "why": "S169: g79 clean, a54 worn"
+  },
+  {
+   "work": "11103",
+   "col": "1170B",
+   "find": "interior tamen revocatur",
+   "replace": "interior tamen renovatur",
+   "why": "S170: g79 renovatur (2 Cor. 4:16), a54 a slip"
+  },
+  {
+   "work": "11103",
+   "col": "1170C",
+   "find": "ei concinant instrunt",
+   "replace": "ei concinant instruit",
+   "why": "S170: both prints / a54"
+  },
+  {
+   "work": "11103",
+   "col": "1164C",
+   "find": "locus possessionis ejus;\nmagnus",
+   "replace": "locus possessionis ejus,\nmagnus",
+   "why": "S170: both prints / a54"
   }
  ]
 }

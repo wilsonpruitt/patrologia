@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S170, 11103, chunks 0100-0104. a54 = 1854, the control, every line of the range against our Latin, corner numbers seen; g79 = 1879, opened only at the places named.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 1161C-D, 1164B, 1168A, 1168D, 1169D, 1170B, 1170C, 1172A, 1172D)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "1160A",
+   "to": "1160",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1159",
+   "source": "a54 c1159.png",
+   "found": "Right column. As ours."
+  },
+  {
+   "from": "1161A",
+   "to": "1162",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1161",
+   "source": "a54 c1161.png",
+   "found": "As ours. 1161B 'in ejus judicium', 1161C 'bonorum perfectorum' (g79 too), 1162B two opening guillemets, none closed: the print's."
+  },
+  {
+   "from": "1163A",
+   "to": "1164",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1163",
+   "source": "a54 c1163.png",
+   "found": "1164C 'possessionis ejus, magnus est': comma; ours has a semicolon: pending. Verse 1164D on its own lines."
+  },
+  {
+   "from": "1165A",
+   "to": "1166",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1165",
+   "source": "a54 c1165.png",
+   "found": "As ours. Verse 1165A on its own lines."
+  },
+  {
+   "from": "1167A",
+   "to": "1168",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1167",
+   "source": "a54 c1167.png",
+   "found": "As ours. 1167D 'Virorsmaragdi' fused; 1168A 'numina', 1168D 'robore', both copies."
+  },
+  {
+   "from": "1169A",
+   "to": "1170",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1169",
+   "source": "a54 c1169.png",
+   "found": "1170C 'instruit' (both copies); ours 'instrunt': pending. 1170B a54 'revocatur', g79 'renovatur'. 1169D a54 'adjuvaute', g79 'adjuvante'."
+  },
+  {
+   "from": "1171A",
+   "to": "1172",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1171",
+   "source": "a54 c1171.png",
+   "found": "As ours. 1172A 'sciunt', 1172D 'donari', both copies."
+  },
+  {
+   "from": "1173A",
+   "to": "1174",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1173",
+   "source": "a54 c1173.png",
+   "found": "As ours."
+  },
+  {
+   "from": "1175A",
+   "to": "1175A",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c1175",
+   "source": "a54 c1175.png",
+   "found": "To the end of Sermon LXXXVI. As ours."
+  }
+ ]
+}
