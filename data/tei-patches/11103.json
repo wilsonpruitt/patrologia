@@ -784,6 +784,13 @@
    "find": "humiliter\ninvestigando, considerare",
    "replace": "humiliter\ninvestigando considerare",
    "why": "S164: the comma of the print"
+  },
+  {
+   "work": "11103",
+   "col": "1066A",
+   "find": "Booz panem\nacetum, et",
+   "replace": "Booz panem,\nacetum, et",
+   "why": "S164: the comma of the print"
   }
  ]
 }
