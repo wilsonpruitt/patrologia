@@ -1,0 +1,317 @@
+[
+ {
+  "col": "1110D",
+  "chunk": "0081",
+  "tei_find": "congruedici\npotest",
+  "tei_replace": "congrue dici\npotest",
+  "chunk_find": "Infernus enim congruedici potest",
+  "chunk_replace": "Infernus enim congrue dici potest",
+  "why": "WORDS FUSED. a54 1110D (right col of the sheet, line 'mini, est ignis purgatorius. Infernus enim congrue / dici potest plenus furore Domini'): two words, 'congrue' ends the line, 'dici' begins the next. Ours 'congruedici'. Seen at native size."
+ },
+ {
+  "col": "1111A",
+  "chunk": "0081",
+  "tei_find": "<hi>Ibi: Assur et omnis",
+  "tei_replace": "<hi>Ibi Assur et omnis",
+  "chunk_find": "*Ibi: Assur et omnis multitudo ejus;",
+  "chunk_replace": "*Ibi Assur et omnis multitudo ejus;",
+  "why": "STOP. a54 1111A (line 'deinceps: Ibi Assur et omnis multitudo ejus; in cir-'): no colon after Ibi (seen at 2x). Ours has 'Ibi:'."
+ },
+ {
+  "col": "1111B",
+  "chunk": "0081",
+  "tei_find": "descenderunt\nin lacum <note>(ibid.)</note>",
+  "tei_replace": "descenderunt\nin lacum <note>(Ibid.)</note>",
+  "chunk_find": "cum his qui descenderunt in lacum [n: (ibid.)]*",
+  "chunk_replace": "cum his qui descenderunt in lacum [n: (Ibid.)]*",
+  "why": "LOCATOR. a54 1111B 'derunt in lacum (Ibid.),': capital I (2x); ours 'ibid.' lower case."
+ },
+ {
+  "col": "1116A",
+  "chunk": "0082",
+  "tei_find": "dicantur ( <hi>sic</hi> ) propter",
+  "tei_replace": "dicantur (<hi>sic</hi>) propter",
+  "chunk_find": "dicantur ( *sic* ) propter",
+  "chunk_replace": "dicantur (*sic*) propter",
+  "why": "SPACING. a54 1116A 'dicantur (sic) propter': no space inside the brackets (italic sic). Ours has a space either side of sic."
+ },
+ {
+  "col": "1120D",
+  "chunk": "0084",
+  "tei_find": "Psalmographus concinit ubi dicit:",
+  "tei_replace": "Psalmographus concinit, ubi dicit:",
+  "chunk_find": "Psalmographus concinit ubi dicit:",
+  "chunk_replace": "Psalmographus concinit, ubi dicit:",
+  "why": "STOP. a54 1120D (line 'Et huic sensui Psalmographus concinit, ubi dicit:'): comma after concinit seen at 3x; g79 has none (VARIANT, a54 rules). Ours has no comma."
+ },
+ {
+  "col": "1122C",
+  "chunk": "0085",
+  "tei_find": "caput omnium fidelium,\nBarba, quae",
+  "tei_replace": "caput omnium fidelium.\nBarba, quae",
+  "chunk_find": "caput omnium fidelium, Barba, quae",
+  "chunk_replace": "caput omnium fidelium. Barba, quae",
+  "why": "STOP. a54 1122C (right col, line 'significat Christum, qui est caput omnium fidelium. / Barba, quae capiti inhaeret'): a full stop after fidelium (seen at 2x; g79 OCR also a stop; the a54 OCR read a comma). Ours comma, so Barba is made to hang on the sentence before."
+ },
+ {
+  "col": "1124C",
+  "chunk": "0086",
+  "tei_find": "agenda\nscelera. quae ei Dominus Jesus",
+  "tei_replace": "agenda\nscelera, quae ei Dominus Jesus",
+  "chunk_find": "ad agenda scelera. quae ei Dominus Jesus",
+  "chunk_replace": "ad agenda scelera, quae ei Dominus Jesus",
+  "why": "STOP. a54 1124C (line 'scelera, quae ei Dominus Jesus in die baptismatis'): a comma after scelera (2x; g79 comma too). Ours has a full stop before lower-case quae."
+ },
+ {
+  "col": "1126D",
+  "chunk": "0087",
+  "tei_find": "ab Ingressu patriae",
+  "tei_replace": "ab ingressu patriae",
+  "chunk_find": "ab Ingressu patriae",
+  "chunk_replace": "ab ingressu patriae",
+  "why": "LETTER (capital). a54 1126D (line 'moriebantur ab ingressu patriae coelestis interim'): lower-case i (seen at native size). Ours capital I."
+ },
+ {
+  "col": "1129A",
+  "chunk": "0087",
+  "tei_find": "usum licentiorum, per speciosa",
+  "tei_replace": "usum licentiorem, per speciosa",
+  "chunk_find": "propter rerum temporalium usum licentiorum, per speciosa",
+  "chunk_replace": "propter rerum temporalium usum licentiorem, per speciosa",
+  "why": "WORD (case ending). a54 1129A (line 'rum temporalium usum licentiorem, per speciosa'): -orem, clear at 2x; a54 OCR and g79 OCR agree. Ours -orum; the agreeing -orem of the next clause ('conversationem licentiorem') and the other comparatives (eminentiorem, praestantiorem, humiliorem) all agree with usum licentiorem."
+ },
+ {
+  "col": "1141A",
+  "chunk": "0092",
+  "tei_find": "reputatur <note>(Ose. X)</note>\n          </hi>, quia\ncaeterae gentes",
+  "tei_replace": "reputatur <note>(Ose. X)</note>\n          </hi>. quia\ncaeterae gentes",
+  "chunk_find": "reputatur [n: (Ose. X)]*, quia caeterae gentes",
+  "chunk_replace": "reputatur [n: (Ose. X)]*. quia caeterae gentes",
+  "why": "STOP. a54 1141A (line 'solus habitat, nec inter gentes reputatur (Ose. x). quia'): a full stop after the locator, before lower-case quia (2x); g79 prints it too ('(Ose.x).quia'). Ours has a comma. (A print oddity; ours made to follow both.)"
+ },
+ {
+  "col": "1148A",
+  "chunk": "0095",
+  "tei_find": "ut valles nemorosa\nsunt, quia protegunt",
+  "tei_replace": "ut valles nemorosae\nsunt, quia protegunt",
+  "chunk_find": "ut valles nemorosa sunt, quia protegunt",
+  "chunk_replace": "ut valles nemorosae sunt, quia protegunt",
+  "why": "LETTER (lost e). a54 1148A line 1 ends 'nemorosa' + an ink-filled final glyph (the ae smeared at the column edge, like 'irrigui' below it); g79 'nemorosae' clear. Ours 'nemorosa' lacks the e; the same phrase 1148D and 1147B have nemorosae."
+ },
+ {
+  "col": "1150B",
+  "chunk": "0096",
+  "tei_find": "accepimus (Joan, I)</hi>.\n <hi>Et semen",
+  "tei_replace": "accepimus</hi> (Joan, I).\n <hi>Et semen",
+  "chunk_find": "accepimus (Joan, I)*. *Et semen",
+  "chunk_replace": "accepimus* (Joan, I). *Et semen",
+  "why": "ITALICS. a54 1150B line \"(Joan, i). Et semen\": locator roman, outside the italic quotation (italic ends at \"accepimus\"). Ours (and TEI, where it is <hi>accepimus (Joan, I)</hi>) has the locator inside the italics. TEI form: accepimus (Joan, I)</hi> > accepimus</hi> (Joan, I)"
+ },
+ {
+  "col": "1151A",
+  "chunk": "0096",
+  "tei_find": "peccato animam,\n<pb n=\"1151B\"/>\nsuam, videbit",
+  "tei_replace": "peccato animam\n<pb n=\"1151B\"/>\nsuam, videbit",
+  "chunk_find": "peccato animam, [1151B] suam, videbit",
+  "chunk_replace": "peccato animam [1151B] suam, videbit",
+  "why": "STOP (extra comma). a54 1151A-B line break \"ani-|mam suam,videbit\": no comma after animam; g79 OCR the same (\"mam suam,\"). Ours has \"animam,\" (TEI: animam,<pb 1151B/>suam,). TEI form: animam,\\n<pb n=\"1151B\"/>\\nsuam, > animam\\n<pb n=\"1151B\"/>\\nsuam,"
+ },
+ {
+  "col": "1152A",
+  "chunk": "0096",
+  "tei_find": "ad fidem vocent quia eos\nsibi",
+  "tei_replace": "ad fidem vocent, quia eos\nsibi",
+  "chunk_find": "ad fidem vocent quia eos sibi",
+  "chunk_replace": "ad fidem vocent, quia eos sibi",
+  "why": "STOP (lost comma). a54 and g79 both print \"vocent, quia eos\"; ours has no comma."
+ },
+ {
+  "col": "1153A",
+  "chunk": "0097",
+  "tei_find": "Ut jam ulterius Balac",
+  "tei_replace": "Ut, jam ulterius Balac",
+  "chunk_find": "Ut jam ulterius Balac",
+  "chunk_replace": "Ut, jam ulterius Balac",
+  "why": "STOP (lost comma). a54 and g79 both print \"Ut, jam ulterius\" (comma after Ut)."
+ },
+ {
+  "col": "1159C",
+  "chunk": "0099",
+  "tei_find": "quae emuncta sunt exstingnuntur",
+  "tei_replace": "quae emuncta sunt exstinguuntur",
+  "chunk_find": "quae emuncta sunt exstingnuntur",
+  "chunk_replace": "quae emuncta sunt exstinguuntur",
+  "why": "LETTER. a54 1159C line \"in quibus quae emuncta sunt exstinguuntur, corda\": g u u n t u r at native size; ours exstingnuntur (n for u). g79 OCR exstinguntur (one u) - a VARIANT on g79 only; a54 rules."
+ },
+ {
+  "col": "1160C",
+  "chunk": "0100",
+  "tei_find": "quam sola constituit jutitia",
+  "tei_replace": "quam sola constituit justitia",
+  "chunk_find": "quam sola constituit jutitia",
+  "chunk_replace": "quam sola constituit justitia",
+  "why": "VARIANT, a54 evidently the slip. a54 1160C line-end \"ju-|titia\" (s dropped); g79 \"jus-|titia\". Ours \"jutitia\" is a non-word that follows the a54 slip; patched to g79 (justitia)."
+ },
+ {
+  "col": "1161B",
+  "chunk": "0100",
+  "tei_find": "<note>(Hebr. IV)</note>&gt;</hi>",
+  "tei_replace": "<note>(Hebr. IV)</note></hi>",
+  "chunk_find": "intentionum cordis [n: (Hebr. IV)]>*",
+  "chunk_replace": "intentionum cordis [n: (Hebr. IV)]*",
+  "why": "LOST/EXTRA CHARACTER. a54 1161B: after \"(Hebr. iv)\" a full stop only, no \">\" (g79 likewise). Ours carries a stray \">\" (TEI: <note>(Hebr. IV)</note>&gt;</hi>). TEI form: (Hebr. IV)</note>&gt;</hi> > (Hebr. IV)</note></hi>"
+ },
+ {
+  "col": "1162B",
+  "chunk": "0100",
+  "tei_find": "Pauli libenter accepit. Hinc\nDavid",
+  "tei_replace": "Pauli libenter accepit. « Hinc\nDavid",
+  "chunk_find": "Pauli libenter accepit. Hinc David",
+  "chunk_replace": "Pauli libenter accepit. « Hinc David",
+  "why": "LOST QUOTE MARK. a54 and g79 both print a second opening guillemet before \"Hinc David\" in the Gregory quotation (accepit. « Hinc David); ours lacks it. (No closing mark printed at \"amittatur.\" either.)"
+ },
+ {
+  "col": "1171C",
+  "chunk": "0103",
+  "tei_find": "et angeli ejus:</hi> sed illi",
+  "tei_replace": "et angeli ejus</hi>: sed illi",
+  "chunk_find": "et angeli ejus:* sed illi",
+  "chunk_replace": "et angeli ejus*: sed illi",
+  "why": "ITALICS. a54 1171C: the colon after the italic quotation \"...et angeli ejus\" is upright (roman), spaced off; ours has it inside the italics. TEI form: ejus:</hi> sed illi > ejus</hi>: sed illi"
+ },
+ {
+  "col": "1175D",
+  "chunk": "0105",
+  "tei_find": "oculos ejus</hi> Sandalia indumenta",
+  "tei_replace": "oculos ejus</hi>. Sandalia indumenta",
+  "chunk_find": "oculos ejus* Sandalia indumenta",
+  "chunk_replace": "oculos ejus*. Sandalia indumenta",
+  "why": "LOST STOP. a54 1175D/E line \"erunt oculos ejus. Sandalia indumenta sunt pedum\": a full stop after the italic quotation, upright (g79 OCR \"ejus.\" too). Ours has none. TEI form: oculos ejus</hi> Sandalia indumenta > oculos ejus</hi>. Sandalia indumenta"
+ },
+ {
+  "col": "1177B",
+  "chunk": "0105",
+  "tei_find": "<hi>et eece nova facta",
+  "tei_replace": "<hi>et ecce nova facta",
+  "chunk_find": "et eece nova facta",
+  "chunk_replace": "et ecce nova facta",
+  "why": "VARIANT, a54 evidently the slip. a54 1177B: \"eece\"; g79: \"ecce\". Ours \"eece\" follows the a54 slip; patched to g79."
+ },
+ {
+  "col": "1177D",
+  "chunk": "0106",
+  "tei_find": "caro mirera vermibus",
+  "tei_replace": "caro misera vermibus",
+  "chunk_find": "caro mirera vermibus",
+  "chunk_replace": "caro misera vermibus",
+  "why": "VARIANT, a54 evidently the slip. a54 1177D \"caro mirera vermibus\" (r for s); g79 \"misera\" (clear crop). Ours follows a54; patched to g79."
+ },
+ {
+  "col": "1180C",
+  "chunk": "0107",
+  "tei_find": "Verbi gratia; quando",
+  "tei_replace": "Verbi gratia: quando",
+  "chunk_find": "Verbi gratia; quando",
+  "chunk_replace": "Verbi gratia: quando",
+  "why": "STOP. a54 1180C \"Verbi gratia : quando\" colon (as the three earlier instances in 1180A-B); ours semicolon. 1180C crop verified at zoom."
+ },
+ {
+  "col": "1181B",
+  "chunk": "0107",
+  "tei_find": "Si contidis in",
+  "tei_replace": "Si confidis in",
+  "chunk_find": "Si contidis in",
+  "chunk_replace": "Si confidis in",
+  "why": "LETTERS. a54 1181B \"contidis\" (f worn to t-like stroke, a54 evidently the slip); g79 clear \"confidis\". Ours \"contidis\" non-word copied from the worn glyph."
+ },
+ {
+  "col": "1181B",
+  "chunk": "0107",
+  "tei_find": "lege, meditate, psalle",
+  "tei_replace": "lege, meditare, psalle",
+  "chunk_find": "lege, meditate, psalle",
+  "chunk_replace": "lege, meditare, psalle",
+  "why": "LETTERS. g79 clear \"meditare\"; a54 \"medi:aie\" worn, penultimate-but-one letter is r-shaped, not t. Ours \"meditate\"."
+ },
+ {
+  "col": "1191B",
+  "chunk": "0112",
+  "tei_find": "Canticum canticoram",
+  "tei_replace": "Canticum canticorum",
+  "chunk_find": "Canticum canticoram",
+  "chunk_replace": "Canticum canticorum",
+  "why": "LETTERS. a54 1191B \"Canticum can-|ticorum,\" (zoom: -rum); g79 OCR \"ticorum,\". Ours \"canticoram\"."
+ },
+ {
+  "col": "1193D",
+  "chunk": "0113",
+  "tei_find": "multi! <note>(I Cor. XI)</note>",
+  "tei_replace": "multi <note>(I Cor. XI)</note>",
+  "chunk_find": "dormiunt multi! [n: (I Cor. XI)]",
+  "chunk_replace": "dormiunt multi [n: (I Cor. XI)]",
+  "why": "STOP, lost. a54 line \"mul.i (I Cor. xi).\" has no exclamation after multi (the t is worn to a dot); g79 has a colon after \"dormiunt\" at line end and none after multi. Ours \"multi!\" matches neither. TEI form: multi! <note> > multi <note>. Patch removes the \"!\" (a54 rules); g79 colon after dormiunt not adopted."
+ },
+ {
+  "col": "1196B",
+  "chunk": "0114",
+  "tei_find": "temperantia ligurantur",
+  "tei_replace": "temperantia figurantur",
+  "chunk_find": "temperantia ligurantur",
+  "chunk_replace": "temperantia figurantur",
+  "why": "LETTERS. a54 1196B \"temperantia li-|gu-|rantur\" first glyph is the worn fi ligature (zoom: l-shape with a speck); g79 clear \"figurantur\". Ours \"ligurantur\" non-word."
+ },
+ {
+  "col": "1198D",
+  "chunk": "0115",
+  "tei_find": "regina a dextris in vestita deaurato",
+  "tei_replace": "regina a dextris in vestitu deaurato",
+  "chunk_find": "regina a dextris in vestita deaurato",
+  "chunk_replace": "regina a dextris in vestitu deaurato",
+  "why": "LETTERS. a54 1198D italic \"in vestitu deau-|rato\" (zoom, u); g79 OCR \"vestitu\". Ours \"vestita\"."
+ },
+ {
+  "col": "1200A",
+  "chunk": "0115",
+  "tei_find": "earum magni\nfica devotio",
+  "tei_replace": "earum magnifica devotio",
+  "chunk_find": "earum magni fica devotio",
+  "chunk_replace": "earum magnifica devotio",
+  "why": "LINE BREAK. a54 1200A \"magni|fica\" (hyphen lost on a54, present on g79 \"magni-|fica\"): one word. Ours splits it. TEI form: magni\\nfica devotio > magnifica devotio (TEI has newline inside)."
+ },
+ {
+  "col": "1200B",
+  "chunk": "0115",
+  "tei_find": "praebere ceruit.",
+  "tei_replace": "praebere cernit.",
+  "chunk_find": "praebere ceruit.",
+  "chunk_replace": "praebere cernit.",
+  "why": "LETTERS. a54 1200B \"praebere cernit.\" (zoom: n; narrow n, not u); g79 OCR \"cernit.\" Ours \"ceruit\"."
+ },
+ {
+  "col": "1201D",
+  "chunk": "0116",
+  "tei_find": "<hi>Pennae columbae aeargentatae.",
+  "tei_replace": "<hi>Pennae columbae deargentatae.",
+  "chunk_find": "columbae aeargentatae.",
+  "chunk_replace": "columbae deargentatae.",
+  "why": "VARIANT, a54 evidently the slip. a54 1201D italic \"aeargen-|tatae\" (zoom clear ae-); g79 \"deargen-|tati\" (d). The same words in 1201B and 1202A read deargentatae on a54. Ours follows a54; patched to d."
+ },
+ {
+  "col": "1206B",
+  "chunk": "0118",
+  "tei_find": "bona corporaliaper dexteram",
+  "tei_replace": "bona corporalia. per dexteram",
+  "chunk_find": "bona corporaliaper dexteram",
+  "chunk_replace": "bona corporalia. per dexteram",
+  "why": "LOST TEXT (stop and space). a54 1206B \"per laevam bona corporalia.|per dexteram\" (full stop at the line end, zoom; g79 OCR also \"corporalia.\"). Ours fuses corporaliaper with no stop. TEI has the same fusion."
+ },
+ {
+  "col": "1208D",
+  "chunk": "0119",
+  "tei_find": "moneamus. <hi>Si enim\ncompatimur",
+  "tei_replace": "moneamus. Si <hi>enim\ncompatimur",
+  "chunk_find": "moneamus. *Si enim compatimur",
+  "chunk_replace": "moneamus. Si *enim compatimur",
+  "why": "ITALIC BOUND. a54 1208D \"Si\" is roman and \"enim compatimur, et conregnabimus;...\" italic begins at enim (zoom). Ours opens the italic at Si. TEI form: moneamus. <hi>Si enim > moneamus. Si <hi>enim."
+ }
+]

@@ -497,6 +497,251 @@
    "find": "Vox dici illius",
    "replace": "Vox diei illius",
    "why": "S156, seen enlarged on a54"
+  },
+  {
+   "work": "11103",
+   "col": "1110D",
+   "find": "congruedici\npotest",
+   "replace": "congrue dici\npotest",
+   "why": "reader C: WORDS FUSED. a54 1110D (right col of the sheet, line 'mini, est ignis purgatorius. Infernus enim congrue / dici potest plenus furore Domini'): two words, 'congrue' ends the line, 'dici' begins the next. Ours 'congruedici'. Seen at native size."
+  },
+  {
+   "work": "11103",
+   "col": "1111A",
+   "find": "<hi>Ibi: Assur et omnis",
+   "replace": "<hi>Ibi Assur et omnis",
+   "why": "reader C: STOP. a54 1111A (line 'deinceps: Ibi Assur et omnis multitudo ejus; in cir-'): no colon after Ibi (seen at 2x). Ours has 'Ibi:'."
+  },
+  {
+   "work": "11103",
+   "col": "1111B",
+   "find": "descenderunt\nin lacum <note>(ibid.)</note>",
+   "replace": "descenderunt\nin lacum <note>(Ibid.)</note>",
+   "why": "reader C: LOCATOR. a54 1111B 'derunt in lacum (Ibid.),': capital I (2x); ours 'ibid.' lower case."
+  },
+  {
+   "work": "11103",
+   "col": "1116A",
+   "find": "dicantur ( <hi>sic</hi> ) propter",
+   "replace": "dicantur (<hi>sic</hi>) propter",
+   "why": "reader C: SPACING. a54 1116A 'dicantur (sic) propter': no space inside the brackets (italic sic). Ours has a space either side of sic."
+  },
+  {
+   "work": "11103",
+   "col": "1120D",
+   "find": "Psalmographus concinit ubi dicit:",
+   "replace": "Psalmographus concinit, ubi dicit:",
+   "why": "reader C: STOP. a54 1120D (line 'Et huic sensui Psalmographus concinit, ubi dicit:'): comma after concinit seen at 3x; g79 has none (VARIANT, a54 rules). Ours has no comma."
+  },
+  {
+   "work": "11103",
+   "col": "1122C",
+   "find": "caput omnium fidelium,\nBarba, quae",
+   "replace": "caput omnium fidelium.\nBarba, quae",
+   "why": "reader C: STOP. a54 1122C (right col, line 'significat Christum, qui est caput omnium fidelium. / Barba, quae capiti inhaeret'): a full stop after fidelium (seen at 2x; g79 OCR also a stop; the a54 OCR read a comma). Ours comma, so Barba is made to hang on the sentence before."
+  },
+  {
+   "work": "11103",
+   "col": "1124C",
+   "find": "agenda\nscelera. quae ei Dominus Jesus",
+   "replace": "agenda\nscelera, quae ei Dominus Jesus",
+   "why": "reader C: STOP. a54 1124C (line 'scelera, quae ei Dominus Jesus in die baptismatis'): a comma after scelera (2x; g79 comma too). Ours has a full stop before lower-case quae."
+  },
+  {
+   "work": "11103",
+   "col": "1126D",
+   "find": "ab Ingressu patriae",
+   "replace": "ab ingressu patriae",
+   "why": "reader C: LETTER (capital). a54 1126D (line 'moriebantur ab ingressu patriae coelestis interim'): lower-case i (seen at native size). Ours capital I."
+  },
+  {
+   "work": "11103",
+   "col": "1129A",
+   "find": "usum licentiorum, per speciosa",
+   "replace": "usum licentiorem, per speciosa",
+   "why": "reader C: WORD (case ending). a54 1129A (line 'rum temporalium usum licentiorem, per speciosa'): -orem, clear at 2x; a54 OCR and g79 OCR agree. Ours -orum; the agreeing -orem of the next clause ('conversationem licentiorem') and the other comparatives (eminentiorem, praestantiorem, humiliorem) all agree with usum licentiorem."
+  },
+  {
+   "work": "11103",
+   "col": "1141A",
+   "find": "reputatur <note>(Ose. X)</note>\n          </hi>, quia\ncaeterae gentes",
+   "replace": "reputatur <note>(Ose. X)</note>\n          </hi>. quia\ncaeterae gentes",
+   "why": "reader C: STOP. a54 1141A (line 'solus habitat, nec inter gentes reputatur (Ose. x). quia'): a full stop after the locator, before lower-case quia (2x); g79 prints it too ('(Ose.x).quia'). Ours has a comma. (A print oddity; ours made to follow both.)"
+  },
+  {
+   "work": "11103",
+   "col": "1148A",
+   "find": "ut valles nemorosa\nsunt, quia protegunt",
+   "replace": "ut valles nemorosae\nsunt, quia protegunt",
+   "why": "reader C: LETTER (lost e). a54 1148A line 1 ends 'nemorosa' + an ink-filled final glyph (the ae smeared at the column edge, like 'irrigui' below it); g79 'nemorosae' clear. Ours 'nemorosa' lacks the e; the same phrase 1148D and 1147B have nemorosae."
+  },
+  {
+   "work": "11103",
+   "col": "1150B",
+   "find": "accepimus (Joan, I)</hi>.\n <hi>Et semen",
+   "replace": "accepimus</hi> (Joan, I).\n <hi>Et semen",
+   "why": "reader C: ITALICS. a54 1150B line \"(Joan, i). Et semen\": locator roman, outside the italic quotation (italic ends at \"accepimus\"). Ours (and TEI, where it is <hi>accepimus (Joan, I)</hi>) has the locator inside the italics. TEI form: accepimus (Joan, I)</hi> > accepimus</hi> (Joan, I)"
+  },
+  {
+   "work": "11103",
+   "col": "1151A",
+   "find": "peccato animam,\n<pb n=\"1151B\"/>\nsuam, videbit",
+   "replace": "peccato animam\n<pb n=\"1151B\"/>\nsuam, videbit",
+   "why": "reader C: STOP (extra comma). a54 1151A-B line break \"ani-|mam suam,videbit\": no comma after animam; g79 OCR the same (\"mam suam,\"). Ours has \"animam,\" (TEI: animam,<pb 1151B/>suam,). TEI form: animam,\\n<pb n=\"1151B\"/>\\nsuam, > animam\\n<pb n=\"1151B\"/>\\nsuam,"
+  },
+  {
+   "work": "11103",
+   "col": "1152A",
+   "find": "ad fidem vocent quia eos\nsibi",
+   "replace": "ad fidem vocent, quia eos\nsibi",
+   "why": "reader C: STOP (lost comma). a54 and g79 both print \"vocent, quia eos\"; ours has no comma."
+  },
+  {
+   "work": "11103",
+   "col": "1153A",
+   "find": "Ut jam ulterius Balac",
+   "replace": "Ut, jam ulterius Balac",
+   "why": "reader C: STOP (lost comma). a54 and g79 both print \"Ut, jam ulterius\" (comma after Ut)."
+  },
+  {
+   "work": "11103",
+   "col": "1159C",
+   "find": "quae emuncta sunt exstingnuntur",
+   "replace": "quae emuncta sunt exstinguuntur",
+   "why": "reader C: LETTER. a54 1159C line \"in quibus quae emuncta sunt exstinguuntur, corda\": g u u n t u r at native size; ours exstingnuntur (n for u). g79 OCR exstinguntur (one u) - a VARIANT on g79 only; a54 rules."
+  },
+  {
+   "work": "11103",
+   "col": "1160C",
+   "find": "quam sola constituit jutitia",
+   "replace": "quam sola constituit justitia",
+   "why": "reader C: VARIANT, a54 evidently the slip. a54 1160C line-end \"ju-|titia\" (s dropped); g79 \"jus-|titia\". Ours \"jutitia\" is a non-word that follows the a54 slip; patched to g79 (justitia)."
+  },
+  {
+   "work": "11103",
+   "col": "1161B",
+   "find": "<note>(Hebr. IV)</note>&gt;</hi>",
+   "replace": "<note>(Hebr. IV)</note></hi>",
+   "why": "reader C: LOST/EXTRA CHARACTER. a54 1161B: after \"(Hebr. iv)\" a full stop only, no \">\" (g79 likewise). Ours carries a stray \">\" (TEI: <note>(Hebr. IV)</note>&gt;</hi>). TEI form: (Hebr. IV)</note>&gt;</hi> > (Hebr. IV)</note></hi>"
+  },
+  {
+   "work": "11103",
+   "col": "1162B",
+   "find": "Pauli libenter accepit. Hinc\nDavid",
+   "replace": "Pauli libenter accepit. « Hinc\nDavid",
+   "why": "reader C: LOST QUOTE MARK. a54 and g79 both print a second opening guillemet before \"Hinc David\" in the Gregory quotation (accepit. « Hinc David); ours lacks it. (No closing mark printed at \"amittatur.\" either.)"
+  },
+  {
+   "work": "11103",
+   "col": "1171C",
+   "find": "et angeli ejus:</hi> sed illi",
+   "replace": "et angeli ejus</hi>: sed illi",
+   "why": "reader C: ITALICS. a54 1171C: the colon after the italic quotation \"...et angeli ejus\" is upright (roman), spaced off; ours has it inside the italics. TEI form: ejus:</hi> sed illi > ejus</hi>: sed illi"
+  },
+  {
+   "work": "11103",
+   "col": "1175D",
+   "find": "oculos ejus</hi> Sandalia indumenta",
+   "replace": "oculos ejus</hi>. Sandalia indumenta",
+   "why": "reader C: LOST STOP. a54 1175D/E line \"erunt oculos ejus. Sandalia indumenta sunt pedum\": a full stop after the italic quotation, upright (g79 OCR \"ejus.\" too). Ours has none. TEI form: oculos ejus</hi> Sandalia indumenta > oculos ejus</hi>. Sandalia indumenta"
+  },
+  {
+   "work": "11103",
+   "col": "1177B",
+   "find": "<hi>et eece nova facta",
+   "replace": "<hi>et ecce nova facta",
+   "why": "reader C: VARIANT, a54 evidently the slip. a54 1177B: \"eece\"; g79: \"ecce\". Ours \"eece\" follows the a54 slip; patched to g79."
+  },
+  {
+   "work": "11103",
+   "col": "1177D",
+   "find": "caro mirera vermibus",
+   "replace": "caro misera vermibus",
+   "why": "reader C: VARIANT, a54 evidently the slip. a54 1177D \"caro mirera vermibus\" (r for s); g79 \"misera\" (clear crop). Ours follows a54; patched to g79."
+  },
+  {
+   "work": "11103",
+   "col": "1180C",
+   "find": "Verbi gratia; quando",
+   "replace": "Verbi gratia: quando",
+   "why": "reader C: STOP. a54 1180C \"Verbi gratia : quando\" colon (as the three earlier instances in 1180A-B); ours semicolon. 1180C crop verified at zoom."
+  },
+  {
+   "work": "11103",
+   "col": "1181B",
+   "find": "Si contidis in",
+   "replace": "Si confidis in",
+   "why": "reader C: LETTERS. a54 1181B \"contidis\" (f worn to t-like stroke, a54 evidently the slip); g79 clear \"confidis\". Ours \"contidis\" non-word copied from the worn glyph."
+  },
+  {
+   "work": "11103",
+   "col": "1181B",
+   "find": "lege, meditate, psalle",
+   "replace": "lege, meditare, psalle",
+   "why": "reader C: LETTERS. g79 clear \"meditare\"; a54 \"medi:aie\" worn, penultimate-but-one letter is r-shaped, not t. Ours \"meditate\"."
+  },
+  {
+   "work": "11103",
+   "col": "1191B",
+   "find": "Canticum canticoram",
+   "replace": "Canticum canticorum",
+   "why": "reader C: LETTERS. a54 1191B \"Canticum can-|ticorum,\" (zoom: -rum); g79 OCR \"ticorum,\". Ours \"canticoram\"."
+  },
+  {
+   "work": "11103",
+   "col": "1193D",
+   "find": "multi! <note>(I Cor. XI)</note>",
+   "replace": "multi <note>(I Cor. XI)</note>",
+   "why": "reader C: STOP, lost. a54 line \"mul.i (I Cor. xi).\" has no exclamation after multi (the t is worn to a dot); g79 has a colon after \"dormiunt\" at line end and none after multi. Ours \"multi!\" matches neither. TEI form: multi! <note> > multi <note>. Patch removes the \"!\" (a54 rules); g79 colon after dormiunt not adopted."
+  },
+  {
+   "work": "11103",
+   "col": "1196B",
+   "find": "temperantia ligurantur",
+   "replace": "temperantia figurantur",
+   "why": "reader C: LETTERS. a54 1196B \"temperantia li-|gu-|rantur\" first glyph is the worn fi ligature (zoom: l-shape with a speck); g79 clear \"figurantur\". Ours \"ligurantur\" non-word."
+  },
+  {
+   "work": "11103",
+   "col": "1198D",
+   "find": "regina a dextris in vestita deaurato",
+   "replace": "regina a dextris in vestitu deaurato",
+   "why": "reader C: LETTERS. a54 1198D italic \"in vestitu deau-|rato\" (zoom, u); g79 OCR \"vestitu\". Ours \"vestita\"."
+  },
+  {
+   "work": "11103",
+   "col": "1200A",
+   "find": "earum magni\nfica devotio",
+   "replace": "earum magnifica devotio",
+   "why": "reader C: LINE BREAK. a54 1200A \"magni|fica\" (hyphen lost on a54, present on g79 \"magni-|fica\"): one word. Ours splits it. TEI form: magni\\nfica devotio > magnifica devotio (TEI has newline inside)."
+  },
+  {
+   "work": "11103",
+   "col": "1200B",
+   "find": "praebere ceruit.",
+   "replace": "praebere cernit.",
+   "why": "reader C: LETTERS. a54 1200B \"praebere cernit.\" (zoom: n; narrow n, not u); g79 OCR \"cernit.\" Ours \"ceruit\"."
+  },
+  {
+   "work": "11103",
+   "col": "1201D",
+   "find": "<hi>Pennae columbae aeargentatae.",
+   "replace": "<hi>Pennae columbae deargentatae.",
+   "why": "reader C: VARIANT, a54 evidently the slip. a54 1201D italic \"aeargen-|tatae\" (zoom clear ae-); g79 \"deargen-|tati\" (d). The same words in 1201B and 1202A read deargentatae on a54. Ours follows a54; patched to d."
+  },
+  {
+   "work": "11103",
+   "col": "1206B",
+   "find": "bona corporaliaper dexteram",
+   "replace": "bona corporalia. per dexteram",
+   "why": "reader C: LOST TEXT (stop and space). a54 1206B \"per laevam bona corporalia.|per dexteram\" (full stop at the line end, zoom; g79 OCR also \"corporalia.\"). Ours fuses corporaliaper with no stop. TEI has the same fusion."
+  },
+  {
+   "work": "11103",
+   "col": "1208D",
+   "find": "moneamus. <hi>Si enim\ncompatimur",
+   "replace": "moneamus. Si <hi>enim\ncompatimur",
+   "why": "reader C: ITALIC BOUND. a54 1208D \"Si\" is roman and \"enim compatimur, et conregnabimus;...\" italic begins at enim (zoom). Ours opens the italic at Si. TEI form: moneamus. <hi>Si enim > moneamus. Si <hi>enim."
   }
  ]
 }

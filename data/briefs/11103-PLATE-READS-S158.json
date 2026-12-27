@@ -1,0 +1,91 @@
+{
+ "_note": "Stint S158, 11103, chunks 0025-0030. a54 = 1854, the control, every column word by word against our Latin, corner numbers seen; g79 = 1879, opened only where a word was doubtful.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye, line crops, at 0965D, 0966A, 0967D, 0968B, 0970C, 0972C, 0973B, 0973D, 0974B, 0977A, 0977D, 0978D, 0979B-C)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0964A",
+   "to": "0964D",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0963",
+   "source": "a54 c0963.png",
+   "found": "As ours. 'sunt ... significant' is the print's."
+  },
+  {
+   "from": "0965",
+   "to": "0966",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0965",
+   "source": "a54 c0965.png",
+   "found": "As ours. 'sarmenta' both prints. 'Matth. XII' worn, g79 plain."
+  },
+  {
+   "from": "0967",
+   "to": "0968",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0967",
+   "source": "a54 c0967.png",
+   "found": "As ours, but the print has 'Sripturas' (0967D). 'redditurus es', 'ob omni', 'numerosi' are the print's."
+  },
+  {
+   "from": "0969",
+   "to": "0970",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0969",
+   "source": "a54 c0969.png",
+   "found": "As ours, but 0970C 'impinguatur' (g79 plain, a54 worn), ours 'impinguntur': patch."
+  },
+  {
+   "from": "0971",
+   "to": "0972",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0971",
+   "source": "a54 c0971.png",
+   "found": "As ours. 'filium' (0972C) is the print's."
+  },
+  {
+   "from": "0973",
+   "to": "0974",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0973",
+   "source": "a54 c0973.png",
+   "found": "As ours. 'filio', 'defecerunt', 'cur praedicando discurrimus' are the print's."
+  },
+  {
+   "from": "0975",
+   "to": "0976",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0975",
+   "source": "a54 c0975.png",
+   "found": "As ours."
+  },
+  {
+   "from": "0977",
+   "to": "0978",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0977",
+   "source": "a54 c0977.png",
+   "found": "As ours. 'virtutem', 'militiae', 'cuneos', 'quinque' are the print's."
+  },
+  {
+   "from": "0979",
+   "to": "0979",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0979",
+   "source": "a54 c0979.png",
+   "found": "As ours. 'ablutione', 'sustratum', 'Jieremias' are the print's."
+  }
+ ]
+}
