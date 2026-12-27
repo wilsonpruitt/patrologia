@@ -32,3 +32,7 @@ I read every marker and the shared places against the Latin and 90021: right. It
 
 ## After S158, coordinator's rulings
 I read every marker in its place with the Latin: right. All seven stay (0974B, 0979B too: as printed each says the reverse of the next sentence or of the verse he expounds). *bibliothecis* "libraries" in the plural, "Bible" for the one painted book (0940C): YES. *assimilari* "be made like" / "be likened": by the sense.
+
+## After S159, coordinator's rulings
+I read both markers and the passages on myrrh against the Latin: right. Both `[cj:]` stay. Tables bind (sacrifices and beasts, table 2). "stranger", "zealous", "greatly": YES. The words of the kinds of myrrh are the same in XVII, XXXVI and XCVI (S172).
+**Every stint:** list each place where he refers to another sermon ("as we have said in ..."), with the sermon it fits: `ATTRIBUTION.md` § 6.

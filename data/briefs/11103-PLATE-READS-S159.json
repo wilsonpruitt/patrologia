@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S159, 11103, chunks 0031-0035. a54 = 1854, the control, every page word by word against our Latin, corner numbers seen; g79 = 1879, opened only at the places named.",
+ "series": "pl",
+ "volume": 177,
+ "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-e/g79 (by eye at 0982C-D, 0990B, 0992A-D)",
+ "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "0979D",
+   "to": "0980",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0979",
+   "source": "a54 c0979.png",
+   "found": "From the head of Sermon XXXIV. As ours, 0980C comma after 'defensione' included."
+  },
+  {
+   "from": "0981",
+   "to": "0982",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0981",
+   "source": "a54 c0981.png",
+   "found": "As ours. 0982A 'damnula' in the verse, 'dammula' below; 0982D 'pennas milvi per rapacitatem' without 'non' (g79 the same)."
+  },
+  {
+   "from": "0983",
+   "to": "0984",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0983",
+   "source": "a54 c0983.png",
+   "found": "As ours. 0983A the closing guillemet worn. 0984C locator 'Isa. II', the print's."
+  },
+  {
+   "from": "0985",
+   "to": "0986",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0985",
+   "source": "a54 c0985.png",
+   "found": "As ours. 0985A 'utilia. specie', 0986A no stop after '(Joan. V)', the print's."
+  },
+  {
+   "from": "0987",
+   "to": "0988",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0987",
+   "source": "a54 c0987.png",
+   "found": "As ours. 0988A 'Christus. Dominus', 'Amen' without stop, 0988B 'mirrha', the print's; right edge of 988 smudged, legible."
+  },
+  {
+   "from": "0989",
+   "to": "0990",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0989",
+   "source": "a54 c0989.png",
+   "found": "As ours. 0990A 'tectum meam', 0990B 'ipsium' (g79 'ipsum'), 'Psal. CLXI', the print's."
+  },
+  {
+   "from": "0991",
+   "to": "0992",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0991",
+   "source": "a54 c0991.png",
+   "found": "As ours. Right edge of 992 clipped in a54: 992A-B top and 992C-D read in g79 too. 0992B 'quasi vitulum' in both."
+  },
+  {
+   "from": "0993",
+   "to": "0994C",
+   "depth": "full",
+   "date": "2026-12-27",
+   "pages": "c0993",
+   "source": "a54 c0993.png",
+   "found": "To the end of Sermon XXXVII. As ours. All line beginnings of 993 legible in this image."
+  }
+ ]
+}
