@@ -56,3 +56,5 @@
 - **B9 DONE** (16: A1 C5 D1 N9). **BLIND READ COMPLETE: 192 findings, 15 of class A, no negative or number lost in 130 homilies.** 1.8M.
 - **RULINGS** (`rulings.py`, `blind/RULINGS.tsv`): 192 findings: 111 accepted, about 48 departures from the print kept (all but two already had their note), the rest refused (fool, men-pleaser, idiom of known verses) or done in a global pass: judgment, Gehenna, tax collector, kingdom of heaven, speech tags outside the quotation marks (22). 52 and 115 corrected from Dionysius, Letter 8.
 - **FIXER F1 (Opus) RUNNING** (`FIX-F1.md`): source notes, three wanted notes, repeated verses.
+- **F1 DONE** (.35M; `REPORT-F1.md`): sources named in 24 homilies, three doubts solved by the sources, 99 repeated verses unified. Coordinator: "sleeplessness" back in ap-004; Magnesians 10.2 noted in 29. **BUILD (Sonnet) RUNNING** (`BUILD-P2.md`). About text drafted: `ABOUT-RAW.md`.
+- Spent since the go: stints 5.42 + blind 1.80 + F1 .35 = **7.57M of 9M**.
