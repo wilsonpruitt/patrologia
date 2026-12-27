@@ -3,7 +3,7 @@
 2. **52 (ap-017, col. 1593)** Job: printed ἐχόμενος ἀπὸ κακίας; Dionysius, Letter 8 has ὡς ἀκακίας ἐχόμενος: the stint's conjecture is proved. English "holding to innocence", T note.
 3. ἀκτημοσύνη "owning nothing" throughout (ap-004 to 006 have "without possessions").
 4. Sources proved by machine: T notes from FATHERS.tsv (8 words or more; 1 Clement and the Martyrdom of Polycarp are shared Bible verses or doxologies: leave out) and OURGREEK.tsv (Dionysius only).
-5. Ecclesiastes places against `~/wpb/raw/swete-ocr/vol2_djvu.txt`.
+5. ✅ DONE 2026-12-27: Ecclesiastes (`~/wpb/raw/swete-witness/20.Ecc.txt`) is in places.py. All 3,021 places of the 45 chunks checked by machine; the 66 flagged at real quotations read by the coordinator: other verse numbering in Swete, short verses, or Titus/Malachi by another abbreviation. None wrong.
 6. 73 and 74 (S8): the two "Scripture" sayings and "the dialogue that follows" = Hermas, Mandate 12.
 7. 892 (110, col. 1772): the third doubtful line end (Sir 2:4) needs its note in the text (it is only in the OCR table).
 8. 122-123: Dionysius, *Celestial Hierarchy* 3 and Letter 8 (OURGREEK.tsv). Look whether they settle τελεταῖς/τελεσταῖς (1816). 124: check the wording of Ignatius quoted in ap-042 notes 2, 4, 7 (Lake's text).

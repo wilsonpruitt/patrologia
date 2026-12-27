@@ -11,13 +11,11 @@ for l in open(H('~/textus/exports/testimonia-greek-ot/swete-lxx.jsonl')):
 for f in glob.glob(H('~/wpb/raw/SBLGNT/data/sblgnt/text/*.txt')):
     for l in open(f):
         if '\t' in l: a,b=l.split('\t',1); V.append((a,ws(b)))
-BC=dict(zip('ABGDEZHQIKLMNCOPRSTUFXYW','αβγδεζηθικλμνξοπρστυφχψω'))
-for f in glob.glob(H('~/wpb/raw/catss/*Qoh*')):      # Swete's export lacks Ecclesiastes; CATSS (local match only)
-    k=None
-    for l in open(f,errors='ignore'):
-        m=re.match(r'\S+ (\d+):(\d+)\s*$',l)
-        if m: k=('Eccl.%s.%s'%m.groups()); V.append((k,[])); continue
-        if k and l.strip(): V[-1][1].append(''.join(BC.get(c,'') for c in l.split()[0].upper()))
+_e=collections.OrderedDict()
+for l in open(H('~/wpb/raw/swete-witness/20.Ecc.txt')):      # Ecclesiastes, missing in the Textus export
+    c=l.split()
+    if len(c)>1 and re.match(r'20\d{6}$',c[0]): _e.setdefault('Eccl.%d.%d'%(int(c[0][2:5]),int(c[0][5:8])),[]).extend(ws(c[1]))
+V+=list(_e.items())
 ix=collections.defaultdict(set)
 for i,(k,w) in enumerate(V):
     for j in range(len(w)-2): ix[tuple(w[j:j+3])].add(i)
