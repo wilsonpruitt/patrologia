@@ -122,3 +122,17 @@ A dash (—) of Migne between two quotations is not printed in the English; the 
 | κατόρθωμα, κατορθοῦν | achievement, to achieve | |
 | δῆθεν | forsooth | |
 | Χαλδαῖοι, Ἀσσύριοι (of 614) | Chaldeans, Assyrians | he means the Persians; T note at the first place of each homily |
+## Added from S7
+| Greek | English | why |
+|---|---|---|
+| ἐπιχαίρω, ἐπίχαρμα | to gloat; a thing to gloat over | kept apart from συγχαίρω, rejoice with; also inside quotations |
+| προκοπή | progress | |
+| προσέχειν ἑαυτῷ | take heed to oneself | |
+| χρηστολογία | kindly speech ("fair speech" once, col. 1620) | T note |
+| μυστήριον (between friends) | secret | "mysteries" in the Gospel verses; T note in 64 |
+| θαῤῥέω τινί, θαῤῥεῖσθαί τι | confide in; be trusted with | |
+| ἐλέγχω, ἔλεγχος | reprove, reproof | two homilies turn on it |
+| εὐτελής, εὐτέλεια, εὐτελίζω | cheap, cheapness, make oneself cheap | monks' word |
+| αἰσχύνη · αἰδώς, αἰδέομαι | shame · reverence, stand in reverence | |
+| ὀξυχολία | quickness of temper | |
+| παραθήκη · ἀποστερητής | deposit · defrauder | |

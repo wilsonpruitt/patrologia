@@ -28,3 +28,5 @@
 - OWED after the stints: all Ecclesiastes places against `~/wpb/raw/swete-ocr/vol2_djvu.txt`.
 - **S5 DONE** (.36M; ap-013 to 015; 240 notes). ⭐ For the introduction: 1552-1553 (hom. 38) the dead of Jerusalem unburied, the Cross carried off to exile; 1568-1569 (hom. 43) the Cross given to the Chaldeans, the holy places laid waste; 1572 (hom. 44) prayer over the temples. Written before the return of the Cross (about 630). **S8 RUNNING** (with S6, S7).
 - Spent since the go: 1.37M (S2-S5). Average .34 a stint: phase now seen at about 7.6M of 8M. If the forecast passes 8M, ask Wilson BEFORE the blind read.
+- **S7 DONE** (.42M; ap-019 to 021; 199 notes). ⭐ Introduction: 1625-1628 (hom. 66, dedicated to Eustathius by name) = his own account of how and why the book was made; 1636 (hom. 69) Jer 51:51 "the things that have now befallen us". **S9 RUNNING** (with S6, S8).
+- Spent since the go: 1.79M for 5 stints, average .36: phase now seen at 7.8M of 8M. DECISION FOR WILSON when the stints are done, before the blind read.
