@@ -16,3 +16,4 @@ Set aside: Epiphanius the Monk, Lives of Mary and Andrew (Cunningham, 2023) · T
 ## State
 - **P1 LIVE 2026-12-27** (1.65M). **NEXT: P2, the *Pandect* of Antiochus, own go** (7-9M rough; do a page count and a priced plan first).
 - New small candidate: the whole Easter sermon whose opening Migne prints as Hesychius III: PG 46, 627-652 (also under Severus of Antioch and Gregory of Nyssa); check for existing English under Severus and Gregory.
+- **P2 LIVE 2026-12-27**, the *Pandect* of Antiochus + *Exomologesis* (`palestine-p2/RUN.md`; 7.8M for translation, blind read, fixes and build, .86M for preparation and pilot). Reusable: `places.py` (Bible places by machine), `fathers.py`, `ourgreek.py`, `checknotes.py`, `rulings.py`. **NEXT: P3, Sophronius, *Miracles of Cyrus and John*, own go.**
