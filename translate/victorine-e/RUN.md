@@ -28,3 +28,4 @@
 - **S170 DONE** (.54M; 0100-0104; 4 `[cj:]` stand; 3 patches applied). **LXXXV has Richard's own exposition of the Apocalypse, found in no third text (`ATTRIBUTION.md` § 14).** **S171, S172 RUNNING.** Spending 9.25M.
 - **HARMONISE H1 DONE** (0000-0041; `reports/HARMONISE-H1.md`, `cruces-H1.md`, GLOSSARY § R20): a dozen sentences mended, no negative lost, 19 markers stand. **H2, S171, S172 RUNNING; blind read A next.**
 - **S172 DONE** (.45M; 0112-0119; 3 `[cj:]`; patches applied). For the About: XCV (1192C), C whole ("It is consummated"), XCIX (our Rule). **H2, S171, BLIND READ A (0000-0041) RUNNING.** Spending 9.25 + .51 + .45 = 10.21M.
+- **S171 DONE: ALL ONE HUNDRED SERMONS ARE TRANSLATED** (.57M; 0105-0111; 6 `[cj:]`, 2 `[var:]`; 4 patches applied, about 134 in all). **H2, H3 and BLIND READ A RUNNING.** Spending 10.78M; forecast H2 .5, H3 .5, blind 1.2 = 13.0M, and the coordinator about 1M: inside 15M, nothing more to be added.

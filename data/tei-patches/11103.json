@@ -910,6 +910,34 @@
    "find": "non deficiat (Eccl,\nIX)</hi>",
    "replace": "non deficiat <note>(Eccl, IX)</note></hi>",
    "why": "S172: an ordinary locator, tagged as a note"
+  },
+  {
+   "work": "11103",
+   "col": "1177D",
+   "find": "potestatem\nOctaviam qui",
+   "replace": "potestatem\nOctaviani qui",
+   "why": "S171: g79 clean, a54 broken or a slip"
+  },
+  {
+   "work": "11103",
+   "col": "1180D",
+   "find": "saecularia lugiens",
+   "replace": "saecularia fugiens",
+   "why": "S171: g79 clean, a54 broken or a slip"
+  },
+  {
+   "work": "11103",
+   "col": "1184B",
+   "find": "ad confirmandus promissiones",
+   "replace": "ad confirmandas promissiones",
+   "why": "S171: g79 clean, a54 broken or a slip"
+  },
+  {
+   "work": "11103",
+   "col": "1189C",
+   "find": "pusillanimes, suspiciat",
+   "replace": "pusillanimes, suscipiat",
+   "why": "S171: g79 clean, a54 broken or a slip"
   }
  ]
 }

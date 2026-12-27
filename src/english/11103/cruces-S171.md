@@ -195,3 +195,5 @@ Besides the above, nothing that changes the sense: Judith 16:9-15 *Domini mei* f
 
 ## TERMS
 As the tables. ⚑ where I may clash: *tentoria* hangings (S169 tents) · *carbasinus* of flax · *columna* pillar (8948 "columns") · *praecipuus* choice · *architriclinus* master of the feast · *compositio* composure · *Dominica* Sunday, in the head · *machina* framework · *metropolis* metropolis.
+
+**Coordinator, 2026-12-27:** 1189C: *suscipiat* taken into the Latin from g79 (Augustine's Rule, 1 Thess. 5:14); marker out.

@@ -80,3 +80,7 @@ I read all six markers against the Latin. 1168A, 1170D, 1172A, 1172D stay; 1168D
 
 ## After S172, coordinator's rulings
 I read all markers, 1192C and the close against the Latin: right. 1194A, 1198C, 1201D stay; 1208C OUT (the reading of g79 is in the Latin now). "consummate" through the whole of C: YES, it is Christ's word on the cross and the last word of the book. "On the holy day of Passover", "lots": YES. Ps. 148:14: "above heaven and earth" everywhere (H2: S163).
+
+## After S171, coordinator's rulings
+I read all nine markers and 1189B-D against the Latin: right. Eight stay; 1189C OUT (the reading of g79 is in the Latin now). "hangings" in Esther, "of flax", "Sunday": YES. *Assur* "Asshur" of the figure.
+**For a later correction of the live 90021 (list, not now):** 0659B *soli Deo* · 0660B *ex quanto* · 0712B *subjectus verbis* · 0717A *justificando* · 0718B *minorum*: see the table in `cruces-S171.md`.
