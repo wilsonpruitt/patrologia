@@ -69853,6 +69853,1581 @@
      "found": "To the end of Book II. No difference. Foot: nothing."
     }
    ]
+  },
+  "11103": {
+   "series": "pl",
+   "volume": 177,
+   "scan": "raw/scans/victorine-e/a54 (300 dpi)",
+   "second_witness": "raw/scans/victorine-e/g79 (by eye at 0902A-C, 0905D, 0907D-0908D, 0911A, 0914A, 0915A-0916A, 0917A-B)",
+   "page_map": "translate/victorine-e/PAGE-MAP.tsv",
+   "reads": [
+    {
+     "from": "0899",
+     "to": "0900",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0899",
+     "source": "a54 c0899.png",
+     "found": "Title lines and the opening of the preface; the upper part of the page is the end of the work before. As ours; 'ver bis' is the print's."
+    },
+    {
+     "from": "0901",
+     "to": "0902",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0901",
+     "source": "a54 c0901.png",
+     "found": "As ours, but 0902C 'dicentes' has a colon without its lower point, ours a hyphen: patch. No foot note."
+    },
+    {
+     "from": "0903",
+     "to": "0904",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0903",
+     "source": "a54 c0903.png",
+     "found": "Word for word as ours. No foot note."
+    },
+    {
+     "from": "0905",
+     "to": "0906",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0905",
+     "source": "a54 c0905.png",
+     "found": "Word for word as ours; 'est. quae', 'veniente' are the print's. Printer's signature only at the foot."
+    },
+    {
+     "from": "0907",
+     "to": "0908",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0907",
+     "source": "a54 c0907.png",
+     "found": "As ours; 'fatet' and 'meri-dies' are the print's. g79 opened: 'fetet', 'meridies'."
+    },
+    {
+     "from": "0909",
+     "to": "0910",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0909",
+     "source": "a54 c0909.png",
+     "found": "Word for word as ours. No foot note."
+    },
+    {
+     "from": "0911",
+     "to": "0912",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0911",
+     "source": "a54 c0911.png",
+     "found": "As ours; the verses line by line, 'det' in both copies; 'locus.:' the print's."
+    },
+    {
+     "from": "0913",
+     "to": "0914",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0913",
+     "source": "a54 c0913.png",
+     "found": "As ours, but 0914A 'loco.' with a stop, ours a colon: patch."
+    },
+    {
+     "from": "0915",
+     "to": "0916",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0915",
+     "source": "a54 c0915.png",
+     "found": "As ours, but 0915A 'Scythia' (ours 'Seythia') and 0916A 'lac' (ours 'lae'): patches. g79 the same."
+    },
+    {
+     "from": "0917",
+     "to": "0918B",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0917",
+     "source": "a54 c0917.png",
+     "found": "As ours to the end of Sermon VIII; '[dossas]' and 'praedicationes' are the print's (g79 'praedicatones')."
+    },
+    {
+     "from": "0918B",
+     "to": "0918D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0917",
+     "source": "a54 c0917.png",
+     "found": "From the head of Sermon IX (0918B). 'n festivitate' lacks its I; 0918D 'murenula' (ours 'muronula', filed by reader A)."
+    },
+    {
+     "from": "0919",
+     "to": "0920",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0919",
+     "source": "a54 c0919.png",
+     "found": "As ours. 0919D 'examinata' and 0919B 'est. Gloria' are the print's; g79 also 'examinata'."
+    },
+    {
+     "from": "0921",
+     "to": "0922",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0921",
+     "source": "a54 c0921.png",
+     "found": "As ours."
+    },
+    {
+     "from": "0923",
+     "to": "0924",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0923",
+     "source": "a54 c0923.png",
+     "found": "0923A 'infirmum : per' (colon out of place), 0923C 'consilinm', 0924A 'raesens' with a gap, the print's."
+    },
+    {
+     "from": "0925",
+     "to": "0926",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0925",
+     "source": "a54 c0925.png",
+     "found": "0925B 'niqui' with a gap; 0926C no stop after 'reclusi'; the print's."
+    },
+    {
+     "from": "0927",
+     "to": "0928",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0927",
+     "source": "a54 c0927.png",
+     "found": "As ours; the two verses 0927B stand apart from the prose."
+    },
+    {
+     "from": "0929",
+     "to": "0930",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0929",
+     "source": "a54 c0929.png",
+     "found": "As ours. 0929C double parenthesis, 0930A 'bona actionem', 0930D 'quae per occulta', 'ruvisti', the print's; g79 'quae per occulta', 'rupisti'."
+    },
+    {
+     "from": "0931",
+     "to": "0932",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0931",
+     "source": "a54 c0931.png",
+     "found": "As ours. 0932C 'Myrrha laboris, satisfactionis' in both."
+    },
+    {
+     "from": "0933",
+     "to": "0934D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0933",
+     "source": "a54 c0933.png",
+     "found": "As ours. 0933A 'di-dignetur', 0934A 'carnaiis', 0934C no stop after 'eorum', 0934D 'venit et regnat' (g79 too), the print's."
+    },
+    {
+     "from": "0934D",
+     "to": "0934D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0933",
+     "source": "a54 c0933.png",
+     "found": "The head and opening of Sermon XIX at the foot of the right column. As ours."
+    },
+    {
+     "from": "0935",
+     "to": "0936",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0935",
+     "source": "a54 c0935.png",
+     "found": "As ours."
+    },
+    {
+     "from": "0937",
+     "to": "0938",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0937",
+     "source": "a54 c0937.png",
+     "found": "As ours, but 0937A 'in justitia' (narrow space; g79 plain), ours 'injustitia': patch. 'Sic ubi autem' is the print's."
+    },
+    {
+     "from": "0939",
+     "to": "0940",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0939",
+     "source": "a54 c0939.png",
+     "found": "As ours. 'Deutero-mium' is the print's, g79 too."
+    },
+    {
+     "from": "0941",
+     "to": "0942",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0941",
+     "source": "a54 c0941.png",
+     "found": "As ours, but 0942B 'pertrahuntur' (g79 too), ours 'pertrabuntur': patch. 'mors illa', 'possunt homini', 'excelsam petram' are the print's, g79 too."
+    },
+    {
+     "from": "0943",
+     "to": "0944",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0943",
+     "source": "a54 c0943.png",
+     "found": "As ours. 'desidia; qui', 'scivit' in both."
+    },
+    {
+     "from": "0945",
+     "to": "0946",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0945",
+     "source": "a54 c0945.png",
+     "found": "As ours. 'Sidoniis', 'Sidoniorum', 'Ubi vitia' are the print's."
+    },
+    {
+     "from": "0947",
+     "to": "0948",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0947",
+     "source": "a54 c0947.png",
+     "found": "As ours."
+    },
+    {
+     "from": "0949",
+     "to": "0949D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0949",
+     "source": "a54 c0949.png",
+     "found": "As ours to the end of Sermon XXIV, but 0949A 'diei' (g79 'dici'), ours 'dici': patch."
+    },
+    {
+     "from": "0949D",
+     "to": "0950",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0949",
+     "source": "a54 c0949.png",
+     "found": "From the head of Sermon XXV. As ours. 0950C 'ex un fide', 0950D 'hyacintini', the print's; a speck before 'patronus', none in g79."
+    },
+    {
+     "from": "0951",
+     "to": "0952",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0951",
+     "source": "a54 c0951.png",
+     "found": "As ours, patches of reader A included. 0951B 'hyssope', 0951D comma after 'aspirando', 0952B 'In hac vita', the print's."
+    },
+    {
+     "from": "0953",
+     "to": "0954",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0953",
+     "source": "a54 c0953.png",
+     "found": "As ours. 0953C 'Rapnidim', 'descenderat', 0954B 'hyacintho. Principes', the print's."
+    },
+    {
+     "from": "0955",
+     "to": "0956",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0955",
+     "source": "a54 c0955.png",
+     "found": "As ours; 0956D 'Isti sunt dies' plain. 0955A 'mane', 0955B 'notitiae veritatem' and 'jndicii', 0955D 'mundificata', 0956D 'conservationem', the print's."
+    },
+    {
+     "from": "0957",
+     "to": "0958",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0957",
+     "source": "a54 c0957.png",
+     "found": "As ours; 0957D 'voramus' (r broken). 0957C 'in intestinis' (g79 too), 0958C 'carnis', 'vestram', the print's."
+    },
+    {
+     "from": "0959",
+     "to": "0960",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0959",
+     "source": "a54 c0959.png",
+     "found": "As ours. No stop before 'Amen' 0960B; 0960C 'per quam', the print's."
+    },
+    {
+     "from": "0961",
+     "to": "0962",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0961",
+     "source": "a54 c0961.png",
+     "found": "As ours. 0962B no stop after 'defendunt', 'fedantur', 'terrae ignorantiae', 0962D 'tranquilliate', the print's."
+    },
+    {
+     "from": "0963",
+     "to": "0964A",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0963",
+     "source": "a54 c0963.png",
+     "found": "As ours to the end of Sermon XXVIII. 0963C 'majora conantur', 'consilii' (g79 too), 0964A 'finiri, Jesus Christus', the print's."
+    },
+    {
+     "from": "0964A",
+     "to": "0964D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0963",
+     "source": "a54 c0963.png",
+     "found": "As ours. 'sunt ... significant' is the print's."
+    },
+    {
+     "from": "0965",
+     "to": "0966",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0965",
+     "source": "a54 c0965.png",
+     "found": "As ours. 'sarmenta' both prints. 'Matth. XII' worn, g79 plain."
+    },
+    {
+     "from": "0967",
+     "to": "0968",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0967",
+     "source": "a54 c0967.png",
+     "found": "As ours, but the print has 'Sripturas' (0967D). 'redditurus es', 'ob omni', 'numerosi' are the print's."
+    },
+    {
+     "from": "0969",
+     "to": "0970",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0969",
+     "source": "a54 c0969.png",
+     "found": "As ours, but 0970C 'impinguatur' (g79 plain, a54 worn), ours 'impinguntur': patch."
+    },
+    {
+     "from": "0971",
+     "to": "0972",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0971",
+     "source": "a54 c0971.png",
+     "found": "As ours. 'filium' (0972C) is the print's."
+    },
+    {
+     "from": "0973",
+     "to": "0974",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0973",
+     "source": "a54 c0973.png",
+     "found": "As ours. 'filio', 'defecerunt', 'cur praedicando discurrimus' are the print's."
+    },
+    {
+     "from": "0975",
+     "to": "0976",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0975",
+     "source": "a54 c0975.png",
+     "found": "As ours."
+    },
+    {
+     "from": "0977",
+     "to": "0978",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0977",
+     "source": "a54 c0977.png",
+     "found": "As ours. 'virtutem', 'militiae', 'cuneos', 'quinque' are the print's."
+    },
+    {
+     "from": "0979",
+     "to": "0979",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0979",
+     "source": "a54 c0979.png",
+     "found": "As ours. 'ablutione', 'sustratum', 'Jieremias' are the print's."
+    },
+    {
+     "from": "0979D",
+     "to": "0980",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0979",
+     "source": "a54 c0979.png",
+     "found": "From the head of Sermon XXXIV. As ours, 0980C comma after 'defensione' included."
+    },
+    {
+     "from": "0981",
+     "to": "0982",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0981",
+     "source": "a54 c0981.png",
+     "found": "As ours. 0982A 'damnula' in the verse, 'dammula' below; 0982D 'pennas milvi per rapacitatem' without 'non' (g79 the same)."
+    },
+    {
+     "from": "0983",
+     "to": "0984",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0983",
+     "source": "a54 c0983.png",
+     "found": "As ours. 0983A the closing guillemet worn. 0984C locator 'Isa. II', the print's."
+    },
+    {
+     "from": "0985",
+     "to": "0986",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0985",
+     "source": "a54 c0985.png",
+     "found": "As ours. 0985A 'utilia. specie', 0986A no stop after '(Joan. V)', the print's."
+    },
+    {
+     "from": "0987",
+     "to": "0988",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0987",
+     "source": "a54 c0987.png",
+     "found": "As ours. 0988A 'Christus. Dominus', 'Amen' without stop, 0988B 'mirrha', the print's; right edge of 988 smudged, legible."
+    },
+    {
+     "from": "0989",
+     "to": "0990",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0989",
+     "source": "a54 c0989.png",
+     "found": "As ours. 0990A 'tectum meam', 0990B 'ipsium' (g79 'ipsum'), 'Psal. CLXI', the print's."
+    },
+    {
+     "from": "0991",
+     "to": "0992",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0991",
+     "source": "a54 c0991.png",
+     "found": "As ours. Right edge of 992 clipped in a54: 992A-B top and 992C-D read in g79 too. 0992B 'quasi vitulum' in both."
+    },
+    {
+     "from": "0993",
+     "to": "0994C",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0993",
+     "source": "a54 c0993.png",
+     "found": "To the end of Sermon XXXVII. As ours. All line beginnings of 993 legible in this image."
+    },
+    {
+     "from": "0994D",
+     "to": "0994",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0993",
+     "source": "a54 c0993.png",
+     "found": "From the head of Sermon XXXVIII. As ours."
+    },
+    {
+     "from": "0995",
+     "to": "0996",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0995",
+     "source": "a54 c0995.png",
+     "found": "As ours. 0995B 'aiteram', 0995D 'suidones', 0996B 'habent', 0996C 'trisittiam', 'despetionem', the print's; g79 'tristitiam', 'habent'."
+    },
+    {
+     "from": "0997",
+     "to": "0998",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0997",
+     "source": "a54 c0997.png",
+     "found": "As ours. 0997B 'Eraverunt', 0997C 'pro fluvio' (g79 too), 0998B 'bano' (g79 too), 'justiam', 0998C 'volociores', the print's. 0998D a stop after 'ascendamus', g79 a comma."
+    },
+    {
+     "from": "0999",
+     "to": "1000",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c0999",
+     "source": "a54 c0999.png",
+     "found": "As ours."
+    },
+    {
+     "from": "1001",
+     "to": "1002",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1001",
+     "source": "a54 c1001.png",
+     "found": "As ours but for 1001C: a54 'despiciet eum', ours and g79 'eam'. 1001B stop after 'finem', g79 a comma."
+    },
+    {
+     "from": "1003",
+     "to": "1004",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1003",
+     "source": "a54 c1003.png",
+     "found": "As ours. 1004A 'speculatores', 'laudalibis', 1004D 'indicandi' (g79 too), 1004B 'imprudentissimi' (g79 'impudentissimi'), the print's."
+    },
+    {
+     "from": "1005",
+     "to": "1006",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1005",
+     "source": "a54 c1005.png",
+     "found": "As ours. 1005D 'tuba cornea percussione' (g79 too), 1005C 'diciplinae', the print's."
+    },
+    {
+     "from": "1007",
+     "to": "1008",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1007",
+     "source": "a54 c1007.png",
+     "found": "As ours, patches of reader A included. 1007C a speck after 'et', none in g79; 1008B 'streuui', the print's."
+    },
+    {
+     "from": "1009",
+     "to": "1009B",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1009",
+     "source": "a54 c1009.png",
+     "found": "As ours to the end of Sermon XLI. 1009B 'iniquinamento', the print's."
+    },
+    {
+     "from": "1009B",
+     "to": "1010D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1009",
+     "source": "a54 c1009.png",
+     "found": "As ours after reader B's patch at 1010A. The print's own: 1009C 'affectum', 1010A 'perfectus', 1010C 'septulum', 'stanuum'. g79 seen here: the same; it alone has 'Probatorum', 'scientes'."
+    },
+    {
+     "from": "1011A",
+     "to": "1012D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1011",
+     "source": "a54 c1011.png",
+     "found": "As ours. The print's own: 1011D 'unusquisque opus', 1012A 'judicii. declarabit'."
+    },
+    {
+     "from": "1013A",
+     "to": "1014D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1013",
+     "source": "a54 c1013.png",
+     "found": "As ours; the distich is two indented lines. The print's own: 1013C 'arbor aromata', 1014C 'tenacitem'."
+    },
+    {
+     "from": "1015A",
+     "to": "1016D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1015",
+     "source": "a54 c1015.png",
+     "found": "As ours after reader B's patch at 1016D ('segregare se'). 1015D 'Eccclesia est in coelo, partim'. g79 seen: 'Ecclesia', 'charitatem Dei'."
+    },
+    {
+     "from": "1017A",
+     "to": "1018D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1017",
+     "source": "a54 c1017.png",
+     "found": "As ours. 1018A 'gustam' (g79 'gustum'); 1018C 'broie', 'constrictorum' both prints."
+    },
+    {
+     "from": "1019A",
+     "to": "1020D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1019",
+     "source": "a54 c1019.png",
+     "found": "As ours. 1020C 'accessit', 1020D 'carius', 'amatus (sic) indagatione' both prints."
+    },
+    {
+     "from": "1021A",
+     "to": "1022D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1021",
+     "source": "a54 c1021.png",
+     "found": "As ours. 1022A 'projiciamur' both prints; 1022C 'Vtro' (g79 'Viro')."
+    },
+    {
+     "from": "1023A",
+     "to": "1024B",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1023",
+     "source": "a54 c1023.png",
+     "found": "As ours after reader B's patch at 1024A ('fratres': the last letter worn in a54). 1023C 'per gratiam', 1023D 'gratulantur' both prints; 'que' (g79 'quae')."
+    },
+    {
+     "from": "1024C",
+     "to": "1024",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1023",
+     "source": "a54 c1023.png",
+     "found": "From the head of Sermon XLVI. As ours."
+    },
+    {
+     "from": "1025",
+     "to": "1026",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1025",
+     "source": "a54 c1025.png",
+     "found": "As ours, with 'conscientia' (patched)."
+    },
+    {
+     "from": "1027",
+     "to": "1028",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1027",
+     "source": "a54 c1027.png",
+     "found": "As ours; 1028C 'aromotisans' is the print's."
+    },
+    {
+     "from": "1029",
+     "to": "1030",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1029",
+     "source": "a54 c1029.png",
+     "found": "As ours but '(Isai. LIII)' 1029C (patch) and a stop after 'justitiae' 1030B."
+    },
+    {
+     "from": "1031",
+     "to": "1032",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1031",
+     "source": "a54 c1031.png",
+     "found": "As ours but a comma after 'antiqui justi' 1032C (patch). 1031C 'cumprehendi', 1032B 'per turturum', 1032C 'Jonabad' are the print's; 1032D worn 'Unde'."
+    },
+    {
+     "from": "1033",
+     "to": "1034",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1033",
+     "source": "a54 c1033.png",
+     "found": "As ours; 1033A 'justos servos meos' in both prints."
+    },
+    {
+     "from": "1035",
+     "to": "1036",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1035",
+     "source": "a54 c1035.png",
+     "found": "As ours; 1035C 'cauticum', 1036D 'nonnuli' the print's."
+    },
+    {
+     "from": "1037",
+     "to": "1038",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1037",
+     "source": "a54 c1037.png",
+     "found": "As ours; 1037C 'Sanctificatae', 'praevaricatrix Juda', 'ascendit', 1038A 'iniquos fideles' in both prints. 1037C 'si-simile' at a line end."
+    },
+    {
+     "from": "1039",
+     "to": "1039C",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1039",
+     "source": "a54 c1039.png",
+     "found": "To the end of Sermon XLIX. As ours; no Amen."
+    },
+    {
+     "from": "1039C",
+     "to": "1040",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1039",
+     "source": "a54 c1039.png",
+     "found": "From the head of Sermon L. As ours. 1040B 'in spiritum', the print's."
+    },
+    {
+     "from": "1041",
+     "to": "1042",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1041",
+     "source": "a54 c1041.png",
+     "found": "As ours. 1041A 'uuiversum', 1041C 'justi ficantur' (g79 joined), 1041B 'militiam', 1041D 'qui prope', 1042B 'aedificat', 'ei inferant' (g79 the same), 1042C 'horae'. 1042C and 1042D stops wanting."
+    },
+    {
+     "from": "1043",
+     "to": "1044",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1043",
+     "source": "a54 c1043.png",
+     "found": "As ours. 1043A 'consueverat', 1044C 'significant' (g79 the same)."
+    },
+    {
+     "from": "1045",
+     "to": "1046",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1045",
+     "source": "a54 c1045.png",
+     "found": "As ours. 1045A 'servierant', 1045C 'non per poenitentiam', 1046A 'si simus' (g79 the same); 1045C 'vivificabit', g79 'vivificavit'."
+    },
+    {
+     "from": "1047",
+     "to": "1048",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1047",
+     "source": "a54 c1047.png",
+     "found": "As ours. 1048A 'quando', 1048B 'universitatis', 1048D 'pejora', 'Patrem' (g79 the same). The bracket [superbae] is printed."
+    },
+    {
+     "from": "1049",
+     "to": "1050",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1049",
+     "source": "a54 c1049.png",
+     "found": "As ours, but 1050B second 'tuus' blotted (ours 'tuas'; g79 clean 'tuus'). 1049A 'interit', 1050A 'uuiversus'."
+    },
+    {
+     "from": "1051",
+     "to": "1052",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1051",
+     "source": "a54 c1051.png",
+     "found": "As ours. 1051A 'nequeumt', 1051C 'dilectis' (g79 the same), 'arbritrium'."
+    },
+    {
+     "from": "1053",
+     "to": "1054",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1053",
+     "source": "a54 c1053.png",
+     "found": "As ours. 1053C 'Ponat enim'. 1054D two hyphens lost at the line end."
+    },
+    {
+     "from": "1055",
+     "to": "1056",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1055",
+     "source": "a54 c1055.png",
+     "found": "As ours. 1055D 'voluerit expedire', no 'et'. 1056D a semicolon after 'Belial'."
+    },
+    {
+     "from": "1057A",
+     "to": "1057A",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1057",
+     "source": "a54 c1057.png",
+     "found": "To the end of Sermon LIII. As ours."
+    },
+    {
+     "from": "1057B",
+     "to": "1058D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1057",
+     "source": "a54 c1057.png",
+     "found": "As ours. The print's own: 1057D 'vitio', 'cordis', '[faces voluntatis]'; 1058C 'ne justus monitis'; 1058D Greek, the omicron worn."
+    },
+    {
+     "from": "1059A",
+     "to": "1060D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1059",
+     "source": "a54 c1059.png",
+     "found": "As ours in every word; the distich at 1060B is two indented lines. The print's own: 1059B 'e us', 1059C 'cum exorcismi gratiam'; 1060C 'coelesti sapientiae'."
+    },
+    {
+     "from": "1061A",
+     "to": "1062D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1061",
+     "source": "a54 c1061.png",
+     "found": "As ours. The print's own: 1062A 'pulchritudinis?'."
+    },
+    {
+     "from": "1063A",
+     "to": "1064D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1063",
+     "source": "a54 c1063.png",
+     "found": "As ours. The print's own: 1064A 'propria contumeliae', 'obedientia sibi'; 1064B 'mes ores'; 1064C 'fideles animas epulentur'."
+    },
+    {
+     "from": "1065A",
+     "to": "1066D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1065",
+     "source": "a54 c1065.png",
+     "found": "One comma lost in ours at 1066A (patch). The print's own: 1065A 'mei; qui', 1066A 'habe', 1066C 'te. cito'. Reader B's 'juncta' (1066D) right."
+    },
+    {
+     "from": "1067A",
+     "to": "1068D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1067",
+     "source": "a54 c1067.png",
+     "found": "One comma too many in ours at 1068A (patch). The print's own: 1067C '(Isai II)', 1067D 'ordonatur', 1068B 'colligerint'. 1067B 'taceat' (worn)."
+    },
+    {
+     "from": "1069A",
+     "to": "1070D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1069",
+     "source": "a54 c1069.png",
+     "found": "As ours. The print's own: 1069B 'per finem passionis', 1070C 'quanto'."
+    },
+    {
+     "from": "1071A",
+     "to": "1072D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1071",
+     "source": "a54 c1071.png",
+     "found": "As ours. The print's own: 1071C 'digno te fructuoso'. Reader B's three patches (1071A, 1071B, 1071C) right."
+    },
+    {
+     "from": "1073A",
+     "to": "1073B",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1073",
+     "source": "a54 c1073.png",
+     "found": "As ours; the stop after the last 'Amen' is not seen on the page."
+    },
+    {
+     "from": "1073B",
+     "to": "1074",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1073",
+     "source": "a54 c1073.png",
+     "found": "From the head of Sermon LVIII. As ours."
+    },
+    {
+     "from": "1075",
+     "to": "1076",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1075",
+     "source": "a54 c1075.png",
+     "found": "As ours."
+    },
+    {
+     "from": "1077",
+     "to": "1078",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1077",
+     "source": "a54 c1077.png",
+     "found": "As ours; 'nobilitum' and 'satisfactionem ferrum' are the print's."
+    },
+    {
+     "from": "1079",
+     "to": "1080",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1079",
+     "source": "a54 c1079.png",
+     "found": "As ours; 1079D 'in mentibus', 1080C 'plenitudino' are the print's."
+    },
+    {
+     "from": "1081",
+     "to": "1082",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1081",
+     "source": "a54 c1081.png",
+     "found": "As ours; 1082C 'distinctio Dei et populi' is the print's."
+    },
+    {
+     "from": "1083",
+     "to": "1084",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1083",
+     "source": "a54 c1083.png",
+     "found": "As ours; 1083B 'naec', 1084C 'singulari ter' seen."
+    },
+    {
+     "from": "1085",
+     "to": "1086",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1085",
+     "source": "a54 c1085.png",
+     "found": "Two commas of ours not in the print, 1085A, 1085B (patches). 1085C 'egredientes', 1086C 'Iste' are the print's."
+    },
+    {
+     "from": "1087",
+     "to": "1088",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1087",
+     "source": "a54 c1087.png",
+     "found": "As ours; 1088D no moon."
+    },
+    {
+     "from": "1089",
+     "to": "1089D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1089",
+     "source": "a54 c1089.png",
+     "found": "To the end of Sermon LXI, left column. As ours."
+    },
+    {
+     "from": "1089D",
+     "to": "1090",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1089",
+     "source": "a54 c1089.png",
+     "found": "From the head of Sermon LXII. As ours, but 1090D 'vul:ur', a broken t (ours 'vulfur'; g79 clean 'vultur'). The Martial lines set apart."
+    },
+    {
+     "from": "1091",
+     "to": "1092",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1091",
+     "source": "a54 c1091.png",
+     "found": "As ours, but 1092C 'caedentem' (ours 'coedentem'; g79 the same as a54). 1091B 'sordide suis voluptatibus' (g79 the same), 1092B 'praemebamur', 1092C 'superato. et'."
+    },
+    {
+     "from": "1093",
+     "to": "1094",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1093",
+     "source": "a54 c1093.png",
+     "found": "As ours. 1094C 'Buccinatae' (g79 'Buccinate'), 1094D 'succindentur'."
+    },
+    {
+     "from": "1095",
+     "to": "1096",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1095",
+     "source": "a54 c1095.png",
+     "found": "As ours. 1095D 'Jonathae', 1096A 'cogitationes', 1096B 'et ita', 1096C 'thus' (g79 the same), 1096B-C 'quetidie' (g79 'quotidie')."
+    },
+    {
+     "from": "1097",
+     "to": "1098",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1097",
+     "source": "a54 c1097.png",
+     "found": "As ours. 1097C 'mente' (g79 the same), 1097D 'inquam, auream', 1098A 'magua'."
+    },
+    {
+     "from": "1099",
+     "to": "1100",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1099",
+     "source": "a54 c1099.png",
+     "found": "As ours. 1099C 'nam feminae exarserunt', 1100C 'eos ... eos' (g79 the same)."
+    },
+    {
+     "from": "1101",
+     "to": "1102",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1101",
+     "source": "a54 c1101.png",
+     "found": "As ours. Band letter D beside 'saecula. Amen.'"
+    },
+    {
+     "from": "1103",
+     "to": "1104",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1103",
+     "source": "a54 c1103.png",
+     "found": "As ours. 1104A 'perfida', '(Psal. xcxiii)', 1104B 'solummoao'."
+    },
+    {
+     "from": "1105A",
+     "to": "1105D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1105",
+     "source": "a54 c1105.png",
+     "found": "Left column, to the end of Sermon LXV. As ours. 1105A 'coeperunt', 1105C 'qui spinarum' (g79 the same)."
+    },
+    {
+     "from": "1106A",
+     "to": "1106",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1105",
+     "source": "a54 c1105.png",
+     "found": "As ours. Right column only. 'sit ex corio' and 'super ligneum circum' are the print's, both copies."
+    },
+    {
+     "from": "1107",
+     "to": "1108",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1107",
+     "source": "a54 c1107.png",
+     "found": "As ours. 1108B a54 'laudemus cum vocibus', g79 'laudemus eum vocibus': pending."
+    },
+    {
+     "from": "1109",
+     "to": "1110",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1109",
+     "source": "a54 c1109.png",
+     "found": "1110C the print has no stop in 'dignetur Jesus, etc.' (both copies); ours has one: pending."
+    },
+    {
+     "from": "1111",
+     "to": "1112",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1111",
+     "source": "a54 c1111.png",
+     "found": "As ours. 1111B two verse lines, each on its own line. 1112D 'operatus es' is the print's."
+    },
+    {
+     "from": "1113",
+     "to": "1114",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1113",
+     "source": "a54 c1113.png",
+     "found": "As ours. 1113A 'qua' worn in a54, clean in g79. 1113D 'damnationis. hic' the print's."
+    },
+    {
+     "from": "1115",
+     "to": "1116",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1115",
+     "source": "a54 c1115.png",
+     "found": "As ours. 1115B 'judicando', 1116C 'parvum praemium', 1116D 'comtemptis' in both copies."
+    },
+    {
+     "from": "1117",
+     "to": "1118",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1117",
+     "source": "a54 c1117.png",
+     "found": "As ours. 1117A 'dices/diees', both copies; 1118D 'et viam', both copies."
+    },
+    {
+     "from": "1119",
+     "to": "1120",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1119",
+     "source": "a54 c1119.png",
+     "found": "As ours. 1119B 'apparea' a54, 'appareat' g79: pending."
+    },
+    {
+     "from": "1121",
+     "to": "1122",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1121",
+     "source": "a54 c1121.png",
+     "found": "As ours. 1121D 'data est lex', both copies."
+    },
+    {
+     "from": "1123A",
+     "to": "1123B",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1123",
+     "source": "a54 c1123.png",
+     "found": "To the end of Sermon LXX. 'praesta re', 'noster. qui' are faults of a54 alone."
+    },
+    {
+     "from": "1123B",
+     "to": "1124",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1123",
+     "source": "a54 c1123.png",
+     "found": "From the head of Sermon LXXI. As ours; 1124D 'virtutum,' with a speck (patch)."
+    },
+    {
+     "from": "1125",
+     "to": "1126",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1125",
+     "source": "a54 c1125.png",
+     "found": "As ours; 1125A 'praevaricationem', 1126D 'annis' are the print's."
+    },
+    {
+     "from": "1127",
+     "to": "1128",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1127",
+     "source": "a54 c1127.png",
+     "found": "As ours; 1127C 'labore' twice, 1128A 'Fili, hominis' and the locators are the print's."
+    },
+    {
+     "from": "1129",
+     "to": "1130",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1129",
+     "source": "a54 c1129.png",
+     "found": "As ours; 1129A 'Novi Valles' without stop, 1130B verse in lines, 'mane'."
+    },
+    {
+     "from": "1131",
+     "to": "1132",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1131",
+     "source": "a54 c1131.png",
+     "found": "As ours; 1131B 'plura loqui praesumo' seen in both prints."
+    },
+    {
+     "from": "1133",
+     "to": "1134",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1133",
+     "source": "a54 c1133.png",
+     "found": "As ours; 1133D 'acta' seen in both prints; verse in lines at 1133C."
+    },
+    {
+     "from": "1135",
+     "to": "1136",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1135",
+     "source": "a54 c1135.png",
+     "found": "As ours; verse in lines at 1135C; 1136C 'Quippe' is the print's."
+    },
+    {
+     "from": "1137",
+     "to": "1138",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1137",
+     "source": "a54 c1137.png",
+     "found": "1137C 'hos' worn, g79 'bos' (patch proposed); 1137D 'student', 1138A 'cunctis', 1138C 'congregationis', 'subjectos', 'justitiae' are the print's."
+    },
+    {
+     "from": "1139",
+     "to": "1140",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1139",
+     "source": "a54 c1139.png",
+     "found": "1139C 'Balac' worn, ours 'Baluc' (patch); 1140A 'blaphemiae', 1140D 'vecari' are the print's."
+    },
+    {
+     "from": "1141",
+     "to": "1142B",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1141",
+     "source": "a54 c1141.png",
+     "found": "To the end of Sermon LXXVI (1142B). As ours."
+    },
+    {
+     "from": "1142C",
+     "to": "1142D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1141",
+     "source": "a54 c1141.png",
+     "found": "Right column from the head of Sermon LXXVII. As ours. 1142C 'filii Sephor', 'faciet:', 'clamor'."
+    },
+    {
+     "from": "1143",
+     "to": "1144",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1143",
+     "source": "a54 c1143.png",
+     "found": "As ours. 1143A 'separant' (g79 the same)."
+    },
+    {
+     "from": "1145",
+     "to": "1146",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1145",
+     "source": "a54 c1145.png",
+     "found": "As ours. Head LXXVIII."
+    },
+    {
+     "from": "1147",
+     "to": "1148",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1147",
+     "source": "a54 c1147.png",
+     "found": "As ours. 1147A 'tentationum', 1147D 'aerolas', 1148C 'dixi' (g79 the same); 1147C 'areclis', worn o (g79 'areolis')."
+    },
+    {
+     "from": "1149",
+     "to": "1150",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1149",
+     "source": "a54 c1149.png",
+     "found": "As ours. Head LXXIX without a stop. 1149D 'tran.-|cuntes', worn; 1150A 'Ipso', 1150B 'eadem gratiam', '(Joan, I)'."
+    },
+    {
+     "from": "1151",
+     "to": "1152",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1151",
+     "source": "a54 c1151.png",
+     "found": "As ours. 1151A 'quadraginta quatuor millia', 1152A 'vocent, quia', 1152D 'Israelitico'."
+    },
+    {
+     "from": "1153",
+     "to": "1154",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1153",
+     "source": "a54 c1153.png",
+     "found": "As ours. 1154A 'servire' (g79 the same)."
+    },
+    {
+     "from": "1155",
+     "to": "1156",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1155",
+     "source": "a54 c1155.png",
+     "found": "As ours. 1155D 'Phinces', worn e (g79 'Phinees'), 'juda'; 1156A 'deceptioni'; 1156C 'universis suis'."
+    },
+    {
+     "from": "1157",
+     "to": "1158",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1157",
+     "source": "a54 c1157.png",
+     "found": "As ours. 1157B 'fortitudo. principium', 1158B 'praedicens', 'continentes conjugatos' (g79 the same)."
+    },
+    {
+     "from": "1159",
+     "to": "1160A",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1159",
+     "source": "a54 c1159.png",
+     "found": "Left column, and the right to the end of Sermon LXXXI. As ours. 1160A 'venimus', a speck over the comma of 'incedamus,'."
+    },
+    {
+     "from": "1160A",
+     "to": "1160",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1159",
+     "source": "a54 c1159.png",
+     "found": "Right column. As ours."
+    },
+    {
+     "from": "1161A",
+     "to": "1162",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1161",
+     "source": "a54 c1161.png",
+     "found": "As ours. 1161B 'in ejus judicium', 1161C 'bonorum perfectorum' (g79 too), 1162B two opening guillemets, none closed: the print's."
+    },
+    {
+     "from": "1163A",
+     "to": "1164",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1163",
+     "source": "a54 c1163.png",
+     "found": "1164C 'possessionis ejus, magnus est': comma; ours has a semicolon: pending. Verse 1164D on its own lines."
+    },
+    {
+     "from": "1165A",
+     "to": "1166",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1165",
+     "source": "a54 c1165.png",
+     "found": "As ours. Verse 1165A on its own lines."
+    },
+    {
+     "from": "1167A",
+     "to": "1168",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1167",
+     "source": "a54 c1167.png",
+     "found": "As ours. 1167D 'Virorsmaragdi' fused; 1168A 'numina', 1168D 'robore', both copies."
+    },
+    {
+     "from": "1169A",
+     "to": "1170",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1169",
+     "source": "a54 c1169.png",
+     "found": "1170C 'instruit' (both copies); ours 'instrunt': pending. 1170B a54 'revocatur', g79 'renovatur'. 1169D a54 'adjuvaute', g79 'adjuvante'."
+    },
+    {
+     "from": "1171A",
+     "to": "1172",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1171",
+     "source": "a54 c1171.png",
+     "found": "As ours. 1172A 'sciunt', 1172D 'donari', both copies."
+    },
+    {
+     "from": "1173A",
+     "to": "1174",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1173",
+     "source": "a54 c1173.png",
+     "found": "As ours."
+    },
+    {
+     "from": "1175A",
+     "to": "1175A",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1175",
+     "source": "a54 c1175.png",
+     "found": "To the end of Sermon LXXXVI. As ours."
+    },
+    {
+     "from": "1175B",
+     "to": "1176D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1175",
+     "source": "a54 c1175.png",
+     "found": "As ours. 1175D 'crudelitatis', 1176A 'sanctam Ecclesiam calceatur', 1176D 'eum compungunt' (g79 the same, by eye)."
+    },
+    {
+     "from": "1177A",
+     "to": "1178D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1177",
+     "source": "a54 c1177.png",
+     "found": "As ours but one word: 1177D the print is 'Octaviani' (last letters broken), ours 'Octaviam'. 1177A 'docuit', 'accessibilem' (g79 the same). 'eece', 'mirera' as patched."
+    },
+    {
+     "from": "1179A",
+     "to": "1180D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1179",
+     "source": "a54 c1179.png",
+     "found": "As ours but one word: 1180D the print is 'fugiens' (f worn), ours 'lugiens'. 1180B 'aliquando', 'exsultatione'; 1180C 'gravis et manifesta, negotium' (g79 the same)."
+    },
+    {
+     "from": "1181A",
+     "to": "1182D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1181",
+     "source": "a54 c1181.png",
+     "found": "As ours. 1181C 'otio' (g79 the same); 1181D 'captivitatis', 1182C 'laborem'."
+    },
+    {
+     "from": "1183A",
+     "to": "1184D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1183",
+     "source": "a54 c1183.png",
+     "found": "As ours but one letter: 1184B the print is 'confirmandas', ours 'confirmandus'. 1184A 'descriptionem', 1184C 'decoris', 1184D 'superbia' (g79 the same)."
+    },
+    {
+     "from": "1185A",
+     "to": "1186D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1185",
+     "source": "a54 c1185.png",
+     "found": "As ours. 1185B 'magnam' (g79 'magnum'); 1186C 'satagit' (g79 the same)."
+    },
+    {
+     "from": "1187A",
+     "to": "1188D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1187",
+     "source": "a54 c1187.png",
+     "found": "As ours. 1188A 'erigunt' (g79 the same)."
+    },
+    {
+     "from": "1189A",
+     "to": "1190D",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1189",
+     "source": "a54 c1189.png",
+     "found": "As ours. 1189A 'lapidem' (g79 'lapidum'), 1189C 'suspiciat' (g79 'suscipiat'), 1189D 'inquiete' in one word (g79 the same)."
+    },
+    {
+     "from": "1191A",
+     "to": "1191A",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1191",
+     "source": "a54 c1191.png",
+     "found": "Left column to the end of Sermon XCIII. As ours."
+    },
+    {
+     "from": "1191B",
+     "to": "1192",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1191",
+     "source": "a54 c1191.png",
+     "found": "Left column from the head of Sermon XCIV, right column whole. As ours. 'copiosor'."
+    },
+    {
+     "from": "1193",
+     "to": "1194",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1193",
+     "source": "a54 c1193.png",
+     "found": "As ours. 1193D 'meritricis', locator '(I Cor. II)'; 1194A 'scilicet recedens', 'at caeteris' (g79 the same)."
+    },
+    {
+     "from": "1195",
+     "to": "1196",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1195",
+     "source": "a54 c1195.png",
+     "found": "As ours. 1195C stop lost after 'purissimo'; 1196C 'ipsae sunt' (g79 the same)."
+    },
+    {
+     "from": "1197",
+     "to": "1198",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1197",
+     "source": "a54 c1197.png",
+     "found": "As ours. 1198C 'emittite' (g79 the same); 1198D 'sanctitatis'."
+    },
+    {
+     "from": "1199",
+     "to": "1200",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1199",
+     "source": "a54 c1199.png",
+     "found": "As ours."
+    },
+    {
+     "from": "1201",
+     "to": "1202",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1201",
+     "source": "a54 c1201.png",
+     "found": "As ours. 1201D 'vitiationem' (g79 the same)."
+    },
+    {
+     "from": "1203",
+     "to": "1204",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1203",
+     "source": "a54 c1203.png",
+     "found": "As ours."
+    },
+    {
+     "from": "1205",
+     "to": "1206",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1205",
+     "source": "a54 c1205.png",
+     "found": "As ours. 1205A 'repient' (g79 'replent')."
+    },
+    {
+     "from": "1207",
+     "to": "1208",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1207",
+     "source": "a54 c1207.png",
+     "found": "As ours. 1208C 'vivificavit' (g79 'vivificabit')."
+    },
+    {
+     "from": "1209",
+     "to": "1210A",
+     "depth": "full",
+     "date": "2026-12-27",
+     "pages": "c1209",
+     "source": "a54 c1209.png",
+     "found": "To the end of the work, 1210A. As ours."
+    }
+   ]
   }
  }
 }
